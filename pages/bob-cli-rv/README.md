@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/task_log_datetime_stamps.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_log_datetime_stamps.md
 
@@ -31,10 +31,10 @@ Every new Schedule, Rotten, Cancel, and Reopen Log entry, from every bob-cli and
 |---|---|---|---|---|---:|---:|
 | [bob-cli-rv.1](bob-cli-rv.1.md) | bob-cli readers, recall, and snapshot accept stamps | ✓ closed | medium | 2026-11-28 | 1 | 1 |
 | [bob-cli-rv.2](bob-cli-rv.2.md) | Plugin Rotten and Schedule readers and recall bands accept stamps | ✓ closed | medium | 2026-11-28 | 1 | 1 |
-| [bob-cli-rv.3](bob-cli-rv.3.md) | bob-cli Cancel Log writers stamp entries | ✓ closed | medium | 2026-11-28 | 1 | 0 |
-| [bob-cli-rv.4](bob-cli-rv.4.md) | bob-cli Schedule and Reopen Log writers stamp entries | ✓ closed | medium | 2026-11-28 | 1 | 0 |
-| [bob-cli-rv.5](bob-cli-rv.5.md) | Navigation hotkeys stamp Rotten and Schedule entries | ◐ in_progress | medium | 2026-11-28 | 1 | 2 |
-| [bob-cli-rv.6](bob-cli-rv.6.md) | Navigation hotkeys stamp Cancel entries | ◐ in_progress | medium | 2026-11-28 | 1 | 0 |
+| [bob-cli-rv.3](bob-cli-rv.3.md) | bob-cli Cancel Log writers stamp entries | ✓ closed | medium | 2026-11-28 | 1 | 1 |
+| [bob-cli-rv.4](bob-cli-rv.4.md) | bob-cli Schedule and Reopen Log writers stamp entries | ✓ closed | medium | 2026-11-28 | 1 | 1 |
+| [bob-cli-rv.5](bob-cli-rv.5.md) | Navigation hotkeys stamp Rotten and Schedule entries | ✓ closed | medium | 2026-11-28 | 1 | 2 |
+| [bob-cli-rv.6](bob-cli-rv.6.md) | Navigation hotkeys stamp Cancel entries | ✓ closed | medium | 2026-11-28 | 1 | 1 |
 | [bob-cli-rv.7](bob-cli-rv.7.md) | Cycler and Block ID Prompt stamp their entries; requirement twins follow bob-cli | ◐ in_progress | medium | 2026-11-28 | 1 | 0 |
 | [bob-cli-rv.8](bob-cli-rv.8.md) | Bob Mac Capture re-syncs fixtures and pins minute recall ages | ✓ closed | small | 2026-11-28 | 1 | 0 |
 | [bob-cli-rv.9](bob-cli-rv.9.md) | Decision record and Rotten Log glossary follow the stamped grammar | ◐ in_progress | small | 2026-11-28 | 1 | 0 |
@@ -48,8 +48,8 @@ flowchart TD
     n2["bob-cli-rv.2: Plugin Rotten and Schedule readers and recall bands accept stamps [closed]"]
     n3["bob-cli-rv.3: bob-cli Cancel Log writers stamp entries [closed]"]
     n4["bob-cli-rv.4: bob-cli Schedule and Reopen Log writers stamp entries [closed]"]
-    n5["bob-cli-rv.5: Navigation hotkeys stamp Rotten and Schedule entries [in_progress]"]
-    n6["bob-cli-rv.6: Navigation hotkeys stamp Cancel entries [in_progress]"]
+    n5["bob-cli-rv.5: Navigation hotkeys stamp Rotten and Schedule entries [closed]"]
+    n6["bob-cli-rv.6: Navigation hotkeys stamp Cancel entries [closed]"]
     n7["bob-cli-rv.7: Cycler and Block ID Prompt stamp their entries; requirement twins follow bob-cli [in_progress]"]
     n8["bob-cli-rv.8: Bob Mac Capture re-syncs fixtures and pins minute recall ages [closed]"]
     n9["bob-cli-rv.9: Decision record and Rotten Log glossary follow the stamped grammar [in_progress]"]
@@ -83,10 +83,10 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-rv.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.1.md) | [bob-cli-rv.1](bob-cli-rv.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-rv.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.2/README.md) | [bob-cli-rv.2](bob-cli-rv.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-rv.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.3.md) | [bob-cli-rv.3](bob-cli-rv.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-rv.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.4/README.md) | [bob-cli-rv.4](bob-cli-rv.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-rv.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.3.md) | [bob-cli-rv.3](bob-cli-rv.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-rv.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.4/README.md) | [bob-cli-rv.4](bob-cli-rv.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-rv.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.5.md) | [bob-cli-rv.5](bob-cli-rv.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-rv.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.6/README.md) | [bob-cli-rv.6](bob-cli-rv.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-rv.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.6/README.md) | [bob-cli-rv.6](bob-cli-rv.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-rv.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.7/README.md) | [bob-cli-rv.7](bob-cli-rv.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-rv.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.8.md) | [bob-cli-rv.8](bob-cli-rv.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-rv.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.9/README.md) | [bob-cli-rv.9](bob-cli-rv.9.md) | 0 |
@@ -99,7 +99,10 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d55ba76`](https://github.com/bobs-org/bob-plugins/commit/d55ba7601f39d3f6526a26ae42c59e6cbc306aa5) | feat(plugins): accept stamped Rotten and Schedule entries in readers and recall bands | [bob-cli-rv.2](bob-cli-rv.2.md) | 2026-11-28 08:49:58 EST |
 | bob-cli | [`08165ed`](https://github.com/bobs-org/bob-cli/commit/08165ed9cafa838a079eb5ca18acead319f9fcc8) | feat(logs)!: accept stamped task-log readers | [bob-cli-rv.1](bob-cli-rv.1.md) | 2026-11-28 08:51:29 EST |
 | bob-plugins | [`bob-plugins@9c4e777`](https://github.com/bobs-org/bob-plugins/commit/9c4e7775da5596a5fc04444138b4c14bb92ddb3f) | feat(navigation): stamp Rotten and Schedule logs | [bob-cli-rv.5](bob-cli-rv.5.md) | 2026-11-28 09:47:26 EST |
+| bob-cli | [`400a240`](https://github.com/bobs-org/bob-cli/commit/400a240259c4da26f31a0c6a7fa33c6bd130f356) | feat(cancel)!: stamp Cancel Log entries at the write minute | [bob-cli-rv.3](bob-cli-rv.3.md) | 2026-11-28 10:08:44 EST |
 | bob-plugins | [`bob-plugins@4838be0`](https://github.com/bobs-org/bob-plugins/commit/4838be03b74647d633cb1c5c81bc0438aebdab1b) | fix(navigation): share commit stamps across log writers | [bob-cli-rv.5](bob-cli-rv.5.md) | 2026-11-28 10:41:42 EST |
+| bob-cli | [`e1ecaaf`](https://github.com/bobs-org/bob-cli/commit/e1ecaafc8b5f30da94e17d6175393c2999dd66a8) | feat(capture)!: stamp Schedule and Reopen log entries with the run minute | [bob-cli-rv.4](bob-cli-rv.4.md) | 2026-11-28 10:44:32 EST |
+| bob-plugins | [`bob-plugins@06dcd54`](https://github.com/bobs-org/bob-plugins/commit/06dcd54357eac3aad2eeb744eb582fb366f1f3b8) | feat(navigation): stamp Cancel Log entries at the write minute | [bob-cli-rv.6](bob-cli-rv.6.md) | 2026-11-28 11:51:07 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -108,7 +111,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.2][1] | epic context for plugin-readers | 1 |
+| read-by | [agent:bob-cli-rv.4][2] | Need parent epic scope for rv.4 phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.4/README.md
 
 <!-- sase:referenced-by:end -->

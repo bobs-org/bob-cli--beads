@@ -18,7 +18,7 @@ plugin-readers: make the nav and ledger-tools Rotten Log parsers, the nav Schedu
 ## Dependencies
 
 - **Blocks:** [bob-cli-rv.4](bob-cli-rv.4.md) ✓ · ⧖ 2026-11-28
-- **Blocks:** [bob-cli-rv.5](bob-cli-rv.5.md) ◐ · ⧖ 2026-11-28
+- **Blocks:** [bob-cli-rv.5](bob-cli-rv.5.md) ✓ · ⧖ 2026-11-28
 
 ## Agents
 
