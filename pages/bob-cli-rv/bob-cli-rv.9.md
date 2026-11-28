@@ -13,7 +13,7 @@ memory: apply the accepted memory decisions (the new decision record with its su
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-rv.7](bob-cli-rv.7.md) ◐ · ⧖ 2026-11-28
+- **Depends on:** [bob-cli-rv.7](bob-cli-rv.7.md) ✓ · ⧖ 2026-11-28
 
 ## Agents
 

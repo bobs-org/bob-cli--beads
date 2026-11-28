@@ -21,7 +21,7 @@ cli-cancel: split the cancel engine's log stamp from `[cancelled::]`, and stamp 
 
 - **Depends on:** [bob-cli-rv.1](bob-cli-rv.1.md) ✓ · ⧖ 2026-11-28
 - **Blocks:** [bob-cli-rv.6](bob-cli-rv.6.md) ✓ · ⧖ 2026-11-28
-- **Blocks:** [bob-cli-rv.7](bob-cli-rv.7.md) ◐ · ⧖ 2026-11-28
+- **Blocks:** [bob-cli-rv.7](bob-cli-rv.7.md) ✓ · ⧖ 2026-11-28
 - **Blocks:** [bob-cli-rv.8](bob-cli-rv.8.md) ✓ · ⧖ 2026-11-28
 
 ## Agents
