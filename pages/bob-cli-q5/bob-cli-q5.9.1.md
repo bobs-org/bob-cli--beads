@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/finish_snoozed_tasks_unattended.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_snoozed_tasks_unattended.md
 
@@ -92,8 +92,10 @@ epic-symbols is empty for q5.9.1 and q5.9.
 | --- | --- | --- | ---: |
 | read-by | [agent:1hm--code][1] | Check phase state and chain for lock-accept completion | 1 |
 | read-by | [agent:bob-cli-q5.9.1.9][2] | Need parent epic plan and DECISIONS for e2e phase | 1 |
+| read-by | [agent:bob-cli-q5.9.1.land][3] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hm.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

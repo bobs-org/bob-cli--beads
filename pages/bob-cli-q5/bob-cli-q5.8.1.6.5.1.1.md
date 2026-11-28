@@ -77,8 +77,10 @@ harness: settle master exact-SHA CI for ba213181, then build a scratch Bob Mac C
 | read-by | [agent:1h9--code][1] | Check harness phase ownership before touching harness | 2 |
 | read-by | [agent:bob-cli-q5.8.1.6.5.1.1][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-q5.8.1.6.5.1.1--8][2] | Need phase scope, design, and latest notes to continue after Bryan's Held-reason answers | 1 |
+| read-by | [agent:bob-cli-q5.9.1.land][3] | Need source notes 5, 38, 42, 46, 62 for q5.9.1 follow-up triage | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1h9.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.1.1.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

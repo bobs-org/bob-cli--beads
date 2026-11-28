@@ -22,7 +22,7 @@
 | related | file:explicit:ea42da6d8e398ed9862add8d | attached via sase artifact create --bead |
 | related | file:explicit:f96fcf5e05d4fc31d3437179 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -94,8 +94,10 @@ Attached SASE evidence refs:
 | --- | --- | --- | ---: |
 | read-by | [agent:1hm--code][1] | Inspect the interim note after a quoting mistake and correct its record | 2 |
 | read-by | [agent:bob-cli-q5.9.1.9][2] | Cite Mac half of cases 1 and 8 from mac-accept/lock-accept for e2e | 1 |
+| read-by | [agent:bob-cli-q5.9.1.land][3] | Check whether lock-accept takeover notes mention killing bob-cli-q5.land | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hm.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

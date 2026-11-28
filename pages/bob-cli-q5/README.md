@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-q5
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1fx](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1fx.md) · **Assignee:** `bob-cli-q5.land`
-**Created:** 2026-11-25 10:22:52 EST
+**Created:** 2026-11-25 10:22:52 EST · **Closed:** 2026-11-28 11:07:09 EST
 **Plan:** [202611/snoozed\_tasks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/snoozed_tasks.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/snoozed_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/snoozed_tasks.md
 
@@ -49,7 +49,7 @@ Bryan can snooze any open, non-Event task to a clock time today from its Task Li
 
 [2026-11-28T14:52:29Z · bob-cli-q5.9.1.land] RESOLUTION OF DISCOVERED ISSUES #1-#6 (bob-cli-q5.9.1.land, verified 2026-11-28 against bob-cli master 0aa33a49 and bob-plugins master d3e748a6; no re-triage needed): #1 relative-time rounding wording: fixed by bob-cli-q5.9.1.2, commit 684811a9. docs/snooze.md, docs/capture.md, and the src/native/snooze/when.rs module doc now state the delta rule with the 12:03 +45m -> 12:48 and +2m -> 12:08 examples. Parser semantics are unchanged, per the plan's ruling. #2 grammar revision drift: fixed by bob-cli-q5.9.1.2, 684811a9. docs/reference/compatibility.md and docs/capture.md:7670 claim grammar 34 (matching GRAMMAR_REVISION = 34) with Grammar 33 and 34 history sentences. #3 slim deferred report: fixed by bob-cli-q5.9.1.2, 684811a9. deferred_action was replaced with per-verb deferred_add_report/deferred_drop_report carrying each verb's documented keys. Deferred wake already carried the full wake envelope. Covered by the unit tests ad
 
-… and 1482 more characters
+… and 7014 more characters
 
 ## Phases
 
@@ -177,7 +177,7 @@ Bryan can snooze any open, non-Event task to a clock time today from its Task Li
 | bob-plugins | [`bob-plugins@7291726`](https://github.com/bobs-org/bob-plugins/commit/7291726060114bb5ba920b075b07789622e25a52) | feat(snooze): add woken task link pills | [bob-cli-q5.5.1.3](bob-cli-q5.5.1.3.md) | 2026-11-26 17:41:55 EST |
 | bob-mac-capture | [`bob-mac-capture@cc14132`](https://github.com/bobs-org/bob-mac-capture/commit/cc14132518e917f86b6f1f4fd4e0f65cd25bb562) | fix(snooze): fetch after wake notice hold settles | [bob-cli-q5.8.1.4](bob-cli-q5.8.1.4.md) | 2026-11-26 18:33:44 EST |
 
-… and 36 more commits
+… and 37 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -190,20 +190,22 @@ Bryan can snooze any open, non-Event task to a clock time today from its Task Li
 | read-by | [agent:bob-cli-q5.5.1.land][3] | Need outer epic plan and phases context | 2 |
 | read-by | [agent:bob-cli-q5.5.1.land--a][3] | Confirm the outer snoozed-tasks epic remains open after q5.5 closeout | 4 |
 | read-by | [agent:bob-cli-q5.7.1.land--4][4] | confirm outer epic left open | 2 |
-| read-by | [agent:bob-cli-qj.5.1.land][5] | Check whether the snooze model vector postimage failure is already recorded on the owning active epic | 1 |
-| read-by | [agent:bob-cli-qq.10.1][6] | Read epic notes for an existing resnooze vector report | 3 |
-| read-by | [agent:bob-cli-qq.10.land][7] | Confirm the snooze vector failure owner before corroborating | 1 |
-| read-by | [agent:bob-cli-r7.land][8] | Check snooze epic children and notes for the resnooze vector | 3 |
-| read-by | [agent:bob-cli-rc.1--1][9] | Check whether the reproduced snooze mutation-vector baseline failure is already tracked | 1 |
+| read-by | [agent:bob-cli-q5.9.1.land][5] | Need q5 discovered-issue notes 1-6 and land-agent state | 1 |
+| read-by | [agent:bob-cli-qj.5.1.land][6] | Check whether the snooze model vector postimage failure is already recorded on the owning active epic | 1 |
+| read-by | [agent:bob-cli-qq.10.1][7] | Read epic notes for an existing resnooze vector report | 3 |
+| read-by | [agent:bob-cli-qq.10.land][8] | Confirm the snooze vector failure owner before corroborating | 1 |
+| read-by | [agent:bob-cli-r7.land][9] | Check snooze epic children and notes for the resnooze vector | 3 |
+| read-by | [agent:bob-cli-rc.1--1][10] | Check whether the reproduced snooze mutation-vector baseline failure is already tracked | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hm.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.5.1.land.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.7.1.land.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.5.1.land/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.1/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r7.land.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rc.1.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.5.1.land/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.1/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r7.land.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rc.1.md
 
 <!-- sase:referenced-by:end -->

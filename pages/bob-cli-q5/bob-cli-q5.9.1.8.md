@@ -38,7 +38,9 @@ closeout-docs: add the approved Snoozed Task glossary strand and regenerate the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q5.9.1.8--2][1] | Need the assigned phase instructions and current state before completing the requested docs verification. | 2 |
+| read-by | [agent:bob-cli-q5.9.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.9.1.8.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

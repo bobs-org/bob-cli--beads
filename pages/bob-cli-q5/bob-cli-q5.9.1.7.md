@@ -49,8 +49,10 @@ notice-land: tear down the harness and confirm production is intact. Write the p
 | --- | --- | --- | ---: |
 | read-by | [agent:1hm--code][1] | Check waiting notice-land phase before continuing the q5 chain | 1 |
 | read-by | [agent:bob-cli-q5.9.1.9][2] | Cite Mac half of cases 1 and 8 from mac-accept/lock-accept for e2e | 1 |
+| read-by | [agent:bob-cli-q5.9.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hm.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

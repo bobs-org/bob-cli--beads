@@ -39,7 +39,9 @@ runtime-facts: use bob's date/now and vault_root as the authorities, hold instea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q5.8.1.6.2][1] | check notes and remaining work | 2 |
+| read-by | [agent:bob-cli-q5.9.1.land][2] | Need note 1 MeetingNotes flake evidence for qk corroboration | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.8.1.6.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

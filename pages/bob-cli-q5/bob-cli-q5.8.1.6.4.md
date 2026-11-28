@@ -44,8 +44,10 @@ records-repair: keep the base status glyph template-tinted beside an amber alarm
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q5.8.1.6.3--2][1] | Check record-lifecycle bead owns beacon expiry failure | 1 |
 | read-by | [agent:bob-cli-q5.8.1.6.4--2][2] | Re-read the assigned phase bead and notes after the exact-SHA macOS gate passed | 2 |
+| read-by | [agent:bob-cli-q5.9.1.land][3] | Need note 2 vault-format word budget evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.8.1.6.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.8.1.6.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

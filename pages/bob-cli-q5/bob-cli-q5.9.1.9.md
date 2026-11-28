@@ -27,7 +27,7 @@
 | related | file:explicit:d3accb5b7ce1fe96ccd61d44 | attached via sase artifact create --bead |
 | related | file:explicit:eacaa1dc057025c940b6a1df | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -85,7 +85,9 @@ e2e: run every bob and Obsidian acceptance case against the current masters, on 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q5.9.1.9][1] | Confirm phase closed before final declaration | 6 |
+| read-by | [agent:bob-cli-q5.9.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->
