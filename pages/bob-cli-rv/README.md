@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-rv.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.7.md) | [bob-cli-rv.7](bob-cli-rv.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-rv.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.8.md) | [bob-cli-rv.8](bob-cli-rv.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-rv.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.9/README.md) | [bob-cli-rv.9](bob-cli-rv.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-rv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md) | [bob-cli-rv](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-rv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md) | [bob-cli-rv](README.md) | 2 |
 
 ## Commits
 
@@ -110,6 +110,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c7df074`](https://github.com/bobs-org/bob-plugins/commit/c7df074b20de4b2d48ce26e755b6270c61ae3fd5) | feat(logs): stamp cycler/bip Schedule entries and requirement twins at the write minute | [bob-cli-rv.7](bob-cli-rv.7.md) | 2026-11-28 12:16:49 EST |
 | bob-cli | [`b307eb4`](https://github.com/bobs-org/bob-cli/commit/b307eb41d8ab7f11044c04c5705a6eda3986f83e) | docs(memory): stamped task-log decision record and rotten-log glossary | [bob-cli-rv.9](bob-cli-rv.9.md) | 2026-11-28 12:26:41 EST |
 | bob-cli | [`d8ecbcc`](https://github.com/bobs-org/bob-cli/commit/d8ecbccef80e5a613c43428dc5b118b07cc18bd2) | fix(logs): strict Schedule and Reopen stamps; vault-format back under budget | [bob-cli-rv](README.md) | 2026-11-28 12:52:38 EST |
+| bob-cli--plans | [`bob-cli--plans@21609b7`](https://github.com/bobs-org/bob-cli--plans/commit/21609b7b04d2290a72f934368d3709edefbffd78) | chore(plans): mark task\_log\_datetime\_stamps done | [bob-cli-rv](README.md) | 2026-11-28 12:53:05 EST |
 
 <!-- sase:referenced-by:start -->
 
