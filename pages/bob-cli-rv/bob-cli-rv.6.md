@@ -27,13 +27,7 @@ nav-cancel: split nav's cancel planners' stamp from `[cancelled::]`. Add an opti
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rv.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.6/README.md) | [bob-cli-rv.6](bob-cli-rv.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@06dcd54`](https://github.com/bobs-org/bob-plugins/commit/06dcd54357eac3aad2eeb744eb582fb366f1f3b8) | feat(navigation): stamp Cancel Log entries at the write minute | [bob-cli-rv.6](bob-cli-rv.6.md) | 2026-11-28 11:51:07 EST |
+| [bbugyi200.athena.bob-cli-rv.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.6/README.md) | [bob-cli-rv.6](bob-cli-rv.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

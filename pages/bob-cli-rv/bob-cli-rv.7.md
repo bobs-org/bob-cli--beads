@@ -24,16 +24,10 @@ cycler-bip: stamp task-status-cycler's unblock Schedule entry, its planCancel ca
 - **Depends on:** [bob-cli-rv.3](bob-cli-rv.3.md) ✓ · ⧖ 2026-11-28
 - **Depends on:** [bob-cli-rv.4](bob-cli-rv.4.md) ✓ · ⧖ 2026-11-28
 - **Depends on:** [bob-cli-rv.6](bob-cli-rv.6.md) ✓ · ⧖ 2026-11-28
-- **Blocks:** [bob-cli-rv.9](bob-cli-rv.9.md) ◐ · ⧖ 2026-11-28
+- **Blocks:** [bob-cli-rv.9](bob-cli-rv.9.md) ✓ · ⧖ 2026-11-28
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rv.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.7.md) | [bob-cli-rv.7](bob-cli-rv.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@c7df074`](https://github.com/bobs-org/bob-plugins/commit/c7df074b20de4b2d48ce26e755b6270c61ae3fd5) | feat(logs): stamp cycler/bip Schedule entries and requirement twins at the write minute | [bob-cli-rv.7](bob-cli-rv.7.md) | 2026-11-28 12:16:49 EST |
+| [bbugyi200.athena.bob-cli-rv.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.7.md) | [bob-cli-rv.7](bob-cli-rv.7.md) | 0 |
