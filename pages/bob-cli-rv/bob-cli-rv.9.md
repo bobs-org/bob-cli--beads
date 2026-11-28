@@ -32,3 +32,15 @@ memory: apply the accepted memory decisions (the new decision record with its su
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b307eb4`](https://github.com/bobs-org/bob-cli/commit/b307eb41d8ab7f11044c04c5705a6eda3986f83e) | docs(memory): stamped task-log decision record and rotten-log glossary | [bob-cli-rv.9](bob-cli-rv.9.md) | 2026-11-28 12:26:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-rv.9][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.9/README.md
+
+<!-- sase:referenced-by:end -->
