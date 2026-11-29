@@ -19,7 +19,7 @@ cli-convert: lift section summaries into frontmatter on extract and lower them b
 
 - **Depends on:** [bob-cli-s1.1](bob-cli-s1.1.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.3](bob-cli-s1.3.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 

@@ -18,17 +18,28 @@ prose-plugin: in bob-articles, add the required Summary field to the extract mod
 ## Dependencies
 
 - **Depends on:** [bob-cli-s1.2](bob-cli-s1.2.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md) | [bob-cli-s1.3](bob-cli-s1.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-s1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md) | [bob-cli-s1.3](bob-cli-s1.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6cea76b`](https://github.com/bobs-org/bob-cli/commit/6cea76bc758b33c08f925e124ca208c21fdf7693) | docs(glossary): define prose summaries and cabinet behavior | [bob-cli-s1.3](bob-cli-s1.3.md) | 2026-11-29 14:28:08 EST |
-| bob-plugins | [`bob-plugins@daa1632`](https://github.com/bobs-org/bob-plugins/commit/daa1632d1cf8f68d43da0154c3512be42017916c) | feat(prose): add summary modals and section deks | [bob-cli-s1.3](bob-cli-s1.3.md) | 2026-11-29 14:28:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s1.3][1] | Need the phase scope, design file, and prior work notes before completing this reserved phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md
+
+<!-- sase:referenced-by:end -->
