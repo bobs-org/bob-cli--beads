@@ -41,7 +41,9 @@ mac_capture: route blank-draft backslash through bob's alias path, drop the Go T
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s0.2--1][1] | Need the phase scope, notes, status, and linked design to finish the assigned work | 1 |
+| read-by | [agent:bob-cli-s0.land--2][2] | Re-read the closed Mac restoration phase and the historical s0.2 budget proposal note before epic closure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
 
 <!-- sase:referenced-by:end -->

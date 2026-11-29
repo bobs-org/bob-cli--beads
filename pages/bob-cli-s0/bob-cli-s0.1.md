@@ -38,7 +38,9 @@ bob_rewrite: add the hash_item_start forward alias, its typing tip, tests, CLI h
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s0.1--2][1] | Confirm phase scope is complete before close | 1 |
+| read-by | [agent:bob-cli-s0.land--2][2] | Re-read the closed Rust implementation phase and its completion note before epic closure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
 
 <!-- sase:referenced-by:end -->
