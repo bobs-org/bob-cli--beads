@@ -24,10 +24,11 @@ thresholds: the `cabinets:` loader parses `{ open_up_to: N }` into tagged rule d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`921a6f2`](https://github.com/bobs-org/bob-cli/commit/921a6f2626e34ea7257e01e7a4655d58785d9823) | docs(config): document cabinet threshold defaults | [bob-cli-rz.2](bob-cli-rz.2.md) | 2026-11-29 07:06:27 EST |
+| bob-plugins | [`bob-plugins@68bed1f`](https://github.com/bobs-org/bob-plugins/commit/68bed1f53cf4a43864395658fbba39d85c0b25bc) | feat(cabinets): support count thresholds and session latches | [bob-cli-rz.2](bob-cli-rz.2.md) | 2026-11-29 07:06:50 EST |
