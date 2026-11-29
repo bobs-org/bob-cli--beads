@@ -23,12 +23,24 @@
 
 Typing `\` at the start of an empty capture item types `#` and opens the task-type menu, so type leads apply with one unshifted key; bob decides the alias and Bob Mac Capture drops its blank-draft `\` -> `/` Go To gesture.
 
+## Notes
+
+[2026-11-29T20:10:47Z · bob-cli-s0.land] LANDING AUDIT (2026-11-29): Reviewed s0 (no earlier notes, no parent), both children and every note, approved plan:202611/backslash_hash_item_start_alias.md, and governing decisions. Read actual Rust/Swift source and epic commits bob-cli 0b5ea0fd + 5858e607 and Mac f3f21d67. The selected item_start branch and authorized Capture Alias-only memory changes landed. Rust guards, alias stamp, reverse tip, literal vectors, and idempotence match the plan; Mac dropped app-local Go To, added the lesson/fixtures, and preserves native hash double-tap and ordinary slash Go To. Independently verified macOS run 46301091018 succeeded through lint/build/test/bundle/smoke/install; snapshot b47e08abceb7660b736729ea3db449f11a85c844 and landed f3f21d67 share tree 1878ac9e76aaea74dd572d0b640961c6a9795f4d. Phase s0.1 note #1 commit exists; s0.2 note #2 macOS evidence is valid.
+
+INTEGRATION: Inspected all commits since epic creation 2026-11-29T16:33:09Z, including f83c6691 requirements, b35b52f2 Gmail, ba21ee13/ba3abf84 prose, cabinet/prose glossary and Highlights docs. Fetched base master; bob-cli e3933f25 has no unseen upstream commits, Mac f3f21d67 has no post-epic changes. No integration edits are needed for these unrelated changes. Concurrent s3 percent directives have not landed here; the repair coder must recheck shared completion code for later drift.
+
+FOLLOW-UP TRIAGE COMPLETE using /sase_new_task: The sole proposal is s0.2 note #1, the json-outputs 6012/6000 budget already tracked by s2. Searched CI-task duplicates, swept recent CI tasks, inspected active epics and s1.1/s1.2. Exact count_words/check_budget reproduction: pre-epic 976fa79f=6000; b35b52f2 (Gmail), ba21ee13 and 0b5ea0fd=6012/failing; ba3abf84 and current e3933f25=5994/no budget finding. Recorded this independent historical evidence and current resolution on s2. Declined a new task or new +1/promotion because this specific historical failure is already resolved, not remaining s0 work. No other proposals were present. Carry this outcome into the eventual close note.
+
+LANDING BLOCKERS CAUSED BY THIS EPIC: (1) Original plan Behavior contract/Mac Capture requires Space or Escape on the empty alias-opened type menu to restore the key. f3f21d67 does not implement it: applyNativeRewrite arms only hashAliasLiteralArm for backslash/#; the Space/Escape restore path uses equalsGestureArm, populated only for modifier aliases =/./;. The router handles a matching second backslash only; Space falls through leaving #<space>, and controller .escape only dismisses completion leaving #. Add a Bob-proved native restore with stale/IME/modal/selection protection and behavioral regression coverage, preserving existing double-tap semantics. (2) Mac docs/typing-tips.md Version skew rows are reversed: new Bob/old Mac is described as old Bob/new Mac and vice versa. (3) The approved plan required a breaking Mac commit for retiring the shortcut, but f3f21d67 omitted !; carry the breaking marker and migration description in the repair commit without rewriting history. These remain epic work, not task follow-ups.
+
+CLOSEOUT: epic-symbols s0 currently reports none. Epic stays in_progress and its plan stays unfinished. Authoring a medium tale for these repairs with s0 close, just symvision, and original plan status: done as its final work; no separate lander resumption and no dependency on the tale own final SHA/push/CI. No source edits or just check run in this audit/planning turn.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-s0.1](bob-cli-s0.1.md) | bob-cli item-start backslash-to-hash alias and tip | ✓ closed | small | 2026-11-29 | 1 | 1 |
-| [bob-cli-s0.2](bob-cli-s0.2.md) | Retire the blank-draft Go To alias and adopt hash\_item\_start | ◐ in_progress | medium | 2026-11-29 | 1 | 2 |
+| [bob-cli-s0.2](bob-cli-s0.2.md) | Retire the blank-draft Go To alias and adopt hash\_item\_start | ✓ closed | medium | 2026-11-29 | 1 | 2 |
 
 ## Lineage
 
@@ -36,7 +48,7 @@ Typing `\` at the start of an empty capture item types `#` and opens the task-ty
 flowchart TD
     n0["bob-cli-s0: Make backslash the item-start alias for hash [in_progress]"]
     n1["bob-cli-s0.1: bob-cli item-start backslash-to-hash alias and tip [closed]"]
-    n2["bob-cli-s0.2: Retire the blank-draft Go To alias and adopt hash_item_start [in_progress]"]
+    n2["bob-cli-s0.2: Retire the blank-draft Go To alias and adopt hash_item_start [closed]"]
     n0 --> n1
     n0 --> n2
     n1 -.-> n2
@@ -48,7 +60,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.1.md) | [bob-cli-s0.1](bob-cli-s0.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md) | [bob-cli-s0.2](bob-cli-s0.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s0.land/README.md) | [bob-cli-s0](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 1 |
 
 ## Commits
 
@@ -57,3 +69,4 @@ flowchart TD
 | bob-cli | [`0b5ea0f`](https://github.com/bobs-org/bob-cli/commit/0b5ea0fd569620aab3cb6f300092a311732d76bf) | feat(capture): type # from an item-start backslash | [bob-cli-s0.1](bob-cli-s0.1.md) | 2026-11-29 12:47:43 EST |
 | bob-cli | [`5858e60`](https://github.com/bobs-org/bob-cli/commit/5858e607e01f86d0fcec86b714ab87558149f04b) | docs(capture): describe item-start backslash hash alias | [bob-cli-s0.2](bob-cli-s0.2.md) | 2026-11-29 14:13:10 EST |
 | bob-mac-capture | [`bob-mac-capture@f3f21d6`](https://github.com/bobs-org/bob-mac-capture/commit/f3f21d67aa6bdb40db03ba1cfd7eb929a5e509b2) | feat(capture): retire blank-draft Go To backslash arm | [bob-cli-s0.2](bob-cli-s0.2.md) | 2026-11-29 14:13:36 EST |
+| bob-mac-capture | [`bob-mac-capture@cce38f8`](https://github.com/bobs-org/bob-mac-capture/commit/cce38f8f06f86a2bb72fe11ea4ff86391ee67a54) | feat(mac-capture)!: restore item-start backslash menu keys | [bob-cli-s0](README.md) | 2026-11-29 15:54:20 EST |

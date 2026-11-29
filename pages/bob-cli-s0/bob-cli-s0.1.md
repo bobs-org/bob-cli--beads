@@ -17,7 +17,7 @@ bob_rewrite: add the hash_item_start forward alias, its typing tip, tests, CLI h
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s0.2](bob-cli-s0.2.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s0.2](bob-cli-s0.2.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
