@@ -66,6 +66,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-rz.4][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-rz.4--1][1] | Need current phase scope, notes, and design before continuing acceptance fixes | 2 |
 | read-by | [agent:bob-cli-rz.4--2][1] | Continue the assigned Cabinets rollout and verify its completion scope | 1 |
 | read-by | [agent:bob-cli-rz.4--3][1] | Review the assigned Cabinets rollout scope and verified completion criteria | 1 |
