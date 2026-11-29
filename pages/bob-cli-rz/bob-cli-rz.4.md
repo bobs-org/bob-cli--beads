@@ -19,10 +19,11 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`830c83f`](https://github.com/bobs-org/bob-cli/commit/830c83f2ee149234f89b6e0d59283252de775bc8) | docs(cabinets): document count-based cabinet defaults | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 08:23:01 EST |
+| bob-plugins | [`bob-plugins@ae195eb`](https://github.com/bobs-org/bob-plugins/commit/ae195eb574101820c9b7e09fe5b09b84edc917fd) | test(cabinets): cover count-based Obsidian rollout | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 08:23:24 EST |
