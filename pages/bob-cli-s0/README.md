@@ -60,7 +60,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.1.md) | [bob-cli-s0.1](bob-cli-s0.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md) | [bob-cli-s0.2](bob-cli-s0.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 2 |
 
 ## Commits
 
@@ -70,3 +70,4 @@ flowchart TD
 | bob-cli | [`5858e60`](https://github.com/bobs-org/bob-cli/commit/5858e607e01f86d0fcec86b714ab87558149f04b) | docs(capture): describe item-start backslash hash alias | [bob-cli-s0.2](bob-cli-s0.2.md) | 2026-11-29 14:13:10 EST |
 | bob-mac-capture | [`bob-mac-capture@f3f21d6`](https://github.com/bobs-org/bob-mac-capture/commit/f3f21d67aa6bdb40db03ba1cfd7eb929a5e509b2) | feat(capture): retire blank-draft Go To backslash arm | [bob-cli-s0.2](bob-cli-s0.2.md) | 2026-11-29 14:13:36 EST |
 | bob-mac-capture | [`bob-mac-capture@cce38f8`](https://github.com/bobs-org/bob-mac-capture/commit/cce38f8f06f86a2bb72fe11ea4ff86391ee67a54) | feat(mac-capture)!: restore item-start backslash menu keys | [bob-cli-s0](README.md) | 2026-11-29 15:54:20 EST |
+| bob-mac-capture | [`bob-mac-capture@c6615b2`](https://github.com/bobs-org/bob-mac-capture/commit/c6615b26535fef539ab7202742695d1db3ab318b) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 16:27:30 EST |
