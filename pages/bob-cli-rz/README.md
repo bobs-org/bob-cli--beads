@@ -32,7 +32,7 @@ Each property-card cabinet can start open based on how many items it holds, usin
 | [bob-cli-rz.1](bob-cli-rz.1.md) | Trustworthy cabinet counts and the applied.count contract | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [bob-cli-rz.2](bob-cli-rz.2.md) | open\_up\_to grammar and the per-session default latch | ✓ closed | medium | 2026-11-29 | 1 | 2 |
 | [bob-cli-rz.3](bob-cli-rz.3.md) | Outline router fix and the derived Prose cabinet | ✓ closed | medium | 2026-11-29 | 1 | 1 |
-| [bob-cli-rz.4](bob-cli-rz.4.md) | Chezmoi defaults, real-Obsidian acceptance, and memory | ◐ in_progress | medium | 2026-11-29 | 1 | 8 |
+| [bob-cli-rz.4](bob-cli-rz.4.md) | Chezmoi defaults, real-Obsidian acceptance, and memory | ◐ in_progress | medium | 2026-11-29 | 1 | 9 |
 
 ## Lineage
 
@@ -59,7 +59,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-rz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.1/README.md) | [bob-cli-rz.1](bob-cli-rz.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-rz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.3/README.md) | [bob-cli-rz.3](bob-cli-rz.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 8 |
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 9 |
 | [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.land/README.md) | [bob-cli-rz](README.md) | 0 |
 
 ## Commits
@@ -78,6 +78,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@32ad914`](https://github.com/bobs-org/bob-plugins/commit/32ad9141b09a9c84d3bbd1cd8a5edc60a6b776d5) | docs(plugins): refresh generated plugin inventory | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:14:34 EST |
 | bob-plugins | [`bob-plugins@f47816b`](https://github.com/bobs-org/bob-plugins/commit/f47816b1f0c24573612c7cc7ddf259613e069a26) | fix(cabinets): restore derived cards and heading navigation | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:45:29 EST |
 | bob-plugins | [`bob-plugins@65c9b9a`](https://github.com/bobs-org/bob-plugins/commit/65c9b9a56cb698ea1c1f7f14b9f1ece48b892156) | test(cabinets): harden real Obsidian acceptance probes | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 10:15:42 EST |
+| bob-plugins | [`bob-plugins@3ff1bbe`](https://github.com/bobs-org/bob-plugins/commit/3ff1bbe8ab0053e9f21c018de32c8c3abee90fe4) | fix(cabinets): recover prose mounts and harden acceptance probes | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 10:49:52 EST |
 
 <!-- sase:referenced-by:start -->
 

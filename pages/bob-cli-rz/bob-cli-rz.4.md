@@ -19,7 +19,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 8 |
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 9 |
 
 ## Commits
 
@@ -33,6 +33,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 | bob-plugins | [`bob-plugins@32ad914`](https://github.com/bobs-org/bob-plugins/commit/32ad9141b09a9c84d3bbd1cd8a5edc60a6b776d5) | docs(plugins): refresh generated plugin inventory | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:14:34 EST |
 | bob-plugins | [`bob-plugins@f47816b`](https://github.com/bobs-org/bob-plugins/commit/f47816b1f0c24573612c7cc7ddf259613e069a26) | fix(cabinets): restore derived cards and heading navigation | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:45:29 EST |
 | bob-plugins | [`bob-plugins@65c9b9a`](https://github.com/bobs-org/bob-plugins/commit/65c9b9a56cb698ea1c1f7f14b9f1ece48b892156) | test(cabinets): harden real Obsidian acceptance probes | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 10:15:42 EST |
+| bob-plugins | [`bob-plugins@3ff1bbe`](https://github.com/bobs-org/bob-plugins/commit/3ff1bbe8ab0053e9f21c018de32c8c3abee90fe4) | fix(cabinets): recover prose mounts and harden acceptance probes | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 10:49:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,6 +44,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 | read-by | [agent:bob-cli-rz.4--1][1] | Need current phase scope, notes, and design before continuing acceptance fixes | 2 |
 | read-by | [agent:bob-cli-rz.4--2][1] | Continue the assigned Cabinets rollout and verify its completion scope | 1 |
 | read-by | [agent:bob-cli-rz.4--3][1] | Review the assigned Cabinets rollout scope and verified completion criteria | 1 |
+| read-by | [agent:bob-cli-rz.4--4][1] | Need current assigned Cabinets phase scope and completion criteria | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md
 
