@@ -31,6 +31,41 @@ Each property-card cabinet can start open based on how many items it holds, usin
 
 [2026-11-29T16:43:17Z · bob-cli-rz.land] LAND AUDIT: Read the epic scope/DECISIONS, all four child beads and every note, plan:202611/cabinet_count_thresholds.md and the accepted research after refreshing its sidecar. Verified source and epic commits a89017b2/68bed1f5/9350c152 plus rollout through bob-plugins 4d6d8ee2, bob-cli 921a6f26/830c83f2/ce120843, and chezmoi c43a3d3c. Counts, precedence, latches, Outline routing, cold/warm Prose recovery, config thresholds (Records=5), and exactly four approved glossary edits are present; no decision record was added. Verified rz.1 promised the rq fix via rq note #1. Existing nine focused cabinet suites pass. Fetched upstream: no drift ahead of these checkouts. Reviewed non-epic changes since start: bob-cli 976fa79f, plugins 1bfff624/74bb5f64/2341515a, chezmoi c88332ef; task editing/inbox routing and skill manifest updates require no cabinet integration. epic-symbols is empty. parent_id is null. NOT READY TO CLOSE: (1) approved bob.md Closed fold acceptance was weakened in 4d6d8ee2; stored closed rows still all show. (2) Reproduced with the shipped Prose harness: two mounted views of Areas/work.md plus a new child produce only pane-a repaint; cabinetProseHandleBuilt updates a shared path digest before pane-b is considered. (3) Changing kid.md title/summary updates the tree label but leaves homeCardFootExtra cabinetDigest unchanged, because cabinetProseDigestOf hashes only paths. The landing tale covers these three bounded gaps, required verification/deploy, and this epic close plus plan done in its own final step, with no dependency on its future commit SHA or CI. No source integration edits made during this audit.
 
+[2026-11-29T17:45:46Z · bob-cli-rz.land--1] Real-Obsidian cabinets e2e (TMPDIR=/tmp/bob-e2e-tmp): 152 pass / 8 fail. 5 rz failures (stored Closed expanded live+reading, prose two-pane live, prose metadata refresh+restore) plus 3 qq-owned pre-existing (find-strict-inside-reveals-stored-source, outline-pane-reveals-cabinet, records-link-reveals-cabinet). Passive writes/spawns zero, no console/runtime errors, scratch markdown unchanged. Full log /tmp/cabinets-e2e2.log, scratch /tmp/bob-e2e-tmp/bob-cabinets-e2e-lM0Cn1.
+
+🔒 cabinets-e2e.json
+
+[2026-11-29T17:45:56Z · bob-cli-rz.land--1] Cabinets e2e screenshots: threshold-bob (collapsed 2-row peek visible), threshold-sase-blog-contents, plus qq-owned failure shots (find-strict, outline-pane, records-link). All 78 PNGs retained in scratch; these 5 attached as visual sample.
+
+🔒 threshold-bob.png
+🔒 threshold-sase-blog-contents.png
+🔒 find-strict-inside-reveals-stored-source.png
+🔒 outline-pane-reveals-cabinet.png
+🔒 records-link-reveals-cabinet.png
+
+[2026-11-29T17:46:14Z · bob-cli-rz.land--1] E2E VERDICT (this turn, TMPDIR=/tmp/bob-e2e-tmp): npm run test:e2e:cabinets exit=1, 152 pass / 8 fail, 78 screenshots. FAILS: threshold-bob-closed-fold-expanded-live (storedVisible 2 not 4, expanded false), threshold-bob-closed-fold-expanded-reading (storedVisible 0 not 4), threshold-prose-two-pane-same-parent-live (linkCount 1 not 2 after add), threshold-prose-child-metadata-refresh (still old text), threshold-prose-child-metadata-restore (still Renamed title). PASSES: collapsed/recollapsed folds, prose before/reading/remove, passive-actions-zero-bob-spawns, passive-actions-zero-markdown-writes, no-runtime-exceptions, no-console-errors, scratch-markdown-unchanged. QQ-OWNED (pre-existing, ownership per qq landing-blocker note 5, unchanged): find-strict-inside-reveals-stored-source, outline-pane-reveals-cabinet, records-link-reveals-cabinet. just check (monitor g9pq3g): exit 0, 4m56s. just symvision: no such recipe, unavailable. NOT CLOSING: 5 rz assertions fail, so epic stays in_progress and plan stays wip. Root-cause hypothesis: stored toggle handler repaints catalog surfaces only, not cabinet hosts; prose live repaint via bob-cabinet-repaint event has no listener for property-card mounts (mount.repaint null for 240r path), so handleBuilt marks success without DOM update. Next: fix toggle to repaint cabinet hosts + wire prose built to host scheduleRefresh, rebuild, rerun e2e to green, then close.
+
+[2026-11-29T18:09:56Z · bob-cli-rz.land--1] Cabinets e2e after stored-toggle optimistic update + prose host-refresh wiring (TMPDIR=/tmp/bob-e2e-tmp): 154 pass / 6 fail. Fixed since 152/8: expanded-live, recollapsed-live, collapsed-reading, recollapsed-reading, prose-restore now pass. Remaining rz (3): expanded-reading (expanded true but 0 rows visible in reading), prose-live (still 1), prose-refresh (still old). QQ pre-existing (3) unchanged. Passive/spawns/console clean. Full log /tmp/cabinets-e2e5.log.
+
+🔒 cabinets-e2e-2.json
+
+[2026-11-29T18:10:02Z · bob-cli-rz.land--1] E2e screenshots after fix: threshold-bob live shows 4/4 expanded correctly; prose parent still 1 in live.
+
+🔒 threshold-bob.png
+🔒 threshold-sase-blog-contents.png
+
+[2026-11-29T18:10:16Z · bob-cli-rz.land--1] Partial fix landed in workspace (not closing): stored Closed toggle now reads current folds at click time + optimistic DOM update + cabinet repaint + home refresh; prose built now schedules prose/home refresh + direct body rebuild. bob-ledger-tools 1.179.4 -> 1.179.5, build + build:check + 55 unit tests green, bob plugins sync clean (live vault untouched, 0 copied). E2E 154/6 (was 152/8): live stored fold fully green (collapsed/expanded/recollapsed), prose-restore green; remaining rz: expanded-reading (0 visible in reading), prose-live, prose-refresh. QQ 3 unchanged. Next: debug reading row visibility (0 rect in reading despite optimistic update) and why live prose mount never repaints (verify built fires + mount found); then rerun to green, close epic, plan done.
+
+## Attachments
+
+- 🔒 cabinets-e2e.json · application/json · 885.92 KiB (private attachment)
+- 🔒 find-strict-inside-reveals-stored-source.png · image/png · 1400×1000 · 92.3535 KiB (private attachment)
+- 🔒 outline-pane-reveals-cabinet.png · image/png · 1400×1000 · 101.921 KiB (private attachment)
+- 🔒 records-link-reveals-cabinet.png · image/png · 1400×1000 · 99.4385 KiB (private attachment)
+- 🔒 threshold-bob.png · image/png · 1400×1000 · 113.425 KiB (private attachment)
+- 🔒 threshold-sase-blog-contents.png · image/png · 1400×1000 · 90.0811 KiB (private attachment)
+- 🔒 cabinets-e2e-2.json · application/json · 887.386 KiB (private attachment)
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -66,7 +101,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-rz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.3/README.md) | [bob-cli-rz.3](bob-cli-rz.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.4/README.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 10 |
-| [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.land.md) | [bob-cli-rz](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.land.md) | [bob-cli-rz](README.md) | 2 |
 
 ## Commits
 
@@ -87,6 +122,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@3ff1bbe`](https://github.com/bobs-org/bob-plugins/commit/3ff1bbe8ab0053e9f21c018de32c8c3abee90fe4) | fix(cabinets): recover prose mounts and harden acceptance probes | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 10:49:52 EST |
 | bob-plugins | [`bob-plugins@4d6d8ee`](https://github.com/bobs-org/bob-plugins/commit/4d6d8ee288f42a664c21075274ce24830aa28e40) | fix(cabinets): rebuild cards when the derived Prose cabinet warms | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 11:34:13 EST |
 | bob-plugins | [`bob-plugins@b6f6dc9`](https://github.com/bobs-org/bob-plugins/commit/b6f6dc96ecd1cea452d4f8845520253540ec4ede) | fix(cabinets): fold stored Closed group and refresh Prose cabinets per view and metadata | [bob-cli-rz](README.md) | 2026-11-29 12:26:43 EST |
+| bob-plugins | [`bob-plugins@c0dcdc0`](https://github.com/bobs-org/bob-plugins/commit/c0dcdc07e45cb6970e49921374fb4823fab07875) | fix(cabinets): repaint stored Closed hosts and refresh Prose mounts optimistically | [bob-cli-rz](README.md) | 2026-11-29 13:14:16 EST |
 
 <!-- sase:referenced-by:start -->
 
