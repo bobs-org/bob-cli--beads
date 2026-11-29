@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-rz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.3/README.md) | [bob-cli-rz.3](bob-cli-rz.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.4/README.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 10 |
-| [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.land/README.md) | [bob-cli-rz](README.md) | 3 |
+| [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.land/README.md) | [bob-cli-rz](README.md) | 4 |
 
 ## Commits
 
@@ -138,6 +138,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b6f6dc9`](https://github.com/bobs-org/bob-plugins/commit/b6f6dc96ecd1cea452d4f8845520253540ec4ede) | fix(cabinets): fold stored Closed group and refresh Prose cabinets per view and metadata | [bob-cli-rz](README.md) | 2026-11-29 12:26:43 EST |
 | bob-plugins | [`bob-plugins@c0dcdc0`](https://github.com/bobs-org/bob-plugins/commit/c0dcdc07e45cb6970e49921374fb4823fab07875) | fix(cabinets): repaint stored Closed hosts and refresh Prose mounts optimistically | [bob-cli-rz](README.md) | 2026-11-29 13:14:16 EST |
 | bob-plugins | [`bob-plugins@3e6a788`](https://github.com/bobs-org/bob-plugins/commit/3e6a788671419a5a8467bccc6d8230d090a538fb) | fix(cabinets): repaint the stored Closed fold inside cabinet bodies | [bob-cli-rz](README.md) | 2026-11-29 14:32:24 EST |
+| bob-cli--plans | [`bob-cli--plans@778acae`](https://github.com/bobs-org/bob-cli--plans/commit/778acae12765c122ff49442a10c75e53b2d3758b) | chore(plans): mark cabinet\_count\_thresholds done after landing bob-cli-rz | [bob-cli-rz](README.md) | 2026-11-29 14:37:21 EST |
 
 <!-- sase:referenced-by:start -->
 
