@@ -13,7 +13,7 @@ prose-plugin: in bob-articles, add the required Summary field to the extract mod
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s1.2](bob-cli-s1.2.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [bob-cli-s1.2](bob-cli-s1.2.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ◐ · ⧖ 2026-11-29
 
 ## Agents

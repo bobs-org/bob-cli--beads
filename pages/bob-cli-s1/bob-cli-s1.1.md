@@ -17,9 +17,9 @@ cli-model: add one summary helper for the frontmatter rules and the section-summ
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s1.2](bob-cli-s1.2.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s1.2](bob-cli-s1.2.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.4](bob-cli-s1.4.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s1.5](bob-cli-s1.5.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s1.5](bob-cli-s1.5.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 

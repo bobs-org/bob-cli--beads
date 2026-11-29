@@ -26,10 +26,16 @@ card-plugin: in bob-ledger-tools, add the Prose Card's ＋ Add summary ghost. Gi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.4/README.md) | [bob-cli-s1.4](bob-cli-s1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.4/README.md) | [bob-cli-s1.4](bob-cli-s1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ca33fe3`](https://github.com/bobs-org/bob-plugins/commit/ca33fe37a06e61ab3009fb9bddd7378a219de8da) | feat(prose): add Prose Card ghost, cabinet summaries, and outline deks | [bob-cli-s1.4](bob-cli-s1.4.md) | 2026-11-29 12:47:05 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.4/README.md
+
+<!-- sase:referenced-by:end -->
