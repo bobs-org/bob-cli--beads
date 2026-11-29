@@ -18,7 +18,7 @@ cli-convert: lift section summaries into frontmatter on extract and lower them b
 ## Dependencies
 
 - **Depends on:** [bob-cli-s1.1](bob-cli-s1.1.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s1.3](bob-cli-s1.3.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s1.3](bob-cli-s1.3.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ◐ · ⧖ 2026-11-29
 
 ## Agents
@@ -32,3 +32,15 @@ cli-convert: lift section summaries into frontmatter on extract and lower them b
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ba3abf8`](https://github.com/bobs-org/bob-cli/commit/ba3abf84dae1d1f3c58584da3fbacdf005f46ad3) | feat(prose)!: require summaries on extract and adopt writes | [bob-cli-s1.2](bob-cli-s1.2.md) | 2026-11-29 13:35:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s1.2--1][1] | Need current status after just check passed but host completion failed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s1.2.md
+
+<!-- sase:referenced-by:end -->
