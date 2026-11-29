@@ -15,7 +15,7 @@ memory: apply the accepted memory decisions (the glossary strand updates led by 
 
 - **Depends on:** [bob-cli-s1.2](bob-cli-s1.2.md) ◐ · ⧖ 2026-11-29
 - **Depends on:** [bob-cli-s1.3](bob-cli-s1.3.md) ◐ · ⧖ 2026-11-29
-- **Depends on:** [bob-cli-s1.4](bob-cli-s1.4.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [bob-cli-s1.4](bob-cli-s1.4.md) ✓ · ⧖ 2026-11-29
 - **Depends on:** [bob-cli-s1.5](bob-cli-s1.5.md) ◐ · ⧖ 2026-11-29
 
 ## Agents

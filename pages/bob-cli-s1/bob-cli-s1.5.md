@@ -15,9 +15,3 @@ vault: write summaries for every prose note in the vault. Add `summary: ""` to t
 
 - **Depends on:** [bob-cli-s1.1](bob-cli-s1.1.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ◐ · ⧖ 2026-11-29
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-s1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.5/README.md) | [bob-cli-s1.5](bob-cli-s1.5.md) | 0 |
