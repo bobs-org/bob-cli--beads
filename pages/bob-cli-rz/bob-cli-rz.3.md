@@ -13,7 +13,7 @@ prose_cabinet: fixes the semantic toggle so Outline routes to its delegated pros
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-rz.2](bob-cli-rz.2.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [bob-cli-rz.2](bob-cli-rz.2.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-rz.4](bob-cli-rz.4.md) ◐ · ⧖ 2026-11-29
 
 ## Agents

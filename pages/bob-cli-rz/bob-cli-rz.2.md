@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-rz](README.md) / bob-cli-rz.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1hs](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hs.md) · **Assignee:** `bob-cli-rz.2` · **Size:** medium
-**Created:** 2026-11-29 06:21:05 EST
+**Created:** 2026-11-29 06:21:05 EST · **Closed:** 2026-11-29 07:05:17 EST
 **Plan:** [202611/cabinet\_count\_thresholds.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_count_thresholds.md)
 
 ## Description
 
 thresholds: the `cabinets:` loader parses `{ open_up_to: N }` into tagged rule descriptors and evaluates only the most-specific matching rule against the painted count. A latch keyed by config fingerprint keeps an automatic default stable for the whole session. Count is passed at both IsOpen sites. Covers the boundary, precedence, and latch tests, the cabinets.md grammar docs, and the bob-cli configuration reference row.
+
+## Notes
+
+[2026-11-29T12:05:17Z · bob-cli-rz.2--1] Verified full bob-plugins npm test: 10,507 passed, 0 failed, 4 skipped; all 28 performance checks passed (exit 0). bob plugins sync succeeded and deployed bob-ledger-tools v1.178.0. epic-symbols check reported no remaining entries.
 
 ## Dependencies
 
@@ -20,4 +24,10 @@ thresholds: the `cabinets:` loader parses `{ open_up_to: N }` into tagged rule d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.2/README.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`921a6f2`](https://github.com/bobs-org/bob-cli/commit/921a6f2626e34ea7257e01e7a4655d58785d9823) | docs(config): document cabinet threshold defaults | [bob-cli-rz.2](bob-cli-rz.2.md) | 2026-11-29 07:06:27 EST |

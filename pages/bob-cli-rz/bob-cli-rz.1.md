@@ -17,7 +17,7 @@ counts: first make the bob-plugins cabinet suite green by fixing bob-cli-rq's st
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-rz.2](bob-cli-rz.2.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-rz.2](bob-cli-rz.2.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
@@ -30,3 +30,15 @@ counts: first make the bob-plugins cabinet suite green by fixing bob-cli-rq's st
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@a89017b`](https://github.com/bobs-org/bob-plugins/commit/a89017b2fca693d123eaf7f4c3c5b33b79d40d5a) | feat(ledger-tools): trustworthy cabinet counts and applied.count | [bob-cli-rz.1](bob-cli-rz.1.md) | 2026-11-29 06:39:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-rz.1][1] | Need remaining notes, design file, and full description | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.1/README.md
+
+<!-- sase:referenced-by:end -->
