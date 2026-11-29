@@ -19,7 +19,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 5 |
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 6 |
 
 ## Commits
 
@@ -30,6 +30,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 | chezmoi | [`chezmoi@c43a3d3`](https://github.com/bbugyi200/dotfiles/commit/c43a3d3cae100e8e2d25b212151806d0f12b6e7f) | feat(config): set count-based cabinet defaults | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 08:23:49 EST |
 | bob-plugins | [`bob-plugins@2c6c83a`](https://github.com/bobs-org/bob-plugins/commit/2c6c83aa6fb692c061680898488a61ba17ad2615) | fix(cabinets): repaint prose cabinet after plugin reload | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 08:54:50 EST |
 | bob-cli | [`ce12084`](https://github.com/bobs-org/bob-cli/commit/ce120843e45ceb0c4e6f9a9951540194f43011c5) | docs(glossary): clarify Prose cabinet keyboard behavior | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:14:13 EST |
+| bob-plugins | [`bob-plugins@32ad914`](https://github.com/bobs-org/bob-plugins/commit/32ad9141b09a9c84d3bbd1cd8a5edc60a6b776d5) | docs(plugins): refresh generated plugin inventory | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 09:14:34 EST |
 
 <!-- sase:referenced-by:start -->
 
