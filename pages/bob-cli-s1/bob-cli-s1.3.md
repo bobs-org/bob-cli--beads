@@ -24,10 +24,11 @@ prose-plugin: in bob-articles, add the required Summary field to the extract mod
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md) | [bob-cli-s1.3](bob-cli-s1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md) | [bob-cli-s1.3](bob-cli-s1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6cea76b`](https://github.com/bobs-org/bob-cli/commit/6cea76bc758b33c08f925e124ca208c21fdf7693) | docs(glossary): define prose summaries and cabinet behavior | [bob-cli-s1.3](bob-cli-s1.3.md) | 2026-11-29 14:28:08 EST |
+| bob-plugins | [`bob-plugins@daa1632`](https://github.com/bobs-org/bob-plugins/commit/daa1632d1cf8f68d43da0154c3512be42017916c) | feat(prose): add summary modals and section deks | [bob-cli-s1.3](bob-cli-s1.3.md) | 2026-11-29 14:28:48 EST |
