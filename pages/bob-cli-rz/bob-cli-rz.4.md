@@ -1,0 +1,22 @@
+# Bead: bob-cli-rz.4 — Chezmoi defaults, real-Obsidian acceptance, and memory
+
+[Bead Pages](../README.md) / [bob-cli-rz](README.md) / bob-cli-rz.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1hs](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hs.md) · **Assignee:** `bob-cli-rz.4` · **Size:** medium
+**Created:** 2026-11-29 06:21:05 EST
+**Plan:** [202611/cabinet\_count\_thresholds.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_count_thresholds.md)
+
+## Description
+
+rollout: writes the considered `cabinets:` block to the chezmoi bob config and applies it. Checks that bob-cli still loads the config. Extends the real-Obsidian cabinets e2e and reviews screenshots of the named vault notes. Applies only the accepted memory decisions, then regenerates the bob-cli glossary and decisions docs and deploys the plugins.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-rz.3](bob-cli-rz.3.md) ◐ · ⧖ 2026-11-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.4/README.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 0 |
