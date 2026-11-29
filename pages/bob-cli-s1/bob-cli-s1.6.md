@@ -33,3 +33,15 @@ memory: apply the accepted memory decisions (the glossary strand updates led by 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3e464d6`](https://github.com/bobs-org/bob-cli/commit/3e464d626ff5f412f4ae4b4edbf15238305c657e) | docs(glossary): record prose section summaries in memory strands | [bob-cli-s1.6](bob-cli-s1.6.md) | 2026-11-29 14:42:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.6/README.md
+
+<!-- sase:referenced-by:end -->
