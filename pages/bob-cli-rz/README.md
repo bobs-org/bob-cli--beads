@@ -32,7 +32,7 @@ Each property-card cabinet can start open based on how many items it holds, usin
 | [bob-cli-rz.1](bob-cli-rz.1.md) | Trustworthy cabinet counts and the applied.count contract | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [bob-cli-rz.2](bob-cli-rz.2.md) | open\_up\_to grammar and the per-session default latch | ✓ closed | medium | 2026-11-29 | 1 | 2 |
 | [bob-cli-rz.3](bob-cli-rz.3.md) | Outline router fix and the derived Prose cabinet | ✓ closed | medium | 2026-11-29 | 1 | 1 |
-| [bob-cli-rz.4](bob-cli-rz.4.md) | Chezmoi defaults, real-Obsidian acceptance, and memory | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
+| [bob-cli-rz.4](bob-cli-rz.4.md) | Chezmoi defaults, real-Obsidian acceptance, and memory | ◐ in_progress | medium | 2026-11-29 | 1 | 1 |
 
 ## Lineage
 
@@ -59,7 +59,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-rz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.1/README.md) | [bob-cli-rz.1](bob-cli-rz.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-rz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.2.md) | [bob-cli-rz.2](bob-cli-rz.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-rz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.3/README.md) | [bob-cli-rz.3](bob-cli-rz.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.4/README.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-rz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md) | [bob-cli-rz.4](bob-cli-rz.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-rz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.land/README.md) | [bob-cli-rz](README.md) | 0 |
 
 ## Commits
@@ -70,6 +70,7 @@ flowchart TD
 | bob-cli | [`921a6f2`](https://github.com/bobs-org/bob-cli/commit/921a6f2626e34ea7257e01e7a4655d58785d9823) | docs(config): document cabinet threshold defaults | [bob-cli-rz.2](bob-cli-rz.2.md) | 2026-11-29 07:06:27 EST |
 | bob-plugins | [`bob-plugins@68bed1f`](https://github.com/bobs-org/bob-plugins/commit/68bed1f53cf4a43864395658fbba39d85c0b25bc) | feat(cabinets): support count thresholds and session latches | [bob-cli-rz.2](bob-cli-rz.2.md) | 2026-11-29 07:06:50 EST |
 | bob-plugins | [`bob-plugins@9350c15`](https://github.com/bobs-org/bob-plugins/commit/9350c1522cea03f444698803c2c0f7ce2b107f43) | feat(cabinets): outline router fix and derived prose cabinet | [bob-cli-rz.3](bob-cli-rz.3.md) | 2026-11-29 07:25:55 EST |
+| bob-cli | [`830c83f`](https://github.com/bobs-org/bob-cli/commit/830c83f2ee149234f89b6e0d59283252de775bc8) | docs(cabinets): document count-based cabinet defaults | [bob-cli-rz.4](bob-cli-rz.4.md) | 2026-11-29 08:23:01 EST |
 
 <!-- sase:referenced-by:start -->
 

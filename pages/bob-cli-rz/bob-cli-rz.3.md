@@ -31,3 +31,15 @@ prose_cabinet: fixes the semantic toggle so Outline routes to its delegated pros
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@9350c15`](https://github.com/bobs-org/bob-plugins/commit/9350c1522cea03f444698803c2c0f7ce2b107f43) | feat(cabinets): outline router fix and derived prose cabinet | [bob-cli-rz.3](bob-cli-rz.3.md) | 2026-11-29 07:25:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-rz.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.3/README.md
+
+<!-- sase:referenced-by:end -->
