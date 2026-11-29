@@ -13,7 +13,7 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-rz.3](bob-cli-rz.3.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [bob-cli-rz.3](bob-cli-rz.3.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
