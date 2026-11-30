@@ -11,6 +11,10 @@
 
 plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plugins sync to back up and remove stamped retired plugin folders and their community-plugins.json entries, with dry-run preview, additive JSON, and updated help and docs.
 
+## Notes
+
+[2026-11-30T16:14:06Z · bob-cli-s9.6] PROPOSED FOLLOW-UP: Mac still has stamped leftover /Users/bbugyi/bob/.obsidian/plugins/bob-copy-chips; after bob-cli and bob-plugins land, bob plugins sync on Mac retires it (Bryan checklist item 7 becomes automatic). Athena already has no copy-chips leftover; live dry-run there was a no-op for retirement plus two stamp refusals from bob-cli_17 uncommitted bob-ledger-tools and bob-mail (never -F).
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
@@ -19,7 +23,7 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.6/README.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

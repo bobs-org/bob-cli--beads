@@ -30,7 +30,9 @@ dedupe-tasks: make plan evaluate its NEXT and PENDING lanes against one shared R
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gm.f0][2] | Follow-up risk review: check worker notes for new breakage facts | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

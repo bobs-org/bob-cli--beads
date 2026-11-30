@@ -21,3 +21,15 @@ evidence: run all three plugin configurations on athena, publish sanitized JSON 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.3/README.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm.f0][1] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+
+<!-- sase:referenced-by:end -->

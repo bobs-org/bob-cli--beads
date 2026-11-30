@@ -20,3 +20,15 @@ profiler: build a private scratch-vault runner, verified gesture matrix, early i
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.1/README.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm.f0][1] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+
+<!-- sase:referenced-by:end -->

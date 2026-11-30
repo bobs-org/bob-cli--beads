@@ -32,7 +32,9 @@ budgets: add checked-in bundle ceilings and a synthetic editor-update CPU gate t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.13.1.2][1] | check prior work remainder | 2 |
+| read-by | [agent:gm.f0][2] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
