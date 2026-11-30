@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backslash_hash_item_start_alias.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backslash_hash_item_start_alias.md
 
@@ -62,7 +62,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.1.md) | [bob-cli-s0.1](bob-cli-s0.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md) | [bob-cli-s0.2](bob-cli-s0.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 7 |
+| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 8 |
 
 ## Commits
 
@@ -78,6 +78,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@6230481`](https://github.com/bobs-org/bob-mac-capture/commit/6230481357381acbaeb210aa5d1b67fd4566c9bf) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 18:45:02 EST |
 | bob-mac-capture | [`bob-mac-capture@d6cf6b3`](https://github.com/bobs-org/bob-mac-capture/commit/d6cf6b32d8fc9c68254c625d17b36c538d6ce3ca) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 19:35:03 EST |
 | bob-mac-capture | [`bob-mac-capture@e84b22b`](https://github.com/bobs-org/bob-mac-capture/commit/e84b22b5d3a73ade147876083feee8086169792a) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 20:57:15 EST |
+| bob-mac-capture | [`bob-mac-capture@d2dbeee`](https://github.com/bobs-org/bob-mac-capture/commit/d2dbeee7ea0921a51c9c9a84735040a7d442694e) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 21:53:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -90,6 +91,7 @@ flowchart TD
 | read-by | [agent:bob-cli-s0.land--3][1] | Re-read the epic and its notes before closeout | 1 |
 | read-by | [agent:bob-cli-s0.land--4][1] | Verify epic status, parentage, phases, decisions, and notes before normal closure | 1 |
 | read-by | [agent:bob-cli-s0.land--5][1] | Audit parent, descendants, decisions, and all recorded notes before epic close | 2 |
+| read-by | [agent:bob-cli-s0.land--6][1] | Re-read the epic, all direct descendants, and bob-cli-s2 with their notes before closure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
 

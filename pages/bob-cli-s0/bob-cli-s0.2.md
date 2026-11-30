@@ -45,6 +45,7 @@ mac_capture: route blank-draft backslash through bob's alias path, drop the Go T
 | read-by | [agent:bob-cli-s0.land--3][2] | Review both closed phase records and every phase note before epic closeout | 1 |
 | read-by | [agent:bob-cli-s0.land--4][2] | Review the second closed phase and every note for epic closeout | 1 |
 | read-by | [agent:bob-cli-s0.land--5][2] | Review second closed phase and all its notes before epic closeout | 1 |
+| read-by | [agent:bob-cli-s0.land--6][2] | Re-read the epic, all direct descendants, and bob-cli-s2 with their notes before closure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
