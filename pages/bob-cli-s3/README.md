@@ -90,7 +90,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.4.md) | [bob-cli-s3.4](bob-cli-s3.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | [bob-cli-s3.5](bob-cli-s3.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.6.md) | [bob-cli-s3.6](bob-cli-s3.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s3.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.land.md) | [bob-cli-s3](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s3.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.land.md) | [bob-cli-s3](README.md) | 2 |
 
 ## Commits
 
@@ -104,6 +104,7 @@ flowchart TD
 | bob-cli | [`946d245`](https://github.com/bobs-org/bob-cli/commit/946d245c3f6a219621f9772899a6d69fa3fa0e4e) | docs(s3.5): sweep docs and memory to the % capture-directive family | [bob-cli-s3.5](bob-cli-s3.5.md) | 2026-11-29 23:53:18 EST |
 | bob-mac-capture | [`bob-mac-capture@07afec4`](https://github.com/bobs-org/bob-mac-capture/commit/07afec417fd167267592a22de083b69ec870a8b3) | feat(capture): present % task directive groups, fresh tint, and snooze rows | [bob-cli-s3.6](bob-cli-s3.6.md) | 2026-11-30 00:33:15 EST |
 | bob-cli | [`cdd2b8f`](https://github.com/bobs-org/bob-cli/commit/cdd2b8f601cac69be1bc96313192f087acaef99e) | fix(capture): offer Task % directives on new-task drafts | [bob-cli-s3](README.md) | 2026-11-30 01:48:33 EST |
+| bob-cli--plans | [`bob-cli--plans@84ee6ca`](https://github.com/bobs-org/bob-cli--plans/commit/84ee6ca7de08c2c2ba28ffbfd9d06b717314b9d2) | docs(plans): mark bob-cli-s3 percent-directives epic done | [bob-cli-s3](README.md) | 2026-11-30 01:49:23 EST |
 
 <!-- sase:referenced-by:start -->
 
