@@ -7,6 +7,20 @@
 **Created:** 2026-11-30 12:36:38 EST
 **Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202611/cabinet_minus_zero_dash_ladder.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 On every property card, a first `-` arms one cabinet pick that shows on the card and in the footer exactly what `--` will do; `-0` toggles Properties; bare `_` is Vim's again; and `--` closes an open Properties first, then fills the stack from the bottom and drains it from the top, one drawer per press, turning only at full or empty.
@@ -16,7 +30,7 @@ On every property card, a first `-` arms one cabinet pick that shows on the card
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sa.1](bob-cli-sa.1.md) | Ladder resolver, heading memory, and two listener/keycap fixes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-sa.2](bob-cli-sa.2.md) | Typed footer payload and on-card target painting | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-sa.2](bob-cli-sa.2.md) | Typed footer payload and on-card target painting | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sa.3](bob-cli-sa.3.md) | The atomic -0 / -- grammar switch | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-sa.4](bob-cli-sa.4.md) | Docs rewrite and per-family live acceptance | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-sa.5](bob-cli-sa.5.md) | Glossary strands and generated bob-cli docs | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
@@ -27,7 +41,7 @@ On every property card, a first `-` arms one cabinet pick that shows on the card
 flowchart TD
     n0["bob-cli-sa: Cabinet keys: -0 for Properties and a two-way -- ladder that previews itself [in_progress]"]
     n1["bob-cli-sa.1: Ladder resolver, heading memory, and two listener/keycap fixes [closed]"]
-    n2["bob-cli-sa.2: Typed footer payload and on-card target painting [in_progress]"]
+    n2["bob-cli-sa.2: Typed footer payload and on-card target painting [closed]"]
     n3["bob-cli-sa.3: The atomic -0 / -- grammar switch [in_progress]"]
     n4["bob-cli-sa.4: Docs rewrite and per-family live acceptance [in_progress]"]
     n5["bob-cli-sa.5: Glossary strands and generated bob-cli docs [in_progress]"]
@@ -47,7 +61,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sa.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md) | [bob-cli-sa.1](bob-cli-sa.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.2/README.md) | [bob-cli-sa.2](bob-cli-sa.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.2/README.md) | [bob-cli-sa.2](bob-cli-sa.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.3/README.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.4/README.md) | [bob-cli-sa.4](bob-cli-sa.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | [bob-cli-sa.5](bob-cli-sa.5.md) | 0 |
@@ -58,3 +72,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@87f352b`](https://github.com/bobs-org/bob-plugins/commit/87f352b5bb58036a31153607bb607e59c3443467) | feat(ledger-tools): add cabinet ladder resolver with settle overlay and tests | [bob-cli-sa.1](bob-cli-sa.1.md) | 2026-11-30 13:04:12 EST |
+| bob-plugins | [`bob-plugins@d2f141b`](https://github.com/bobs-org/bob-plugins/commit/d2f141baf36e621c39b250438c3b3b4c68848a50) | feat(ledger-tools): add typed cabinet footer payload and dormant -- target paint | [bob-cli-sa.2](bob-cli-sa.2.md) | 2026-11-30 13:24:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.1][1] | need epic scope and plan | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sa.2](bob-cli-sa.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sa.2](bob-cli-sa.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sa.4](bob-cli-sa.4.md) ◐ · ⧖ 2026-11-30
 
 ## Agents

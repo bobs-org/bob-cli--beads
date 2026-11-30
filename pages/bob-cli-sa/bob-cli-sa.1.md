@@ -17,7 +17,7 @@ ladder-model: add the pure `--` resolver, the session heading memory with its se
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sa.2](bob-cli-sa.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sa.2](bob-cli-sa.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -30,3 +30,15 @@ ladder-model: add the pure `--` resolver, the session heading memory with its se
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@87f352b`](https://github.com/bobs-org/bob-plugins/commit/87f352b5bb58036a31153607bb607e59c3443467) | feat(ledger-tools): add cabinet ladder resolver with settle overlay and tests | [bob-cli-sa.1](bob-cli-sa.1.md) | 2026-11-30 13:04:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md
+
+<!-- sase:referenced-by:end -->
