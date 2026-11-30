@@ -35,8 +35,10 @@ sync-lock: make bob vault-sync run its read-only work check (recovery markers, g
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:bob-cli-s9.5--1][1] | Need phase scope, recorded work, and design file before triaging its check failure | 1 |
+| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
 
 <!-- sase:referenced-by:end -->

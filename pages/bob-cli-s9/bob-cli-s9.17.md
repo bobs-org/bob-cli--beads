@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.17
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.17` · **Size:** medium
-**Created:** 2026-11-30 10:22:04 EST
+**Created:** 2026-11-30 10:22:04 EST · **Closed:** 2026-11-30 11:03:38 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 ## Description
@@ -18,6 +18,8 @@ mac-walks: when walk_marks_lazy is accepted, record the superseding decision and
 [2026-11-30T15:36:46Z · bob-cli-s9.17] PROPOSED FOLLOW-UP: bob-mac-capture just portable-check lint is red repo-wide on Linux from swift-format version drift (9353 warnings incl. untouched Package.swift); consider pinning the formatter version in CI/dev docs or normalizing the tree.
 
 [2026-11-30T15:36:51Z · bob-cli-s9.17] macOS CI (exact-SHA full XCTest execution incl. new WalkAttentionStoreTests.testHiddenVaultChangesStayDirtyUntilShow) handed to monitor; close only after that watch reports green.
+
+[2026-11-30T16:03:38Z · bob-cli-s9.17--1] walk_marks_lazy=yes implemented: WalkAttentionStore vaultDidChange marks dirty while hidden (no background bob walks scan), panelVisibilityDidChange(false) drops pending visible scan, show refreshes when dirty/missing/60s old; policy comment + docs/idle-agenda.md updated; tests show-panel-first + new testHiddenVaultChangesStayDirtyUntilShow. Verified: portable swift build --build-tests clean, 32 CaptureCore walk-attention tests pass, mac typecheck-tests.sh 4/4 pass, just docs-test + check-scripts pass, macOS CI run 46452886106 green on snapshot SHA 8b353b7278a99cc82f924a655fb0432227f19620 (base 0f81b5ccf60ff15577ae695f7e7287dc2acf2a68): lint/build/test/bundle/verify-plist/launch-smoke/install all ok. epic-symbols: none.
 
 ## Dependencies
 
