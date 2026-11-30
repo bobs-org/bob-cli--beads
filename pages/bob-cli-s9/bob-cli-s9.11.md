@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.11 — Shrink reconcile's lock window and make lock waits observable
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.11
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.11` · **Size:** large
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+reconcile-lock: record lock owner and hold time on bob_sync.lock, make task reconcile plan from a snapshot outside the lock and validate its whole read set under it, and replace full jittered sleeps on lock contention with short polling up to the same deadline.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.12](bob-cli-s9.12.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11/README.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |

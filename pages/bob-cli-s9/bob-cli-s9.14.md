@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.14 — Plugin startup and background work
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.14
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.14` · **Size:** large
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+plugin-background: fix the relation index's per-chunk publish storm, route all synchronous config.yml reads through one mtime-keyed loader, stop always-on short timers, and defer refresh lanes while a vault write burst (sync or tick) is in progress.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |

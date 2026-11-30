@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.8 — Remove repeated note scans in props, ref list, and gmail list
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.8
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.8` · **Size:** medium
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+dedupe-notes: make props show resolve roles without a vault-wide record discovery when frontmatter suffices and load its snapshot and capture targets once, merge ref list's three walks, make gmail list read each file once, and parallelize VaultSnapshot loading on the worker_threads pool.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.10](bob-cli-s9.10.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md) | [bob-cli-s9.8](bob-cli-s9.8.md) | 0 |

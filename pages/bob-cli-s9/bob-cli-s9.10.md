@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.10 — Move the remaining scanning commands onto the shared cache
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.10
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.10` · **Size:** large
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+cache-notes: extend the cache with note-level fact namespaces (frontmatter and roles, project scan, ref rows, gmail receipts, stats task records, capture targets) and migrate every benchmarked scanning command still well above the stat-walk floor.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.8](bob-cli-s9.8.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.9](bob-cli-s9.9.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10/README.md) | [bob-cli-s9.10](bob-cli-s9.10.md) | 0 |

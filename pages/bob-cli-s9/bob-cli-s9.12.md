@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.12 — Dirty-input gates for no-change tick steps
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.12
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.12` · **Size:** medium
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+tick-gates: let bob tick skip the projects and tasks steps when their input fingerprint is unchanged and no time boundary they read has passed, with date, config, settings, and a periodic full run invalidating the shortcut, and investigate the no-change refs full scan.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s9.11](bob-cli-s9.11.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.9](bob-cli-s9.9.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.12/README.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 0 |

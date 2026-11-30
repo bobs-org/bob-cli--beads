@@ -1,0 +1,23 @@
+# Bead: bob-cli-s9.5 — Lock-free vault-sync precheck and vault git tuning
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.5
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.5` · **Size:** medium
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+sync-lock: make bob vault-sync run its read-only work check (recovery markers, git status, ls-remote) before taking bob_sync.lock and exit without the lock when there is no work, re-verifying under the lock otherwise, and idempotently enable the vault repo's untracked cache, commit graph, and macOS fsmonitor.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.11](bob-cli-s9.11.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.5/README.md) | [bob-cli-s9.5](bob-cli-s9.5.md) | 0 |

@@ -1,0 +1,25 @@
+# Bead: bob-cli-s9.9 — Shared incremental vault cache with the Tasks index as first consumer
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.9
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.9` · **Size:** large
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+cache-core: build one content-keyed per-file fact cache in the bob CLI cache directory (stat inventory, fingerprints, racy-entry rule, versioned namespaces, atomic best-effort writes, BOB_NO_CACHE bypass) and move the Tasks index onto it with differential tests proving cached equals uncached.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.10](bob-cli-s9.10.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.12](bob-cli-s9.12.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.7](bob-cli-s9.7.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.9/README.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |

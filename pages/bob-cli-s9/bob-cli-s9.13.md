@@ -1,0 +1,29 @@
+# Bead: bob-cli-s9.13 — Real-Obsidian profiling harness and plugin performance budgets
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.13
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.13` · **Size:** large
+**Created:** 2026-11-30 10:22:04 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+perf-harness: in bob-plugins, profile real Obsidian under xvfb against a private scratch copy of the vault to attribute gesture cost by plugin, and add bundle-size ceilings and a synthetic-keystroke CPU budget to npm test.
+
+## Notes
+
+[2026-11-30T15:33:05Z · bob-cli-s9.13] Planning-only checkpoint: checked the phase notes and clean bob-plugins HEAD 460476d8; no prior implementation of this phase is present. Reused startup-smoke/CDP and CPU-test infrastructure in a validated three-phase child epic: profiler and budgets independently, then real-vault baseline evidence. The ledger harness currently omits ViewPlugin, so the new CPU gate must prove extension registration and update coverage. Athena Node 20.19.2 supports the existing CDP client with --experimental-websocket. No production files changed and the phase is not complete. Child-epic land must verify the evidence and epic-symbol cleanup before closing bob-cli-s9.13; never close bob-cli-s9.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.14](bob-cli-s9.14.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.15](bob-cli-s9.15.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.16](bob-cli-s9.16.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) | [bob-cli-s9.13](bob-cli-s9.13.md) | 0 |

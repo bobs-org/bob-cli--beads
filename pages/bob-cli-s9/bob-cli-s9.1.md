@@ -1,0 +1,24 @@
+# Bead: bob-cli-s9.1 — Scan benchmark harness and the DATE=gdate clock fix
+
+[Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.1
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.1` · **Size:** medium
+**Created:** 2026-11-30 10:22:03 EST
+**Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
+
+## Description
+
+bench-clock: add a stdlib-Python benchmark for read-only scanning bob commands (median/p95, A/B across binaries, DATE=gdate mode), then stop bob spawning a date process per clock read, memoize the configured timezone, and hoist per-item clock reads out of project parsing.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.7](bob-cli-s9.7.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.8](bob-cli-s9.8.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.1/README.md) | [bob-cli-s9.1](bob-cli-s9.1.md) | 0 |
