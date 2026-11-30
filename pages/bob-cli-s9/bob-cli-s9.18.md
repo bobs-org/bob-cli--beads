@@ -32,7 +32,7 @@ acceptance: rerun the CLI benchmark (released binary vs master build) and the Ob
 - **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.6](bob-cli-s9.6.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.7](bob-cli-s9.7.md) ✓ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s9.8](bob-cli-s9.8.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.8](bob-cli-s9.8.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.9](bob-cli-s9.9.md) ◐ · ⧖ 2026-11-30
 
 ## Agents
@@ -49,8 +49,10 @@ acceptance: rerun the CLI benchmark (released binary vs master build) and the Ob
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check which plan-required guard notes are still missing | 4 |
 | read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gp--code][3] | Check whether this active epic child owns the generated decision URL failure or lint failures | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.gp.md
 
 <!-- sase:referenced-by:end -->

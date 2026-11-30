@@ -11,6 +11,14 @@
 
 evidence: run all three plugin configurations on athena, publish sanitized JSON and Markdown artifacts, document reproduction, and verify and deploy the combined tooling.
 
+## Notes
+
+[2026-11-30T18:08:34Z · bob-cli-s9.13.1.3] Integration landed in bob-plugins: `npm run profile:obsidian` wraps xvfb-run around scripts/obsidian-perf.cjs; overall/startup/plugin/gesture bounds raised for the live-vault 10-run matrix (90 min / 300s / 180s / 20s); docs/develop/validation.md documents profiler commands, scratch deletion, report schema, limitations, and the budget-change policy.
+
+Verified before the live-vault runs: node --test scripts/test-obsidian-perf.cjs 18/18; npm test unit 10662 pass / 4 skipped, perf 30/30 (editor CPU typing best 1.85 vs 2.5 ms, cursor best 8.43 vs 13.5 ms); npm run validate 12/12. BOB_CLI_DIR docs-check lint and Zensical build passed. Published-URL failure `docs/idle-agenda.md` -> `/idle-agenda/` reproduces from bob-cli `docs/develop/decisions.md` and is already tracked as bob-cli-sc.
+
+Remaining: two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on athena, sentinel scan, sase artifact create, bead note with numeric summaries, bob plugins sync --no-pull, epic-symbols, close only this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) ✓ · ⧖ 2026-11-30
@@ -20,7 +28,13 @@ evidence: run all three plugin configurations on athena, publish sanitized JSON 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.3/README.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@96266be`](https://github.com/bobs-org/bob-plugins/commit/96266bed05facb7625966627e78c9856a621d16d) | feat(obsidian-perf): document profiler and raise live-vault bounds | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:10:12 EST |
 
 <!-- sase:referenced-by:start -->
 

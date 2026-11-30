@@ -26,7 +26,7 @@ cache-core: build one content-keyed per-file fact cache in the bob CLI cache dir
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.9/README.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.9.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

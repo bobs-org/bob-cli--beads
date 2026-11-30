@@ -11,6 +11,10 @@
 
 reconcile-window: separate planning, lock acquisition, full validation, guarded application, and reporting; poll only the pending lock acquisition, retain other backoffs, and publish additive lock timings in reconcile JSON and tick detail.
 
+## Notes
+
+[2026-11-30T18:07:16Z · bob-cli-s9.11.1.3] Verified: reconcile plans outside bob_sync.lock, waits quiet outside the lock, then acquires and validates every captured input including no-ops. Lock contention polls the pending acquisition every 150ms inside the existing jitter window without replanning; other retryables keep full backoff and rebuild. Additive lock JSON and tick tasks detail land; dry-run reports zeros and succeeds while the lock is held; live no-op still locks and validates. Focused unit tests, retry CLI, lr35, and sync CLI passed. epic-symbols clean. No memory edits.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) ✓ · ⧖ 2026-11-30
@@ -20,4 +24,4 @@ reconcile-window: separate planning, lock acquisition, full validation, guarded 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.3/README.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |

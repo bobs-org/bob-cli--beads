@@ -57,8 +57,10 @@ PROPOSED FOLLOW-UP: retry bob plugins sync after 1ib--2 lands the workspace-17 l
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:gm.f0][1] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-s9.13.1.1--2][1] | Reread assigned phase bead before continuing smoke rerun and close-out | 7 |
+| read-by | [agent:gm.f0][2] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
