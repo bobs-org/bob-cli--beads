@@ -47,7 +47,9 @@ fill-completion: add whole-gap picker rows from the shared resolver and existing
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.3.1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s8.3.1.4][2] | Check prior sibling phase notes and evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md
 
 <!-- sase:referenced-by:end -->

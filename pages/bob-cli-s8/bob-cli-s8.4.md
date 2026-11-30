@@ -13,7 +13,7 @@ stats-gap-time: index open timed rows, add the span kind with gaps and coverage 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.3](bob-cli-s8.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.3](bob-cli-s8.3.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.6](bob-cli-s8.6.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.7](bob-cli-s8.7.md) ◐ · ⧖ 2026-11-30
 
@@ -21,4 +21,4 @@ stats-gap-time: index open timed rows, add the span kind with gaps and coverage 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.4/README.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 0 |

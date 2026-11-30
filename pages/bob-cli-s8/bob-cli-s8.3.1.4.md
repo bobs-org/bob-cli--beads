@@ -44,7 +44,9 @@ fill-token-contract: add day_span fill and open_hint fields, prove every emitted
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.3.1.3][1] | Check phase notes for prior work and sibling state | 1 |
+| read-by | [agent:bob-cli-s8.3.1.4][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md
 
 <!-- sase:referenced-by:end -->

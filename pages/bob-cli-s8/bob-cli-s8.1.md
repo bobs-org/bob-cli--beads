@@ -23,7 +23,7 @@ Close-readiness: engine src/native/day_span (interval/adapter/compute/catalog/sc
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s8.3](bob-cli-s8.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.3](bob-cli-s8.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
