@@ -18,7 +18,7 @@ fresh: create fresh Next (`%f`) or fresh Ready P0 (`%f0`) tasks through stamp_fr
 ## Dependencies
 
 - **Depends on:** [bob-cli-s3.2](bob-cli-s3.2.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s3.4](bob-cli-s3.4.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s3.4](bob-cli-s3.4.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 

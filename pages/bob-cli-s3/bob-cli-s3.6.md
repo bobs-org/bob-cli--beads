@@ -13,10 +13,10 @@ mac: tint the new `fresh` span, render the Item/Task directive groups and row ki
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s3.4](bob-cli-s3.4.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [bob-cli-s3.4](bob-cli-s3.4.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.6/README.md) | [bob-cli-s3.6](bob-cli-s3.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.6.md) | [bob-cli-s3.6](bob-cli-s3.6.md) | 0 |
