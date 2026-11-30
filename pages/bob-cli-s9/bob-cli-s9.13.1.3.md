@@ -14,7 +14,7 @@ evidence: run all three plugin configurations on athena, publish sanitized JSON 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
