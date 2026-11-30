@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.4` · **Size:** large
-**Created:** 2026-11-30 04:07:07 EST
+**Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 18:13:03 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
 ## Description
@@ -32,6 +32,12 @@ PROPOSED FOLLOW-UP: unused BTreeSet import in src/native/task_dependencies/moved
 
 PROPOSED FOLLOW-UP: docs/reference/mac-capture/capture-panel.md word budget 6010/6000 — mounted from bob-mac-capture:docs/capture-panel.md and not in bob-cli HEAD. `just docs-check` remains over budget after this phase's configuration.md and json-outputs.md were trimmed under 6000.
 
+[2026-11-30T23:13:03Z · bob-cli-s8.4--1] just check failed only on the pre-existing unused BTreeSet import in src/native/task_dependencies/moved_tests.rs:11 (clippy -D unused; reproduces on clean HEAD f44863a0 / a5493a3a). No phase stats/docs/tests/fmt failure.
+
+Tests: 248 native::stats, 36 native::day_span, 40 CLI stats. rustfmt clean. Builtins gaps/coverage after sessions. Default overview, closed-session list, existing metric values, and CSV layout unchanged.
+
+Apollo live-vault vs HEAD f44863a0 (16 threads, BOB_NOW='2026-10-11 12:00:00', BOB_DIR=~/bob, nine interleaved warm runs): overview `bob stats -f json` 368.79→404.96 ms (+9.81%); all-metrics `bob stats show -a -f json -r 4w` 431.02→414.41 ms (−3.85%). Existing metric values agree after stripping additive gap_time, day_spans, open_past. Land/downstream: regenerate bob-plugins scripts/fixtures/stats/canonical.json.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s8.3](bob-cli-s8.3.md) ✓ · ⧖ 2026-11-30
@@ -42,10 +48,4 @@ PROPOSED FOLLOW-UP: docs/reference/mac-capture/capture-panel.md word budget 6010
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`0eef605`](https://github.com/bobs-org/bob-cli/commit/0eef6055f3509e2c5e01e0e105d5db8681e06df8) | feat(stats): report Gap Time, day spans, and open-past health | [bob-cli-s8.4](bob-cli-s8.4.md) | 2026-11-30 18:04:58 EST |
+| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 0 |

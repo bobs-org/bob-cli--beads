@@ -13,7 +13,7 @@ day-strip-ribbon: add the sixth GAPS fact with its open-gap hint and a shared da
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.4](bob-cli-s8.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.4](bob-cli-s8.4.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.8](bob-cli-s8.8.md) ◐ · ⧖ 2026-11-30
 
 ## Agents
