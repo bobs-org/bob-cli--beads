@@ -26,13 +26,7 @@ reconcile-window: separate planning, lock acquisition, full validation, guarded 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`38efd17`](https://github.com/bobs-org/bob-cli/commit/38efd17dcdf2ac64793c8999b2d3048669340a1c) | feat(reconcile): plan outside the lock and poll contention | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 2026-11-30 13:26:08 EST |
+| [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
