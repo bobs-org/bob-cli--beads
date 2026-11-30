@@ -17,7 +17,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sd.1](bob-cli-sd.1.md) | Docs contract and shared vectors for moving closes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.10](bob-cli-sd.10.md) | Enable moving labels in chezmoi and verify end to end | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
-| [bob-cli-sd.2](bob-cli-sd.2.md) | Long-form close labels in Rust config and label surfaces | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-sd.2](bob-cli-sd.2.md) | Long-form close labels in Rust config and label surfaces | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.3](bob-cli-sd.3.md) | MOVED managed line in Rust grammar and registry | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.4](bob-cli-sd.4.md) | Shared dependent-move planner extracted from task merge | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.5](bob-cli-sd.5.md) | Capture composes moving closes before cancel and complete | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -33,7 +33,7 @@ flowchart TD
     n0["bob-cli-sd: Closing labels that move dependents [in_progress]"]
     n1["bob-cli-sd.1: Docs contract and shared vectors for moving closes [closed]"]
     n2["bob-cli-sd.10: Enable moving labels in chezmoi and verify end to end [in_progress]"]
-    n3["bob-cli-sd.2: Long-form close labels in Rust config and label surfaces [in_progress]"]
+    n3["bob-cli-sd.2: Long-form close labels in Rust config and label surfaces [closed]"]
     n4["bob-cli-sd.3: MOVED managed line in Rust grammar and registry [in_progress]"]
     n5["bob-cli-sd.4: Shared dependent-move planner extracted from task merge [in_progress]"]
     n6["bob-cli-sd.5: Capture composes moving closes before cancel and complete [in_progress]"]
@@ -74,7 +74,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-sd.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.1/README.md) | [bob-cli-sd.1](bob-cli-sd.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.10/README.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 0 |
-| [bbugyi200.athena.bob-cli-sd.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.2/README.md) | [bob-cli-sd.2](bob-cli-sd.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.2/README.md) | [bob-cli-sd.2](bob-cli-sd.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md) | [bob-cli-sd.3](bob-cli-sd.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4/README.md) | [bob-cli-sd.4](bob-cli-sd.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5/README.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
@@ -89,3 +89,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`aeb79b8`](https://github.com/bobs-org/bob-cli/commit/aeb79b84426fb041505d55967a164ab279191846) | docs(relations): contract closing labels that move dependents | [bob-cli-sd.1](bob-cli-sd.1.md) | 2026-11-30 13:28:38 EST |
+| bob-cli | [`aad4cf3`](https://github.com/bobs-org/bob-cli/commit/aad4cf3bf158e998fa13872ef286d51b4166f8fa) | feat(relations): support dependent-moving close labels | [bob-cli-sd.2](bob-cli-sd.2.md) | 2026-11-30 13:59:19 EST |

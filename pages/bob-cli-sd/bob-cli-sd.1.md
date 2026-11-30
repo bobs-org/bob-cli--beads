@@ -19,7 +19,7 @@ contract: write the §23 Moving dependents contract, amend CL2/CL4/CP2/CP4, §4 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.2](bob-cli-sd.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.2](bob-cli-sd.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.3](bob-cli-sd.3.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.8](bob-cli-sd.8.md) ◐ · ⧖ 2026-11-30
 
@@ -34,3 +34,15 @@ contract: write the §23 Moving dependents contract, amend CL2/CL4/CP2/CP4, §4 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`aeb79b8`](https://github.com/bobs-org/bob-cli/commit/aeb79b84426fb041505d55967a164ab279191846) | docs(relations): contract closing labels that move dependents | [bob-cli-sd.1](bob-cli-sd.1.md) | 2026-11-30 13:28:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.1][1] | Need full notes and remaining-work history before implementing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.1/README.md
+
+<!-- sase:referenced-by:end -->
