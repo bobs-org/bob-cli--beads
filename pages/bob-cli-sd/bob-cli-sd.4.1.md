@@ -1,0 +1,18 @@
+# Bead: bob-cli-sd.4.1 — Shared dependent-move planner
+
+[Bead Pages](../README.md) / [bob-cli-sd.4](bob-cli-sd.4.md) / bob-cli-sd.4.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-sd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.md) · **Assignee:** `bob-cli-sd.4.1.land`
+**Created:** 2026-11-30 14:09:29 EST
+**Plan:** [202611/shared\_dependent\_move\_planner.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/shared_dependent_move_planner.md)
+
+## Description
+
+Complete bob-cli-sd.4 with a pure shared dependency-move engine, byte-identical merge behavior, moving-label policies, and passing rule vectors.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 0 |

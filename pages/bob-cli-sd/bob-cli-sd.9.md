@@ -15,7 +15,7 @@ plugins-nav: parse long-form labels in nav and cycler, show moves-dependents row
 
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.6](bob-cli-sd.6.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-sd.8](bob-cli-sd.8.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.8](bob-cli-sd.8.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

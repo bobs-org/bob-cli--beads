@@ -20,8 +20,8 @@ contract: write the §23 Moving dependents contract, amend CL2/CL4/CP2/CP4, §4 
 ## Dependencies
 
 - **Blocks:** [bob-cli-sd.2](bob-cli-sd.2.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.3](bob-cli-sd.3.md) ◐ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.8](bob-cli-sd.8.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.3](bob-cli-sd.3.md) ✓ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.8](bob-cli-sd.8.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
