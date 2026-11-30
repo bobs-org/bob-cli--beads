@@ -53,7 +53,7 @@ flowchart TD
     n6["bob-cli-s8.3: bob-cli: x= clock pins (~HHMM), whole-gap picker rows, fill tokens, and off-clock fills [in_progress]"]
     n7["bob-cli-s8.3.1: Clock-pinned Gap Time fills [in_progress]"]
     n8["bob-cli-s8.3.1.1: Execute clock-pinned past recordings without consuming placeholders [closed]"]
-    n9["bob-cli-s8.3.1.2: Link existing tasks into past recordings and stamp their clock [in_progress]"]
+    n9["bob-cli-s8.3.1.2: Link existing tasks into past recordings and stamp their clock [closed]"]
     n10["bob-cli-s8.3.1.3: Complete clock pins and existing-task fill lineups [in_progress]"]
     n11["bob-cli-s8.3.1.4: Publish executable day-span fills and finish the capture contract [in_progress]"]
     n12["bob-cli-s8.4: bob-cli: span metric kind (gaps, coverage), day_spans JSON, and the open-past-row lint [in_progress]"]
@@ -110,7 +110,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | [bob-cli-s8.2](bob-cli-s8.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) | [bob-cli-s8.3](bob-cli-s8.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | [bob-cli-s8.3.1.1](bob-cli-s8.3.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s8.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | [bob-cli-s8.3.1.4](bob-cli-s8.3.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.land/README.md) | [bob-cli-s8.3.1](bob-cli-s8.3.1.md) | 0 |
@@ -130,3 +130,4 @@ flowchart TD
 | bob-cli | [`56e7e16`](https://github.com/bobs-org/bob-cli/commit/56e7e161261d0cde8296e49690c86b09e4fe8c54) | feat(day-span): add pure Gap Time engine, conformance vectors, and contract | [bob-cli-s8.1](bob-cli-s8.1.md) | 2026-11-30 05:36:03 EST |
 | bob-cli | [`308a71e`](https://github.com/bobs-org/bob-cli/commit/308a71e9d9297b8dcd960425798b15a74a23dfca) | fix(day-span): collapse let-chains for fmt and collapsible-if gates | [bob-cli-s8.1](bob-cli-s8.1.md) | 2026-11-30 06:30:04 EST |
 | bob-cli | [`8660031`](https://github.com/bobs-org/bob-cli/commit/866003139611ad704e7dfe212564a0b677e52772) | feat(capture): execute four-digit clock-pinned past recordings | [bob-cli-s8.3.1.1](bob-cli-s8.3.1.1.md) | 2026-11-30 07:53:29 EST |
+| bob-cli | [`5f053ae`](https://github.com/bobs-org/bob-cli/commit/5f053ae034bb275c3009ec97e35a6df5a457e050) | feat(capture): link tasks to past recordings | [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) | 2026-11-30 09:04:20 EST |

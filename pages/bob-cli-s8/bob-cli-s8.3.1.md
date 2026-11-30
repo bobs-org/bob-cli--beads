@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/clock_pin_fills.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/clock_pin_fills.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Complete bob-cli-s8.3 with stable whole-gap clock pins, existing-task off-clock 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s8.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.land/README.md) | [bob-cli-s8.3.1](bob-cli-s8.3.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.3.1.1][1] | Need parent epic DECISIONS, design, and phase breakdown for clock-pin-placement | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->

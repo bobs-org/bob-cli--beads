@@ -13,7 +13,7 @@ fill-completion: add whole-gap picker rows from the shared resolver and existing
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.3.1.4](bob-cli-s8.3.1.4.md) ◐ · ⧖ 2026-11-30
 
 ## Agents
