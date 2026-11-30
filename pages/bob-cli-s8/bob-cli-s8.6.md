@@ -14,7 +14,7 @@ periods-gap-time: append gaps to the period facts with a pooled coverage hint, e
 ## Dependencies
 
 - **Depends on:** [bob-cli-s8.4](bob-cli-s8.4.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.8](bob-cli-s8.8.md) ◐ · ⧖ 2026-11-30
 
 ## Agents

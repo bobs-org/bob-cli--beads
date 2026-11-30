@@ -25,7 +25,7 @@ The parent phase is closed as its final child epic landed. Outer epic `bob-cli-s
 
 - **Depends on:** [bob-cli-s8.1](bob-cli-s8.1.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.4](bob-cli-s8.4.md) ◐ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.5](bob-cli-s8.5.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.5](bob-cli-s8.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

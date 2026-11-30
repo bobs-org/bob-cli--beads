@@ -14,10 +14,10 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 ## Dependencies
 
 - **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.10/README.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 0 |
