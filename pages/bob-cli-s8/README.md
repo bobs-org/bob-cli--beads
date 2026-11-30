@@ -28,7 +28,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-s8.1](bob-cli-s8.1.md) | bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract | ✓ closed | large | 2026-11-30 | 1 | 2 |
-| [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ◐ in_progress | large | 2026-11-30 | 1 | 1 |
+| [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ◐ in_progress | large | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.12](bob-cli-s8.12.md) | memory: Gap Time glossary strand, strand corrections, and decision records | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.2](bob-cli-s8.2.md) | bob-cli: settled off-clock events occupy their buffered span | ✓ closed | small | 2026-11-30 | 1 | 1 |
@@ -104,7 +104,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.1.md) | [bob-cli-s8.1](bob-cli-s8.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | [bob-cli-s8.12](bob-cli-s8.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | [bob-cli-s8.2](bob-cli-s8.2.md) | 1 |
@@ -138,3 +138,4 @@ flowchart TD
 | bob-cli | [`8f14d09`](https://github.com/bobs-org/bob-cli/commit/8f14d096b49fca654109c4c89509cae74b12d6b9) | feat(gap-time): add day-span capture and idle gaps | [bob-cli-s8.5](bob-cli-s8.5.md) | 2026-11-30 16:58:51 EST |
 | bob-cli | [`f5d2b76`](https://github.com/bobs-org/bob-cli/commit/f5d2b765fa7fe2b4858bd4894fff0e97f079c2ec) | docs(gap-time): document the Hammerspoon Gap Time menu-bar surface | [bob-cli-s8.11](bob-cli-s8.11.md) | 2026-11-30 17:24:02 EST |
 | bob-cli | [`a0fa146`](https://github.com/bobs-org/bob-cli/commit/a0fa1463985757616576cdcc8c54cb8de647a8c0) | docs(gap-time): describe Capture panel day ribbon | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:41:29 EST |
+| bob-mac-capture | [`bob-mac-capture@992e1a2`](https://github.com/bobs-org/bob-mac-capture/commit/992e1a211441312d279d7036372e52051713ff84) | feat(agenda): paint idle day ribbon with tick and folds | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:42:19 EST |

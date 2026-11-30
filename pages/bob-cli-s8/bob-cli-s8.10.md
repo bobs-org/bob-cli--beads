@@ -24,10 +24,11 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a0fa146`](https://github.com/bobs-org/bob-cli/commit/a0fa1463985757616576cdcc8c54cb8de647a8c0) | docs(gap-time): describe Capture panel day ribbon | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:41:29 EST |
+| bob-mac-capture | [`bob-mac-capture@992e1a2`](https://github.com/bobs-org/bob-mac-capture/commit/992e1a211441312d279d7036372e52051713ff84) | feat(agenda): paint idle day ribbon with tick and folds | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:42:19 EST |
