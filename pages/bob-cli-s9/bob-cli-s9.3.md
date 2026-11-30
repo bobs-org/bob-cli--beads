@@ -19,10 +19,4 @@ mac-dotfiles: in chezmoi, set the vault-sync LaunchAgent cadence per the sync_in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@7480755`](https://github.com/bbugyi200/dotfiles/commit/748075559141730e6f6a64a317649bbad7ed225e) | feat(mac-sync): add reload support and SSH multiplexing | [bob-cli-s9.3](bob-cli-s9.3.md) | 2026-11-30 10:46:25 EST |
+| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
