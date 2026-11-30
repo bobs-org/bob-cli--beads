@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-s0
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.gd](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.gd.md) · **Assignee:** `bob-cli-s0.land`
-**Created:** 2026-11-29 11:33:09 EST
+**Created:** 2026-11-29 11:33:09 EST · **Closed:** 2026-11-29 22:47:51 EST
 **Plan:** [202611/backslash\_hash\_item\_start\_alias.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backslash_hash_item_start_alias.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backslash_hash_item_start_alias.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backslash_hash_item_start_alias.md
 
@@ -37,6 +37,16 @@ LANDING BLOCKERS CAUSED BY THIS EPIC: (1) Original plan Behavior contract/Mac Ca
 
 CLOSEOUT: epic-symbols s0 currently reports none. Epic stays in_progress and its plan stays unfinished. Authoring a medium tale for these repairs with s0 close, just symvision, and original plan status: done as its final work; no separate lander resumption and no dependency on the tale own final SHA/push/CI. No source edits or just check run in this audit/planning turn.
 
+[2026-11-30T03:47:51Z · bob-cli-s0.land--8] Completed and verified bob-cli-s0. The epic is parentless; reviewer decisions are scope=item_start and memory_capture_alias=yes (authorized glossary:capture-alias only). Both descendants bob-cli-s0.1 and bob-cli-s0.2 are closed with done resolution and their completion notes reviewed.
+
+The Mac phase removes the blank-draft backslash-to-Go-To gesture while `/` still opens Go To and Command-\\ remains the Capture/Pomodoro shortcut. Bob's `hash_item_start` result arms restoration only for the exact unchanged draft, caret, and empty task-type completion. Space, Escape, and Ctrl+[ restore the key through one native NSTextView replacement; the hosted regression test confirms each restoration is undone with one native undo. Menu navigation, Unicode preceding items, query/caret changes, native edit refusal, delayed stale Bob replies, type-lead acceptance, marked-text/IME, modal dispatch, and `q` as query text are covered. The Mac stays a Bob JSON client and does not reimplement capture grammar.
+
+Current Mac HEAD d2dbeee7 has tree 1fd81b72e4ab89f7e08d306ab59863f6d3f02ac6. Exact-SHA macOS CI run 46345679052 passed lint, build, tests, bundle/signature, launch smoke, and install/reinstall; snapshot SHA 8ae728153e1101c0939fe2ca6b7ba09a1ac087f5 has the same tree. Current gates: bob-cli just check 0; bob-cli docs-check 0 (449 passed, one skipped); Mac docs-check 0; Mac CI 0; Mac tree equality 0; symvision 0; epic-symbol audit reports no s0 symbols. Athena portable-check returned 1 only for broad Swift formatter warnings from its Swift 6.0.0 formatter; CI formatting is green. No unrelated files were mass-formatted.
+
+Current bob-cli HEAD 4904aca6 includes upstream capture-directive changes since the first audit; the app continues to consume Bob's generic spans and the current CLI and Mac gates pass. The s0.2 JSON-output budget proposal (6012/6000) is tracked by bob-cli-s2; its note records the historical overage and its later resolution to 5994 words, and current docs-check passes. The unrelated diagram flake remains recorded by ready task bob-cli-s6; no duplicate was created.
+
+The required breaking Mac gesture-removal commit is present as `feat(mac-capture)!: complete item-start backslash restoration` (d2dbeee7). The approved plans file is now status: done.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -48,7 +58,7 @@ CLOSEOUT: epic-symbols s0 currently reports none. Epic stays in_progress and its
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-s0: Make backslash the item-start alias for hash [in_progress]"]
+    n0["bob-cli-s0: Make backslash the item-start alias for hash [closed]"]
     n1["bob-cli-s0.1: bob-cli item-start backslash-to-hash alias and tip [closed]"]
     n2["bob-cli-s0.2: Retire the blank-draft Go To alias and adopt hash_item_start [closed]"]
     n0 --> n1
@@ -62,7 +72,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.1.md) | [bob-cli-s0.1](bob-cli-s0.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.2.md) | [bob-cli-s0.2](bob-cli-s0.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 8 |
+| [bbugyi200.apollo.bob-cli-s0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md) | [bob-cli-s0](README.md) | 9 |
 
 ## Commits
 
@@ -79,6 +89,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@d6cf6b3`](https://github.com/bobs-org/bob-mac-capture/commit/d6cf6b32d8fc9c68254c625d17b36c538d6ce3ca) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 19:35:03 EST |
 | bob-mac-capture | [`bob-mac-capture@e84b22b`](https://github.com/bobs-org/bob-mac-capture/commit/e84b22b5d3a73ade147876083feee8086169792a) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 20:57:15 EST |
 | bob-mac-capture | [`bob-mac-capture@d2dbeee`](https://github.com/bobs-org/bob-mac-capture/commit/d2dbeee7ea0921a51c9c9a84735040a7d442694e) | feat(mac-capture)!: complete item-start backslash restoration | [bob-cli-s0](README.md) | 2026-11-29 21:53:35 EST |
+| bob-cli--plans | [`bob-cli--plans@ba4d112`](https://github.com/bobs-org/bob-cli--plans/commit/ba4d11261e6483ed108c1c375eddf16f358ea77f) | docs(plans): mark backslash item-start plan done | [bob-cli-s0](README.md) | 2026-11-29 22:49:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -92,6 +103,7 @@ flowchart TD
 | read-by | [agent:bob-cli-s0.land--4][1] | Verify epic status, parentage, phases, decisions, and notes before normal closure | 1 |
 | read-by | [agent:bob-cli-s0.land--5][1] | Audit parent, descendants, decisions, and all recorded notes before epic close | 2 |
 | read-by | [agent:bob-cli-s0.land--6][1] | Re-read the epic, all direct descendants, and bob-cli-s2 with their notes before closure | 1 |
+| read-by | [agent:bob-cli-s0.land--7][1] | Verify parent, status, and complete close evidence for the item-start restoration epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
 
