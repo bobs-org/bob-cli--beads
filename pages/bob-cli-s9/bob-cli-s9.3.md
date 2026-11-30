@@ -33,12 +33,14 @@ mac-dotfiles: in chezmoi, set the vault-sync LaunchAgent cadence per the sync_in
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-s9.3][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:gm][2] | Check phase decisions and scope for breaking-change review | 1 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: check landed-phase notes and follow-ups for breakage risk | 1 |
+| read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 1 |
+| read-by | [agent:bob-cli-s9.3][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:gm][3] | Check phase decisions and scope for breaking-change review | 1 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: check landed-phase notes and follow-ups for breakage risk | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

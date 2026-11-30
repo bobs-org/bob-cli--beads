@@ -33,8 +33,10 @@ cache-notes: extend the cache with note-level fact namespaces (frontmatter and r
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:1ib--code][1] | Identify existing notes and exact guard-note targets from the approved plan | 4 |
+| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
 
 <!-- sase:referenced-by:end -->

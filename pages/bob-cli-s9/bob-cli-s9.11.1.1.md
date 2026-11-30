@@ -17,7 +17,7 @@ lock-guard: introduce an owning maintenance-lock guard, owner diagnostics, monot
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -30,3 +30,15 @@ lock-guard: introduce an owning maintenance-lock guard, owner diagnostics, monot
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b0df92e`](https://github.com/bobs-org/bob-cli/commit/b0df92e7df8ea1a06837c38a0025f708945a556f) | feat(lock): instrument maintenance lock and unify polling | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 2026-11-30 11:52:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.11.1.1][1] | Need the phase scope, prior notes, decisions, and design file before completing assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md
+
+<!-- sase:referenced-by:end -->

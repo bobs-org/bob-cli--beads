@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_obsidian_mac_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md
 
@@ -68,7 +68,7 @@ flowchart TD
     n3["bob-cli-s9.11: Shrink reconcile's lock window and make lock waits observable [in_progress]"]
     n4["bob-cli-s9.11.1: Shorten reconcile locking and expose lock contention [in_progress]"]
     n5["bob-cli-s9.11.1.1: Instrument the shared maintenance lock and unify bounded polling [closed]"]
-    n6["bob-cli-s9.11.1.2: Make reconcile consume a complete captured read set [in_progress]"]
+    n6["bob-cli-s9.11.1.2: Make reconcile consume a complete captured read set [closed]"]
     n7["bob-cli-s9.11.1.3: Move planning outside the lock and integrate responsive retries [in_progress]"]
     n8["bob-cli-s9.11.1.4: Verify the contract and measure lock-hold improvements [in_progress]"]
     n9["bob-cli-s9.12: Dirty-input gates for no-change tick steps [in_progress]"]
@@ -163,7 +163,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10/README.md) | [bob-cli-s9.10](bob-cli-s9.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.3/README.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | [bob-cli-s9.11.1.4](bob-cli-s9.11.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.land/README.md) | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 0 |
@@ -199,6 +199,7 @@ flowchart TD
 | bob-cli | [`36a3ef6`](https://github.com/bobs-org/bob-cli/commit/36a3ef602e99cebb892e783978c714ddb69f93a6) | perf(scans): benchmark read-only commands and cache clock setup | [bob-cli-s9.1](bob-cli-s9.1.md) | 2026-11-30 11:03:43 EST |
 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:29:47 EST |
 | bob-cli | [`b0df92e`](https://github.com/bobs-org/bob-cli/commit/b0df92e7df8ea1a06837c38a0025f708945a556f) | feat(lock): instrument maintenance lock and unify polling | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 2026-11-30 11:52:48 EST |
+| bob-cli | [`ef21a37`](https://github.com/bobs-org/bob-cli/commit/ef21a372d8b259938da53bdfc59714b08067d38e) | feat(reconcile): consume complete captured read set for planning | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 2026-11-30 12:28:09 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -206,14 +207,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-s9.2][1] | need epic plan path | 1 |
-| read-by | [agent:bob-cli-s9.3][2] | Check epic notes and sibling phases for context | 1 |
-| read-by | [agent:gm][3] | Review the epic for changes that could break current behavior | 1 |
-| read-by | [agent:gm.f0][4] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
+| read-by | [agent:1ib--code][1] | Check guard-note history immediately before adding plan-required notes | 4 |
+| read-by | [agent:bob-cli-s9.2][2] | need epic plan path | 1 |
+| read-by | [agent:bob-cli-s9.3][3] | Check epic notes and sibling phases for context | 1 |
+| read-by | [agent:gm][4] | Review the epic for changes that could break current behavior | 1 |
+| read-by | [agent:gm.f0][5] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

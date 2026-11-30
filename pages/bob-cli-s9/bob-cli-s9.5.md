@@ -39,12 +39,14 @@ sync-lock: make bob vault-sync run its read-only work check (recovery markers, g
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-s9.5--1][1] | Need phase scope, recorded work, and design file before triaging its check failure | 1 |
-| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: check worker notes on in-progress phases for new breakage facts | 2 |
+| read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 1 |
+| read-by | [agent:bob-cli-s9.5--1][2] | Need phase scope, recorded work, and design file before triaging its check failure | 1 |
+| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: check worker notes on in-progress phases for new breakage facts | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ reconcile-window: separate planning, lock acquisition, full validation, guarded 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.11.1.4](bob-cli-s9.11.1.4.md) ◐ · ⧖ 2026-11-30
 
 ## Agents
