@@ -28,13 +28,7 @@ Remaining: two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on ath
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@96266be`](https://github.com/bobs-org/bob-plugins/commit/96266bed05facb7625966627e78c9856a621d16d) | feat(obsidian-perf): document profiler and raise live-vault bounds | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:10:12 EST |
+| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

@@ -18,7 +18,7 @@ snapshot-inputs: route reconcile's write-planning inputs through captured bytes 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

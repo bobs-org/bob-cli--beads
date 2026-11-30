@@ -13,7 +13,7 @@ acceptance: complete race and CLI coverage, update locking and retry documentati
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
