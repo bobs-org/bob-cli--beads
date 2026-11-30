@@ -1,0 +1,22 @@
+# Bead: bob-cli-sa.5 — Glossary strands and generated bob-cli docs
+
+[Bead Pages](../README.md) / [bob-cli-sa](README.md) / bob-cli-sa.5
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6x.linker.w0.md) · **Assignee:** `bob-cli-sa.5` · **Size:** small
+**Created:** 2026-11-30 12:36:39 EST
+**Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
+
+## Description
+
+memory-docs: rewrite the glossary strands the memory decision covers, republish memory, and regenerate and check bob-cli's generated glossary and mounted plugin pages.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-sa.4](bob-cli-sa.4.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-sa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | [bob-cli-sa.5](bob-cli-sa.5.md) | 0 |

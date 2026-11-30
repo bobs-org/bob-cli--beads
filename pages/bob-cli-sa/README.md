@@ -1,0 +1,60 @@
+# Bead: bob-cli-sa — Cabinet keys: -0 for Properties and a two-way -- ladder that previews itself
+
+[Bead Pages](../README.md) / bob-cli-sa
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6x.linker.w0.md) · **Assignee:** `bob-cli-sa.land`
+**Created:** 2026-11-30 12:36:38 EST
+**Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
+
+## Description
+
+On every property card, a first `-` arms one cabinet pick that shows on the card and in the footer exactly what `--` will do; `-0` toggles Properties; bare `_` is Vim's again; and `--` closes an open Properties first, then fills the stack from the bottom and drains it from the top, one drawer per press, turning only at full or empty.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-sa.1](bob-cli-sa.1.md) | Ladder resolver, heading memory, and two listener/keycap fixes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
+| [bob-cli-sa.2](bob-cli-sa.2.md) | Typed footer payload and on-card target painting | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-sa.3](bob-cli-sa.3.md) | The atomic -0 / -- grammar switch | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-sa.4](bob-cli-sa.4.md) | Docs rewrite and per-family live acceptance | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-sa.5](bob-cli-sa.5.md) | Glossary strands and generated bob-cli docs | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-sa: Cabinet keys: -0 for Properties and a two-way -- ladder that previews itself [in_progress]"]
+    n1["bob-cli-sa.1: Ladder resolver, heading memory, and two listener/keycap fixes [closed]"]
+    n2["bob-cli-sa.2: Typed footer payload and on-card target painting [in_progress]"]
+    n3["bob-cli-sa.3: The atomic -0 / -- grammar switch [in_progress]"]
+    n4["bob-cli-sa.4: Docs rewrite and per-family live acceptance [in_progress]"]
+    n5["bob-cli-sa.5: Glossary strands and generated bob-cli docs [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n1 -.-> n2
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-sa.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md) | [bob-cli-sa.1](bob-cli-sa.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.2/README.md) | [bob-cli-sa.2](bob-cli-sa.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.3/README.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.4/README.md) | [bob-cli-sa.4](bob-cli-sa.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | [bob-cli-sa.5](bob-cli-sa.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.land/README.md) | [bob-cli-sa](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@87f352b`](https://github.com/bobs-org/bob-plugins/commit/87f352b5bb58036a31153607bb607e59c3443467) | feat(ledger-tools): add cabinet ladder resolver with settle overlay and tests | [bob-cli-sa.1](bob-cli-sa.1.md) | 2026-11-30 13:04:12 EST |
