@@ -20,3 +20,15 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.6/README.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

@@ -22,3 +22,15 @@ cache-notes: extend the cache with note-level fact namespaces (frontmatter and r
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10/README.md) | [bob-cli-s9.10](bob-cli-s9.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

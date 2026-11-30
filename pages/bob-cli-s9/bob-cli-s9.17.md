@@ -34,3 +34,15 @@ mac-walks: when walk_marks_lazy is accepted, record the superseding decision and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:38:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Check phase decisions and scope for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

@@ -20,3 +20,17 @@ mac-dotfiles: in chezmoi, set the vault-sync LaunchAgent cadence per the sync_in
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.3][1] | Need phase scope, prior notes, and design file before completing assigned work | 1 |
+| read-by | [agent:gm][2] | Check phase decisions and scope for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

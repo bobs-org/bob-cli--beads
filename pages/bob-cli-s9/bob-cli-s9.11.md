@@ -22,3 +22,15 @@ reconcile-lock: record lock owner and hold time on bob_sync.lock, make task reco
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11/README.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

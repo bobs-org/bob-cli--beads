@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.2` · **Size:** medium
-**Created:** 2026-11-30 10:22:03 EST
+**Created:** 2026-11-30 10:22:03 EST · **Closed:** 2026-11-30 10:52:02 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 ## Description
 
 mail-observer: in bob-plugins, stop the whole-vault gmail list refresh firing on every save and note switch, collapse its double editor redraw, replace the document-wide MutationObserver in the cabinet absorb editor with a scoped, record-driven, disconnecting one, and strip bare DATE command values from bob spawn environments.
+
+## Notes
+
+[2026-11-30T15:51:47Z · bob-cli-s9.2] PROPOSED FOLLOW-UP: bob-plugins npm run docs-check generated-drift gate fails on docs/develop/decisions.md on the clean base tree too (verified via git stash); likely the sibling mac-walks phase recording the walk_marks_lazy decision — regenerate after it lands
+
+[2026-11-30T15:52:02Z · bob-cli-s9.2] mail-observer done in bob-plugins (deployed to athena vault as descendant of landed 1c01e1a): gmail receipt refresh now gated — resolved unsubscribed, changed relevance-filtered, activation under a 60s TTL, shared-api refresh through the 60s freshness gate with coalesced waiters, double editor redraw collapsed to one combined dispatch; 240wg MutationObserver scoped to claimed editor roots + shallow body, record-driven, rAF-debounced, disconnecting on last release (siblings audited: already scoped); bare DATE date/gdate stripped from both spawn env builders. bob-cli docs/mail-link-marks.md + docs/bob-mail.md note the minute window. Verified: build+build:check, full unit suite 10625 pass/0 fail, perf 28/28, bob-cli just docs-check; plugins sync landed both bundles. One PROPOSED FOLLOW-UP recorded: pre-existing decisions.md docs-check drift reproduces on clean base.
 
 ## Dependencies
 
@@ -22,4 +28,22 @@ mail-observer: in bob-plugins, stop the whole-vault gmail list refresh firing on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`8ab7f02`](https://github.com/bobs-org/bob-cli/commit/8ab7f0282a0837f26becc7f1d967ede1a97c5281) | docs(mail-link-marks): note the minute freshness window for activation revalidation | [bob-cli-s9.2](bob-cli-s9.2.md) | 2026-11-30 10:53:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->

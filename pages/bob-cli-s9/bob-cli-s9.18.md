@@ -22,7 +22,7 @@ acceptance: rerun the CLI benchmark (released binary vs master build) and the Ob
 - **Depends on:** [bob-cli-s9.15](bob-cli-s9.15.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.16](bob-cli-s9.16.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.17](bob-cli-s9.17.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.3](bob-cli-s9.3.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.4](bob-cli-s9.4.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ◐ · ⧖ 2026-11-30
@@ -36,3 +36,15 @@ acceptance: rerun the CLI benchmark (released binary vs master build) and the Ob
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:gm][1] | Map phase dependencies for breaking-change review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+
+<!-- sase:referenced-by:end -->
