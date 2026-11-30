@@ -171,7 +171,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) | [bob-cli-s9.13](bob-cli-s9.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 3 |
 | [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.land/README.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15/README.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
@@ -208,6 +208,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@1669f4a`](https://github.com/bobs-org/bob-plugins/commit/1669f4aad128c2cda3cb636ac9a9a0c32f033467) | feat(obsidian-perf): add private real-Obsidian gesture profiler | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 2026-11-30 12:56:00 EST |
 | bob-plugins | [`bob-plugins@96266be`](https://github.com/bobs-org/bob-plugins/commit/96266bed05facb7625966627e78c9856a621d16d) | feat(obsidian-perf): document profiler and raise live-vault bounds | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:10:12 EST |
 | bob-plugins | [`bob-plugins@c63e409`](https://github.com/bobs-org/bob-plugins/commit/c63e409560da3ddfb2a9cd258773b0ec79960ad3) | fix(obsidian-perf): focus live-vault notes below property cards | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:26:59 EST |
+| bob-plugins | [`bob-plugins@ca85e2e`](https://github.com/bobs-org/bob-plugins/commit/ca85e2e7a7c66ba367a76e4ad6cb0f4e6d8446f1) | fix(obsidian-perf): wait for cross-file review-walk landings | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:43:42 EST |
 
 <!-- sase:referenced-by:start -->
 

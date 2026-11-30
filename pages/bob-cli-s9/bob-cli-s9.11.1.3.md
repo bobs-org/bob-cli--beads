@@ -27,3 +27,15 @@ reconcile-window: separate planning, lock acquisition, full validation, guarded 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.11.1.3--1][1] | Need the phase scope, notes, and current status after just check passed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md
+
+<!-- sase:referenced-by:end -->
