@@ -48,4 +48,10 @@ Apollo live-vault vs HEAD f44863a0 (16 threads, BOB_NOW='2026-10-11 12:00:00', B
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0eef605`](https://github.com/bobs-org/bob-cli/commit/0eef6055f3509e2c5e01e0e105d5db8681e06df8) | feat(stats): report Gap Time, day spans, and open-past health | [bob-cli-s8.4](bob-cli-s8.4.md) | 2026-11-30 18:04:58 EST |
