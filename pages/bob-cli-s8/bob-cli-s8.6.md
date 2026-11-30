@@ -1,0 +1,24 @@
+# Bead: bob-cli-s8.6 — bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity
+
+[Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.6` · **Size:** large
+**Created:** 2026-11-30 04:07:07 EST
+**Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
+
+## Description
+
+periods-gap-time: append gaps to the period facts with a pooled coverage hint, emit charts.when (week weave rows, child span columns), feed gaps to periods brief, and prove every surface reports the same settled totals.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s8.4](bob-cli-s8.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.8](bob-cli-s8.8.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-s8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.6/README.md) | [bob-cli-s8.6](bob-cli-s8.6.md) | 0 |
