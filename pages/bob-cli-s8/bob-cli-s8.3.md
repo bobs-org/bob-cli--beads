@@ -13,7 +13,7 @@ clock-pin-fills: turn the reserved four-digit x= suffix into a clock pin whose u
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.1](bob-cli-s8.1.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.1](bob-cli-s8.1.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.4](bob-cli-s8.4.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.5](bob-cli-s8.5.md) ◐ · ⧖ 2026-11-30
 
@@ -21,4 +21,4 @@ clock-pin-fills: turn the reserved four-digit x= suffix into a clock pin whose u
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3/README.md) | [bob-cli-s8.3](bob-cli-s8.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) | [bob-cli-s8.3](bob-cli-s8.3.md) | 0 |
