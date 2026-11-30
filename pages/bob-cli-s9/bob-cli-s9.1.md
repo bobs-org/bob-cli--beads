@@ -21,7 +21,13 @@ bench-clock: add a stdlib-Python benchmark for read-only scanning bob commands (
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.1.md) | [bob-cli-s9.1](bob-cli-s9.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.1.md) | [bob-cli-s9.1](bob-cli-s9.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`36a3ef6`](https://github.com/bobs-org/bob-cli/commit/36a3ef602e99cebb892e783978c714ddb69f93a6) | perf(scans): benchmark read-only commands and cache clock setup | [bob-cli-s9.1](bob-cli-s9.1.md) | 2026-11-30 11:03:43 EST |
 
 <!-- sase:referenced-by:start -->
 

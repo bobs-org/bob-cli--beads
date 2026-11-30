@@ -15,6 +15,8 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 
 [2026-11-30T16:14:06Z · bob-cli-s9.6] PROPOSED FOLLOW-UP: Mac still has stamped leftover /Users/bbugyi/bob/.obsidian/plugins/bob-copy-chips; after bob-cli and bob-plugins land, bob plugins sync on Mac retires it (Bryan checklist item 7 becomes automatic). Athena already has no copy-chips leftover; live dry-run there was a no-op for retirement plus two stamp refusals from bob-cli_17 uncommitted bob-ledger-tools and bob-mail (never -F).
 
+[2026-11-30T16:27:30Z · bob-cli-s9.6--1] PROPOSED FOLLOW-UP: just check fails on clean HEAD via native::meetings::tests::row_badge_decodes_without_a_journal_entry (tests.rs:840, NoMeeting: Google event is not in the vault journal). 2026-11-23 fixture is outside the real-clock 7-day window since 2026-11-30. Already tracked by bob-cli-s7. Plugin retirement work does not touch meetings; reproduced on stashed clean HEAD.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
@@ -23,7 +25,13 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:29:47 EST |
 
 <!-- sase:referenced-by:start -->
 

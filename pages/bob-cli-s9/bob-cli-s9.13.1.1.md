@@ -19,7 +19,7 @@ profiler: build a private scratch-vault runner, verified gesture matrix, early i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.1/README.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
