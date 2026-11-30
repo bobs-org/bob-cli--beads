@@ -20,4 +20,4 @@ day-strip-ribbon: add the sixth GAPS fact with its open-gap hint and a shared da
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.7/README.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 0 |

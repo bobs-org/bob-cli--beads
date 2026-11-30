@@ -24,7 +24,7 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 3 |
+| [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 4 |
 
 ## Commits
 
@@ -33,6 +33,7 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 | bob-cli | [`a0fa146`](https://github.com/bobs-org/bob-cli/commit/a0fa1463985757616576cdcc8c54cb8de647a8c0) | docs(gap-time): describe Capture panel day ribbon | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:41:29 EST |
 | bob-mac-capture | [`bob-mac-capture@992e1a2`](https://github.com/bobs-org/bob-mac-capture/commit/992e1a211441312d279d7036372e52051713ff84) | feat(agenda): paint idle day ribbon with tick and folds | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:42:19 EST |
 | bob-mac-capture | [`bob-mac-capture@f7edfbd`](https://github.com/bobs-org/bob-mac-capture/commit/f7edfbd68a96dbcbd4ff4d8275f366a0b3bb5e9d) | fix(agenda): paint gap hairline with tertiary label color | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 18:15:59 EST |
+| bob-mac-capture | [`bob-mac-capture@6895f89`](https://github.com/bobs-org/bob-mac-capture/commit/6895f89ae368ef90b880e30ffd6b4745ebd9470d) | fix(agenda): pin day-ribbon measured and rendered heights to planner totals | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 18:35:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,6 +42,7 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.10--1][1] | continuing day ribbon follow-up: need status and remaining plan | 1 |
+| read-by | [agent:bob-cli-s8.10--2][1] | check bead status continuing s8.10 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md
 
