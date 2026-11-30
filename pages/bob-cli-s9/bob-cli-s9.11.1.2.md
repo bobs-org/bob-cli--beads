@@ -31,3 +31,15 @@ snapshot-inputs: route reconcile's write-planning inputs through captured bytes 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ef21a37`](https://github.com/bobs-org/bob-cli/commit/ef21a372d8b259938da53bdfc59714b08067d38e) | feat(reconcile): consume complete captured read set for planning | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 2026-11-30 12:28:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.11.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md
+
+<!-- sase:referenced-by:end -->

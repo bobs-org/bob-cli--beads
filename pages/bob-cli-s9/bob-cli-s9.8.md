@@ -11,6 +11,10 @@
 
 dedupe-notes: make props show resolve roles without a vault-wide record discovery when frontmatter suffices and load its snapshot and capture targets once, merge ref list's three walks, make gmail list read each file once, and parallelize VaultSnapshot loading on the worker_threads pool.
 
+## Notes
+
+[2026-11-30T17:27:49Z · bob-cli-s9.8] PROPOSED FOLLOW-UP: Fix the baseline Clippy collapsible-if failure at src/native/env.rs:496 in the s9.1 DATE/gdate clock change; just check fails with -D clippy::collapsible-if on the unchanged base source, so it is outside this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ✓ · ⧖ 2026-11-30

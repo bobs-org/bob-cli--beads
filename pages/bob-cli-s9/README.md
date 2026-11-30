@@ -54,7 +54,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.4](bob-cli-s9.4.md) | Audit and apply Obsidian indexer settings in the vault | ✓ closed | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.5](bob-cli-s9.5.md) | Lock-free vault-sync precheck and vault git tuning | ✓ closed | medium | 2026-11-30 | 1 | 2 |
 | [bob-cli-s9.6](bob-cli-s9.6.md) | Retirement step for renamed or removed Bob plugins | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-s9.7](bob-cli-s9.7.md) | One task index per command and aligned task-index exclusions | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.7](bob-cli-s9.7.md) | One task index per command and aligned task-index exclusions | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.8](bob-cli-s9.8.md) | Remove repeated note scans in props, ref list, and gmail list | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.9](bob-cli-s9.9.md) | Shared incremental vault cache with the Tasks index as first consumer | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 
@@ -87,7 +87,7 @@ flowchart TD
     n22["bob-cli-s9.4: Audit and apply Obsidian indexer settings in the vault [closed]"]
     n23["bob-cli-s9.5: Lock-free vault-sync precheck and vault git tuning [closed]"]
     n24["bob-cli-s9.6: Retirement step for renamed or removed Bob plugins [closed]"]
-    n25["bob-cli-s9.7: One task index per command and aligned task-index exclusions [in_progress]"]
+    n25["bob-cli-s9.7: One task index per command and aligned task-index exclusions [closed]"]
     n26["bob-cli-s9.8: Remove repeated note scans in props, ref list, and gmail list [in_progress]"]
     n27["bob-cli-s9.9: Shared incremental vault cache with the Tasks index as first consumer [in_progress]"]
     n0 --> n1
@@ -183,7 +183,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.4/README.md) | [bob-cli-s9.4](bob-cli-s9.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md) | [bob-cli-s9.5](bob-cli-s9.5.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md) | [bob-cli-s9.7](bob-cli-s9.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md) | [bob-cli-s9.7](bob-cli-s9.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md) | [bob-cli-s9.8](bob-cli-s9.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.9/README.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.land/README.md) | [bob-cli-s9](README.md) | 0 |
@@ -200,6 +200,7 @@ flowchart TD
 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:29:47 EST |
 | bob-cli | [`b0df92e`](https://github.com/bobs-org/bob-cli/commit/b0df92e7df8ea1a06837c38a0025f708945a556f) | feat(lock): instrument maintenance lock and unify polling | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 2026-11-30 11:52:48 EST |
 | bob-cli | [`ef21a37`](https://github.com/bobs-org/bob-cli/commit/ef21a372d8b259938da53bdfc59714b08067d38e) | feat(reconcile): consume complete captured read set for planning | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 2026-11-30 12:28:09 EST |
+| bob-cli | [`f8781f6`](https://github.com/bobs-org/bob-cli/commit/f8781f64fe45ef9b973d1fa1a5e5f3add88fab06) | perf!: dedupe vault scans for plan lanes and projects list | [bob-cli-s9.7](bob-cli-s9.7.md) | 2026-11-30 12:49:24 EST |
 
 <!-- sase:referenced-by:start -->
 

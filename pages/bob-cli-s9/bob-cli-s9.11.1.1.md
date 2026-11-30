@@ -38,7 +38,9 @@ lock-guard: introduce an owning maintenance-lock guard, owner diagnostics, monot
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.11.1.1][1] | Need the phase scope, prior notes, decisions, and design file before completing assigned work | 1 |
+| read-by | [agent:bob-cli-s9.11.1.2][2] | check what lock-guard delivered for snapshot-inputs base | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md
 
 <!-- sase:referenced-by:end -->
