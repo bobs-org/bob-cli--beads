@@ -27,11 +27,4 @@ mac-walks: when walk_marks_lazy is accepted, record the superseding decision and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:38:23 EST |
-| bob-mac-capture | [`bob-mac-capture@0f81b5c`](https://github.com/bobs-org/bob-mac-capture/commit/0f81b5ccf60ff15577ae695f7e7287dc2acf2a68) | feat(capture): refresh hidden walk marks lazily on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:39:00 EST |
+| [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 0 |

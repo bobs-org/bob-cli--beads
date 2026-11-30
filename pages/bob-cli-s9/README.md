@@ -23,10 +23,10 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.14](bob-cli-s9.14.md) | Plugin startup and background work | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.16](bob-cli-s9.16.md) | Dependency gestures and the freshness memo | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-s9.17](bob-cli-s9.17.md) | Lazy hidden-panel walk refresh in Mac Capture | ◐ in_progress | medium | 2026-11-30 | 1 | 2 |
+| [bob-cli-s9.17](bob-cli-s9.17.md) | Lazy hidden-panel walk refresh in Mac Capture | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.18](bob-cli-s9.18.md) | Before/after acceptance and follow-up triage | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.2](bob-cli-s9.2.md) | Gate the Gmail receipt refresh and scope the Find-panel observer | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
-| [bob-cli-s9.3](bob-cli-s9.3.md) | Mac dotfiles for sync cadence, Hammerspoon, and SSH multiplexing | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.3](bob-cli-s9.3.md) | Mac dotfiles for sync cadence, Hammerspoon, and SSH multiplexing | ◐ in_progress | small | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.4](bob-cli-s9.4.md) | Audit and apply Obsidian indexer settings in the vault | ✓ closed | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.5](bob-cli-s9.5.md) | Lock-free vault-sync precheck and vault git tuning | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.6](bob-cli-s9.6.md) | Retirement step for renamed or removed Bob plugins | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
@@ -134,10 +134,10 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15/README.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.4/README.md) | [bob-cli-s9.4](bob-cli-s9.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.5/README.md) | [bob-cli-s9.5](bob-cli-s9.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.6/README.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 0 |
@@ -150,5 +150,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:38:23 EST |
-| bob-mac-capture | [`bob-mac-capture@0f81b5c`](https://github.com/bobs-org/bob-mac-capture/commit/0f81b5ccf60ff15577ae695f7e7287dc2acf2a68) | feat(capture): refresh hidden walk marks lazily on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:39:00 EST |
+| chezmoi | [`chezmoi@7480755`](https://github.com/bbugyi200/dotfiles/commit/748075559141730e6f6a64a317649bbad7ed225e) | feat(mac-sync): add reload support and SSH multiplexing | [bob-cli-s9.3](bob-cli-s9.3.md) | 2026-11-30 10:46:25 EST |
