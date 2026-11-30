@@ -7,6 +7,18 @@
 **Created:** 2026-11-30 10:34:24 EST
 **Plan:** [202611/obsidian\_performance\_harness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Measure real Obsidian gestures by plugin on an isolated vault copy, enforce bundle and editor CPU budgets, and publish the baseline needed to complete bob-cli-s9.13.
