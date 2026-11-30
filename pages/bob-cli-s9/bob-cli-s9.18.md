@@ -24,7 +24,7 @@ acceptance: rerun the CLI benchmark (released binary vs master build) and the Ob
 - **Depends on:** [bob-cli-s9.17](bob-cli-s9.17.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.3](bob-cli-s9.3.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s9.4](bob-cli-s9.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.4](bob-cli-s9.4.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.6](bob-cli-s9.6.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.7](bob-cli-s9.7.md) ◐ · ⧖ 2026-11-30
