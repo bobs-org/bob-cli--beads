@@ -13,7 +13,7 @@ fill-token-contract: add day_span fill and open_hint fields, prove every emitted
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

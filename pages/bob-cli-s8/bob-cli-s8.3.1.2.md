@@ -20,7 +20,7 @@ linked-past-recording: add an all-link parent-line tail to x= items, resolve and
 ## Dependencies
 
 - **Depends on:** [bob-cli-s8.3.1.1](bob-cli-s8.3.1.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -33,3 +33,15 @@ linked-past-recording: add an all-link parent-line tail to x= items, resolve and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5f053ae`](https://github.com/bobs-org/bob-cli/commit/5f053ae034bb275c3009ec97e35a6df5a457e050) | feat(capture): link tasks to past recordings | [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) | 2026-11-30 09:04:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.3.1.2][1] | Need the phase scope, prior notes, and design file before continuing assigned work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md
+
+<!-- sase:referenced-by:end -->
