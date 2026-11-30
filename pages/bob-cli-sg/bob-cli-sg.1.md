@@ -34,3 +34,15 @@ bob_newline_edits: add the additive top-level `newline_edits` array to `capture-
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9ce353b`](https://github.com/bobs-org/bob-cli/commit/9ce353b8073b3b7fb91bedf9d48dcb8274613b77) | feat(capture): report newline edits that move an inline Work Log entry onto its own bullet | [bob-cli-sg.1](bob-cli-sg.1.md) | 2026-11-30 18:07:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sg.1][1] | Need the phase scope, design file, DECISIONS, and notes before continuing leftover work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.1/README.md
+
+<!-- sase:referenced-by:end -->

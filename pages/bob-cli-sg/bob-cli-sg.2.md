@@ -11,6 +11,10 @@
 
 mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed caret against a fresh parse, and apply it as one native Ctrl+J text edit. Otherwise Ctrl+J keeps its current behavior. Includes Swift tests, keyboard docs, and macOS CI.
 
+## Notes
+
+[2026-11-30T23:29:57Z · bob-cli-sg.2] PROPOSED FOLLOW-UP: Trim the mounted Mac Capture capture-panel and protocol reference pages below the 6,000-word cap — docs-check still reports 6010 and 6025 words respectively, and neither page changed in this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-sg.1](bob-cli-sg.1.md) ✓ · ⧖ 2026-11-30
@@ -19,4 +23,10 @@ mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.2/README.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6a2155f`](https://github.com/bobs-org/bob-mac-capture/commit/6a2155f0dcab8db2a33c07e1a67b4adb93b20803) | feat(capture): apply Bob newline edits on Ctrl+J | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 18:38:06 EST |
