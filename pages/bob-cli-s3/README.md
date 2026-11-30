@@ -28,7 +28,7 @@ Capture answers every "how" question with one `%` sigil: `%f` / `%f0` create a t
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-s3.1](bob-cli-s3.1.md) | One directive registry and the three latent \`%\` bugs | ✓ closed | small | 2026-11-29 | 1 | 1 |
-| [bob-cli-s3.2](bob-cli-s3.2.md) | \`%s\`, \`%z\`, and \`%p\` replace \`s:\`, \`z:\`, and \`$\` | ◐ in_progress | large | 2026-11-29 | 1 | 1 |
+| [bob-cli-s3.2](bob-cli-s3.2.md) | \`%s\`, \`%z\`, and \`%p\` replace \`s:\`, \`z:\`, and \`$\` | ✓ closed | large | 2026-11-29 | 1 | 2 |
 | [bob-cli-s3.3](bob-cli-s3.3.md) | \`%f\` and \`%f0\` fresh capture | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
 | [bob-cli-s3.4](bob-cli-s3.4.md) | Two-stage \`%\` completion with live descriptions | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
 | [bob-cli-s3.5](bob-cli-s3.5.md) | Documentation sweep and memory | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
@@ -40,7 +40,7 @@ Capture answers every "how" question with one `%` sigil: `%f` / `%f0` create a t
 flowchart TD
     n0["bob-cli-s3: Capture `%` task directives — `%f` fresh, and `%s` / `%z` / `%p` replace `s:` / `z:` / `$` [in_progress]"]
     n1["bob-cli-s3.1: One directive registry and the three latent `%` bugs [closed]"]
-    n2["bob-cli-s3.2: `%s`, `%z`, and `%p` replace `s:`, `z:`, and `$` [in_progress]"]
+    n2["bob-cli-s3.2: `%s`, `%z`, and `%p` replace `s:`, `z:`, and `$` [closed]"]
     n3["bob-cli-s3.3: `%f` and `%f0` fresh capture [in_progress]"]
     n4["bob-cli-s3.4: Two-stage `%` completion with live descriptions [in_progress]"]
     n5["bob-cli-s3.5: Documentation sweep and memory [in_progress]"]
@@ -63,7 +63,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s3.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.1/README.md) | [bob-cli-s3.1](bob-cli-s3.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md) | [bob-cli-s3.2](bob-cli-s3.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md) | [bob-cli-s3.2](bob-cli-s3.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s3.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.3/README.md) | [bob-cli-s3.3](bob-cli-s3.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.4/README.md) | [bob-cli-s3.4](bob-cli-s3.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | [bob-cli-s3.5](bob-cli-s3.5.md) | 0 |
@@ -76,3 +76,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`4757d50`](https://github.com/bobs-org/bob-cli/commit/4757d5084eaed3845e1986939c58c34f35203364) | feat(capture): centralize capture directive registry | [bob-cli-s3.1](bob-cli-s3.1.md) | 2026-11-29 15:35:28 EST |
 | bob-cli | [`98d476c`](https://github.com/bobs-org/bob-cli/commit/98d476cc3ae54cdc1f7800ab1499408795099cec) | feat(capture)!: apply %s/%p/%z task directives at either edge | [bob-cli-s3.2](bob-cli-s3.2.md) | 2026-11-29 19:21:25 EST |
+| bob-plugins | [`bob-plugins@460476d`](https://github.com/bobs-org/bob-plugins/commit/460476d895453be603be7ed09f5d1cdf15672535) | feat(navigation): teach Schedule (%s) in snooze-card same-day copy | [bob-cli-s3.2](bob-cli-s3.2.md) | 2026-11-29 19:22:11 EST |

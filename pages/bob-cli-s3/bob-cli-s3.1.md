@@ -17,7 +17,7 @@ groundwork: add the single `%` directive registry every later phase extends, and
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s3.2](bob-cli-s3.2.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s3.2](bob-cli-s3.2.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
