@@ -26,7 +26,7 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 3 |
 
 ## Commits
 
@@ -34,3 +34,16 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@0e41cee`](https://github.com/bobs-org/bob-plugins/commit/0e41ceee9bc1e5f0cb912b4492eef61746a09aa8) | feat(cabinets): switch property-card cabinet keys to -0 and -- | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 14:34:33 EST |
 | bob-plugins | [`bob-plugins@335e444`](https://github.com/bobs-org/bob-plugins/commit/335e444c21d7b92dc16d195b768df6edaf36840f) | fix(cabinets): harden picker layout and settled ladder state | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 15:03:31 EST |
+| bob-plugins | [`bob-plugins@f7a7892`](https://github.com/bobs-org/bob-plugins/commit/f7a7892879e3b1fd2c10305ca9cc59d298eb8816) | test(cabinets): ignore hidden footer keys in viewport probe | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 15:19:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.3--1][1] | Need the phase scope, prior notes, and design file before continuing acceptance fixes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md
+
+<!-- sase:referenced-by:end -->
