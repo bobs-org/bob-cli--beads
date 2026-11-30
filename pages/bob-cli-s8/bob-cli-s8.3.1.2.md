@@ -41,7 +41,9 @@ linked-past-recording: add an all-link parent-line tail to x= items, resolve and
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.3.1.2][1] | Need the phase scope, prior notes, and design file before continuing assigned work | 3 |
+| read-by | [agent:bob-cli-s8.3.1.3][2] | Check phase notes for prior work and sibling state | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
 
 <!-- sase:referenced-by:end -->

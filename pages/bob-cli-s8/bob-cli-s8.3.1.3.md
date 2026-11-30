@@ -26,7 +26,7 @@ fill-completion: add whole-gap picker rows from the shared resolver and existing
 ## Dependencies
 
 - **Depends on:** [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.3.1.4](bob-cli-s8.3.1.4.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.3.1.4](bob-cli-s8.3.1.4.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -39,3 +39,15 @@ fill-completion: add whole-gap picker rows from the shared resolver and existing
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e726d46`](https://github.com/bobs-org/bob-cli/commit/e726d467e576e9145c5406423f50d27d19ed370e) | feat(capture): complete whole-gap clock pins and x= link tails | [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) | 2026-11-30 13:38:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.3.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
+
+<!-- sase:referenced-by:end -->
