@@ -28,13 +28,14 @@ mail-observer: in bob-plugins, stop the whole-vault gmail list refresh firing on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8ab7f02`](https://github.com/bobs-org/bob-cli/commit/8ab7f0282a0837f26becc7f1d967ede1a97c5281) | docs(mail-link-marks): note the minute freshness window for activation revalidation | [bob-cli-s9.2](bob-cli-s9.2.md) | 2026-11-30 10:53:23 EST |
+| bob-plugins | [`bob-plugins@443f9e7`](https://github.com/bobs-org/bob-plugins/commit/443f9e7eb707265dbdf9086780b55600b2a7dfa6) | feat(mail-observer): gate gmail receipt refresh and scope the Find-panel observer | [bob-cli-s9.2](bob-cli-s9.2.md) | 2026-11-30 10:54:04 EST |
 
 <!-- sase:referenced-by:start -->
 
