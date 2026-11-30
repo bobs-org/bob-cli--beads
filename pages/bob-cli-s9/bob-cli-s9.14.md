@@ -11,6 +11,10 @@
 
 plugin-background: fix the relation index's per-chunk publish storm, route all synchronous config.yml reads through one mtime-keyed loader, stop always-on short timers, and defer refresh lanes while a vault write burst (sync or tick) is in progress.
 
+## Notes
+
+[2026-11-30T16:38:17Z · 1ib--code] GUARD (breakage review): If the shared minute ticker idles while the window is hidden, visibility or focus restoration must fire exactly one immediate catch-up tick. Cover Today, snooze, freshness, and the midnight bob periods ensure with a fake-timer test that hides before midnight and shows after. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ◐ · ⧖ 2026-11-30

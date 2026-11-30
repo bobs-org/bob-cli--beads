@@ -11,6 +11,10 @@
 
 plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding decorations on pure selection changes, and fold the per-line mark plugins into shared passes, guided by the harness attribution and enforced by its keystroke budget.
 
+## Notes
+
+[2026-11-30T16:50:20Z · 1ib--code] Dataview pills are on by Bryan's approved dataview_pills = restore decision: keep prettyRenderInlineFieldsInLivePreview true, measure editor budgets with pills enabled, and do not turn them off as a performance lever without asking Bryan.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ◐ · ⧖ 2026-11-30

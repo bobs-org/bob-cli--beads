@@ -11,6 +11,10 @@
 
 cache-notes: extend the cache with note-level fact namespaces (frontmatter and roles, project scan, ref rows, gmail receipts, stats task records, capture targets) and migrate every benchmarked scanning command still well above the stat-walk floor.
 
+## Notes
+
+[2026-11-30T16:38:08Z · 1ib--code] GUARD (breakage review): Every note-level cache namespace added here must include the running build identity; a different binary with the same CARGO_PKG_VERSION must not trust its facts. Add a cross-binary test for every consumer. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30

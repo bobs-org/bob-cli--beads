@@ -11,6 +11,10 @@
 
 cache-core: build one content-keyed per-file fact cache in the bob CLI cache directory (stat inventory, fingerprints, racy-entry rule, versioned namespaces, atomic best-effort writes, BOB_NO_CACHE bypass) and move the Tasks index onto it with differential tests proving cached equals uncached.
 
+## Notes
+
+[2026-11-30T16:38:03Z · 1ib--code] GUARD (breakage review): Every cache namespace must fingerprint the running build, so binaries with the same CARGO_PKG_VERSION never trust one another's facts. Prefer current_exe stat identity (size, mtime_ns, inode where available). Add a differential test that writes facts with this binary and proves a copy at another path rebuilds them. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.10](bob-cli-s9.10.md) ◐ · ⧖ 2026-11-30

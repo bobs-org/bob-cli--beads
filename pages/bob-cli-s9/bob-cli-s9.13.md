@@ -15,6 +15,8 @@ perf-harness: in bob-plugins, profile real Obsidian under xvfb against a private
 
 [2026-11-30T15:33:05Z · bob-cli-s9.13] Planning-only checkpoint: checked the phase notes and clean bob-plugins HEAD 460476d8; no prior implementation of this phase is present. Reused startup-smoke/CDP and CPU-test infrastructure in a validated three-phase child epic: profiler and budgets independently, then real-vault baseline evidence. The ledger harness currently omits ViewPlugin, so the new CPU gate must prove extension registration and update coverage. Athena Node 20.19.2 supports the existing CDP client with --experimental-websocket. No production files changed and the phase is not complete. Child-epic land must verify the evidence and epic-symbol cleanup before closing bob-cli-s9.13; never close bob-cli-s9.
 
+[2026-11-30T16:50:29Z · 1ib--code] Dataview pills are on by Bryan's approved dataview_pills = restore decision: keep prettyRenderInlineFieldsInLivePreview true, measure plugin budgets with pills enabled, and do not turn them off as a performance lever without asking Bryan.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.14](bob-cli-s9.14.md) ◐ · ⧖ 2026-11-30

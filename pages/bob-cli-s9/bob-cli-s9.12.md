@@ -11,6 +11,10 @@
 
 tick-gates: let bob tick skip the projects and tasks steps when their input fingerprint is unchanged and no time boundary they read has passed, with date, config, settings, and a periodic full run invalidating the shortcut, and investigate the no-change refs full scan.
 
+## Notes
+
+[2026-11-30T16:38:12Z · 1ib--code] GUARD (breakage review): task reconcile next_boundary must include each open off-clock Event Task's buffered end (end + after), per decisions:event-buffers-widen-the-span and decisions:ended-off-clock-events-settle. Keep tests/cli/tick_time_boundaries.rs passing unmodified; add a unit test that fails when a reconcile or projects-sync clock read has no matching boundary kind. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.11](bob-cli-s9.11.md) ◐ · ⧖ 2026-11-30

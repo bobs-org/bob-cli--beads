@@ -25,11 +25,21 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, ungated plugin refreshes, subprocess storms, and lock waits: scanning bob commands run several times faster when the cache is warm, one save or note switch no longer triggers whole-vault work, the renderer stays within enforced performance budgets, and background sync and tick no longer hold the shared lock while idle.
 
+## Notes
+
+[2026-11-30T16:38:30Z · 1ib--code] DISCOVERED ISSUE: s9.1 bench_scans --cold currently removes the caller's real ~/.cache/bob-cli, which holds live Bob CLI state. This breakage-guard tale gives each binary a private cache and tests that user caches survive; no s9.1 follow-up is needed unless that repair finds another failure. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
+[2026-11-30T16:38:35Z · 1ib--code] DISCOVERED ISSUE: s9.5's precheck invokes Git with optional locks enabled, so git status can refresh or lock the shared index during another writer's cycle. This breakage-guard tale runs only the precheck with GIT_OPTIONAL_LOCKS=0; no s9.5 follow-up is needed unless verification finds another failure. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
+[2026-11-30T16:38:39Z · 1ib--code] DISCOVERED ISSUE: s9.5's no-work status writer can clear a pending task-loss record written after the precheck snapshot. This breakage-guard tale uses compare-and-skip and falls through to the locked cycle when status changed; no s9.5 follow-up is needed unless verification finds another failure. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
+[2026-11-30T16:38:44Z · 1ib--code] DISCOVERED ISSUE: s9.3 added GitHub SSH multiplexing without keepalives, so a dead TCP path can stall every call through the shared master. This breakage-guard tale adds bounded keepalives and connection timeout to the shared host block; no s9.3 follow-up is needed unless verification finds another failure. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-s9.1](bob-cli-s9.1.md) | Scan benchmark harness and the DATE=gdate clock fix | ◐ in_progress | medium | 2026-11-30 | 1 | 1 |
+| [bob-cli-s9.1](bob-cli-s9.1.md) | Scan benchmark harness and the DATE=gdate clock fix | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.10](bob-cli-s9.10.md) | Move the remaining scanning commands onto the shared cache | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.11](bob-cli-s9.11.md) | Shrink reconcile's lock window and make lock waits observable | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.12](bob-cli-s9.12.md) | Dirty-input gates for no-change tick steps | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
@@ -39,11 +49,11 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.16](bob-cli-s9.16.md) | Dependency gestures and the freshness memo | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.17](bob-cli-s9.17.md) | Lazy hidden-panel walk refresh in Mac Capture | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.18](bob-cli-s9.18.md) | Before/after acceptance and follow-up triage | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
-| [bob-cli-s9.2](bob-cli-s9.2.md) | Gate the Gmail receipt refresh and scope the Find-panel observer | ✓ closed | medium | 2026-11-30 | 1 | 2 |
+| [bob-cli-s9.2](bob-cli-s9.2.md) | Gate the Gmail receipt refresh and scope the Find-panel observer | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.3](bob-cli-s9.3.md) | Mac dotfiles for sync cadence, Hammerspoon, and SSH multiplexing | ✓ closed | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.4](bob-cli-s9.4.md) | Audit and apply Obsidian indexer settings in the vault | ✓ closed | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.5](bob-cli-s9.5.md) | Lock-free vault-sync precheck and vault git tuning | ✓ closed | medium | 2026-11-30 | 1 | 2 |
-| [bob-cli-s9.6](bob-cli-s9.6.md) | Retirement step for renamed or removed Bob plugins | ✓ closed | medium | 2026-11-30 | 1 | 2 |
+| [bob-cli-s9.6](bob-cli-s9.6.md) | Retirement step for renamed or removed Bob plugins | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.7](bob-cli-s9.7.md) | One task index per command and aligned task-index exclusions | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.8](bob-cli-s9.8.md) | Remove repeated note scans in props, ref list, and gmail list | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.9](bob-cli-s9.9.md) | Shared incremental vault cache with the Tasks index as first consumer | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -53,11 +63,11 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 ```mermaid
 flowchart TD
     n0["bob-cli-s9: Make Bob operations in Obsidian fast on the 8 GB MacBook [in_progress]"]
-    n1["bob-cli-s9.1: Scan benchmark harness and the DATE=gdate clock fix [in_progress]"]
+    n1["bob-cli-s9.1: Scan benchmark harness and the DATE=gdate clock fix [closed]"]
     n2["bob-cli-s9.10: Move the remaining scanning commands onto the shared cache [in_progress]"]
     n3["bob-cli-s9.11: Shrink reconcile's lock window and make lock waits observable [in_progress]"]
     n4["bob-cli-s9.11.1: Shorten reconcile locking and expose lock contention [in_progress]"]
-    n5["bob-cli-s9.11.1.1: Instrument the shared maintenance lock and unify bounded polling [in_progress]"]
+    n5["bob-cli-s9.11.1.1: Instrument the shared maintenance lock and unify bounded polling [closed]"]
     n6["bob-cli-s9.11.1.2: Make reconcile consume a complete captured read set [in_progress]"]
     n7["bob-cli-s9.11.1.3: Move planning outside the lock and integrate responsive retries [in_progress]"]
     n8["bob-cli-s9.11.1.4: Verify the contract and measure lock-hold improvements [in_progress]"]
@@ -152,7 +162,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.1.md) | [bob-cli-s9.1](bob-cli-s9.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10/README.md) | [bob-cli-s9.10](bob-cli-s9.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.3/README.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | [bob-cli-s9.11.1.4](bob-cli-s9.11.1.4.md) | 0 |
@@ -160,7 +170,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.12/README.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) | [bob-cli-s9.13](bob-cli-s9.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.3/README.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.land/README.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
@@ -168,11 +178,11 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.4/README.md) | [bob-cli-s9.4](bob-cli-s9.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md) | [bob-cli-s9.5](bob-cli-s9.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md) | [bob-cli-s9.7](bob-cli-s9.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md) | [bob-cli-s9.8](bob-cli-s9.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.9/README.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |
@@ -185,12 +195,10 @@ flowchart TD
 | bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | [bob-cli-s9.17](bob-cli-s9.17.md) | 2026-11-30 10:38:23 EST |
 | bob-cli | [`2bdc826`](https://github.com/bobs-org/bob-cli/commit/2bdc8265af18d1bbad6d96fefaf97be8409f5732) | feat(vault-sync): avoid the maintenance lock when current | [bob-cli-s9.5](bob-cli-s9.5.md) | 2026-11-30 10:49:20 EST |
 | bob-cli | [`8ab7f02`](https://github.com/bobs-org/bob-cli/commit/8ab7f0282a0837f26becc7f1d967ede1a97c5281) | docs(mail-link-marks): note the minute freshness window for activation revalidation | [bob-cli-s9.2](bob-cli-s9.2.md) | 2026-11-30 10:53:23 EST |
-| bob-plugins | [`bob-plugins@443f9e7`](https://github.com/bobs-org/bob-plugins/commit/443f9e7eb707265dbdf9086780b55600b2a7dfa6) | feat(mail-observer): gate gmail receipt refresh and scope the Find-panel observer | [bob-cli-s9.2](bob-cli-s9.2.md) | 2026-11-30 10:54:04 EST |
 | bob-cli | [`9c30068`](https://github.com/bobs-org/bob-cli/commit/9c300684af088a0ed6d5edb65f4267c4651d5d1b) | fix(vault-sync): satisfy precheck clippy lint | [bob-cli-s9.5](bob-cli-s9.5.md) | 2026-11-30 10:58:09 EST |
-| bob-plugins | [`bob-plugins@3494568`](https://github.com/bobs-org/bob-plugins/commit/349456833baf38284905495c3263cbeb93cfde46) | feat(perf): enforce plugin bundle ceilings and synthetic editor-update CPU budgets | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 2026-11-30 10:59:35 EST |
 | bob-cli | [`36a3ef6`](https://github.com/bobs-org/bob-cli/commit/36a3ef602e99cebb892e783978c714ddb69f93a6) | perf(scans): benchmark read-only commands and cache clock setup | [bob-cli-s9.1](bob-cli-s9.1.md) | 2026-11-30 11:03:43 EST |
 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:29:47 EST |
-| bob-plugins | [`bob-plugins@749e4ee`](https://github.com/bobs-org/bob-plugins/commit/749e4eee5cf29f9498e24e155ee8aaa167f453a6) | feat(plugins): list bob-copy-chips in retired-plugins.json | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:30:37 EST |
+| bob-cli | [`b0df92e`](https://github.com/bobs-org/bob-cli/commit/b0df92e7df8ea1a06837c38a0025f708945a556f) | feat(lock): instrument maintenance lock and unify polling | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 2026-11-30 11:52:48 EST |
 
 <!-- sase:referenced-by:start -->
 

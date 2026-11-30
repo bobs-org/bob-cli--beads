@@ -11,6 +11,10 @@
 
 plugin-gestures: replace the serial full-vault cachedRead loops in dependency-edit gestures with prefiltered warm candidate notes, and make the freshness memo recompute only files that changed.
 
+## Notes
+
+[2026-11-30T16:38:21Z · 1ib--code] GUARD (breakage review): A metadataCache prefilter that finds no candidate for a requested id or block must fall back to the full content read (open buffers, then vault.cachedRead), including the cycler 120/130/135 paths. Test an id present in file content but missing from stale metadataCache and prove the gesture still writes. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ◐ · ⧖ 2026-11-30

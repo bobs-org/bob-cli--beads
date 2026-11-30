@@ -11,9 +11,13 @@
 
 acceptance: rerun the CLI benchmark (released binary vs master build) and the Obsidian harness against their baselines, confirm the vault settings survived Mac Obsidian, and record follow-ups, including whether the deferred daemon option's reopen condition is met.
 
+## Notes
+
+[2026-11-30T16:38:26Z · 1ib--code] GUARD (breakage review): Acceptance must verify the private per-binary bench cache, the s9.5 precheck optional-lock and status compare-and-skip guards, effective SSH keepalives for both hosts, the unmodified tick_time_boundaries regression, s9.14 catch-up and s9.16 stale-cache fallback tests, and Dataview pills matching Bryan's restore decision. Record each result and note the two s9.4 items still awaiting Bryan. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
+
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.10](bob-cli-s9.10.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.11](bob-cli-s9.11.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.12](bob-cli-s9.12.md) ◐ · ⧖ 2026-11-30
