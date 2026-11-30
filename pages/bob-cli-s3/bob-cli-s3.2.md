@@ -18,17 +18,28 @@ migrate: lex the three line-owned task directives at either line edge into the e
 ## Dependencies
 
 - **Depends on:** [bob-cli-s3.1](bob-cli-s3.1.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s3.3](bob-cli-s3.3.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s3.3](bob-cli-s3.3.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md) | [bob-cli-s3.2](bob-cli-s3.2.md) | 2 |
+| [bbugyi200.apollo.bob-cli-s3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md) | [bob-cli-s3.2](bob-cli-s3.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`98d476c`](https://github.com/bobs-org/bob-cli/commit/98d476cc3ae54cdc1f7800ab1499408795099cec) | feat(capture)!: apply %s/%p/%z task directives at either edge | [bob-cli-s3.2](bob-cli-s3.2.md) | 2026-11-29 19:21:25 EST |
-| bob-plugins | [`bob-plugins@460476d`](https://github.com/bobs-org/bob-plugins/commit/460476d895453be603be7ed09f5d1cdf15672535) | feat(navigation): teach Schedule (%s) in snooze-card same-day copy | [bob-cli-s3.2](bob-cli-s3.2.md) | 2026-11-29 19:22:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s3.2--2][1] | Confirm phase scope is complete before closing on host commit | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md
+
+<!-- sase:referenced-by:end -->
