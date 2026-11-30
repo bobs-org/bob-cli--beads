@@ -7,6 +7,18 @@
 **Created:** 2026-11-30 04:07:06 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202611/gap_time.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every day's untracked time — the minutes between the first Pomodoro's start and the last one's end that no session covers — becomes Gap Time: one bob-computed, read-only measure with a live open gap, painted as the same calm day ribbon (sessions as beads, gaps as bare thread) in the Day Strip, period Stats Strips, the Stats Dash, the capture panel's idle view, and the menu bar; every gap carries a clock-pinned x= fill token that records the whole gap in one capture, so tracked time can actually rise.
@@ -15,7 +27,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-s8.1](bob-cli-s8.1.md) | bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-s8.1](bob-cli-s8.1.md) | bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract | ◐ in_progress | large | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.12](bob-cli-s8.12.md) | memory: Gap Time glossary strand, strand corrections, and decision records | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
@@ -78,7 +90,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.1.md) | [bob-cli-s8.1](bob-cli-s8.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.1.md) | [bob-cli-s8.1](bob-cli-s8.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.10/README.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | [bob-cli-s8.12](bob-cli-s8.12.md) | 0 |
@@ -97,3 +109,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b84f940`](https://github.com/bobs-org/bob-cli/commit/b84f9404ac709fa8074a0a5409e98c08ca123351) | feat(settle): settle events on buffered span via EventSpan::buffered | [bob-cli-s8.2](bob-cli-s8.2.md) | 2026-11-30 04:34:34 EST |
+| bob-cli | [`56e7e16`](https://github.com/bobs-org/bob-cli/commit/56e7e161261d0cde8296e49690c86b09e4fe8c54) | feat(day-span): add pure Gap Time engine, conformance vectors, and contract | [bob-cli-s8.1](bob-cli-s8.1.md) | 2026-11-30 05:36:03 EST |

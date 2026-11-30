@@ -30,3 +30,15 @@ settle-buffers: make reconcile settle ended off-clock Event Tasks on the [buffer
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b84f940`](https://github.com/bobs-org/bob-cli/commit/b84f9404ac709fa8074a0a5409e98c08ca123351) | feat(settle): settle events on buffered span via EventSpan::buffered | [bob-cli-s8.2](bob-cli-s8.2.md) | 2026-11-30 04:34:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.2/README.md
+
+<!-- sase:referenced-by:end -->
