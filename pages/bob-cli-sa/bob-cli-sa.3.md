@@ -11,6 +11,10 @@
 
 minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` through the resolver with the preview promise, wire both previews, update tooltips, commands, unit and e2e key sequences, then run the gates and deploy.
 
+## Notes
+
+[2026-11-30T19:31:19Z · bob-cli-sa.3] PROPOSED FOLLOW-UP: Refresh generated docs/reference/glossary.md — npm run docs:check reached lint successfully but found generated drift at clean bob-cli docs checkout 94dcc0dc; bob-cli-sa.5 owns glossary and generated docs.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-sa.2](bob-cli-sa.2.md) ✓ · ⧖ 2026-11-30
@@ -20,4 +24,10 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.3/README.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@0e41cee`](https://github.com/bobs-org/bob-plugins/commit/0e41ceee9bc1e5f0cb912b4492eef61746a09aa8) | feat(cabinets): switch property-card cabinet keys to -0 and -- | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 14:34:33 EST |

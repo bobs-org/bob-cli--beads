@@ -33,3 +33,15 @@ preview-surfaces: replace the footer's regex round-trip with a typed cabinets pa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d2f141b`](https://github.com/bobs-org/bob-plugins/commit/d2f141baf36e621c39b250438c3b3b4c68848a50) | feat(ledger-tools): add typed cabinet footer payload and dormant -- target paint | [bob-cli-sa.2](bob-cli-sa.2.md) | 2026-11-30 13:24:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.2][1] | Need the phase scope, notes, design file, and epic DECISIONS | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.2/README.md
+
+<!-- sase:referenced-by:end -->
