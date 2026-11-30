@@ -25,10 +25,16 @@ docs: rewrite every bob-cli doc page that teaches `s:`, `z:`, or `$` for the `%`
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | [bob-cli-s3.5](bob-cli-s3.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | [bob-cli-s3.5](bob-cli-s3.5.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`946d245`](https://github.com/bobs-org/bob-cli/commit/946d245c3f6a219621f9772899a6d69fa3fa0e4e) | docs(s3.5): sweep docs and memory to the % capture-directive family | [bob-cli-s3.5](bob-cli-s3.5.md) | 2026-11-29 23:53:18 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s3.5][1] | Need full bead with notes | 6 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md
+
+<!-- sase:referenced-by:end -->

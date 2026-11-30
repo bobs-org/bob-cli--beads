@@ -23,7 +23,7 @@ complete: grouped Stage 1 `%` rows plus Stage 2 rows for `%f`, `%s`, `%z`, and `
 
 - **Depends on:** [bob-cli-s3.3](bob-cli-s3.3.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s3.5](bob-cli-s3.5.md) ✓ · ⧖ 2026-11-29
-- **Blocks:** [bob-cli-s3.6](bob-cli-s3.6.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [bob-cli-s3.6](bob-cli-s3.6.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
