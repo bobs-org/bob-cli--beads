@@ -31,7 +31,7 @@ On every property card, a first `-` arms one cabinet pick that shows on the card
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sa.1](bob-cli-sa.1.md) | Ladder resolver, heading memory, and two listener/keycap fixes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sa.2](bob-cli-sa.2.md) | Typed footer payload and on-card target painting | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-sa.3](bob-cli-sa.3.md) | The atomic -0 / -- grammar switch | ◐ in_progress | medium | 2026-11-30 | 1 | 1 |
+| [bob-cli-sa.3](bob-cli-sa.3.md) | The atomic -0 / -- grammar switch | ◐ in_progress | medium | 2026-11-30 | 1 | 2 |
 | [bob-cli-sa.4](bob-cli-sa.4.md) | Docs rewrite and per-family live acceptance | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
 | [bob-cli-sa.5](bob-cli-sa.5.md) | Glossary strands and generated bob-cli docs | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 
@@ -62,7 +62,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sa.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md) | [bob-cli-sa.1](bob-cli-sa.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.2/README.md) | [bob-cli-sa.2](bob-cli-sa.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.4/README.md) | [bob-cli-sa.4](bob-cli-sa.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | [bob-cli-sa.5](bob-cli-sa.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.land/README.md) | [bob-cli-sa](README.md) | 0 |
@@ -74,6 +74,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@87f352b`](https://github.com/bobs-org/bob-plugins/commit/87f352b5bb58036a31153607bb607e59c3443467) | feat(ledger-tools): add cabinet ladder resolver with settle overlay and tests | [bob-cli-sa.1](bob-cli-sa.1.md) | 2026-11-30 13:04:12 EST |
 | bob-plugins | [`bob-plugins@d2f141b`](https://github.com/bobs-org/bob-plugins/commit/d2f141baf36e621c39b250438c3b3b4c68848a50) | feat(ledger-tools): add typed cabinet footer payload and dormant -- target paint | [bob-cli-sa.2](bob-cli-sa.2.md) | 2026-11-30 13:24:42 EST |
 | bob-plugins | [`bob-plugins@0e41cee`](https://github.com/bobs-org/bob-plugins/commit/0e41ceee9bc1e5f0cb912b4492eef61746a09aa8) | feat(cabinets): switch property-card cabinet keys to -0 and -- | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 14:34:33 EST |
+| bob-plugins | [`bob-plugins@335e444`](https://github.com/bobs-org/bob-plugins/commit/335e444c21d7b92dc16d195b768df6edaf36840f) | fix(cabinets): harden picker layout and settled ladder state | [bob-cli-sa.3](bob-cli-sa.3.md) | 2026-11-30 15:03:31 EST |
 
 <!-- sase:referenced-by:start -->
 
