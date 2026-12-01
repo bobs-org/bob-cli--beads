@@ -36,3 +36,15 @@ preview-rows: add an additive `preview_rows[]` ({text, depth, role}) to every ca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ee2dd35`](https://github.com/bobs-org/bob-cli/commit/ee2dd35e8cf18fbf2819444baef54b6992228c82) | feat(capture): add exact preview rows to capture JSON | [bob-cli-sr.3](bob-cli-sr.3.md) | 2026-12-01 14:20:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.3][1] | Verify the formatter follow-up note was recorded | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.3/README.md
+
+<!-- sase:referenced-by:end -->

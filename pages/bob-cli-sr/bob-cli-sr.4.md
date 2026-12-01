@@ -20,4 +20,4 @@ mac-preview-rows: in bob-mac-capture, prefer `preview_rows` over stitching, rend
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.4/README.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
