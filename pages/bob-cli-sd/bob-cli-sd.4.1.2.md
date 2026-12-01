@@ -18,7 +18,7 @@ policy: implement ordered label moves with target eligibility, stay reasons, id 
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -31,3 +31,15 @@ policy: implement ordered label moves with target eligibility, stay reasons, id 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a831177`](https://github.com/bobs-org/bob-cli/commit/a831177ce432fc75949afa3d814f3c12e70556ed) | feat(dependent-moves): implement moving-label planning and frozen MOVED records | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 2026-11-30 20:42:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.4.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md
+
+<!-- sase:referenced-by:end -->
