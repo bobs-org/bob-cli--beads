@@ -37,7 +37,7 @@ PROPOSED FOLLOW-UP: retry bob plugins sync after 1ib--2 lands the workspace-17 l
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

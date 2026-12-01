@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/remaining_note_caches.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/remaining_note_caches.md
 
@@ -37,14 +37,16 @@ Complete bob-cli-s9.10 with verified incremental note consumers, unchanged outpu
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-s9.10.1.2][1] | Need parent epic scope for snapshot-facts work | 1 |
-| read-by | [agent:bob-cli-s9.10.1.3][2] | Need parent epic DECISIONS that govern project-facts | 2 |
-| read-by | [agent:bob-cli-s9.10.1.5][3] | Need parent epic scope and design | 1 |
-| read-by | [agent:bob-cli-s9.10.1.6--1][4] | Need the parent epic's governing decisions and acceptance requirements for this phase | 1 |
+| read-by | [agent:bob-cli-s8.8--7][1] | Assess whether the reconcile clock-boundary test flake belongs to this cache epic | 1 |
+| read-by | [agent:bob-cli-s9.10.1.2][2] | Need parent epic scope for snapshot-facts work | 1 |
+| read-by | [agent:bob-cli-s9.10.1.3][3] | Need parent epic DECISIONS that govern project-facts | 2 |
+| read-by | [agent:bob-cli-s9.10.1.5][4] | Need parent epic scope and design | 1 |
+| read-by | [agent:bob-cli-s9.10.1.6--1][5] | Need the parent epic's governing decisions and acceptance requirements for this phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s8.8.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md
 
 <!-- sase:referenced-by:end -->

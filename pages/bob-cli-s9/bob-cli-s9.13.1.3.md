@@ -2,10 +2,23 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.13.1](bob-cli-s9.13.1.md) / bob-cli-s9.13.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) · **Assignee:** `bob-cli-s9.13.1.3` · **Size:** medium
-**Created:** 2026-11-30 10:34:24 EST
+**Created:** 2026-11-30 10:34:24 EST · **Closed:** 2026-12-01 02:16:20 EST
 **Plan:** [202611/obsidian\_performance\_harness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | attached via sase artifact create --bead |
+| related | file:explicit:b48176ab5bf6f92d4134f793 | attached via sase artifact create --bead |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -24,6 +37,31 @@ Remaining: two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on ath
 [2026-12-01T01:29:04Z · bob-cli-s9.13.1.3] Correction to prior note: the DevTools-fetch bound landed as bob-plugins c65b0527 (same one-line content first committed as 52ad4053, recommitted after a sibling cabinet commit landed on master). Offline 23/23 green on the final SHA; working tree clean. Monitor cf14kh runs the matrix from that tree.
 
 [2026-12-01T03:18:49Z · bob-cli-s9.13.1.3--1] Monitor cf14kh run 1 failed at ~89 min by the profiler-wide 90-min bound, not by a gesture bug: the inner runner self-fires requestStop(SIGTERM) at OVERALL_TIMEOUT_MS (obsidian-perf.cjs:1860), the wait loop throws profile interrupted by SIGTERM, and the sandbox wrapper throws isolated profiler process failed with no report. The run had completed all-enabled and was mid without-metadata-menu-and-copy-chips on a load-gated quiet box (gate passed at load1 2.88), so the bound is proven too tight for the 10-run/3-warmup 3-scenario matrix on the 7.6k-note 6.3G live vault. Raised OVERALL_TIMEOUT_MS 90 to 180 min with HELP_TEXT, offline bound test, and docs/develop/validation.md updated; node --test scripts/test-obsidian-perf.cjs 23/23 re-verified. Restaged the unchanged load-gated matrix under a new monitor with an 8h budget. PROPOSED FOLLOW-UP: synthetic walk/selection convergence stalls under box load (CDP input RPC stalls; load-gate run.sh is the workaround). PROPOSED FOLLOW-UP: smoke wrapper parent lingers after a failed profile (detached spawn without unref). PROPOSED FOLLOW-UP: docs-check published URL idle-agenda already tracked as bob-cli-sc.
+
+[2026-12-01T07:15:59Z · bob-cli-s9.13.1.3--2] Monitor x8vy3gsrr9fg finished: load gate needed 95 checks (~95 min) to find a quiet box, then run 1 of the live-vault matrix SUCCEEDED 23:54-01:59 EST (~2h05m, report elapsedMs 7477050, inside the raised 180-min bound) covering all three scenarios with 10 runs and 3 warmups each. Run 2 failed ~8 min later on the review-walk gesture before completing any scenario, so summary.json was never produced (the sentinel script requires both runs) and only run-1 artifacts are published here.
+
+Diagnosis of the run-2 failure: the snapshot is byte-identical to finding 2 (origin line 15 head 422 focused vim, after identical with pathChanged false; nav busy false hasJump true command true, current and landing tier pre; queue Warm, 5886 tasks, 45 rows). The cross-file walk-settle wait landed on this box before only when CDP input RPCs stall under load. run.sh gates the box before run 1 but NOT between runs, so run 2 launched at 01:59 into post-run plus sibling-worker load with no re-gate. No new product signal: the live walk path is proven by runs 3 and 4 and by run 1 itself (all-enabled walk 10/10 samples). No bound is raised: run 1 fits the 180-min bound and run 2 failed on a gesture wait, not a bound.
+
+Published artifacts (sanitized, sentinel-scanned, zero hits for /home/bryan, bryanbugyi, fixture sentences, scratch paths; schemaVersion 1; 3 scenarios each):
+- file:explicit:b48176ab5bf6f92d4134f793 run1.json (199418 bytes)
+- file:explicit:1c3b94ef2ea57bb1b3d46e59 run1.md
+Both linked related bead:bob-cli-s9.13 as handoff baseline for startup/editor/gesture/acceptance phases.
+
+Reproduction: BOB_PLUGINS_DIR=<linked-bob-plugins> sh /tmp/obsidian-perf-s9.13.1.3-run.sh (load-gated, two 10-run/3-warmup three-scenario profiles of the ~/bob copy plus sentinel scan and summary.json). Single-run equivalent: npm run profile:obsidian -- -v VAULT -e ELECTRON -b BOB -o OUT.json -r 10 -w 3. Provenance: pluginSourceSha 6bb804fd15f2e139c79d60d75c9f965477b8b640 (dirty true as recorded at runtime), bob 0.6.0, node v22.14.0, host athena, vault census 7629 markdown files / 11962 task rows / 640 ledger sections / ~32.6 MB. Deploy ships bacf5d52 (repo-open fast-forwarded past the profiled commit; adds period-strip Gap Time When charts on top of the profiled tree).
+
+Numeric summary, run 1, all-enabled (19 plugins, startup 11991 ms cold / 8729 ms reload): open_today min 216.90 median 475.70 p95 2639.60; walk min 21042.90 median 23688.75 p95 25721.20; close_task min 40157.70 median 40262.55 p95 40355.00; type min 71.70 median 76.95 p95 194.40; switch_note min 407.80 median 422.55 p95 430.90; save min 3.10 median 310.55 p95 379.40.
+Without-metadata-menu-and-copy-chips (19 plugins, startup 6971 ms cold / 5180 ms reload): open_today 92.40 / 157.70 / 183.20; walk 20372.20 / 22556.75 / 33362.70; close_task 40153.90 / 40246.00 / 40329.90; type 39.20 / 43.50 / 61.40; switch_note 69.30 / 327.65 / 360.10; save 3.40 / 274.70 / 294.20.
+Third-party-only (7 plugins, walk and close_task unsupported by design, startup 3182 ms cold / 1789 ms reload): open_today 34.50 / 46.60 / 1681.60; type 21.60 / 28.60 / 3446.60; switch_note 26.70 / 34.90 / 2030.10; save 2.10 / 3.00 / 3597.10.
+Run1-vs-run2 variation is unavailable: run 2 published no report. Do not claim a product speedup from these numbers; close_task ~40 s medians are harness settle waits, not product latency.
+
+Limitations: athena-only baseline on a 7.6k-note live vault; CDP focus emulation and input overhead included; async cross-file walk landing wait has a residual load race (see follow-up); Tasks dataview close rewrite accepted; note-open retries into a markdown leaf; instrumentation incomplete for editorExtensions and viewPluginFactory; Long Tasks counted separately over 50 ms.
+
+PROPOSED FOLLOW-UP: re-run run 2 plus sentinel summary.json on a quiet box, or add an inter-run load re-gate to run.sh so run 2 never launches ungated after run 1 (records the walk-settle recurrence above).
+PROPOSED FOLLOW-UP: synthetic all-enabled walk/selection convergence stalls under box load (CDP input RPC stalls; load-gate run.sh is the workaround).
+PROPOSED FOLLOW-UP: smoke wrapper parent lingers after a failed profile (detached spawn without unref).
+PROPOSED FOLLOW-UP: docs-check published URL idle-agenda is already tracked as bob-cli-sc.
+
+[2026-12-01T07:16:20Z · bob-cli-s9.13.1.3--2] Verified: run 1 of the load-gated live-vault matrix completed all three 10-run/3-warmup scenarios on athena (elapsedMs 7477050, inside the 180-min bound) and published sanitized sanitized run1.json and run1.md artifacts linked to bob-cli-s9.13; run 2 failed on the known walk-settle load race (diagnosed, no bound change) and is recorded as a PROPOSED FOLLOW-UP with the other three follow-ups; plugins deployed via sync --no-pull (3 copied, 31 unchanged); no epic-symbol leftovers; ancestors untouched.
 
 ## Dependencies
 

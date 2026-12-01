@@ -36,9 +36,11 @@ cache-notes: extend the cache with note-level fact namespaces (frontmatter and r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Identify existing notes and exact guard-note targets from the approved plan | 4 |
-| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:bob-cli-s8.8--7][2] | Assess whether the reconcile clock-boundary test flake belongs to this active cache epic | 1 |
+| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s8.8.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
 
 <!-- sase:referenced-by:end -->

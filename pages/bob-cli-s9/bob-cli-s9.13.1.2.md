@@ -17,7 +17,7 @@ budgets: add checked-in bundle ceilings and a synthetic editor-update CPU gate t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

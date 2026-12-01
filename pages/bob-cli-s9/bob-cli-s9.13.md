@@ -7,6 +7,19 @@
 **Created:** 2026-11-30 10:22:04 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
+| related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+<!-- sase:links:end -->
+
 ## Description
 
 perf-harness: in bob-plugins, profile real Obsidian under xvfb against a private scratch copy of the vault to attribute gesture cost by plugin, and add bundle-size ceilings and a synthetic-keystroke CPU budget to npm test.
