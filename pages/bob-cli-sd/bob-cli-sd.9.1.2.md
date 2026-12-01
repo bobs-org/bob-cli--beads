@@ -32,3 +32,15 @@ bridge: add ledger api.taskRelate v1, capability detection, planned write paths 
 |---|---|---|---|---|
 | bob-cli | [`7a8834c`](https://github.com/bobs-org/bob-cli/commit/7a8834c7df0e347bb2c41b50d1618ca9fc5b1065) | feat(tasks): emit planned\_paths and write\_images on task relate JSON | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:48:58 EST |
 | bob-plugins | [`bob-plugins@572e833`](https://github.com/bobs-org/bob-plugins/commit/572e83369d92c111e539188cc7c9aa08e7053acd) | feat(plugins): add taskRelate API and disk Undo snapshots | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:49:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.9.1.2][1] | Need remaining notes, DECISIONS, and design details | 6 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md
+
+<!-- sase:referenced-by:end -->
