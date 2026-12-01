@@ -40,7 +40,13 @@ Measurements: file:explicit:51c1e2e629f6eb3c9fd1b192. Athena release build, priv
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--plans | [`bob-cli--plans@a4635b3`](https://github.com/bobs-org/bob-cli--plans/commit/a4635b35e0c3ed40ce9d0a1b0cfc73e39fcde2fe) | docs(plan): mark remaining\_note\_caches done after s9.10.1 landing | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 2026-12-01 08:45:56 EST |
 
 <!-- sase:referenced-by:start -->
 
