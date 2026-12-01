@@ -39,13 +39,14 @@ Complete bob-cli-sd.4 with a pure shared dependency-move engine, byte-identical 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`713503d`](https://github.com/bobs-org/bob-cli/commit/713503d335a3a17f161231276220ab8f67e288e9) | fix(dependent-moves): repair stayed reports, inverse mirrors, and canonical indent | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-11-30 22:59:40 EST |
+| bob-cli | [`c207dda`](https://github.com/bobs-org/bob-cli/commit/c207dda5f5ada0225c9abc13722a2236d1634651) | fix(completion): suppress vault-cache writes during completion providers | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-11-30 23:17:01 EST |
 
 <!-- sase:referenced-by:start -->
 
