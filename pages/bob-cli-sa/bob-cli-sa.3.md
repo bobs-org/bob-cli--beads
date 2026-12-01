@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-sa](README.md) / bob-cli-sa.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6x.linker.w0.md) · **Assignee:** `bob-cli-sa.3` · **Size:** medium
-**Created:** 2026-11-30 12:36:39 EST
+**Created:** 2026-11-30 12:36:39 EST · **Closed:** 2026-11-30 18:41:55 EST
 **Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
 
 ## Description
@@ -17,10 +17,14 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 
 [2026-11-30T20:00:37Z · bob-cli-sa.3--1] PROPOSED FOLLOW-UP: Recheck the editor update CPU gate under a representative load — `npm test` failed only at `scripts/test-editor-update-cpu-performance.cjs` (typing best 2.60 ms/op vs 2.5 ms); `npm run test:perf` on clean base `0e41ceee` reproduced the same failure (2.64 ms/op vs 2.5 ms). Existing task `bob-cli-s9.13.1.2` tracks this gate.
 
+[2026-11-30T23:41:55Z · bob-cli-sa.3--6] Completed the -0 / -- grammar switch in bob-navigation-hotkeys; focused cabinet regressions passed (133/133), real Obsidian acceptance passed all 170 mandatory checks with 86 screenshots visually reviewed and marked pass, targeted approved force sync replaced the abandoned v2.108.1 deployment with checkout f7a7892, and a final full bob plugins sync reported all 34 managed files unchanged. Epic symbol check reports no remaining entries. Existing follow-ups record docs glossary drift (bob-cli-sa.5) and the clean-base CPU gate failure (bob-cli-s9.13.1.2).
+
+[2026-11-30T23:43:01Z · bob-cli-sa.3--6] PROPOSED FOLLOW-UP: Remove tracked files from the bob-emoji vault plugin folder and ignore that folder — final bob plugins sync reported tracked files under .obsidian/plugins/bob-emoji, so deploys can remain outside vault Git.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-sa.2](bob-cli-sa.2.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sa.4](bob-cli-sa.4.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sa.4](bob-cli-sa.4.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -43,6 +47,7 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sa.3--1][1] | Need the phase scope, prior notes, and design file before continuing acceptance fixes | 1 |
+| read-by | [agent:bob-cli-sa.3--2][1] | Confirm the assigned phase remains in progress while the acceptance rerun is staged | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md
 

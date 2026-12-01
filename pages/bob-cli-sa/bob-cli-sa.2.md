@@ -20,7 +20,7 @@ preview-surfaces: replace the footer's regex round-trip with a typed cabinets pa
 ## Dependencies
 
 - **Depends on:** [bob-cli-sa.1](bob-cli-sa.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sa.3](bob-cli-sa.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sa.3](bob-cli-sa.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

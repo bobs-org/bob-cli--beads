@@ -13,7 +13,7 @@ memory-docs: rewrite the glossary strands the memory decision covers, republish 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sa.4](bob-cli-sa.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sa.4](bob-cli-sa.4.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
