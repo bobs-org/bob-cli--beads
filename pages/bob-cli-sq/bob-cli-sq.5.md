@@ -13,7 +13,7 @@ log-marks: add the Toggle task anatomy marks gate, Live Preview and Reading view
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sq.4](bob-cli-sq.4.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sq.4](bob-cli-sq.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sq.6](bob-cli-sq.6.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

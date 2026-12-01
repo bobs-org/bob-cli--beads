@@ -18,7 +18,7 @@ classifier-gaps: fix bob-cli-rt and bob-cli-sn in Rust. REOPEN LOG becomes a man
 ## Dependencies
 
 - **Blocks:** [bob-cli-sq.2](bob-cli-sq.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sq.3](bob-cli-sq.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sq.3](bob-cli-sq.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
