@@ -20,7 +20,7 @@ docs-acceptance: rewrite the cabinets reference and every card page that documen
 ## Dependencies
 
 - **Depends on:** [bob-cli-sa.3](bob-cli-sa.3.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sa.5](bob-cli-sa.5.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sa.5](bob-cli-sa.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -33,3 +33,15 @@ docs-acceptance: rewrite the cabinets reference and every card page that documen
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ddf0213`](https://github.com/bobs-org/bob-plugins/commit/ddf02135768566d51ceb70a2d4afe074a388c17e) | docs(cabinets): rewrite keys to -0/-- and add per-family e2e | [bob-cli-sa.4](bob-cli-sa.4.md) | 2026-11-30 19:34:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.4][1] | Need the phase scope, notes, and design file before continuing remaining e2e work | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.4/README.md
+
+<!-- sase:referenced-by:end -->
