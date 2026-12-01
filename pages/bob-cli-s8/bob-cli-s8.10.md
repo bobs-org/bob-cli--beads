@@ -7,6 +7,19 @@
 **Created:** 2026-11-30 04:07:07 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:89e465e01b25e50ec0781ca7 | attached via sase artifact create --bead |
+| related | file:explicit:ecb38c88aee15211c21c0516 | attached via sase artifact create --bead |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+<!-- sase:links:end -->
+
 ## Description
 
 mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with right-aligned totals and an open-gap hint, tick it each minute, fold it to text, speak bob's summary, and land it green on exact-SHA macOS CI.
