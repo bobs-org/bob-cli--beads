@@ -1,0 +1,83 @@
+# Bead: bob-cli-sq — Task anatomy marks: only note bullets wear the dot
+
+[Bead Pages](../README.md) / bob-cli-sq
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.71.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.71.linker.w0.md) · **Assignee:** `bob-cli-sq.land`
+**Created:** 2026-12-01 11:51:30 EST
+**Plan:** [202612/task\_anatomy\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_anatomy_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Inside every task block, Obsidian's default bullet dot appears only on note bullets. Every other sub-bullet (managed link lines, Gmail wires, log headers, and log rows) wears a quiet mark from the same stroke family as the req diamond and the drawer tray, so a task's anatomy reads at a glance. One bob-cli classifier decides each row's role, and every plugin reader is pinned to it by shared vectors. The marks are display-only, reversible, and fast. Bryan's two requested memory strands record the result.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-sq.1](bob-cli-sq.1.md) | Rust classifier knows REOPEN LOG and Gmail wire bullets | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
+| [bob-cli-sq.2](bob-cli-sq.2.md) | Plugin twins learn REOPEN LOG and wire bullets | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.3](bob-cli-sq.3.md) | Task anatomy role model, TA vectors, and contract page | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.4](bob-cli-sq.4.md) | Ledger-tools anatomy forest pinned to the TA vectors | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.5](bob-cli-sq.5.md) | Anatomy marks infrastructure and log marks | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.6](bob-cli-sq.6.md) | Link-line and wire marks plus the relation wrap fix | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.7](bob-cli-sq.7.md) | Publish the note bullet glossary term and task anatomy decision | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-sq: Task anatomy marks: only note bullets wear the dot [in_progress]"]
+    n1["bob-cli-sq.1: Rust classifier knows REOPEN LOG and Gmail wire bullets [in_progress]"]
+    n2["bob-cli-sq.2: Plugin twins learn REOPEN LOG and wire bullets [in_progress]"]
+    n3["bob-cli-sq.3: Task anatomy role model, TA vectors, and contract page [in_progress]"]
+    n4["bob-cli-sq.4: Ledger-tools anatomy forest pinned to the TA vectors [in_progress]"]
+    n5["bob-cli-sq.5: Anatomy marks infrastructure and log marks [in_progress]"]
+    n6["bob-cli-sq.6: Link-line and wire marks plus the relation wrap fix [in_progress]"]
+    n7["bob-cli-sq.7: Publish the note bullet glossary term and task anatomy decision [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n1 -.-> n2
+    n1 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-sq.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.1.md) | [bob-cli-sq.1](bob-cli-sq.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md) | [bob-cli-sq.2](bob-cli-sq.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.3/README.md) | [bob-cli-sq.3](bob-cli-sq.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | [bob-cli-sq.4](bob-cli-sq.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.5/README.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.7/README.md) | [bob-cli-sq.7](bob-cli-sq.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.land/README.md) | [bob-cli-sq](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ca6cc4f`](https://github.com/bobs-org/bob-cli/commit/ca6cc4f12200176eb0d695d6f7b7ff9d4ec951b1) | fix(tasks): classify reopen logs and Gmail wires | [bob-cli-sq.1](bob-cli-sq.1.md) | 2026-12-01 12:36:50 EST |
