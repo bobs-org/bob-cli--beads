@@ -17,7 +17,7 @@ compose: wire the existing label-policy planner into guarded capture staging bef
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
@@ -31,3 +31,15 @@ compose: wire the existing label-policy planner into guarded capture staging bef
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`78c9265`](https://github.com/bobs-org/bob-cli/commit/78c9265bb820589f281e2ed7f689340f1151edbd) | feat(capture): compose label-policy dependent moves before close | [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) | 2026-12-01 07:43:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.5.1.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

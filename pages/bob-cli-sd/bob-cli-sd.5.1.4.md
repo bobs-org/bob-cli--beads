@@ -14,7 +14,7 @@ acceptance: add end-to-end coverage for vault cases A-E, staged chains and fan-o
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) ✓ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
