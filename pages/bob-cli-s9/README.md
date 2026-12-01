@@ -195,7 +195,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 6 |
 | [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 1 |
@@ -207,7 +207,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 7 |
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 10 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 11 |
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15/README.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
@@ -277,6 +277,8 @@ flowchart TD
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-plugins | [`bob-plugins@8e7cf97`](https://github.com/bobs-org/bob-plugins/commit/8e7cf978d728e45dc9875426e138827824c52bb4) | fix(perf): enable switcher in scratch vault | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:12:00 EST |
 | bob-plugins | [`bob-plugins@449f1cb`](https://github.com/bobs-org/bob-plugins/commit/449f1cb0d230deb79291544b10cce9a560af2be1) | fix(perf): allow Quick Switcher dispatch on large vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:22:08 EST |
+
+… and 1 more commits
 
 <!-- sase:referenced-by:start -->
 

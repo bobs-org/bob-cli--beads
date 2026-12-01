@@ -25,11 +25,15 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 Complete bob-cli-s9.10 with verified incremental note consumers, unchanged outputs, and measured warm latency improvements.
 
+## Notes
+
+[2026-12-01T12:35:39Z · bob-cli-s9.10.1.land] LAND TRIAGE (bob-cli-s9.10.1 land agent) of every child PROPOSED FOLLOW-UP: (1) s9.10.1.1 #2 clean-base failures: declined, already resolved on master 7932d531. The unused BTreeSet in moved_tests.rs was removed by 883e4d53; the two docs tests were repaired/renamed by 8f6d648e (test_every_capture_token_has_a_literal_query_at_its_heading passes; the README contract test is now test_readme_table_matches_contract_index_snapshot). just check passed: 13,851 passed, 0 failed, 6 ignored. (2) s9.10.1.7 #1 capture-related misses the 50 ms related-lane budget: not caused by this epic (it predates it); routed to the active outer epic as a PROPOSED FOLLOW-UP note on bob-cli-s9.10 for s9.18 triage, because the budget is an outer-epic rule and it needs Bryan's decision. (3) s9.10.1.7 #2 task-link completion rescans every note: genuinely new, so created task bob-cli-sl (feature, large, ready). (4) s9.10.1.7 #3 done-archive pair census outside the shared cache: semantic duplicate of bob-cli-jg; recorded +1 with the new evidence. (5) s9.10.1.7 #4 warm envelopes are re-serialized only to prove they are unchanged: caused by this epic's vault_cache loaders, so it stays epic work in the remaining-work tale. (6) s9.10.1.8 #1 completion::vault::completion_is_read_only: declined, resolved by c207dda5/d3bb205c/1d05649c; it passes in the just check run. (7) s9.10.1.8 #2 gmail_list_cache clippy dead code: declined, resolved by d3bb205c; workspace clippy with --all-targets passes in just check.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

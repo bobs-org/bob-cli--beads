@@ -7,6 +7,20 @@
 **Created:** 2026-11-30 18:30:00 EST · **Closed:** 2026-12-01 07:10:29 EST
 **Plan:** [202611/remaining\_note\_caches.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/remaining_note_caches.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-sl][1] | Proposing phase: capture-facts measured task-link completion at ~200 ms and deferred it pending a populating-writer decision |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sl/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 capture-facts: migrate capture target discovery and remaining measured capture readers to shared facts, preserving record-registry failure and notebook policies; measure capture-pomodoros, completion, and the related-lane budget.
