@@ -20,7 +20,7 @@ log-marks: add the Toggle task anatomy marks gate, Live Preview and Reading view
 ## Dependencies
 
 - **Depends on:** [bob-cli-sq.4](bob-cli-sq.4.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sq.6](bob-cli-sq.6.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sq.6](bob-cli-sq.6.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -34,3 +34,15 @@ log-marks: add the Toggle task anatomy marks gate, Live Preview and Reading view
 |---|---|---|---|---|
 | bob-cli | [`895b74e`](https://github.com/bobs-org/bob-cli/commit/895b74e0987c9b1ab6bf64b128c2c6d5ec2e39da) | docs(task-anatomy): document log mark geometry | [bob-cli-sq.5](bob-cli-sq.5.md) | 2026-12-01 15:49:59 EST |
 | bob-plugins | [`bob-plugins@b3c3bfc`](https://github.com/bobs-org/bob-plugins/commit/b3c3bfc3b9457eac8a692822b1ea94ab17ef477c) | feat(bob-ledger-tools): add task anatomy log marks | [bob-cli-sq.5](bob-cli-sq.5.md) | 2026-12-01 15:50:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sq.5--1][1] | Need the phase scope, design file, and prior notes before continuing the assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.5.md
+
+<!-- sase:referenced-by:end -->

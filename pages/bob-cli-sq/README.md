@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_anatomy_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md
 
@@ -24,6 +24,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Inside every task block, Obsidian's default bullet dot appears only on note bullets. Every other sub-bullet (managed link lines, Gmail wires, log headers, and log rows) wears a quiet mark from the same stroke family as the req diamond and the drawer tray, so a task's anatomy reads at a glance. One bob-cli classifier decides each row's role, and every plugin reader is pinned to it by shared vectors. The marks are display-only, reversible, and fast. Bryan's two requested memory strands record the result.
+
+## Notes
+
+[2026-12-01T21:35:27Z · bob-cli-s9.13.1.land--3] DISCOVERED ISSUE (from bob-cli-s9.13.1 landing, 2026-12-01): the task-anatomy Live Preview extension added in bob-plugins b3c3bfc3 (log-marks, bob-cli-sq.5) has no editor CPU budget. scripts/test-editor-update-cpu-performance.cjs builds its workload from a hard-coded LEDGER_HOTSPOTS list (createBlockMarkExtension ... createEventLinkTimesExtension) and explicit setup* calls (setupTaskReqMarks ... setupGcalEvents); it neither lists createTaskAnatomyMarkExtension nor calls setupTaskAnatomyMarks, and its fixture has no task-block log/link rows to decorate. Evidence: on bob-plugins 52934af1 the gate passes (typing best 8.37 ms, cursor best 10.23 ms vs 14 ms, load 10.6) but its coverage list has no task-anatomy label. The live-vault profiler baseline published on bob-cli-s9.13.1 was measured at plugin source 4518975a, before b3c3bfc3, so the extension also has no live-profile evidence. Impact: the epic promises display-only, reversible and fast marks, and link-marks (bob-cli-sq.6) extends the same extension; a per-update rescan or per-row read regression in it would pass CI. Suggested remediation for this epic: add createTaskAnatomyMarkExtension to LEDGER_HOTSPOTS, call setupTaskAnatomyMarks() in buildWorkload, and add task blocks with log, link and wire rows to the synthetic fixture so its decoration count is nonzero, keeping the 14 ms typing/cursor budget.
 
 ## Phases
 
@@ -34,7 +38,7 @@ Inside every task block, Obsidian's default bullet dot appears only on note bull
 | [bob-cli-sq.3](bob-cli-sq.3.md) | Task anatomy role model, TA vectors, and contract page | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.4](bob-cli-sq.4.md) | Ledger-tools anatomy forest pinned to the TA vectors | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.5](bob-cli-sq.5.md) | Anatomy marks infrastructure and log marks | ✓ closed | medium | 2026-12-01 | 1 | 2 |
-| [bob-cli-sq.6](bob-cli-sq.6.md) | Link-line and wire marks plus the relation wrap fix | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.6](bob-cli-sq.6.md) | Link-line and wire marks plus the relation wrap fix | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.7](bob-cli-sq.7.md) | Publish the note bullet glossary term and task anatomy decision | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
 
 ## Lineage
@@ -47,7 +51,7 @@ flowchart TD
     n3["bob-cli-sq.3: Task anatomy role model, TA vectors, and contract page [closed]"]
     n4["bob-cli-sq.4: Ledger-tools anatomy forest pinned to the TA vectors [closed]"]
     n5["bob-cli-sq.5: Anatomy marks infrastructure and log marks [closed]"]
-    n6["bob-cli-sq.6: Link-line and wire marks plus the relation wrap fix [in_progress]"]
+    n6["bob-cli-sq.6: Link-line and wire marks plus the relation wrap fix [closed]"]
     n7["bob-cli-sq.7: Publish the note bullet glossary term and task anatomy decision [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -74,7 +78,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.3.md) | [bob-cli-sq.3](bob-cli-sq.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | [bob-cli-sq.4](bob-cli-sq.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.5.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.7/README.md) | [bob-cli-sq.7](bob-cli-sq.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.land/README.md) | [bob-cli-sq](README.md) | 0 |
 
@@ -88,6 +92,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c239fe9`](https://github.com/bobs-org/bob-plugins/commit/c239fe987165a1fac8a30f3141d7d56c34653a3f) | feat(bob-ledger-tools): add task anatomy forest model with vector fixtures | [bob-cli-sq.4](bob-cli-sq.4.md) | 2026-12-01 14:44:38 EST |
 | bob-cli | [`895b74e`](https://github.com/bobs-org/bob-cli/commit/895b74e0987c9b1ab6bf64b128c2c6d5ec2e39da) | docs(task-anatomy): document log mark geometry | [bob-cli-sq.5](bob-cli-sq.5.md) | 2026-12-01 15:49:59 EST |
 | bob-plugins | [`bob-plugins@b3c3bfc`](https://github.com/bobs-org/bob-plugins/commit/b3c3bfc3b9457eac8a692822b1ea94ab17ef477c) | feat(bob-ledger-tools): add task anatomy log marks | [bob-cli-sq.5](bob-cli-sq.5.md) | 2026-12-01 15:50:38 EST |
+| bob-cli | [`c1cc6eb`](https://github.com/bobs-org/bob-cli/commit/c1cc6eb30e48a838f1240d8f1c3cc41a9cc16172) | docs(task-anatomy): document link and wire mark geometry | [bob-cli-sq.6](bob-cli-sq.6.md) | 2026-12-01 16:55:15 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -95,8 +100,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sq.2][1] | Need epic scope for phase sq.2 | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--3][1] | Check whether the task-anatomy epic already budgets its CodeMirror extension in the editor CPU gate | 1 |
+| read-by | [agent:bob-cli-sq.2][2] | Need epic scope for phase sq.2 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s9.13.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md
 
 <!-- sase:referenced-by:end -->

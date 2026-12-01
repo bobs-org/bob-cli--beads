@@ -13,7 +13,7 @@ memory: publish glossary:note-bullet and decisions:task-block-anatomy from the d
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sq.6](bob-cli-sq.6.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sq.6](bob-cli-sq.6.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
