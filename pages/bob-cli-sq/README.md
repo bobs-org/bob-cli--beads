@@ -27,8 +27,8 @@ Inside every task block, Obsidian's default bullet dot appears only on note bull
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-sq.1](bob-cli-sq.1.md) | Rust classifier knows REOPEN LOG and Gmail wire bullets | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sq.2](bob-cli-sq.2.md) | Plugin twins learn REOPEN LOG and wire bullets | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.1](bob-cli-sq.1.md) | Rust classifier knows REOPEN LOG and Gmail wire bullets | ✓ closed | medium | 2026-12-01 | 1 | 1 |
+| [bob-cli-sq.2](bob-cli-sq.2.md) | Plugin twins learn REOPEN LOG and wire bullets | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.3](bob-cli-sq.3.md) | Task anatomy role model, TA vectors, and contract page | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sq.4](bob-cli-sq.4.md) | Ledger-tools anatomy forest pinned to the TA vectors | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sq.5](bob-cli-sq.5.md) | Anatomy marks infrastructure and log marks | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
@@ -40,8 +40,8 @@ Inside every task block, Obsidian's default bullet dot appears only on note bull
 ```mermaid
 flowchart TD
     n0["bob-cli-sq: Task anatomy marks: only note bullets wear the dot [in_progress]"]
-    n1["bob-cli-sq.1: Rust classifier knows REOPEN LOG and Gmail wire bullets [in_progress]"]
-    n2["bob-cli-sq.2: Plugin twins learn REOPEN LOG and wire bullets [in_progress]"]
+    n1["bob-cli-sq.1: Rust classifier knows REOPEN LOG and Gmail wire bullets [closed]"]
+    n2["bob-cli-sq.2: Plugin twins learn REOPEN LOG and wire bullets [closed]"]
     n3["bob-cli-sq.3: Task anatomy role model, TA vectors, and contract page [in_progress]"]
     n4["bob-cli-sq.4: Ledger-tools anatomy forest pinned to the TA vectors [in_progress]"]
     n5["bob-cli-sq.5: Anatomy marks infrastructure and log marks [in_progress]"]
@@ -68,7 +68,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sq.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.1.md) | [bob-cli-sq.1](bob-cli-sq.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md) | [bob-cli-sq.2](bob-cli-sq.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md) | [bob-cli-sq.2](bob-cli-sq.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.3/README.md) | [bob-cli-sq.3](bob-cli-sq.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | [bob-cli-sq.4](bob-cli-sq.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.5/README.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 0 |
@@ -81,3 +81,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ca6cc4f`](https://github.com/bobs-org/bob-cli/commit/ca6cc4f12200176eb0d695d6f7b7ff9d4ec951b1) | fix(tasks): classify reopen logs and Gmail wires | [bob-cli-sq.1](bob-cli-sq.1.md) | 2026-12-01 12:36:50 EST |
+| bob-plugins | [`bob-plugins@6ed82c0`](https://github.com/bobs-org/bob-plugins/commit/6ed82c08c3d0ddff527344fee8d987442d112491) | fix(tasks): teach plugin twins REOPEN LOG and Gmail wires | [bob-cli-sq.2](bob-cli-sq.2.md) | 2026-12-01 13:10:20 EST |

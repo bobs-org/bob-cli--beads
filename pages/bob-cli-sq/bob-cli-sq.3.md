@@ -13,7 +13,7 @@ anatomy-contract: add the pure Rust task_anatomy role model, the authoritative t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sq.1](bob-cli-sq.1.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sq.1](bob-cli-sq.1.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sq.4](bob-cli-sq.4.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

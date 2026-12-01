@@ -13,7 +13,7 @@ anatomy-forest: add a cached, pure taskAnatomyForest to bob-ledger-tools, built 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sq.2](bob-cli-sq.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sq.2](bob-cli-sq.2.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sq.3](bob-cli-sq.3.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sq.5](bob-cli-sq.5.md) ◐ · ⧖ 2026-12-01
 
