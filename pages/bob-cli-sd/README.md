@@ -62,7 +62,7 @@ flowchart TD
     n11["bob-cli-sd.5.1: Complete capture moving-close composition and previews [in_progress]"]
     n12["bob-cli-sd.5.1.1: Compose dependent moves before capture closes [closed]"]
     n13["bob-cli-sd.5.1.2: Render moved dependents and final task blocks [closed]"]
-    n14["bob-cli-sd.5.1.3: Add note-local moving-close completion estimates [in_progress]"]
+    n14["bob-cli-sd.5.1.3: Add note-local moving-close completion estimates [closed]"]
     n15["bob-cli-sd.5.1.4: Prove capture moving-close invariants and update its docs [in_progress]"]
     n16["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
     n17["bob-cli-sd.7: Mac Capture presents moving closes [in_progress]"]
@@ -126,7 +126,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.3.md) | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.3/README.md) | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.4/README.md) | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.land/README.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.6/README.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
@@ -152,6 +152,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@4afb8ff`](https://github.com/bobs-org/bob-cli--plans/commit/4afb8ff8f8ac21fc56afcf0a6e1eb86bf8825d4b) | docs(plans): mark shared dependent-move planner epic done | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-12-01 06:59:22 EST |
 | bob-cli | [`78c9265`](https://github.com/bobs-org/bob-cli/commit/78c9265bb820589f281e2ed7f689340f1151edbd) | feat(capture): compose label-policy dependent moves before close | [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) | 2026-12-01 07:43:50 EST |
 | bob-cli | [`733c227`](https://github.com/bobs-org/bob-cli/commit/733c22766b792f3f2126cc5b7bbb6e5bf2223f5d) | feat(capture): render moved dependents and final task blocks | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 2026-12-01 08:16:08 EST |
+| bob-cli | [`9dae9e6`](https://github.com/bobs-org/bob-cli/commit/9dae9e68cea119d6aeb92e99bb4f3e912d3cfcd4) | feat(capture-complete): estimate dependents moved by moving close labels | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 2026-12-01 08:26:15 EST |
 
 <!-- sase:referenced-by:start -->
 

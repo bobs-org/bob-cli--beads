@@ -31,3 +31,15 @@ present: complete human result rows, warning deduplication, final-position repor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`733c227`](https://github.com/bobs-org/bob-cli/commit/733c22766b792f3f2126cc5b7bbb6e5bf2223f5d) | feat(capture): render moved dependents and final task blocks | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 2026-12-01 08:16:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.5.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->
