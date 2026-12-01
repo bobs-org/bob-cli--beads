@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-sg](README.md) / bob-cli-sg.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.gp.f0.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.gp.f0.f0.md) · **Assignee:** `bob-cli-sg.2` · **Size:** medium
-**Created:** 2026-11-30 17:12:46 EST
+**Created:** 2026-11-30 17:12:46 EST · **Closed:** 2026-11-30 21:06:26 EST
 **Plan:** [202611/ctrl\_j\_close\_log\_bullet.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ctrl_j_close_log_bullet.md)
 
 ## Description
@@ -14,6 +14,8 @@ mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed 
 ## Notes
 
 [2026-11-30T23:29:57Z · bob-cli-sg.2] PROPOSED FOLLOW-UP: Trim the mounted Mac Capture capture-panel and protocol reference pages below the 6,000-word cap — docs-check still reports 6010 and 6025 words respectively, and neither page changed in this phase.
+
+[2026-12-01T02:06:26Z · bob-cli-sg.2--5] Verified Mac scratch bundle and test typecheck passed; Athena portable-check passed (2,964 tests, 1 skipped, 0 failures); exact-SHA macOS CI passed for snapshot 311a4cee7aa9f93b2d27153fd650d49c4b440884 (run 46554655013). No unfinished descendants; docs follow-up remains recorded.
 
 ## Dependencies
 

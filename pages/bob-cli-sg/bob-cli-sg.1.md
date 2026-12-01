@@ -21,7 +21,7 @@ bob_newline_edits: add the additive top-level `newline_edits` array to `capture-
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sg.2](bob-cli-sg.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sg.2](bob-cli-sg.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
