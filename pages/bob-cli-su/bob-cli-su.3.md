@@ -23,10 +23,16 @@ plugin-closure: in bob-plugins, add a Ledger Tools vocabulary-name predicate. Us
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@52934af`](https://github.com/bobs-org/bob-plugins/commit/52934af1650fbb01060701047cf6e42ec8239ffd) | feat(pickers): close Pomodoro-name minting to the configured vocabulary | [bob-cli-su.3](bob-cli-su.3.md) | 2026-12-01 16:21:55 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-su.3][1] | check notes for prior work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md
+
+<!-- sase:referenced-by:end -->

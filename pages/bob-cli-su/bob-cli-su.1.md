@@ -19,7 +19,7 @@ name-closure: in bob-cli, add one shared gate so that, when `types:` is valid, u
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-su.2](bob-cli-su.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-su.2](bob-cli-su.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-su.3](bob-cli-su.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
