@@ -1,0 +1,23 @@
+# Bead: bob-cli-s9.10.1.7 — Reuse note facts in capture targets and interactive capture readers
+
+[Bead Pages](../README.md) / [bob-cli-s9.10.1](bob-cli-s9.10.1.md) / bob-cli-s9.10.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.md) · **Assignee:** `bob-cli-s9.10.1.7` · **Size:** medium
+**Created:** 2026-11-30 18:30:00 EST
+**Plan:** [202611/remaining\_note\_caches.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/remaining_note_caches.md)
+
+## Description
+
+capture-facts: migrate capture target discovery and remaining measured capture readers to shared facts, preserving record-registry failure and notebook policies; measure capture-pomodoros, completion, and the related-lane budget.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ◐ · ⧖ 2026-11-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 0 |
