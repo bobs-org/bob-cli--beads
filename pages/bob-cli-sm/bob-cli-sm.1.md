@@ -18,7 +18,7 @@ cli-default-fit: implement the default-fit rule at every start site, add pomodor
 ## Dependencies
 
 - **Blocks:** [bob-cli-sm.2](bob-cli-sm.2.md) ◐ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sm.3](bob-cli-sm.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sm.3](bob-cli-sm.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -31,3 +31,15 @@ cli-default-fit: implement the default-fit rule at every start site, add pomodor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c0f1db2`](https://github.com/bobs-org/bob-cli/commit/c0f1db2aeff1bedad2b0754dd607fd7822201ed0) | feat(capture)!: fit default-length Pomodoros before events | [bob-cli-sm.1](bob-cli-sm.1.md) | 2026-12-01 10:47:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sm.1][1] | Need all phase notes and attachments to detect prior unfinished work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.1/README.md
+
+<!-- sase:referenced-by:end -->
