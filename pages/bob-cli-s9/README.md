@@ -71,9 +71,9 @@ flowchart TD
     n6["bob-cli-s9.10.1.3: Cache project parsing and preserve current schedule judgments [closed]"]
     n7["bob-cli-s9.10.1.4: Cache reference note and reading-task facts [in_progress]"]
     n8["bob-cli-s9.10.1.5: Cache Gmail list inputs while reading live receipt journals [closed]"]
-    n9["bob-cli-s9.10.1.6: Cache stats input facts for stats and periods [in_progress]"]
+    n9["bob-cli-s9.10.1.6: Cache stats input facts for stats and periods [closed]"]
     n10["bob-cli-s9.10.1.7: Reuse note facts in capture targets and interactive capture readers [in_progress]"]
-    n11["bob-cli-s9.10.1.8: Reuse parsed reconcile inputs without weakening its captured read set [in_progress]"]
+    n11["bob-cli-s9.10.1.8: Reuse parsed reconcile inputs without weakening its captured read set [closed]"]
     n12["bob-cli-s9.11: Shrink reconcile's lock window and make lock waits observable [closed]"]
     n13["bob-cli-s9.11.1: Shorten reconcile locking and expose lock contention [closed]"]
     n14["bob-cli-s9.11.1.1: Instrument the shared maintenance lock and unify bounded polling [closed]"]
@@ -194,7 +194,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | [bob-cli-s9.10.1.5](bob-cli-s9.10.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 6 |
 | [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 1 |
@@ -252,6 +252,7 @@ flowchart TD
 | bob-cli | [`896c548`](https://github.com/bobs-org/bob-cli/commit/896c548d0b2bbb5029aaa25101dcfb721d16590d) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:10:44 EST |
 | bob-cli | [`07baa52`](https://github.com/bobs-org/bob-cli/commit/07baa5291f2ce7b476b405bb9ffd20f9a0f70be6) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:19:54 EST |
 | bob-cli | [`c8e1ecc`](https://github.com/bobs-org/bob-cli/commit/c8e1ecc2b887bfe5992471c77e17a1eae310b75e) | test(stats): keep cache parity helpers test-local. | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:29:12 EST |
+| bob-cli | [`9f1db05`](https://github.com/bobs-org/bob-cli/commit/9f1db05de02addfeec02f0893490752238d9e14b) | feat(reconcile): add reconcile-facts vault-cache namespace | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 2026-11-30 23:56:00 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.10.1](bob-cli-s9.10.1.md) / bob-cli-s9.10.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.md) · **Assignee:** `bob-cli-s9.10.1.6` · **Size:** medium
-**Created:** 2026-11-30 18:29:59 EST
+**Created:** 2026-11-30 18:29:59 EST · **Closed:** 2026-11-30 23:46:29 EST
 **Plan:** [202611/remaining\_note\_caches.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/remaining_note_caches.md)
 
 ## Description
 
 stats-facts: reuse canonical task facts and cache daily/note inputs for StatsIndex; recompute date validity, archive residence, homes, journal state, and day spans after load; verify stats and periods against bypass.
+
+## Notes
+
+[2026-12-01T04:46:29Z · bob-cli-s9.10.1.6--6] Verified cargo test --test stats_cache (2 passed) and just check (all checks passed); epic-symbols reported no entries for this phase.
 
 ## Dependencies
 
@@ -41,6 +45,7 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 | read-by | [agent:bob-cli-s9.10.1.6--1][1] | Need phase scope, design, and prior notes before finishing verification | 1 |
 | read-by | [agent:bob-cli-s9.10.1.6--2][1] | Need the assigned phase scope and close requirements before completing verification | 1 |
 | read-by | [agent:bob-cli-s9.10.1.6--3][1] | Need the assigned phase scope, current status, and notes before resolving verification findings | 1 |
+| read-by | [agent:bob-cli-s9.10.1.6--5][1] | Need assigned phase scope and current status before final verification and close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md
 
