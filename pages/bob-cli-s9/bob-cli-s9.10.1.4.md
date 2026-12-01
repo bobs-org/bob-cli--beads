@@ -20,4 +20,4 @@ ref-facts: cache note-local reference metadata and reading-task candidates, then
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.4.md) | [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) | 0 |

@@ -190,9 +190,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.10.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.10.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.4.md) | [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | [bob-cli-s9.10.1.5](bob-cli-s9.10.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 5 |
+| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 6 |
 | [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
@@ -251,6 +251,7 @@ flowchart TD
 | bob-cli | [`3126f74`](https://github.com/bobs-org/bob-cli/commit/3126f743c8b11fb2fc38628b76584cb30ac3966a) | test(stats): keep parity helpers scoped to stats integration test | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:55:24 EST |
 | bob-cli | [`896c548`](https://github.com/bobs-org/bob-cli/commit/896c548d0b2bbb5029aaa25101dcfb721d16590d) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:10:44 EST |
 | bob-cli | [`07baa52`](https://github.com/bobs-org/bob-cli/commit/07baa5291f2ce7b476b405bb9ffd20f9a0f70be6) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:19:54 EST |
+| bob-cli | [`c8e1ecc`](https://github.com/bobs-org/bob-cli/commit/c8e1ecc2b887bfe5992471c77e17a1eae310b75e) | test(stats): keep cache parity helpers test-local. | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:29:12 EST |
 
 <!-- sase:referenced-by:start -->
 
