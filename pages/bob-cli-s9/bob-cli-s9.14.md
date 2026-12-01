@@ -15,6 +15,8 @@ plugin-background: fix the relation index's per-chunk publish storm, route all s
 
 [2026-11-30T16:38:17Z · 1ib--code] GUARD (breakage review): If the shared minute ticker idles while the window is hidden, visibility or focus restoration must fire exactly one immediate catch-up tick. Cover Today, snooze, freshness, and the midnight bob periods ensure with a fake-timer test that hides before midnight and shows after. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
 
+[2026-12-01T21:47:16Z · bob-cli-s9.14] PLANNING CHECKPOINT: inspected clean bob-plugins 52934af1650fbb01060701047cf6e42ec8239ffd and landed s9.2/s9.13 work. The eighteen config reads, per-chunk relation publishes, unconditional command-chip poll, and independent minute timers remain. Read final live-vault profile artifacts; its 1000 ms idle window misses minute timers. Authored and revalidated a seven-phase child epic covering focused baseline, shared config, relation publishing, visibility-aware minute ticker with the mandatory midnight catch-up regression, command-chip lifecycle, burst refreshes, and matched acceptance/deployment. No runtime files changed; phase is not complete. Child epic land must verify evidence and epic-symbol cleanup before closing bob-cli-s9.14, never bob-cli-s9. No --epic-symbol entries currently target this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ✓ · ⧖ 2026-11-30
@@ -25,7 +27,7 @@ plugin-background: fix the relation index's per-chunk publish storm, route all s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

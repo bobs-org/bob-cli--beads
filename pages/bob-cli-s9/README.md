@@ -58,129 +58,6 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.8](bob-cli-s9.8.md) | Remove repeated note scans in props, ref list, and gmail list | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.9](bob-cli-s9.9.md) | Shared incremental vault cache with the Tasks index as first consumer | ✓ closed | large | 2026-11-30 | 1 | 0 |
 
-## Lineage
-
-```mermaid
-flowchart TD
-    n0["bob-cli-s9: Make Bob operations in Obsidian fast on the 8 GB MacBook [in_progress]"]
-    n1["bob-cli-s9.1: Scan benchmark harness and the DATE=gdate clock fix [closed]"]
-    n2["bob-cli-s9.10: Move the remaining scanning commands onto the shared cache [closed]"]
-    n3["bob-cli-s9.10.1: Finish the shared vault cache and migrate remaining note scanners [closed]"]
-    n4["bob-cli-s9.10.1.1: Recover the shared cache prerequisite and measure the remaining scans [closed]"]
-    n5["bob-cli-s9.10.1.2: Cache note facts without freezing cross-note classification [closed]"]
-    n6["bob-cli-s9.10.1.3: Cache project parsing and preserve current schedule judgments [closed]"]
-    n7["bob-cli-s9.10.1.4: Cache reference note and reading-task facts [closed]"]
-    n8["bob-cli-s9.10.1.5: Cache Gmail list inputs while reading live receipt journals [closed]"]
-    n9["bob-cli-s9.10.1.6: Cache stats input facts for stats and periods [closed]"]
-    n10["bob-cli-s9.10.1.7: Reuse note facts in capture targets and interactive capture readers [closed]"]
-    n11["bob-cli-s9.10.1.8: Reuse parsed reconcile inputs without weakening its captured read set [closed]"]
-    n12["bob-cli-s9.11: Shrink reconcile's lock window and make lock waits observable [closed]"]
-    n13["bob-cli-s9.11.1: Shorten reconcile locking and expose lock contention [closed]"]
-    n14["bob-cli-s9.11.1.1: Instrument the shared maintenance lock and unify bounded polling [closed]"]
-    n15["bob-cli-s9.11.1.2: Make reconcile consume a complete captured read set [closed]"]
-    n16["bob-cli-s9.11.1.3: Move planning outside the lock and integrate responsive retries [closed]"]
-    n17["bob-cli-s9.11.1.4: Verify the contract and measure lock-hold improvements [closed]"]
-    n18["bob-cli-s9.12: Dirty-input gates for no-change tick steps [closed]"]
-    n19["bob-cli-s9.13: Real-Obsidian profiling harness and plugin performance budgets [closed]"]
-    n20["bob-cli-s9.13.1: Real-Obsidian profiling and plugin performance budgets [closed]"]
-    n21["bob-cli-s9.13.1.1: Private real-Obsidian gesture profiler [closed]"]
-    n22["bob-cli-s9.13.1.2: Plugin bundle and editor CPU budgets [closed]"]
-    n23["bob-cli-s9.13.1.3: Profile the vault and publish the baseline [closed]"]
-    n24["bob-cli-s9.14: Plugin startup and background work [in_progress]"]
-    n25["bob-cli-s9.15: Editor hot path in the Bob plugins [in_progress]"]
-    n26["bob-cli-s9.16: Dependency gestures and the freshness memo [in_progress]"]
-    n27["bob-cli-s9.17: Lazy hidden-panel walk refresh in Mac Capture [closed]"]
-    n28["bob-cli-s9.18: Before/after acceptance and follow-up triage [in_progress]"]
-    n29["bob-cli-s9.2: Gate the Gmail receipt refresh and scope the Find-panel observer [closed]"]
-    n30["bob-cli-s9.3: Mac dotfiles for sync cadence, Hammerspoon, and SSH multiplexing [closed]"]
-    n31["bob-cli-s9.4: Audit and apply Obsidian indexer settings in the vault [closed]"]
-    n32["bob-cli-s9.5: Lock-free vault-sync precheck and vault git tuning [closed]"]
-    n33["bob-cli-s9.6: Retirement step for renamed or removed Bob plugins [closed]"]
-    n34["bob-cli-s9.7: One task index per command and aligned task-index exclusions [closed]"]
-    n35["bob-cli-s9.8: Remove repeated note scans in props, ref list, and gmail list [closed]"]
-    n36["bob-cli-s9.9: Shared incremental vault cache with the Tasks index as first consumer [closed]"]
-    n0 --> n1
-    n0 --> n2
-    n2 --> n3
-    n3 --> n4
-    n3 --> n5
-    n3 --> n6
-    n3 --> n7
-    n3 --> n8
-    n3 --> n9
-    n3 --> n10
-    n3 --> n11
-    n0 --> n12
-    n12 --> n13
-    n13 --> n14
-    n13 --> n15
-    n13 --> n16
-    n13 --> n17
-    n0 --> n18
-    n0 --> n19
-    n19 --> n20
-    n20 --> n21
-    n20 --> n22
-    n20 --> n23
-    n0 --> n24
-    n0 --> n25
-    n0 --> n26
-    n0 --> n27
-    n0 --> n28
-    n0 --> n29
-    n0 --> n30
-    n0 --> n31
-    n0 --> n32
-    n0 --> n33
-    n0 --> n34
-    n0 --> n35
-    n0 --> n36
-    n1 -.-> n28
-    n1 -.-> n34
-    n1 -.-> n35
-    n2 -.-> n28
-    n4 -.-> n5
-    n5 -.-> n6
-    n5 -.-> n8
-    n5 -.-> n9
-    n6 -.-> n7
-    n6 -.-> n10
-    n6 -.-> n11
-    n7 -.-> n10
-    n12 -.-> n18
-    n12 -.-> n28
-    n14 -.-> n15
-    n15 -.-> n16
-    n16 -.-> n17
-    n18 -.-> n28
-    n19 -.-> n24
-    n19 -.-> n25
-    n19 -.-> n26
-    n19 -.-> n28
-    n21 -.-> n23
-    n22 -.-> n23
-    n24 -.-> n28
-    n25 -.-> n28
-    n26 -.-> n28
-    n27 -.-> n28
-    n29 -.-> n24
-    n29 -.-> n25
-    n29 -.-> n26
-    n29 -.-> n28
-    n30 -.-> n28
-    n31 -.-> n28
-    n32 -.-> n12
-    n32 -.-> n28
-    n33 -.-> n28
-    n34 -.-> n28
-    n34 -.-> n36
-    n35 -.-> n2
-    n35 -.-> n28
-    n36 -.-> n2
-    n36 -.-> n18
-    n36 -.-> n28
-```
-
 ## Agents
 
 | Agent | Bead | Commits |
@@ -208,20 +85,35 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 7 |
 | [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 16 |
-| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15/README.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md) | [bob-cli-s9.2](bob-cli-s9.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.4/README.md) | [bob-cli-s9.4](bob-cli-s9.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.5.md) | [bob-cli-s9.5](bob-cli-s9.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md) | [bob-cli-s9.7](bob-cli-s9.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md) | [bob-cli-s9.8](bob-cli-s9.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.9.md) | [bob-cli-s9.9](bob-cli-s9.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-s9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.land/README.md) | [bob-cli-s9](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.1/README.md) | [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.6/README.md) | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.7/README.md) | [bob-cli-s9.14.1.7](bob-cli-s9.14.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.land/README.md) | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.1/README.md) | [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | [bob-cli-s9.15.1.3](bob-cli-s9.15.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | [bob-cli-s9.15.1.6](bob-cli-s9.15.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) | [bob-cli-s9.16.1.1](bob-cli-s9.16.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.16.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.4/README.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.6/README.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.land/README.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |
+
+… and 11 more agents
 
 ## Commits
 
@@ -278,7 +170,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 10 more commits
+… and 11 more commits
 
 <!-- sase:referenced-by:start -->
 

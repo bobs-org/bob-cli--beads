@@ -1,0 +1,30 @@
+# Bead: bob-cli-s9.16.1 — Dependency gestures and incremental freshness
+
+[Bead Pages](../README.md) / [bob-cli-s9.16](bob-cli-s9.16.md) / bob-cli-s9.16.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.md) · **Assignee:** `bob-cli-s9.16.1.land`
+**Created:** 2026-12-01 16:45:27 EST
+**Plan:** [202612/dependency\_gestures\_incremental\_freshness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/dependency_gestures_incremental_freshness.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/dependency_gestures_incremental_freshness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/dependency_gestures_incremental_freshness.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Dependency gestures read warm candidate notes safely, and freshness recomputes affected notes while preserving all gesture outcomes and review semantics.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.land/README.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |

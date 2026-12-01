@@ -15,6 +15,8 @@ plugin-gestures: replace the serial full-vault cachedRead loops in dependency-ed
 
 [2026-11-30T16:38:21Z · 1ib--code] GUARD (breakage review): A metadataCache prefilter that finds no candidate for a requested id or block must fall back to the full content read (open buffers, then vault.cachedRead), including the cycler 120/130/135 paths. Test an id present in file content but missing from stale metadataCache and prove the gesture still writes. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
 
+[2026-12-01T21:44:09Z · bob-cli-s9.16] PLANNING CHECKPOINT: inspected clean bob-plugins 52934af1 and the phase guard; no prior implementation checkpoint or completed s9.16 optimization found. Navigation recovery and relation fallbacks, cycler 120/130/135 cold paths, and global freshness memo rebuilding remain. Existing batching, modal cancellation, and Warm Tasks paths will be preserved. Prepared a validated six-phase child epic (baseline, candidates, navigation, cycler, freshness, evidence), each medium and with explicit dependencies, because three plugin integrations plus profiling exceed a single coding phase. Plan requires content-backed completeness, stale-metadata full fallback, open-buffer precedence, affected-dependent freshness invalidation, differential tests, and real-Obsidian before/after evidence. Existing s9.13 artifact file:explicit:1823c1552158e1ea8cc7ed9a supplies attribution but no dependency-edit sample. No production files changed; bob-cli-s9.16 remains in_progress. No epic-symbol entries exist at this checkpoint. Child epic land must verify and close this phase; workers must never close bob-cli-s9.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ✓ · ⧖ 2026-11-30
@@ -25,7 +27,7 @@ plugin-gestures: replace the serial full-vault cachedRead loops in dependency-ed
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

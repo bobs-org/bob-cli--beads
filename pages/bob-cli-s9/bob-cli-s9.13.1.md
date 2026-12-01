@@ -97,7 +97,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.3--1][3] | Need parent epic DECISIONS and remaining evidence contract | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--1][4] | Reread assigned landing bead scope and notes before completion | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--2][4] | Verify the child epic scope, notes, symbols, and close criteria | 3 |
-| read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 7 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][4] | Review child bead scope and landing notes before finishing the profiler smoke | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--5][4] | Need child epic notes and unresolved landing scope | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--9][4] | Revalidate landing acceptance, prior profiler fidelity blockers, parent context, and the already reconciled docs issue | 2 |

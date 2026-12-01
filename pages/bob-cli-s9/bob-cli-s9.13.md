@@ -89,7 +89,7 @@ Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 1
 | read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--1][2] | Reread parent phase scope and notes before completion | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--2][2] | Verify the parent phase notes, scope, and permitted closure | 2 |
-| read-by | [agent:bob-cli-s9.13.1.land--3][2] | Recheck phase parent scope and close criteria before closeout | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--3][2] | Recheck phase parent scope and close criteria before closeout | 3 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][2] | Review parent bead scope and landing notes before finishing the profiler harness | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--5][2] | Need parent scope and landing notes | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--9][2] | Revalidate landing acceptance, prior profiler fidelity blockers, parent context, and the already reconciled docs issue | 2 |
