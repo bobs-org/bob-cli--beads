@@ -34,3 +34,15 @@ reconcile-facts: cache expensive file-local parsing against exact captured input
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9f1db05`](https://github.com/bobs-org/bob-cli/commit/9f1db05de02addfeec02f0893490752238d9e14b) | feat(reconcile): add reconcile-facts vault-cache namespace | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 2026-11-30 23:56:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.10.1.8][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md
+
+<!-- sase:referenced-by:end -->
