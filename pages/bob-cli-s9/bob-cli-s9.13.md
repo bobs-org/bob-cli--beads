@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -53,6 +53,7 @@ perf-harness: in bob-plugins, profile real Obsidian under xvfb against a private
 | read-by | [agent:bob-cli-s9.13.1.land--1][2] | Reread parent phase scope and notes before completion | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--2][2] | Verify the parent phase notes, scope, and permitted closure | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--3][2] | Recheck phase parent scope and close criteria before closeout | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--4][2] | Review parent bead scope and landing notes before finishing the profiler harness | 1 |
 | read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
