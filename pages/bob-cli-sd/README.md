@@ -56,7 +56,7 @@ flowchart TD
     n5["bob-cli-sd.4: Shared dependent-move planner extracted from task merge [in_progress]"]
     n6["bob-cli-sd.4.1: Shared dependent-move planner [in_progress]"]
     n7["bob-cli-sd.4.1.1: Extract the dependency move core without changing merge [closed]"]
-    n8["bob-cli-sd.4.1.2: Implement moving-label planning and frozen MOVED records [in_progress]"]
+    n8["bob-cli-sd.4.1.2: Implement moving-label planning and frozen MOVED records [closed]"]
     n9["bob-cli-sd.4.1.3: Complete rule vectors and prove planner invariants [in_progress]"]
     n10["bob-cli-sd.5: Capture composes moving closes before cancel and complete [in_progress]"]
     n11["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
@@ -106,7 +106,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md) | [bob-cli-sd.3](bob-cli-sd.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.md) | [bob-cli-sd.4](bob-cli-sd.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.4.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.3/README.md) | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5/README.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
@@ -125,6 +125,7 @@ flowchart TD
 | bob-cli | [`a5493a3`](https://github.com/bobs-org/bob-cli/commit/a5493a3a79022fe21707476279d1acf2c3758e4b) | feat(task-deps): add frozen MOVED line parser, formatter, and slot | [bob-cli-sd.3](bob-cli-sd.3.md) | 2026-11-30 13:59:45 EST |
 | bob-cli | [`26388ab`](https://github.com/bobs-org/bob-cli/commit/26388abdd27eef999f5bba8652756a023820634b) | docs(task-relations): document MOVED relation records | [bob-cli-sd.8](bob-cli-sd.8.md) | 2026-11-30 14:33:13 EST |
 | bob-cli | [`7266182`](https://github.com/bobs-org/bob-cli/commit/72661824c4e98edb5d55e32e84ae38dda3bfd02b) | refactor(task-merge): extract shared dependent-move planner | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 2026-11-30 19:38:26 EST |
+| bob-cli | [`a831177`](https://github.com/bobs-org/bob-cli/commit/a831177ce432fc75949afa3d814f3c12e70556ed) | feat(dependent-moves): implement moving-label planning and frozen MOVED records | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 2026-11-30 20:42:38 EST |
 
 <!-- sase:referenced-by:start -->
 

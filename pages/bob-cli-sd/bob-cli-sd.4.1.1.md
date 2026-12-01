@@ -21,7 +21,7 @@ extract: extract shared dependency discovery, graph checks, rewrites, mirrors, i
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -34,3 +34,15 @@ extract: extract shared dependency discovery, graph checks, rewrites, mirrors, i
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7266182`](https://github.com/bobs-org/bob-cli/commit/72661824c4e98edb5d55e32e84ae38dda3bfd02b) | refactor(task-merge): extract shared dependent-move planner | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 2026-11-30 19:38:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.4.1.1--2][1] | Confirm assigned bead status before close vs keep on host completion | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md
+
+<!-- sase:referenced-by:end -->

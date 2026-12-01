@@ -13,7 +13,7 @@ conformance: run every dependent-move rule vector, repair fixture placeholders t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
