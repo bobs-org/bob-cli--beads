@@ -28,8 +28,8 @@ A bare `=` (any Pomodoro start whose length was not typed) ends at the next open
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sm.1](bob-cli-sm.1.md) | Default-fit rule, JSON contract, vectors, and docs in bob-cli | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sm.2](bob-cli-sm.2.md) | Calm fit banner and deduplicated warnings in Bob Mac Capture | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
-| [bob-cli-sm.3](bob-cli-sm.3.md) | Mirror the default fit in Obsidian se\<X\> + Tab | ✓ closed | medium | 2026-12-01 | 1 | 1 |
+| [bob-cli-sm.2](bob-cli-sm.2.md) | Calm fit banner and deduplicated warnings in Bob Mac Capture | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
+| [bob-cli-sm.3](bob-cli-sm.3.md) | Mirror the default fit in Obsidian se\<X\> + Tab | ✓ closed | medium | 2026-12-01 | 1 | 0 |
 
 ## Lineage
 
@@ -51,8 +51,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-sm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.1/README.md) | [bob-cli-sm.1](bob-cli-sm.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.2/README.md) | [bob-cli-sm.2](bob-cli-sm.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-sm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md) | [bob-cli-sm.3](bob-cli-sm.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-sm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sm.2.md) | [bob-cli-sm.2](bob-cli-sm.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-sm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md) | [bob-cli-sm.3](bob-cli-sm.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-sm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.land/README.md) | [bob-cli-sm](README.md) | 0 |
 
 ## Commits
@@ -60,4 +60,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c0f1db2`](https://github.com/bobs-org/bob-cli/commit/c0f1db2aeff1bedad2b0754dd607fd7822201ed0) | feat(capture)!: fit default-length Pomodoros before events | [bob-cli-sm.1](bob-cli-sm.1.md) | 2026-12-01 10:47:39 EST |
-| bob-plugins | [`bob-plugins@096ddcf`](https://github.com/bobs-org/bob-plugins/commit/096ddcf7cfff1818aa2bcbfa2f5f646b9955dad4) | feat(ledger-tools): empty-length se fits before the next event | [bob-cli-sm.3](bob-cli-sm.3.md) | 2026-12-01 11:10:19 EST |
+| bob-mac-capture | [`bob-mac-capture@e87ff0f`](https://github.com/bobs-org/bob-mac-capture/commit/e87ff0f1711c85848c1cacc6f2b717de4add884c) | feat(capture): fit default-length starts before the next event in Mac panel | [bob-cli-sm.2](bob-cli-sm.2.md) | 2026-12-01 11:12:24 EST |

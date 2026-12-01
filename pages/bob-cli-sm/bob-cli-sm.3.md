@@ -23,10 +23,4 @@ obsidian-se-fit: copy the new shared vectors, fit empty-length se triggers befor
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md) | [bob-cli-sm.3](bob-cli-sm.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@096ddcf`](https://github.com/bobs-org/bob-plugins/commit/096ddcf7cfff1818aa2bcbfa2f5f646b9955dad4) | feat(ledger-tools): empty-length se fits before the next event | [bob-cli-sm.3](bob-cli-sm.3.md) | 2026-12-01 11:10:19 EST |
+| [bbugyi200.athena.bob-cli-sm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md) | [bob-cli-sm.3](bob-cli-sm.3.md) | 0 |
