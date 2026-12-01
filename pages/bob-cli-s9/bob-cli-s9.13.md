@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -54,6 +54,13 @@ Provenance blocker: obsidian-perf.cjs sourceDirty() reads git status --porcelain
 
 Revalidate existing instrumentation: registerEditorExtension calls are counted, but active editor view-plugin instances remain unavailable and hookCoverage.viewPluginFactory remains false because no factory hook is installed. Package/docs gates, two-matrix repeat, six-report privacy/fidelity review, deployment smoke, plan completion, and bead closure are pending. Keep both landing beads open.
 
+[2026-12-01T13:00:14Z · bob-cli-s9.13.1.land--g] 2026-12-01 focused close-probe follow-up.
+
+Exact failed command: BOB_OBSIDIAN_PERF_KEY_DIAG=1 xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-close-keycode.json
+Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 114421 ms; no report was published. Runtime delivered Ctrl+Enter to the focused editor (Enter, keyCode=13, which=13), loaded task-status-cycler, and found task-status-cycler:toggle-task-open-done registered with Vim mode false. The intended marked t
+
+… and 1735 more characters
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.14](bob-cli-s9.14.md) ◐ · ⧖ 2026-11-30
@@ -83,6 +90,7 @@ Revalidate existing instrumentation: registerEditorExtension calls are counted, 
 | read-by | [agent:bob-cli-s9.13.1.land--a][2] | Recheck landing bead and parent acceptance evidence after the second failed repeat | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--c][2] | Review the epic criteria and required evidence for the active bob-cli continuation | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--d][2] | Check parent epic criteria and required evidence for landing | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--f][2] | Record the exact status and prior evidence before appending the task-close probe failure | 1 |
 | read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md

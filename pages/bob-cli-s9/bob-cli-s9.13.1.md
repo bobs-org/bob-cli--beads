@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 14 automatic references — see [Referenced By](#referenced-by)._
+_Plus 15 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -51,13 +51,13 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 [2026-12-01T12:32:04Z · bob-cli-s9.13.1.land--e] 2026-12-01 landing probe update: exact command `xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-switcher-enabled-20s.json` ran under monitor tsbzsd0pv8r0 and exited 1 after 112254 ms. No JSON/Markdown report was published. The run advanced past the first open-today Quick Switcher gesture and failed at the later `task-closed` postcondition: bobPerf/app/vault/workspace were true; fixture task stayed open (`checkbox: space`, no completion field, persistedDone=false); editor remained focused at line 15. `sase monitor show tsbzsd0pv8r0 --diagnostics` reported no failed-stage diagnostics. Thus the prompt/input/target/focus gates for the first quick-switcher gesture passed, but report fields `switcherPluginEnabled`
 
-… and 3575 more characters
+… and 6109 more characters
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 11 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 12 |
 
 ## Commits
 
@@ -74,6 +74,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | bob-plugins | [`bob-plugins@8e7cf97`](https://github.com/bobs-org/bob-plugins/commit/8e7cf978d728e45dc9875426e138827824c52bb4) | fix(perf): enable switcher in scratch vault | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:12:00 EST |
 | bob-plugins | [`bob-plugins@449f1cb`](https://github.com/bobs-org/bob-plugins/commit/449f1cb0d230deb79291544b10cce9a560af2be1) | fix(perf): allow Quick Switcher dispatch on large vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:22:08 EST |
 | bob-plugins | [`bob-plugins@2df14ea`](https://github.com/bobs-org/bob-plugins/commit/2df14ea9239ec40a38a84000d076146fe7c5261e) | fix(obsidian-perf): send virtual key codes for named keys | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:47:21 EST |
+| bob-plugins | [`bob-plugins@1bae5e9`](https://github.com/bobs-org/bob-plugins/commit/1bae5e950da0e49a1ba5bbcadf3447eaa94a6a99) | fix(perf): seed the task-close hotkey in scratch vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 08:03:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -93,6 +94,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.land--a][4] | Recheck landing bead and parent acceptance evidence after the second failed repeat | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--c][4] | Review the landing bead's acceptance criteria and prior evidence before proceeding with the focused profiler failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--d][4] | Check current acceptance criteria and prior evidence before continuing the landing task | 2 |
+| read-by | [agent:bob-cli-s9.13.1.land--f][4] | Record the exact status and prior evidence before appending the task-close probe failure | 1 |
 | read-by | [agent:bob-cli-sa.land][5] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
 | read-by | [agent:gm.f0][6] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
