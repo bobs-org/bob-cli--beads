@@ -35,7 +35,7 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents

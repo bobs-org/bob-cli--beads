@@ -19,21 +19,20 @@ menu-bar-gaps: request and parse the [GAPS] token with fallbacks, add Gap Time t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.5](bob-cli-s8.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 2 |
+| [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f5d2b76`](https://github.com/bobs-org/bob-cli/commit/f5d2b765fa7fe2b4858bd4894fff0e97f079c2ec) | docs(gap-time): document the Hammerspoon Gap Time menu-bar surface | [bob-cli-s8.11](bob-cli-s8.11.md) | 2026-11-30 17:24:02 EST |
-| chezmoi | [`chezmoi@8845ddc`](https://github.com/bbugyi200/dotfiles/commit/8845ddc97a35a5a692ac10a94fe9fd67638132d6) | feat(hammerspoon): show Gap Time in the Pomodoro menu bar | [bob-cli-s8.11](bob-cli-s8.11.md) | 2026-11-30 17:25:10 EST |
 
 <!-- sase:referenced-by:start -->
 

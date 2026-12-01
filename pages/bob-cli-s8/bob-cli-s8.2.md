@@ -17,7 +17,7 @@ settle-buffers: make reconcile settle ended off-clock Event Tasks on the [buffer
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
