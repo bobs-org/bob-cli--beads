@@ -14,10 +14,16 @@ capture-facts: migrate capture target discovery and remaining measured capture r
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ✓ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e7d91c1`](https://github.com/bobs-org/bob-cli/commit/e7d91c19fa7f9f2017906f727e604fbfeb1fac1f) | feat(capture): reuse cached snapshot facts for targets | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 00:52:15 EST |
