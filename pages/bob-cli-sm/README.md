@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.1/README.md) | [bob-cli-sm.1](bob-cli-sm.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sm.2.md) | [bob-cli-sm.2](bob-cli-sm.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md) | [bob-cli-sm.3](bob-cli-sm.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-sm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sm.land.md) | [bob-cli-sm](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-sm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sm.land.md) | [bob-cli-sm](README.md) | 2 |
 
 ## Commits
 
@@ -73,6 +73,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@096ddcf`](https://github.com/bobs-org/bob-plugins/commit/096ddcf7cfff1818aa2bcbfa2f5f646b9955dad4) | feat(ledger-tools): empty-length se fits before the next event | [bob-cli-sm.3](bob-cli-sm.3.md) | 2026-12-01 11:10:19 EST |
 | bob-mac-capture | [`bob-mac-capture@e87ff0f`](https://github.com/bobs-org/bob-mac-capture/commit/e87ff0f1711c85848c1cacc6f2b717de4add884c) | feat(capture): fit default-length starts before the next event in Mac panel | [bob-cli-sm.2](bob-cli-sm.2.md) | 2026-12-01 11:12:24 EST |
 | bob-cli | [`b3967e9`](https://github.com/bobs-org/bob-cli/commit/b3967e9d3b62ad71302839c56c379c2530a3b1fb) | fix(capture): keep default-fit reports consistent | [bob-cli-sm](README.md) | 2026-12-01 14:06:48 EST |
+| bob-cli--plans | [`bob-cli--plans@8c3fc81`](https://github.com/bobs-org/bob-cli--plans/commit/8c3fc8100ed2545407141dd54ea2c93108461909) | chore(plans): mark default-fit epic plan done | [bob-cli-sm](README.md) | 2026-12-01 14:07:25 EST |
 
 <!-- sase:referenced-by:start -->
 
