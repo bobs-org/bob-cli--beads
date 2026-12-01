@@ -20,10 +20,11 @@ capture-facts: migrate capture target discovery and remaining measured capture r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e7d91c1`](https://github.com/bobs-org/bob-cli/commit/e7d91c19fa7f9f2017906f727e604fbfeb1fac1f) | feat(capture): reuse cached snapshot facts for targets | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 00:52:15 EST |
+| bob-cli | [`ac7ebee`](https://github.com/bobs-org/bob-cli/commit/ac7ebee994f5cea6c60356ee2c663a230af06dd2) | test(capture): fix notebook policy test arguments | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 01:15:06 EST |
