@@ -35,7 +35,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 |---|---|---|---|---|---:|---:|
 | [bob-cli-s8.1](bob-cli-s8.1.md) | bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract | ✓ closed | large | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ✓ closed | large | 2026-11-30 | 1 | 1 |
-| [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ✓ closed | medium | 2026-11-30 | 1 | 1 |
+| [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ✓ closed | medium | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.12](bob-cli-s8.12.md) | memory: Gap Time glossary strand, strand corrections, and decision records | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.2](bob-cli-s8.2.md) | bob-cli: settled off-clock events occupy their buffered span | ✓ closed | small | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.3](bob-cli-s8.3.md) | bob-cli: x= clock pins (~HHMM), whole-gap picker rows, fill tokens, and off-clock fills | ✓ closed | large | 2026-11-30 | 1 | 0 |
@@ -44,7 +44,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 | [bob-cli-s8.6](bob-cli-s8.6.md) | bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity | ✓ closed | large | 2026-11-30 | 1 | 5 |
 | [bob-cli-s8.7](bob-cli-s8.7.md) | bob-plugins: Day Strip GAPS fact, live day ribbon, and click-to-copy fills | ✓ closed | large | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.8](bob-cli-s8.8.md) | bob-plugins: period Gaps fact, coverage hint, and the When chart view | ✓ closed | large | 2026-11-30 | 1 | 4 |
-| [bob-cli-s8.9](bob-cli-s8.9.md) | bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-s8.9](bob-cli-s8.9.md) | bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in | ✓ closed | large | 2026-11-30 | 1 | 1 |
 
 ## Lineage
 
@@ -67,7 +67,7 @@ flowchart TD
     n14["bob-cli-s8.6: bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity [closed]"]
     n15["bob-cli-s8.7: bob-plugins: Day Strip GAPS fact, live day ribbon, and click-to-copy fills [closed]"]
     n16["bob-cli-s8.8: bob-plugins: period Gaps fact, coverage hint, and the When chart view [closed]"]
-    n17["bob-cli-s8.9: bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in [in_progress]"]
+    n17["bob-cli-s8.9: bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -111,7 +111,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-s8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.1.md) | [bob-cli-s8.1](bob-cli-s8.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md) | [bob-cli-s8.10](bob-cli-s8.10.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | [bob-cli-s8.12](bob-cli-s8.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | [bob-cli-s8.2](bob-cli-s8.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) | [bob-cli-s8.3](bob-cli-s8.3.md) | 0 |
@@ -125,7 +125,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.6.md) | [bob-cli-s8.6](bob-cli-s8.6.md) | 5 |
 | [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.8.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 4 |
-| [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.9/README.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.9.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | [bob-cli-s8](README.md) | 0 |
 
 ## Commits
@@ -143,6 +143,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@6f8e387`](https://github.com/bobs-org/bob-cli--plans/commit/6f8e387be7ca45925bd75924a559f14f932a6afd) | docs(plans): mark clock-pin fill plan complete | [bob-cli-s8.3.1](bob-cli-s8.3.1.md) | 2026-11-30 16:29:41 EST |
 | bob-cli | [`8f14d09`](https://github.com/bobs-org/bob-cli/commit/8f14d096b49fca654109c4c89509cae74b12d6b9) | feat(gap-time): add day-span capture and idle gaps | [bob-cli-s8.5](bob-cli-s8.5.md) | 2026-11-30 16:58:51 EST |
 | bob-cli | [`f5d2b76`](https://github.com/bobs-org/bob-cli/commit/f5d2b765fa7fe2b4858bd4894fff0e97f079c2ec) | docs(gap-time): document the Hammerspoon Gap Time menu-bar surface | [bob-cli-s8.11](bob-cli-s8.11.md) | 2026-11-30 17:24:02 EST |
+| chezmoi | [`chezmoi@8845ddc`](https://github.com/bbugyi200/dotfiles/commit/8845ddc97a35a5a692ac10a94fe9fd67638132d6) | feat(hammerspoon): show Gap Time in the Pomodoro menu bar | [bob-cli-s8.11](bob-cli-s8.11.md) | 2026-11-30 17:25:10 EST |
 | bob-cli | [`a0fa146`](https://github.com/bobs-org/bob-cli/commit/a0fa1463985757616576cdcc8c54cb8de647a8c0) | docs(gap-time): describe Capture panel day ribbon | [bob-cli-s8.10](bob-cli-s8.10.md) | 2026-11-30 17:41:29 EST |
 | bob-cli | [`0eef605`](https://github.com/bobs-org/bob-cli/commit/0eef6055f3509e2c5e01e0e105d5db8681e06df8) | feat(stats): report Gap Time, day spans, and open-past health | [bob-cli-s8.4](bob-cli-s8.4.md) | 2026-11-30 18:04:58 EST |
 | bob-cli | [`16c16f6`](https://github.com/bobs-org/bob-cli/commit/16c16f6985ba33f55a48e083924edbc8d6456b69) | feat(periods): add Gap Time reports and briefs | [bob-cli-s8.6](bob-cli-s8.6.md) | 2026-11-30 18:54:13 EST |
@@ -156,6 +157,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@bacf5d5`](https://github.com/bobs-org/bob-plugins/commit/bacf5d527518ce756132347141b2c6467b243ad1) | feat(period-strip): add Gap Time When charts | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-11-30 23:06:17 EST |
 | bob-cli | [`d3bb205`](https://github.com/bobs-org/bob-cli/commit/d3bb205cd60bf891b9bc3a62f78dd9efb10e84fb) | fix(completion): avoid cache writes during completion | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:12:11 EST |
 | bob-plugins | [`bob-plugins@7e21b8d`](https://github.com/bobs-org/bob-plugins/commit/7e21b8dabb72d02ca86d3355f7e112945625caad) | test(fixtures): align dependent move expectations | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:18:59 EST |
+| bob-cli | [`010db0c`](https://github.com/bobs-org/bob-cli/commit/010db0c797d9615428c95537cf3fa50104d51ceb) | docs(stats): document Gap Time span family in Obsidian Stats | [bob-cli-s8.9](bob-cli-s8.9.md) | 2026-12-01 03:29:40 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -26,7 +26,7 @@ period-strip-when: paint the Gaps fact and pooled coverage hint, and add When to
 
 - **Depends on:** [bob-cli-s8.6](bob-cli-s8.6.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.7](bob-cli-s8.7.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.9](bob-cli-s8.9.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.9](bob-cli-s8.9.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

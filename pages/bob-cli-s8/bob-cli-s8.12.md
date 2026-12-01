@@ -16,7 +16,7 @@ gap-time-memory: write the Gap Time strand, correct the surface strands to what 
 - **Depends on:** [bob-cli-s8.10](bob-cli-s8.10.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.11](bob-cli-s8.11.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.2](bob-cli-s8.2.md) ✓ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s8.9](bob-cli-s8.9.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.9](bob-cli-s8.9.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
