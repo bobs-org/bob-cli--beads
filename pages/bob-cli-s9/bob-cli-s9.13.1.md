@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -39,11 +39,21 @@ Verification here: node --test scripts/test-obsidian-perf.cjs scripts/test-plugi
 
 Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 include retired-plugins.json (749e4eee), cabinet focus/ladder and new -0/-- keys, frozen MOVED grammar (9569c9e0), day ribbon settings (f488a4c8), and period charts (bacf5d52). Retired plugin inventory should be reused; preserve copied plugin settings and current cabinet rendering/Dataview pills rather than weakening them. Current bundle ceilings cover all 12 builds without increases; shared startup/CPU helpers have no intervening diffs. Later bob-cli scan/cache/reconcile/tick/MOVED changes add no harness consumer, but rerun with a pinned real Bob binary and reproducible config. Governing cabinet and release decisions are preserved; parent sync_interval=s60, walk_marks_lazy=yes and dataview_pills=restore remain unchanged. A medium repair tale will own implementation, repeated evidence, and normal closeout of this epic plus parent PHASE bob-cli-s9.13; neither is closed now.
 
+[2026-12-01T11:17:30Z · bob-cli-s9.13.1.land--9] LANDING CHECKPOINT (2026-12-01; bob-plugins HEAD 703b9ffa before the scratch-hotkey repair)
+
+Validation review: monitor 94768c2md92p completed the exact sequence `npm run build; npm test; npm run validate; npm run docs:gen; BOB_CLI_DIR=/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11 npm run docs:check`. Recorded return codes were build=0, test=0, validate=0, docs_gen=0, docs_check=0. `npm test` reported unit 10,740 passed / 0 failed / 4 skipped and perf 30 passed / 0 failed; mounted docs check reported 449 passed / 1 skipped (font dependencies absent). `bob-cli-sc` note #2 already records the `docs/idle-agenda.md` link correction at bob-cli ba7339f2 and this full mounted docs-gate result.
+
+Athena repeat attempt: exact command `node scripts/run-obsidian-perf-repeat.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --output-dir /tmp/obsidian-perf-repeat-20261201 --fixture-date 2026-12-01`, monitored as 0nnk5g7qv3gt. Source provenance was bob-plugins HEAD 703b9ffa. The load gate passed at 3.27, 3.80, and 3.39 (three checks; threshold <5). Matrix 1/2 began (10 samples, 3 warmups), then all-enabled failed at `quick-switcher-input`; diagnostics had bobPerf/app/vault/workspace true and href `app://obsidian.md/index.html`. Electron also logged `net::ERR_INTERNET_DISCONNECTED`. Root cause found in the read-only source hotkey check: copied `hotkeys.json` has `switcher:open` bound to an empty list, while the driver sends Ctrl+O. The output directory is empty; no matrix completed and no six report files or report-artifact refs exist. Monitor evidence: file:monitor-retained-log:0nnk5g7qv3gt and file:monitor-diagnostic-manifest:0nnk5g7qv3gt.
+
+Repair now in the opened bob-plugins checkout: scratch config sets only `switcher:open` to Ctrl+O, preserves other source hotkeys, and reports the fixture override per scenario; it never edits the live vault. Updated validation docs describe the override. `git diff --check` and `node --test scripts/test-obsidian-perf.cjs` passed (39/39). Full build/test/validate/docs gates and the fresh two-matrix rerun are pending the staged monitor; no deployment or post-sync smoke has run.
+
+Fidelity audit against current HEAD: the source now uses a real timed Quick Switcher key path with exact-target postconditions; Ctrl+Enter close; a fresh same-note Ctrl+S persistence check; one frozen comparison input; fail-closed source-dirty detection; Long Task occurrence timestamps; cold-start timing before renderer reload; a required Obsidian version; and managed-build overlay that preserves copied plugin settings. The synthetic editor gate now exercises production registration paths with document and viewport transitions and a 14 ms budget calibrated on three unchanged-tree runs. However, the previously published reports remain from plugin SHA 6bb804fd with pluginSourceDirty=true, Obsidian version null, unknown-only CPU attribution, editorExtensions/viewPluginFactory coverage false, and differing input/scenario fixture counts (7,722 vs 7,630; sourceDailyNoteFound=false). Current instrumentation still reports editorExtensions and viewPluginFactory incomplete. The new failed run does not replace those reports or establish the post-repair fidelity. Keep both landing beads open; do not mark plan:202611/obsidian_performance_harness.md done, deploy, or close bob-cli-s9.13.1 / bob-cli-s9.13 until the rerun, sanitized reports, remaining fidelity criteria, and deployment smoke pass. Leave bob-cli-s9 open.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 6 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 7 |
 
 ## Commits
 
@@ -55,6 +65,7 @@ Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 
 | bob-plugins | [`bob-plugins@da8152b`](https://github.com/bobs-org/bob-plugins/commit/da8152b77488ce8c9686baebac5c0ac5d6af17b8) | fix(perf): diagnose synthetic Obsidian gesture routes | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:45:09 EST |
 | bob-plugins | [`bob-plugins@4a263bc`](https://github.com/bobs-org/bob-plugins/commit/4a263bc96aa2ac8217f5c8594ef49db96d19dada) | fix(perf): forward opt-in smoke key diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:54:36 EST |
 | bob-plugins | [`bob-plugins@703b9ff`](https://github.com/bobs-org/bob-plugins/commit/703b9ffae2f096a44ac3d6ef8e00f07eb0b8e8ed) | fix(perf): bind Ctrl+Enter in profiler fixture | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 05:04:05 EST |
+| bob-plugins | [`bob-plugins@4004379`](https://github.com/bobs-org/bob-plugins/commit/40043799e8226b532022f4b9612130ce439dc8e6) | fix(perf): make scratch Quick Switcher binding deterministic | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:20:59 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -69,6 +80,7 @@ Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 
 | read-by | [agent:bob-cli-s9.13.1.land--2][4] | Verify the child epic scope, notes, symbols, and close criteria | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][4] | Review child bead scope and landing notes before finishing the profiler smoke | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--5][4] | Need child epic notes and unresolved landing scope | 2 |
 | read-by | [agent:bob-cli-sa.land][5] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
 | read-by | [agent:gm.f0][6] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
