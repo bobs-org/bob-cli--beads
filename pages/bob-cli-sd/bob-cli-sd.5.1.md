@@ -35,12 +35,13 @@ Capture moves eligible dependents before cancel or complete, reports their conse
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.land.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.land.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-cli | [`8df1f58`](https://github.com/bobs-org/bob-cli/commit/8df1f580f67ffee3fc359f01a972de6d76cc2e78) | fix(capture): repair moving-close cross-note ordering and final report lines | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:07 EST |
 | bob-cli--plans | [`bob-cli--plans@6c3fee7`](https://github.com/bobs-org/bob-cli--plans/commit/6c3fee7bd68f49379be7cbb88f9d3f77bfda35df) | docs(plans): mark moving-close composition and landing repair done | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:58 EST |
 
 <!-- sase:referenced-by:start -->

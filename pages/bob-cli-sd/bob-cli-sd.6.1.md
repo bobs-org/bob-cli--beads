@@ -7,6 +7,18 @@
 **Created:** 2026-12-01 11:39:49 EST
 **Plan:** [202612/task\_relate.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_relate.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_relate.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_relate.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Complete bob-cli-sd.6 with a transactional task relate command whose note bytes and relation JSON match equivalent capture gestures.
