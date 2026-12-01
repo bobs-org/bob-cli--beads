@@ -14,7 +14,7 @@ stats-dash-gap-time: render the ratio and minutes tiles, a span-bar focus chart,
 ## Dependencies
 
 - **Blocks:** [bob-cli-s8.12](bob-cli-s8.12.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-s8.8](bob-cli-s8.8.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.8](bob-cli-s8.8.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
