@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.4.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.3.md) | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5/README.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.6/README.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.7/README.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
@@ -127,6 +127,7 @@ flowchart TD
 | bob-cli | [`7266182`](https://github.com/bobs-org/bob-cli/commit/72661824c4e98edb5d55e32e84ae38dda3bfd02b) | refactor(task-merge): extract shared dependent-move planner | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 2026-11-30 19:38:26 EST |
 | bob-cli | [`a831177`](https://github.com/bobs-org/bob-cli/commit/a831177ce432fc75949afa3d814f3c12e70556ed) | feat(dependent-moves): implement moving-label planning and frozen MOVED records | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 2026-11-30 20:42:38 EST |
 | bob-cli | [`7c1e3a1`](https://github.com/bobs-org/bob-cli/commit/7c1e3a18044ce6a832d3beb2b5f222f411651a1c) | test(dependent-moves): complete rule vector coverage | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 2026-11-30 22:00:23 EST |
+| bob-cli | [`713503d`](https://github.com/bobs-org/bob-cli/commit/713503d335a3a17f161231276220ab8f67e288e9) | fix(dependent-moves): repair stayed reports, inverse mirrors, and canonical indent | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-11-30 22:59:40 EST |
 
 <!-- sase:referenced-by:start -->
 

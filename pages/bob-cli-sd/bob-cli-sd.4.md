@@ -11,6 +11,10 @@
 
 planner: extract merge's dependent re-pointer into src/native/dependent_moves with cycle and missing-id policy knobs, add stay-and-free fates, target eligibility, fan-out, and MOVED records; keep bob task merge byte-identical; pass rule vectors.
 
+## Notes
+
+[2026-12-01T03:09:13Z · bob-cli-sd.4.1.land] LANDING HANDOFF: bob-cli-sd.4.1 review found epic-owned occurrence-reporting, absorption inverse-mirror, and canonical-indent gaps, now covered by a medium repair tale that must close the child and this phase when verified. Capture remains bob-cli-sd.5. The remaining documented cfg_attr(not(test), allow(dead_code)) allowances in src/native/dependent_moves/types.rs are CyclePolicy::Stay, MissingIdPolicy::Mint, MovePolicy::LABEL, TargetVerdict::code, StayReason::code, and MoveTarget/MovedRow/StayedRow/StayWarning. Remove those when bob-cli-sd.5 adds its first production LABEL caller. No --epic-symbol entries belong to this phase or bob-cli-sd.4.1. No child proposed unrelated follow-up work.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.3](bob-cli-sd.3.md) ✓ · ⧖ 2026-11-30

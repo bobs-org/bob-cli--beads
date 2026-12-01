@@ -30,3 +30,15 @@ conformance: run every dependent-move rule vector, repair fixture placeholders t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7c1e3a1`](https://github.com/bobs-org/bob-cli/commit/7c1e3a18044ce6a832d3beb2b5f222f411651a1c) | test(dependent-moves): complete rule vector coverage | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 2026-11-30 22:00:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.4.1.3--1][1] | Need the phase scope, design file, notes, and status before completing the assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.3.md
+
+<!-- sase:referenced-by:end -->
