@@ -195,7 +195,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 6 |
 | [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 4 |
 | [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.land.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | [bob-cli-s9.11.1.1](bob-cli-s9.11.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 1 |
@@ -259,6 +259,7 @@ flowchart TD
 | bob-cli | [`0594490`](https://github.com/bobs-org/bob-cli/commit/059449053911a6788875a5e9e5bd9657ff1fceab) | fix(capture): skip non-task routes in related calibration | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 02:41:54 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 | bob-cli | [`35522a4`](https://github.com/bobs-org/bob-cli/commit/35522a4ebaf9b26a72bcba5222b04bbbf5c90b01) | perf(cache): skip unchanged envelope rewrites and finish stats coverage | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 2026-12-01 08:44:53 EST |
+| bob-cli--plans | [`bob-cli--plans@a4635b3`](https://github.com/bobs-org/bob-cli--plans/commit/a4635b35e0c3ed40ce9d0a1b0cfc73e39fcde2fe) | docs(plan): mark remaining\_note\_caches done after s9.10.1 landing | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 2026-12-01 08:45:56 EST |
 
 <!-- sase:referenced-by:start -->
 
