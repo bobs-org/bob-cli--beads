@@ -13,7 +13,7 @@ link-marks: migrate dependency, BLOCKS, relation, block-fold, task-link, frees, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

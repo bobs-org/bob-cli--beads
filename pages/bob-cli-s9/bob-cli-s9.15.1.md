@@ -23,6 +23,10 @@
 
 Bob editor updates reuse document facts, render visible marks incrementally, and meet tighter measured CPU budgets without changing appearance or behavior.
 
+## Notes
+
+[2026-12-01T23:23:58Z · bob-cli-sq.land] DISCOVERED ISSUE (from bob-cli-sq landing, 2026-12-01; for phase bob-cli-s9.15.1.3 task-structure and bob-cli-s9.15.1.8 editor-acceptance): bob-cli-sq did NOT supply task-anatomy CPU-gate coverage, so task-structure must add it as its plan says. On bob-plugins e1922019, scripts/test-editor-update-cpu-performance.cjs LEDGER_HOTSPOTS and buildWorkload() still omit createTaskAnatomyMarkExtension / setupTaskAnatomyMarks(), and the fixture has no task-block log/link/wire rows (bob-cli-sq epic note #1). The sq lander deliberately did not add it to the legacy LEDGER_HOTSPOTS workload because this epic requires the legacy subset to stay comparable; add it to the expanded workload. Two more sq phase proposals are already in this epic's scope: (a) bob-cli-sq.6 note #3 — taskAnatomyForestForDoc in bob-ledger-tools 264-plugin-task-anatomy-model.js calls doc.toString() and compares the whole source on every call even for a cached CM6 Text (marks layer now caches per doc version via taskAnatomyMarkModelForDoc; other forest callers still pay it) = task-structure's 'avoid anatomy's pre-cache doc.toString()'. (b) bob-cli-sq.2 note #2, sq.5 note #1, sq.6 note #4 — the 14 ms synthetic cursor budget failed on clean HEADs 4518975a/b3c3bfc3 (best 14.27–16.4 ms under load avg ~9.7) independent of sq changes = editor-acceptance's budget calibration.
+
 ## Agents
 
 | Agent | Bead | Commits |
