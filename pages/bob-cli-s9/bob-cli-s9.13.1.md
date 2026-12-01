@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.13](bob-cli-s9.13.md) / bob-cli-s9.13.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) · **Assignee:** `bob-cli-s9.13.1.land`
-**Created:** 2026-11-30 10:34:24 EST
+**Created:** 2026-11-30 10:34:24 EST · **Closed:** 2026-12-01 16:36:30 EST
 **Plan:** [202611/obsidian\_performance\_harness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:1823c1552158e1ea8cc7ed9a | attached via sase artifact create --bead |
+| related | file:explicit:53915efb9f2df6b038cbd37b | attached via sase artifact create --bead |
+| related | file:explicit:9a2ab6b9f8a32f962f8cfb76 | attached via sase artifact create --bead |
+| related | file:explicit:9a6ac033e191a03a2f5104b2 | attached via sase artifact create --bead |
+| related | file:explicit:b4247d85a1102092eee5f0f2 | attached via sase artifact create --bead |
+| related | file:explicit:f2b220c2d8558229a94a5ed2 | attached via sase artifact create --bead |
 
 _Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
@@ -51,13 +57,13 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 [2026-12-01T12:32:04Z · bob-cli-s9.13.1.land--e] 2026-12-01 landing probe update: exact command `xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-switcher-enabled-20s.json` ran under monitor tsbzsd0pv8r0 and exited 1 after 112254 ms. No JSON/Markdown report was published. The run advanced past the first open-today Quick Switcher gesture and failed at the later `task-closed` postcondition: bobPerf/app/vault/workspace were true; fixture task stayed open (`checkbox: space`, no completion field, persistedDone=false); editor remained focused at line 15. `sase monitor show tsbzsd0pv8r0 --diagnostics` reported no failed-stage diagnostics. Thus the prompt/input/target/focus gates for the first quick-switcher gesture passed, but report fields `switcherPluginEnabled`
 
-… and 20351 more characters
+… and 35170 more characters
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 15 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 16 |
 
 ## Commits
 
@@ -78,6 +84,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | bob-plugins | [`bob-plugins@c1246c0`](https://github.com/bobs-org/bob-plugins/commit/c1246c04f594fc4aaeb0c6c0bea0ceb15493ecf4) | fix(perf): record concurrent live-vault edits instead of failing the profile | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 09:05:48 EST |
 | bob-plugins | [`bob-plugins@156169c`](https://github.com/bobs-org/bob-plugins/commit/156169c9ecf2ec292925f95ff290bd4121591573) | fix(perf): share one step budget between profiler input and postcondition | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 10:38:24 EST |
 | bob-plugins | [`bob-plugins@4518975`](https://github.com/bobs-org/bob-plugins/commit/4518975a97c61428de5cd1e3dc14013b435df167) | fix(perf): probe plugin source dirtiness outside the profiler sandbox | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 13:35:47 EST |
+| bob-cli--plans | [`bob-cli--plans@f0f7a84`](https://github.com/bobs-org/bob-cli--plans/commit/f0f7a841b443decce7d03a9e298608427e5d7ba2) | chore(plans): mark obsidian performance harness plan done | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 16:38:25 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -89,7 +96,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.2][2] | Need parent epic plan and governing decisions | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][3] | Need parent epic DECISIONS and remaining evidence contract | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--1][4] | Reread assigned landing bead scope and notes before completion | 2 |
-| read-by | [agent:bob-cli-s9.13.1.land--2][4] | Verify the child epic scope, notes, symbols, and close criteria | 2 |
+| read-by | [agent:bob-cli-s9.13.1.land--2][4] | Verify the child epic scope, notes, symbols, and close criteria | 3 |
 | read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][4] | Review child bead scope and landing notes before finishing the profiler smoke | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--5][4] | Need child epic notes and unresolved landing scope | 2 |

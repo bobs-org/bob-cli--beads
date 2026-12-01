@@ -43,7 +43,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.10](bob-cli-s9.10.md) | Move the remaining scanning commands onto the shared cache | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.11](bob-cli-s9.11.md) | Shrink reconcile's lock window and make lock waits observable | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.12](bob-cli-s9.12.md) | Dirty-input gates for no-change tick steps | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-s9.13](bob-cli-s9.13.md) | Real-Obsidian profiling harness and plugin performance budgets | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.13](bob-cli-s9.13.md) | Real-Obsidian profiling harness and plugin performance budgets | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.14](bob-cli-s9.14.md) | Plugin startup and background work | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.16](bob-cli-s9.16.md) | Dependency gestures and the freshness memo | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -81,8 +81,8 @@ flowchart TD
     n16["bob-cli-s9.11.1.3: Move planning outside the lock and integrate responsive retries [closed]"]
     n17["bob-cli-s9.11.1.4: Verify the contract and measure lock-hold improvements [closed]"]
     n18["bob-cli-s9.12: Dirty-input gates for no-change tick steps [closed]"]
-    n19["bob-cli-s9.13: Real-Obsidian profiling harness and plugin performance budgets [in_progress]"]
-    n20["bob-cli-s9.13.1: Real-Obsidian profiling and plugin performance budgets [in_progress]"]
+    n19["bob-cli-s9.13: Real-Obsidian profiling harness and plugin performance budgets [closed]"]
+    n20["bob-cli-s9.13.1: Real-Obsidian profiling and plugin performance budgets [closed]"]
     n21["bob-cli-s9.13.1.1: Private real-Obsidian gesture profiler [closed]"]
     n22["bob-cli-s9.13.1.2: Plugin bundle and editor CPU budgets [closed]"]
     n23["bob-cli-s9.13.1.3: Profile the vault and publish the baseline [closed]"]
@@ -207,7 +207,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 7 |
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 15 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 16 |
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14/README.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15/README.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16/README.md) | [bob-cli-s9.16](bob-cli-s9.16.md) | 0 |
@@ -278,7 +278,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 9 more commits
+… and 10 more commits
 
 <!-- sase:referenced-by:start -->
 

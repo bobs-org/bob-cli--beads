@@ -17,7 +17,7 @@ plugin-gestures: replace the serial full-vault cachedRead loops in dependency-ed
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ✓ · ⧖ 2026-11-30
 

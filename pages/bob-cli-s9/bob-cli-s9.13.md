@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.13
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.13` · **Size:** large
-**Created:** 2026-11-30 10:22:04 EST
+**Created:** 2026-11-30 10:22:04 EST · **Closed:** 2026-12-01 16:36:30 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 <!-- sase:links:start -->
@@ -13,8 +13,14 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
+| related | file:explicit:1823c1552158e1ea8cc7ed9a | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
+| related | file:explicit:53915efb9f2df6b038cbd37b | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
+| related | file:explicit:9a2ab6b9f8a32f962f8cfb76 | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
+| related | file:explicit:9a6ac033e191a03a2f5104b2 | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
+| related | file:explicit:b4247d85a1102092eee5f0f2 | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
+| related | file:explicit:f2b220c2d8558229a94a5ed2 | live-vault profiler baseline evidence that completes phase bob-cli-s9.13 |
 
 _Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
@@ -59,7 +65,7 @@ Revalidate existing instrumentation: registerEditorExtension calls are counted, 
 Exact failed command: BOB_OBSIDIAN_PERF_KEY_DIAG=1 xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-close-keycode.json
 Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 114421 ms; no report was published. Runtime delivered Ctrl+Enter to the focused editor (Enter, keyCode=13, which=13), loaded task-status-cycler, and found task-status-cycler:toggle-task-open-done registered with Vim mode false. The intended marked t
 
-… and 3564 more characters
+… and 6514 more characters
 
 ## Dependencies
 
