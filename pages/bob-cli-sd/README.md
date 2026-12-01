@@ -59,10 +59,15 @@ flowchart TD
     n8["bob-cli-sd.4.1.2: Implement moving-label planning and frozen MOVED records [closed]"]
     n9["bob-cli-sd.4.1.3: Complete rule vectors and prove planner invariants [closed]"]
     n10["bob-cli-sd.5: Capture composes moving closes before cancel and complete [in_progress]"]
-    n11["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
-    n12["bob-cli-sd.7: Mac Capture presents moving closes [in_progress]"]
-    n13["bob-cli-sd.8: MOVED line across Obsidian recognisers and chips [closed]"]
-    n14["bob-cli-sd.9: Obsidian config, cue, and bob task relate delegation [in_progress]"]
+    n11["bob-cli-sd.5.1: Complete capture moving-close composition and previews [in_progress]"]
+    n12["bob-cli-sd.5.1.1: Compose dependent moves before capture closes [closed]"]
+    n13["bob-cli-sd.5.1.2: Render moved dependents and final task blocks [in_progress]"]
+    n14["bob-cli-sd.5.1.3: Add note-local moving-close completion estimates [in_progress]"]
+    n15["bob-cli-sd.5.1.4: Prove capture moving-close invariants and update its docs [in_progress]"]
+    n16["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
+    n17["bob-cli-sd.7: Mac Capture presents moving closes [in_progress]"]
+    n18["bob-cli-sd.8: MOVED line across Obsidian recognisers and chips [closed]"]
+    n19["bob-cli-sd.9: Obsidian config, cue, and bob task relate delegation [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -73,27 +78,36 @@ flowchart TD
     n6 --> n8
     n6 --> n9
     n0 --> n10
-    n0 --> n11
-    n0 --> n12
-    n0 --> n13
-    n0 --> n14
+    n10 --> n11
+    n11 --> n12
+    n11 --> n13
+    n11 --> n14
+    n11 --> n15
+    n0 --> n16
+    n0 --> n17
+    n0 --> n18
+    n0 --> n19
     n1 -.-> n3
     n1 -.-> n4
-    n1 -.-> n13
+    n1 -.-> n18
     n3 -.-> n10
     n4 -.-> n5
     n5 -.-> n10
     n7 -.-> n8
     n8 -.-> n9
     n10 -.-> n2
-    n10 -.-> n11
-    n10 -.-> n12
-    n11 -.-> n2
-    n11 -.-> n14
-    n12 -.-> n2
-    n13 -.-> n2
-    n13 -.-> n14
-    n14 -.-> n2
+    n10 -.-> n16
+    n10 -.-> n17
+    n12 -.-> n13
+    n12 -.-> n15
+    n13 -.-> n15
+    n14 -.-> n15
+    n16 -.-> n2
+    n16 -.-> n19
+    n17 -.-> n2
+    n18 -.-> n2
+    n18 -.-> n19
+    n19 -.-> n2
 ```
 
 ## Agents
@@ -109,7 +123,12 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.3.md) | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 4 |
-| [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5/README.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.3.md) | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.4/README.md) | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.land/README.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.6/README.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.7/README.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.8/README.md) | [bob-cli-sd.8](bob-cli-sd.8.md) | 1 |
@@ -131,6 +150,7 @@ flowchart TD
 | bob-cli | [`c207dda`](https://github.com/bobs-org/bob-cli/commit/c207dda5f5ada0225c9abc13722a2236d1634651) | fix(completion): suppress vault-cache writes during completion providers | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-11-30 23:17:01 EST |
 | bob-cli | [`1d05649`](https://github.com/bobs-org/bob-cli/commit/1d05649ca98d75a6a2c6e753824dc59ef2b952a5) | test(dependent-moves): cover mirror and stayed-identity landing gaps | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-12-01 06:58:49 EST |
 | bob-cli--plans | [`bob-cli--plans@4afb8ff`](https://github.com/bobs-org/bob-cli--plans/commit/4afb8ff8f8ac21fc56afcf0a6e1eb86bf8825d4b) | docs(plans): mark shared dependent-move planner epic done | [bob-cli-sd.4.1](bob-cli-sd.4.1.md) | 2026-12-01 06:59:22 EST |
+| bob-cli | [`78c9265`](https://github.com/bobs-org/bob-cli/commit/78c9265bb820589f281e2ed7f689340f1151edbd) | feat(capture): compose label-policy dependent moves before close | [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) | 2026-12-01 07:43:50 EST |
 
 <!-- sase:referenced-by:start -->
 
