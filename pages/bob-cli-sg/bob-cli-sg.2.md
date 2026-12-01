@@ -23,7 +23,7 @@ mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 2 |
+| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 3 |
 
 ## Commits
 
@@ -31,3 +31,16 @@ mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed 
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@6a2155f`](https://github.com/bobs-org/bob-mac-capture/commit/6a2155f0dcab8db2a33c07e1a67b4adb93b20803) | feat(capture): apply Bob newline edits on Ctrl+J | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 18:38:06 EST |
 | bob-mac-capture | [`bob-mac-capture@3fd10bc`](https://github.com/bobs-org/bob-mac-capture/commit/3fd10bc1a7caa18c997ef2a8922c84c376eece9b) | fix(capture): correct Ctrl+J verification tests | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 19:24:16 EST |
+| bob-mac-capture | [`bob-mac-capture@efb6f84`](https://github.com/bobs-org/bob-mac-capture/commit/efb6f84571e8831a058cc59daa26ff5d43e456e3) | fix(capture): correct CRLF test cursor adjustment | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 19:46:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sg.2--2][1] | Need phase scope and verification criteria before fixing CI failures or closing this phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md
+
+<!-- sase:referenced-by:end -->
