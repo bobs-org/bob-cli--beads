@@ -33,3 +33,15 @@ gap-time-memory: write the Gap Time strand, correct the surface strands to what 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cf98214`](https://github.com/bobs-org/bob-cli/commit/cf98214778e235524e2a97bb9e59a316b4ab4dae) | feat(memory): add Gap Time glossary and decisions | [bob-cli-s8.12](bob-cli-s8.12.md) | 2026-12-01 03:41:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.12][1] | Need the phase scope, design file, and prior work notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.12/README.md
+
+<!-- sase:referenced-by:end -->
