@@ -28,7 +28,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-s8.1](bob-cli-s8.1.md) | bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract | ✓ closed | large | 2026-11-30 | 1 | 2 |
-| [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ◐ in_progress | large | 2026-11-30 | 1 | 1 |
+| [bob-cli-s8.10](bob-cli-s8.10.md) | bob-mac-capture: the idle agenda day ribbon row | ✓ closed | large | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.12](bob-cli-s8.12.md) | memory: Gap Time glossary strand, strand corrections, and decision records | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.2](bob-cli-s8.2.md) | bob-cli: settled off-clock events occupy their buffered span | ✓ closed | small | 2026-11-30 | 1 | 1 |
@@ -46,7 +46,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 flowchart TD
     n0["bob-cli-s8: Gap Time: see and shrink the untracked time inside each day [in_progress]"]
     n1["bob-cli-s8.1: bob-cli: the pure day-span engine, shared interval primitive, vectors, and the Gap Time contract [closed]"]
-    n2["bob-cli-s8.10: bob-mac-capture: the idle agenda day ribbon row [in_progress]"]
+    n2["bob-cli-s8.10: bob-mac-capture: the idle agenda day ribbon row [closed]"]
     n3["bob-cli-s8.11: chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor [closed]"]
     n4["bob-cli-s8.12: memory: Gap Time glossary strand, strand corrections, and decision records [in_progress]"]
     n5["bob-cli-s8.2: bob-cli: settled off-clock events occupy their buffered span [closed]"]

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.10
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.10` · **Size:** large
-**Created:** 2026-11-30 04:07:07 EST
+**Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 19:19:28 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,7 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | file:explicit:89e465e01b25e50ec0781ca7 | attached via sase artifact create --bead |
+| related | file:explicit:c60b84354d9233c3c309d799 | attached via sase artifact create --bead |
 | related | file:explicit:ecb38c88aee15211c21c0516 | attached via sase artifact create --bead |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
@@ -27,6 +28,10 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 ## Notes
 
 [2026-11-30T22:29:33Z · bob-cli-s8.10] PROPOSED FOLLOW-UP: docs-check lint budget failures are pre-existing on clean base and unrelated to this phase. Reproduce: protocol.md HEAD is 6012 words and capture-panel.md HEAD is 6149 words, both over the 6000-word reference cap before this phase touched them (worktree: protocol 6043 after the mandated day_span row, capture-panel unchanged at 6149). Evidence: just docs-check reports docs/reference/mac-capture/capture-panel.md 6010 words and protocol.md 6025 words over budget. The one-line day_span capability row in protocol.md is plan-mandated and keeps the file over its already-exceeded cap. -r Record pre-existing docs-check failure with clean-base evidence
+
+[2026-12-01T00:19:08Z · bob-cli-s8.10--4] PROPOSED FOLLOW-UP: Linux lint job fails on swiftformat warnings across many untouched files (CaptureNotebookPreviewView, RefsVisualTokens, CapturePomodoroLineTokens, CaptureAgendaDayRibbonView, plus pre-existing warnings in CaptureAgendaView/CaptureAgendaRowMeasurer). macOS Lint step passes (warnings only). Unrelated to the day-ribbon height fix; consider a repo-wide swiftformat pass or relaxing Linux lint to warnings.
+
+[2026-12-01T00:19:28Z · bob-cli-s8.10--4] Done. Day-ribbon height fix landed in bob-mac-capture as 6895f89a (keep): CaptureAgendaView moves .dayRibbon bottomPad to the 0 group since pinned heights are row totals; CaptureAgendaRowMeasurer returns pinned 44/19pt for .dayRibbon rows based on accessoryText. Root cause: planner budgets pinned 44/19pt but the row view added a 4pt bottom pad and the measurer rendered fallback text (17pt). Checks: athena swift test 2956 tests 0 failures 1 skipped; Mac scratch Scripts/bundle.sh and typecheck-tests.sh all 4 targets PASS (scratch removed). Exact-SHA macOS gate: snapshot 89d79e365b006dd992f3c54871e73bd0f6bc33e4 (base 6895f89a), run 46538054950 conclusion success; every required macOS step green: Lint, Build, Test (all suites 0 failures incl. testDayRibbonPlansMatchRenderedHeight), Bundle, Verify plist+signature, Launch smoke, Install/reinstall. Render evidence: inspected running/compact/open-gap/open-gap-high-contrast/partial PNGs at 620+760 light+dark; representatives attached as artifacts (running 760 light/dark, open-gap high-contrast 760 dark). epic-symbols: no entries. Unrelated Linux lint failure recorded as PROPOSED FOLLOW-UP note.
 
 ## Dependencies
 
