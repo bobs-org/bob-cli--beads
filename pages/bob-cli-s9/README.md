@@ -192,7 +192,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.10.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | [bob-cli-s9.10.1.5](bob-cli-s9.10.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | [bob-cli-s9.10.1](bob-cli-s9.10.1.md) | 0 |
@@ -246,6 +246,7 @@ flowchart TD
 | bob-cli | [`3a7d4ab`](https://github.com/bobs-org/bob-cli/commit/3a7d4ab3bd187c2518bcf634ad022c29dd9ee651) | feat(notebooks): lenient vault cache with snapshot facts and parity tests | [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) | 2026-11-30 22:08:00 EST |
 | bob-cli | [`68f96b6`](https://github.com/bobs-org/bob-cli/commit/68f96b62bcc2c5959c8d8b5cf632a8bf89003fa1) | feat(stats): cache stats inputs for reports | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:29:33 EST |
 | bob-cli | [`fe35c8d`](https://github.com/bobs-org/bob-cli/commit/fe35c8d7ce525e383728e9cbab76e5ba810b9d79) | feat(gmail): cache gmail list inputs with live receipt journals | [bob-cli-s9.10.1.5](bob-cli-s9.10.1.5.md) | 2026-11-30 22:38:04 EST |
+| bob-cli | [`a506f06`](https://github.com/bobs-org/bob-cli/commit/a506f0689dd2beaa69d3697c3a6bddd074361096) | test(stats): fix stats cache parity harness | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:43:12 EST |
 
 <!-- sase:referenced-by:start -->
 
