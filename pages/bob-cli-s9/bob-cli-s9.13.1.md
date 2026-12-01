@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -43,7 +43,7 @@ Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 3 |
 
 ## Commits
 
@@ -51,6 +51,7 @@ Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b9f2168`](https://github.com/bobs-org/bob-plugins/commit/b9f21686245a22bd97d2b6f33bbd6d2a883cb340) | feat(perf): repair Obsidian profiler and repeat harness | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:03:01 EST |
 | bob-plugins | [`bob-plugins@9a9b795`](https://github.com/bobs-org/bob-plugins/commit/9a9b7957ffe31f162b20afbc5fceb2c7c87eafe1) | fix(perf): wait for quick-switcher result to settle | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:18:57 EST |
+| bob-plugins | [`bob-plugins@2b9fb27`](https://github.com/bobs-org/bob-plugins/commit/2b9fb2747b704cf7c61b51b4a479b87eb4860b4c) | fix(perf): verify quick-switcher query before selection | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:27:22 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -61,13 +62,15 @@ Post-start integration reviewed: 13 non-epic bob-plugins commits since 34945683 
 | read-by | [agent:bob-cli-s9.13.1.1--2][1] | Reread parent epic design and remaining child-phase constraints before closing only bob-cli-s9.13.1.1 | 3 |
 | read-by | [agent:bob-cli-s9.13.1.2][2] | Need parent epic plan and governing decisions | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][3] | Need parent epic DECISIONS and remaining evidence contract | 1 |
-| read-by | [agent:bob-cli-sa.land][4] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
-| read-by | [agent:gm.f0][5] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][4] | Reread assigned landing bead scope and notes before completion | 1 |
+| read-by | [agent:bob-cli-sa.land][5] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
+| read-by | [agent:gm.f0][6] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -50,9 +50,11 @@ perf-harness: in bob-plugins, profile real Obsidian under xvfb against a private
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 1 |
-| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][2] | Reread parent phase scope and notes before completion | 1 |
+| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
 
 <!-- sase:referenced-by:end -->

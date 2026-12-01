@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | attached via sase artifact create --bead |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -96,11 +96,13 @@ PROPOSED FOLLOW-UP: docs-check published URL idle-agenda is already tracked as b
 | read-by | [agent:bob-cli-s9.13.1.3--2][1] | Read assigned phase bead after second live-vault profile failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--4][1] | Need phase scope and notes before diagnosing note-open failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--5][1] | Read phase bead status before diagnosing latest profile failure | 1 |
-| read-by | [agent:bob-cli-sa.land][2] | Check whether the in-progress profiling phase already reports the editor-update CPU gate failure | 2 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][2] | Verify original real-vault evidence scope and notes | 1 |
+| read-by | [agent:bob-cli-sa.land][3] | Check whether the in-progress profiling phase already reports the editor-update CPU gate failure | 2 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

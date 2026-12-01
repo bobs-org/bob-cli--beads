@@ -39,12 +39,14 @@ budgets: add checked-in bundle ceilings and a synthetic editor-update CPU gate t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.13.1.2][1] | check prior work remainder | 2 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][2] | Need budgets phase notes for evidence integration | 1 |
-| read-by | [agent:bob-cli-sa.land][3] | Check whether existing bead tracks the editor update CPU gate failure proposed by bob-cli-sa.3 | 1 |
-| read-by | [agent:gm.f0][4] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][3] | Verify original synthetic editor and bundle budget scope and notes | 1 |
+| read-by | [agent:bob-cli-sa.land][4] | Check whether existing bead tracks the editor update CPU gate failure proposed by bob-cli-sa.3 | 1 |
+| read-by | [agent:gm.f0][5] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

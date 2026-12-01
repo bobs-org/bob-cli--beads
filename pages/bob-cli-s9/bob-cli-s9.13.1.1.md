@@ -59,10 +59,12 @@ PROPOSED FOLLOW-UP: retry bob plugins sync after 1ib--2 lands the workspace-17 l
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.13.1.1--2][1] | Reread assigned phase bead before continuing smoke rerun and close-out | 7 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][2] | Need profiler phase notes for editor-focus contract | 1 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][3] | Verify original private gesture profiler scope and all child notes | 1 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
