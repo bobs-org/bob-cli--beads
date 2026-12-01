@@ -17,7 +17,7 @@ clip-agree: add one pure clip placement resolver, shared by the item parser, `ca
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sr.3](bob-cli-sr.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.3](bob-cli-sr.3.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
@@ -31,3 +31,15 @@ clip-agree: add one pure clip placement resolver, shared by the item parser, `ca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a1668b1`](https://github.com/bobs-org/bob-cli/commit/a1668b17c02b1a48caaea64ed712c1c8cd119c9b) | feat(capture): one clip placement resolver behind every surface | [bob-cli-sr.1](bob-cli-sr.1.md) | 2026-12-01 12:59:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.1][1] | Need full details | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md
+
+<!-- sase:referenced-by:end -->

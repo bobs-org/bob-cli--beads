@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_clip_line_owned.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md
 
 <!-- sase:links:end -->
@@ -22,6 +24,220 @@
 ## Description
 
 `%c` files the clipboard beneath the line it is typed on, on every line that writes a block, so the screenshot draft (`@bob+gap-time` / `- [ ] Fix issue %c`) and every other note-bearing context just works. Every line that writes nothing refuses honestly and identically in the `%` menu, `capture-parse`, the dry-run preview, and the commit. Bob sends exact preview rows so Bob Mac Capture shows each clip, tinted, exactly where it will land.
+
+## Notes
+
+[2026-12-01T18:37:45Z · bryanbugyi34@gmail.com] The epic lander agent should make sure that the warnings that are shown in the 🔒 c\_directive\_warnings\_i\_think.txt file are fixed before landing.
+
+[2026-12-01T19:03:58Z · bob-cli-sm.land] DISCOVERED ISSUE: After rustfmt-formatting only the default-fit regression file,  still exits at Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture/event_conflict.rs:467:
+     // Only start captures expose the started Pomodoro headline as task_line.
+     // Task and Pomodoro-link captures expose the authored task line instead.
+     if item.result.kind == "pomodoro_start" {
+[31m-        item.result.task_line = item
+[m[31m-            .result
+[m[31m-            .task_line
+[m[31m-            .replacen(&old_time_range, &fitted_time_range, 1);
+[m[32m+        item.result.task_line = item.result.task_line.replacen(
+[m[32m+            &old_time_range,
+[m[32m+            &fitted_time_range,
+[m[32m+            1,
+[m[32m+        );
+[m     }
+     if let Some(destination) = item.result.pomodoro_link_destination.as_mut()
+         && let Some(time_range) = destination.time_range.as_mut()
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_complete/directives.rs:282:
+             );
+         }
+         if token == "%c" && has_other_clip_on_line(request) {
+[31m-            disabled = Some(
+[m[31m-                "`%c` may appear once per line.".to_string(),
+[m[31m-            );
+[m[32m+            disabled = Some("`%c` may appear once per line.".to_string());
+[m         }
+         let mut replacement = if disabled.is_some() {
+             String::new()
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_complete/directives.rs:1256:
+             && span.start >= line.start
+             && span.end <= line.end
+             && (span.start, span.end) != request.field.replacement
+[31m-            && request
+[m[31m-                .raw_text
+[m[31m-                .get(span.start..span.end)
+[m[31m-                .is_some_and(|existing| {
+[m[32m+            && request.raw_text.get(span.start..span.end).is_some_and(
+[m[32m+                |existing| {
+[m                     existing == "%c"
+                         || (existing.starts_with("%c")
+[31m-                            && existing[2..].chars().all(|c| c.is_ascii_digit()))
+[m[31m-                })
+[m[32m+                            && existing[2..]
+[m[32m+                                .chars()
+[m[32m+                                .all(|c| c.is_ascii_digit()))
+[m[32m+                },
+[m[32m+            )
+[m     })
+ }
+ 
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/clip_placement.rs:31:
+ }
+ 
+ impl ClipRefusal {
+[31m-    pub(crate) fn new(
+[m[31m-        code: &'static str,
+[m[31m-        message: String,
+[m[31m-    ) -> Self {
+[m[31m-        Self { code, message, rewrite: None }
+[m[32m+    pub(crate) fn new(code: &'static str, message: String) -> Self {
+[m[32m+        Self {
+[m[32m+            code,
+[m[32m+            message,
+[m[32m+            rewrite: None,
+[m[32m+        }
+[m     }
+ 
+     pub(crate) fn with_rewrite(
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/clip_placement.rs:43:
+         message: String,
+         rewrite: DiagnosticRewrite,
+     ) -> Self {
+[31m-        Self { code, message, rewrite: Some(rewrite) }
+[m[32m+        Self {
+[m[32m+            code,
+[m[32m+            message,
+[m[32m+            rewrite: Some(rewrite),
+[m[32m+        }
+[m     }
+ }
+ 
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/clip_placement.rs:412:
+ mod tests {
+     use super::*;
+ 
+[31m-    fn descriptor_for(kind: CaptureKind) -> (CaptureKind, ClipDescriptor<'static>) {
+[m[32m+    fn descriptor_for(
+[m[32m+        kind: CaptureKind,
+[m[32m+    ) -> (CaptureKind, ClipDescriptor<'static>) {
+[m         // Helper is unused directly; tests build descriptors inline to
+         // keep lifetimes explicit.
+         unreachable!()
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/clip_placement.rs:492:
+         };
+         let refusal = resolve_clip(&descriptor).expect_err("must refuse");
+         assert_eq!(refusal.code, "multi_note_marker");
+[31m-        assert!(refusal.message.contains("cash"), "message: {}", refusal.message);
+[m[31m-        assert!(!refusal.message.contains("@foo+bar"), "message: {}", refusal.message);
+[m[32m+        assert!(
+[m[32m+            refusal.message.contains("cash"),
+[m[32m+            "message: {}",
+[m[32m+            refusal.message
+[m[32m+        );
+[m[32m+        assert!(
+[m[32m+            !refusal.message.contains("@foo+bar"),
+[m[32m+            "message: {}",
+[m[32m+            refusal.message
+[m[32m+        );
+[m     }
+ }
+ 
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/editor_parse.rs:4264:
+     // planner backstop, and the shared resolver owns the copy.
+     if parsed.mode == EditorMode::SubBullet
+         && parsed.body.trim().is_empty()
+[31m-        && parsed.sub_bullets.iter().any(|bullet| bullet.depth.is_first())
+[m[32m+        && parsed
+[m[32m+            .sub_bullets
+[m[32m+            .iter()
+[m[32m+            .any(|bullet| bullet.depth.is_first())
+[m     {
+         let message = super::clip_placement::multi_note_clip_message(
+             parsed.route.as_deref(),
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/editor_parse.rs:4271:
+             &parsed.body,
+         );
+         let range = parsed.spans.iter().find_map(|span| {
+[31m-            (span.kind == SpanKind::Directive)
+[m[31m-                .then_some((span.start, span.end))
+[m[32m+            (span.kind == SpanKind::Directive).then_some((span.start, span.end))
+[m         });
+         parsed.diagnostics.push(Diagnostic {
+             severity: Severity::Error,
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/editor_parse.rs:7528:
+             .iter()
+             .any(|diagnostic| diagnostic.code == "multi_note_marker")
+     {
+[31m-        let schedule_span = spans.iter().find(|span| {
+[m[31m-            matches!(span.kind, SpanKind::Schedule)
+[m[31m-        });
+[m[31m-        let priority_span = spans.iter().find(|span| {
+[m[31m-            matches!(span.kind, SpanKind::Priority)
+[m[31m-        });
+[m[32m+        let schedule_span = spans
+[m[32m+            .iter()
+[m[32m+            .find(|span| matches!(span.kind, SpanKind::Schedule));
+[m[32m+        let priority_span = spans
+[m[32m+            .iter()
+[m[32m+            .find(|span| matches!(span.kind, SpanKind::Priority));
+[m         let refusal = if seen.schedule {
+             let offset = schedule_span
+                 .and_then(|span| item.source.get(span.start..span.end))
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/item.rs:880:
+     };
+ 
+     apply_directives(&mut outcome.parsed, &directive_occurrences)?;
+[31m-    let parent_raw = item
+[m[31m-        .lines
+[m[31m-        .first()
+[m[31m-        .map(|line| line.raw.text)
+[m[31m-        .unwrap_or("");
+[m[32m+    let parent_raw = item.lines.first().map(|line| line.raw.text).unwrap_or("");
+[m     refuse_clip_on_incompatible_kind(&outcome.parsed, parent_raw, template)?;
+ 
+     if super::type_marker::is_existing_task_action(&outcome.parsed)
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/item.rs:2169:
+     };
+     match super::clip_placement::resolve_clip(&descriptor) {
+         Ok(_) => Ok(()),
+[31m-        Err(refusal) => Err(CaptureItemParseError::coded(
+[m[31m-            refusal.code,
+[m[31m-            refusal.message,
+[m[31m-        )),
+[m[32m+        Err(refusal) => {
+[m[32m+            Err(CaptureItemParseError::coded(refusal.code, refusal.message))
+[m[32m+        }
+[m     }
+ }
+ 
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/mod.rs:108:
+ pub(crate) use self::bare_name::glued_named_start;
+ pub(crate) use self::bare_name::named_start_token;
+ pub(crate) use self::bare_name::trailing_glued_timing;
+[32m+pub(crate) use self::clip_placement::multi_note_clip_message;
+[m pub(crate) use self::close_log::assign_log_positions;
+ pub(crate) use self::close_log::lexical_worked_tasks_with_all;
+ pub(crate) use self::close_log::PositionalLogError;
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/src/native/capture_language/mod.rs:155:
+ pub(crate) use self::drawer_bullet::authored_level_groups;
+ pub(crate) use self::drawer_bullet::empty_drawer_bullet_error;
+ pub(crate) use self::drawer_bullet::first_level_groups as drawer_bullet_groups;
+[31m-pub(crate) use self::clip_placement::multi_note_clip_message;
+[m pub(crate) use self::drawer_bullet::multi_note_clip_error;
+ pub(crate) use self::drawer_bullet::multi_note_marker_error_for;
+ pub(crate) use self::drawer_bullet::multi_note_priority_error;
+Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tests/cli/capture/clip_surfaces/misplaced.rs:9:
+ fn child_note_clip_files_under_the_parent_today() {
+     // A child-line `%c` under a new task lands under the parent today;
+     // grammar 41 nests it under the child note instead.
+[31m-    assert_four_surfaces(
+[m[31m-        "misplaced-child",
+[m[31m-        "Fix thing\n- child note %c",
+[m[31m-        true,
+[m[31m-
+
+… and 5774 more characters
+
+## Attachments
+
+- 🔒 c\_directive\_warnings\_i\_think.txt · text/plain · 3.05469 KiB (private attachment)
 
 ## Phases
 
@@ -34,7 +250,7 @@
 | [bob-cli-sr.13](bob-cli-sr.13.md) | Bob Mac Capture clip targets, grouped cards, and clip\_changed | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.14](bob-cli-sr.14.md) | Record the line-owned clip rule in memory | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.2](bob-cli-sr.2.md) | Fix the live %c data-loss and notebook defects | ✓ closed | small | 2026-12-01 | 1 | 1 |
-| [bob-cli-sr.3](bob-cli-sr.3.md) | Exact preview rows on the capture JSON wire | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.3](bob-cli-sr.3.md) | Exact preview rows on the capture JSON wire | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ◐ in_progress | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
@@ -54,7 +270,7 @@ flowchart TD
     n5["bob-cli-sr.13: Bob Mac Capture clip targets, grouped cards, and clip_changed [in_progress]"]
     n6["bob-cli-sr.14: Record the line-owned clip rule in memory [in_progress]"]
     n7["bob-cli-sr.2: Fix the live %c data-loss and notebook defects [closed]"]
-    n8["bob-cli-sr.3: Exact preview rows on the capture JSON wire [in_progress]"]
+    n8["bob-cli-sr.3: Exact preview rows on the capture JSON wire [closed]"]
     n9["bob-cli-sr.4: Bob Mac Capture renders Bob's preview rows and refusals once [in_progress]"]
     n10["bob-cli-sr.5: Grammar 41: %c becomes line-owned [in_progress]"]
     n11["bob-cli-sr.6: Clips on existing tasks, links, and fan-out [in_progress]"]
@@ -109,7 +325,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | [bob-cli-sr.13](bob-cli-sr.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | [bob-cli-sr.14](bob-cli-sr.14.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.2/README.md) | [bob-cli-sr.2](bob-cli-sr.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.3/README.md) | [bob-cli-sr.3](bob-cli-sr.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.3/README.md) | [bob-cli-sr.3](bob-cli-sr.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.4/README.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5/README.md) | [bob-cli-sr.5](bob-cli-sr.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | [bob-cli-sr.6](bob-cli-sr.6.md) | 0 |
@@ -124,3 +340,16 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`c72086c`](https://github.com/bobs-org/bob-cli/commit/c72086cbce061abf2a9089a5e2a685f473be38df) | fix(capture): nest same-line req clips and repair notebook clip wrappers | [bob-cli-sr.2](bob-cli-sr.2.md) | 2026-12-01 12:47:57 EST |
 | bob-cli | [`a1668b1`](https://github.com/bobs-org/bob-cli/commit/a1668b17c02b1a48caaea64ed712c1c8cd119c9b) | feat(capture): one clip placement resolver behind every surface | [bob-cli-sr.1](bob-cli-sr.1.md) | 2026-12-01 12:59:49 EST |
+| bob-cli | [`ee2dd35`](https://github.com/bobs-org/bob-cli/commit/ee2dd35e8cf18fbf2819444baef54b6992228c82) | feat(capture): add exact preview rows to capture JSON | [bob-cli-sr.3](bob-cli-sr.3.md) | 2026-12-01 14:20:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.1][1] | check epic scope | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md
+
+<!-- sase:referenced-by:end -->

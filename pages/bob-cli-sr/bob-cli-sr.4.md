@@ -14,7 +14,7 @@ mac-preview-rows: in bob-mac-capture, prefer `preview_rows` over stitching, rend
 ## Dependencies
 
 - **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.3](bob-cli-sr.3.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.3](bob-cli-sr.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
