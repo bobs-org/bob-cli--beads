@@ -13,7 +13,7 @@ capture-facts: migrate capture target discovery and remaining measured capture r
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ◐ · ⧖ 2026-11-30
 
 ## Agents

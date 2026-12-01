@@ -27,3 +27,15 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 |---|---|---|---|---|
 | bob-cli | [`68f96b6`](https://github.com/bobs-org/bob-cli/commit/68f96b62bcc2c5959c8d8b5cf632a8bf89003fa1) | feat(stats): cache stats inputs for reports | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:29:33 EST |
 | bob-cli | [`a506f06`](https://github.com/bobs-org/bob-cli/commit/a506f0689dd2beaa69d3697c3a6bddd074361096) | test(stats): fix stats cache parity harness | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:43:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.10.1.6--1][1] | Need phase scope, design, and prior notes before finishing verification | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md
+
+<!-- sase:referenced-by:end -->

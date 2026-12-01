@@ -18,7 +18,7 @@ snapshot-facts: add reusable note-local frontmatter and body facts; migrate Vaul
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.5](bob-cli-s9.10.1.5.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) ◐ · ⧖ 2026-11-30
 

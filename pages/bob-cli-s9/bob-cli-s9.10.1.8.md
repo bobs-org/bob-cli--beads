@@ -13,7 +13,7 @@ reconcile-facts: cache expensive file-local parsing against exact captured input
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
