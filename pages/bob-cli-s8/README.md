@@ -44,7 +44,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 | [bob-cli-s8.6](bob-cli-s8.6.md) | bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity | ✓ closed | large | 2026-11-30 | 1 | 5 |
 | [bob-cli-s8.7](bob-cli-s8.7.md) | bob-plugins: Day Strip GAPS fact, live day ribbon, and click-to-copy fills | ✓ closed | large | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.8](bob-cli-s8.8.md) | bob-plugins: period Gaps fact, coverage hint, and the When chart view | ✓ closed | large | 2026-11-30 | 1 | 4 |
-| [bob-cli-s8.9](bob-cli-s8.9.md) | bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in | ✓ closed | large | 2026-11-30 | 1 | 1 |
+| [bob-cli-s8.9](bob-cli-s8.9.md) | bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in | ✓ closed | large | 2026-11-30 | 1 | 2 |
 
 ## Lineage
 
@@ -125,7 +125,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.6.md) | [bob-cli-s8.6](bob-cli-s8.6.md) | 5 |
 | [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.8.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 4 |
-| [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.9.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.9.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | [bob-cli-s8](README.md) | 0 |
 
 ## Commits
@@ -158,6 +158,7 @@ flowchart TD
 | bob-cli | [`d3bb205`](https://github.com/bobs-org/bob-cli/commit/d3bb205cd60bf891b9bc3a62f78dd9efb10e84fb) | fix(completion): avoid cache writes during completion | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:12:11 EST |
 | bob-plugins | [`bob-plugins@7e21b8d`](https://github.com/bobs-org/bob-plugins/commit/7e21b8dabb72d02ca86d3355f7e112945625caad) | test(fixtures): align dependent move expectations | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:18:59 EST |
 | bob-cli | [`010db0c`](https://github.com/bobs-org/bob-cli/commit/010db0c797d9615428c95537cf3fa50104d51ceb) | docs(stats): document Gap Time span family in Obsidian Stats | [bob-cli-s8.9](bob-cli-s8.9.md) | 2026-12-01 03:29:40 EST |
+| bob-plugins | [`bob-plugins@243c4f3`](https://github.com/bobs-org/bob-plugins/commit/243c4f3d95a4571d4449dc9639503d59fb1d7408) | feat(stats): add Gap Time coverage, gaps tiles, and span bars | [bob-cli-s8.9](bob-cli-s8.9.md) | 2026-12-01 03:30:47 EST |
 
 <!-- sase:referenced-by:start -->
 
