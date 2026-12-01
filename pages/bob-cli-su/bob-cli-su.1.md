@@ -20,7 +20,7 @@ name-closure: in bob-cli, add one shared gate so that, when `types:` is valid, u
 ## Dependencies
 
 - **Blocks:** [bob-cli-su.2](bob-cli-su.2.md) ◐ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-su.3](bob-cli-su.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-su.3](bob-cli-su.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -33,3 +33,15 @@ name-closure: in bob-cli, add one shared gate so that, when `types:` is valid, u
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e812f1b`](https://github.com/bobs-org/bob-cli/commit/e812f1b1f35bb0b3196a4ce0b08592604092bdab) | feat(capture)!: close Pomodoro-name minting to configured types | [bob-cli-su.1](bob-cli-su.1.md) | 2026-12-01 15:55:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-su.1][1] | Need current status, notes, and whether earlier work landed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.1/README.md
+
+<!-- sase:referenced-by:end -->
