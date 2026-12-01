@@ -13,7 +13,7 @@ project-facts: migrate projects list and typed-note parsing to shared per-file f
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) ◐ · ⧖ 2026-11-30

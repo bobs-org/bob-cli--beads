@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:b3f9d617aa497d6ed39d5a7c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -31,7 +33,7 @@ core-ready: recover or verify the approved cache-core implementation, make its e
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
@@ -44,3 +46,15 @@ core-ready: recover or verify the approved cache-core implementation, make its e
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4585fac`](https://github.com/bobs-org/bob-cli/commit/4585fac7ccce54354ef23841d1256aac6ad3d91f) | feat(cache): add shared vault fact cache core | [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) | 2026-11-30 21:32:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.10.1.1][1] | Need the phase scope, design file, and notes before completing the assigned work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md
+
+<!-- sase:referenced-by:end -->

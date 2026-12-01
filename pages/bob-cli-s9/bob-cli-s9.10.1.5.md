@@ -13,7 +13,7 @@ gmail-facts: cache saved-mail frontmatter and note-local backlink/watching facts
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

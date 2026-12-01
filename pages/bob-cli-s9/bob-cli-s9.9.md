@@ -39,11 +39,13 @@ cache-core: build one content-keyed per-file fact cache in the bob CLI cache dir
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check guard-note history immediately before adding plan-required notes | 4 |
-| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: check worker notes for new breakage facts | 2 |
+| read-by | [agent:bob-cli-s9.10.1.1][2] | Need prior cache-core notes and artifact references to verify and recover the closed prerequisite | 1 |
+| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: check worker notes for new breakage facts | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
