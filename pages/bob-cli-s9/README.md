@@ -42,7 +42,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.1](bob-cli-s9.1.md) | Scan benchmark harness and the DATE=gdate clock fix | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.10](bob-cli-s9.10.md) | Move the remaining scanning commands onto the shared cache | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.11](bob-cli-s9.11.md) | Shrink reconcile's lock window and make lock waits observable | ✓ closed | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-s9.12](bob-cli-s9.12.md) | Dirty-input gates for no-change tick steps | ◐ in_progress | medium | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.12](bob-cli-s9.12.md) | Dirty-input gates for no-change tick steps | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.13](bob-cli-s9.13.md) | Real-Obsidian profiling harness and plugin performance budgets | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.14](bob-cli-s9.14.md) | Plugin startup and background work | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -80,7 +80,7 @@ flowchart TD
     n15["bob-cli-s9.11.1.2: Make reconcile consume a complete captured read set [closed]"]
     n16["bob-cli-s9.11.1.3: Move planning outside the lock and integrate responsive retries [closed]"]
     n17["bob-cli-s9.11.1.4: Verify the contract and measure lock-hold improvements [closed]"]
-    n18["bob-cli-s9.12: Dirty-input gates for no-change tick steps [in_progress]"]
+    n18["bob-cli-s9.12: Dirty-input gates for no-change tick steps [closed]"]
     n19["bob-cli-s9.13: Real-Obsidian profiling harness and plugin performance budgets [in_progress]"]
     n20["bob-cli-s9.13.1: Real-Obsidian profiling and plugin performance budgets [in_progress]"]
     n21["bob-cli-s9.13.1.1: Private real-Obsidian gesture profiler [closed]"]
@@ -201,8 +201,8 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-s9.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | [bob-cli-s9.11.1.2](bob-cli-s9.11.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | [bob-cli-s9.11.1.4](bob-cli-s9.11.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md) | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.12/README.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md) | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.12.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) | [bob-cli-s9.13](bob-cli-s9.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) | [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 0 |
@@ -240,7 +240,7 @@ flowchart TD
 | bob-cli | [`38efd17`](https://github.com/bobs-org/bob-cli/commit/38efd17dcdf2ac64793c8999b2d3048669340a1c) | feat(reconcile): plan outside the lock and poll contention | [bob-cli-s9.11.1.3](bob-cli-s9.11.1.3.md) | 2026-11-30 13:26:08 EST |
 | bob-cli | [`94dcc0d`](https://github.com/bobs-org/bob-cli/commit/94dcc0dc0f28f1ea54967da51d5451c36c2f18cc) | feat(task): add task status hooks with retry and sync coverage and docs | [bob-cli-s9.11.1.4](bob-cli-s9.11.1.4.md) | 2026-11-30 14:15:25 EST |
 | bob-cli | [`883e4d5`](https://github.com/bobs-org/bob-cli/commit/883e4d53166273515ace48d4c75d625bf1a32a4d) | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2026-11-30 19:26:38 EST |
-| bob-cli--plans | [`bob-cli--plans@d730867`](https://github.com/bobs-org/bob-cli--plans/commit/d73086707ee610f8d31d09b03978bd4725f99074) | docs(plans): mark reconcile lock epic and closeout tale done | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2026-11-30 19:27:46 EST |
+| bob-cli | [`b54acdd`](https://github.com/bobs-org/bob-cli/commit/b54acddfb8632461d8e71a93548300e0f993deda) | feat(tick): add dirty-input gates to tick commands | [bob-cli-s9.12](bob-cli-s9.12.md) | 2026-11-30 20:31:05 EST |
 
 <!-- sase:referenced-by:start -->
 

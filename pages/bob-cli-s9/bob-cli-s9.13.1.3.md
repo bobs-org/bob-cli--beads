@@ -19,6 +19,10 @@ Verified before the live-vault runs: node --test scripts/test-obsidian-perf.cjs 
 
 Remaining: two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on athena, sentinel scan, sase artifact create, bead note with numeric summaries, bob plugins sync --no-pull, epic-symbols, close only this phase.
 
+[2026-12-01T01:28:13Z · bob-cli-s9.13.1.3] Diagnosis plus load-gated live matrix staged. Forensics (CDP traffic hook, USR1 inspector stacks/handles, renderer probes) proved the all-enabled synthetic hang is gesture-phase selection/focus non-convergence when CDP input RPCs stall under box load (loadavg 6-10 from sibling workers), NOT scenario logic - without-metadata sticks identically once loaded. Fixed the one truly untimed await found (selectOwnedTarget fetch now uses AbortSignal.timeout(CDP_TIMEOUT_MS), committed as bob-plugins 52ad4053; offline 23/23 green, abort micro-verified). Both live runs will use that SHA. Staged monitor cf14kh: load gate (1-min avg below 5.0 three times, 120-min cap, exit 3 on expiry) then run.sh two unchanged 10-run/3-warmup three-scenario profiles of ~/bob plus sentinel scan and summary.json, with checkpoint/next-file follow-up to publish artifacts, note the bead, sync plugins, resolve epic-symbols, and close only this phase. PROPOSED FOLLOW-UP: synthetic walk/selection convergence stalls under box load (CDP input RPC stalls; load-gate run.sh is the workaround). PROPOSED FOLLOW-UP: smoke wrapper parent lingers after a failed profile (detached spawn without unref keeps the event loop alive). PROPOSED FOLLOW-UP: docs-check published URL idle-agenda - already tracked as bob-cli-sc.
+
+[2026-12-01T01:29:04Z · bob-cli-s9.13.1.3] Correction to prior note: the DevTools-fetch bound landed as bob-plugins c65b0527 (same one-line content first committed as 52ad4053, recommitted after a sibling cabinet commit landed on master). Offline 23/23 green on the final SHA; working tree clean. Monitor cf14kh runs the matrix from that tree.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13.1.1](bob-cli-s9.13.1.1.md) ✓ · ⧖ 2026-11-30

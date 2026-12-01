@@ -25,6 +25,10 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 Measure real Obsidian gestures by plugin on an isolated vault copy, enforce bundle and editor CPU budgets, and publish the baseline needed to complete bob-cli-s9.13.
 
+## Notes
+
+[2026-12-01T01:29:25Z · bob-cli-sa.land] DISCOVERED ISSUE: the synthetic editor-update CPU gate (scripts/test-editor-update-cpu-performance.cjs, added by bob-cli-s9.13.1.2) is load-sensitive and fails on unchanged trees. Proposed by bob-cli-sa.3 (note #2: typing best 2.60 ms vs 2.5 ms; clean base reproduced 2.64 ms). Bob-cli-sa land agent on apollo 2026-12-01 at load average ~15: bob-plugins f488a4c8 failed 3/3 standalone runs (typing best 3.80-3.93 ms CPU vs 2.5 ms budget), then in an interleaved 3-round comparison pre-epic 87f352b5~1 failed 3/3 (2.80, 2.88, 3.89 ms), epic-end ddf02135 failed 1/3 and passed 2/3, f488a4c8 failed 1/3 and passed 2/3. The failure does not track any code change, so the 2.5 ms budget (max baseline x1.25) has too little headroom for shared-host load; consider CPU-time normalization, more samples, or a load-aware budget.
+
 ## Agents
 
 | Agent | Bead | Commits |

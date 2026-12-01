@@ -43,14 +43,13 @@ Reconcile plans from validated snapshots outside the maintenance lock, writers w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md) | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md) | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`883e4d5`](https://github.com/bobs-org/bob-cli/commit/883e4d53166273515ace48d4c75d625bf1a32a4d) | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2026-11-30 19:26:38 EST |
-| bob-cli--plans | [`bob-cli--plans@d730867`](https://github.com/bobs-org/bob-cli--plans/commit/d73086707ee610f8d31d09b03978bd4725f99074) | docs(plans): mark reconcile lock epic and closeout tale done | [bob-cli-s9.11.1](bob-cli-s9.11.1.md) | 2026-11-30 19:27:46 EST |
 
 <!-- sase:referenced-by:start -->
 
