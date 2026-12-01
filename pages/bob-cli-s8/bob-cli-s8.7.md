@@ -44,10 +44,11 @@ day-strip-ribbon: add the sixth GAPS fact with its open-gap hint and a shared da
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`82d39c1`](https://github.com/bobs-org/bob-cli/commit/82d39c103eacc29aee10e51c945aadb70dc46ce5) | docs(stats): Day Strip GAPS fact, shared ribbon contract and budgets, day\_ribbon config, Gap Time Obsidian surface | [bob-cli-s8.7](bob-cli-s8.7.md) | 2026-11-30 19:57:15 EST |
+| bob-plugins | [`bob-plugins@f488a4c`](https://github.com/bobs-org/bob-plugins/commit/f488a4c8ad6d4b8543e7762b773bf9daa7d34d68) | feat(day-strip): GAPS fact, shared day ribbon with live clock and copy fills, day\_ribbon toggle | [bob-cli-s8.7](bob-cli-s8.7.md) | 2026-11-30 19:58:40 EST |

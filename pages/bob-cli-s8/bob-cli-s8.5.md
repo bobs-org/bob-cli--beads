@@ -24,7 +24,7 @@ agenda-gap-time: add the live day_span block to the idle agenda JSON on the ligh
 - **Blocks:** [bob-cli-s8.10](bob-cli-s8.10.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.11](bob-cli-s8.11.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.3](bob-cli-s8.3.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.6](bob-cli-s8.6.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.6](bob-cli-s8.6.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

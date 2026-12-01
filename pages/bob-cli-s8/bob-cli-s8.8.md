@@ -13,7 +13,7 @@ period-strip-when: paint the Gaps fact and pooled coverage hint, and add When to
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s8.6](bob-cli-s8.6.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-s8.6](bob-cli-s8.6.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s8.7](bob-cli-s8.7.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.9](bob-cli-s8.9.md) ◐ · ⧖ 2026-11-30
 
@@ -21,4 +21,10 @@ period-strip-when: paint the Gaps fact and pooled coverage hint, and add When to
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.8/README.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.8.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`eee521e`](https://github.com/bobs-org/bob-cli/commit/eee521e100369dd52541ef30a546b9b716b02736) | docs(periods): describe When chart rendering | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-11-30 23:05:11 EST |
