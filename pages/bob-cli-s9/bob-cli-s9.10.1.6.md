@@ -19,7 +19,7 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 4 |
+| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 5 |
 
 ## Commits
 
@@ -29,6 +29,7 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 | bob-cli | [`a506f06`](https://github.com/bobs-org/bob-cli/commit/a506f0689dd2beaa69d3697c3a6bddd074361096) | test(stats): fix stats cache parity harness | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:43:12 EST |
 | bob-cli | [`3126f74`](https://github.com/bobs-org/bob-cli/commit/3126f743c8b11fb2fc38628b76584cb30ac3966a) | test(stats): keep parity helpers scoped to stats integration test | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:55:24 EST |
 | bob-cli | [`896c548`](https://github.com/bobs-org/bob-cli/commit/896c548d0b2bbb5029aaa25101dcfb721d16590d) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:10:44 EST |
+| bob-cli | [`07baa52`](https://github.com/bobs-org/bob-cli/commit/07baa5291f2ce7b476b405bb9ffd20f9a0f70be6) | test(stats): keep cache parity helpers test-local | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 23:19:54 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -38,6 +39,7 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.10.1.6--1][1] | Need phase scope, design, and prior notes before finishing verification | 1 |
 | read-by | [agent:bob-cli-s9.10.1.6--2][1] | Need the assigned phase scope and close requirements before completing verification | 1 |
+| read-by | [agent:bob-cli-s9.10.1.6--3][1] | Need the assigned phase scope, current status, and notes before resolving verification findings | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md
 
