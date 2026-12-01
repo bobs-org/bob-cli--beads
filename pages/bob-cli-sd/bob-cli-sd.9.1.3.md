@@ -13,7 +13,7 @@ preview: add synchronous dependent estimates, label metadata, authoritative repo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

@@ -22,12 +22,6 @@ planner: extract merge's dependent re-pointer into src/native/dependent_moves wi
 - **Depends on:** [bob-cli-sd.3](bob-cli-sd.3.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.md) | [bob-cli-sd.4](bob-cli-sd.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

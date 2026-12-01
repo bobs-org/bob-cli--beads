@@ -17,7 +17,7 @@ policy: implement long-form label parsing and vector parity in navigation and cy
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -30,3 +30,15 @@ policy: implement long-form label parsing and vector parity in navigation and cy
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@0c6e093`](https://github.com/bobs-org/bob-plugins/commit/0c6e0935692766a4239f498426683fac7a6f54ca) | feat(plugins): parse moving closing-label policies with fail-closed guard | [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) | 2026-12-01 17:02:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.9.1.1][1] | Need full details | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md
+
+<!-- sase:referenced-by:end -->
