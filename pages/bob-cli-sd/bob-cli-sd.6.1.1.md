@@ -25,7 +25,7 @@ RelationGestureError::{MissingBlockId, InvalidLabel, StaleInput, Capture(Capture
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

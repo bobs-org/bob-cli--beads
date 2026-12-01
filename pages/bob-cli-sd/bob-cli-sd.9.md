@@ -14,11 +14,11 @@ plugins-nav: parse long-form labels in nav and cycler, show moves-dependents row
 ## Dependencies
 
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-sd.6](bob-cli-sd.6.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.6](bob-cli-sd.6.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.8](bob-cli-sd.8.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9/README.md) | [bob-cli-sd.9](bob-cli-sd.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.md) | [bob-cli-sd.9](bob-cli-sd.9.md) | 0 |

@@ -41,7 +41,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 | [bob-cli-sd.3](bob-cli-sd.3.md) | MOVED managed line in Rust grammar and registry | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.4](bob-cli-sd.4.md) | Shared dependent-move planner extracted from task merge | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.5](bob-cli-sd.5.md) | Capture composes moving closes before cancel and complete | ✓ closed | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-sd.6](bob-cli-sd.6.md) | bob task relate explicit relation gesture command | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-sd.6](bob-cli-sd.6.md) | bob task relate explicit relation gesture command | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.7](bob-cli-sd.7.md) | Mac Capture presents moving closes | ✓ closed | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.8](bob-cli-sd.8.md) | MOVED line across Obsidian recognisers and chips | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.9](bob-cli-sd.9.md) | Obsidian config, cue, and bob task relate delegation | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -66,10 +66,10 @@ flowchart TD
     n13["bob-cli-sd.5.1.2: Render moved dependents and final task blocks [closed]"]
     n14["bob-cli-sd.5.1.3: Add note-local moving-close completion estimates [closed]"]
     n15["bob-cli-sd.5.1.4: Prove capture moving-close invariants and update its docs [closed]"]
-    n16["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
-    n17["bob-cli-sd.6.1: Ship bob task relate through capture's shared relation planner [in_progress]"]
+    n16["bob-cli-sd.6: bob task relate explicit relation gesture command [closed]"]
+    n17["bob-cli-sd.6.1: Ship bob task relate through capture's shared relation planner [closed]"]
     n18["bob-cli-sd.6.1.1: Expose capture relation batch planning and guarded write inputs [closed]"]
-    n19["bob-cli-sd.6.1.2: Ship the transactional relate CLI, completion, and documentation [in_progress]"]
+    n19["bob-cli-sd.6.1.2: Ship the transactional relate CLI, completion, and documentation [closed]"]
     n20["bob-cli-sd.7: Mac Capture presents moving closes [closed]"]
     n21["bob-cli-sd.8: MOVED line across Obsidian recognisers and chips [closed]"]
     n22["bob-cli-sd.9: Obsidian config, cue, and bob task relate delegation [in_progress]"]
@@ -141,10 +141,10 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) | [bob-cli-sd.6.1.1](bob-cli-sd.6.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.2.md) | [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.6.1.land/README.md) | [bob-cli-sd.6.1](bob-cli-sd.6.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) | [bob-cli-sd.6.1](bob-cli-sd.6.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.7.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.8/README.md) | [bob-cli-sd.8](bob-cli-sd.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9/README.md) | [bob-cli-sd.9](bob-cli-sd.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.md) | [bob-cli-sd.9](bob-cli-sd.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.land/README.md) | [bob-cli-sd](README.md) | 0 |
 
 ## Commits
@@ -170,6 +170,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@6c3fee7`](https://github.com/bobs-org/bob-cli--plans/commit/6c3fee7bd68f49379be7cbb88f9d3f77bfda35df) | docs(plans): mark moving-close composition and landing repair done | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:58 EST |
 | bob-cli | [`39fb71c`](https://github.com/bobs-org/bob-cli/commit/39fb71cb902ad04d7ef960cb2df1cca19957cbd5) | feat(capture): expose crate-internal relate planner adapter | [bob-cli-sd.6.1.1](bob-cli-sd.6.1.1.md) | 2026-12-01 12:45:13 EST |
 | bob-cli | [`c56a120`](https://github.com/bobs-org/bob-cli/commit/c56a1203209e063ad6ca936a1db7ff5ab3f63145) | feat(tasks): add transactional task relate command | [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) | 2026-12-01 14:54:20 EST |
+| bob-cli | [`7963364`](https://github.com/bobs-org/bob-cli/commit/79633645cceb0b8933811dfab8827f936bbe63af) | fix(tasks): repair task relate input, reporting, and landing tests | [bob-cli-sd.6.1](bob-cli-sd.6.1.md) | 2026-12-01 16:47:15 EST |
 
 <!-- sase:referenced-by:start -->
 
