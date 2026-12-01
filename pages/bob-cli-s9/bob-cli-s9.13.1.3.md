@@ -72,19 +72,7 @@ PROPOSED FOLLOW-UP: docs-check published URL idle-agenda is already tracked as b
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 7 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@96266be`](https://github.com/bobs-org/bob-plugins/commit/96266bed05facb7625966627e78c9856a621d16d) | feat(obsidian-perf): document profiler and raise live-vault bounds | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:10:12 EST |
-| bob-plugins | [`bob-plugins@c63e409`](https://github.com/bobs-org/bob-plugins/commit/c63e409560da3ddfb2a9cd258773b0ec79960ad3) | fix(obsidian-perf): focus live-vault notes below property cards | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:26:59 EST |
-| bob-plugins | [`bob-plugins@ca85e2e`](https://github.com/bobs-org/bob-plugins/commit/ca85e2e7a7c66ba367a76e4ad6cb0f4e6d8446f1) | fix(obsidian-perf): wait for cross-file review-walk landings | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 13:43:42 EST |
-| bob-plugins | [`bob-plugins@be7e1be`](https://github.com/bobs-org/bob-plugins/commit/be7e1bebd2397d2bef58136e14cefdc455247fa8) | fix(obsidian-perf): accept Tasks dataview close without #task | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 14:11:27 EST |
-| bob-plugins | [`bob-plugins@0f49f06`](https://github.com/bobs-org/bob-plugins/commit/0f49f0663da1178cf276a89f7b791f3a4ffd0861) | fix(obsidian-perf): open notes into a markdown leaf | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 14:33:31 EST |
-| bob-plugins | [`bob-plugins@fcc76fb`](https://github.com/bobs-org/bob-plugins/commit/fcc76fb865f253084bcada4697803df410839a11) | fix(obsidian-perf): open notes without blocking on CDP keys | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 14:44:55 EST |
-| bob-plugins | [`bob-plugins@6bb804f`](https://github.com/bobs-org/bob-plugins/commit/6bb804fd15f2e139c79d60d75c9f965477b8b640) | fix(obsidian-perf): bound DevTools fetch and raise live-vault matrix bound to 180 min | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 2026-11-30 22:20:00 EST |
+| [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) | [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

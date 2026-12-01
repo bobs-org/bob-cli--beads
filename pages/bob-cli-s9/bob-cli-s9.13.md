@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -66,6 +66,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.land--4][2] | Review parent bead scope and landing notes before finishing the profiler harness | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--5][2] | Need parent scope and landing notes | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--9][2] | Revalidate landing acceptance, prior profiler fidelity blockers, parent context, and the already reconciled docs issue | 2 |
+| read-by | [agent:bob-cli-s9.13.1.land--a][2] | Recheck landing bead and parent acceptance evidence after the second failed repeat | 2 |
 | read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md

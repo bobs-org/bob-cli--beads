@@ -23,7 +23,7 @@ Release benches on athena against /home/bryan/bob (7628 notes), private XDG_CACH
 
 - **Depends on:** [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.4](bob-cli-s9.10.1.4.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10.1.8](bob-cli-s9.10.1.8.md) ✓ · ⧖ 2026-11-30
 
 ## Agents

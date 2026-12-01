@@ -18,7 +18,7 @@ ref-facts: cache note-local reference metadata and reading-task candidates, then
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
