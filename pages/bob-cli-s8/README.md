@@ -23,6 +23,10 @@
 
 Every day's untracked time — the minutes between the first Pomodoro's start and the last one's end that no session covers — becomes Gap Time: one bob-computed, read-only measure with a live open gap, painted as the same calm day ribbon (sessions as beads, gaps as bare thread) in the Day Strip, period Stats Strips, the Stats Dash, the capture panel's idle view, and the menu bar; every gap carries a clock-pinned x= fill token that records the whole gap in one capture, so tracked time can actually rise.
 
+## Notes
+
+[2026-12-01T02:17:23Z · bob-cli-sg.land] DISCOVERED ISSUE: bob-cli-sg land independently ran just docs-check on clean bob-cli 8f6d648e, ToolRun 2ef3bfea618d3aa6006ed750ce114dd7. Lint, generated drift, strict build, published URLs, offline links, and edit links pass; search smoke fails 1/141 cases: query ~note:block-id||label is indexed at reference/capture-syntax/#overloaded-markers and task-relations/#rv6-capture-grammar, not the expected /reference/capture-syntax/#tilde-link. The failing query/expectation was added by s8.6 commit 8f6d648e; the #tilde-link section needs a literal searchable spelling consistent with the token-index gate, or an equivalent coordinated correction. This is caused by the active s8.6 documentation repair, not sg newline edits. Prior bob-cli-fo concerns four different missing-query literals and is not a duplicate. No new task. Evidence: file:explicit:5aece78308a17bf65ba37151.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -35,7 +39,7 @@ Every day's untracked time — the minutes between the first Pomodoro's start an
 | [bob-cli-s8.3](bob-cli-s8.3.md) | bob-cli: x= clock pins (~HHMM), whole-gap picker rows, fill tokens, and off-clock fills | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.4](bob-cli-s8.4.md) | bob-cli: span metric kind (gaps, coverage), day\_spans JSON, and the open-past-row lint | ✓ closed | large | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.5](bob-cli-s8.5.md) | bob-cli: day\_span on capture-pomodoros --tasks and bob pomodoro --gaps | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-s8.6](bob-cli-s8.6.md) | bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity | ◐ in_progress | large | 2026-11-30 | 1 | 5 |
+| [bob-cli-s8.6](bob-cli-s8.6.md) | bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity | ◐ in_progress | large | 2026-11-30 | 1 | 6 |
 | [bob-cli-s8.7](bob-cli-s8.7.md) | bob-plugins: Day Strip GAPS fact, live day ribbon, and click-to-copy fills | ✓ closed | large | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.8](bob-cli-s8.8.md) | bob-plugins: period Gaps fact, coverage hint, and the When chart view | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s8.9](bob-cli-s8.9.md) | bob-plugins: Stats Dash coverage and gaps tiles, span bars, Gap time panels, and overview opt-in | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
@@ -116,7 +120,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.1.land.md) | [bob-cli-s8.3.1](bob-cli-s8.3.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.4.md) | [bob-cli-s8.4](bob-cli-s8.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.5.md) | [bob-cli-s8.5](bob-cli-s8.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.6.md) | [bob-cli-s8.6](bob-cli-s8.6.md) | 5 |
+| [bbugyi200.apollo.bob-cli-s8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.6.md) | [bob-cli-s8.6](bob-cli-s8.6.md) | 6 |
 | [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.8/README.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.9/README.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 0 |
@@ -148,3 +152,4 @@ flowchart TD
 | bob-cli | [`93784f4`](https://github.com/bobs-org/bob-cli/commit/93784f454737ded6735f58fe664c2841dbd4b5b7) | docs(reference): trim pages to meet word budgets | [bob-cli-s8.6](bob-cli-s8.6.md) | 2026-11-30 20:09:28 EST |
 | bob-mac-capture | [`bob-mac-capture@03fd884`](https://github.com/bobs-org/bob-mac-capture/commit/03fd884b1811ce873f74438efa3da30c82bf2700) | docs(mac-capture): trim references to meet site budget | [bob-cli-s8.6](bob-cli-s8.6.md) | 2026-11-30 20:10:21 EST |
 | bob-cli | [`8f6d648`](https://github.com/bobs-org/bob-cli/commit/8f6d648edffb2261671beb202142e059896a0109) | docs: repair capture token gate and contract snapshot | [bob-cli-s8.6](bob-cli-s8.6.md) | 2026-11-30 20:46:06 EST |
+| bob-cli | [`4fe01f6`](https://github.com/bobs-org/bob-cli/commit/4fe01f61a0736de5a1472926f0ccd44fd897ef9f) | docs(capture): index relation label spelling for search | [bob-cli-s8.6](bob-cli-s8.6.md) | 2026-11-30 21:20:30 EST |
