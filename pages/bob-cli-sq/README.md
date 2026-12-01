@@ -33,7 +33,7 @@ Inside every task block, Obsidian's default bullet dot appears only on note bull
 | [bob-cli-sq.2](bob-cli-sq.2.md) | Plugin twins learn REOPEN LOG and wire bullets | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.3](bob-cli-sq.3.md) | Task anatomy role model, TA vectors, and contract page | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.4](bob-cli-sq.4.md) | Ledger-tools anatomy forest pinned to the TA vectors | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sq.5](bob-cli-sq.5.md) | Anatomy marks infrastructure and log marks | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sq.5](bob-cli-sq.5.md) | Anatomy marks infrastructure and log marks | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sq.6](bob-cli-sq.6.md) | Link-line and wire marks plus the relation wrap fix | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sq.7](bob-cli-sq.7.md) | Publish the note bullet glossary term and task anatomy decision | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
 
@@ -46,7 +46,7 @@ flowchart TD
     n2["bob-cli-sq.2: Plugin twins learn REOPEN LOG and wire bullets [closed]"]
     n3["bob-cli-sq.3: Task anatomy role model, TA vectors, and contract page [closed]"]
     n4["bob-cli-sq.4: Ledger-tools anatomy forest pinned to the TA vectors [closed]"]
-    n5["bob-cli-sq.5: Anatomy marks infrastructure and log marks [in_progress]"]
+    n5["bob-cli-sq.5: Anatomy marks infrastructure and log marks [closed]"]
     n6["bob-cli-sq.6: Link-line and wire marks plus the relation wrap fix [in_progress]"]
     n7["bob-cli-sq.7: Publish the note bullet glossary term and task anatomy decision [in_progress]"]
     n0 --> n1
@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.2/README.md) | [bob-cli-sq.2](bob-cli-sq.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.3.md) | [bob-cli-sq.3](bob-cli-sq.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | [bob-cli-sq.4](bob-cli-sq.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.5/README.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.5.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.7/README.md) | [bob-cli-sq.7](bob-cli-sq.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.land/README.md) | [bob-cli-sq](README.md) | 0 |
@@ -86,6 +86,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@6ed82c0`](https://github.com/bobs-org/bob-plugins/commit/6ed82c08c3d0ddff527344fee8d987442d112491) | fix(tasks): teach plugin twins REOPEN LOG and Gmail wires | [bob-cli-sq.2](bob-cli-sq.2.md) | 2026-12-01 13:10:20 EST |
 | bob-cli | [`48f51a6`](https://github.com/bobs-org/bob-cli/commit/48f51a6b35956c67917626472043cc0dbc32e84b) | feat(tasks): add pure task-anatomy role model and TA vectors | [bob-cli-sq.3](bob-cli-sq.3.md) | 2026-12-01 14:18:09 EST |
 | bob-plugins | [`bob-plugins@c239fe9`](https://github.com/bobs-org/bob-plugins/commit/c239fe987165a1fac8a30f3141d7d56c34653a3f) | feat(bob-ledger-tools): add task anatomy forest model with vector fixtures | [bob-cli-sq.4](bob-cli-sq.4.md) | 2026-12-01 14:44:38 EST |
+| bob-cli | [`895b74e`](https://github.com/bobs-org/bob-cli/commit/895b74e0987c9b1ab6bf64b128c2c6d5ec2e39da) | docs(task-anatomy): document log mark geometry | [bob-cli-sq.5](bob-cli-sq.5.md) | 2026-12-01 15:49:59 EST |
 
 <!-- sase:referenced-by:start -->
 

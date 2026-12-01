@@ -13,7 +13,7 @@ link-marks: draw per-kind link and wire glyphs and drop the chip widgets' label 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sq.5](bob-cli-sq.5.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sq.5](bob-cli-sq.5.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sq.7](bob-cli-sq.7.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

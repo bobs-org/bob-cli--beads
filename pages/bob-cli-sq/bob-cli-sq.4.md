@@ -19,7 +19,7 @@ anatomy-forest: add a cached, pure taskAnatomyForest to bob-ledger-tools, built 
 
 - **Depends on:** [bob-cli-sq.2](bob-cli-sq.2.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sq.3](bob-cli-sq.3.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sq.5](bob-cli-sq.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sq.5](bob-cli-sq.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -32,3 +32,15 @@ anatomy-forest: add a cached, pure taskAnatomyForest to bob-ledger-tools, built 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c239fe9`](https://github.com/bobs-org/bob-plugins/commit/c239fe987165a1fac8a30f3141d7d56c34653a3f) | feat(bob-ledger-tools): add task anatomy forest model with vector fixtures | [bob-cli-sq.4](bob-cli-sq.4.md) | 2026-12-01 14:44:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sq.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.4/README.md
+
+<!-- sase:referenced-by:end -->
