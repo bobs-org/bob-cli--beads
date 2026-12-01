@@ -251,7 +251,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 | [bob-cli-sr.14](bob-cli-sr.14.md) | Record the line-owned clip rule in memory | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.2](bob-cli-sr.2.md) | Fix the live %c data-loss and notebook defects | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.3](bob-cli-sr.3.md) | Exact preview rows on the capture JSON wire | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ◐ in_progress | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
@@ -271,7 +271,7 @@ flowchart TD
     n6["bob-cli-sr.14: Record the line-owned clip rule in memory [in_progress]"]
     n7["bob-cli-sr.2: Fix the live %c data-loss and notebook defects [closed]"]
     n8["bob-cli-sr.3: Exact preview rows on the capture JSON wire [closed]"]
-    n9["bob-cli-sr.4: Bob Mac Capture renders Bob's preview rows and refusals once [in_progress]"]
+    n9["bob-cli-sr.4: Bob Mac Capture renders Bob's preview rows and refusals once [closed]"]
     n10["bob-cli-sr.5: Grammar 41: %c becomes line-owned [in_progress]"]
     n11["bob-cli-sr.5.1: Complete line-owned clipboard capture in grammar 41 [in_progress]"]
     n12["bob-cli-sr.5.1.1: Prepare plural clip storage and atomic persistence [closed]"]
@@ -342,9 +342,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | [bob-cli-sr.14](bob-cli-sr.14.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.2/README.md) | [bob-cli-sr.2](bob-cli-sr.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.3/README.md) | [bob-cli-sr.3](bob-cli-sr.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.md) | [bob-cli-sr.5](bob-cli-sr.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-sr.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sr.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 0 |
@@ -363,7 +363,7 @@ flowchart TD
 | bob-cli | [`c72086c`](https://github.com/bobs-org/bob-cli/commit/c72086cbce061abf2a9089a5e2a685f473be38df) | fix(capture): nest same-line req clips and repair notebook clip wrappers | [bob-cli-sr.2](bob-cli-sr.2.md) | 2026-12-01 12:47:57 EST |
 | bob-cli | [`a1668b1`](https://github.com/bobs-org/bob-cli/commit/a1668b17c02b1a48caaea64ed712c1c8cd119c9b) | feat(capture): one clip placement resolver behind every surface | [bob-cli-sr.1](bob-cli-sr.1.md) | 2026-12-01 12:59:49 EST |
 | bob-cli | [`ee2dd35`](https://github.com/bobs-org/bob-cli/commit/ee2dd35e8cf18fbf2819444baef54b6992228c82) | feat(capture): add exact preview rows to capture JSON | [bob-cli-sr.3](bob-cli-sr.3.md) | 2026-12-01 14:20:34 EST |
-| bob-cli | [`729ae77`](https://github.com/bobs-org/bob-cli/commit/729ae779e158b1c0faea96efd8b9403ec422acd4) | feat(capture): support plural clip plans with shared save and rollback | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 2026-12-01 15:25:32 EST |
+| bob-mac-capture | [`bob-mac-capture@5315550`](https://github.com/bobs-org/bob-mac-capture/commit/53155504cd0882fe6411fadba06bdc131efb3d52) | feat(mac-capture): render preview rows and coded refusals once | [bob-cli-sr.4](bob-cli-sr.4.md) | 2026-12-01 15:41:20 EST |
 
 <!-- sase:referenced-by:start -->
 

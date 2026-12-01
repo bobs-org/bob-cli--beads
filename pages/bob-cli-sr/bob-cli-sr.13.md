@@ -15,7 +15,7 @@ mac-clip-destinations: in bob-mac-capture, decode `clips[]` and block-row `clip`
 
 - **Depends on:** [bob-cli-sr.11](bob-cli-sr.11.md) ◐ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.4](bob-cli-sr.4.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.4](bob-cli-sr.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -22,7 +22,7 @@ preview-rows: add an additive `preview_rows[]` ({text, depth, role}) to every ca
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.1](bob-cli-sr.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.4](bob-cli-sr.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.4](bob-cli-sr.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
