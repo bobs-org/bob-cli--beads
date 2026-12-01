@@ -38,3 +38,15 @@ RelationGestureError::{MissingBlockId, InvalidLabel, StaleInput, Capture(Capture
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`39fb71c`](https://github.com/bobs-org/bob-cli/commit/39fb71cb902ad04d7ef960cb2df1cca19957cbd5) | feat(capture): expose crate-internal relate planner adapter | [bob-cli-sd.6.1.1](bob-cli-sd.6.1.1.md) | 2026-12-01 12:45:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.6.1.1--1][1] | Confirm phase status after monitor recovery | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md
+
+<!-- sase:referenced-by:end -->
