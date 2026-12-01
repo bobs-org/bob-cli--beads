@@ -13,7 +13,7 @@ clip-block-assembly: make the task and ordinary-note planners consume effective 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
