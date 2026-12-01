@@ -74,12 +74,6 @@ Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 1
 - **Blocks:** [bob-cli-s9.16](bob-cli-s9.16.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.md) | [bob-cli-s9.13](bob-cli-s9.13.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

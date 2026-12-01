@@ -46,12 +46,6 @@ Indexer surface leaving Obsidian metadata cache: ~698 PDFs in old_lib, 1131 _gen
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.4/README.md) | [bob-cli-s9.4](bob-cli-s9.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

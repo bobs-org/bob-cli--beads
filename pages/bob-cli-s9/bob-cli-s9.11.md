@@ -23,12 +23,6 @@ reconcile-lock: record lock owner and hold time on bob_sync.lock, make task reco
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.md) | [bob-cli-s9.11](bob-cli-s9.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

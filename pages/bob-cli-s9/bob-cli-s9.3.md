@@ -21,12 +21,6 @@ mac-dotfiles: in chezmoi, set the vault-sync LaunchAgent cadence per the sync_in
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
