@@ -149,7 +149,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.7.md) | [bob-cli-s8.7](bob-cli-s8.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.8.md) | [bob-cli-s8.8](bob-cli-s8.8.md) | 4 |
 | [bbugyi200.apollo.bob-cli-s8.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.9.md) | [bob-cli-s8.9](bob-cli-s8.9.md) | 3 |
-| [bbugyi200.apollo.bob-cli-s8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | [bob-cli-s8](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-s8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | [bob-cli-s8](README.md) | 2 |
 
 ## Commits
 
@@ -189,6 +189,7 @@ flowchart TD
 | chezmoi | [`chezmoi@fa5f43a`](https://github.com/bbugyi200/dotfiles/commit/fa5f43afcbe733045af4e670e5f8b3994a108c41) | feat(bob): opt Stats overview into gaps and coverage tiles | [bob-cli-s8.9](bob-cli-s8.9.md) | 2026-12-01 03:31:55 EST |
 | bob-cli | [`cf98214`](https://github.com/bobs-org/bob-cli/commit/cf98214778e235524e2a97bb9e59a316b4ab4dae) | feat(memory): add Gap Time glossary and decisions | [bob-cli-s8.12](bob-cli-s8.12.md) | 2026-12-01 03:41:48 EST |
 | bob-cli | [`cae78ce`](https://github.com/bobs-org/bob-cli/commit/cae78ceebf144595de62005b2e81382d4f08fdc8) | docs: regenerate glossary and decisions for Gap Time memory | [bob-cli-s8](README.md) | 2026-12-01 04:08:00 EST |
+| bob-cli--plans | [`bob-cli--plans@8b328e3`](https://github.com/bobs-org/bob-cli--plans/commit/8b328e3966483e5cbcb988a46467821908d3ef3a) | chore(plans): mark gap\_time epic plan done | [bob-cli-s8](README.md) | 2026-12-01 04:08:46 EST |
 
 <!-- sase:referenced-by:start -->
 
