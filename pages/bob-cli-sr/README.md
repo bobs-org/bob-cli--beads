@@ -27,7 +27,7 @@
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-sr.1](bob-cli-sr.1.md) | One clip placement resolver behind every surface | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.1](bob-cli-sr.1.md) | One clip placement resolver behind every surface | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.10](bob-cli-sr.10.md) | Clips in record notes | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.11](bob-cli-sr.11.md) | The clip you previewed is the clip you capture | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.12](bob-cli-sr.12.md) | Every clip names its destination | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
@@ -47,7 +47,7 @@
 ```mermaid
 flowchart TD
     n0["bob-cli-sr: Line-owned %c: the clipboard lands where you type it [in_progress]"]
-    n1["bob-cli-sr.1: One clip placement resolver behind every surface [in_progress]"]
+    n1["bob-cli-sr.1: One clip placement resolver behind every surface [closed]"]
     n2["bob-cli-sr.10: Clips in record notes [in_progress]"]
     n3["bob-cli-sr.11: The clip you previewed is the clip you capture [in_progress]"]
     n4["bob-cli-sr.12: Every clip names its destination [in_progress]"]
@@ -102,7 +102,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md) | [bob-cli-sr.1](bob-cli-sr.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md) | [bob-cli-sr.1](bob-cli-sr.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.10/README.md) | [bob-cli-sr.10](bob-cli-sr.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md) | [bob-cli-sr.11](bob-cli-sr.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md) | [bob-cli-sr.12](bob-cli-sr.12.md) | 0 |
@@ -123,3 +123,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c72086c`](https://github.com/bobs-org/bob-cli/commit/c72086cbce061abf2a9089a5e2a685f473be38df) | fix(capture): nest same-line req clips and repair notebook clip wrappers | [bob-cli-sr.2](bob-cli-sr.2.md) | 2026-12-01 12:47:57 EST |
+| bob-cli | [`a1668b1`](https://github.com/bobs-org/bob-cli/commit/a1668b17c02b1a48caaea64ed712c1c8cd119c9b) | feat(capture): one clip placement resolver behind every surface | [bob-cli-sr.1](bob-cli-sr.1.md) | 2026-12-01 12:59:49 EST |
