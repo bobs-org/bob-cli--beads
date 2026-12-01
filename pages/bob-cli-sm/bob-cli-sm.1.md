@@ -17,7 +17,7 @@ cli-default-fit: implement the default-fit rule at every start site, add pomodor
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sm.2](bob-cli-sm.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sm.2](bob-cli-sm.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sm.3](bob-cli-sm.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
@@ -39,7 +39,9 @@ cli-default-fit: implement the default-fit rule at every start site, add pomodor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sm.1][1] | Need all phase notes and attachments to detect prior unfinished work | 2 |
+| read-by | [agent:bob-cli-sm.3][2] | Need phase 1 close notes and what landed so this phase can copy vectors instead of redoing CLI work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sm.3/README.md
 
 <!-- sase:referenced-by:end -->
