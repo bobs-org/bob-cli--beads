@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 15 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -51,30 +51,13 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 [2026-12-01T12:32:04Z · bob-cli-s9.13.1.land--e] 2026-12-01 landing probe update: exact command `xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-switcher-enabled-20s.json` ran under monitor tsbzsd0pv8r0 and exited 1 after 112254 ms. No JSON/Markdown report was published. The run advanced past the first open-today Quick Switcher gesture and failed at the later `task-closed` postcondition: bobPerf/app/vault/workspace were true; fixture task stayed open (`checkbox: space`, no completion field, persistedDone=false); editor remained focused at line 15. `sase monitor show tsbzsd0pv8r0 --diagnostics` reported no failed-stage diagnostics. Thus the prompt/input/target/focus gates for the first quick-switcher gesture passed, but report fields `switcherPluginEnabled`
 
-… and 6109 more characters
+… and 7938 more characters
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 12 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@b9f2168`](https://github.com/bobs-org/bob-plugins/commit/b9f21686245a22bd97d2b6f33bbd6d2a883cb340) | feat(perf): repair Obsidian profiler and repeat harness | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:03:01 EST |
-| bob-plugins | [`bob-plugins@9a9b795`](https://github.com/bobs-org/bob-plugins/commit/9a9b7957ffe31f162b20afbc5fceb2c7c87eafe1) | fix(perf): wait for quick-switcher result to settle | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:18:57 EST |
-| bob-plugins | [`bob-plugins@2b9fb27`](https://github.com/bobs-org/bob-plugins/commit/2b9fb2747b704cf7c61b51b4a479b87eb4860b4c) | fix(perf): verify quick-switcher query before selection | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:27:22 EST |
-| bob-plugins | [`bob-plugins@da8152b`](https://github.com/bobs-org/bob-plugins/commit/da8152b77488ce8c9686baebac5c0ac5d6af17b8) | fix(perf): diagnose synthetic Obsidian gesture routes | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:45:09 EST |
-| bob-plugins | [`bob-plugins@4a263bc`](https://github.com/bobs-org/bob-plugins/commit/4a263bc96aa2ac8217f5c8594ef49db96d19dada) | fix(perf): forward opt-in smoke key diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:54:36 EST |
-| bob-plugins | [`bob-plugins@703b9ff`](https://github.com/bobs-org/bob-plugins/commit/703b9ffae2f096a44ac3d6ef8e00f07eb0b8e8ed) | fix(perf): bind Ctrl+Enter in profiler fixture | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 05:04:05 EST |
-| bob-plugins | [`bob-plugins@4004379`](https://github.com/bobs-org/bob-plugins/commit/40043799e8226b532022f4b9612130ce439dc8e6) | fix(perf): make scratch Quick Switcher binding deterministic | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:20:59 EST |
-| bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
-| bob-plugins | [`bob-plugins@8e7cf97`](https://github.com/bobs-org/bob-plugins/commit/8e7cf978d728e45dc9875426e138827824c52bb4) | fix(perf): enable switcher in scratch vault | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:12:00 EST |
-| bob-plugins | [`bob-plugins@449f1cb`](https://github.com/bobs-org/bob-plugins/commit/449f1cb0d230deb79291544b10cce9a560af2be1) | fix(perf): allow Quick Switcher dispatch on large vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:22:08 EST |
-| bob-plugins | [`bob-plugins@2df14ea`](https://github.com/bobs-org/bob-plugins/commit/2df14ea9239ec40a38a84000d076146fe7c5261e) | fix(obsidian-perf): send virtual key codes for named keys | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:47:21 EST |
-| bob-plugins | [`bob-plugins@1bae5e9`](https://github.com/bobs-org/bob-plugins/commit/1bae5e950da0e49a1ba5bbcadf3447eaa94a6a99) | fix(perf): seed the task-close hotkey in scratch vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 08:03:31 EST |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -95,6 +78,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.land--c][4] | Review the landing bead's acceptance criteria and prior evidence before proceeding with the focused profiler failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--d][4] | Check current acceptance criteria and prior evidence before continuing the landing task | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--f][4] | Record the exact status and prior evidence before appending the task-close probe failure | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--g][4] | Need current landing evidence before recording the failed focused probe | 1 |
 | read-by | [agent:bob-cli-sa.land][5] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
 | read-by | [agent:gm.f0][6] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 

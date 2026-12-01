@@ -16,7 +16,7 @@
 | related | file:explicit:1c3b94ef2ea57bb1b3d46e59 | handoff baseline for startup/editor/gesture/acceptance phases |
 | related | file:explicit:b48176ab5bf6f92d4134f793 | handoff baseline for startup/editor/gesture/acceptance phases |
 
-_Plus 12 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -59,7 +59,7 @@ Revalidate existing instrumentation: registerEditorExtension calls are counted, 
 Exact failed command: BOB_OBSIDIAN_PERF_KEY_DIAG=1 xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-close-keycode.json
 Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 114421 ms; no report was published. Runtime delivered Ctrl+Enter to the focused editor (Enter, keyCode=13, which=13), loaded task-status-cycler, and found task-status-cycler:toggle-task-open-done registered with Vim mode false. The intended marked t
 
-… and 1735 more characters
+… and 3564 more characters
 
 ## Dependencies
 
@@ -91,6 +91,7 @@ Monitor hp72amaavxkq / ToolRun 95cf7eae6f8bdd1963582bb32c967861 exited 1 after 1
 | read-by | [agent:bob-cli-s9.13.1.land--c][2] | Review the epic criteria and required evidence for the active bob-cli continuation | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--d][2] | Check parent epic criteria and required evidence for landing | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--f][2] | Record the exact status and prior evidence before appending the task-close probe failure | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--g][2] | Need current landing evidence before recording the failed focused probe | 1 |
 | read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
