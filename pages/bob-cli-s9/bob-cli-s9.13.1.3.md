@@ -44,9 +44,11 @@ Remaining: two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on ath
 | read-by | [agent:bob-cli-s9.13.1.3--2][1] | Read assigned phase bead after second live-vault profile failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--4][1] | Need phase scope and notes before diagnosing note-open failure | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--5][1] | Read phase bead status before diagnosing latest profile failure | 1 |
-| read-by | [agent:gm.f0][2] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-sa.land][2] | Check whether the in-progress profiling phase already reports the editor-update CPU gate failure | 2 |
+| read-by | [agent:gm.f0][3] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

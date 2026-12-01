@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -44,11 +44,13 @@ Measure real Obsidian gestures by plugin on an isolated vault copy, enforce bund
 | read-by | [agent:bob-cli-s9.13.1.1--2][1] | Reread parent epic design and remaining child-phase constraints before closing only bob-cli-s9.13.1.1 | 3 |
 | read-by | [agent:bob-cli-s9.13.1.2][2] | Need parent epic plan and governing decisions | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][3] | Need parent epic DECISIONS and remaining evidence contract | 1 |
-| read-by | [agent:gm.f0][4] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
+| read-by | [agent:bob-cli-sa.land][4] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
+| read-by | [agent:gm.f0][5] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

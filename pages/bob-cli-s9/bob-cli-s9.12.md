@@ -50,11 +50,13 @@ tick-gates: let bob tick skip the projects and tasks steps when their input fing
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 4 |
-| read-by | [agent:gm][2] | Check phase decisions and scope for breaking-change review | 1 |
-| read-by | [agent:gm.f0][3] | Follow-up risk review: check worker notes for new breakage facts | 2 |
+| read-by | [agent:bob-cli-s9.12--1][2] | Need the phase scope, prior notes, and design file before finishing verification | 1 |
+| read-by | [agent:gm][3] | Check phase decisions and scope for breaking-change review | 1 |
+| read-by | [agent:gm.f0][4] | Follow-up risk review: check worker notes for new breakage facts | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.12.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
