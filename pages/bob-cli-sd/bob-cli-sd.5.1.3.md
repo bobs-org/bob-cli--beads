@@ -32,3 +32,15 @@ estimate: add optional dependents_estimate and the bob-authored consequence suff
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9dae9e6`](https://github.com/bobs-org/bob-cli/commit/9dae9e68cea119d6aeb92e99bb4f3e912d3cfcd4) | feat(capture-complete): estimate dependents moved by moving close labels | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 2026-12-01 08:26:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sd.5.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.3.md
+
+<!-- sase:referenced-by:end -->

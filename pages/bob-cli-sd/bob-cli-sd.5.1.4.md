@@ -21,4 +21,10 @@ acceptance: add end-to-end coverage for vault cases A-E, staged chains and fan-o
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.4/README.md) | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.4.md) | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`125ba7f`](https://github.com/bobs-org/bob-cli/commit/125ba7fce9e8f9f6eae184b8a85ab3939c7d1b66) | test(capture): prove moving-close invariants | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 2026-12-01 10:21:26 EST |
