@@ -32,3 +32,15 @@ memory-docs: rewrite the glossary strands the memory decision covers, republish 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9c1af81`](https://github.com/bobs-org/bob-cli/commit/9c1af813b5c1583c429d140a86a5475ae1eb1c4b) | docs(memory): update cabinet glossary and generated reference | [bob-cli-sa.5](bob-cli-sa.5.md) | 2026-11-30 19:53:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sa.5][1] | Need full phase notes and remaining work before implementation | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md
+
+<!-- sase:referenced-by:end -->
