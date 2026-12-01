@@ -41,7 +41,9 @@ snapshot-facts: add reusable note-local frontmatter and body facts; migrate Vaul
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.10.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s9.10.1.3][2] | Need parent DECISIONS and prior phase close notes to check landed work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md
 
 <!-- sase:referenced-by:end -->

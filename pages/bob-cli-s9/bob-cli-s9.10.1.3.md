@@ -37,3 +37,15 @@ Release benches on athena against /home/bryan/bob (7628 notes), private XDG_CACH
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4454c23`](https://github.com/bobs-org/bob-cli/commit/4454c239178d62552b855afd8dd3dff8ceebdead) | feat(projects): cache per-file project facts without freezing dash or parents | [bob-cli-s9.10.1.3](bob-cli-s9.10.1.3.md) | 2026-11-30 22:48:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.10.1.3][1] | Need full notes, DECISIONS, design file, and remaining work | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md
+
+<!-- sase:referenced-by:end -->

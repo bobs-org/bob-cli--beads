@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b3f9d617aa497d6ed39d5a7c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -54,7 +54,9 @@ core-ready: recover or verify the approved cache-core implementation, make its e
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.10.1.1][1] | Need the phase scope, design file, and notes before completing the assigned work | 3 |
+| read-by | [agent:bob-cli-s9.10.1.3][2] | Need parent DECISIONS and prior phase close notes to check landed work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md
 
 <!-- sase:referenced-by:end -->
