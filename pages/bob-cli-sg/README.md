@@ -30,7 +30,7 @@ In Bob Mac Capture, Ctrl+J at the end of an `x` / `x=` close line that holds one
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sg.1](bob-cli-sg.1.md) | bob capture-parse reports close-line newline edits | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-sg.2](bob-cli-sg.2.md) | Mac Capture applies newline edits on Ctrl+J | ◐ in_progress | medium | 2026-11-30 | 1 | 3 |
+| [bob-cli-sg.2](bob-cli-sg.2.md) | Mac Capture applies newline edits on Ctrl+J | ◐ in_progress | medium | 2026-11-30 | 1 | 4 |
 
 ## Lineage
 
@@ -49,7 +49,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sg.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.1/README.md) | [bob-cli-sg.1](bob-cli-sg.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 3 |
+| [bbugyi200.apollo.bob-cli-sg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md) | [bob-cli-sg.2](bob-cli-sg.2.md) | 4 |
 | [bbugyi200.apollo.bob-cli-sg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.land/README.md) | [bob-cli-sg](README.md) | 0 |
 
 ## Commits
@@ -60,6 +60,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@6a2155f`](https://github.com/bobs-org/bob-mac-capture/commit/6a2155f0dcab8db2a33c07e1a67b4adb93b20803) | feat(capture): apply Bob newline edits on Ctrl+J | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 18:38:06 EST |
 | bob-mac-capture | [`bob-mac-capture@3fd10bc`](https://github.com/bobs-org/bob-mac-capture/commit/3fd10bc1a7caa18c997ef2a8922c84c376eece9b) | fix(capture): correct Ctrl+J verification tests | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 19:24:16 EST |
 | bob-mac-capture | [`bob-mac-capture@efb6f84`](https://github.com/bobs-org/bob-mac-capture/commit/efb6f84571e8831a058cc59daa26ff5d43e456e3) | fix(capture): correct CRLF test cursor adjustment | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 19:46:17 EST |
+| bob-mac-capture | [`bob-mac-capture@bab6592`](https://github.com/bobs-org/bob-mac-capture/commit/bab65923995723fef84e9f259819a0e56226fb79) | fix(walks): preserve dirty state across in-flight refreshes | [bob-cli-sg.2](bob-cli-sg.2.md) | 2026-11-30 20:25:44 EST |
 
 <!-- sase:referenced-by:start -->
 
