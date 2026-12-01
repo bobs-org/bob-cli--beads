@@ -15,7 +15,7 @@ capture: run the planner for moving closing edges before the cancel and complete
 
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.2](bob-cli-sd.2.md) ✓ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-sd.4](bob-cli-sd.4.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.4](bob-cli-sd.4.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.6](bob-cli-sd.6.md) ◐ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.7](bob-cli-sd.7.md) ◐ · ⧖ 2026-11-30
 

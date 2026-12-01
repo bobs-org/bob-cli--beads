@@ -20,7 +20,7 @@ moved-line: add the frozen 🧱 MOVED line parser, formatter, and slot; join it 
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.1](bob-cli-sd.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.4](bob-cli-sd.4.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.4](bob-cli-sd.4.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
