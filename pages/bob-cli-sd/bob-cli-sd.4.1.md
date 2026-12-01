@@ -7,6 +7,18 @@
 **Created:** 2026-11-30 14:09:29 EST
 **Plan:** [202611/shared\_dependent\_move\_planner.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/shared_dependent_move_planner.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202611/shared_dependent_move_planner.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/shared_dependent_move_planner.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Complete bob-cli-sd.4 with a pure shared dependency-move engine, byte-identical merge behavior, moving-label policies, and passing rule vectors.

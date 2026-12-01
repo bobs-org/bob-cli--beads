@@ -13,7 +13,7 @@ policy: implement ordered label moves with target eligibility, stay reasons, id 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) ◐ · ⧖ 2026-11-30
 
 ## Agents
