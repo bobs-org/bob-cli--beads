@@ -42,7 +42,7 @@ Apollo live-vault vs HEAD f44863a0 (16 threads, BOB_NOW='2026-10-11 12:00:00', B
 
 - **Depends on:** [bob-cli-s8.3](bob-cli-s8.3.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s8.6](bob-cli-s8.6.md) ◐ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s8.7](bob-cli-s8.7.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s8.7](bob-cli-s8.7.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
