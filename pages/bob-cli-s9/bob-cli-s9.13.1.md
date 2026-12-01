@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_performance_harness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_performance_harness.md
 
@@ -53,7 +53,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 7 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 8 |
 
 ## Commits
 
@@ -66,6 +66,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | bob-plugins | [`bob-plugins@4a263bc`](https://github.com/bobs-org/bob-plugins/commit/4a263bc96aa2ac8217f5c8594ef49db96d19dada) | fix(perf): forward opt-in smoke key diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:54:36 EST |
 | bob-plugins | [`bob-plugins@703b9ff`](https://github.com/bobs-org/bob-plugins/commit/703b9ffae2f096a44ac3d6ef8e00f07eb0b8e8ed) | fix(perf): bind Ctrl+Enter in profiler fixture | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 05:04:05 EST |
 | bob-plugins | [`bob-plugins@4004379`](https://github.com/bobs-org/bob-plugins/commit/40043799e8226b532022f4b9612130ce439dc8e6) | fix(perf): make scratch Quick Switcher binding deterministic | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:20:59 EST |
+| bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -81,6 +82,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][4] | Review child bead scope and landing notes before finishing the profiler smoke | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--5][4] | Need child epic notes and unresolved landing scope | 2 |
+| read-by | [agent:bob-cli-s9.13.1.land--9][4] | Revalidate landing acceptance, prior profiler fidelity blockers, parent context, and the already reconciled docs issue | 2 |
 | read-by | [agent:bob-cli-sa.land][5] | Check existing notes about the editor-update CPU gate before recording a discovered issue | 2 |
 | read-by | [agent:gm.f0][6] | Follow-up risk review: these sub-phases were created after the first report; check for new breakage risk | 1 |
 
