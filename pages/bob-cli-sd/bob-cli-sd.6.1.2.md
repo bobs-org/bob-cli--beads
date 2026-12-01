@@ -38,7 +38,9 @@ command: use the bridge in bob task relate with TaskCommandShell, bounded re-pla
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sd.6.1.2--3][1] | Verify the assigned task scope and acceptance criteria before committing its completed implementation. | 1 |
+| read-by | [agent:bob-cli-sd.6.1.land--1][2] | nested landing close: inspect children and parent phase before close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -46,7 +46,9 @@ RelationGestureError::{MissingBlockId, InvalidLabel, StaleInput, Capture(Capture
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sd.6.1.1--1][1] | Confirm phase status after monitor recovery | 1 |
+| read-by | [agent:bob-cli-sd.6.1.land--1][2] | nested landing close: inspect children and parent phase before close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md
 
 <!-- sase:referenced-by:end -->
