@@ -39,7 +39,13 @@ core-ready: recover or verify the approved cache-core implementation, make its e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`4585fac`](https://github.com/bobs-org/bob-cli/commit/4585fac7ccce54354ef23841d1256aac6ad3d91f) | feat(cache): add shared vault fact cache core | [bob-cli-s9.10.1.1](bob-cli-s9.10.1.1.md) | 2026-11-30 21:32:51 EST |
 
 <!-- sase:referenced-by:start -->
 

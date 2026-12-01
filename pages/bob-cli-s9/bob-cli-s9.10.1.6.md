@@ -19,4 +19,10 @@ stats-facts: reuse canonical task facts and cache daily/note inputs for StatsInd
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.6/README.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`68f96b6`](https://github.com/bobs-org/bob-cli/commit/68f96b62bcc2c5959c8d8b5cf632a8bf89003fa1) | feat(stats): cache stats inputs for reports | [bob-cli-s9.10.1.6](bob-cli-s9.10.1.6.md) | 2026-11-30 22:29:33 EST |

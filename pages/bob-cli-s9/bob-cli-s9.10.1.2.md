@@ -26,7 +26,13 @@ snapshot-facts: add reusable note-local frontmatter and body facts; migrate Vaul
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.10.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3a7d4ab`](https://github.com/bobs-org/bob-cli/commit/3a7d4ab3bd187c2518bcf634ad022c29dd9ee651) | feat(notebooks): lenient vault cache with snapshot facts and parity tests | [bob-cli-s9.10.1.2](bob-cli-s9.10.1.2.md) | 2026-11-30 22:08:00 EST |
 
 <!-- sase:referenced-by:start -->
 

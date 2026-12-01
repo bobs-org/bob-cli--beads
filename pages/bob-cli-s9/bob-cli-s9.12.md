@@ -35,7 +35,13 @@ tick-gates: let bob tick skip the projects and tasks steps when their input fing
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.12.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.12.md) | [bob-cli-s9.12](bob-cli-s9.12.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`b54acdd`](https://github.com/bobs-org/bob-cli/commit/b54acddfb8632461d8e71a93548300e0f993deda) | feat(tick): add dirty-input gates to tick commands | [bob-cli-s9.12](bob-cli-s9.12.md) | 2026-11-30 20:31:05 EST |
 
 <!-- sase:referenced-by:start -->
 
