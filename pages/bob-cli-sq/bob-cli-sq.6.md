@@ -43,10 +43,11 @@ link-marks: draw per-kind link and wire glyphs and drop the chip widgets' label 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c1cc6eb`](https://github.com/bobs-org/bob-cli/commit/c1cc6eb30e48a838f1240d8f1c3cc41a9cc16172) | docs(task-anatomy): document link and wire mark geometry | [bob-cli-sq.6](bob-cli-sq.6.md) | 2026-12-01 16:55:15 EST |
+| bob-plugins | [`bob-plugins@38f5880`](https://github.com/bobs-org/bob-plugins/commit/38f5880cc97ed1a9e78156d02d27dce680fd9dbd) | feat(bob-ledger-tools): add task anatomy link and wire marks | [bob-cli-sq.6](bob-cli-sq.6.md) | 2026-12-01 16:56:18 EST |
