@@ -51,13 +51,13 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 [2026-12-01T12:32:04Z · bob-cli-s9.13.1.land--e] 2026-12-01 landing probe update: exact command `xvfb-run -a node --experimental-websocket scripts/obsidian-perf.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --scenario all-enabled --runs 1 --warmups 0 --fixture-date 2026-12-01 --output /tmp/obsidian-perf-runtime-diagnostic-20261201-switcher-enabled-20s.json` ran under monitor tsbzsd0pv8r0 and exited 1 after 112254 ms. No JSON/Markdown report was published. The run advanced past the first open-today Quick Switcher gesture and failed at the later `task-closed` postcondition: bobPerf/app/vault/workspace were true; fixture task stayed open (`checkbox: space`, no completion field, persistedDone=false); editor remained focused at line 15. `sase monitor show tsbzsd0pv8r0 --diagnostics` reported no failed-stage diagnostics. Thus the prompt/input/target/focus gates for the first quick-switcher gesture passed, but report fields `switcherPluginEnabled`
 
-… and 15986 more characters
+… and 20351 more characters
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 14 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 15 |
 
 ## Commits
 
@@ -77,6 +77,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | bob-plugins | [`bob-plugins@1bae5e9`](https://github.com/bobs-org/bob-plugins/commit/1bae5e950da0e49a1ba5bbcadf3447eaa94a6a99) | fix(perf): seed the task-close hotkey in scratch vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 08:03:31 EST |
 | bob-plugins | [`bob-plugins@c1246c0`](https://github.com/bobs-org/bob-plugins/commit/c1246c04f594fc4aaeb0c6c0bea0ceb15493ecf4) | fix(perf): record concurrent live-vault edits instead of failing the profile | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 09:05:48 EST |
 | bob-plugins | [`bob-plugins@156169c`](https://github.com/bobs-org/bob-plugins/commit/156169c9ecf2ec292925f95ff290bd4121591573) | fix(perf): share one step budget between profiler input and postcondition | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 10:38:24 EST |
+| bob-plugins | [`bob-plugins@4518975`](https://github.com/bobs-org/bob-plugins/commit/4518975a97c61428de5cd1e3dc14013b435df167) | fix(perf): probe plugin source dirtiness outside the profiler sandbox | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 13:35:47 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -87,7 +88,7 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 | read-by | [agent:bob-cli-s9.13.1.1--2][1] | Reread parent epic design and remaining child-phase constraints before closing only bob-cli-s9.13.1.1 | 3 |
 | read-by | [agent:bob-cli-s9.13.1.2][2] | Need parent epic plan and governing decisions | 1 |
 | read-by | [agent:bob-cli-s9.13.1.3--1][3] | Need parent epic DECISIONS and remaining evidence contract | 1 |
-| read-by | [agent:bob-cli-s9.13.1.land--1][4] | Reread assigned landing bead scope and notes before completion | 1 |
+| read-by | [agent:bob-cli-s9.13.1.land--1][4] | Reread assigned landing bead scope and notes before completion | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--2][4] | Verify the child epic scope, notes, symbols, and close criteria | 2 |
 | read-by | [agent:bob-cli-s9.13.1.land--3][4] | Recheck child acceptance and remaining scope before closeout | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--4][4] | Review child bead scope and landing notes before finishing the profiler smoke | 1 |
