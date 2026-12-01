@@ -13,7 +13,7 @@ enable: after every surface ships, switch superseded by, implemented by, verifie
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.6](bob-cli-sd.6.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.7](bob-cli-sd.7.md) ◐ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.8](bob-cli-sd.8.md) ✓ · ⧖ 2026-11-30

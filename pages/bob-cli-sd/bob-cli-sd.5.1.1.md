@@ -18,7 +18,7 @@ compose: wire the existing label-policy planner into guarded capture staging bef
 ## Dependencies
 
 - **Blocks:** [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

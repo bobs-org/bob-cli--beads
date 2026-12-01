@@ -20,7 +20,7 @@ planner: extract merge's dependent re-pointer into src/native/dependent_moves wi
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.3](bob-cli-sd.3.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.5](bob-cli-sd.5.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

@@ -29,6 +29,8 @@ Let a configured cancel or complete relation label hand the source task's open d
 
 [2026-11-30T20:00:40Z · bob-cli-s8.3.1.land] DISCOVERED ISSUE: Proposed by bob-cli-s8.3.1.4 note #2 and independently reproduced by bob-cli-s8.3.1.land on 392d62ed. aeb79b84 (phase bob-cli-sd.1) changed docs/README.md contract-table text without tools/docs/tests/test_contracts.py README_TABLE_SHA256. Focused uv pytest test_readme_table_matches_original_contract_index_snapshot fails: actual b312ee997621c35207ee87fef793c1b911cc5959ee1c56b0456df809bd187b55, expected cdb8f61718143f1225f9b30927e8b6347fea00620b67f32a6be024ba1c9e3b2c. Restore a meaningful contract-table assertion/baseline during this epic. Corroborated duplicate bob-cli-hs after its close; no new task.
 
+[2026-12-01T15:29:19Z · bob-cli-sd.5.1.land] DISCOVERED ISSUE: bob-cli-sd.5.1.land audited glossary:task-relation via sase memory read on 2026-12-01. It contains three consecutive explanations of dependents: move / frozen MOVED records, beginning "For a cancel or complete label configured", "When a configured cancel or complete label carries", and "Configured close labels can also use". git log names aad4cf3b, a5493a3a, and 26388abd as its three latest moving-label edits, so this belongs to the active parent epic and its bob-cli-sd.10 memory scope. /sase_new_task search and the last-week task sweep found no semantic duplicate: bob-cli-ar covers duplicated title metadata; bob-cli-bu covers missing hide/rename vocabulary, not these repeated feature paragraphs. No new task created. Parent enable/land should reconcile this through /sase_memory_write under the already accepted memory_glossary_task_relation decision; the capture repair does not edit memory.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -38,7 +40,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 | [bob-cli-sd.2](bob-cli-sd.2.md) | Long-form close labels in Rust config and label surfaces | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.3](bob-cli-sd.3.md) | MOVED managed line in Rust grammar and registry | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.4](bob-cli-sd.4.md) | Shared dependent-move planner extracted from task merge | ✓ closed | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-sd.5](bob-cli-sd.5.md) | Capture composes moving closes before cancel and complete | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-sd.5](bob-cli-sd.5.md) | Capture composes moving closes before cancel and complete | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.6](bob-cli-sd.6.md) | bob task relate explicit relation gesture command | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.7](bob-cli-sd.7.md) | Mac Capture presents moving closes | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.8](bob-cli-sd.8.md) | MOVED line across Obsidian recognisers and chips | ✓ closed | medium | 2026-11-30 | 1 | 1 |
@@ -58,12 +60,12 @@ flowchart TD
     n7["bob-cli-sd.4.1.1: Extract the dependency move core without changing merge [closed]"]
     n8["bob-cli-sd.4.1.2: Implement moving-label planning and frozen MOVED records [closed]"]
     n9["bob-cli-sd.4.1.3: Complete rule vectors and prove planner invariants [closed]"]
-    n10["bob-cli-sd.5: Capture composes moving closes before cancel and complete [in_progress]"]
-    n11["bob-cli-sd.5.1: Complete capture moving-close composition and previews [in_progress]"]
+    n10["bob-cli-sd.5: Capture composes moving closes before cancel and complete [closed]"]
+    n11["bob-cli-sd.5.1: Complete capture moving-close composition and previews [closed]"]
     n12["bob-cli-sd.5.1.1: Compose dependent moves before capture closes [closed]"]
     n13["bob-cli-sd.5.1.2: Render moved dependents and final task blocks [closed]"]
     n14["bob-cli-sd.5.1.3: Add note-local moving-close completion estimates [closed]"]
-    n15["bob-cli-sd.5.1.4: Prove capture moving-close invariants and update its docs [in_progress]"]
+    n15["bob-cli-sd.5.1.4: Prove capture moving-close invariants and update its docs [closed]"]
     n16["bob-cli-sd.6: bob task relate explicit relation gesture command [in_progress]"]
     n17["bob-cli-sd.7: Mac Capture presents moving closes [in_progress]"]
     n18["bob-cli-sd.8: MOVED line across Obsidian recognisers and chips [closed]"]
@@ -128,7 +130,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.3/README.md) | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.4.md) | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.5.1.land/README.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.1.land.md) | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.6/README.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.7/README.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.8/README.md) | [bob-cli-sd.8](bob-cli-sd.8.md) | 1 |
@@ -154,6 +156,7 @@ flowchart TD
 | bob-cli | [`733c227`](https://github.com/bobs-org/bob-cli/commit/733c22766b792f3f2126cc5b7bbb6e5bf2223f5d) | feat(capture): render moved dependents and final task blocks | [bob-cli-sd.5.1.2](bob-cli-sd.5.1.2.md) | 2026-12-01 08:16:08 EST |
 | bob-cli | [`9dae9e6`](https://github.com/bobs-org/bob-cli/commit/9dae9e68cea119d6aeb92e99bb4f3e912d3cfcd4) | feat(capture-complete): estimate dependents moved by moving close labels | [bob-cli-sd.5.1.3](bob-cli-sd.5.1.3.md) | 2026-12-01 08:26:15 EST |
 | bob-cli | [`125ba7f`](https://github.com/bobs-org/bob-cli/commit/125ba7fce9e8f9f6eae184b8a85ab3939c7d1b66) | test(capture): prove moving-close invariants | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 2026-12-01 10:21:26 EST |
+| bob-cli | [`8df1f58`](https://github.com/bobs-org/bob-cli/commit/8df1f580f67ffee3fc359f01a972de6d76cc2e78) | fix(capture): repair moving-close cross-note ordering and final report lines | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:07 EST |
 
 <!-- sase:referenced-by:start -->
 

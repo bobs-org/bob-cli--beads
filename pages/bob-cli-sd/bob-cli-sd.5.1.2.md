@@ -18,7 +18,7 @@ present: complete human result rows, warning deduplication, final-position repor
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.5.1.1](bob-cli-sd.5.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

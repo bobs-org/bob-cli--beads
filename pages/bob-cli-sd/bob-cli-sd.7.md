@@ -14,7 +14,7 @@ mac: decode moves_dependents and dependents rows tolerantly, add the moves-depen
 ## Dependencies
 
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

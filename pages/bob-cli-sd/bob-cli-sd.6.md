@@ -14,7 +14,7 @@ relate: add bob task relate with the merge shell (lock, sync, retry, guarded wri
 ## Dependencies
 
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
-- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ◐ · ⧖ 2026-11-30
+- **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.9](bob-cli-sd.9.md) ◐ · ⧖ 2026-11-30
 
 ## Agents

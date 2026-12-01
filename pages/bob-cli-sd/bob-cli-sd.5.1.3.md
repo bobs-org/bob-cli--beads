@@ -19,7 +19,7 @@ estimate: add optional dependents_estimate and the bob-authored consequence suff
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -20,7 +20,7 @@ config: parse string-or-mapping entries with dependents free|move, expose Depend
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.1](bob-cli-sd.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.5](bob-cli-sd.5.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
