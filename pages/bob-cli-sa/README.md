@@ -69,7 +69,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md) | [bob-cli-sa.3](bob-cli-sa.3.md) | 3 |
 | [bbugyi200.apollo.bob-cli-sa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.4/README.md) | [bob-cli-sa.4](bob-cli-sa.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | [bob-cli-sa.5](bob-cli-sa.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.land/README.md) | [bob-cli-sa](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.land/README.md) | [bob-cli-sa](README.md) | 2 |
 
 ## Commits
 
@@ -83,6 +83,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@ddf0213`](https://github.com/bobs-org/bob-plugins/commit/ddf02135768566d51ceb70a2d4afe074a388c17e) | docs(cabinets): rewrite keys to -0/-- and add per-family e2e | [bob-cli-sa.4](bob-cli-sa.4.md) | 2026-11-30 19:34:42 EST |
 | bob-cli | [`9c1af81`](https://github.com/bobs-org/bob-cli/commit/9c1af813b5c1583c429d140a86a5475ae1eb1c4b) | docs(memory): update cabinet glossary and generated reference | [bob-cli-sa.5](bob-cli-sa.5.md) | 2026-11-30 19:53:11 EST |
 | bob-cli | [`7ab5985`](https://github.com/bobs-org/bob-cli/commit/7ab598544c864852bfea9ded5607d3f75524abc7) | docs(memory): toggle bank-card Properties with -0 in glossary | [bob-cli-sa](README.md) | 2026-11-30 20:33:26 EST |
+| bob-plugins | [`bob-plugins@686ed02`](https://github.com/bobs-org/bob-plugins/commit/686ed02acac87a011e1b9b29c2b5464513c2833a) | test(walker-footer): fix stale 420 px cabinet overlay preview fixture | [bob-cli-sa](README.md) | 2026-11-30 20:34:03 EST |
 
 <!-- sase:referenced-by:start -->
 
