@@ -18,7 +18,7 @@ shared-config: replace all eighteen synchronous config.yml read sites and duplic
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
