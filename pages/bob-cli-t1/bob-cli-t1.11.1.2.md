@@ -20,7 +20,7 @@ preview_state: move preview presentation and its held-output state into a scoped
 ## Dependencies
 
 - **Depends on:** [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -34,3 +34,15 @@ preview_state: move preview presentation and its held-output state into a scoped
 |---|---|---|---|---|
 | bob-cli | [`612f1f4`](https://github.com/bobs-org/bob-cli/commit/612f1f4f496ec89ffae3d385143e357dca0cc3a8) | docs(capture): document preview presentation boundary | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:11 EST |
 | bob-mac-capture | [`bob-mac-capture@3cdae5a`](https://github.com/bobs-org/bob-mac-capture/commit/3cdae5a740a329df6b74cc0131fb2e82a03ffc79) | refactor(capture): isolate preview presentation state | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.4--1][1] | Check whether this task records the same clean-base json-outputs docs budget failure | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
+
+<!-- sase:referenced-by:end -->

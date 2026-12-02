@@ -13,7 +13,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

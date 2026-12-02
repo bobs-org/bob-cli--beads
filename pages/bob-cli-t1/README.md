@@ -71,7 +71,7 @@ flowchart TD
     n4["bob-cli-t1.11.1: Narrow CapturePanelModel's keystroke work [in_progress]"]
     n5["bob-cli-t1.11.1.1: Isolate editor and parse observation and cache the draft text [closed]"]
     n6["bob-cli-t1.11.1.2: Isolate preview observation without weakening freshness [closed]"]
-    n7["bob-cli-t1.11.1.3: Isolate completion and picker observation [in_progress]"]
+    n7["bob-cli-t1.11.1.3: Isolate completion and picker observation [closed]"]
     n8["bob-cli-t1.11.1.4: Prepare completion and picker presentations away from the main actor [in_progress]"]
     n9["bob-cli-t1.12: Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show [closed]"]
     n10["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [in_progress]"]
@@ -144,7 +144,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
@@ -182,6 +182,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@666ebee`](https://github.com/bobs-org/bob-mac-capture/commit/666ebee85aad2f92a248e4c047a3ae57025bc610) | feat(capture): isolate editor and parse observation and cache plainDraft | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2026-12-02 15:36:20 EST |
 | bob-cli | [`612f1f4`](https://github.com/bobs-org/bob-cli/commit/612f1f4f496ec89ffae3d385143e357dca0cc3a8) | docs(capture): document preview presentation boundary | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:11 EST |
 | bob-mac-capture | [`bob-mac-capture@3cdae5a`](https://github.com/bobs-org/bob-mac-capture/commit/3cdae5a740a329df6b74cc0131fb2e82a03ffc79) | refactor(capture): isolate preview presentation state | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:49 EST |
+| bob-cli | [`88a66f5`](https://github.com/bobs-org/bob-cli/commit/88a66f5a8ac5d62ab4fe2884ec6a17180920263c) | docs(capture): record completion\_state isolation runbook row | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2026-12-02 16:31:38 EST |
 
 <!-- sase:referenced-by:start -->
 
