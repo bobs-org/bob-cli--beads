@@ -13,7 +13,7 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-su.4](bob-cli-su.4.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-su.4](bob-cli-su.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -23,6 +23,10 @@
 
 In the capture panel, typing the shortest unique prefix of a configured task type after `#`, `=`, or `x=` expands it in place (`#f` → `#fix `, `=f` → `=fix`, `x=f` → `x=fix`). One Backspace undoes the expansion and reopens the menu. When a `types:` vocabulary is configured, Pomodoro names can only be minted from that vocabulary, in bob-cli and in the Obsidian pickers alike.
 
+## Notes
+
+[2026-12-01T23:38:27Z · bob-cli-sq.land] DISCOVERED ISSUE (from bob-cli-sq landing, 2026-12-01; first reported as bob-cli-sq.7 note #4): cargo test is red on bob-cli origin/master 5b458653 since e812f1b1 'feat(capture)!: close Pomodoro-name minting to configured types' (SASE_BEAD bob-cli-su.1). Failing lib tests: native::capture::tests::assembly::{completed_multiword_reuse_keeps_spelling, exact_name_literal_creates_exact_spelling, named_pomodoro_creation_ignores_cancelled_nested_and_fenced_entries, named_pomodoro_link_creates_in_empty_and_crlf_sections, named_pomodoro_link_creates_placeholder_on_no_open_match} and native::capture_pomodoro_name::tests::{dry_run_returns_the_plan_without_writing, names_a_placeholder_with_a_plus_and_returns_a_selectable_slug, names_a_placeholder_on_an_lf_note_and_returns_the_updated_ref, names_a_crlf_note_without_touching_other_bytes, recovers_a_shifted_line_and_repairs_an_untypeable_name}. Each refuses with code pomodoro_name_not_configured, e.g. '`DEEP WORK` is not one of your types; add DEEP WORK under `types:` in ~/.config/bob/config.yml'. The tests mint names (DEEP WORK, BUGS, C++, REAL, ...) that their fixtures do not configure, and they read the host ~/.config/bob/config.yml rather than an isolated BOB_CONFIG_FILE. sq.7 also saw 2 CLI tests minting FRESH / #deep-work fail the same way.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -30,7 +34,7 @@ In the capture panel, typing the shortest unique prefix of a configured task typ
 | [bob-cli-su.1](bob-cli-su.1.md) | Close Pomodoro-name minting to the configured vocabulary | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-su.2](bob-cli-su.2.md) | Additive auto\_apply and accelerator on capture-complete | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-su.3](bob-cli-su.3.md) | Obsidian Pomodoro pickers stop offering non-type names | ✓ closed | medium | 2026-12-01 | 1 | 0 |
-| [bob-cli-su.4](bob-cli-su.4.md) | Mac applies auto\_apply, peels on Backspace, and guards Return | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-su.4](bob-cli-su.4.md) | Mac applies auto\_apply, peels on Backspace, and guards Return | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-su.5](bob-cli-su.5.md) | Mac armed-expansion keys and accelerator underlines | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 
 ## Lineage
@@ -41,7 +45,7 @@ flowchart TD
     n1["bob-cli-su.1: Close Pomodoro-name minting to the configured vocabulary [closed]"]
     n2["bob-cli-su.2: Additive auto_apply and accelerator on capture-complete [closed]"]
     n3["bob-cli-su.3: Obsidian Pomodoro pickers stop offering non-type names [closed]"]
-    n4["bob-cli-su.4: Mac applies auto_apply, peels on Backspace, and guards Return [in_progress]"]
+    n4["bob-cli-su.4: Mac applies auto_apply, peels on Backspace, and guards Return [closed]"]
     n5["bob-cli-su.5: Mac armed-expansion keys and accelerator underlines [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -61,7 +65,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-su.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.1/README.md) | [bob-cli-su.1](bob-cli-su.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.2/README.md) | [bob-cli-su.2](bob-cli-su.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.4/README.md) | [bob-cli-su.4](bob-cli-su.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.5/README.md) | [bob-cli-su.5](bob-cli-su.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-su.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.land/README.md) | [bob-cli-su](README.md) | 0 |
 
@@ -71,3 +75,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`e812f1b`](https://github.com/bobs-org/bob-cli/commit/e812f1b1f35bb0b3196a4ce0b08592604092bdab) | feat(capture)!: close Pomodoro-name minting to configured types | [bob-cli-su.1](bob-cli-su.1.md) | 2026-12-01 15:55:35 EST |
 | bob-cli | [`e440758`](https://github.com/bobs-org/bob-cli/commit/e440758ab82158d9a9e68ef5bb5146b3bb583376) | feat(capture): add guarded configured-type auto-apply | [bob-cli-su.2](bob-cli-su.2.md) | 2026-12-01 17:13:21 EST |
+| bob-mac-capture | [`bob-mac-capture@e745a3e`](https://github.com/bobs-org/bob-mac-capture/commit/e745a3e955da771015db54bf8708cc14076e6a14) | feat(capture): apply unique-prefix type expansion in the Mac panel | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 19:33:43 EST |
