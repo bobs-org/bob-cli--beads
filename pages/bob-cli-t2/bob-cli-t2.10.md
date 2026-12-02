@@ -14,7 +14,7 @@ obsidian_section: paint `## Gaps` rows with rings, extent pills, a heading summa
 ## Dependencies
 
 - **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.9](bob-cli-t2.9.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.9](bob-cli-t2.9.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

@@ -11,6 +11,10 @@
 
 mac_card: keep the capture panel open after a write that carries an offer and show the card with USED BEFORE recall and fill-instead.
 
+## Notes
+
+[2026-12-02T23:22:59Z · bob-cli-t2.12] PROPOSED FOLLOW-UP: Resolve the five reference-page budget errors that make just docs-check fail (configuration, json-outputs, bob-ledger-tools, bob-navigation-hotkeys, vault-format). This same set and counts reproduces on the clean bob-mac-capture base; the phase changes leave capture-panel and protocol within their budgets.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-t2.11](bob-cli-t2.11.md) ✓ · ⧖ 2026-12-02

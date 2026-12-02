@@ -22,7 +22,7 @@ obsidian_prompts: ask after Ctrl+Enter closes and start snippets via `bob gaps o
 ## Dependencies
 
 - **Depends on:** [bob-cli-t2.7](bob-cli-t2.7.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.9](bob-cli-t2.9.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.9](bob-cli-t2.9.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -35,3 +35,15 @@ obsidian_prompts: ask after Ctrl+Enter closes and start snippets via `bob gaps o
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@861186f`](https://github.com/bobs-org/bob-plugins/commit/861186f748d39c29ee5331442682c50c03e3bf40) | feat(gaps): offer gap-note prompts on start and late pomodoro close | [bob-cli-t2.8](bob-cli-t2.8.md) | 2026-12-02 18:04:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.8][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md
+
+<!-- sase:referenced-by:end -->
