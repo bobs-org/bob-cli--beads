@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:06185f69398eb2e4dda44b77 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -26,6 +26,8 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 ## Notes
 
 [2026-12-02T02:48:45Z · bob-cli-s9.15.1.8--1] PROPOSED FOLLOW-UP: Fix three reproducible warm-candidate successor regressions tracked by bob-cli-s9.16.1.4 — after the required build, npm test and an isolated rerun of scripts/test-task-status-cycler-successor-wiring.cjs both fail the same 3/59 cases: warm finalize reads b/d.md, SV15 reads map from undefined, and an empty incoming relation edge still triggers an extra source read. These failures are outside editor acceptance.
+
+[2026-12-02T06:28:27Z · bob-cli-s9.15.1.8--6] Editor acceptance remains blocked by the focused all-enabled dependency-edit gesture. Initial monitor yt2zrtgkb6sc and retry kacevyy97sv9 both used fixture date 2026-12-02 and failed with the same postcondition: the picker had one row (selectedIndex 0) and targetIndex -1 after searching for the synthetic dependency target. The exact missing candidate is the open task row 'Bob profiler dependency target' in profiler-other.md, block profiler-dependency-target; scripts/obsidian-perf.cjs and obsidian-perf-support.cjs construct that fixture row. The retained diagnostics intentionally omit row text, so the identity of the one rendered row and the reason the target was omitted are not established. Both runs state that no report was published; the retry JSON and Markdown output paths are absent. Therefore loaded plugin IDs/build identity, report output checks, report fixture provenance and report privacy/sentinel checks have no report evidence and are not accepted. The runner finally closes its CDP client and owned Obsidian process and attempts private scratch cleanup; the retained retry log has no cleanup-failure message, though there is no report teardown section. The repeat profiler and downstream real-Obsidian runners were not run because their report inputs are invalid. Epic-symbols check returned no entries.
 
 ## Dependencies
 
@@ -57,6 +59,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8--1][1] | Need the phase scope, design file, epic decisions, and current notes before continuing | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8--3][1] | Review assigned phase acceptance scope and bead state before deciding whether it can be closed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md
 

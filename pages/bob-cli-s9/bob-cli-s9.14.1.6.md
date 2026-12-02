@@ -20,4 +20,10 @@ burst-refresh: add a bounded per-vault burst coordinator for expensive ledger re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.6/README.md) | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.6.md) | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ad97cd1`](https://github.com/bobs-org/bob-plugins/commit/ad97cd12f8753b9551c9d44e27182dc342082613) | perf(ledger-tools): coalesce refresh work during vault write bursts | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 2026-12-02 01:36:27 EST |
