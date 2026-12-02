@@ -33,3 +33,15 @@ cli: add the `bob gaps` group with `list` and `note`, the refusals, TEXT complet
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7362316`](https://github.com/bobs-org/bob-cli/commit/73623166f6c7f88baae832f345069a6e4c2a149c) | feat(gaps): add gap CLI and phrase totals | [bob-cli-t2.4](bob-cli-t2.4.md) | 2026-12-02 16:22:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.4--1][1] | Need phase scope, design file, notes, and prior remainder before final verification | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
+
+<!-- sase:referenced-by:end -->
