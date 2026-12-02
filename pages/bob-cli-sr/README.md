@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_clip_line_owned.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md
 
@@ -254,7 +254,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 | [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ✓ closed | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ✓ closed | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
-| [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ✓ closed | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ✓ closed | medium | 2026-12-01 | 1 | 2 |
 | [bob-cli-sr.8](bob-cli-sr.8.md) | Clips in project-note rows, section lists, and Pomodoro notes | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.9](bob-cli-sr.9.md) | Clips in Pomodoro-close and past Work Logs | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 
@@ -351,7 +351,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-sr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | [bob-cli-sr.6](bob-cli-sr.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | [bob-cli-sr.9](bob-cli-sr.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.land/README.md) | [bob-cli-sr](README.md) | 0 |
@@ -374,6 +374,8 @@ flowchart TD
 | bob-cli | [`a218a17`](https://github.com/bobs-org/bob-cli/commit/a218a17710f44e4de1ee033f091e81f144e55fcd) | feat(capture): guard clipboard captures against stale previews | [bob-cli-sr.11](bob-cli-sr.11.md) | 2026-12-02 02:56:21 EST |
 | bob-cli | [`8bfc5d2`](https://github.com/bobs-org/bob-cli/commit/8bfc5d2106fdc3e0df6fe6ab00c3af39b526b83a) | feat(capture): support clips in record notes | [bob-cli-sr.10](bob-cli-sr.10.md) | 2026-12-02 03:46:41 EST |
 | bob-cli | [`cdb50ff`](https://github.com/bobs-org/bob-cli/commit/cdb50ff82854de68b37e6831390d7aa9b5d307b5) | feat(capture): nest %c under Pomodoro-close Work Log entries | [bob-cli-sr.9](bob-cli-sr.9.md) | 2026-12-02 04:36:51 EST |
+| bob-cli | [`6683569`](https://github.com/bobs-org/bob-cli/commit/6683569938701fab3f2c6bba76a1562dc05ef9dd) | feat(capture): land line-owned %c clips throughout notebooks | [bob-cli-sr.7](bob-cli-sr.7.md) | 2026-12-02 05:11:58 EST |
+| bob-cli | [`78fea3f`](https://github.com/bobs-org/bob-cli/commit/78fea3fa9ac2613977bce9b70892b2dd1881068b) | fix(capture): register clip digest flag and keep record %c | [bob-cli-sr.7](bob-cli-sr.7.md) | 2026-12-02 05:14:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -382,7 +384,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.1][1] | check epic scope | 1 |
+| read-by | [agent:bob-cli-sr.9][2] | Need parent epic scope, sibling phases, and whether earlier clip-worklogs work is recorded | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
 
 <!-- sase:referenced-by:end -->

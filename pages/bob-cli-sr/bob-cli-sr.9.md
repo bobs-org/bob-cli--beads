@@ -31,3 +31,15 @@ clip-worklogs: `%c` on `x` / `x=` inline entries, Work Log bullets, star bullets
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cdb50ff`](https://github.com/bobs-org/bob-cli/commit/cdb50ff82854de68b37e6831390d7aa9b5d307b5) | feat(capture): nest %c under Pomodoro-close Work Log entries | [bob-cli-sr.9](bob-cli-sr.9.md) | 2026-12-02 04:36:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.9][1] | Need the phase scope, notes, design file, and whether earlier work landed | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
+
+<!-- sase:referenced-by:end -->
