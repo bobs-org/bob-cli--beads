@@ -24,7 +24,7 @@ clip-destinations: the `%c` menu row names where the clip will land ("→ under 
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.10](bob-cli-sr.10.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.6](bob-cli-sr.6.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.7](bob-cli-sr.7.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.8](bob-cli-sr.8.md) ✓ · ⧖ 2026-12-01
@@ -48,8 +48,10 @@ clip-destinations: the `%c` menu row names where the clip will land ("→ under 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:h7][1] | Check status of in-progress phases for the %c user guide | 1 |
+| read-by | [agent:bob-cli-sr.12][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:h7][2] | Check status of in-progress phases for the %c user guide | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
 
 <!-- sase:referenced-by:end -->

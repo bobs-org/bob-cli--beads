@@ -17,7 +17,7 @@ clip-expectation: capture JSON reports `clip_sha256` over the clipboard values a
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_clip_line_owned.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md
 
@@ -247,11 +247,11 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 | [bob-cli-sr.10](bob-cli-sr.10.md) | Clips in record notes | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.11](bob-cli-sr.11.md) | The clip you previewed is the clip you capture | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.12](bob-cli-sr.12.md) | Every clip names its destination | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sr.13](bob-cli-sr.13.md) | Bob Mac Capture clip targets, grouped cards, and clip\_changed | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.13](bob-cli-sr.13.md) | Bob Mac Capture clip targets, grouped cards, and clip\_changed | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.14](bob-cli-sr.14.md) | Record the line-owned clip rule in memory | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.2](bob-cli-sr.2.md) | Fix the live %c data-loss and notebook defects | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.3](bob-cli-sr.3.md) | Exact preview rows on the capture JSON wire | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ✓ closed | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ✓ closed | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ✓ closed | medium | 2026-12-01 | 1 | 2 |
@@ -267,7 +267,7 @@ flowchart TD
     n2["bob-cli-sr.10: Clips in record notes [closed]"]
     n3["bob-cli-sr.11: The clip you previewed is the clip you capture [closed]"]
     n4["bob-cli-sr.12: Every clip names its destination [closed]"]
-    n5["bob-cli-sr.13: Bob Mac Capture clip targets, grouped cards, and clip_changed [in_progress]"]
+    n5["bob-cli-sr.13: Bob Mac Capture clip targets, grouped cards, and clip_changed [closed]"]
     n6["bob-cli-sr.14: Record the line-owned clip rule in memory [closed]"]
     n7["bob-cli-sr.2: Fix the live %c data-loss and notebook defects [closed]"]
     n8["bob-cli-sr.3: Exact preview rows on the capture JSON wire [closed]"]
@@ -338,11 +338,11 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.10/README.md) | [bob-cli-sr.10](bob-cli-sr.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md) | [bob-cli-sr.11](bob-cli-sr.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md) | [bob-cli-sr.12](bob-cli-sr.12.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | [bob-cli-sr.13](bob-cli-sr.13.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | [bob-cli-sr.13](bob-cli-sr.13.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | [bob-cli-sr.14](bob-cli-sr.14.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.2/README.md) | [bob-cli-sr.2](bob-cli-sr.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.3/README.md) | [bob-cli-sr.3](bob-cli-sr.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.md) | [bob-cli-sr.5](bob-cli-sr.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 1 |
@@ -364,6 +364,7 @@ flowchart TD
 | bob-cli | [`a1668b1`](https://github.com/bobs-org/bob-cli/commit/a1668b17c02b1a48caaea64ed712c1c8cd119c9b) | feat(capture): one clip placement resolver behind every surface | [bob-cli-sr.1](bob-cli-sr.1.md) | 2026-12-01 12:59:49 EST |
 | bob-cli | [`ee2dd35`](https://github.com/bobs-org/bob-cli/commit/ee2dd35e8cf18fbf2819444baef54b6992228c82) | feat(capture): add exact preview rows to capture JSON | [bob-cli-sr.3](bob-cli-sr.3.md) | 2026-12-01 14:20:34 EST |
 | bob-cli | [`729ae77`](https://github.com/bobs-org/bob-cli/commit/729ae779e158b1c0faea96efd8b9403ec422acd4) | feat(capture): support plural clip plans with shared save and rollback | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 2026-12-01 15:25:32 EST |
+| bob-mac-capture | [`bob-mac-capture@5315550`](https://github.com/bobs-org/bob-mac-capture/commit/53155504cd0882fe6411fadba06bdc131efb3d52) | feat(mac-capture): render preview rows and coded refusals once | [bob-cli-sr.4](bob-cli-sr.4.md) | 2026-12-01 15:41:20 EST |
 | bob-cli | [`cb610dd`](https://github.com/bobs-org/bob-cli/commit/cb610dd733901afd0b4029a032a8e6bd0c5e173d) | feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 2026-12-01 17:24:49 EST |
 | bob-cli | [`c02481d`](https://github.com/bobs-org/bob-cli/commit/c02481d9f4101fed1881e294bf1870f578ff940e) | feat(capture): place line-owned clip sites in task and note blocks | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 2026-12-01 19:01:35 EST |
 | bob-cli | [`716b617`](https://github.com/bobs-org/bob-cli/commit/716b617a8894c2324ebb0c3b3f112b61858cc727) | feat(capture): adapt remaining clip writers to shared site machinery | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 2026-12-01 20:33:28 EST |
@@ -380,6 +381,7 @@ flowchart TD
 | bob-cli | [`4cf5577`](https://github.com/bobs-org/bob-cli/commit/4cf55774216110fcf72de3b06d96a1cede7da25f) | feat(capture): place line-owned %c on existing tasks, links, and fan-out | [bob-cli-sr.6](bob-cli-sr.6.md) | 2026-12-02 09:09:59 EST |
 | bob-cli | [`7959344`](https://github.com/bobs-org/bob-cli/commit/7959344f09197d549454005f3a304a0337fef2d0) | docs(memory): record the line-owned %c clip decision | [bob-cli-sr.14](bob-cli-sr.14.md) | 2026-12-02 10:02:42 EST |
 | bob-cli | [`c45aaa5`](https://github.com/bobs-org/bob-cli/commit/c45aaa5fe34de84b31478c3730e01fe123da1b63) | feat(capture): name every clip's destination and stamp clip provenance on block rows | [bob-cli-sr.12](bob-cli-sr.12.md) | 2026-12-02 12:44:38 EST |
+| bob-mac-capture | [`bob-mac-capture@4fedae8`](https://github.com/bobs-org/bob-mac-capture/commit/4fedae8c4d5a6e27ba73e1b2d1c305ccca224fe3) | feat(capture): name clip targets, group clip sites, and guard stale clipboards | [bob-cli-sr.13](bob-cli-sr.13.md) | 2026-12-02 15:03:15 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -388,13 +390,15 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.1][1] | check epic scope | 1 |
-| read-by | [agent:bob-cli-sr.8][2] | Need epic scope for phase 8 | 1 |
-| read-by | [agent:bob-cli-sr.9][3] | Need parent epic scope, sibling phases, and whether earlier clip-worklogs work is recorded | 1 |
-| read-by | [agent:h7][4] | Context for writing a %c capture-panel user guide | 2 |
+| read-by | [agent:bob-cli-sr.12][2] | check epic notes for phase guidance | 1 |
+| read-by | [agent:bob-cli-sr.8][3] | Need epic scope for phase 8 | 1 |
+| read-by | [agent:bob-cli-sr.9][4] | Need parent epic scope, sibling phases, and whether earlier clip-worklogs work is recorded | 1 |
+| read-by | [agent:h7][5] | Context for writing a %c capture-panel user guide | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
 
 <!-- sase:referenced-by:end -->
