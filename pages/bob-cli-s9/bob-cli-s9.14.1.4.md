@@ -18,7 +18,7 @@ minute-ticker: move ledger-tools minute callbacks to one lifecycle-owned ticker 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -31,3 +31,15 @@ minute-ticker: move ledger-tools minute callbacks to one lifecycle-owned ticker 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@0b56e74`](https://github.com/bobs-org/bob-plugins/commit/0b56e743e31905925ea3ec17fadc05bec7e9f234) | feat(ledger-tools): consolidate minute timers into lifecycle-owned ticker | [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) | 2026-12-02 00:43:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.14.1.4][1] | Verify phase completion before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md
+
+<!-- sase:referenced-by:end -->
