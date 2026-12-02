@@ -18,7 +18,7 @@ clip-source-anchors: introduce shared source anchors and per-line clip collectio
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -31,3 +31,15 @@ clip-source-anchors: introduce shared source anchors and per-line clip collectio
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cb610dd`](https://github.com/bobs-org/bob-cli/commit/cb610dd733901afd0b4029a032a8e6bd0c5e173d) | feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 2026-12-01 17:24:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.5.1.2][1] | Need JSON for notes, DECISIONS, and remaining fields | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->

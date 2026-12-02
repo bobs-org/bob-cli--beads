@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_clip_grammar_41.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_grammar_41.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Complete bob-cli-sr.5 with per-line clip placement, one shared clipboard snapsho
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.land/README.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.5.1.2][1] | Need human-readable DECISIONS section from epic | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->

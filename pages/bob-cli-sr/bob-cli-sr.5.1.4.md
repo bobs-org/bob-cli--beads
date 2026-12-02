@@ -13,7 +13,7 @@ clip-context-adapters: adapt every currently accepted notebook, sub-note, clipbo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
