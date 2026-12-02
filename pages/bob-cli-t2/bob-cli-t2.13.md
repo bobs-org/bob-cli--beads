@@ -16,7 +16,7 @@ seal: write the accepted memory changes and run the cross-repo docs checks again
 - **Depends on:** [bob-cli-t2.10](bob-cli-t2.10.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.12](bob-cli-t2.12.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.6](bob-cli-t2.6.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.6](bob-cli-t2.6.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

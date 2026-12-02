@@ -16,7 +16,7 @@ mac_card: keep the capture panel open after a write that carries an offer and sh
 - **Depends on:** [bob-cli-t2.11](bob-cli-t2.11.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.6](bob-cli-t2.6.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.6](bob-cli-t2.6.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

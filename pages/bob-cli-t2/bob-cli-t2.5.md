@@ -20,7 +20,7 @@ offers: add the pure offer engine (settled back-gap and late-close tail rules) a
 ## Dependencies
 
 - **Depends on:** [bob-cli-t2.4](bob-cli-t2.4.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.6](bob-cli-t2.6.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.6](bob-cli-t2.6.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.7](bob-cli-t2.7.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
