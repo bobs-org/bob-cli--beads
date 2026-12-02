@@ -13,8 +13,8 @@ real-app-matrix: extend the repeat driver to a matched baseline-versus-final ges
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-s9.15.1.8.1.2](bob-cli-s9.15.1.8.1.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) ✓ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-s9.15.1.8.1.2](bob-cli-s9.15.1.8.1.2.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-s9.15.1.8.1.4](bob-cli-s9.15.1.8.1.4.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
