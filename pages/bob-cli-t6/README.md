@@ -30,7 +30,7 @@ The Bob vault's parent tree ends at root.md: a modern, untyped, parentless, task
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-t6.1](bob-cli-t6.1.md) | bob-cli learns the vault root | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t6.2](bob-cli-t6.2.md) | Root Card species, title block, LIFE and TIME rows | ✓ closed | medium | 2026-12-02 | 1 | 1 |
+| [bob-cli-t6.2](bob-cli-t6.2.md) | Root Card species, title block, LIFE and TIME rows | ✓ closed | medium | 2026-12-02 | 1 | 2 |
 | [bob-cli-t6.3](bob-cli-t6.3.md) | Open vault root, and Ctrl+- at the root | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t6.4](bob-cli-t6.4.md) | Branches cabinet and Areas absorption on the root | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t6.5](bob-cli-t6.5.md) | Migrate the live vault from org.md to root.md | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
@@ -74,7 +74,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.1/README.md) | [bob-cli-t6.1](bob-cli-t6.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-t6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md) | [bob-cli-t6.2](bob-cli-t6.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md) | [bob-cli-t6.2](bob-cli-t6.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md) | [bob-cli-t6.3](bob-cli-t6.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.4/README.md) | [bob-cli-t6.4](bob-cli-t6.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.5/README.md) | [bob-cli-t6.5](bob-cli-t6.5.md) | 0 |
@@ -90,6 +90,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@4fc2d01`](https://github.com/bobs-org/bob-plugins/commit/4fc2d01b77138b323a93a9758e29b3d61e5547c5) | feat(navigation): add open vault root command | [bob-cli-t6.3](bob-cli-t6.3.md) | 2026-12-02 17:29:37 EST |
 | bob-cli | [`496add7`](https://github.com/bobs-org/bob-cli/commit/496add7b94de300410737a1f366c34a6adfda36b) | feat(periods,capture)!: learn the vault root (root.md identity, @root refusal) | [bob-cli-t6.1](bob-cli-t6.1.md) | 2026-12-02 17:46:04 EST |
 | bob-cli | [`f68df80`](https://github.com/bobs-org/bob-cli/commit/f68df80000eda47fd45e831d402adf2932fe31c1) | docs(memory): add Root Card glossary and vault-root path-canonical decision | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:57:41 EST |
+| bob-plugins | [`bob-plugins@a11850c`](https://github.com/bobs-org/bob-plugins/commit/a11850c0de0a99eed59f985038dcede314cf7c71) | feat(ledger-tools): add path-canonical Root Card for root.md | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:58:09 EST |
 
 <!-- sase:referenced-by:start -->
 
