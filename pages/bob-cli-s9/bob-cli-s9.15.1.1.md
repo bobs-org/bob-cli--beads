@@ -27,7 +27,7 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 - **Blocks:** [bob-cli-s9.15.1.3](bob-cli-s9.15.1.3.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) ◐ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.15.1.6](bob-cli-s9.15.1.6.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.6](bob-cli-s9.15.1.6.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
@@ -41,3 +41,15 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@33b4bfe`](https://github.com/bobs-org/bob-plugins/commit/33b4bfe162758e54f8ede8bfdbf69df697ba6576) | perf(editor): share facts and update priority marks incrementally | [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) | 2026-12-01 17:57:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.2][1] | Need editor-core deliverable to build upon | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md
+
+<!-- sase:referenced-by:end -->

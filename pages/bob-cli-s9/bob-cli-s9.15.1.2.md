@@ -33,3 +33,15 @@ daily-context: migrate calendar, Pomodoro theme/home, ledger type, mail receipt,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@4a257f6`](https://github.com/bobs-org/bob-plugins/commit/4a257f629254fd026e768f8d18f15cdad55c3fb0) | feat(ledger-tools): incremental daily-context driver for seven renderers | [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) | 2026-12-01 19:13:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.2][1] | Need full bead fields including notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md
+
+<!-- sase:referenced-by:end -->
