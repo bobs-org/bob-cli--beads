@@ -22,7 +22,7 @@ grammar: add `src/native/gap_notes/` with the `## Gaps` parser and row writer, s
 ## Dependencies
 
 - **Blocks:** [bob-cli-t2.2](bob-cli-t2.2.md) ◐ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.3](bob-cli-t2.3.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -35,3 +35,15 @@ grammar: add `src/native/gap_notes/` with the `## Gaps` parser and row writer, s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`159f5c3`](https://github.com/bobs-org/bob-cli/commit/159f5c36256d82c9d70b2b3fae770586f809139d) | feat(gap-notes): add ## Gaps parser, writer, vectors, config and contract docs | [bob-cli-t2.1](bob-cli-t2.1.md) | 2026-12-02 14:31:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md
+
+<!-- sase:referenced-by:end -->
