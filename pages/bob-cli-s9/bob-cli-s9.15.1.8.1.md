@@ -23,8 +23,37 @@
 
 The bounded editor work of bob-cli-s9.15.1 is proven correct in real Obsidian, measured against a matched pre-epic baseline on one frozen input, published as sanitized artifacts, and deployed with verified builds, so phase bob-cli-s9.15.1.8 can close.
 
+## Notes
+
+[2026-12-02T22:51:55Z · bob-cli-s9.15.1.8.1.land] LAND AUDIT — NOT READY TO CLOSE. Reviewed this epic (originally no notes), all four children and every note, approved plan:202612/editor_acceptance_real_app.md, its governing decisions, actual source, and epic commits 429a33de/513c6941/78dcf65f/c929ef4b. Fetched heads bob-cli 07aef50c and bob-plugins 4fc2d01b match origin/master. Reviewed post-start drift: plugin timer fix 8655c7f0 and root navigation 4fc2d01b require no editor retrofit; CLI capture/cache/gaps changes and dependency projection/tick fixes e8475380/54a01d9b introduce no duplicate editor implementation. Preserve them and recheck drift in the remaining-work tale. Governing cabinet/requirement/drawer/theme/dependency/release decisions are preserved; behavioral parity and acceptance are not yet proven.
+
+VERIFIED: 18/18 focused viewport-helper, chip-span, and repeat-driver tests PASS. Inspected probe JSON file:explicit:a3755abba9b7d6bd271aff99 and Markdown file:explicit:1ca96b5baa8e0bcb64033f04: clean c929ef4b, 19/19 loaded, Dataview pills on, private immutable fixture, cleanup declaration and all privacy flags false. Inspected repeat JSON file:explicit:1ba9f40a06ded5ed93c8b51d and comparison file:explicit:1e440106c322b903b35b9ef0: same-SHA noise evidence, not causal acceptance. Read calibration file:explicit:06185f69398eb2e4dda44b77: 3 low-load runs establish 13/4.5 legacy and 47/28/1.5/27 expanded ceilings; retain them. No epic-symbol entries for this epic or parent phase bob-cli-s9.15.1.8. Current bob-cli has no symvision recipe. No just check-full run.
+
+REMAINING EPIC WORK: (1) 78dcf65f added unconditional successful CopyChipLiveWidget.updateDOM. Direct FakeDocument/buildLiveDecorations repro of old payload -> new payload: eq=false, acceptedReuse=true, DOM still old payload; closures also retain old widget. (2) its test-copy-chips-live-incremental-spans.cjs is not registered in explicit test:unit. (3) New viewport harness waits for DOM presence then requires physical-screen visibility, aborting before any scenario; its family gate covers only three classes, main fixture is bank-only, and Dataview is absent. Copying that new harness onto the baseline does not establish a pre-existing renderer bug. (4) Four surface verdicts lack a valid BOB_BIN. (5) The baseline matrix completed; final load gate timeout is not the approved fallback condition of a baseline gesture that cannot run. (6) Two deployed hashes and deployed smoke remain unverified, and phase .4 mistyped several artifact refs. Validated medium tale sase_plan_editor_acceptance_landing.md covers only fixes/evidence/closeout; no code edits in this review and no successful close attempted.
+
+FOLLOW-UP OUTCOMES (sase_new_task used; all-status searches, last-week sweep, and active-epic review complete):
+- .1 #2 missing viewport chip: standalone task declined; new-harness repair stays in epic.
+- .2 #2 short TMPDIR -> +1 bob-cli-np. Invalid BOB_BIN -> invocation repair and missing verdicts in tale, no separate product bug.
+- .2 #2 bank invalid-fence -> +1 bob-cli-m6; walk-learn/real-key -> +1 bob-cli-m7; queue-card-live/reading -> new ready CI bob-cli-t7.
+- .2 shared LP OR11/OR12 in off-clock and event runners -> one ready CI bob-cli-t8. Other event shared-pill look/row-height/progress-link checks -> ready CI bob-cli-t9, related to Reading-specific bob-cli-gi without assuming its root applies.
+- .2 task-link cross-note/swap -> ready CI bob-cli-ta; requirement Ctrl+]/Alt+[ file/drop -> ready CI bob-cli-tb; drawer expansion/bold promotion -> ready CI bob-cli-tc. These six new CI tasks are large because cause is unlocalized; source notes distinguish phase-attributed failures from fresh lander reproduction and require exact subcase evidence on rerun.
+- .2 snooze Reading tomato -> +1 bob-cli-qs; home-cards -> +1 bob-cli-qr.
+- .2 title-block surface-embed-record retry -> ready flake bob-cli-td (medium). Record-walk Promise-collected -> no new flake/+1: the evidence changes tree and environment between failure and pass. Added a related diagnostic note to bob-cli-ov without asserting its null.openFile root cause applies.
+- .2 sync refusal and .4 #1 deployed-smoke retry remain epic work. No backlog task.
+- .3 #2/#4 matched-matrix retry is one proposal and remains epic work.
+- .3 #2/#3 docs proposals and .4 summary: capture-syntax now 5997/6000, historical overage resolved. validation 9281/8000 is a warning, already 8988 before this child, not a hard CI error; no standalone task. Current configuration 6044 and vault-format 6095 overages routed to causally responsible active bob-cli-t2 (t2.1). JSON outputs 6105 -> +1 existing bob-cli-s2 plus issue note on active bob-cli-t2 (t2.4/t2.5 growth). No duplicate umbrella.
+- Missing codemirror/state dependency was resolved by npm ci; no new product issue. Parent phase's successor-wiring follow-up is explicitly resolved in its note #3.
+
+Carry every disposition into the eventual close note. The tale must close this epic normally, run symvision if available, mark plan:202612/editor_acceptance_real_app.md done, copy corrected acceptance refs/outcomes to parent phase bob-cli-s9.15.1.8, then verify and close only that phase. Leave bob-cli-s9.15.1 to its waiting land agent. Never force successful nested landing.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@d226213`](https://github.com/bobs-org/bob-plugins/commit/d22621323c9387b6e7aedb4a4545a327c2c113f9) | fix(editor-acceptance): guard chip reuse and strengthen viewport probe | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 18:58:24 EST |

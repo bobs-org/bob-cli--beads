@@ -45,7 +45,7 @@ E2E logs: /tmp/surface-sweep/ (original), /tmp/surface-sweep-base/ (base mirror 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

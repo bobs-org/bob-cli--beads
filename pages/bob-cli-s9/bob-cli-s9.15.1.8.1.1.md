@@ -30,7 +30,7 @@ PROPOSED FOLLOW-UP: Diagnose why the real-Obsidian probe DOM wait finds a `.bob-
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
