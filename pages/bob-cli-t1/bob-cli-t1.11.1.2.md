@@ -41,8 +41,10 @@ preview_state: move preview presentation and its held-output state into a scoped
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-t2.4--1][1] | Check whether this task records the same clean-base json-outputs docs budget failure | 1 |
+| read-by | [agent:bob-cli-t1.11.1.3][1] | need child phases status | 2 |
+| read-by | [agent:bob-cli-t2.4--1][2] | Check whether this task records the same clean-base json-outputs docs budget failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
 
 <!-- sase:referenced-by:end -->

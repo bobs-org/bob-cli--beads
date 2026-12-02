@@ -19,4 +19,22 @@ presentation_worker: extract pure response shaping and picker index preparation 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`781e826`](https://github.com/bobs-org/bob-cli/commit/781e8266736a17b371ab458fa21c3bbd0aac7dd7) | docs(capture): add presentation worker runbook guard | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:19:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.11.1.3][1] | need child phases status | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
+
+<!-- sase:referenced-by:end -->
