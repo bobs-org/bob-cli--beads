@@ -11,6 +11,10 @@
 
 viewport-probe: author and run a focused real-Obsidian runner that proves incremental editor decorations stay correct across scrolling, folds, edits above the viewport, undo/redo, Source mode, multiple selections, file switches, plugin reload, and metadata/time-only refresh.
 
+## Notes
+
+[2026-12-02T12:36:58Z · bob-cli-s9.15.1.8.1.1--1] Verification progress: npm ci restored the locked @codemirror/state dependency missing from node_modules; npm test, npm run validate, and npm run docs:check passed. The first real-Obsidian viewport attempt failed before step capture because the synthetic bank heading used a comma that bankParseDayHeading does not accept. Fixed the fixture to emit the canonical heading and strengthened its assertion; npm run build, focused helper tests (3/3), offline self-test, and bob plugins sync passed after the fix. Runner outcome so far: test:e2e:editor-viewport | failed | 1 attempt | fixture heading format fixed; repeat and full monitored verification pending. No phase symbols remain.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) ◐ · ⧖ 2026-12-02
@@ -19,10 +23,11 @@ viewport-probe: author and run a focused real-Obsidian runner that proves increm
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@429a33d`](https://github.com/bobs-org/bob-plugins/commit/429a33de8561adb484623c0faf2f712be125aa02) | test(plugins): add real Obsidian viewport acceptance | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2026-12-02 07:17:55 EST |
+| bob-plugins | [`bob-plugins@513c694`](https://github.com/bobs-org/bob-plugins/commit/513c694198e6274be65c01b6a2474bb95d1320a7) | fix(editor-viewport): use parser-compatible bank heading | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2026-12-02 07:38:41 EST |
