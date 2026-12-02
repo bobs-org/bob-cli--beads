@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/closing_labels_move_dependents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/closing_labels_move_dependents.md
 
@@ -31,19 +31,21 @@ Let a configured cancel or complete relation label hand the source task's open d
 
 [2026-12-01T15:29:19Z · bob-cli-sd.5.1.land] DISCOVERED ISSUE: bob-cli-sd.5.1.land audited glossary:task-relation via sase memory read on 2026-12-01. It contains three consecutive explanations of dependents: move / frozen MOVED records, beginning "For a cancel or complete label configured", "When a configured cancel or complete label carries", and "Configured close labels can also use". git log names aad4cf3b, a5493a3a, and 26388abd as its three latest moving-label edits, so this belongs to the active parent epic and its bob-cli-sd.10 memory scope. /sase_new_task search and the last-week task sweep found no semantic duplicate: bob-cli-ar covers duplicated title metadata; bob-cli-bu covers missing hide/rename vocabulary, not these repeated feature paragraphs. No new task created. Parent enable/land should reconcile this through /sase_memory_write under the already accepted memory_glossary_task_relation decision; the capture repair does not edit memory.
 
+[2026-12-02T04:59:33Z · bob-cli-s9.16.1.land] DISCOVERED ISSUE (from bob-cli-s9.16.1 landing, proposed by bob-cli-s9.16.1.6 note #2): e8349148 (phase bob-cli-sd.10) rewrote sase/memory/glossary/task-relation.md (reconciling the three dependents-move paragraphs) but did not regenerate docs/reference/glossary.md, so bob-cli docs-check fails 'out of date: docs/reference/glossary.md (run just docs-gen)' at b46d23a9; bob-plugins npm run docs:check with BOB_CLI_DIR fails the same way. Reproduced by the s9.16.1 land agent: uv run --project tools/docs bob-docs gen changes only docs/reference/glossary.md (+7/-15, exactly the task-relation paragraph). The sd landing should run just docs-gen and commit the regenerated glossary. No new task created.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sd.1](bob-cli-sd.1.md) | Docs contract and shared vectors for moving closes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-sd.10](bob-cli-sd.10.md) | Enable moving labels in chezmoi and verify end to end | ◐ in_progress | small | 2026-11-30 | 1 | 1 |
+| [bob-cli-sd.10](bob-cli-sd.10.md) | Enable moving labels in chezmoi and verify end to end | ✓ closed | small | 2026-11-30 | 1 | 2 |
 | [bob-cli-sd.2](bob-cli-sd.2.md) | Long-form close labels in Rust config and label surfaces | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.3](bob-cli-sd.3.md) | MOVED managed line in Rust grammar and registry | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.4](bob-cli-sd.4.md) | Shared dependent-move planner extracted from task merge | ✓ closed | large | 2026-11-30 | 0 | 0 |
 | [bob-cli-sd.5](bob-cli-sd.5.md) | Capture composes moving closes before cancel and complete | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.6](bob-cli-sd.6.md) | bob task relate explicit relation gesture command | ✓ closed | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-sd.7](bob-cli-sd.7.md) | Mac Capture presents moving closes | ✓ closed | small | 2026-11-30 | 1 | 0 |
-| [bob-cli-sd.8](bob-cli-sd.8.md) | MOVED line across Obsidian recognisers and chips | ✓ closed | medium | 2026-11-30 | 1 | 2 |
+| [bob-cli-sd.7](bob-cli-sd.7.md) | Mac Capture presents moving closes | ✓ closed | small | 2026-11-30 | 1 | 1 |
+| [bob-cli-sd.8](bob-cli-sd.8.md) | MOVED line across Obsidian recognisers and chips | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.9](bob-cli-sd.9.md) | Obsidian config, cue, and bob task relate delegation | ✓ closed | large | 2026-11-30 | 1 | 0 |
 
 ## Lineage
@@ -52,7 +54,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 flowchart TD
     n0["bob-cli-sd: Closing labels that move dependents [in_progress]"]
     n1["bob-cli-sd.1: Docs contract and shared vectors for moving closes [closed]"]
-    n2["bob-cli-sd.10: Enable moving labels in chezmoi and verify end to end [in_progress]"]
+    n2["bob-cli-sd.10: Enable moving labels in chezmoi and verify end to end [closed]"]
     n3["bob-cli-sd.2: Long-form close labels in Rust config and label surfaces [closed]"]
     n4["bob-cli-sd.3: MOVED managed line in Rust grammar and registry [closed]"]
     n5["bob-cli-sd.4: Shared dependent-move planner extracted from task merge [closed]"]
@@ -137,7 +139,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-sd.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.1/README.md) | [bob-cli-sd.1](bob-cli-sd.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.10/README.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.10.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-sd.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.2/README.md) | [bob-cli-sd.2](bob-cli-sd.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md) | [bob-cli-sd.3](bob-cli-sd.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 1 |
@@ -154,14 +156,14 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) | [bob-cli-sd.6.1.1](bob-cli-sd.6.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.2.md) | [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) | [bob-cli-sd.6.1](bob-cli-sd.6.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.7.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-sd.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.8/README.md) | [bob-cli-sd.8](bob-cli-sd.8.md) | 2 |
+| [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.7.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.8/README.md) | [bob-cli-sd.8](bob-cli-sd.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.md) | [bob-cli-sd.9](bob-cli-sd.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-sd.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.land/README.md) | [bob-cli-sd](README.md) | 0 |
 
 ## Commits
@@ -172,7 +174,6 @@ flowchart TD
 | bob-cli | [`aad4cf3`](https://github.com/bobs-org/bob-cli/commit/aad4cf3bf158e998fa13872ef286d51b4166f8fa) | feat(relations): support dependent-moving close labels | [bob-cli-sd.2](bob-cli-sd.2.md) | 2026-11-30 13:59:19 EST |
 | bob-cli | [`a5493a3`](https://github.com/bobs-org/bob-cli/commit/a5493a3a79022fe21707476279d1acf2c3758e4b) | feat(task-deps): add frozen MOVED line parser, formatter, and slot | [bob-cli-sd.3](bob-cli-sd.3.md) | 2026-11-30 13:59:45 EST |
 | bob-cli | [`26388ab`](https://github.com/bobs-org/bob-cli/commit/26388abdd27eef999f5bba8652756a023820634b) | docs(task-relations): document MOVED relation records | [bob-cli-sd.8](bob-cli-sd.8.md) | 2026-11-30 14:33:13 EST |
-| bob-plugins | [`bob-plugins@9569c9e`](https://github.com/bobs-org/bob-plugins/commit/9569c9e0ad97d478e6eeb866dbfb311fe0141fe9) | feat(plugins): support frozen MOVED lines | [bob-cli-sd.8](bob-cli-sd.8.md) | 2026-11-30 14:33:49 EST |
 | bob-cli | [`7266182`](https://github.com/bobs-org/bob-cli/commit/72661824c4e98edb5d55e32e84ae38dda3bfd02b) | refactor(task-merge): extract shared dependent-move planner | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 2026-11-30 19:38:26 EST |
 | bob-cli | [`a831177`](https://github.com/bobs-org/bob-cli/commit/a831177ce432fc75949afa3d814f3c12e70556ed) | feat(dependent-moves): implement moving-label planning and frozen MOVED records | [bob-cli-sd.4.1.2](bob-cli-sd.4.1.2.md) | 2026-11-30 20:42:38 EST |
 | bob-cli | [`7c1e3a1`](https://github.com/bobs-org/bob-cli/commit/7c1e3a18044ce6a832d3beb2b5f222f411651a1c) | test(dependent-moves): complete rule vector coverage | [bob-cli-sd.4.1.3](bob-cli-sd.4.1.3.md) | 2026-11-30 22:00:23 EST |
@@ -186,16 +187,15 @@ flowchart TD
 | bob-cli | [`125ba7f`](https://github.com/bobs-org/bob-cli/commit/125ba7fce9e8f9f6eae184b8a85ab3939c7d1b66) | test(capture): prove moving-close invariants | [bob-cli-sd.5.1.4](bob-cli-sd.5.1.4.md) | 2026-12-01 10:21:26 EST |
 | bob-cli | [`8df1f58`](https://github.com/bobs-org/bob-cli/commit/8df1f580f67ffee3fc359f01a972de6d76cc2e78) | fix(capture): repair moving-close cross-note ordering and final report lines | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:07 EST |
 | bob-cli--plans | [`bob-cli--plans@6c3fee7`](https://github.com/bobs-org/bob-cli--plans/commit/6c3fee7bd68f49379be7cbb88f9d3f77bfda35df) | docs(plans): mark moving-close composition and landing repair done | [bob-cli-sd.5.1](bob-cli-sd.5.1.md) | 2026-12-01 11:33:58 EST |
+| bob-mac-capture | [`bob-mac-capture@6f8df66`](https://github.com/bobs-org/bob-mac-capture/commit/6f8df6687afb2368c20274ae5ac90c6d529c2312) | feat(capture): present moving closes in the Mac panel | [bob-cli-sd.7](bob-cli-sd.7.md) | 2026-12-01 12:38:17 EST |
 | bob-cli | [`39fb71c`](https://github.com/bobs-org/bob-cli/commit/39fb71cb902ad04d7ef960cb2df1cca19957cbd5) | feat(capture): expose crate-internal relate planner adapter | [bob-cli-sd.6.1.1](bob-cli-sd.6.1.1.md) | 2026-12-01 12:45:13 EST |
 | bob-cli | [`c56a120`](https://github.com/bobs-org/bob-cli/commit/c56a1203209e063ad6ca936a1db7ff5ab3f63145) | feat(tasks): add transactional task relate command | [bob-cli-sd.6.1.2](bob-cli-sd.6.1.2.md) | 2026-12-01 14:54:20 EST |
 | bob-cli | [`7963364`](https://github.com/bobs-org/bob-cli/commit/79633645cceb0b8933811dfab8827f936bbe63af) | fix(tasks): repair task relate input, reporting, and landing tests | [bob-cli-sd.6.1](bob-cli-sd.6.1.md) | 2026-12-01 16:47:15 EST |
-| bob-plugins | [`bob-plugins@0c6e093`](https://github.com/bobs-org/bob-plugins/commit/0c6e0935692766a4239f498426683fac7a6f54ca) | feat(plugins): parse moving closing-label policies with fail-closed guard | [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) | 2026-12-01 17:02:00 EST |
 | bob-cli | [`7a8834c`](https://github.com/bobs-org/bob-cli/commit/7a8834c7df0e347bb2c41b50d1618ca9fc5b1065) | feat(tasks): emit planned\_paths and write\_images on task relate JSON | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:48:58 EST |
-| bob-plugins | [`bob-plugins@572e833`](https://github.com/bobs-org/bob-plugins/commit/572e83369d92c111e539188cc7c9aa08e7053acd) | feat(plugins): add taskRelate API and disk Undo snapshots | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:49:54 EST |
-| bob-plugins | [`bob-plugins@05cb6f0`](https://github.com/bobs-org/bob-plugins/commit/05cb6f08e9e0ce6cf978941c887e4b551df9bfa2) | feat(navigation): preview moving-close consequences | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 2026-12-01 18:44:47 EST |
 | bob-cli | [`253ea95`](https://github.com/bobs-org/bob-cli/commit/253ea959b7a21c56469e046df5f75a9f60acdbf2) | docs(task-relations): mark Obsidian moving-label delegation as implemented | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:12:32 EST |
-| bob-plugins | [`bob-plugins@98c03eb`](https://github.com/bobs-org/bob-plugins/commit/98c03eb476c5c9cb3bd7797c3234cbfe01162c15) | feat(nav): delegate moving cancel and complete to bob task relate | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:13:17 EST |
+| bob-cli--plans | [`bob-cli--plans@9d563c9`](https://github.com/bobs-org/bob-cli--plans/commit/9d563c9085699540205988c6251f7c9fd6a2ac10) | docs(plans): mark the Obsidian moving relations epic done | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:55 EST |
 | bob-cli | [`e834914`](https://github.com/bobs-org/bob-cli/commit/e83491481cfb38bdb31e4080821525305f86b6d0) | docs(glossary): reconcile dependents-move paragraphs into one statement | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-01 21:38:50 EST |
+| bob-cli | [`6dc6c9f`](https://github.com/bobs-org/bob-cli/commit/6dc6c9f375b09f9ddbe7d4ddc1d8bd4039c32f28) | docs(task-relations): mark moving dependents implemented and enabled | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-02 06:33:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -203,10 +203,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sd.3][1] | epic scope for moved-line | 1 |
-| read-by | [agent:bob-cli-sd.6.1.land--1][2] | confirm nested close: 6.1 and 6 closed, containing epic open | 1 |
+| read-by | [agent:bob-cli-sd.10][1] | Need parent epic enable-phase remainder and land expectations | 1 |
+| read-by | [agent:bob-cli-sd.3][2] | epic scope for moved-line | 1 |
+| read-by | [agent:bob-cli-sd.6.1.land--1][3] | confirm nested close: 6.1 and 6 closed, containing epic open | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.10.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -17,14 +17,20 @@ mac: decode moves_dependents and dependents rows tolerantly, add the moves-depen
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.7.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.7.md) | [bob-cli-sd.7](bob-cli-sd.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6f8df66`](https://github.com/bobs-org/bob-mac-capture/commit/6f8df6687afb2368c20274ae5ac90c6d529c2312) | feat(capture): present moving closes in the Mac panel | [bob-cli-sd.7](bob-cli-sd.7.md) | 2026-12-01 12:38:17 EST |
 
 <!-- sase:referenced-by:start -->
 

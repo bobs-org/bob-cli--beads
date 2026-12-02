@@ -57,7 +57,13 @@ No memory, chezmoi, Cargo version, or CHANGELOG edits. Installed /home/bryan/.ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--plans | [`bob-cli--plans@9d563c9`](https://github.com/bobs-org/bob-cli--plans/commit/9d563c9085699540205988c6251f7c9fd6a2ac10) | docs(plans): mark the Obsidian moving relations epic done | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:55 EST |
 
 <!-- sase:referenced-by:start -->
 
