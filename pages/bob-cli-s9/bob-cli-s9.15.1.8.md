@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:06185f69398eb2e4dda44b77 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -44,7 +44,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 4 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 4 |
 
 ## Commits
 
@@ -61,6 +61,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8--1][1] | Need the phase scope, design file, epic decisions, and current notes before continuing | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8--3][1] | Review assigned phase acceptance scope and bead state before deciding whether it can be closed | 1 |
 
