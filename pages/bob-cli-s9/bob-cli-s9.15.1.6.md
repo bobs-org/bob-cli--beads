@@ -31,3 +31,15 @@ chips: remove repeated full-note fence scans and selection rebuilds from bob-chi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@dd11690`](https://github.com/bobs-org/bob-plugins/commit/dd1169061f30216f6aaee6bd905c52b821c7f8ac) | perf(bob-chips): cache fence context and update only affected live chips | [bob-cli-s9.15.1.6](bob-cli-s9.15.1.6.md) | 2026-12-01 19:21:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.6][1] | Need the phase scope, design file, notes, and DECISIONS before finishing remaining work | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md
+
+<!-- sase:referenced-by:end -->

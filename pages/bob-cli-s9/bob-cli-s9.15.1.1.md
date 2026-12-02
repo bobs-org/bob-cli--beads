@@ -28,7 +28,7 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 - **Blocks:** [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.6](bob-cli-s9.15.1.6.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -49,7 +49,9 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.2][1] | Need editor-core deliverable to build upon | 1 |
+| read-by | [agent:bob-cli-s9.15.1.3][2] | Need editor-core CPU gate outcome and any PROPOSED FOLLOW-UP for the 14ms budget | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md
 
 <!-- sase:referenced-by:end -->
