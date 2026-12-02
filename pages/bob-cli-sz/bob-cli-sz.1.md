@@ -23,13 +23,14 @@ bob_grammar: move the Go To claims, picker descriptor, and grammar revision to `
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sz.1.md) | [bob-cli-sz.1](bob-cli-sz.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sz.1.md) | [bob-cli-sz.1](bob-cli-sz.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a5d1823`](https://github.com/bobs-org/bob-cli/commit/a5d1823bba564352f33ca4586ebe328fd2011e07) | feat(capture)!: move Go To to backslash sigils | [bob-cli-sz.1](bob-cli-sz.1.md) | 2026-12-02 08:29:53 EST |
+| bob-cli | [`c4ae66b`](https://github.com/bobs-org/bob-cli/commit/c4ae66b4ccc72e1de3ddcb6767e18731aa652e51) | feat(capture): adopt backslash Go To syntax | [bob-cli-sz.1](bob-cli-sz.1.md) | 2026-12-02 09:30:46 EST |
 
 <!-- sase:referenced-by:start -->
 
