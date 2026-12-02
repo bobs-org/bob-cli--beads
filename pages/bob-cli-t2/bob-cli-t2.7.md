@@ -14,7 +14,7 @@ obsidian_card: add the gap Log Recall kind, the `## Gaps` JS writer twin with ve
 ## Dependencies
 
 - **Depends on:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.5](bob-cli-t2.5.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.5](bob-cli-t2.5.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.8](bob-cli-t2.8.md) ◐ · ⧖ 2026-12-02
 
 ## Agents

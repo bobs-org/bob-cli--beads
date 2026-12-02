@@ -15,7 +15,7 @@ capture: attach `gap_note` offers to successful captures, add `-g/--gap-note`, t
 
 - **Blocks:** [bob-cli-t2.12](bob-cli-t2.12.md) ◐ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.5](bob-cli-t2.5.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.5](bob-cli-t2.5.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
