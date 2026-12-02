@@ -37,6 +37,8 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-02T20:03:01Z · 1j7--code] DISCOVERED ISSUE: macOS CI Test on t1.10 (eb6d9ef4) is red, independent of the PreviewPane stack-overlap fix. Same failures on master and on the stack-overlap precommit snapshot a6ef5876: Close/Start/Log pending list tests get primaryActionTitle Capture instead of Close/Start; testUpdatingCueAppearsOnlyAfterGrace never reaches cueVisible (idle after 1s); testRelationCardRenamePreviewKeepsLatest times out. testPreviewPaneStacksCloseCardAndPomodoroBlocksWhenReadyAndHeld passed (4.5s) on the snapshot. t1.14 / whoever next touches CapturePanelModel should treat those Test failures as t1.10 leftovers, not as a stack-overlap regression.
 
+[2026-12-02T21:31:03Z · ha.w0--5] DISCOVERED ISSUE: bob-mac-capture master 3cdae5a7 (t1.11.1.2 preview isolate, run 46970777486) fails Build, so Test is skipped. Errors: invalid redeclaration of preview() at CapturePanelModel.swift:8750 (let preview: CapturePreviewPresentationState vs func preview()) and CapturePanelView.swift:2037 cannot call value of non-function type CapturePreviewPresentationState. Lint succeeded. Recorded from bob-cli-sz.2 after rebasing Go To work onto that SHA. Do not fix here; t1.11.1.2 closed without macOS CI (Mac host timed out).
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -144,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
@@ -183,6 +185,7 @@ flowchart TD
 | bob-cli | [`612f1f4`](https://github.com/bobs-org/bob-cli/commit/612f1f4f496ec89ffae3d385143e357dca0cc3a8) | docs(capture): document preview presentation boundary | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:11 EST |
 | bob-mac-capture | [`bob-mac-capture@3cdae5a`](https://github.com/bobs-org/bob-mac-capture/commit/3cdae5a740a329df6b74cc0131fb2e82a03ffc79) | refactor(capture): isolate preview presentation state | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:49 EST |
 | bob-cli | [`88a66f5`](https://github.com/bobs-org/bob-cli/commit/88a66f5a8ac5d62ab4fe2884ec6a17180920263c) | docs(capture): record completion\_state isolation runbook row | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2026-12-02 16:31:38 EST |
+| bob-mac-capture | [`bob-mac-capture@2ddcd36`](https://github.com/bobs-org/bob-mac-capture/commit/2ddcd36d76ca50fa87dbdf13432fce4fb97681d1) | refactor(capture): isolate completion\_state ownership from panel projections | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2026-12-02 16:32:16 EST |
 
 <!-- sase:referenced-by:start -->
 
