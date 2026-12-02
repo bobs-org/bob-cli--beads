@@ -26,4 +26,10 @@ clip-notebooks: line-owned clips and slots in notebook notes, sub-notes, noteboo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6683569`](https://github.com/bobs-org/bob-cli/commit/6683569938701fab3f2c6bba76a1562dc05ef9dd) | feat(capture): land line-owned %c clips throughout notebooks | [bob-cli-sr.7](bob-cli-sr.7.md) | 2026-12-02 05:11:58 EST |
