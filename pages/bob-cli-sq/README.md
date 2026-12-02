@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.5.md) | [bob-cli-sq.5](bob-cli-sq.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md) | [bob-cli-sq.6](bob-cli-sq.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.7.md) | [bob-cli-sq.7](bob-cli-sq.7.md) | 0 |
-| [bbugyi200.apollo.bob-cli-sq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.land.md) | [bob-cli-sq](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.land.md) | [bob-cli-sq](README.md) | 2 |
 
 ## Commits
 
@@ -101,6 +101,7 @@ flowchart TD
 | bob-cli | [`c1cc6eb`](https://github.com/bobs-org/bob-cli/commit/c1cc6eb30e48a838f1240d8f1c3cc41a9cc16172) | docs(task-anatomy): document link and wire mark geometry | [bob-cli-sq.6](bob-cli-sq.6.md) | 2026-12-01 16:55:15 EST |
 | bob-plugins | [`bob-plugins@38f5880`](https://github.com/bobs-org/bob-plugins/commit/38f5880cc97ed1a9e78156d02d27dce680fd9dbd) | feat(bob-ledger-tools): add task anatomy link and wire marks | [bob-cli-sq.6](bob-cli-sq.6.md) | 2026-12-01 16:56:18 EST |
 | bob-cli | [`663dd4d`](https://github.com/bobs-org/bob-cli/commit/663dd4d82b31e2facbe4ffe435cc4c093a681f59) | fix(capture): write pull-forward entries only under a Schedule Log | [bob-cli-sq](README.md) | 2026-12-01 19:52:42 EST |
+| bob-plugins | [`bob-plugins@2cceb14`](https://github.com/bobs-org/bob-plugins/commit/2cceb14b608e1c575b60706fde1663eba8b008da) | fix(nav): treat REOPEN LOG and Gmail wires as managed split lines | [bob-cli-sq](README.md) | 2026-12-01 19:53:35 EST |
 
 <!-- sase:referenced-by:start -->
 
