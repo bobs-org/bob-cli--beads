@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/plugin_background.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_background.md
 
 <!-- sase:links:end -->
@@ -32,3 +34,15 @@ Bob plugins share config reads and minute ticks, batch relation scans and burst 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.14.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.land/README.md) | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.14.1.2][1] | Need parent epic scope and prior notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md
+
+<!-- sase:referenced-by:end -->

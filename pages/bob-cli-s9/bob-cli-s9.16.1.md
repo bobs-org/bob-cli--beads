@@ -33,7 +33,13 @@ Dependency gestures read warm candidate notes safely, and freshness recomputes a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@7af8173`](https://github.com/bobs-org/bob-plugins/commit/7af8173983bd7920f33e4f014d76b8cf8e0962ca) | fix(cycler): preserve warm discovery after superseded scans | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 2026-12-02 00:20:57 EST |
 
 <!-- sase:referenced-by:start -->
 

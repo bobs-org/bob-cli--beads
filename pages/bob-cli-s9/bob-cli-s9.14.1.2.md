@@ -31,3 +31,15 @@ shared-config: replace all eighteen synchronous config.yml read sites and duplic
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5a42524`](https://github.com/bobs-org/bob-plugins/commit/5a4252420a8f57c075bba5002d162591f4b65c4d) | feat(plugins): share config snapshots across plugin bundles | [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) | 2026-12-02 00:08:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.14.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md
+
+<!-- sase:referenced-by:end -->
