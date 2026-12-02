@@ -33,7 +33,7 @@ Prior close: 2026-12-02T13:17:25Z · done.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.14](bob-cli-sr.14.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 

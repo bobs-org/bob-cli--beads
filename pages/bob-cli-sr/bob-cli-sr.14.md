@@ -37,3 +37,17 @@ clip-memory: apply only the accepted memory decisions: add the new decision reco
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7959344`](https://github.com/bobs-org/bob-cli/commit/7959344f09197d549454005f3a304a0337fef2d0) | docs(memory): record the line-owned %c clip decision | [bob-cli-sr.14](bob-cli-sr.14.md) | 2026-12-02 10:02:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.14][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:h7][2] | Check status of in-progress phases for the %c user guide | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+
+<!-- sase:referenced-by:end -->

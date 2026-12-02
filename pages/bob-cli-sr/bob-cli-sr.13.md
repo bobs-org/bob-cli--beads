@@ -14,7 +14,7 @@ mac-clip-destinations: in bob-mac-capture, decode `clips[]` and block-row `clip`
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.11](bob-cli-sr.11.md) ✓ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.12](bob-cli-sr.12.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.4](bob-cli-sr.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
@@ -22,3 +22,15 @@ mac-clip-destinations: in bob-mac-capture, decode `clips[]` and block-row `clip`
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sr.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | [bob-cli-sr.13](bob-cli-sr.13.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:h7][1] | Check status of in-progress phases for the %c user guide | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@ clip-projects: line-owned clips on project-note `## Tasks` rows, their nested li
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.14](bob-cli-sr.14.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
@@ -41,6 +41,7 @@ clip-projects: line-owned clips on project-note `## Tasks` rows, their nested li
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.8][1] | Need final status before closing phase 8 | 3 |
 | read-by | [agent:bob-cli-sz.1--1][2] | Check whether the existing clipboard phase tracks the move-bullet failure before noting it | 1 |
+| read-by | [agent:bob-cli-sz.1--3][2] | Need existing related bead context before citing it as a follow-up | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sz.1.md
