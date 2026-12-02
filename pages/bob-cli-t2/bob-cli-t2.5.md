@@ -34,3 +34,15 @@ offers: add the pure offer engine (settled back-gap and late-close tail rules) a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`555956f`](https://github.com/bobs-org/bob-cli/commit/555956f5765bfa8f699cfa8aef4d0371d35ab5d1) | feat(gaps): add offer engine and bob gaps offer | [bob-cli-t2.5](bob-cli-t2.5.md) | 2026-12-02 17:03:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.5][1] | Need the phase scope, design file, notes, and epic DECISIONS | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gap_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gap_notes.md
 
@@ -35,7 +35,7 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 |---|---|---|---|---|---:|---:|
 | [bob-cli-t2.1](bob-cli-t2.1.md) | Gaps section grammar, writer, vectors, and config | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.10](bob-cli-t2.10.md) | Obsidian Gaps section paint and ghost rows | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
-| [bob-cli-t2.11](bob-cli-t2.11.md) | Mac idle ribbon rings | ◐ in_progress | small | 2026-12-02 | 1 | 1 |
+| [bob-cli-t2.11](bob-cli-t2.11.md) | Mac idle ribbon rings | ✓ closed | small | 2026-12-02 | 1 | 2 |
 | [bob-cli-t2.12](bob-cli-t2.12.md) | Mac post-write gap note card | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t2.13](bob-cli-t2.13.md) | Glossary, decision record, and docs seal | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
 | [bob-cli-t2.2](bob-cli-t2.2.md) | Read-time join and day\_span notes | ✓ closed | medium | 2026-12-02 | 1 | 1 |
@@ -54,7 +54,7 @@ flowchart TD
     n0["bob-cli-t2: Gap Notes — say what filled each gap [in_progress]"]
     n1["bob-cli-t2.1: Gaps section grammar, writer, vectors, and config [closed]"]
     n2["bob-cli-t2.10: Obsidian Gaps section paint and ghost rows [in_progress]"]
-    n3["bob-cli-t2.11: Mac idle ribbon rings [in_progress]"]
+    n3["bob-cli-t2.11: Mac idle ribbon rings [closed]"]
     n4["bob-cli-t2.12: Mac post-write gap note card [in_progress]"]
     n5["bob-cli-t2.13: Glossary, decision record, and docs seal [in_progress]"]
     n6["bob-cli-t2.2: Read-time join and day_span notes [closed]"]
@@ -104,7 +104,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md) | [bob-cli-t2.1](bob-cli-t2.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 0 |
-| [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 1 |
+| [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.11/README.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 2 |
 | [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.12/README.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-t2.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.13/README.md) | [bob-cli-t2.13](bob-cli-t2.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-t2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.2/README.md) | [bob-cli-t2.2](bob-cli-t2.2.md) | 1 |
@@ -127,6 +127,7 @@ flowchart TD
 | bob-cli | [`7362316`](https://github.com/bobs-org/bob-cli/commit/73623166f6c7f88baae832f345069a6e4c2a149c) | feat(gaps): add gap CLI and phrase totals | [bob-cli-t2.4](bob-cli-t2.4.md) | 2026-12-02 16:22:29 EST |
 | bob-cli | [`855d084`](https://github.com/bobs-org/bob-cli/commit/855d084f480450b6d5d62bde47b1ace7f5eeead9) | feat(native): add shared vault cache module | [bob-cli-t2.11](bob-cli-t2.11.md) | 2026-12-02 16:48:22 EST |
 | bob-cli | [`555956f`](https://github.com/bobs-org/bob-cli/commit/555956f5765bfa8f699cfa8aef4d0371d35ab5d1) | feat(gaps): add offer engine and bob gaps offer | [bob-cli-t2.5](bob-cli-t2.5.md) | 2026-12-02 17:03:02 EST |
+| bob-mac-capture | [`bob-mac-capture@44a4daa`](https://github.com/bobs-org/bob-mac-capture/commit/44a4daa34873b4d982d2dd82f557b4a725632f3c) | feat(agenda): ring noted gaps on the idle day ribbon | [bob-cli-t2.11](bob-cli-t2.11.md) | 2026-12-02 17:34:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -135,7 +136,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t2.1][1] | parent epic scope | 1 |
+| read-by | [agent:bob-cli-t6.3][2] | Check whether the clean-base docs-check budget failure is already tracked before recording this phase follow-up | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -20,7 +20,7 @@ join: join note pins to the day_span engine's gaps at read time, publish notes a
 ## Dependencies
 
 - **Depends on:** [bob-cli-t2.1](bob-cli-t2.1.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.11](bob-cli-t2.11.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.11](bob-cli-t2.11.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.4](bob-cli-t2.4.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
