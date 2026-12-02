@@ -17,7 +17,7 @@
 | related | file:explicit:255d494d26d50fe31d74daa7 | attached via sase artifact create --bead |
 | related | file:explicit:3f826fc32fa3d06f9baaf3e8 | attached via sase artifact create --bead |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/dependency_gestures_incremental_freshness.md
 
@@ -69,14 +69,13 @@ Prior triage is complete: DISCOVERED ISSUE notes on bob-cli-s9.15.1, bob-cli-s9,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@7af8173`](https://github.com/bobs-org/bob-plugins/commit/7af8173983bd7920f33e4f014d76b8cf8e0962ca) | fix(cycler): preserve warm discovery after superseded scans | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 2026-12-02 00:20:57 EST |
-| bob-cli--plans | [`bob-cli--plans@41fcaab`](https://github.com/bobs-org/bob-cli--plans/commit/41fcaab8ba0903c65c9cb59e61665a0c0b1b378c) | docs(plans): mark dependency gestures epic done | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 2026-12-02 00:36:25 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -89,11 +88,13 @@ Prior triage is complete: DISCOVERED ISSUE notes on bob-cli-s9.15.1, bob-cli-s9,
 | read-by | [agent:bob-cli-s9.16.1.4--6][3] | Verify the parent epic remains open after phase close | 2 |
 | read-by | [agent:bob-cli-s9.16.1.5][4] | Need epic DECISIONS and phase graph for freshness work | 1 |
 | read-by | [agent:bob-cli-s9.16.1.6--1][5] | Confirm parent epic stayed open after phase close | 2 |
+| read-by | [agent:bob-cli-s9.16.1.land--1][6] | Need the land audit, parent epic plan path, and closeout evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md
 
 <!-- sase:referenced-by:end -->

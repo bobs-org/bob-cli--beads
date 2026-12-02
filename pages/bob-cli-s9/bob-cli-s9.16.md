@@ -41,12 +41,14 @@ plugin-gestures: replace the serial full-vault cachedRead loops in dependency-ed
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check guard-note history immediately before adding plan-required notes | 4 |
 | read-by | [agent:bob-cli-s9.16.1.4--6][2] | Verify the parent phase remains open after phase close | 2 |
-| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
-| read-by | [agent:gm.f0][4] | Follow-up risk review: check worker notes for new breakage facts | 2 |
+| read-by | [agent:bob-cli-s9.16.1.land--1][3] | Confirm completed phase and GUARD verification note | 2 |
+| read-by | [agent:gm][4] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gm.f0][5] | Follow-up risk review: check worker notes for new breakage facts | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->
