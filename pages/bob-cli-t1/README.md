@@ -41,6 +41,12 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-02T21:49:15Z · ha.w0--6] DISCOVERED ISSUE corroboration of note #6: bob-mac-capture master 2ddcd36d (t1.11.1.3 completion_state isolate, run 46975401850) still fails Build with the same preview() redeclaration (CapturePanelModel.swift:8848 func preview() vs let preview: CapturePreviewPresentationState; CapturePanelView.swift:2048 cannot call model.preview()). Lint succeeded; Test skipped. Recorded from bob-cli-sz.2 after rebasing Go To work onto that SHA. Do not fix in sz; t1.11.1.4 is in_progress.
 
+[2026-12-02T22:29:57Z · ha.w0--7] DISCOVERED ISSUE corroboration of notes #6/#7: bob-mac-capture master 45bbf532 (t1.11.1.4 presentation worker) still has the preview() redeclaration at CapturePanelModel.swift:836 let preview: CapturePreviewPresentationState vs :8887 func preview(); CapturePanelView still calls model.preview(). t1.11.1.4's macos-ci-check snapshot 50e0c321 (base 2ddcd36d, run 46983784113) renamed the property to previewPresentation and Lint/Build succeeded; that rename did not land in 45bbf532. Master run 46983980697 is the exact-SHA job (Lint green, Build in progress at recording). Do not fix in sz.
+
+[2026-12-02T22:35:40Z · ha.w0--8] DISCOVERED ISSUE corroboration of notes #6/#7/#8: bob-mac-capture master 45bbf532 (t1.11.1.4 presentation worker, run 46983980697) failed Build with the same preview() redeclaration (CapturePanelModel.swift:8887 func preview() vs let preview: CapturePreviewPresentationState; CapturePanelView.swift:2048 cannot call model.preview()). Lint succeeded; Test skipped. Same job also reported main-actor isolated static methods in a nonisolated context (taskCatalogIndex, dependencyPickerIndex), BlockIDPickerIndex.count, and a CapturePresentationWorker initializer mismatch. t1.11.1.4 snapshot 50e0c321 still has the previewPresentation rename that origin 45bbf532 lacks. Recorded from bob-cli-sz.2 after the exact-SHA master run finished. Do not fix in sz.
+
+[2026-12-02T22:46:47Z · ha.w0--9] Origin cde14982 landed the previewPresentation rename that notes #6/#7/#8/#9 recorded as missing on 3cdae5a7/2ddcd36d/45bbf532. Clash is gone from origin source (let previewPresentation vs func preview()). Master run 46987643301 Lint green, Build in progress at recording. Recorded from bob-cli-sz.2 after rebasing Go To work onto that SHA. Do not fix in sz.
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -149,7 +155,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 3 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
@@ -190,6 +196,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@2ddcd36`](https://github.com/bobs-org/bob-mac-capture/commit/2ddcd36d76ca50fa87dbdf13432fce4fb97681d1) | refactor(capture): isolate completion\_state ownership from panel projections | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2026-12-02 16:32:16 EST |
 | bob-cli | [`781e826`](https://github.com/bobs-org/bob-cli/commit/781e8266736a17b371ab458fa21c3bbd0aac7dd7) | docs(capture): add presentation worker runbook guard | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:19:55 EST |
 | bob-mac-capture | [`bob-mac-capture@45bbf53`](https://github.com/bobs-org/bob-mac-capture/commit/45bbf5325a5eb7c8387717f6e132009f9ee2d517) | feat(capture): prepare picker presentations off main actor | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:20:32 EST |
+| bob-mac-capture | [`bob-mac-capture@fc7a993`](https://github.com/bobs-org/bob-mac-capture/commit/fc7a993abf8f57cad2e319056c5a90bba5be3d97) | fix(capture): repair picker worker Swift build | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 18:39:29 EST |
 
 <!-- sase:referenced-by:start -->
 
