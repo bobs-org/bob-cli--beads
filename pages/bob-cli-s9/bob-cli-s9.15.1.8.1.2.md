@@ -58,3 +58,15 @@ E2E logs: /tmp/surface-sweep/ (original), /tmp/surface-sweep-base/ (base mirror 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@78dcf65`](https://github.com/bobs-org/bob-plugins/commit/78dcf65f4817d10e4632f0e67b7c8ad9f9a7639d) | fix(bob-chips): anchor Alt+Click opens to live document spans | [bob-cli-s9.15.1.8.1.2](bob-cli-s9.15.1.8.1.2.md) | 2026-12-02 09:34:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.2--2][1] | surface-acceptance closeout: need bead state and notes before recording outcome table | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.2.md
+
+<!-- sase:referenced-by:end -->
