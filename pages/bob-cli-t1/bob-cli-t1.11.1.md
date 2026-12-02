@@ -7,6 +7,18 @@
 **Created:** 2026-12-02 14:06:07 EST
 **Plan:** [202612/capture\_main\_actor.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_main_actor.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 CapturePanelModel updates only the views that consume each keystroke result, keeps exact cached draft text, and prepares completion and picker presentations away from the main actor without changing capture behavior.

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_panel_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md
 
@@ -31,6 +31,12 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-02T19:09:09Z · ha.w0--code] 🔒 t1-note.txt -n
 
+[2026-12-02T19:34:51Z · 1j7--code] mac-hold ZStack regression (bob-cli-t1.10 / eb6d9ef4): PreviewPane stacked every previewContent sibling on the z-axis, so multi-part cards (close + pomodoro_blocks, batches, budget meters, task blocks) overlapped. Fix is in bob-mac-capture only: PreviewPane .ready/.updating now hosts previewContent in a leading VStack(spacing: 6) and puts the updating glyph in a top-trailing overlay; hold timing and dim stay as updating_cue=dim. Hosted test testPreviewPaneStacksCloseCardAndPomodoroBlocksWhenReadyAndHeld covers ready and held with pomodoro-close-blocks.json. bob-cli-t1.14 should re-check a multi-part close preview by typing x with a running Pomodoro. Plan: plan:202612/capture_preview_stack_overlap.md. The fixing commit is this tale's bob-mac-capture stitch.
+
+[2026-12-02T20:02:57Z · ha.w0--2] DISCOVERED ISSUE: bob-mac-capture master eb6d9ef4 (t1.10 hold-preview, run 46948177389) fails the Test step with 7 assertion failures, not a 20-minute watchdog hang. Failed cases: CapturePanelModelTests testClosePendingListPreviewsTrimmedDraftWithCloseDisabled, testInvalidBareXSelectionBlocksSubmissionAndClearsStaleCard, testLogPendingPreviewsTrimmedDraftWithCloseDisabled, testPastSegmentSubmitGuardsPreviewWindowsAndRefreshesOnRefusal, testStartPendingListPreviewsTrimmedDraftWithStartDisabled; CapturePreviewHoldHostedTests testUpdatingCueAppearsOnlyAfterGrace (timeout: cue must appear on the held card); CaptureRelationPanelTests testRelationCardRenamePreviewKeepsLatest (15s timeout, preview nil vs "prompted by now"). Lint and Build succeeded. Last green master was d08be92. Recorded from bob-cli-sz.2 while comparing exact-SHA CI; do not fix here. -n
+
+[2026-12-02T20:03:01Z · 1j7--code] DISCOVERED ISSUE: macOS CI Test on t1.10 (eb6d9ef4) is red, independent of the PreviewPane stack-overlap fix. Same failures on master and on the stack-overlap precommit snapshot a6ef5876: Close/Start/Log pending list tests get primaryActionTitle Capture instead of Close/Start; testUpdatingCueAppearsOnlyAfterGrace never reaches cueVisible (idle after 1s); testRelationCardRenamePreviewKeepsLatest times out. testPreviewPaneStacksCloseCardAndPomodoroBlocksWhenReadyAndHeld passed (4.5s) on the snapshot. t1.14 / whoever next touches CapturePanelModel should treat those Test failures as t1.10 leftovers, not as a stack-overlap regression.
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -40,19 +46,19 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-t1.1](bob-cli-t1.1.md) | Capture lane benchmark, baseline, and performance runbook | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t1.10](bob-cli-t1.10.md) | Hold the last good card and rows; never spinner-blank per keystroke | ✓ closed | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.10](bob-cli-t1.10.md) | Hold the last good card and rows; never spinner-blank per keystroke | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.11](bob-cli-t1.11.md) | Narrow the main-actor keystroke surface in CapturePanelModel | ◐ in_progress | large | 2026-12-02 | 1 | 0 |
-| [bob-cli-t1.12](bob-cli-t1.12.md) | Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show | ✓ closed | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.12](bob-cli-t1.12.md) | Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.13](bob-cli-t1.13.md) | App-memory snapshots for open-task pickers and type menus | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t1.14](bob-cli-t1.14.md) | Mac acceptance, session gate verdict, and the latency decision record | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
-| [bob-cli-t1.2](bob-cli-t1.2.md) | Mac keystroke signposts and the capture-perf-report script | ✓ closed | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.2](bob-cli-t1.2.md) | Mac keystroke signposts and the capture-perf-report script | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.3](bob-cli-t1.3.md) | Linearize the mention scan and scope mention mirrors to the edit | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.4](bob-cli-t1.4.md) | Patch, never delete, the drawer and relation-label caches | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.5](bob-cli-t1.5.md) | One shared request context for capture --dry-run | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.6](bob-cli-t1.6.md) | Cached dependency-task facts and opt-in open-first task payloads | ✓ closed | medium | 2026-12-02 | 1 | 2 |
 | [bob-cli-t1.7](bob-cli-t1.7.md) | Lean task-bearing target scans for +, :, /, @, and \[\[ | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.8](bob-cli-t1.8.md) | capture-related back under its 50 ms gate with counter guards | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t1.9](bob-cli-t1.9.md) | Latest-wins lanes, zero-debounce alias handoff, one completion per gesture | ✓ closed | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.9](bob-cli-t1.9.md) | Latest-wins lanes, zero-debounce alias handoff, one completion per gesture | ✓ closed | medium | 2026-12-02 | 1 | 3 |
 
 ## Lineage
 
@@ -63,7 +69,7 @@ flowchart TD
     n2["bob-cli-t1.10: Hold the last good card and rows; never spinner-blank per keystroke [closed]"]
     n3["bob-cli-t1.11: Narrow the main-actor keystroke surface in CapturePanelModel [in_progress]"]
     n4["bob-cli-t1.11.1: Narrow CapturePanelModel's keystroke work [in_progress]"]
-    n5["bob-cli-t1.11.1.1: Isolate editor and parse observation and cache the draft text [in_progress]"]
+    n5["bob-cli-t1.11.1.1: Isolate editor and parse observation and cache the draft text [closed]"]
     n6["bob-cli-t1.11.1.2: Isolate preview observation without weakening freshness [in_progress]"]
     n7["bob-cli-t1.11.1.3: Isolate completion and picker observation [in_progress]"]
     n8["bob-cli-t1.11.1.4: Prepare completion and picker presentations away from the main actor [in_progress]"]
@@ -134,24 +140,24 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.1/README.md) | [bob-cli-t1.1](bob-cli-t1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
-| [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.1/README.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.2/README.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
-| [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.4/README.md) | [bob-cli-t1.4](bob-cli-t1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.5/README.md) | [bob-cli-t1.5](bob-cli-t1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.6.md) | [bob-cli-t1.6](bob-cli-t1.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.8/README.md) | [bob-cli-t1.8](bob-cli-t1.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.9.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.9.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 3 |
 | [bbugyi200.athena.bob-cli-t1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.land/README.md) | [bob-cli-t1](README.md) | 0 |
 
 ## Commits
@@ -159,13 +165,20 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5b575c3`](https://github.com/bobs-org/bob-cli/commit/5b575c3d37c702768918772c970297542a8a66e9) | feat(dev): add capture-lane benchmark and Mac/athena baselines | [bob-cli-t1.1](bob-cli-t1.1.md) | 2026-12-02 09:44:20 EST |
+| bob-mac-capture | [`bob-mac-capture@1afefba`](https://github.com/bobs-org/bob-mac-capture/commit/1afefba0e7513eef8593dec405d028b6ce74f9a9) | feat(capture): add Signposts perf spans and capture-perf-report tool | [bob-cli-t1.2](bob-cli-t1.2.md) | 2026-12-02 09:44:34 EST |
+| bob-mac-capture | [`bob-mac-capture@b5393e2`](https://github.com/bobs-org/bob-mac-capture/commit/b5393e280a5dac44e0d8f4cd1eaf7cac24125ee8) | perf(capture): defer hidden refreshes and stagger show work | [bob-cli-t1.12](bob-cli-t1.12.md) | 2026-12-02 10:10:32 EST |
 | bob-cli | [`cbf6980`](https://github.com/bobs-org/bob-cli/commit/cbf6980a4a92ff5d7feb9fc8f78dc1c556b4779c) | perf(capture): retain touched cache facts across writes | [bob-cli-t1.4](bob-cli-t1.4.md) | 2026-12-02 10:17:57 EST |
+| bob-mac-capture | [`bob-mac-capture@bb97702`](https://github.com/bobs-org/bob-mac-capture/commit/bb9770227529d69089c93871944d2aeefdc42500) | feat(capture): keep in-flight lanes and fetch one token-start pool | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 10:38:52 EST |
 | bob-cli | [`4c25ad6`](https://github.com/bobs-org/bob-cli/commit/4c25ad6d1821ea47e5b4a1a1004fdafcb769a572) | perf(capture): scale mention scan and dependency graph linearly | [bob-cli-t1.3](bob-cli-t1.3.md) | 2026-12-02 10:40:46 EST |
 | bob-cli | [`c8974a5`](https://github.com/bobs-org/bob-cli/commit/c8974a5f3220e8a3145d6fbbd71804de8c347d15) | feat(capture): cache dependency facts and add open-first results | [bob-cli-t1.6](bob-cli-t1.6.md) | 2026-12-02 11:35:11 EST |
 | bob-cli | [`4bba352`](https://github.com/bobs-org/bob-cli/commit/4bba352171b7a122276a72a31aeaaaed0f6d0cee) | perf(capture): share one request context for capture --dry-run | [bob-cli-t1.5](bob-cli-t1.5.md) | 2026-12-02 11:43:58 EST |
+| bob-mac-capture | [`bob-mac-capture@1210957`](https://github.com/bobs-org/bob-mac-capture/commit/1210957ed313a212c13e5e5266a33e8428f09d26) | fix(capture): resume cancelled lane waiters and fetch token-start pools once | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 11:46:40 EST |
 | bob-cli | [`73ad962`](https://github.com/bobs-org/bob-cli/commit/73ad962f2f8c3b3eea8aa9cf65fbfeed81aca8fb) | test(capture): tolerate cache write contention in warm-cache test | [bob-cli-t1.6](bob-cli-t1.6.md) | 2026-12-02 12:18:22 EST |
+| bob-mac-capture | [`bob-mac-capture@d08be92`](https://github.com/bobs-org/bob-mac-capture/commit/d08be92bea619bc5bf5fd0d2e3ac259eb21ba652) | fix(capture): seed picker filter when Bob's token-start query is empty | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 12:39:14 EST |
 | bob-cli | [`d6bbf9b`](https://github.com/bobs-org/bob-cli/commit/d6bbf9bdbda99702ba4ca46a8a8fd067be12f1f9) | feat(capture): add link-lanes scan with cached wikilink index | [bob-cli-t1.7](bob-cli-t1.7.md) | 2026-12-02 13:35:46 EST |
+| bob-mac-capture | [`bob-mac-capture@eb6d9ef`](https://github.com/bobs-org/bob-mac-capture/commit/eb6d9ef4e5407e31b30e8ad2ba8220612035a16a) | feat(capture): hold the last-good preview card across keystrokes | [bob-cli-t1.10](bob-cli-t1.10.md) | 2026-12-02 13:56:44 EST |
 | bob-cli | [`f895e94`](https://github.com/bobs-org/bob-cli/commit/f895e94e00d0de993d08dacccf356b44bbc1d59d) | perf(capture): cache archive pairs and drop related wall-clock gates | [bob-cli-t1.8](bob-cli-t1.8.md) | 2026-12-02 14:20:51 EST |
+| bob-cli | [`e85a726`](https://github.com/bobs-org/bob-cli/commit/e85a7268c7763e08eb69dd31bc83e5b731634f73) | docs(capture): register editor\_state observation and plainDraft cache guards | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2026-12-02 15:35:41 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -173,10 +186,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sr.12][1] | Check whether t1 epic already records the clean-base clippy and lib-test failures | 1 |
-| read-by | [agent:ha][2] | Check whether lint/test breakage on master is caused by this epic's phases | 1 |
+| read-by | [agent:1j7--code][1] | Need epic context before noting the mac-hold ZStack preview overlap regression and its PreviewPane fix | 1 |
+| read-by | [agent:bob-cli-sr.12][2] | Check whether t1 epic already records the clean-base clippy and lib-test failures | 1 |
+| read-by | [agent:ha][3] | Check whether lint/test breakage on master is caused by this epic's phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.12/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.ha/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.12/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.ha/README.md
 
 <!-- sase:referenced-by:end -->

@@ -39,3 +39,15 @@ related: make capture-related reuse the lean task-bearing scan, skip the corpus 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f895e94`](https://github.com/bobs-org/bob-cli/commit/f895e94e00d0de993d08dacccf356b44bbc1d59d) | perf(capture): cache archive pairs and drop related wall-clock gates | [bob-cli-t1.8](bob-cli-t1.8.md) | 2026-12-02 14:20:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.8][1] | Need notes and design file as JSON | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.8/README.md
+
+<!-- sase:referenced-by:end -->

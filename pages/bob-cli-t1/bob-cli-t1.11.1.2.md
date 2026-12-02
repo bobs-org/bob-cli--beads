@@ -13,7 +13,7 @@ preview_state: move preview presentation and its held-output state into a scoped
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
