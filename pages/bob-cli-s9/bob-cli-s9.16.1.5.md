@@ -20,7 +20,7 @@ freshness: retain per-note rows and evaluated results, invalidate changed inputs
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.16.1.1](bob-cli-s9.16.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

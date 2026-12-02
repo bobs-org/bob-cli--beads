@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_obsidian_mac_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 14 automatic references — see [Referenced By](#referenced-by)._
+_Plus 15 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md
 
@@ -108,7 +108,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.16.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.16.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.6/README.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.land/README.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
@@ -170,7 +170,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 29 more commits
+… and 30 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -186,20 +186,22 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | read-by | [agent:bob-cli-s9.13.1.land--9][2] | Revalidate landing acceptance, prior profiler fidelity blockers, parent context, and the already reconciled docs issue | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--a][2] | Recheck landing bead and parent acceptance evidence after the second failed repeat | 1 |
 | read-by | [agent:bob-cli-s9.13.1.land--g][2] | Need parent epic scope and acceptance criteria before deciding whether to keep it open | 1 |
-| read-by | [agent:bob-cli-s9.2][3] | need epic plan path | 1 |
-| read-by | [agent:bob-cli-s9.3][4] | Check epic notes and sibling phases for context | 1 |
-| read-by | [agent:bob-cli-s9.7][5] | Need epic scope for dedupe-tasks dependencies | 1 |
-| read-by | [agent:bob-cli-s9.8][6] | Need parent epic context and decisions governing this phase | 1 |
-| read-by | [agent:gm][7] | Review the epic for changes that could break current behavior | 1 |
-| read-by | [agent:gm.f0][8] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
+| read-by | [agent:bob-cli-s9.16.1.4--6][3] | Verify the outer epic remains open after phase close | 2 |
+| read-by | [agent:bob-cli-s9.2][4] | need epic plan path | 1 |
+| read-by | [agent:bob-cli-s9.3][5] | Check epic notes and sibling phases for context | 1 |
+| read-by | [agent:bob-cli-s9.7][6] | Need epic scope for dedupe-tasks dependencies | 1 |
+| read-by | [agent:bob-cli-s9.8][7] | Need parent epic context and decisions governing this phase | 1 |
+| read-by | [agent:gm][8] | Review the epic for changes that could break current behavior | 1 |
+| read-by | [agent:gm.f0][9] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
 
 <!-- sase:referenced-by:end -->

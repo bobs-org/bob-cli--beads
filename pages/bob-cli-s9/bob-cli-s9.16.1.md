@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/dependency_gestures_incremental_freshness.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/dependency_gestures_incremental_freshness.md
 
@@ -39,10 +39,12 @@ Dependency gestures read warm candidate notes safely, and freshness recomputes a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.16.1.2][1] | Need parent epic scope and decisions for candidates phase | 1 |
 | read-by | [agent:bob-cli-s9.16.1.3][2] | Need epic context for navigation phase | 1 |
-| read-by | [agent:bob-cli-s9.16.1.5][3] | Need epic DECISIONS and phase graph for freshness work | 1 |
+| read-by | [agent:bob-cli-s9.16.1.4--6][3] | Verify the parent epic remains open after phase close | 2 |
+| read-by | [agent:bob-cli-s9.16.1.5][4] | Need epic DECISIONS and phase graph for freshness work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md
 
 <!-- sase:referenced-by:end -->

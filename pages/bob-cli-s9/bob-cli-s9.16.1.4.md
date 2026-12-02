@@ -20,7 +20,7 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -42,7 +42,9 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8--1][1] | Check whether the existing concurrent phase tracks the failures from the package test run | 1 |
+| read-by | [agent:bob-cli-s9.16.1.4--6][2] | Verify the phase evidence note and unresolved artifact links before close | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
 
 <!-- sase:referenced-by:end -->
