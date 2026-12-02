@@ -31,3 +31,15 @@ task-marks: move freshness, priority, date, task tag/theme, root, progress, unbl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@04d7992`](https://github.com/bobs-org/bob-plugins/commit/04d7992511c4d39dcb4d13e7d20f616cc9a4460e) | feat(ledger-tools): incremental shared task-mark updates via visible-line facts | [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) | 2026-12-01 18:47:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.4][1] | Need full phase scope | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
+
+<!-- sase:referenced-by:end -->

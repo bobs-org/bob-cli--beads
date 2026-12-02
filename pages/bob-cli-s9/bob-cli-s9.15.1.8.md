@@ -13,7 +13,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-s9.15.1.3](bob-cli-s9.15.1.3.md) ◐ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) ◐ · ⧖ 2026-12-01

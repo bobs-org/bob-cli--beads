@@ -23,7 +23,7 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.2](bob-cli-s9.15.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.3](bob-cli-s9.15.1.3.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.4](bob-cli-s9.15.1.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) ◐ · ⧖ 2026-12-01
