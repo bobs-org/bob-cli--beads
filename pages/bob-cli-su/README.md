@@ -37,7 +37,7 @@ In the capture panel, typing the shortest unique prefix of a configured task typ
 | [bob-cli-su.2](bob-cli-su.2.md) | Additive auto\_apply and accelerator on capture-complete | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-su.3](bob-cli-su.3.md) | Obsidian Pomodoro pickers stop offering non-type names | ✓ closed | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-su.4](bob-cli-su.4.md) | Mac applies auto\_apply, peels on Backspace, and guards Return | ✓ closed | medium | 2026-12-01 | 1 | 2 |
-| [bob-cli-su.5](bob-cli-su.5.md) | Mac armed-expansion keys and accelerator underlines | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
+| [bob-cli-su.5](bob-cli-su.5.md) | Mac armed-expansion keys and accelerator underlines | ◐ in_progress | medium | 2026-12-01 | 1 | 2 |
 
 ## Lineage
 
@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-su.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.2/README.md) | [bob-cli-su.2](bob-cli-su.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 2 |
 | [bbugyi200.athena.bob-cli-su.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.land/README.md) | [bob-cli-su](README.md) | 0 |
 
 ## Commits
@@ -80,3 +80,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@e745a3e`](https://github.com/bobs-org/bob-mac-capture/commit/e745a3e955da771015db54bf8708cc14076e6a14) | feat(capture): apply unique-prefix type expansion in the Mac panel | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 19:33:43 EST |
 | bob-mac-capture | [`bob-mac-capture@167675c`](https://github.com/bobs-org/bob-mac-capture/commit/167675c795539200c6aac91b2f94bf14bd32a75d) | test(capture): stop the Command-Z expansion test popping an empty undo group | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 20:27:42 EST |
 | bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:01 EST |
+| bob-mac-capture | [`bob-mac-capture@79ab6a1`](https://github.com/bobs-org/bob-mac-capture/commit/79ab6a1539decea1a44ffdb725af70863f3f14e7) | feat(capture): add armed-expansion keys and accelerator underlines | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:24 EST |

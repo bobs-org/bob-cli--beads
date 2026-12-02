@@ -23,10 +23,11 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:01 EST |
+| bob-mac-capture | [`bob-mac-capture@79ab6a1`](https://github.com/bobs-org/bob-mac-capture/commit/79ab6a1539decea1a44ffdb725af70863f3f14e7) | feat(capture): add armed-expansion keys and accelerator underlines | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:24 EST |
