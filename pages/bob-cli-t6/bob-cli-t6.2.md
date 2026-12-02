@@ -7,6 +7,17 @@
 **Created:** 2026-12-02 17:06:37 EST
 **Plan:** [202612/vault\_root\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_card.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:8b1e3e3d29e9da1068d1903a | attached via sase artifact create --bead |
+| related | file:explicit:b0b1cf7d0ebffcf831676b9c | attached via sase artifact create --bead |
+
+<!-- sase:links:end -->
+
 ## Description
 
 card-core: register the path-canonical root species and its ringed medallion tile, then paint the title block, dek, lint chip, and LIFE and TIME rows behind the family's fail-open gate.

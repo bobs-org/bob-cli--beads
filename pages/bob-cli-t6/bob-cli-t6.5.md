@@ -13,7 +13,7 @@ vault-root: rename and rewrite the root note, move the zorg hubs under legacy_or
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t6.1](bob-cli-t6.1.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.1](bob-cli-t6.1.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t6.7](bob-cli-t6.7.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
