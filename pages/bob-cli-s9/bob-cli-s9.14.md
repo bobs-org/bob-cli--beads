@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.14
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.14` · **Size:** large
-**Created:** 2026-11-30 10:22:04 EST
+**Created:** 2026-11-30 10:22:04 EST · **Closed:** 2026-12-02 04:50:47 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 ## Description
@@ -34,10 +34,14 @@ Raw samples in run order; median; p95:
 
 Sanitized snapshots: file:explicit:55947a093f169e3f3281f396 (JSON) and file:explicit:74e78d53a5955a2f662289a7 (Markdown). Source JSON/Markdown reports remained private (directory 0700, files 0600); privacy flags confirm no absolute private paths, note names/text, errors, or raw profiles in reports.
 
+[2026-12-02T09:51:23Z · bob-cli-s9.14.1.land] Child epic bob-cli-s9.14.1 closed after land verification plus landing-tale repairs. Phase description delivered: relation-index per-chunk publish storm is one not-ready and one complete publish; all synchronous config.yml reads go through the shared snapshot loader; always-on short timers stopped (one shared minute ticker that sleeps while hidden; status chip polls only while live); refresh lanes deferred during vault write bursts. Binding midnight catch-up guard from note #1 is covered by the real midnight regression: hide before midnight, show after, drives lifecycleMinuteTick plus periodNotesWatchMidnight, Today cache, snooze, and freshness via document.visibilitychange and window focus. Matched 5+5 profiles file:explicit:d8a6346ebaffed387b073e68 and file:explicit:0559841eb81f2f1827dc1de1 (idleCpu:bob-ledger-tools -40.22%, idleCpu:bob-command-mode to 0). sase bead epic-symbols bob-cli-s9.14: no --epic-symbol entries. Idle longTaskCount 10->27 attribution remains a DISCOVERED ISSUE on bob-cli-s9, routed to acceptance phase bob-cli-s9.18. Did not close bob-cli-s9 or bob-cli-s9.18.
+
 ## References
 
 - file:explicit:55947a093f169e3f3281f396
 - file:explicit:74e78d53a5955a2f662289a7
+- file:explicit:d8a6346ebaffed387b073e68
+- file:explicit:0559841eb81f2f1827dc1de1
 
 ## Dependencies
 

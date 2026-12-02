@@ -18,7 +18,7 @@ burst-refresh: add a bounded per-vault burst coordinator for expensive ledger re
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.14.1.7](bob-cli-s9.14.1.7.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.14.1.7](bob-cli-s9.14.1.7.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
