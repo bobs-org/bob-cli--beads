@@ -1,0 +1,76 @@
+# Bead: bob-cli-t6 — Vault root: org.md becomes root.md, with a Root Card
+
+[Bead Pages](../README.md) / bob-cli-t6
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j9.md) · **Assignee:** `bob-cli-t6.land`
+**Created:** 2026-12-02 17:06:37 EST
+**Plan:** [202612/vault\_root\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_card.md)
+
+## Description
+
+The Bob vault's parent tree ends at root.md: a modern, untyped, parentless, taskless hub identified by its path. Its new Root Card maps the vault (life, time, branches) calmly, reliably, and beautifully. org.md, every live link to it, and the converter path that could recreate it are gone. The Areas re-root has its own plan, waiting on Bryan's approval.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-t6.1](bob-cli-t6.1.md) | bob-cli learns the vault root | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.2](bob-cli-t6.2.md) | Root Card species, title block, LIFE and TIME rows | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.3](bob-cli-t6.3.md) | Open vault root, and Ctrl+- at the root | ✓ closed | small | 2026-12-02 | 1 | 1 |
+| [bob-cli-t6.4](bob-cli-t6.4.md) | Branches cabinet and Areas absorption on the root | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.5](bob-cli-t6.5.md) | Migrate the live vault from org.md to root.md | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.6](bob-cli-t6.6.md) | Real-app acceptance and visual review | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.7](bob-cli-t6.7.md) | Docs sweep, memory, and skew cleanup | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.8](bob-cli-t6.8.md) | Plan the Areas re-root for Bryan's approval | ◐ in_progress | xlarge | 2026-12-02 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-t6: Vault root: org.md becomes root.md, with a Root Card [in_progress]"]
+    n1["bob-cli-t6.1: bob-cli learns the vault root [in_progress]"]
+    n2["bob-cli-t6.2: Root Card species, title block, LIFE and TIME rows [in_progress]"]
+    n3["bob-cli-t6.3: Open vault root, and Ctrl+- at the root [closed]"]
+    n4["bob-cli-t6.4: Branches cabinet and Areas absorption on the root [in_progress]"]
+    n5["bob-cli-t6.5: Migrate the live vault from org.md to root.md [in_progress]"]
+    n6["bob-cli-t6.6: Real-app acceptance and visual review [in_progress]"]
+    n7["bob-cli-t6.7: Docs sweep, memory, and skew cleanup [in_progress]"]
+    n8["bob-cli-t6.8: Plan the Areas re-root for Bryan's approval [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n1 -.-> n5
+    n1 -.-> n6
+    n2 -.-> n4
+    n3 -.-> n6
+    n4 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n7
+    n7 -.-> n8
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.1/README.md) | [bob-cli-t6.1](bob-cli-t6.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md) | [bob-cli-t6.2](bob-cli-t6.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md) | [bob-cli-t6.3](bob-cli-t6.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.4/README.md) | [bob-cli-t6.4](bob-cli-t6.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.5/README.md) | [bob-cli-t6.5](bob-cli-t6.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md) | [bob-cli-t6.6](bob-cli-t6.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md) | [bob-cli-t6.7](bob-cli-t6.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8/README.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@4fc2d01`](https://github.com/bobs-org/bob-plugins/commit/4fc2d01b77138b323a93a9758e29b3d61e5547c5) | feat(navigation): add open vault root command | [bob-cli-t6.3](bob-cli-t6.3.md) | 2026-12-02 17:29:37 EST |
