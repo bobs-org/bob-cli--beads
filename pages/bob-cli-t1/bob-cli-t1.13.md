@@ -1,0 +1,25 @@
+# Bead: bob-cli-t1.13 — App-memory snapshots for open-task pickers and type menus
+
+[Bead Pages](../README.md) / [bob-cli-t1](README.md) / bob-cli-t1.13
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j0.md) · **Assignee:** `bob-cli-t1.13` · **Size:** medium
+**Created:** 2026-12-02 09:13:16 EST
+**Plan:** [202612/capture\_panel\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md)
+
+## Description
+
+mac-snapshots: extend the CaptureTargetsCache/NoteGotoSnapshotStore pattern to the open-task picker pools (+, :, /) and the empty-query # and = catalogs, so pickers open from memory and bob stays authoritative. Opt into bob's open-first &/~/(( payloads with lazy closed history and an older-bob fallback.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-t1.11](bob-cli-t1.11.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.12](bob-cli-t1.12.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ◐ · ⧖ 2026-12-02
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |

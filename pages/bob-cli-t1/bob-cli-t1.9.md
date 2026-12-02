@@ -1,0 +1,24 @@
+# Bead: bob-cli-t1.9 — Latest-wins lanes, zero-debounce alias handoff, one completion per gesture
+
+[Bead Pages](../README.md) / [bob-cli-t1](README.md) / bob-cli-t1.9
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j0.md) · **Assignee:** `bob-cli-t1.9` · **Size:** medium
+**Created:** 2026-12-02 09:13:16 EST
+**Plan:** [202612/capture\_panel\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md)
+
+## Description
+
+mac-lanes: in bob-mac-capture, run lanes latest-wins (no SIGTERM merely because a newer draft exists) and split background completion work off the keystroke lane. Hand sigil-alias rewrites to analysis with zero debounce, fetch the token-start pool once instead of refetching at the ten sites, and queue a fast Return behind the current parse instead of dropping it.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-t1.10](bob-cli-t1.10.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ◐ · ⧖ 2026-12-02
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.9/README.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 0 |

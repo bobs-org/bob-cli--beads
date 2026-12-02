@@ -1,0 +1,131 @@
+# Bead: bob-cli-t1 — Make the capture panel's keystroke lanes fast and keep them fast
+
+[Bead Pages](../README.md) / bob-cli-t1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j0.md) · **Assignee:** `bob-cli-t1.land`
+**Created:** 2026-12-02 09:13:15 EST
+**Plan:** [202612/capture\_panel\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_panel_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Typing in Bob Mac Capture paints completion rows and settles previews within measured Mac p95 budgets. bob stops rebuilding vault-wide facts and running quadratic scans on every keystroke, commits stop deleting caches, and the panel holds the last good answer instead of blanking or killing slow lanes. A benchmark, CI counter guards, and one decisions record keep it that way.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-t1.1](bob-cli-t1.1.md) | Capture lane benchmark, baseline, and performance runbook | ✓ closed | medium | 2026-12-02 | 1 | 1 |
+| [bob-cli-t1.10](bob-cli-t1.10.md) | Hold the last good card and rows; never spinner-blank per keystroke | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.11](bob-cli-t1.11.md) | Narrow the main-actor keystroke surface in CapturePanelModel | ◐ in_progress | large | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.12](bob-cli-t1.12.md) | Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.13](bob-cli-t1.13.md) | App-memory snapshots for open-task pickers and type menus | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.14](bob-cli-t1.14.md) | Mac acceptance, session gate verdict, and the latency decision record | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.2](bob-cli-t1.2.md) | Mac keystroke signposts and the capture-perf-report script | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.3](bob-cli-t1.3.md) | Linearize the mention scan and scope mention mirrors to the edit | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.4](bob-cli-t1.4.md) | Patch, never delete, the drawer and relation-label caches | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.5](bob-cli-t1.5.md) | One shared request context for capture --dry-run | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.6](bob-cli-t1.6.md) | Cached dependency-task facts and opt-in open-first task payloads | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.7](bob-cli-t1.7.md) | Lean task-bearing target scans for +, :, /, @, and \[\[ | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.8](bob-cli-t1.8.md) | capture-related back under its 50 ms gate with counter guards | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.9](bob-cli-t1.9.md) | Latest-wins lanes, zero-debounce alias handoff, one completion per gesture | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-t1: Make the capture panel's keystroke lanes fast and keep them fast [in_progress]"]
+    n1["bob-cli-t1.1: Capture lane benchmark, baseline, and performance runbook [closed]"]
+    n2["bob-cli-t1.10: Hold the last good card and rows; never spinner-blank per keystroke [in_progress]"]
+    n3["bob-cli-t1.11: Narrow the main-actor keystroke surface in CapturePanelModel [in_progress]"]
+    n4["bob-cli-t1.12: Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show [in_progress]"]
+    n5["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [in_progress]"]
+    n6["bob-cli-t1.14: Mac acceptance, session gate verdict, and the latency decision record [in_progress]"]
+    n7["bob-cli-t1.2: Mac keystroke signposts and the capture-perf-report script [in_progress]"]
+    n8["bob-cli-t1.3: Linearize the mention scan and scope mention mirrors to the edit [in_progress]"]
+    n9["bob-cli-t1.4: Patch, never delete, the drawer and relation-label caches [in_progress]"]
+    n10["bob-cli-t1.5: One shared request context for capture --dry-run [in_progress]"]
+    n11["bob-cli-t1.6: Cached dependency-task facts and opt-in open-first task payloads [in_progress]"]
+    n12["bob-cli-t1.7: Lean task-bearing target scans for +, :, /, @, and [[ [in_progress]"]
+    n13["bob-cli-t1.8: capture-related back under its 50 ms gate with counter guards [in_progress]"]
+    n14["bob-cli-t1.9: Latest-wins lanes, zero-debounce alias handoff, one completion per gesture [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n0 --> n14
+    n1 -.-> n6
+    n1 -.-> n8
+    n1 -.-> n9
+    n2 -.-> n3
+    n2 -.-> n6
+    n3 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n6
+    n7 -.-> n4
+    n7 -.-> n6
+    n7 -.-> n14
+    n8 -.-> n6
+    n8 -.-> n10
+    n8 -.-> n11
+    n9 -.-> n6
+    n9 -.-> n10
+    n10 -.-> n6
+    n11 -.-> n5
+    n11 -.-> n6
+    n11 -.-> n12
+    n12 -.-> n6
+    n12 -.-> n13
+    n13 -.-> n6
+    n14 -.-> n2
+    n14 -.-> n6
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.1/README.md) | [bob-cli-t1.1](bob-cli-t1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11/README.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.12/README.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.4/README.md) | [bob-cli-t1.4](bob-cli-t1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.5/README.md) | [bob-cli-t1.5](bob-cli-t1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.6/README.md) | [bob-cli-t1.6](bob-cli-t1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.8/README.md) | [bob-cli-t1.8](bob-cli-t1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.9/README.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.land/README.md) | [bob-cli-t1](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`5b575c3`](https://github.com/bobs-org/bob-cli/commit/5b575c3d37c702768918772c970297542a8a66e9) | feat(dev): add capture-lane benchmark and Mac/athena baselines | [bob-cli-t1.1](bob-cli-t1.1.md) | 2026-12-02 09:44:20 EST |
