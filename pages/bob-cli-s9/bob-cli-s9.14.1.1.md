@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.14.1](bob-cli-s9.14.1.md) / bob-cli-s9.14.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.md) · **Assignee:** `bob-cli-s9.14.1.1` · **Size:** medium
-**Created:** 2026-12-01 16:48:40 EST
+**Created:** 2026-12-01 16:48:40 EST · **Closed:** 2026-12-01 23:48:30 EST
 **Plan:** [202612/plugin\_background.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_background.md)
 
 <!-- sase:links:start -->
@@ -45,9 +45,11 @@ Raw samples in run order; median; p95:
 
 Sanitized snapshots: file:explicit:55947a093f169e3f3281f396 (JSON) and file:explicit:74e78d53a5955a2f662289a7 (Markdown). Source JSON/Markdown reports remained private (directory 0700, files 0600); privacy flags confirm no absolute private paths, note names/text, errors, or raw profiles in reports.
 
+[2026-12-02T04:48:30Z · bob-cli-s9.14.1.1--b] Verified five independent all-enabled background-only samples from clean e192201 at the frozen 2026-12-01 fixture; retained sanitized JSON/Markdown snapshots file:explicit:55947a093f169e3f3281f396 and file:explicit:74e78d53a5955a2f662289a7; independently recomputed all 11 medians and nearest-rank p95 values and matched Markdown. Load gate passed before every sample. No epic symbols remain; offline dependency-picker smoke proposal was re-keyed to still-open bob-cli-s9.14.1.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

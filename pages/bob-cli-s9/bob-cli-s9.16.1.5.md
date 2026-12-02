@@ -41,7 +41,9 @@ freshness: retain per-note rows and evaluated results, invalidate changed inputs
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.16.1.5][1] | Confirm phase stayed closed after finalizer keep on linked repo | 6 |
+| read-by | [agent:bob-cli-s9.16.1.6--1][2] | Need freshness phase notes on reuse evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md
 
 <!-- sase:referenced-by:end -->

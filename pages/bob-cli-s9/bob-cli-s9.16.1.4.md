@@ -43,8 +43,10 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8--1][1] | Check whether the existing concurrent phase tracks the failures from the package test run | 1 |
 | read-by | [agent:bob-cli-s9.16.1.4--6][2] | Verify the phase evidence note and unresolved artifact links before close | 4 |
+| read-by | [agent:bob-cli-s9.16.1.6--1][3] | Need cycler phase notes on remaining body-read counts | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md
 
 <!-- sase:referenced-by:end -->

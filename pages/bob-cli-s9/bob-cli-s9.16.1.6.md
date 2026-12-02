@@ -24,6 +24,8 @@
 | related | file:explicit:e92356ea51af7465e856e43a | attached via sase artifact create --bead |
 | related | file:explicit:eee59c092a590d731dc49026 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -65,3 +67,15 @@ Sanitized artifacts (privacy flags all false): baseline-replay JSON file:explici
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@7f8543e`](https://github.com/bobs-org/bob-plugins/commit/7f8543e74f86ea86693cd6310248e9f438805a2d) | test(perf): pin navigation warm inventory to zero body reads | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 2026-12-01 23:47:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.16.1.6--1][1] | Need current notes before publishing evidence | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ relation-publish: keep chunked relation reads but suppress scan-only intermediat
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) ◐ · ⧖ 2026-12-01
 
 ## Agents

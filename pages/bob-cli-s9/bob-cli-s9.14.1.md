@@ -23,6 +23,10 @@
 
 Bob plugins share config reads and minute ticks, batch relation scans and burst refreshes, and preserve immediate edits and midnight catch-up with measured lower background cost.
 
+## Notes
+
+[2026-12-02T04:46:39Z · bob-cli-s9.14.1.1--b] REKEYED PROPOSED FOLLOW-UP from bob-cli-s9.14.1.1 note #1 to this still-open epic for land-agent triage: make the dependency-picker gesture smoke deterministic while offline, or provide a local fixture response. The phase note reports two independent post-hotkey runs failing only at dependency-picker-open because the picker remains on app://obsidian.md/index.html after net::ERR_INTERNET_DISCONNECTED. Original evidence refs preserved on the phase note: file:monitor-retained-log:pz4tk12544bk and file:monitor-retained-log:5ce3y1y4m5sw.
+
 ## Agents
 
 | Agent | Bead | Commits |

@@ -35,6 +35,10 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 
 [2026-11-30T16:38:44Z · 1ib--code] DISCOVERED ISSUE: s9.3 added GitHub SSH multiplexing without keepalives, so a dead TCP path can stall every call through the shared master. This breakage-guard tale adds bounded keepalives and connection timeout to the shared host block; no s9.3 follow-up is needed unless verification finds another failure. Source: research:202611/bob_cli_s9_breaking_change_review.md and research:202611/bob_cli_s9_breaking_change_review_followup.md.
 
+[2026-12-02T05:00:09Z · bob-cli-s9.16.1.land] DISCOVERED ISSUE (from bob-cli-s9.16.1 landing; proposed by bob-cli-s9.16.1.1 note #4): the obsidian-perf Markdown summary's operations table is broken. scripts/obsidian-perf.cjs (renderMarkdown, about line 2166 on bob-plugins 7f8543e7) pushes an empty string right after the '| --- | ---: |' separator row, so GFM renders an empty table followed by the operation rows as loose text. Present since 1669f4aa (phase bob-cli-s9.13.1.1) and visible in published reports such as file:explicit:8216570c53c06cbbbaa2e5f4; JSON reports are unaffected. Fix: drop the trailing empty string and add a table-shape assertion for renderMarkdown in scripts/test-obsidian-perf.cjs. It matters for bob-cli-s9.18 before/after acceptance, which publishes these summaries. /sase_new_task search and the one-week sweep found no duplicate; no new task created.
+
+[2026-12-02T05:00:20Z · bob-cli-s9.16.1.land] DISCOVERED ISSUE (from bob-cli-s9.16.1 landing; proposed by bob-cli-s9.16.1.6 note #2): bob-docs lint warns that the bob-plugins page docs/develop/validation.md (mounted as docs/develop/plugins/validation.md) is over the 8000-word develop/ budget at 8548 words. s9 profiler phases grew it: plain word counts are 8311 before 362aa667 (s9.16.1.1), 8586 at 03c68bbe^, 8819 at 03c68bbe, and 8928 at 7f8543e7 (dd116906 and 027874c0 also added text). It is a warning, not a docs-check failure. Fix: split the Obsidian profiler section into its own develop page. /sase_new_task search found no duplicate (bob-cli-nv was a URL gate); no new task created.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -85,7 +89,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 16 |
 | [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.14.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.1.md) | [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-s9.14.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.14.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.14.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.14.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.14.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) | 0 |
@@ -109,7 +113,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-s9.16.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.land/README.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) | [bob-cli-s9.16.1](bob-cli-s9.16.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
 
@@ -170,7 +174,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 30 more commits
+… and 31 more commits
 
 <!-- sase:referenced-by:start -->
 

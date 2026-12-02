@@ -43,7 +43,9 @@ navigation: integrate warm candidates into dependency recovery and dependency an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.16.1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s9.16.1.6--1][2] | Need navigation phase notes on candidate-proportional reads | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md
 
 <!-- sase:referenced-by:end -->
