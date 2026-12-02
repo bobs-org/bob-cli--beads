@@ -34,7 +34,7 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 | [bob-cli-t2.11](bob-cli-t2.11.md) | Mac idle ribbon rings | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
 | [bob-cli-t2.12](bob-cli-t2.12.md) | Mac post-write gap note card | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t2.13](bob-cli-t2.13.md) | Glossary, decision record, and docs seal | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
-| [bob-cli-t2.2](bob-cli-t2.2.md) | Read-time join and day\_span notes | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t2.2](bob-cli-t2.2.md) | Read-time join and day\_span notes | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.3](bob-cli-t2.3.md) | Log Recall gap kind | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.4](bob-cli-t2.4.md) | bob gaps list and note | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t2.5](bob-cli-t2.5.md) | Offer engine and bob gaps offer | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
@@ -53,7 +53,7 @@ flowchart TD
     n3["bob-cli-t2.11: Mac idle ribbon rings [in_progress]"]
     n4["bob-cli-t2.12: Mac post-write gap note card [in_progress]"]
     n5["bob-cli-t2.13: Glossary, decision record, and docs seal [in_progress]"]
-    n6["bob-cli-t2.2: Read-time join and day_span notes [in_progress]"]
+    n6["bob-cli-t2.2: Read-time join and day_span notes [closed]"]
     n7["bob-cli-t2.3: Log Recall gap kind [closed]"]
     n8["bob-cli-t2.4: bob gaps list and note [in_progress]"]
     n9["bob-cli-t2.5: Offer engine and bob gaps offer [in_progress]"]
@@ -103,7 +103,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.11/README.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.12/README.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-t2.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.13/README.md) | [bob-cli-t2.13](bob-cli-t2.13.md) | 0 |
-| [bbugyi200.athena.bob-cli-t2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.2/README.md) | [bob-cli-t2.2](bob-cli-t2.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.2/README.md) | [bob-cli-t2.2](bob-cli-t2.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.3/README.md) | [bob-cli-t2.3](bob-cli-t2.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.4/README.md) | [bob-cli-t2.4](bob-cli-t2.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-t2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.5/README.md) | [bob-cli-t2.5](bob-cli-t2.5.md) | 0 |
@@ -119,6 +119,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`159f5c3`](https://github.com/bobs-org/bob-cli/commit/159f5c36256d82c9d70b2b3fae770586f809139d) | feat(gap-notes): add ## Gaps parser, writer, vectors, config and contract docs | [bob-cli-t2.1](bob-cli-t2.1.md) | 2026-12-02 14:31:08 EST |
 | bob-cli | [`0129441`](https://github.com/bobs-org/bob-cli/commit/01294411aa1c6725fa184604b74452ae6e94591a) | feat(logs)!: add Gap log kind with canonical daily-note scanning | [bob-cli-t2.3](bob-cli-t2.3.md) | 2026-12-02 15:13:19 EST |
+| bob-cli | [`da91b35`](https://github.com/bobs-org/bob-cli/commit/da91b3568bdd44f1b925f7bef7c2755b54a22d8d) | feat(gap-notes): join pins onto day\_span at read time | [bob-cli-t2.2](bob-cli-t2.2.md) | 2026-12-02 15:15:33 EST |
 
 <!-- sase:referenced-by:start -->
 

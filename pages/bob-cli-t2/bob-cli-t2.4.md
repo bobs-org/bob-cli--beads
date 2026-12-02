@@ -13,7 +13,7 @@ cli: add the `bob gaps` group with `list` and `note`, the refusals, TEXT complet
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t2.2](bob-cli-t2.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.2](bob-cli-t2.2.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.5](bob-cli-t2.5.md) ◐ · ⧖ 2026-12-02
 
 ## Agents

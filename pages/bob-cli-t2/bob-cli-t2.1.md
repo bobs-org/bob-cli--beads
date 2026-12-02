@@ -21,7 +21,7 @@ grammar: add `src/native/gap_notes/` with the `## Gaps` parser and row writer, s
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t2.2](bob-cli-t2.2.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.2](bob-cli-t2.2.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
