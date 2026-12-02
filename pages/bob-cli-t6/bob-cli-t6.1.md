@@ -23,7 +23,7 @@ cli-root: one vault-root identity module; period notes expect [[root]] (temporar
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t6.5](bob-cli-t6.5.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t6.5](bob-cli-t6.5.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ◐ · ⧖ 2026-12-02
 
 ## Agents

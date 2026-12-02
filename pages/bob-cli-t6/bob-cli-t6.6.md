@@ -15,7 +15,7 @@ card-proof: test the Root Card and root navigation in an isolated Obsidian with 
 
 - **Depends on:** [bob-cli-t6.1](bob-cli-t6.1.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t6.3](bob-cli-t6.3.md) ✓ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t6.4](bob-cli-t6.4.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.4](bob-cli-t6.4.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t6.7](bob-cli-t6.7.md) ◐ · ⧖ 2026-12-02
 
 ## Agents

@@ -17,6 +17,8 @@
 | related | file:explicit:8b1e3e3d29e9da1068d1903a | attached via sase artifact create --bead |
 | related | file:explicit:b0b1cf7d0ebffcf831676b9c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -35,7 +37,7 @@ card-core: register the path-canonical root species and its ringed medallion til
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t6.4](bob-cli-t6.4.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t6.4](bob-cli-t6.4.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -49,3 +51,15 @@ card-core: register the path-canonical root species and its ringed medallion til
 |---|---|---|---|---|
 | bob-cli | [`f68df80`](https://github.com/bobs-org/bob-cli/commit/f68df80000eda47fd45e831d402adf2932fe31c1) | docs(memory): add Root Card glossary and vault-root path-canonical decision | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:57:41 EST |
 | bob-plugins | [`bob-plugins@a11850c`](https://github.com/bobs-org/bob-plugins/commit/a11850c0de0a99eed59f985038dcede314cf7c71) | feat(ledger-tools): add path-canonical Root Card for root.md | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:58:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t6.2][1] | Need remaining notes and design file path for finish-phase glossary and decision work | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md
+
+<!-- sase:referenced-by:end -->
