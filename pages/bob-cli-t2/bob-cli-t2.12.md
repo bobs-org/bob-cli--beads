@@ -1,0 +1,25 @@
+# Bead: bob-cli-t2.12 — Mac post-write gap note card
+
+[Bead Pages](../README.md) / [bob-cli-t2](README.md) / bob-cli-t2.12
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j6.md) · **Assignee:** `bob-cli-t2.12` · **Size:** medium
+**Created:** 2026-12-02 13:32:21 EST
+**Plan:** [202612/gap\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gap_notes.md)
+
+## Description
+
+mac_card: keep the capture panel open after a write that carries an offer and show the card with USED BEFORE recall and fill-instead.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-t2.11](bob-cli-t2.11.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.3](bob-cli-t2.3.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.6](bob-cli-t2.6.md) ◐ · ⧖ 2026-12-02
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.12/README.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 0 |
