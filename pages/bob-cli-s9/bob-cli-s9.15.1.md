@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/plugin_editor_hot_path.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -42,7 +42,9 @@ Bob editor updates reuse document facts, render visible marks incrementally, and
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.4][1] | Need epic scope for task-marks phase | 1 |
+| read-by | [agent:bob-cli-s9.15.1.7][2] | parent epic scope | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md
 
 <!-- sase:referenced-by:end -->
