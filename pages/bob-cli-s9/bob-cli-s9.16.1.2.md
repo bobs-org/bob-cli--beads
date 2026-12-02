@@ -23,7 +23,7 @@ candidates: add plugin-local source twins for metadata-assisted discovery and bo
 
 - **Depends on:** [bob-cli-s9.16.1.1](bob-cli-s9.16.1.1.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
