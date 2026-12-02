@@ -22,7 +22,7 @@ recall: add the `gap` Log Recall kind sourced from `## Gaps` rows, with vectors 
 - **Depends on:** [bob-cli-t2.1](bob-cli-t2.1.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.12](bob-cli-t2.12.md) ◐ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.7](bob-cli-t2.7.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.7](bob-cli-t2.7.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

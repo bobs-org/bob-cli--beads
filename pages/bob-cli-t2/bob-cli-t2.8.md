@@ -13,7 +13,7 @@ obsidian_prompts: ask after Ctrl+Enter closes and start snippets via `bob gaps o
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t2.7](bob-cli-t2.7.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.7](bob-cli-t2.7.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.9](bob-cli-t2.9.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
