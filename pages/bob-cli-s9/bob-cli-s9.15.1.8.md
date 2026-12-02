@@ -7,6 +7,18 @@
 **Created:** 2026-12-01 16:52:06 EST
 **Plan:** [202612/plugin\_editor\_hot\_path.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:06185f69398eb2e4dda44b77 | attached via sase artifact create --bead |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+<!-- sase:links:end -->
+
 ## Description
 
 editor-acceptance: integrate coverage, prove viewport and selection correctness in real Obsidian, publish before/after measurements, lower CPU and bundle ceilings, and deploy verified builds.
@@ -28,7 +40,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 3 |
 
 ## Commits
 
@@ -36,6 +48,7 @@ editor-acceptance: integrate coverage, prove viewport and selection correctness 
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@027874c`](https://github.com/bobs-org/bob-plugins/commit/027874c055fb90d1153938fb73f2c31cce67af17) | test(perf): expand editor acceptance coverage | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-01 21:32:31 EST |
 | bob-plugins | [`bob-plugins@5c73a03`](https://github.com/bobs-org/bob-plugins/commit/5c73a03db8809d38b89c100fdddf813f98e405ae) | build(task-status-cycler): refresh generated warm candidate bundle | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-01 21:50:15 EST |
+| bob-plugins | [`bob-plugins@b39442f`](https://github.com/bobs-org/bob-plugins/commit/b39442f3d760827b064cce30af7b83fa88abf69c) | perf(editor): calibrate measured update budgets | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-02 01:00:07 EST |
 
 <!-- sase:referenced-by:start -->
 
