@@ -15,7 +15,7 @@ evidence: run integrated gates, compare the real-Obsidian dependency profile and
 
 - **Depends on:** [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) ◐ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

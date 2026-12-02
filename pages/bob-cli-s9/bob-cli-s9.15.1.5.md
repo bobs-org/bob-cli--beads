@@ -33,3 +33,15 @@ link-marks: migrate dependency, BLOCKS, relation, block-fold, task-link, frees, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d9f08fb`](https://github.com/bobs-org/bob-plugins/commit/d9f08fb55e0bfc715fd66172e27288eb67caad73) | feat(ledger-tools): share visible editor mark facts | [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) | 2026-12-01 20:38:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.5][1] | Need the phase scope, design file, notes, and governing decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -36,3 +36,15 @@ candidates: add plugin-local source twins for metadata-assisted discovery and bo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@2381330`](https://github.com/bobs-org/bob-plugins/commit/2381330dac88d41b79418450c281651b0a77d2e0) | feat(deps): add warm candidate reader twins for navigation and cycler | [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) | 2026-12-01 20:39:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.16.1.2][1] | check notes and remaining work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -53,7 +53,7 @@ FROZEN-INPUT A/B RECIPE (evidence phase): (1) Copy ~/bob once into a private sna
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
