@@ -16,6 +16,8 @@
 | related | file:explicit:3e7c8382ada5351168a964ac | attached via sase artifact create --bead |
 | related | file:explicit:b98e4f7433c8bb695489356f | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -83,3 +85,15 @@ Verified: python3 -B scripts/dev/test_bench_capture.py (9 tests); just check-scr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5b575c3`](https://github.com/bobs-org/bob-cli/commit/5b575c3d37c702768918772c970297542a8a66e9) | feat(dev): add capture-lane benchmark and Mac/athena baselines | [bob-cli-t1.1](bob-cli-t1.1.md) | 2026-12-02 09:44:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.1][1] | Need the phase scope, notes, design file, and epic DECISIONS | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.1/README.md
+
+<!-- sase:referenced-by:end -->

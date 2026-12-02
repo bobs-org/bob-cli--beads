@@ -18,7 +18,7 @@ accept: rerun the benchmark and the signpost report on the Mac against the basel
 - **Depends on:** [bob-cli-t1.11](bob-cli-t1.11.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.12](bob-cli-t1.12.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.13](bob-cli-t1.13.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.3](bob-cli-t1.3.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.4](bob-cli-t1.4.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.5](bob-cli-t1.5.md) ◐ · ⧖ 2026-12-02

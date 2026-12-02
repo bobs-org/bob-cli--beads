@@ -15,7 +15,7 @@ mac-lanes: in bob-mac-capture, run lanes latest-wins (no SIGTERM merely because 
 
 - **Blocks:** [bob-cli-t1.10](bob-cli-t1.10.md) ◐ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
