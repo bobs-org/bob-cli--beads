@@ -39,7 +39,9 @@ preview: add synchronous dependent estimates, label metadata, authoritative repo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sd.9.1.3--1][1] | Need the phase scope, design file, and prior notes before finishing verification | 1 |
+| read-by | [agent:bob-cli-sd.9.1.4][2] | Need preview phase close notes for the commit-phase interface | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md
 
 <!-- sase:referenced-by:end -->

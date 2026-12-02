@@ -44,7 +44,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 | [bob-cli-sd.6](bob-cli-sd.6.md) | bob task relate explicit relation gesture command | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.7](bob-cli-sd.7.md) | Mac Capture presents moving closes | ✓ closed | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-sd.8](bob-cli-sd.8.md) | MOVED line across Obsidian recognisers and chips | ✓ closed | medium | 2026-11-30 | 1 | 2 |
-| [bob-cli-sd.9](bob-cli-sd.9.md) | Obsidian config, cue, and bob task relate delegation | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-sd.9](bob-cli-sd.9.md) | Obsidian config, cue, and bob task relate delegation | ✓ closed | large | 2026-11-30 | 1 | 0 |
 
 ## Lineage
 
@@ -72,8 +72,8 @@ flowchart TD
     n19["bob-cli-sd.6.1.2: Ship the transactional relate CLI, completion, and documentation [closed]"]
     n20["bob-cli-sd.7: Mac Capture presents moving closes [closed]"]
     n21["bob-cli-sd.8: MOVED line across Obsidian recognisers and chips [closed]"]
-    n22["bob-cli-sd.9: Obsidian config, cue, and bob task relate delegation [in_progress]"]
-    n23["bob-cli-sd.9.1: Delegate Obsidian moving relation closes to bob [in_progress]"]
+    n22["bob-cli-sd.9: Obsidian config, cue, and bob task relate delegation [closed]"]
+    n23["bob-cli-sd.9.1: Delegate Obsidian moving relation closes to bob [closed]"]
     n24["bob-cli-sd.9.1.1: Parse moving closing-label policies in both plugin consumers [closed]"]
     n25["bob-cli-sd.9.1.2: Supply the task-relate bridge and disk-based Undo snapshots [closed]"]
     n26["bob-cli-sd.9.1.3: Show moving-close consequences and confirmation state [closed]"]
@@ -161,7 +161,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.land/README.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.land/README.md) | [bob-cli-sd](README.md) | 0 |
 
 ## Commits

@@ -19,7 +19,7 @@ plugins-lines: teach every JS managed-line recogniser and twin about MOVED, exem
 
 - **Depends on:** [bob-cli-sd.1](bob-cli-sd.1.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.10](bob-cli-sd.10.md) ◐ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-sd.9](bob-cli-sd.9.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-sd.9](bob-cli-sd.9.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
