@@ -33,3 +33,15 @@ clip-records: `%c` on record create and update parent lines files into `## Notes
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8bfc5d2`](https://github.com/bobs-org/bob-cli/commit/8bfc5d2106fdc3e0df6fe6ab00c3af39b526b83a) | feat(capture): support clips in record notes | [bob-cli-sr.10](bob-cli-sr.10.md) | 2026-12-02 03:46:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.10][1] | Need the phase scope, prior notes, and design file before continuing assigned work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.10/README.md
+
+<!-- sase:referenced-by:end -->
