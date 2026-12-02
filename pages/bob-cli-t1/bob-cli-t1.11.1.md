@@ -1,0 +1,18 @@
+# Bead: bob-cli-t1.11.1 — Narrow CapturePanelModel's keystroke work
+
+[Bead Pages](../README.md) / [bob-cli-t1.11](bob-cli-t1.11.md) / bob-cli-t1.11.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) · **Assignee:** `bob-cli-t1.11.1.land`
+**Created:** 2026-12-02 14:06:07 EST
+**Plan:** [202612/capture\_main\_actor.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md)
+
+## Description
+
+CapturePanelModel updates only the views that consume each keystroke result, keeps exact cached draft text, and prepares completion and picker presentations away from the main actor without changing capture behavior.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |

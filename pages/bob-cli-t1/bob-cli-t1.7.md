@@ -27,13 +27,19 @@ link-lanes: give capture_link_tasks::discover and route completion a lean target
 
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.8](bob-cli-t1.8.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.8](bob-cli-t1.8.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d6bbf9b`](https://github.com/bobs-org/bob-cli/commit/d6bbf9bdbda99702ba4ca46a8a8fd067be12f1f9) | feat(capture): add link-lanes scan with cached wikilink index | [bob-cli-t1.7](bob-cli-t1.7.md) | 2026-12-02 13:35:46 EST |
 
 <!-- sase:referenced-by:start -->
 
