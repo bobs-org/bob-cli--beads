@@ -20,10 +20,22 @@ mac-snapshots: extend the CaptureTargetsCache/NoteGotoSnapshotStore pattern to t
 - **Depends on:** [bob-cli-t1.11](bob-cli-t1.11.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.12](bob-cli-t1.12.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.6--2][1] | Confirm the capture parser open-first contract handoff note before closing related phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.6.md
+
+<!-- sase:referenced-by:end -->

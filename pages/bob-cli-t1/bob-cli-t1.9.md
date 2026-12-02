@@ -27,7 +27,15 @@ mac-lanes: in bob-mac-capture, run lanes latest-wins (no SIGTERM merely because 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.9.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.9.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 3 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@bb97702`](https://github.com/bobs-org/bob-mac-capture/commit/bb9770227529d69089c93871944d2aeefdc42500) | feat(capture): keep in-flight lanes and fetch one token-start pool | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 10:38:52 EST |
+| bob-mac-capture | [`bob-mac-capture@1210957`](https://github.com/bobs-org/bob-mac-capture/commit/1210957ed313a212c13e5e5266a33e8428f09d26) | fix(capture): resume cancelled lane waiters and fetch token-start pools once | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 11:46:40 EST |
+| bob-mac-capture | [`bob-mac-capture@d08be92`](https://github.com/bobs-org/bob-mac-capture/commit/d08be92bea619bc5bf5fd0d2e3ac259eb21ba652) | fix(capture): seed picker filter when Bob's token-start query is empty | [bob-cli-t1.9](bob-cli-t1.9.md) | 2026-12-02 12:39:14 EST |
 
 <!-- sase:referenced-by:start -->
 

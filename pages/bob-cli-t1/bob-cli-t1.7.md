@@ -14,7 +14,7 @@ link-lanes: give capture_link_tasks::discover and route completion a lean target
 ## Dependencies
 
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.8](bob-cli-t1.8.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
