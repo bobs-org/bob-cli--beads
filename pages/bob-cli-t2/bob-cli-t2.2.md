@@ -21,7 +21,7 @@ join: join note pins to the day_span engine's gaps at read time, publish notes a
 
 - **Depends on:** [bob-cli-t2.1](bob-cli-t2.1.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t2.11](bob-cli-t2.11.md) ◐ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.4](bob-cli-t2.4.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.4](bob-cli-t2.4.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -34,3 +34,15 @@ join: join note pins to the day_span engine's gaps at read time, publish notes a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`da91b35`](https://github.com/bobs-org/bob-cli/commit/da91b3568bdd44f1b925f7bef7c2755b54a22d8d) | feat(gap-notes): join pins onto day\_span at read time | [bob-cli-t2.2](bob-cli-t2.2.md) | 2026-12-02 15:15:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.2][1] | Need the phase scope, design file, notes, and remaining work | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.2/README.md
+
+<!-- sase:referenced-by:end -->

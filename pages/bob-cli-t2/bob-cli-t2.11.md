@@ -11,6 +11,10 @@
 
 mac_ribbon: decode gap segment notes in Bob Mac Capture and draw the hollow ring and noted count on the idle day ribbon.
 
+## Notes
+
+[2026-12-02T20:25:42Z · bob-cli-t2.11] PROPOSED FOLLOW-UP: Bring the existing Bob Mac Capture docs word-budget failures back under their caps — docs-check is blocked by unrelated pages at 9,268/8,000, 6,044/6,000, 6,017/6,000, and 6,095/6,000 words; none is idle-agenda.md.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-t2.12](bob-cli-t2.12.md) ◐ · ⧖ 2026-12-02
@@ -20,4 +24,4 @@ mac_ribbon: decode gap segment notes in Bob Mac Capture and draw the hollow ring
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.11/README.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 0 |

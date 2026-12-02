@@ -35,3 +35,15 @@ recall: add the `gap` Log Recall kind sourced from `## Gaps` rows, with vectors 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0129441`](https://github.com/bobs-org/bob-cli/commit/01294411aa1c6725fa184604b74452ae6e94591a) | feat(logs)!: add Gap log kind with canonical daily-note scanning | [bob-cli-t2.3](bob-cli-t2.3.md) | 2026-12-02 15:13:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.3/README.md
+
+<!-- sase:referenced-by:end -->
