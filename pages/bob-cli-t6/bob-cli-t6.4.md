@@ -13,7 +13,7 @@ card-cabinets: add the derived Branches cabinet with the exactly-once rule, let 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t6.2](bob-cli-t6.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.2](bob-cli-t6.2.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
