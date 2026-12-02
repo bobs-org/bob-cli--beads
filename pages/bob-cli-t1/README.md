@@ -36,7 +36,7 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 | [bob-cli-t1.2](bob-cli-t1.2.md) | Mac keystroke signposts and the capture-perf-report script | ✓ closed | small | 2026-12-02 | 1 | 0 |
 | [bob-cli-t1.3](bob-cli-t1.3.md) | Linearize the mention scan and scope mention mirrors to the edit | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.4](bob-cli-t1.4.md) | Patch, never delete, the drawer and relation-label caches | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t1.5](bob-cli-t1.5.md) | One shared request context for capture --dry-run | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.5](bob-cli-t1.5.md) | One shared request context for capture --dry-run | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.6](bob-cli-t1.6.md) | Cached dependency-task facts and opt-in open-first task payloads | ◐ in_progress | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.7](bob-cli-t1.7.md) | Lean task-bearing target scans for +, :, /, @, and \[\[ | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t1.8](bob-cli-t1.8.md) | capture-related back under its 50 ms gate with counter guards | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
@@ -56,7 +56,7 @@ flowchart TD
     n7["bob-cli-t1.2: Mac keystroke signposts and the capture-perf-report script [closed]"]
     n8["bob-cli-t1.3: Linearize the mention scan and scope mention mirrors to the edit [closed]"]
     n9["bob-cli-t1.4: Patch, never delete, the drawer and relation-label caches [closed]"]
-    n10["bob-cli-t1.5: One shared request context for capture --dry-run [in_progress]"]
+    n10["bob-cli-t1.5: One shared request context for capture --dry-run [closed]"]
     n11["bob-cli-t1.6: Cached dependency-task facts and opt-in open-first task payloads [in_progress]"]
     n12["bob-cli-t1.7: Lean task-bearing target scans for +, :, /, @, and [[ [in_progress]"]
     n13["bob-cli-t1.8: capture-related back under its 50 ms gate with counter guards [in_progress]"]
@@ -117,7 +117,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.4/README.md) | [bob-cli-t1.4](bob-cli-t1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.5/README.md) | [bob-cli-t1.5](bob-cli-t1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.5/README.md) | [bob-cli-t1.5](bob-cli-t1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.6.md) | [bob-cli-t1.6](bob-cli-t1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.8/README.md) | [bob-cli-t1.8](bob-cli-t1.8.md) | 0 |
@@ -132,3 +132,4 @@ flowchart TD
 | bob-cli | [`cbf6980`](https://github.com/bobs-org/bob-cli/commit/cbf6980a4a92ff5d7feb9fc8f78dc1c556b4779c) | perf(capture): retain touched cache facts across writes | [bob-cli-t1.4](bob-cli-t1.4.md) | 2026-12-02 10:17:57 EST |
 | bob-cli | [`4c25ad6`](https://github.com/bobs-org/bob-cli/commit/4c25ad6d1821ea47e5b4a1a1004fdafcb769a572) | perf(capture): scale mention scan and dependency graph linearly | [bob-cli-t1.3](bob-cli-t1.3.md) | 2026-12-02 10:40:46 EST |
 | bob-cli | [`c8974a5`](https://github.com/bobs-org/bob-cli/commit/c8974a5f3220e8a3145d6fbbd71804de8c347d15) | feat(capture): cache dependency facts and add open-first results | [bob-cli-t1.6](bob-cli-t1.6.md) | 2026-12-02 11:35:11 EST |
+| bob-cli | [`4bba352`](https://github.com/bobs-org/bob-cli/commit/4bba352171b7a122276a72a31aeaaaed0f6d0cee) | perf(capture): share one request context for capture --dry-run | [bob-cli-t1.5](bob-cli-t1.5.md) | 2026-12-02 11:43:58 EST |
