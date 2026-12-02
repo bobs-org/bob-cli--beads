@@ -35,3 +35,15 @@ navigation: integrate warm candidates into dependency recovery and dependency an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ddcd116`](https://github.com/bobs-org/bob-plugins/commit/ddcd116b2b14871132b25b96dabd3828efaf6fbd) | feat(nav): integrate warm candidates into dependency recovery and stage fallbacks | [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) | 2026-12-01 21:03:24 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.16.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md
+
+<!-- sase:referenced-by:end -->

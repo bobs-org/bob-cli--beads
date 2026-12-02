@@ -20,4 +20,10 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.4/README.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ecefecb`](https://github.com/bobs-org/bob-plugins/commit/ecefecbdaf8a59f4f0759e73426e00f7d04631a6) | feat(task-status-cycler): integrate warm candidate discovery | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2026-12-01 21:06:15 EST |
