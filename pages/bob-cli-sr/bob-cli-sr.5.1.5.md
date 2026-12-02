@@ -13,7 +13,7 @@ clip-grammar-cutover: remove the grammar-40 ownership adapter, make percent-c Co
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

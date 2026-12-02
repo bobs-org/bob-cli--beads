@@ -277,7 +277,7 @@ flowchart TD
     n12["bob-cli-sr.5.1.1: Prepare plural clip storage and atomic persistence [closed]"]
     n13["bob-cli-sr.5.1.2: Prepare line-owned parsing behind the grammar-40 adapter [closed]"]
     n14["bob-cli-sr.5.1.3: Place clip sites in task and ordinary note blocks [closed]"]
-    n15["bob-cli-sr.5.1.4: Finish existing notebook and fan-out paths and per-site output [in_progress]"]
+    n15["bob-cli-sr.5.1.4: Finish existing notebook and fan-out paths and per-site output [closed]"]
     n16["bob-cli-sr.5.1.5: Activate grammar 41 and verify the complete public contract [in_progress]"]
     n17["bob-cli-sr.6: Clips on existing tasks, links, and fan-out [in_progress]"]
     n18["bob-cli-sr.7: Clips throughout notebooks [in_progress]"]
@@ -347,7 +347,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.land/README.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | [bob-cli-sr.6](bob-cli-sr.6.md) | 0 |
@@ -366,6 +366,7 @@ flowchart TD
 | bob-cli | [`729ae77`](https://github.com/bobs-org/bob-cli/commit/729ae779e158b1c0faea96efd8b9403ec422acd4) | feat(capture): support plural clip plans with shared save and rollback | [bob-cli-sr.5.1.1](bob-cli-sr.5.1.1.md) | 2026-12-01 15:25:32 EST |
 | bob-cli | [`cb610dd`](https://github.com/bobs-org/bob-cli/commit/cb610dd733901afd0b4029a032a8e6bd0c5e173d) | feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter | [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) | 2026-12-01 17:24:49 EST |
 | bob-cli | [`c02481d`](https://github.com/bobs-org/bob-cli/commit/c02481d9f4101fed1881e294bf1870f578ff940e) | feat(capture): place line-owned clip sites in task and note blocks | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 2026-12-01 19:01:35 EST |
+| bob-cli | [`716b617`](https://github.com/bobs-org/bob-cli/commit/716b617a8894c2324ebb0c3b3f112b61858cc727) | feat(capture): adapt remaining clip writers to shared site machinery | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 2026-12-01 20:33:28 EST |
 
 <!-- sase:referenced-by:start -->
 

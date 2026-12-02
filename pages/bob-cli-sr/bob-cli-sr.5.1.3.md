@@ -24,7 +24,7 @@ clip-block-assembly: make the task and ordinary-note planners consume effective 
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.5.1.2](bob-cli-sr.5.1.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -37,3 +37,15 @@ clip-block-assembly: make the task and ordinary-note planners consume effective 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c02481d`](https://github.com/bobs-org/bob-cli/commit/c02481d9f4101fed1881e294bf1870f578ff940e) | feat(capture): place line-owned clip sites in task and note blocks | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 2026-12-01 19:01:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.5.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md
+
+<!-- sase:referenced-by:end -->
