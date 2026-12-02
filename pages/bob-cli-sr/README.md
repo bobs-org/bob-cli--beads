@@ -245,7 +245,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sr.1](bob-cli-sr.1.md) | One clip placement resolver behind every surface | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.10](bob-cli-sr.10.md) | Clips in record notes | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
-| [bob-cli-sr.11](bob-cli-sr.11.md) | The clip you previewed is the clip you capture | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.11](bob-cli-sr.11.md) | The clip you previewed is the clip you capture | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.12](bob-cli-sr.12.md) | Every clip names its destination | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.13](bob-cli-sr.13.md) | Bob Mac Capture clip targets, grouped cards, and clip\_changed | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.14](bob-cli-sr.14.md) | Record the line-owned clip rule in memory | ◐ in_progress | small | 2026-12-01 | 1 | 0 |
@@ -265,7 +265,7 @@ flowchart TD
     n0["bob-cli-sr: Line-owned %c: the clipboard lands where you type it [in_progress]"]
     n1["bob-cli-sr.1: One clip placement resolver behind every surface [closed]"]
     n2["bob-cli-sr.10: Clips in record notes [in_progress]"]
-    n3["bob-cli-sr.11: The clip you previewed is the clip you capture [in_progress]"]
+    n3["bob-cli-sr.11: The clip you previewed is the clip you capture [closed]"]
     n4["bob-cli-sr.12: Every clip names its destination [in_progress]"]
     n5["bob-cli-sr.13: Bob Mac Capture clip targets, grouped cards, and clip_changed [in_progress]"]
     n6["bob-cli-sr.14: Record the line-owned clip rule in memory [in_progress]"]
@@ -336,7 +336,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-sr.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md) | [bob-cli-sr.1](bob-cli-sr.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.10/README.md) | [bob-cli-sr.10](bob-cli-sr.10.md) | 0 |
-| [bbugyi200.apollo.bob-cli-sr.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md) | [bob-cli-sr.11](bob-cli-sr.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md) | [bob-cli-sr.11](bob-cli-sr.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md) | [bob-cli-sr.12](bob-cli-sr.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | [bob-cli-sr.13](bob-cli-sr.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | [bob-cli-sr.14](bob-cli-sr.14.md) | 0 |
@@ -372,6 +372,7 @@ flowchart TD
 | bob-cli | [`aa8c801`](https://github.com/bobs-org/bob-cli/commit/aa8c801a5e8692cbf6168501c53b982ad5b00a91) | fix(capture): stop notebook child-line %c duplicating onto the parent | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:30:27 EST |
 | bob-cli | [`c9a7d72`](https://github.com/bobs-org/bob-cli/commit/c9a7d72cec3e10302476debf6db04ac11c1d275d) | docs(capture): finish grammar-41 clip help and docs | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:31:33 EST |
 | bob-cli--plans | [`bob-cli--plans@4d31557`](https://github.com/bobs-org/bob-cli--plans/commit/4d31557a0e48fa11a05cc8b9e7a68d4469c52ef1) | chore: mark capture\_clip\_grammar\_41 plan done | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:33:55 EST |
+| bob-cli | [`a218a17`](https://github.com/bobs-org/bob-cli/commit/a218a17710f44e4de1ee033f091e81f144e55fcd) | feat(capture): guard clipboard captures against stale previews | [bob-cli-sr.11](bob-cli-sr.11.md) | 2026-12-02 02:56:21 EST |
 
 <!-- sase:referenced-by:start -->
 
