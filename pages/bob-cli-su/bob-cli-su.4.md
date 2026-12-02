@@ -26,10 +26,11 @@ mac-apply-peel: in bob-mac-capture, decode `auto_apply` and `accelerator`. Apply
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@e745a3e`](https://github.com/bobs-org/bob-mac-capture/commit/e745a3e955da771015db54bf8708cc14076e6a14) | feat(capture): apply unique-prefix type expansion in the Mac panel | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 19:33:43 EST |
+| bob-mac-capture | [`bob-mac-capture@167675c`](https://github.com/bobs-org/bob-mac-capture/commit/167675c795539200c6aac91b2f94bf14bd32a75d) | test(capture): stop the Command-Z expansion test popping an empty undo group | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 20:27:42 EST |
