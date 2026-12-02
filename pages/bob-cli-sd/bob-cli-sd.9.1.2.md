@@ -18,7 +18,7 @@ bridge: add ledger api.taskRelate v1, capability detection, planned write paths 
 ## Dependencies
 
 - **Depends on:** [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -76,8 +76,8 @@ flowchart TD
     n23["bob-cli-sd.9.1: Delegate Obsidian moving relation closes to bob [in_progress]"]
     n24["bob-cli-sd.9.1.1: Parse moving closing-label policies in both plugin consumers [closed]"]
     n25["bob-cli-sd.9.1.2: Supply the task-relate bridge and disk-based Undo snapshots [closed]"]
-    n26["bob-cli-sd.9.1.3: Show moving-close consequences and confirmation state [in_progress]"]
-    n27["bob-cli-sd.9.1.4: Complete moving-label delegation and integration coverage [in_progress]"]
+    n26["bob-cli-sd.9.1.3: Show moving-close consequences and confirmation state [closed]"]
+    n27["bob-cli-sd.9.1.4: Complete moving-label delegation and integration coverage [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -160,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | [bob-cli-sd.9.1.1](bob-cli-sd.9.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.land/README.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.land/README.md) | [bob-cli-sd](README.md) | 0 |
 
@@ -193,6 +193,7 @@ flowchart TD
 | bob-cli | [`7a8834c`](https://github.com/bobs-org/bob-cli/commit/7a8834c7df0e347bb2c41b50d1618ca9fc5b1065) | feat(tasks): emit planned\_paths and write\_images on task relate JSON | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:48:58 EST |
 | bob-plugins | [`bob-plugins@572e833`](https://github.com/bobs-org/bob-plugins/commit/572e83369d92c111e539188cc7c9aa08e7053acd) | feat(plugins): add taskRelate API and disk Undo snapshots | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2026-12-01 17:49:54 EST |
 | bob-plugins | [`bob-plugins@05cb6f0`](https://github.com/bobs-org/bob-plugins/commit/05cb6f08e9e0ce6cf978941c887e4b551df9bfa2) | feat(navigation): preview moving-close consequences | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 2026-12-01 18:44:47 EST |
+| bob-cli | [`253ea95`](https://github.com/bobs-org/bob-cli/commit/253ea959b7a21c56469e046df5f75a9f60acdbf2) | docs(task-relations): mark Obsidian moving-label delegation as implemented | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:12:32 EST |
 
 <!-- sase:referenced-by:start -->
 
