@@ -39,7 +39,9 @@ shared-config: replace all eighteen synchronous config.yml read sites and duplic
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.14.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s9.14.1.3][2] | Check predecessor shared-config notes for landed work this phase depends on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -33,3 +33,15 @@ relation-publish: keep chunked relation reads but suppress scan-only intermediat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@33490e2`](https://github.com/bobs-org/bob-plugins/commit/33490e2e64e2d69011af008809572895b8f1be5a) | perf(ledger-tools): publish the initial relation scan once | [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) | 2026-12-02 00:23:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.14.1.3][1] | Confirm the phase bead stayed closed after finalizer keep on the linked repo | 6 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md
+
+<!-- sase:referenced-by:end -->
