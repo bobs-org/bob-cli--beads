@@ -72,7 +72,7 @@ Verified: python3 -B scripts/dev/test_bench_capture.py (9 tests); just check-scr
 
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.3](bob-cli-t1.3.md) ◐ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.4](bob-cli-t1.4.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.4](bob-cli-t1.4.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
