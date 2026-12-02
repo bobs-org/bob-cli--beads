@@ -46,9 +46,11 @@ mac-clip-destinations: in bob-mac-capture, decode `clips[]` and block-row `clip`
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.12][1] | Check downstream Mac phase expectations for block-row clip provenance | 1 |
-| read-by | [agent:h7][2] | Check status of in-progress phases for the %c user guide | 1 |
+| read-by | [agent:bob-cli-sr.13][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:h7][3] | Check status of in-progress phases for the %c user guide | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
 
 <!-- sase:referenced-by:end -->

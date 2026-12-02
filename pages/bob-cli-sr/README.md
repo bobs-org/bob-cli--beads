@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-sr
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.72.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.72.linker.w0.md) · **Assignee:** `bob-cli-sr.land`
-**Created:** 2026-12-01 12:12:52 EST
+**Created:** 2026-12-01 12:12:52 EST · **Closed:** 2026-12-02 17:32:25 EST
 **Plan:** [202612/capture\_clip\_line\_owned.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_clip_line_owned.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md
 
@@ -233,7 +233,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 [m[31m-        true,
 [m[31m-
 
-… and 14250 more characters
+… and 18349 more characters
 
 ## Attachments
 
@@ -262,7 +262,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-sr: Line-owned %c: the clipboard lands where you type it [in_progress]"]
+    n0["bob-cli-sr: Line-owned %c: the clipboard lands where you type it [closed]"]
     n1["bob-cli-sr.1: One clip placement resolver behind every surface [closed]"]
     n2["bob-cli-sr.10: Clips in record notes [closed]"]
     n3["bob-cli-sr.11: The clip you previewed is the clip you capture [closed]"]
@@ -354,7 +354,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | [bob-cli-sr.9](bob-cli-sr.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.land/README.md) | [bob-cli-sr](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.land.md) | [bob-cli-sr](README.md) | 1 |
 
 ## Commits
 
@@ -382,6 +382,7 @@ flowchart TD
 | bob-cli | [`7959344`](https://github.com/bobs-org/bob-cli/commit/7959344f09197d549454005f3a304a0337fef2d0) | docs(memory): record the line-owned %c clip decision | [bob-cli-sr.14](bob-cli-sr.14.md) | 2026-12-02 10:02:42 EST |
 | bob-cli | [`c45aaa5`](https://github.com/bobs-org/bob-cli/commit/c45aaa5fe34de84b31478c3730e01fe123da1b63) | feat(capture): name every clip's destination and stamp clip provenance on block rows | [bob-cli-sr.12](bob-cli-sr.12.md) | 2026-12-02 12:44:38 EST |
 | bob-mac-capture | [`bob-mac-capture@4fedae8`](https://github.com/bobs-org/bob-mac-capture/commit/4fedae8c4d5a6e27ba73e1b2d1c305ccca224fe3) | feat(capture): name clip targets, group clip sites, and guard stale clipboards | [bob-cli-sr.13](bob-cli-sr.13.md) | 2026-12-02 15:03:15 EST |
+| bob-cli | [`07aef50`](https://github.com/bobs-org/bob-cli/commit/07aef50cf7b6a43fd446e90111f8cb04ae4ca233) | fix(capture): land line-owned %c with shared destinations and clip rows | [bob-cli-sr](README.md) | 2026-12-02 17:34:32 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -391,14 +392,16 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.1][1] | check epic scope | 1 |
 | read-by | [agent:bob-cli-sr.12][2] | check epic notes for phase guidance | 1 |
-| read-by | [agent:bob-cli-sr.8][3] | Need epic scope for phase 8 | 1 |
-| read-by | [agent:bob-cli-sr.9][4] | Need parent epic scope, sibling phases, and whether earlier clip-worklogs work is recorded | 1 |
-| read-by | [agent:h7][5] | Context for writing a %c capture-panel user guide | 2 |
+| read-by | [agent:bob-cli-sr.13][3] | Need epic children status for mac-clip-destinations | 1 |
+| read-by | [agent:bob-cli-sr.8][4] | Need epic scope for phase 8 | 1 |
+| read-by | [agent:bob-cli-sr.9][5] | Need parent epic scope, sibling phases, and whether earlier clip-worklogs work is recorded | 1 |
+| read-by | [agent:h7][6] | Context for writing a %c capture-panel user guide | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.12/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.13/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
 
 <!-- sase:referenced-by:end -->
