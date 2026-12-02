@@ -39,3 +39,15 @@ mentions: compute per-file derivations once in task_relations/mentions.rs (comme
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4c25ad6`](https://github.com/bobs-org/bob-cli/commit/4c25ad6d1821ea47e5b4a1a1004fdafcb769a572) | perf(capture): scale mention scan and dependency graph linearly | [bob-cli-t1.3](bob-cli-t1.3.md) | 2026-12-02 10:40:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md
+
+<!-- sase:referenced-by:end -->

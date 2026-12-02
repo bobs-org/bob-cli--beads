@@ -33,7 +33,7 @@ mac-signposts: in bob-mac-capture, add the missing signpost spans (completion pe
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.12](bob-cli-t1.12.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.12](bob-cli-t1.12.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.9](bob-cli-t1.9.md) ◐ · ⧖ 2026-12-02
 
