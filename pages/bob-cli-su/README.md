@@ -27,6 +27,8 @@ In the capture panel, typing the shortest unique prefix of a configured task typ
 
 [2026-12-01T23:38:27Z · bob-cli-sq.land] DISCOVERED ISSUE (from bob-cli-sq landing, 2026-12-01; first reported as bob-cli-sq.7 note #4): cargo test is red on bob-cli origin/master 5b458653 since e812f1b1 'feat(capture)!: close Pomodoro-name minting to configured types' (SASE_BEAD bob-cli-su.1). Failing lib tests: native::capture::tests::assembly::{completed_multiword_reuse_keeps_spelling, exact_name_literal_creates_exact_spelling, named_pomodoro_creation_ignores_cancelled_nested_and_fenced_entries, named_pomodoro_link_creates_in_empty_and_crlf_sections, named_pomodoro_link_creates_placeholder_on_no_open_match} and native::capture_pomodoro_name::tests::{dry_run_returns_the_plan_without_writing, names_a_placeholder_with_a_plus_and_returns_a_selectable_slug, names_a_placeholder_on_an_lf_note_and_returns_the_updated_ref, names_a_crlf_note_without_touching_other_bytes, recovers_a_shifted_line_and_repairs_an_untypeable_name}. Each refuses with code pomodoro_name_not_configured, e.g. '`DEEP WORK` is not one of your types; add DEEP WORK under `types:` in ~/.config/bob/config.yml'. The tests mint names (DEEP WORK, BUGS, C++, REAL, ...) that their fixtures do not configure, and they read the host ~/.config/bob/config.yml rather than an isolated BOB_CONFIG_FILE. sq.7 also saw 2 CLI tests minting FRESH / #deep-work fail the same way.
 
+[2026-12-02T02:20:40Z · bob-cli-sd.9.1.land] DISCOVERED ISSUE: (corroboration from bob-cli-sd.9.1 landing, 2026-12-01) just check on 253ea959 still fails the same 10 lib + 2 CLI pomodoro_name_not_configured tests recorded in note #1 after rustfmt of tests/cli/task_relate.rs. Isolated rerun of native::capture::tests::assembly::named_pomodoro_link_creates_in_empty_and_crlf_sections failed with `#deep-work` not in ~/.config/bob/config.yml even with HOME isolated. capture_stale_strict_key_allows_session_starts (FRESH vs types.NEWT) and capture_task_toggle_batch_uses_staged_snapshots_and_rolls_back (#deep-work vs types.DEEP WORK) fail against their own temp configs. Clippy passed; task_relate tests were not among the failures. No new task filed because this belongs to bob-cli-su.1.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -35,7 +37,7 @@ In the capture panel, typing the shortest unique prefix of a configured task typ
 | [bob-cli-su.2](bob-cli-su.2.md) | Additive auto\_apply and accelerator on capture-complete | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-su.3](bob-cli-su.3.md) | Obsidian Pomodoro pickers stop offering non-type names | ✓ closed | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-su.4](bob-cli-su.4.md) | Mac applies auto\_apply, peels on Backspace, and guards Return | ✓ closed | medium | 2026-12-01 | 1 | 2 |
-| [bob-cli-su.5](bob-cli-su.5.md) | Mac armed-expansion keys and accelerator underlines | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-su.5](bob-cli-su.5.md) | Mac armed-expansion keys and accelerator underlines | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
 
 ## Lineage
 
@@ -66,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-su.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.2/README.md) | [bob-cli-su.2](bob-cli-su.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.5/README.md) | [bob-cli-su.5](bob-cli-su.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.land/README.md) | [bob-cli-su](README.md) | 0 |
 
 ## Commits
@@ -77,3 +79,4 @@ flowchart TD
 | bob-cli | [`e440758`](https://github.com/bobs-org/bob-cli/commit/e440758ab82158d9a9e68ef5bb5146b3bb583376) | feat(capture): add guarded configured-type auto-apply | [bob-cli-su.2](bob-cli-su.2.md) | 2026-12-01 17:13:21 EST |
 | bob-mac-capture | [`bob-mac-capture@e745a3e`](https://github.com/bobs-org/bob-mac-capture/commit/e745a3e955da771015db54bf8708cc14076e6a14) | feat(capture): apply unique-prefix type expansion in the Mac panel | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 19:33:43 EST |
 | bob-mac-capture | [`bob-mac-capture@167675c`](https://github.com/bobs-org/bob-mac-capture/commit/167675c795539200c6aac91b2f94bf14bd32a75d) | test(capture): stop the Command-Z expansion test popping an empty undo group | [bob-cli-su.4](bob-cli-su.4.md) | 2026-12-01 20:27:42 EST |
+| bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:01 EST |

@@ -11,6 +11,10 @@
 
 mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts the type lead or is consumed. A Return grace window applies. Remaining name letters are absorbed on `=`/`x=` only, and one redundant Space on `#`. Underline each menu row's accelerator, update the docs, and gate on exact-SHA macOS CI.
 
+## Notes
+
+[2026-12-02T02:26:14Z · bob-cli-su.5] Portable CaptureCore tests passed (3002, 0 failures). bob-cli docs-check passed. epic-symbols empty. Mac host was offline so AppKit typecheck-tests is unverified. Remaining: Scripts/macos-ci-check on the Mac tree, then close this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-su.4](bob-cli-su.4.md) ✓ · ⧖ 2026-12-01
@@ -19,4 +23,10 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.5/README.md) | [bob-cli-su.5](bob-cli-su.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:01 EST |
