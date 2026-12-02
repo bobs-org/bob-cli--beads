@@ -31,3 +31,15 @@ clip-expectation: capture JSON reports `clip_sha256` over the clipboard values a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a218a17`](https://github.com/bobs-org/bob-cli/commit/a218a17710f44e4de1ee033f091e81f144e55fcd) | feat(capture): guard clipboard captures against stale previews | [bob-cli-sr.11](bob-cli-sr.11.md) | 2026-12-02 02:56:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.11][1] | Review this phase bead's recorded notes before coding | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md
+
+<!-- sase:referenced-by:end -->

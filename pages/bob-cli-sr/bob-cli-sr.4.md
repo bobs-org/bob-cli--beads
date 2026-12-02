@@ -24,13 +24,7 @@ mac-preview-rows: in bob-mac-capture, prefer `preview_rows` over stitching, rend
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@5315550`](https://github.com/bobs-org/bob-mac-capture/commit/53155504cd0882fe6411fadba06bdc131efb3d52) | feat(mac-capture): render preview rows and coded refusals once | [bob-cli-sr.4](bob-cli-sr.4.md) | 2026-12-01 15:41:20 EST |
+| [bbugyi200.apollo.bob-cli-sr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.4.md) | [bob-cli-sr.4](bob-cli-sr.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
