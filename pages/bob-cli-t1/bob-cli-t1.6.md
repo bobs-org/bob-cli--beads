@@ -28,4 +28,11 @@ task-facts: back capture_dependency_tasks::discover (&, ~, *, !, ((, closed Go T
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.6.md) | [bob-cli-t1.6](bob-cli-t1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.6.md) | [bob-cli-t1.6](bob-cli-t1.6.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c8974a5`](https://github.com/bobs-org/bob-cli/commit/c8974a5f3220e8a3145d6fbbd71804de8c347d15) | feat(capture): cache dependency facts and add open-first results | [bob-cli-t1.6](bob-cli-t1.6.md) | 2026-12-02 11:35:11 EST |
+| bob-cli | [`73ad962`](https://github.com/bobs-org/bob-cli/commit/73ad962f2f8c3b3eea8aa9cf65fbfeed81aca8fb) | test(capture): tolerate cache write contention in warm-cache test | [bob-cli-t1.6](bob-cli-t1.6.md) | 2026-12-02 12:18:22 EST |
