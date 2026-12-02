@@ -14,7 +14,7 @@ obsidian_marks: draw rings and noted tooltips on Day Strip and week ribbons, add
 ## Dependencies
 
 - **Blocks:** [bob-cli-t2.10](bob-cli-t2.10.md) ◐ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t2.8](bob-cli-t2.8.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t2.8](bob-cli-t2.8.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

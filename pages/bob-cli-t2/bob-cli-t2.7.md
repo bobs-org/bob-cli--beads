@@ -21,13 +21,19 @@ obsidian_card: add the gap Log Recall kind, the `## Gaps` JS writer twin with ve
 
 - **Depends on:** [bob-cli-t2.3](bob-cli-t2.3.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.5](bob-cli-t2.5.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t2.8](bob-cli-t2.8.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.8](bob-cli-t2.8.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@872f2fd`](https://github.com/bobs-org/bob-plugins/commit/872f2fddbfd2c67a4d2fe9fede802b394ae213c4) | feat(gaps): add Obsidian gap note card and writer twin | [bob-cli-t2.7](bob-cli-t2.7.md) | 2026-12-02 17:44:58 EST |
 
 <!-- sase:referenced-by:start -->
 
