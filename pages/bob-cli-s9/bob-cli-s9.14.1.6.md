@@ -20,10 +20,23 @@ burst-refresh: add a bounded per-vault burst coordinator for expensive ledger re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.6.md) | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.14.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.6.md) | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ad97cd1`](https://github.com/bobs-org/bob-plugins/commit/ad97cd12f8753b9551c9d44e27182dc342082613) | perf(ledger-tools): coalesce refresh work during vault write bursts | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 2026-12-02 01:36:27 EST |
+| bob-plugins | [`bob-plugins@68ff92c`](https://github.com/bobs-org/bob-plugins/commit/68ff92c7e6258f8de4f7fd94838c2cbb128fcf09) | chore(ledger-tools): trim comment to satisfy fragment line limit | [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) | 2026-12-02 01:44:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.14.1.6--1][1] | Need the assigned phase scope, notes, and governing decisions before resuming verification | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.6.md
+
+<!-- sase:referenced-by:end -->
