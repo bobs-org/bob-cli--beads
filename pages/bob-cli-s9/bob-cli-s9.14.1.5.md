@@ -20,7 +20,7 @@ command-chip: use command-run and sequence events to start and stop status-chip 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
