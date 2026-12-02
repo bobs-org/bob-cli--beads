@@ -48,13 +48,14 @@ docs-check: FAILED (generated drift, exit 1) lint passes but generated drift fai
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`aa8c801`](https://github.com/bobs-org/bob-cli/commit/aa8c801a5e8692cbf6168501c53b982ad5b00a91) | fix(capture): stop notebook child-line %c duplicating onto the parent | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:30:27 EST |
+| bob-cli | [`c9a7d72`](https://github.com/bobs-org/bob-cli/commit/c9a7d72cec3e10302476debf6db04ac11c1d275d) | docs(capture): finish grammar-41 clip help and docs | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:31:33 EST |
 
 <!-- sase:referenced-by:start -->
 
