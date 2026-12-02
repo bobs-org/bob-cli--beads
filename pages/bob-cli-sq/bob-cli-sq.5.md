@@ -42,7 +42,9 @@ log-marks: add the Toggle task anatomy marks gate, Live Preview and Reading view
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sq.5--1][1] | Need the phase scope, design file, and prior notes before continuing the assigned work | 1 |
+| read-by | [agent:bob-cli-sq.6][2] | See what log-marks phase did and its notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md
 
 <!-- sase:referenced-by:end -->
