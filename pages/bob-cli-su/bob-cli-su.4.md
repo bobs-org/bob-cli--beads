@@ -20,7 +20,7 @@ mac-apply-peel: in bob-mac-capture, decode `auto_apply` and `accelerator`. Apply
 ## Dependencies
 
 - **Depends on:** [bob-cli-su.2](bob-cli-su.2.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-su.5](bob-cli-su.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-su.5](bob-cli-su.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
