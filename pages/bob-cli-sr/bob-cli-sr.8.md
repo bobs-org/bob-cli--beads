@@ -18,7 +18,7 @@ clip-projects: line-owned clips on project-note `## Tasks` rows, their nested li
 ## Dependencies
 
 - **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.14](bob-cli-sr.14.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.14](bob-cli-sr.14.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
@@ -32,3 +32,17 @@ clip-projects: line-owned clips on project-note `## Tasks` rows, their nested li
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ce09c9c`](https://github.com/bobs-org/bob-cli/commit/ce09c9c84d3340dbdcbf4b7ec8c66561f1613cad) | feat(capture): place line-owned clips on project-note task surfaces | [bob-cli-sr.8](bob-cli-sr.8.md) | 2026-12-02 05:58:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.8][1] | Need final status before closing phase 8 | 3 |
+| read-by | [agent:bob-cli-sz.1--1][2] | Check whether the existing clipboard phase tracks the move-bullet failure before noting it | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sz.1.md
+
+<!-- sase:referenced-by:end -->
