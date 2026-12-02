@@ -41,7 +41,13 @@ mac-signposts: in bob-mac-capture, add the missing signpost spans (completion pe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@1afefba`](https://github.com/bobs-org/bob-mac-capture/commit/1afefba0e7513eef8593dec405d028b6ce74f9a9) | feat(capture): add Signposts perf spans and capture-perf-report tool | [bob-cli-t1.2](bob-cli-t1.2.md) | 2026-12-02 09:44:34 EST |
 
 <!-- sase:referenced-by:start -->
 
