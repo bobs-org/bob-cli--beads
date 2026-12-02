@@ -36,7 +36,7 @@ Let a configured cancel or complete relation label hand the source task's open d
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-sd.1](bob-cli-sd.1.md) | Docs contract and shared vectors for moving closes | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-sd.10](bob-cli-sd.10.md) | Enable moving labels in chezmoi and verify end to end | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
+| [bob-cli-sd.10](bob-cli-sd.10.md) | Enable moving labels in chezmoi and verify end to end | ◐ in_progress | small | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.2](bob-cli-sd.2.md) | Long-form close labels in Rust config and label surfaces | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.3](bob-cli-sd.3.md) | MOVED managed line in Rust grammar and registry | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-sd.4](bob-cli-sd.4.md) | Shared dependent-move planner extracted from task merge | ✓ closed | large | 2026-11-30 | 0 | 0 |
@@ -137,7 +137,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-sd.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.1/README.md) | [bob-cli-sd.1](bob-cli-sd.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.10/README.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.10/README.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.2/README.md) | [bob-cli-sd.2](bob-cli-sd.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.3/README.md) | [bob-cli-sd.3](bob-cli-sd.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.4.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) | [bob-cli-sd.4.1.1](bob-cli-sd.4.1.1.md) | 1 |
@@ -161,7 +161,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-sd.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | [bob-cli-sd.9.1.2](bob-cli-sd.9.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-sd.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.land/README.md) | [bob-cli-sd](README.md) | 0 |
 
 ## Commits
@@ -195,8 +195,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@05cb6f0`](https://github.com/bobs-org/bob-plugins/commit/05cb6f08e9e0ce6cf978941c887e4b551df9bfa2) | feat(navigation): preview moving-close consequences | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 2026-12-01 18:44:47 EST |
 | bob-cli | [`253ea95`](https://github.com/bobs-org/bob-cli/commit/253ea959b7a21c56469e046df5f75a9f60acdbf2) | docs(task-relations): mark Obsidian moving-label delegation as implemented | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:12:32 EST |
 | bob-plugins | [`bob-plugins@98c03eb`](https://github.com/bobs-org/bob-plugins/commit/98c03eb476c5c9cb3bd7797c3234cbfe01162c15) | feat(nav): delegate moving cancel and complete to bob task relate | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:13:17 EST |
-| bob-plugins | [`bob-plugins@e02ab2a`](https://github.com/bobs-org/bob-plugins/commit/e02ab2a0f47644840a63a3e4d47c27ed576660ef) | fix(nav): repair moving-relation offers, confirmation, and Undo | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:05 EST |
-| bob-cli--plans | [`bob-cli--plans@9d563c9`](https://github.com/bobs-org/bob-cli--plans/commit/9d563c9085699540205988c6251f7c9fd6a2ac10) | docs(plans): mark the Obsidian moving relations epic done | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:55 EST |
+| bob-cli | [`e834914`](https://github.com/bobs-org/bob-cli/commit/e83491481cfb38bdb31e4080821525305f86b6d0) | docs(glossary): reconcile dependents-move paragraphs into one statement | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-01 21:38:50 EST |
 
 <!-- sase:referenced-by:start -->
 
