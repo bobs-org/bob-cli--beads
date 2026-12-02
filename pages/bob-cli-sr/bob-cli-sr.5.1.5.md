@@ -32,3 +32,15 @@ clip-grammar-cutover: remove the grammar-40 ownership adapter, make percent-c Co
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`52db8a3`](https://github.com/bobs-org/bob-cli/commit/52db8a37207ca1d9009cd3c49d8be01e6b29b40f) | feat(capture)!: activate line-owned clipboard capture in grammar 41 | [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) | 2026-12-02 00:49:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-sr.5.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md
+
+<!-- sase:referenced-by:end -->

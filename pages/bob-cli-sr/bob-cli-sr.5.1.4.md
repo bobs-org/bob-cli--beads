@@ -42,8 +42,10 @@ clip-context-adapters: adapt every currently accepted notebook, sub-note, clipbo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.5.1.3][1] | Check whether sibling phase is already being worked and its notes | 1 |
 | read-by | [agent:bob-cli-sr.5.1.4][2] | Need the phase scope and design file | 7 |
+| read-by | [agent:bob-cli-sr.5.1.5][3] | Check recorded clean-base failure note for citation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md
 
 <!-- sase:referenced-by:end -->
