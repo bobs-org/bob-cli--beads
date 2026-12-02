@@ -31,7 +31,7 @@ enable: after every surface ships, switch superseded by, implemented by, verifie
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.10.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 2 |
+| [bbugyi200.athena.bob-cli-sd.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.10.md) | [bob-cli-sd.10](bob-cli-sd.10.md) | 3 |
 
 ## Commits
 
@@ -39,6 +39,7 @@ enable: after every surface ships, switch superseded by, implemented by, verifie
 |---|---|---|---|---|
 | bob-cli | [`e834914`](https://github.com/bobs-org/bob-cli/commit/e83491481cfb38bdb31e4080821525305f86b6d0) | docs(glossary): reconcile dependents-move paragraphs into one statement | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-01 21:38:50 EST |
 | bob-cli | [`6dc6c9f`](https://github.com/bobs-org/bob-cli/commit/6dc6c9f375b09f9ddbe7d4ddc1d8bd4039c32f28) | docs(task-relations): mark moving dependents implemented and enabled | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-02 06:33:38 EST |
+| chezmoi | [`chezmoi@87c70e6`](https://github.com/bbugyi200/dotfiles/commit/87c70e6fcd0cad5a681e64311b8ec03f65f7e7a2) | feat(bob): move dependents on closing relation labels | [bob-cli-sd.10](bob-cli-sd.10.md) | 2026-12-02 06:34:31 EST |
 
 <!-- sase:referenced-by:start -->
 
