@@ -17,7 +17,7 @@ clip-destinations: the `%c` menu row names where the clip will land ("→ under 
 - **Blocks:** [bob-cli-sr.13](bob-cli-sr.13.md) ◐ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.6](bob-cli-sr.6.md) ◐ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.7](bob-cli-sr.7.md) ✓ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.8](bob-cli-sr.8.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.8](bob-cli-sr.8.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-sr.9](bob-cli-sr.9.md) ✓ · ⧖ 2026-12-01
 
 ## Agents

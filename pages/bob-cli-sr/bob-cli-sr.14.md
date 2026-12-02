@@ -14,7 +14,7 @@ clip-memory: apply only the accepted memory decisions: add the new decision reco
 ## Dependencies
 
 - **Depends on:** [bob-cli-sr.6](bob-cli-sr.6.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.8](bob-cli-sr.8.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.8](bob-cli-sr.8.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -255,7 +255,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 | [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ✓ closed | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ✓ closed | medium | 2026-12-01 | 1 | 2 |
-| [bob-cli-sr.8](bob-cli-sr.8.md) | Clips in project-note rows, section lists, and Pomodoro notes | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.8](bob-cli-sr.8.md) | Clips in project-note rows, section lists, and Pomodoro notes | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.9](bob-cli-sr.9.md) | Clips in Pomodoro-close and past Work Logs | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 
 ## Lineage
@@ -281,7 +281,7 @@ flowchart TD
     n16["bob-cli-sr.5.1.5: Activate grammar 41 and verify the complete public contract [closed]"]
     n17["bob-cli-sr.6: Clips on existing tasks, links, and fan-out [in_progress]"]
     n18["bob-cli-sr.7: Clips throughout notebooks [closed]"]
-    n19["bob-cli-sr.8: Clips in project-note rows, section lists, and Pomodoro notes [in_progress]"]
+    n19["bob-cli-sr.8: Clips in project-note rows, section lists, and Pomodoro notes [closed]"]
     n20["bob-cli-sr.9: Clips in Pomodoro-close and past Work Logs [closed]"]
     n0 --> n1
     n0 --> n2
@@ -352,7 +352,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-sr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | [bob-cli-sr.6](bob-cli-sr.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 2 |
-| [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | [bob-cli-sr.9](bob-cli-sr.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.land/README.md) | [bob-cli-sr](README.md) | 0 |
 
@@ -376,6 +376,7 @@ flowchart TD
 | bob-cli | [`cdb50ff`](https://github.com/bobs-org/bob-cli/commit/cdb50ff82854de68b37e6831390d7aa9b5d307b5) | feat(capture): nest %c under Pomodoro-close Work Log entries | [bob-cli-sr.9](bob-cli-sr.9.md) | 2026-12-02 04:36:51 EST |
 | bob-cli | [`6683569`](https://github.com/bobs-org/bob-cli/commit/6683569938701fab3f2c6bba76a1562dc05ef9dd) | feat(capture): land line-owned %c clips throughout notebooks | [bob-cli-sr.7](bob-cli-sr.7.md) | 2026-12-02 05:11:58 EST |
 | bob-cli | [`78fea3f`](https://github.com/bobs-org/bob-cli/commit/78fea3fa9ac2613977bce9b70892b2dd1881068b) | fix(capture): register clip digest flag and keep record %c | [bob-cli-sr.7](bob-cli-sr.7.md) | 2026-12-02 05:14:24 EST |
+| bob-cli | [`ce09c9c`](https://github.com/bobs-org/bob-cli/commit/ce09c9c84d3340dbdcbf4b7ec8c66561f1613cad) | feat(capture): place line-owned clips on project-note task surfaces | [bob-cli-sr.8](bob-cli-sr.8.md) | 2026-12-02 05:58:14 EST |
 
 <!-- sase:referenced-by:start -->
 

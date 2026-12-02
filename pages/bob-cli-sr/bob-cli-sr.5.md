@@ -24,7 +24,7 @@ clip-line-owned: the one `feat(capture)!` break. `%c` gets content scope; each p
 - **Depends on:** [bob-cli-sr.3](bob-cli-sr.3.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.6](bob-cli-sr.6.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.7](bob-cli-sr.7.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.8](bob-cli-sr.8.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.8](bob-cli-sr.8.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.9](bob-cli-sr.9.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
