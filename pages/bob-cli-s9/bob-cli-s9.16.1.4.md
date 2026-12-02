@@ -13,7 +13,7 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
