@@ -15,6 +15,8 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 
 [2026-12-02T02:26:14Z · bob-cli-su.5] Portable CaptureCore tests passed (3002, 0 failures). bob-cli docs-check passed. epic-symbols empty. Mac host was offline so AppKit typecheck-tests is unverified. Remaining: Scripts/macos-ci-check on the Mac tree, then close this phase.
 
+[2026-12-02T02:53:02Z · bob-cli-su.5--1] macos-ci-check Test crashed in testReturnAfterGraceSubmitsTheExpandedDraft (run 46795360348): Return fired before the expanded parse/grammar stamp so submit dropped, then writes[0] fatal-indexed an empty array and killed xctest. Test now waits for the expanded parse, restamps grammar, and uses writes.first.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-su.4](bob-cli-su.4.md) ✓ · ⧖ 2026-12-01
@@ -23,7 +25,7 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 2 |
+| [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 3 |
 
 ## Commits
 
@@ -31,3 +33,4 @@ mac-arm-keys: in bob-mac-capture, add keys to the armed expansion. Tab inserts t
 |---|---|---|---|---|
 | bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:01 EST |
 | bob-mac-capture | [`bob-mac-capture@79ab6a1`](https://github.com/bobs-org/bob-mac-capture/commit/79ab6a1539decea1a44ffdb725af70863f3f14e7) | feat(capture): add armed-expansion keys and accelerator underlines | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:24 EST |
+| bob-mac-capture | [`bob-mac-capture@d851150`](https://github.com/bobs-org/bob-mac-capture/commit/d851150b2534d4419bef69ab4be5dee0198a1f25) | test(capture): wait for expanded parse before after-grace Return | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:54:08 EST |
