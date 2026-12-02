@@ -25,13 +25,14 @@ commit: connect explicit relation gestures to ID prompts, preview/reconfirmation
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.9.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`253ea95`](https://github.com/bobs-org/bob-cli/commit/253ea959b7a21c56469e046df5f75a9f60acdbf2) | docs(task-relations): mark Obsidian moving-label delegation as implemented | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:12:32 EST |
+| bob-plugins | [`bob-plugins@98c03eb`](https://github.com/bobs-org/bob-plugins/commit/98c03eb476c5c9cb3bd7797c3234cbfe01162c15) | feat(nav): delegate moving cancel and complete to bob task relate | [bob-cli-sd.9.1.4](bob-cli-sd.9.1.4.md) | 2026-12-01 20:13:17 EST |
 
 <!-- sase:referenced-by:start -->
 

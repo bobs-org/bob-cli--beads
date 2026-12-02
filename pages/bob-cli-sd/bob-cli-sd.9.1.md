@@ -57,12 +57,13 @@ No memory, chezmoi, Cargo version, or CHANGELOG edits. Installed /home/bryan/.ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-sd.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e02ab2a`](https://github.com/bobs-org/bob-plugins/commit/e02ab2a0f47644840a63a3e4d47c27ed576660ef) | fix(nav): repair moving-relation offers, confirmation, and Undo | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:05 EST |
 | bob-cli--plans | [`bob-cli--plans@9d563c9`](https://github.com/bobs-org/bob-cli--plans/commit/9d563c9085699540205988c6251f7c9fd6a2ac10) | docs(plans): mark the Obsidian moving relations epic done | [bob-cli-sd.9.1](bob-cli-sd.9.1.md) | 2026-12-01 21:31:55 EST |
 
 <!-- sase:referenced-by:start -->

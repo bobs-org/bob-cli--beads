@@ -24,7 +24,13 @@ preview: add synchronous dependent estimates, label metadata, authoritative repo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-sd.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@05cb6f0`](https://github.com/bobs-org/bob-plugins/commit/05cb6f08e9e0ce6cf978941c887e4b551df9bfa2) | feat(navigation): preview moving-close consequences | [bob-cli-sd.9.1.3](bob-cli-sd.9.1.3.md) | 2026-12-01 18:44:47 EST |
 
 <!-- sase:referenced-by:start -->
 
