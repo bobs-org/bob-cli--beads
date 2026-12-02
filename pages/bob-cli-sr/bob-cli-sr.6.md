@@ -15,7 +15,7 @@ clip-existing-tasks: lift the `multi_note_marker` clip refusal so the screenshot
 
 - **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.14](bob-cli-sr.14.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

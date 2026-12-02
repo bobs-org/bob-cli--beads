@@ -17,7 +17,7 @@ clip-bug-fixes: make `@route+id [ ] text %c` write its clip nested under the new
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

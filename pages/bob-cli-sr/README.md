@@ -252,7 +252,7 @@ Diff in /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/tes
 | [bob-cli-sr.2](bob-cli-sr.2.md) | Fix the live %c data-loss and notebook defects | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.3](bob-cli-sr.3.md) | Exact preview rows on the capture JSON wire | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [bob-cli-sr.4](bob-cli-sr.4.md) | Bob Mac Capture renders Bob's preview rows and refusals once | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ◐ in_progress | large | 2026-12-01 | 1 | 0 |
+| [bob-cli-sr.5](bob-cli-sr.5.md) | Grammar 41: %c becomes line-owned | ✓ closed | large | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.6](bob-cli-sr.6.md) | Clips on existing tasks, links, and fan-out | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.7](bob-cli-sr.7.md) | Clips throughout notebooks | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
 | [bob-cli-sr.8](bob-cli-sr.8.md) | Clips in project-note rows, section lists, and Pomodoro notes | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
@@ -272,8 +272,8 @@ flowchart TD
     n7["bob-cli-sr.2: Fix the live %c data-loss and notebook defects [closed]"]
     n8["bob-cli-sr.3: Exact preview rows on the capture JSON wire [closed]"]
     n9["bob-cli-sr.4: Bob Mac Capture renders Bob's preview rows and refusals once [closed]"]
-    n10["bob-cli-sr.5: Grammar 41: %c becomes line-owned [in_progress]"]
-    n11["bob-cli-sr.5.1: Complete line-owned clipboard capture in grammar 41 [in_progress]"]
+    n10["bob-cli-sr.5: Grammar 41: %c becomes line-owned [closed]"]
+    n11["bob-cli-sr.5.1: Complete line-owned clipboard capture in grammar 41 [closed]"]
     n12["bob-cli-sr.5.1.1: Prepare plural clip storage and atomic persistence [closed]"]
     n13["bob-cli-sr.5.1.2: Prepare line-owned parsing behind the grammar-40 adapter [closed]"]
     n14["bob-cli-sr.5.1.3: Place clip sites in task and ordinary note blocks [closed]"]
@@ -349,7 +349,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | [bob-cli-sr.5.1.3](bob-cli-sr.5.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | [bob-cli-sr.5.1.4](bob-cli-sr.5.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-sr.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-sr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | [bob-cli-sr.6](bob-cli-sr.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 0 |
@@ -371,6 +371,7 @@ flowchart TD
 | bob-cli | [`52db8a3`](https://github.com/bobs-org/bob-cli/commit/52db8a37207ca1d9009cd3c49d8be01e6b29b40f) | feat(capture)!: activate line-owned clipboard capture in grammar 41 | [bob-cli-sr.5.1.5](bob-cli-sr.5.1.5.md) | 2026-12-02 00:49:04 EST |
 | bob-cli | [`aa8c801`](https://github.com/bobs-org/bob-cli/commit/aa8c801a5e8692cbf6168501c53b982ad5b00a91) | fix(capture): stop notebook child-line %c duplicating onto the parent | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:30:27 EST |
 | bob-cli | [`c9a7d72`](https://github.com/bobs-org/bob-cli/commit/c9a7d72cec3e10302476debf6db04ac11c1d275d) | docs(capture): finish grammar-41 clip help and docs | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:31:33 EST |
+| bob-cli--plans | [`bob-cli--plans@4d31557`](https://github.com/bobs-org/bob-cli--plans/commit/4d31557a0e48fa11a05cc8b9e7a68d4469c52ef1) | chore: mark capture\_clip\_grammar\_41 plan done | [bob-cli-sr.5.1](bob-cli-sr.5.1.md) | 2026-12-02 02:33:55 EST |
 
 <!-- sase:referenced-by:start -->
 

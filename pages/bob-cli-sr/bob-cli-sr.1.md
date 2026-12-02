@@ -18,7 +18,7 @@ clip-agree: add one pure clip placement resolver, shared by the item parser, `ca
 ## Dependencies
 
 - **Blocks:** [bob-cli-sr.3](bob-cli-sr.3.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

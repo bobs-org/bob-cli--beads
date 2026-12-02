@@ -14,7 +14,7 @@ clip-notebooks: line-owned clips and slots in notebook notes, sub-notes, noteboo
 ## Dependencies
 
 - **Blocks:** [bob-cli-sr.12](bob-cli-sr.12.md) ◐ · ⧖ 2026-12-01
-- **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [bob-cli-sr.5](bob-cli-sr.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
