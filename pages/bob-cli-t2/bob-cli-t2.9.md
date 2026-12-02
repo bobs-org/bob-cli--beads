@@ -19,11 +19,29 @@ obsidian_marks: draw rings and noted tooltips on Day Strip and week ribbons, add
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t2.10](bob-cli-t2.10.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.10](bob-cli-t2.10.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.8](bob-cli-t2.8.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@cfffc8b`](https://github.com/bobs-org/bob-plugins/commit/cfffc8b296b76a31e27d8e6f4c30d8e2e3cff301) | feat(gaps): paint Gap Note rings, captions, and Stats Dash notes | [bob-cli-t2.9](bob-cli-t2.9.md) | 2026-12-02 18:24:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.9][1] | Need the phase scope and design file | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md
+
+<!-- sase:referenced-by:end -->

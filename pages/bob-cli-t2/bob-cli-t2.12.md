@@ -26,10 +26,4 @@ mac_card: keep the capture panel open after a write that carries an offer and sh
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.12.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@6671b3a`](https://github.com/bobs-org/bob-mac-capture/commit/6671b3aae6670fed04f685223a09c05addba7709) | feat(capture): show post-write gap note card | [bob-cli-t2.12](bob-cli-t2.12.md) | 2026-12-02 18:26:28 EST |
+| [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.12.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 0 |
