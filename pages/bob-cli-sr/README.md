@@ -354,7 +354,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-sr.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | [bob-cli-sr.7](bob-cli-sr.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-sr.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | [bob-cli-sr.8](bob-cli-sr.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-sr.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | [bob-cli-sr.9](bob-cli-sr.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.land.md) | [bob-cli-sr](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-sr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.land.md) | [bob-cli-sr](README.md) | 3 |
 
 ## Commits
 
@@ -384,6 +384,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@4fedae8`](https://github.com/bobs-org/bob-mac-capture/commit/4fedae8c4d5a6e27ba73e1b2d1c305ccca224fe3) | feat(capture): name clip targets, group clip sites, and guard stale clipboards | [bob-cli-sr.13](bob-cli-sr.13.md) | 2026-12-02 15:03:15 EST |
 | bob-cli | [`07aef50`](https://github.com/bobs-org/bob-cli/commit/07aef50cf7b6a43fd446e90111f8cb04ae4ca233) | fix(capture): land line-owned %c with shared destinations and clip rows | [bob-cli-sr](README.md) | 2026-12-02 17:34:32 EST |
 | bob-mac-capture | [`bob-mac-capture@d9f1a04`](https://github.com/bobs-org/bob-mac-capture/commit/d9f1a04ae88d6211deee0419f147ae963604fe94) | docs(capture): trim capture-previews page under 6000-word budget | [bob-cli-sr](README.md) | 2026-12-02 17:35:52 EST |
+| bob-cli--plans | [`bob-cli--plans@9aa1f03`](https://github.com/bobs-org/bob-cli--plans/commit/9aa1f03b9a89820d8914cd139a14245491c428b7) | docs(plans): mark capture\_clip\_line\_owned epic done | [bob-cli-sr](README.md) | 2026-12-02 17:36:54 EST |
 
 <!-- sase:referenced-by:start -->
 
