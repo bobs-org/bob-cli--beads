@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-su.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-su.3/README.md) | [bob-cli-su.3](bob-cli-su.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-su.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.4.md) | [bob-cli-su.4](bob-cli-su.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-su.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.5.md) | [bob-cli-su.5](bob-cli-su.5.md) | 3 |
-| [bbugyi200.athena.bob-cli-su.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.land.md) | [bob-cli-su](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-su.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-su.land.md) | [bob-cli-su](README.md) | 2 |
 
 ## Commits
 
@@ -88,3 +88,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@79ab6a1`](https://github.com/bobs-org/bob-mac-capture/commit/79ab6a1539decea1a44ffdb725af70863f3f14e7) | feat(capture): add armed-expansion keys and accelerator underlines | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:28:24 EST |
 | bob-mac-capture | [`bob-mac-capture@d851150`](https://github.com/bobs-org/bob-mac-capture/commit/d851150b2534d4419bef69ab4be5dee0198a1f25) | test(capture): wait for expanded parse before after-grace Return | [bob-cli-su.5](bob-cli-su.5.md) | 2026-12-01 21:54:08 EST |
 | bob-cli | [`b46d23a`](https://github.com/bobs-org/bob-cli/commit/b46d23a9a87eccf01ecdc5a7c8341252532a5dcc) | fix(capture): repair name-closure test isolation and refusal copy | [bob-cli-su](README.md) | 2026-12-01 23:23:51 EST |
+| bob-cli--plans | [`bob-cli--plans@fa1e38e`](https://github.com/bobs-org/bob-cli--plans/commit/fa1e38eadbd8159fc432f1bf86f51e8e4600255d) | chore(plans): mark capture\_type\_unique\_prefix\_expansion done | [bob-cli-su](README.md) | 2026-12-01 23:24:29 EST |
