@@ -69,13 +69,18 @@ Follow-up triage (seven lander outcomes; this tale created no new task beads):
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 7 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cf4425f`](https://github.com/bobs-org/bob-cli/commit/cf4425fb106d696d1f26e2590de203e014845306) | docs(capture): register picker-hold, gap-note, and pending-preview guards | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:48:45 EST |
+| bob-mac-capture | [`bob-mac-capture@4276872`](https://github.com/bobs-org/bob-mac-capture/commit/4276872498b1a19d6c4db9cb0407eda167f08112) | feat(capture): hold picker rows and finish presentation isolation | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:49:31 EST |
+| bob-mac-capture | [`bob-mac-capture@96de9cb`](https://github.com/bobs-org/bob-mac-capture/commit/96de9cbcf9c61347dd526eb25c72cb9f01765a75) | test(capture): await picker-hold values before XCTest asserts | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:03:08 EST |
+| bob-mac-capture | [`bob-mac-capture@41cd037`](https://github.com/bobs-org/bob-mac-capture/commit/41cd0372afcf661033adecf6bf1b155b1593652d) | fix(capture): authorize preview picker filters before accept | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:37:02 EST |
+| bob-mac-capture | [`bob-mac-capture@6834c33`](https://github.com/bobs-org/bob-mac-capture/commit/6834c339901e32b82a53af521449205209f1aa19) | fix(capture): keep flipped picker rows and drop stale rename previews | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:13:05 EST |
+| bob-mac-capture | [`bob-mac-capture@84d1410`](https://github.com/bobs-org/bob-mac-capture/commit/84d1410c0ae24899c90429c66609f65d20ef4fd6) | test(capture): assert picker-hold cue before the worker barrier | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:41:18 EST |
 | bob-cli--plans | [`bob-cli--plans@8a8d8e1`](https://github.com/bobs-org/bob-cli--plans/commit/8a8d8e1a5b0787c343263ec394edca87c936bf77) | chore(plans): mark capture\_main\_actor done | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 02:14:50 EST |
 
 <!-- sase:referenced-by:start -->

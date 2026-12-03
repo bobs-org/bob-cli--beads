@@ -48,3 +48,15 @@ accept: rerun the benchmark and the signpost report on the Mac against the basel
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5498b5f`](https://github.com/bobs-org/bob-cli/commit/5498b5f0118b2d69e6acfd535a2feda809a706fb) | docs(capture): freeze keystroke latency budgets and record latency decision | [bob-cli-t1.14](bob-cli-t1.14.md) | 2026-12-03 03:21:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.14][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md
+
+<!-- sase:referenced-by:end -->

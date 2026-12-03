@@ -1,0 +1,32 @@
+# Bead: bob-cli-t1.15.2 — Make bob-mac-capture master build, finish t1.13's tests, and stop the lane-turn leak
+
+[Bead Pages](../README.md) / [bob-cli-t1.15](bob-cli-t1.15.md) / bob-cli-t1.15.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.land.md) · **Assignee:** `bob-cli-t1.15.2` · **Size:** medium
+**Created:** 2026-12-03 03:54:30 EST
+**Plan:** [202612/capture\_latency\_land\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_latency_land_repairs.md)
+
+## Description
+
+mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.swift:13671, audit t1.13 against its plan and add its owed tests. Release the lane turn when a request is cancelled right after it gets its turn (the t1.9 hang), then get exact-SHA macOS CI green.
+
+## Notes
+
+[2026-12-03T09:21:46Z · bob-cli-t1.15.2] PROPOSED FOLLOW-UP: Reduce the known documentation word-budget overruns that keep `just docs-check` red (plugin-apis, validation, configuration, json-outputs, bob-navigation-hotkeys, and vault-format); these pages are outside this Mac repair phase.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-t1.15.3](bob-cli-t1.15.3.md) ◐ · ⧖ 2026-12-03
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6e1b063`](https://github.com/bobs-org/bob-mac-capture/commit/6e1b06387e63faaef8be24cfe6478742980880dd) | fix(capture): repair snapshot build and cancelled lane release | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:27:45 EST |

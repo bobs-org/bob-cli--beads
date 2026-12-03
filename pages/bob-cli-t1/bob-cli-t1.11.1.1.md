@@ -45,13 +45,14 @@ editor_state: move editor text, selection, and parse presentation into a scoped 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e85a726`](https://github.com/bobs-org/bob-cli/commit/e85a7268c7763e08eb69dd31bc83e5b731634f73) | docs(capture): register editor\_state observation and plainDraft cache guards | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2026-12-02 15:35:41 EST |
+| bob-mac-capture | [`bob-mac-capture@666ebee`](https://github.com/bobs-org/bob-mac-capture/commit/666ebee85aad2f92a248e4c047a3ae57025bc610) | feat(capture): isolate editor and parse observation and cache plainDraft | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2026-12-02 15:36:20 EST |
 
 <!-- sase:referenced-by:start -->
 
