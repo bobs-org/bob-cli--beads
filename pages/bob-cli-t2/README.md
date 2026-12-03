@@ -31,23 +31,27 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 
 [2026-12-02T22:43:56Z · bob-cli-s9.15.1.8.1.land] DISCOVERED ISSUE: editor-acceptance land triage of bob-cli-s9.15.1.8.1.4 note #2 independently counts current 07aef50c reference/configuration.md 6044, vault-format.md 6095, and json-outputs.md 6105 vs 6000 caps via bob_docs.markdown.count_words. Configuration/vault-format originate at t2.1 per your note #1; t2.4/t2.5 add JSON words over a 6017 base. Existing bob-cli-s2 corroborated for JSON; finish your own reference growth during docs seal. validation.md is a develop warning, not a hard error; capture-syntax is now 5997, under cap.
 
+[2026-12-03T04:07:17Z · bob-cli-t1.11.1.land] DISCOVERED ISSUE: Landing triage for bob-cli-t1.11.1.2 note #1, .3 note #3 and .4 note #4 independently counts ad296c2b reference/configuration.md 6044, vault-format.md 6091, json-outputs.md 6117 (6000 cap). Configuration/vault-format growth is already attributed to t2.1 and JSON growth to t2.4/.5; docs seal t2.13 owns the causal cleanup. Added corroboration to bob-cli-s2 for JSON; no duplicate task. Mounted capture-previews.md is now exactly 6000 after d9f1a04a; develop/plugins/validation.md uses a warning-level 8000 cap, so that warning is not a failing gate.
+
+[2026-12-03T04:11:55Z · bob-cli-t1.11.1.land] Integration coordination from bob-cli-t1.11.1.land: Mac 6671b3aa GapNoteSession.setDraft emits several onChange notifications, all forwarded through CapturePanelModel.objectWillChange by presentGapNoteOffer. This conflicts with the concurrently completed scoped keystroke observation work. The t1.11.1 repair tale will localize the app-side Gap Note presentation observer and retain your portable session, Bob writes, receipt, recall, focus, and dismissal behavior. No separate task or change to the Gap Notes contract is proposed.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-t2.1](bob-cli-t2.1.md) | Gaps section grammar, writer, vectors, and config | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t2.10](bob-cli-t2.10.md) | Obsidian Gaps section paint and ghost rows | ✓ closed | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t2.10](bob-cli-t2.10.md) | Obsidian Gaps section paint and ghost rows | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.11](bob-cli-t2.11.md) | Mac idle ribbon rings | ✓ closed | small | 2026-12-02 | 1 | 2 |
-| [bob-cli-t2.12](bob-cli-t2.12.md) | Mac post-write gap note card | ◐ in_progress | medium | 2026-12-02 | 1 | 2 |
-| [bob-cli-t2.13](bob-cli-t2.13.md) | Glossary, decision record, and docs seal | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+| [bob-cli-t2.12](bob-cli-t2.12.md) | Mac post-write gap note card | ✓ closed | medium | 2026-12-02 | 1 | 2 |
+| [bob-cli-t2.13](bob-cli-t2.13.md) | Glossary, decision record, and docs seal | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.2](bob-cli-t2.2.md) | Read-time join and day\_span notes | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.3](bob-cli-t2.3.md) | Log Recall gap kind | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.4](bob-cli-t2.4.md) | bob gaps list and note | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.5](bob-cli-t2.5.md) | Offer engine and bob gaps offer | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t2.6](bob-cli-t2.6.md) | Capture offers, -g, hint, and covered warnings | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t2.7](bob-cli-t2.7.md) | Obsidian gap note card and writer twin | ✓ closed | medium | 2026-12-02 | 1 | 0 |
-| [bob-cli-t2.8](bob-cli-t2.8.md) | Obsidian post-gesture prompts | ✓ closed | small | 2026-12-02 | 1 | 0 |
-| [bob-cli-t2.9](bob-cli-t2.9.md) | Obsidian ribbon rings, tooltips, and Stats Dash notes | ✓ closed | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t2.7](bob-cli-t2.7.md) | Obsidian gap note card and writer twin | ✓ closed | medium | 2026-12-02 | 1 | 1 |
+| [bob-cli-t2.8](bob-cli-t2.8.md) | Obsidian post-gesture prompts | ✓ closed | small | 2026-12-02 | 1 | 1 |
+| [bob-cli-t2.9](bob-cli-t2.9.md) | Obsidian ribbon rings, tooltips, and Stats Dash notes | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 
 ## Lineage
 
@@ -57,8 +61,8 @@ flowchart TD
     n1["bob-cli-t2.1: Gaps section grammar, writer, vectors, and config [closed]"]
     n2["bob-cli-t2.10: Obsidian Gaps section paint and ghost rows [closed]"]
     n3["bob-cli-t2.11: Mac idle ribbon rings [closed]"]
-    n4["bob-cli-t2.12: Mac post-write gap note card [in_progress]"]
-    n5["bob-cli-t2.13: Glossary, decision record, and docs seal [in_progress]"]
+    n4["bob-cli-t2.12: Mac post-write gap note card [closed]"]
+    n5["bob-cli-t2.13: Glossary, decision record, and docs seal [closed]"]
     n6["bob-cli-t2.2: Read-time join and day_span notes [closed]"]
     n7["bob-cli-t2.3: Log Recall gap kind [closed]"]
     n8["bob-cli-t2.4: bob gaps list and note [closed]"]
@@ -105,18 +109,18 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md) | [bob-cli-t2.1](bob-cli-t2.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.11/README.md) | [bob-cli-t2.11](bob-cli-t2.11.md) | 2 |
 | [bbugyi200.athena.bob-cli-t2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.12.md) | [bob-cli-t2.12](bob-cli-t2.12.md) | 2 |
-| [bbugyi200.athena.bob-cli-t2.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.13/README.md) | [bob-cli-t2.13](bob-cli-t2.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.13/README.md) | [bob-cli-t2.13](bob-cli-t2.13.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.2/README.md) | [bob-cli-t2.2](bob-cli-t2.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.3/README.md) | [bob-cli-t2.3](bob-cli-t2.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md) | [bob-cli-t2.4](bob-cli-t2.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.5/README.md) | [bob-cli-t2.5](bob-cli-t2.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.6/README.md) | [bob-cli-t2.6](bob-cli-t2.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 1 |
+| [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.land/README.md) | [bob-cli-t2](README.md) | 0 |
 
 ## Commits
@@ -130,9 +134,14 @@ flowchart TD
 | bob-cli | [`855d084`](https://github.com/bobs-org/bob-cli/commit/855d084f480450b6d5d62bde47b1ace7f5eeead9) | feat(native): add shared vault cache module | [bob-cli-t2.11](bob-cli-t2.11.md) | 2026-12-02 16:48:22 EST |
 | bob-cli | [`555956f`](https://github.com/bobs-org/bob-cli/commit/555956f5765bfa8f699cfa8aef4d0371d35ab5d1) | feat(gaps): add offer engine and bob gaps offer | [bob-cli-t2.5](bob-cli-t2.5.md) | 2026-12-02 17:03:02 EST |
 | bob-mac-capture | [`bob-mac-capture@44a4daa`](https://github.com/bobs-org/bob-mac-capture/commit/44a4daa34873b4d982d2dd82f557b4a725632f3c) | feat(agenda): ring noted gaps on the idle day ribbon | [bob-cli-t2.11](bob-cli-t2.11.md) | 2026-12-02 17:34:14 EST |
+| bob-plugins | [`bob-plugins@872f2fd`](https://github.com/bobs-org/bob-plugins/commit/872f2fddbfd2c67a4d2fe9fede802b394ae213c4) | feat(gaps): add Obsidian gap note card and writer twin | [bob-cli-t2.7](bob-cli-t2.7.md) | 2026-12-02 17:44:58 EST |
 | bob-cli | [`e0544cd`](https://github.com/bobs-org/bob-cli/commit/e0544cdbee7f18d7148a12ef0ce81bf72ff9ba75) | feat(capture): attach Gap Note offers, -g, hint, and covered warnings | [bob-cli-t2.6](bob-cli-t2.6.md) | 2026-12-02 17:50:35 EST |
+| bob-plugins | [`bob-plugins@861186f`](https://github.com/bobs-org/bob-plugins/commit/861186f748d39c29ee5331442682c50c03e3bf40) | feat(gaps): offer gap-note prompts on start and late pomodoro close | [bob-cli-t2.8](bob-cli-t2.8.md) | 2026-12-02 18:04:26 EST |
+| bob-plugins | [`bob-plugins@cfffc8b`](https://github.com/bobs-org/bob-plugins/commit/cfffc8b296b76a31e27d8e6f4c30d8e2e3cff301) | feat(gaps): paint Gap Note rings, captions, and Stats Dash notes | [bob-cli-t2.9](bob-cli-t2.9.md) | 2026-12-02 18:24:54 EST |
 | bob-mac-capture | [`bob-mac-capture@6671b3a`](https://github.com/bobs-org/bob-mac-capture/commit/6671b3aae6670fed04f685223a09c05addba7709) | feat(capture): show post-write gap note card | [bob-cli-t2.12](bob-cli-t2.12.md) | 2026-12-02 18:26:28 EST |
+| bob-plugins | [`bob-plugins@da3fc66`](https://github.com/bobs-org/bob-plugins/commit/da3fc66bcfdd0aa52a1385028515841a77147090) | feat(gaps): paint Obsidian Gaps section with rings, pills, and ghost rows | [bob-cli-t2.10](bob-cli-t2.10.md) | 2026-12-02 18:41:55 EST |
 | bob-mac-capture | [`bob-mac-capture@019c84f`](https://github.com/bobs-org/bob-mac-capture/commit/019c84f42af94f1ae12b20abedd612697e7a7087) | fix(capture): await picker state and skip stale rename previews | [bob-cli-t2.12](bob-cli-t2.12.md) | 2026-12-03 01:49:52 EST |
+| bob-cli | [`eb75da6`](https://github.com/bobs-org/bob-cli/commit/eb75da6ff3b534dac5bd6e72a48afcc579c438bd) | docs(gap-notes): record annotation contract | [bob-cli-t2.13](bob-cli-t2.13.md) | 2026-12-03 02:39:09 EST |
 
 <!-- sase:referenced-by:start -->
 

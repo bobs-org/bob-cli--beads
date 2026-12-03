@@ -25,7 +25,7 @@ mac_ribbon: decode gap segment notes in Bob Mac Capture and draw the hollow ring
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t2.12](bob-cli-t2.12.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.12](bob-cli-t2.12.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.2](bob-cli-t2.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents

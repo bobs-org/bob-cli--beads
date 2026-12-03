@@ -19,14 +19,20 @@ obsidian_section: paint `## Gaps` rows with rings, extent pills, a heading summa
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t2.13](bob-cli-t2.13.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t2.9](bob-cli-t2.9.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@da3fc66`](https://github.com/bobs-org/bob-plugins/commit/da3fc66bcfdd0aa52a1385028515841a77147090) | feat(gaps): paint Obsidian Gaps section with rings, pills, and ghost rows | [bob-cli-t2.10](bob-cli-t2.10.md) | 2026-12-02 18:41:55 EST |
 
 <!-- sase:referenced-by:start -->
 
