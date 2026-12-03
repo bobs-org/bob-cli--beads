@@ -11,6 +11,12 @@
 
 presentation_worker: extract pure response shaping and picker index preparation into a bounded worker, apply finished values under analysis and picker-session revision guards, and verify stale-work rejection, row parity, and the final observation boundaries.
 
+## Notes
+
+[2026-12-02T22:49:28Z · hd] REBASE REQUIRED: bob-mac-capture master is now cde14982. It also fixes the Build errors your 45bbf532 landed: the presentPicker autoclosure is now @escaping, taskCatalogIndex/dependencyPickerIndex are now nonisolated, the CapturePickerNeedRules local helper needs(_:) is renamed has(_:) because it shadowed the parameter, BlockIDPickerIndex.count was added, and CapturePanelPublishTests now compiles (candidate argument order, @testable import CaptureCore). Rebase onto cde14982. Do not reintroduce a stored 'preview' property on CapturePanelModel (it is now previewPresentation; func preview() is the Preview action). Run Scripts/macos-ci-check before landing, even if the Mac host is offline, and watch the exact-SHA run after pushing. Exact-SHA run for the fix: 46987643301 (Lint and Build succeeded).
+
+[2026-12-02T23:33:23Z · hd--1] TEST RESULT on master cde14982: 47 picker tests fail that passed at 6e50efe1 (same-tree run 46992253716; exact-SHA run 46987643301 hung on an unrelated t1.9 lane flake). Mechanism: 45bbf532 moved picker preparation into Task { await presentationWorker.preparePicker(...) }, so picker state publishes after the tests' immediate assertions. They see nil CapturePickerState or mode, 'Loading completed tasks…' or 'Loading archived notes…' footers, open prompts such as 'Pick an active task — press Tab to browse' instead of the inserted text, and empty opened-URL lists. cde14982 kept this async design unchanged; it only added the escaping/nonisolated annotations it needed to compile. Before closing: get these 47 passing again (by awaiting publication in tests or by changing when the model publishes; your call), keep the 6 known t1.10 leftovers unchanged, then run Scripts/macos-ci-check and watch the exact-SHA run. The Mac answered ssh at 23:31Z. Failing tests: CaptureRecordPanelTests (1): testRecordTaskPickerShowsAddBlockIDAndCancelsBackToPicker. CaptureNoteGotoArchivePanelTests (2): testAcceptingArchiveRowOpensDonePathAndRecordsNoRecentEvent, testCommandXShowsAndHidesArchivedNotesWithExactArgv. CaptureRelationPanelTests (3): testRelationCardEscapeAcceptsPickerRowAfterRestore, testRelationCardEscapeReturnsToPickerWhenStaged, testRelationCardFlipUpdatesShiftReturnPicker. CaptureNoteGotoPanelTests (4): testContinuationKeepsCardMountedAndServesWarmSnapshot, testEscapeChipReopensTheSameSearch, testFastDraftOpensFilteredCatalogIncludingViews, testSelectionSurvivesSwapRefresh. CaptureAliasTipPanelTests (2): testPickerLessonsAreAdmittedOnOpenAndLateRepliesDrop, testPickerTipYieldsBeforeRowsOnShortScreen. CaptureTaskGotoPanelTests (5): testAcceptingCompletedRowOpensItsVaultArchivePath, testCommandXShowsAndHidesCompletedTasksWhileKeepingFilterAndSelection, testLatestOnFailureFromCompletedSnapshotPreservesCompletedRows, testLiveAcceptByReturnTabAndCommandReturn, testLiveIdlessRowOpensDirectly. CaptureTaskCompletePanelTests (1): testShiftReturnReopensPickerAfterChaining. CaptureNoteGotoRecentPanelTests (4): testAcceptingRecentRowOpensSameURLAndClearEmptiesRecent, testDoubleAcceptDispatchesOnceAndRecordsOnce, testRecentShowsOnNextEmptyViewIncludingWarmSwap, testSuccessfulAcceptAppendsOneOpenEvent. CaptureParentTaskPanelTests (3): testBankQuerySeedsFilterFromTokenStartPool, testEscapePromptReturnsToPickerWithFilter, testOwnerModeOpensFromFakeBob. CapturePanelModelTests (20): testBlockIDLinkAcceptInsertsAndLinks, testBlockIDLinkCaretRefetchesFullSnapshotAndSeedsFilter, testBlockIDNewIDAcceptInsertsID, testBlockIDOlderBobWithoutFieldOpensLinkWithoutNewIDRow, testCaretFragmentFetchesFullSnapshotAndSeedsFilter, testCaretPickerAcceptInsertsRouteBlockIDWithoutReopening, testCaretPickerEditsAfterAcceptShowChipWithoutReopening, testCommandAcceptInsertsAndSubmits, testControlPickerAcceptCapturesAndOpensThePlan, testMergeInIDlessPickCanCancelThenSpliceBobsParentReplacement, testProjectTaskAcceptInsertsBareIDWithoutRoute, testStaleDraftAcceptRefusesEdit, testTaskLinkAcceptInsertsLinkWithCaretAtEnd, testTaskLinkCommandAcceptInsertsAndSubmits, testTaskLinkDeeOpensPickerWithOneCaptureComplete, testTaskLinkIdlessCommandAcceptSubmits, testTaskLinkIdlessPromptPrefilledFromLivePicker, testTaskLinkIdlessShiftAcceptAppendsEquals, testTaskLinkShiftAcceptAppendsEquals, testTaskLinkTwoStageEscapeClearsFilterThenChips. CaptureTaskLinkPanelTests (1): testEscapePromptReturnsToPickerWithFilter. CaptureCaretGotoBrowsePanelTests (1): testControlReturnAndClickLand.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) ✓ · ⧖ 2026-12-02
@@ -19,7 +25,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 3 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 4 |
 
 ## Commits
 
@@ -28,6 +34,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 | bob-cli | [`781e826`](https://github.com/bobs-org/bob-cli/commit/781e8266736a17b371ab458fa21c3bbd0aac7dd7) | docs(capture): add presentation worker runbook guard | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:19:55 EST |
 | bob-mac-capture | [`bob-mac-capture@45bbf53`](https://github.com/bobs-org/bob-mac-capture/commit/45bbf5325a5eb7c8387717f6e132009f9ee2d517) | feat(capture): prepare picker presentations off main actor | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:20:32 EST |
 | bob-mac-capture | [`bob-mac-capture@fc7a993`](https://github.com/bobs-org/bob-mac-capture/commit/fc7a993abf8f57cad2e319056c5a90bba5be3d97) | fix(capture): repair picker worker Swift build | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 18:39:29 EST |
+| bob-mac-capture | [`bob-mac-capture@3c0d0c5`](https://github.com/bobs-org/bob-mac-capture/commit/3c0d0c59ee99b32f84c192f3b5c6d4b62127c1f7) | test(capture): await prepared picker rows in panel tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:10:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -36,7 +43,11 @@ presentation_worker: extract pure response shaping and picker index preparation 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.11.1.3][1] | need child phases status | 1 |
+| read-by | [agent:bob-cli-t1.11.1.4--2][2] | Need the assigned phase scope and latest notes before final verification | 1 |
+| read-by | [agent:hd][3] | Check status before adding notes citing the mac compile fix cde14982 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
 
 <!-- sase:referenced-by:end -->

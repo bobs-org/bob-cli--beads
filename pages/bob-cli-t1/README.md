@@ -47,6 +47,8 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-02T22:46:47Z · ha.w0--9] Origin cde14982 landed the previewPresentation rename that notes #6/#7/#8/#9 recorded as missing on 3cdae5a7/2ddcd36d/45bbf532. Clash is gone from origin source (let previewPresentation vs func preview()). Master run 46987643301 Lint green, Build in progress at recording. Recorded from bob-cli-sz.2 after rebasing Go To work onto that SHA. Do not fix in sz.
 
+[2026-12-02T23:32:59Z · hd--1] DISCOVERED ISSUE: t1.9 lane flake. CaptureCoreTests.BobProcessClientTests.testCancelledTaskBeforeStartDoesNotBlockTheLane (Tests/CaptureCoreTests/BobProcessClientTests.swift:243, added in 1210957e 'resume cancelled lane waiters') hung on bob-mac-capture master cde14982, run 46987643301, until the 20-minute Test watchdog killed xctest after 318 test cases. The hang sample shows every thread parked in __workq_kernreturn or mach_msg with no BobProcessClient frames, so an awaited continuation never resumed. The test passed in 0.06-0.17s on the four earlier runs that reached Test (d08be92b, eb6d9ef4, 4fedae8c, 6e50efe1) and again in 0.062s on run 46992253716 (fd747384, a tree identical to cde14982). BobProcessClient.swift and its tests are unchanged since 4fedae8c. Fail rate: 1 of 6 observed CI runs; not reproduced serially. Impact: when it hangs, every later suite is skipped and Bundle/smoke/install never run. If the race is real in the app, a parse cancelled before it starts could leave a lane waiter unresumed and stall later parses on that lane. Hang samples are in run 46987643301's test-hang-samples artifact.
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -155,7 +157,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 3 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 4 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
@@ -197,6 +199,7 @@ flowchart TD
 | bob-cli | [`781e826`](https://github.com/bobs-org/bob-cli/commit/781e8266736a17b371ab458fa21c3bbd0aac7dd7) | docs(capture): add presentation worker runbook guard | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:19:55 EST |
 | bob-mac-capture | [`bob-mac-capture@45bbf53`](https://github.com/bobs-org/bob-mac-capture/commit/45bbf5325a5eb7c8387717f6e132009f9ee2d517) | feat(capture): prepare picker presentations off main actor | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:20:32 EST |
 | bob-mac-capture | [`bob-mac-capture@fc7a993`](https://github.com/bobs-org/bob-mac-capture/commit/fc7a993abf8f57cad2e319056c5a90bba5be3d97) | fix(capture): repair picker worker Swift build | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 18:39:29 EST |
+| bob-mac-capture | [`bob-mac-capture@3c0d0c5`](https://github.com/bobs-org/bob-mac-capture/commit/3c0d0c59ee99b32f84c192f3b5c6d4b62127c1f7) | test(capture): await prepared picker rows in panel tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:10:52 EST |
 
 <!-- sase:referenced-by:start -->
 
