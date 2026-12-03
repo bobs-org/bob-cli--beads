@@ -14,7 +14,7 @@ matched-matrix: on the clean final plugin tree, run the focused all-enabled prob
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) ◐ · ⧖ 2026-12-03
-- **Depends on:** [bob-cli-s9.15.1.8.1.5.2](bob-cli-s9.15.1.8.1.5.2.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-s9.15.1.8.1.5.2](bob-cli-s9.15.1.8.1.5.2.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-s9.15.1.8.1.5.4](bob-cli-s9.15.1.8.1.5.4.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
