@@ -1,0 +1,22 @@
+# Bead: bob-cli-tz.10 — Acceptance: live backfill, day-one narrowing, real Obsidian, memory
+
+[Bead Pages](../README.md) / [bob-cli-tz](README.md) / bob-cli-tz.10
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7g.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7g.final.w0.md) · **Assignee:** `bob-cli-tz.10` · **Size:** medium
+**Created:** 2026-12-03 16:29:58 EST
+**Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
+
+## Description
+
+acceptance: add the `track.md` type note and day-one `tracks:` narrowing, backfill the live vault in one commit, prove idempotence, budgets, and the Obsidian experience end to end, apply the accepted memory decisions, and hand Bryan the one Excluded-files gesture.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-tz.9](bob-cli-tz.9.md) ◐ · ⧖ 2026-12-03
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.10/README.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 0 |
