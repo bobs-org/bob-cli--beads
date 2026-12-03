@@ -48,7 +48,9 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 | read-by | [agent:bob-cli-t1.15.2--1][1] | Need the phase scope, design file, and prior work notes before fixing the failed macOS build | 1 |
 | read-by | [agent:bob-cli-t1.15.2--3][1] | Inspect the assigned phase scope and status before resolving failed checks | 1 |
 | read-by | [agent:bob-cli-t1.15.2--6][1] | Review phase scope and prior validation notes before finishing | 1 |
+| read-by | [agent:bob-cli-t1.15.3][2] | Check what mac-repair landed for mac-accept baseline | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.3/README.md
 
 <!-- sase:referenced-by:end -->

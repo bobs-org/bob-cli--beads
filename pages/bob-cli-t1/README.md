@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-t1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j0.md) · **Assignee:** `bob-cli-t1.land`
-**Created:** 2026-12-02 09:13:15 EST
+**Created:** 2026-12-02 09:13:15 EST · **Closed:** 2026-12-03 13:05:32 EST
 **Plan:** [202612/capture\_panel\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_latency.md)
 
 <!-- sase:links:start -->
@@ -55,7 +55,7 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-03T08:13:35Z · ha.w0--l] DISCOVERED ISSUE: bob-mac-capture master 5b326c4f (t1.13 cache completion snapshots and lazy history, run 47063060923) fails Build, so Test is skipped. Error: CapturePanelModel.swift:13671 argument 'omittedClosedTasks' must precede argument 'preservingBudget'. The presentPicker call in the closed-history merge path passes preservingBudget / preservingSelection before omittedCl
 
-… and 7866 more characters
+… and 8972 more characters
 
 ## Attachments
 
@@ -84,7 +84,7 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-t1: Make the capture panel's keystroke lanes fast and keep them fast [in_progress]"]
+    n0["bob-cli-t1: Make the capture panel's keystroke lanes fast and keep them fast [closed]"]
     n1["bob-cli-t1.1: Capture lane benchmark, baseline, and performance runbook [closed]"]
     n2["bob-cli-t1.10: Hold the last good card and rows; never spinner-blank per keystroke [closed]"]
     n3["bob-cli-t1.11: Narrow the main-actor keystroke surface in CapturePanelModel [closed]"]
@@ -96,7 +96,7 @@ flowchart TD
     n9["bob-cli-t1.12: Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show [closed]"]
     n10["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [closed]"]
     n11["bob-cli-t1.14: Mac acceptance, session gate verdict, and the latency decision record [closed]"]
-    n12["bob-cli-t1.15: Finish the capture-latency epic — repair its regressions and take the Mac acceptance [in_progress]"]
+    n12["bob-cli-t1.15: Finish the capture-latency epic — repair its regressions and take the Mac acceptance [closed]"]
     n13["bob-cli-t1.15.1: Fix t1's clippy sites, cache-sweep regressions, and the request-cache leak [closed]"]
     n14["bob-cli-t1.15.2: Make bob-mac-capture master build, finish t1.13's tests, and stop the lane-turn leak [closed]"]
     n15["bob-cli-t1.15.3: Measure the Mac acceptance and record it in the runbook and decision record [closed]"]
@@ -183,7 +183,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.15.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md) | [bob-cli-t1.15.1](bob-cli-t1.15.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 5 |
 | [bbugyi200.athena.bob-cli-t1.15.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.3/README.md) | [bob-cli-t1.15.3](bob-cli-t1.15.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.land/README.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.land.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.4/README.md) | [bob-cli-t1.4](bob-cli-t1.4.md) | 1 |
@@ -242,6 +242,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@6228bd3`](https://github.com/bobs-org/bob-mac-capture/commit/6228bd32c3a985c81c8e7beb6a328d2d8df528a6) | fix(capture): request open-first for incomplete targets | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 06:51:33 EST |
 | bob-mac-capture | [`bob-mac-capture@22e0d5e`](https://github.com/bobs-org/bob-mac-capture/commit/22e0d5e2906d88fee84d3d94502e5a8697c7da8b) | test(capture): align open-first assertions with presentation | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 07:40:26 EST |
 | bob-cli | [`8426786`](https://github.com/bobs-org/bob-cli/commit/8426786c27a3d283be50fd4ef3c819f576c1b7d6) | docs(capture): record the Mac post-change acceptance and correct the latency evidence | [bob-cli-t1.15.3](bob-cli-t1.15.3.md) | 2026-12-03 08:53:24 EST |
+| bob-cli | [`9cf8851`](https://github.com/bobs-org/bob-cli/commit/9cf8851d14e70b51a0d6575566a1f2131f85fa73) | docs(capture): label paint/settle rows CLI-only with app acceptance owed on bob-cli-tq | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:07:15 EST |
 
 <!-- sase:referenced-by:start -->
 
