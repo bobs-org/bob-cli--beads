@@ -26,14 +26,13 @@ preview_state: move preview presentation and its held-output state into a scoped
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`612f1f4`](https://github.com/bobs-org/bob-cli/commit/612f1f4f496ec89ffae3d385143e357dca0cc3a8) | docs(capture): document preview presentation boundary | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:11 EST |
-| bob-mac-capture | [`bob-mac-capture@3cdae5a`](https://github.com/bobs-org/bob-mac-capture/commit/3cdae5a740a329df6b74cc0131fb2e82a03ffc79) | refactor(capture): isolate preview presentation state | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2026-12-02 16:06:49 EST |
 
 <!-- sase:referenced-by:start -->
 

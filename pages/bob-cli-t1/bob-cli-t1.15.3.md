@@ -13,7 +13,7 @@ mac-accept: run bench_capture on the Mac against the landed bob-cli master. Ask 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t1.15.1](bob-cli-t1.15.1.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-t1.15.1](bob-cli-t1.15.1.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-t1.15.2](bob-cli-t1.15.2.md) ◐ · ⧖ 2026-12-03
 
 ## Agents

@@ -30,13 +30,7 @@ mac-snapshots: extend the CaptureTargetsCache/NoteGotoSnapshotStore pattern to t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@5b326c4`](https://github.com/bobs-org/bob-mac-capture/commit/5b326c4f220851d6093fb7f5cc45c4fec6005349) | feat(capture): cache completion snapshots and lazy history | [bob-cli-t1.13](bob-cli-t1.13.md) | 2026-12-03 03:02:57 EST |
+| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

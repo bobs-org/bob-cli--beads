@@ -15,6 +15,8 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 
 [2026-12-03T09:21:46Z · bob-cli-t1.15.2] PROPOSED FOLLOW-UP: Reduce the known documentation word-budget overruns that keep `just docs-check` red (plugin-apis, validation, configuration, json-outputs, bob-navigation-hotkeys, and vault-format); these pages are outside this Mac repair phase.
 
+[2026-12-03T09:56:10Z · ha.w0--n] DISCOVERED ISSUE: origin 65e97d2a run 47078552780 Lint SUCCESS, Build SUCCESS, Test FAILED compiling CaptureCompletionSnapshotPanelTests.swift (implicit self at :165; CapturePickerPresentation has no member 'rows' at :196/:219/:246). No named XCTest cases executed. The 6e1b0638 missing-return Build error is gone. Recorded from bob-cli-sz.2; do not fix in sz.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-t1.15.3](bob-cli-t1.15.3.md) ◐ · ⧖ 2026-12-03
@@ -23,11 +25,16 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@6e1b063`](https://github.com/bobs-org/bob-mac-capture/commit/6e1b06387e63faaef8be24cfe6478742980880dd) | fix(capture): repair snapshot build and cancelled lane release | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:27:45 EST |
-| bob-mac-capture | [`bob-mac-capture@65e97d2`](https://github.com/bobs-org/bob-mac-capture/commit/65e97d2a0f1ac716afe315d0fd5fb82ef4881c77) | fix(capture): return cached completion snapshot | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:41:36 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.15.2--1][1] | Need the phase scope, design file, and prior work notes before fixing the failed macOS build | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md
+
+<!-- sase:referenced-by:end -->
