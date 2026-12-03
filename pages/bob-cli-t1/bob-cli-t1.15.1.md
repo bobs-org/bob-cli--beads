@@ -54,10 +54,16 @@ No p95 regression above 20% on the interleaved comparison except dry-run-routed'
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.15.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md) | [bob-cli-t1.15.1](bob-cli-t1.15.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.15.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md) | [bob-cli-t1.15.1](bob-cli-t1.15.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`1157a30`](https://github.com/bobs-org/bob-cli/commit/1157a309c14da32d28fa49c36afd1bbfedcc56ba) | fix(capture): scope request caches and repair t1 sweep regressions | [bob-cli-t1.15.1](bob-cli-t1.15.1.md) | 2026-12-03 04:59:29 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.15.1][1] | Need the rest of the phase description, notes, and design file path | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md
+
+<!-- sase:referenced-by:end -->
