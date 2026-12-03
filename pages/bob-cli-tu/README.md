@@ -30,7 +30,7 @@ Every first-level `## Notes` bullet in a `dated_notes: true` album reads `*YYYY-
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tu.1](bob-cli-tu.1.md) | Minute stamps in the record-note writers | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tu.2](bob-cli-tu.2.md) | bob records tidy restamps date-colon notes | ◐ in_progress | medium | 2026-12-03 | 1 | 3 |
+| [bob-cli-tu.2](bob-cli-tu.2.md) | bob records tidy restamps date-colon notes | ◐ in_progress | medium | 2026-12-03 | 1 | 4 |
 | [bob-cli-tu.3](bob-cli-tu.3.md) | One-time vault migration | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 | [bob-cli-tu.4](bob-cli-tu.4.md) | Italic stamps in Mac Capture record previews | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 
@@ -57,7 +57,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md) | [bob-cli-tu.1](bob-cli-tu.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 3 |
+| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 4 |
 | [bbugyi200.athena.bob-cli-tu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.3/README.md) | [bob-cli-tu.3](bob-cli-tu.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.4.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-tu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md) | [bob-cli-tu](README.md) | 0 |
@@ -70,6 +70,7 @@ flowchart TD
 | bob-cli | [`3d1908e`](https://github.com/bobs-org/bob-cli/commit/3d1908e6fad4bfd92e83a79b440a693e3e088235) | feat(records): tidy restamps date-colon notes | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 15:25:18 EST |
 | bob-cli | [`1d4b7e0`](https://github.com/bobs-org/bob-cli/commit/1d4b7e0d09c49a8a253dfb9b3c8a93884ef28805) | test(records): assert restamp diff bullet prefixes | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 15:36:24 EST |
 | bob-cli | [`369985d`](https://github.com/bobs-org/bob-cli/commit/369985d592612595a4bda528ed954ba30c5938e7) | test(records): trim tidy commit subject output | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 15:50:45 EST |
+| bob-cli | [`4840038`](https://github.com/bobs-org/bob-cli/commit/48400385ccca455f3d23aeeb147961a6d321f850) | fix(check): clear clippy blockers and align nightly assertions | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 16:31:12 EST |
 
 <!-- sase:referenced-by:start -->
 
