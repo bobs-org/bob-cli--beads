@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/editor_acceptance_real_app.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_real_app.md
 
@@ -52,7 +52,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 5 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 6 |
 
 ## Commits
 
@@ -63,6 +63,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 | bob-plugins | [`bob-plugins@0682f35`](https://github.com/bobs-org/bob-plugins/commit/0682f359526e6c5cd6c77d49ba618926953c227a) | fix(plugins): repair editor viewport acceptance probes | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:36:02 EST |
 | bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:45:46 EST |
 | bob-plugins | [`bob-plugins@67a4518`](https://github.com/bobs-org/bob-plugins/commit/67a4518dc7ebd2a4bbec7d06565a167582c7a607) | fix(plugins): stabilize editor viewport acceptance | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:01:01 EST |
+| bob-plugins | [`bob-plugins@13e52c5`](https://github.com/bobs-org/bob-plugins/commit/13e52c5fe85894b44bf62ec902ab7fdbbd02d2f0) | fix(e2e): restore viewport after selection settles | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:33:08 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -71,6 +72,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--2][1] | Reconcile the active editor viewport child epic after the real acceptance run | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land--4][1] | Need the approved acceptance scope and current child disposition | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
 

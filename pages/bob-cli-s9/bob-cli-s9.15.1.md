@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/plugin_editor_hot_path.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -47,6 +47,7 @@ Bob editor updates reuse document facts, render visible marks incrementally, and
 | read-by | [agent:bob-cli-s9.15.1.5][2] | Need the epic decisions and notes that govern this phase | 1 |
 | read-by | [agent:bob-cli-s9.15.1.7][3] | parent epic scope | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--2][4] | Check parent phase scope and closeout conditions | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land--4][4] | Need the parent phase acceptance scope and close criteria | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md
