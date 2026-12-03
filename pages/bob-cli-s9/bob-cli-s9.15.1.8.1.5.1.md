@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.15.1.8.1.5](bob-cli-s9.15.1.8.1.5.md) / bob-cli-s9.15.1.8.1.5.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) · **Assignee:** `bob-cli-s9.15.1.8.1.5.1` · **Size:** medium
-**Created:** 2026-12-03 06:55:53 EST
+**Created:** 2026-12-03 06:55:53 EST · **Closed:** 2026-12-03 08:19:24 EST
 **Plan:** [202612/editor\_acceptance\_parity\_finish.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_parity_finish.md)
 
 ## Description
@@ -29,9 +29,57 @@ Pre-commit real-app proof of the final code (plugin dirs uncommitted, run throug
 
 Handoff for deploy-evidence (.4): validation.md's viewport section may mention that the probe toggles modes with editor:toggle-source, settles copy feedback before comparing, and gives editor containers no text label. Nothing it currently says became false.
 
+[2026-12-03T13:19:12Z · bob-cli-s9.15.1.8.1.5.1--1] VIEWPORT-PARITY FINAL EVIDENCE
+
+Two consecutive real-Obsidian viewport probe runs on the clean committed tree (monitor 7py9a6pcq1rg, script exit 0, 2026-12-03 13:14Z and 13:15Z). The mismatch classification and fixes are in the earlier note on this bead and are not repeated here.
+
+- bob-plugins source: e1031d4ccf8700b283b7539a46262b673a2805fc ("fix(editor): close viewport-probe rebuild parity gaps", on top of 62a19581). The linked checkout's git status was clean. provenance.cleanPluginSource=true, sourceTreeSha256 eb53cf7fdbd3240ae43c45eacc9357d0eeaf4fd60cd25e18a87d7a1f55ee0544, the same in both runs.
+- bob-cli: e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31. BOB_BIN: bob 0.6.0.
+- Report schemaVersion: 1. pass=true and failures (coverage) [] in both runs.
+- Builds, identical across runs: bob-ledger-tools 1.187.1, mainSha256 0de6b644864ea1c2f6d1074abf5058acfbb3c85a3945064f3048bd8073bb3e8c. bob-chips 0.16.0, mainSha256 4448e144b25b32f1f73a178a923331e0a1586af111bf17be270f623087a91b7f.
+- modeProbe: toSource {gesture editor:toggle-source, layoutChanges 1} and toLivePreview {gesture editor:toggle-source, layoutChanges 1}.
+- copyChip: copied=true, 26 chars, view live-preview, feedback {copiedShown true, settledBeforeComparison true}.
+- bobShim: 473 calls, 0 unsupported (both runs).
+
+Per-step outcome. All 27 rebuild comparisons matched in both runs:
+
+| # | Step | Run 1 | Run 2 |
+|---|------|-------|-------|
+| 1 | initial-live-preview | match | match |
+| 2 | canonical-bank-row-visible | match | match |
+| 3 | daily-provider-families-visible | match | match |
+| 4 | scroll-to-end | match | match |
+| 5 | scroll-back-to-start | match | match |
+| 6 | fold-heading | match | match |
+| 7 | unfold-heading | match | match |
+| 8 | fold-list-block | match | match |
+| 9 | unfold-list-block | match | match |
+| 10 | insert-newline-above-viewport | match | match |
+| 11 | delete-newline-above-viewport | match | match |
+| 12 | undo-redo-edit | match | match |
+| 13 | undo | match | match |
+| 14 | redo | match | match |
+| 15 | undo-restore | match | match |
+| 16 | switch-to-source-mode | match | match |
+| 17 | switch-back-to-live-preview | match | match |
+| 18 | multiple-nonempty-selections-enter-tokens | match | match |
+| 19 | multiple-selections-leave-tokens | match | match |
+| 20 | switch-to-cross-note-target | match | match |
+| 21 | switch-back-to-long-note | match | match |
+| 22 | cross-note-metadata-only-refresh | match | match |
+| 23 | shared-clock-time-only-refresh | match | match |
+| 24 | disable-and-reenable-ledger-tools-and-chips | match | match |
+| 25 | copy-chip-action | match | match |
+| 26 | dependency-chip-opens-target | match | match |
+| 27 | return-to-live-preview-after-actions | match | match |
+
+The sanitized reports and logs were kept locally in /tmp/btmp (vp-final-1.json, vp-final-2.json) and were not committed.
+
+[2026-12-03T13:19:24Z · bob-cli-s9.15.1.8.1.5.1--1] The real-Obsidian editor viewport probe passed twice in a row on the clean committed bob-plugins tree e1031d4c (cleanPluginSource true), with bob-cli e8c5aa74 and bob 0.6.0. Each run matched all 27 rebuild comparisons, with no coverage failures and 473 Bob shim calls, 0 unsupported. Builds: bob-ledger-tools 1.187.1 and bob-chips 0.16.0, with identical main.js hashes in both runs. Every mode flip used editor:toggle-source and fired one layout change, and copy-chip feedback appeared and cleared before comparison. Of the six mismatches from the start of this phase, one was a real renderer bug and the rest were probe artifacts. The bug: requirement-checkbox labels went stale after a same-view plugin swap in 264-plugin-task-reqs.js. It is fixed and has a regression test, and an A/B rerun with only that file reverted brought back exactly its three mismatches. The probe artifacts were copy-chip feedback timing, the mode-flip gesture, and the editor-root text label. They were fixed in the probe without loosening any Bob row comparison. Gates on the fix: npm test 11131+44 pass / 0 fail, validate 12/12, build:check ok, and bob plugins sync deployed it. Full classification and per-step evidence are in this bead's notes.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

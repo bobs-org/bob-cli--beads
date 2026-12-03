@@ -25,7 +25,7 @@ surface-verdicts: run card-foot, record-card, intention-card, and frontmatter-ta
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
