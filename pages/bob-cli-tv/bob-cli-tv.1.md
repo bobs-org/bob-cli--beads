@@ -20,7 +20,7 @@ follow-core: pure follow engine (exact write rule plus proven ledger rule), writ
 ## Dependencies
 
 - **Blocks:** [bob-cli-tv.2](bob-cli-tv.2.md) ◐ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tv.3](bob-cli-tv.3.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tv.3](bob-cli-tv.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -33,3 +33,15 @@ follow-core: pure follow engine (exact write rule plus proven ledger rule), writ
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`dad9132`](https://github.com/bobs-org/bob-cli/commit/dad9132916866c1991a032d7d24fd76db890b7cd) | feat(gap-notes): Gap Notes follow their stretch (follow-core) | [bob-cli-tv.1](bob-cli-tv.1.md) | 2026-12-03 14:51:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tv.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.1/README.md
+
+<!-- sase:referenced-by:end -->
