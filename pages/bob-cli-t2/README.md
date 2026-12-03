@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-t2
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1j6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j6.md) · **Assignee:** `bob-cli-t2.land`
-**Created:** 2026-12-02 13:32:20 EST
+**Created:** 2026-12-02 13:32:20 EST · **Closed:** 2026-12-03 04:43:24 EST
 **Plan:** [202612/gap\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gap_notes.md)
 
 <!-- sase:links:start -->
@@ -46,6 +46,8 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 (8) Lander discovery: 9 tests/cli/areas.rs failures come from ad296c2b (t6.8.1.1). Noted as a DISCOVERED ISSUE on bob-cli-t6.8.1.
 (9) Lander discovery, CAUSED BY THIS EPIC (bob gaps registration, t2.4/t2.5/t2.6): native::catalog public_leaves_are_entries_or_excluded (gaps leaves), completion kinds every_value_arg_has_a_decision (capture:gap-note, gaps note:at, gaps offer:line), runner every_native_command_is_on_exactly_one_canonical_path (109 vs 106), and cli help root_help_matches_sectioned_short_and_long_snapshots (gaps row missing). These go to the landing tale.
 
+[2026-12-03T09:43:24Z · bob-cli-t2.land] LANDED (bob-cli-t2.land, final pass at bob-cli b246aedf / bob-plugins 0a73f79c / bob-mac-capture 5b326c4f). VERIFY: re-read the epic, all 13 closed phases, and their notes. The previous land pass (note #5) verified each phase against source and commits in all three repos. I spot-checked deliverables: src/native/gap_notes/{parse,write,vectors,join,offer,insight,cli}.rs; tests/cli gap_notes_join/gap_notes_offer/capture/gap_note; a freshly built 'bob gaps' with list/note/offer; BLT gap-note card/prompts/section-paint fragments; Mac GapNoteCardView/CaptureGapNotePresentationState; the glossary:gap-note and gap-time strands; and decisions:gap-notes-are-pin-keyed-annotations. Each memory edit was within the reviewer's authorizations, and the obsidian_start_prompt=card and gap_insight=yes branches were the ones implemented. The landing tale's d962ee6a (catalog/completion/runner/help registration plus condensed reference prose) and bob-plugins 0a73f79c fixed the 4 epic-caused registration test failures and the bob-cli/BLT word overages. FINISHED HERE: (a) 3 docs unit tests in tools/docs/tests/test_contracts.py were red since t2.1 159f5c36 registered gap-notes.md as contract 64 without updating the llmstxt Contracts list, the registry count, or the README table snapshot. I added gap-notes.md to the mkdocs.yml llmstxt Contracts section and updated the count to 64 and the README_TABLE_SHA256 (only the gap-notes row changed the table). (b) Condensed the api.gapNotes prose in bob-plugins docs/develop/plugin-apis.md from 8046 to 7999 words, clearing the epic-caused develop-cap warning. bob plugins sync dry-run: all 34 managed files unchanged; docs only. CHECKS: cargo fmt clean; lib catalog/completion/runner/gap_notes 300 pass; cli help/gap_note/snooze/catalog/logs 142 pass; just test fails only the out-of-scope 4 lib tests (bob-cli-t1 note #1) and 9 areas:: tests (bob-cli-t6.8.1); just lint fails only the out-of-scope capture_complete/cli.rs:584, capture_drawers.rs:491/648, relation_labels/scan.rs:490 (bob-cli-t1), and pomodoro_close.rs:368/385 (bob-cli-tf). Docs unit tests: 448 pass, and the 1 remaining failure is not epic-caused (see triage). just docs-check lint fails only on bob-navigation-hotkeys.md 6077/6000 (bob-cli-rs/t6), with the validation.md warning-only. configuration 5967, vault-format 5997, json-outputs 5980, bob-ledger-tools 5994. Drift, strict build, URL, lychee, edit-link, and search-smoke gates pass. INTEGRATION: reviewed post-start commits. cf4425fb/5498b5f0 already register Gap Note capture guards. b246aedf's Gap Notes reference refresh is accurate to the contract, and its 3 'pre-existing' contract-test failures are the ones fixed above. Mac 5b326c4f's completion snapshot store does not cache gap phrases or touch Gap Note writes. Earlier drift was integrated by the previous pass. FOLLOW-UP TRIAGE: all child PROPOSED FOLLOW-UPs are resolved as recorded in note #5 (bob-cli-tf filed; t1 corroborated; npm MODULE_NOT_FOUND declined as environment-only; Mac/vault_cache items already fixed). bob-cli-s2 is closed (json-outputs 5980). New lander discovery: test_capture_token_coverage, with literal '\\<query>'/'\\\\<query>' smoke queries missing since 3136a4c4. It is not caused by this epic and is recorded as a DISCOVERED ISSUE on active epic bob-cli-sz; bob-cli-fo was not a semantic duplicate. No --epic-symbol entries. bob-cli has no symvision recipe.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -68,7 +70,7 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-t2: Gap Notes — say what filled each gap [in_progress]"]
+    n0["bob-cli-t2: Gap Notes — say what filled each gap [closed]"]
     n1["bob-cli-t2.1: Gaps section grammar, writer, vectors, and config [closed]"]
     n2["bob-cli-t2.10: Obsidian Gaps section paint and ghost rows [closed]"]
     n3["bob-cli-t2.11: Mac idle ribbon rings [closed]"]
@@ -132,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md) | [bob-cli-t2](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.land/README.md) | [bob-cli-t2](README.md) | 3 |
 
 ## Commits
 
@@ -155,6 +157,7 @@ flowchart TD
 | bob-cli | [`eb75da6`](https://github.com/bobs-org/bob-cli/commit/eb75da6ff3b534dac5bd6e72a48afcc579c438bd) | docs(gap-notes): record annotation contract | [bob-cli-t2.13](bob-cli-t2.13.md) | 2026-12-03 02:39:09 EST |
 | bob-cli | [`d962ee6`](https://github.com/bobs-org/bob-cli/commit/d962ee6a3ba5a3c04141e2f75a0cca6e3296221d) | feat(gaps): land Gap Notes registration and condense reference prose | [bob-cli-t2](README.md) | 2026-12-03 03:39:50 EST |
 | bob-plugins | [`bob-plugins@0a73f79`](https://github.com/bobs-org/bob-plugins/commit/0a73f79c446351e0fe7792782fa68e7aeacf02d8) | docs(gaps): condense Gap Notes prose under word budget | [bob-cli-t2](README.md) | 2026-12-03 03:40:31 EST |
+| bob-cli | [`312456f`](https://github.com/bobs-org/bob-cli/commit/312456f9a1c877a3533f5234092187e3233cb96b) | docs(gap-notes): register the Gap Notes contract in llms.txt and contract tests | [bob-cli-t2](README.md) | 2026-12-03 04:44:39 EST |
 
 <!-- sase:referenced-by:start -->
 
