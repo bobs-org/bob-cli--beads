@@ -19,7 +19,7 @@ snapshot_fixes: make BobCallout and BobEmbed break across pages (framed), honor 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ts.3](bob-cli-ts.3.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-ts.3](bob-cli-ts.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -32,3 +32,15 @@ snapshot_fixes: make BobCallout and BobEmbed break across pages (framed), honor 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f8f88e6`](https://github.com/bobs-org/bob-cli/commit/f8f88e6e1c135fcabb64bf65cede20e1246b5a66) | fix(note-snapshot): harden print rendering | [bob-cli-ts.1](bob-cli-ts.1.md) | 2026-12-03 11:54:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ts.1--1][1] | Verify the assigned phase closed with the required verification note | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.1.md
+
+<!-- sase:referenced-by:end -->

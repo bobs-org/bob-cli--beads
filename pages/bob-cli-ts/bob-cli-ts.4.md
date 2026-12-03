@@ -14,7 +14,7 @@ album_projection: add NoteKind::Album and NoteKind::Record, build the SnapshotVi
 ## Dependencies
 
 - **Depends on:** [bob-cli-ts.2](bob-cli-ts.2.md) ✓ · ⧖ 2026-12-03
-- **Depends on:** [bob-cli-ts.3](bob-cli-ts.3.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-ts.3](bob-cli-ts.3.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-ts.5](bob-cli-ts.5.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
