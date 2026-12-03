@@ -15,6 +15,8 @@ mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone 
 
 [2026-12-03T20:21:20Z · bob-cli-tu.4] PROPOSED FOLLOW-UP: bob-cli docs/develop/plugins/validation.md is over its 8000-word develop/ budget (9275 words) and trips docs-check lint as a warning in every repo assembling the shared docs context (seen via bob-mac-capture just docs-check); belongs to whoever owns bob-cli docs budgets.
 
+[2026-12-03T20:32:03Z · bob-cli-tu.4] Status 15:27 EST: portable-check green (3068 tests, 0 failures), docs-check green (only pre-existing validation.md budget warning), mac scratch typecheck-tests green (unchanged since), epic-symbols clear. macOS precommit gate staged as monitor psm3pg; in-progress run 47192567881 is a different tree (agenda changes), not this phase. Next: gate green, commit feat(records), push, exact-SHA watch, close.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-tu.1](bob-cli-tu.1.md) ✓ · ⧖ 2026-12-03
