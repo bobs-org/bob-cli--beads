@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/vault_root_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_card.md
 
@@ -42,7 +42,7 @@ The Bob vault's parent tree ends at root.md: a modern, untyped, parentless, task
 | [bob-cli-t6.5](bob-cli-t6.5.md) | Migrate the live vault from org.md to root.md | ✓ closed | small | 2026-12-02 | 1 | 0 |
 | [bob-cli-t6.6](bob-cli-t6.6.md) | Real-app acceptance and visual review | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t6.7](bob-cli-t6.7.md) | Docs sweep, memory, and skew cleanup | ✓ closed | medium | 2026-12-02 | 1 | 2 |
-| [bob-cli-t6.8](bob-cli-t6.8.md) | Plan the Areas re-root for Bryan's approval | ◐ in_progress | xlarge | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.8](bob-cli-t6.8.md) | Plan the Areas re-root for Bryan's approval | ✓ closed | xlarge | 2026-12-02 | 1 | 0 |
 
 ## Lineage
 
@@ -56,8 +56,8 @@ flowchart TD
     n5["bob-cli-t6.5: Migrate the live vault from org.md to root.md [closed]"]
     n6["bob-cli-t6.6: Real-app acceptance and visual review [closed]"]
     n7["bob-cli-t6.7: Docs sweep, memory, and skew cleanup [closed]"]
-    n8["bob-cli-t6.8: Plan the Areas re-root for Bryan's approval [in_progress]"]
-    n9["bob-cli-t6.8.1: Areas re-root: the six top-level areas hang from root.md [in_progress]"]
+    n8["bob-cli-t6.8: Plan the Areas re-root for Bryan's approval [closed]"]
+    n9["bob-cli-t6.8.1: Areas re-root: the six top-level areas hang from root.md [closed]"]
     n10["bob-cli-t6.8.1.1: bob-cli roots the area graph at root.md [closed]"]
     n11["bob-cli-t6.8.1.2: Plugins and config follow the re-rooted tree [closed]"]
     n12["bob-cli-t6.8.1.3: Gate on hosts, re-parent the six areas, and record the decision [closed]"]
@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 3 |
 | [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
 
 ## Commits
@@ -121,6 +121,7 @@ flowchart TD
 | bob-cli | [`e43c9a6`](https://github.com/bobs-org/bob-cli/commit/e43c9a6c4af926238d97424b49f63840c3dc6397) | chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 2026-12-03 04:34:18 EST |
 | bob-cli | [`e8c5aa7`](https://github.com/bobs-org/bob-cli/commit/e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31) | test(areas): re-root CLI fixture expectations | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:56:25 EST |
 | bob-plugins | [`bob-plugins@751dc49`](https://github.com/bobs-org/bob-plugins/commit/751dc496255ebd63a8abaa77d032dde2e820d491) | docs(navigation): trim hotkey reference under word cap | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:57:07 EST |
+| bob-cli--plans | [`bob-cli--plans@fcdb14b`](https://github.com/bobs-org/bob-cli--plans/commit/fcdb14be765430ea23d4421e608796adfce7525a) | docs(plans): mark Areas re-root complete | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 07:12:28 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -128,14 +129,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-t6.1][1] | parent epic scope | 1 |
-| read-by | [agent:bob-cli-t6.2][2] | Need parent epic DECISIONS, notes, and whether earlier phases already landed the card-core work | 1 |
-| read-by | [agent:bob-cli-t6.6][3] | Need parent epic status and phase progress | 1 |
-| read-by | [agent:bob-cli-t6.7][4] | need epic status and remaining phases | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][1] | Need the epic scope to route vault-root drift issues found while landing bob-cli-s9.15.1.8.1 | 1 |
+| read-by | [agent:bob-cli-t6.1][2] | parent epic scope | 1 |
+| read-by | [agent:bob-cli-t6.2][3] | Need parent epic DECISIONS, notes, and whether earlier phases already landed the card-core work | 1 |
+| read-by | [agent:bob-cli-t6.6][4] | Need parent epic status and phase progress | 1 |
+| read-by | [agent:bob-cli-t6.7][5] | need epic status and remaining phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md
 
 <!-- sase:referenced-by:end -->

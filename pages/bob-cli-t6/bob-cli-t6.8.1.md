@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-t6.8](bob-cli-t6.8.md) / bob-cli-t6.8.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.md) · **Assignee:** `bob-cli-t6.8.1.land`
-**Created:** 2026-12-02 20:20:57 EST
+**Created:** 2026-12-02 20:20:57 EST · **Closed:** 2026-12-03 07:10:02 EST
 **Plan:** [202612/areas\_reroot.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/areas_reroot.md)
 
 <!-- sase:links:start -->
@@ -46,11 +46,24 @@ REMAINING EPIC WORK: (1) tests/cli/areas.rs still creates area.md/[[area]] norma
 8. .3 #7 host excuse: no host was excused; decline any excused-host follow-up as inapplicable.
 All nine PROPOSED FOLLOW-UP entries across the three child beads are covered above. The only epic blockers are CLI fixtures and nav documentation, recorded in the preceding landing review. The completion tale must include these triage outcomes in its final close note, then close bob-cli-t6.8.1 and only parent phase bob-cli-t6.8; bob-cli-t6 remains its own land agent responsibility.
 
+[2026-12-03T12:10:02Z · bob-cli-t6.8.1.land--1] Areas re-root landing complete. Re-read the approved closeout plan, this epic, all three child phases, and the parent phase. The original phase requirements and the live rollout evidence remain satisfied: host currency passed on athena, apollo, and Mac; six areas were re-parented; vault commits e8681995a and 1925645c3 left the catalogs current; root.md reports 18 areas and six top-level areas with zero findings; baselines for hues, Ready caps, capture targets, Stats, periods, and props were preserved. The vault is clean and synced.
+
+Final repair and verification:
+- Updated ordinary rooted CLI fixtures and expected root/catalog paths to root.md, retained genuine [[area]] type references and child parents, preserved sorted changed-path ordering, and added a legacy-train test proving the warning, root catalog, and byte-for-byte preservation of area.md.
+- Focused Areas CLI suite: 16 passed. Areas unit suite: 18 passed. Full cargo test --workspace --no-fail-fast completed with exit 0; all Areas CLI cases passed, including areas_sync_legacy_train_preserves_area_catalog_and_uses_root. No new Areas failure.
+- Condensed the plugin navigation reference below its 6000-word limit while preserving its headings, anchors, and root navigation behavior. Plugin build:check passed. bob plugins sync succeeded and copied nothing.
+- Docs generation and docs checks passed generation drift, strict build, lint, and URL checks; the docs test suite had 449 passes and one failure in test_every_capture_token_has_a_literal_query_at_its_heading for two slash-picker spellings. This unrelated capture grammar docs coverage issue was recorded on active epic bob-cli-tk.
+- just check remains blocked at Clippy by the unchanged three collapsible_if errors in capture/pomodoro_close.rs:368 and :385 and capture_language/clip_placement.rs:489, tracked by bob-cli-tf. Full workspace tests were run separately as required and passed.
+- No just symvision recipe is available in this checkout.
+- Epic-symbol check returned no --epic-symbol entries.
+
+All required phase triage is recorded here alongside the prior landing review: .1 #2, .2 #1, and .3 #5 documentation budgets were resolved except navigation, which this landing repaired; broader headroom remains corroborated on bob-cli-rs. .1 #3 was corroborated on bob-cli-rf and the isolated installer run passed without edits. .1 #4 TTL behavior and the t1 clippy sites were fixed in 1157a309c / bob-cli-t1.15.1. .2 #2 missing CodeMirror dependencies were resolved by npm ci; its 13.30 ms CPU budget failure passed an unchanged-tree isolated rerun and was routed to bob-cli-s9.15.1. .3 #4 compatibility retirement remains on ready task bob-cli-tj; .3 #6 unresolved memory links were corroborated on bob-cli-ga; .3 #7 needed no follow-up because no host was excused. The legacy [[area]] train remains until a published release and current-host confirmation. All three child phases are closed, all original requirements are met, and no epic scope remains.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 3 |
 
 ## Commits
 
@@ -58,6 +71,7 @@ All nine PROPOSED FOLLOW-UP entries across the three child beads are covered abo
 |---|---|---|---|---|
 | bob-cli | [`e8c5aa7`](https://github.com/bobs-org/bob-cli/commit/e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31) | test(areas): re-root CLI fixture expectations | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:56:25 EST |
 | bob-plugins | [`bob-plugins@751dc49`](https://github.com/bobs-org/bob-plugins/commit/751dc496255ebd63a8abaa77d032dde2e820d491) | docs(navigation): trim hotkey reference under word cap | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:57:07 EST |
+| bob-cli--plans | [`bob-cli--plans@fcdb14b`](https://github.com/bobs-org/bob-cli--plans/commit/fcdb14be765430ea23d4421e608796adfce7525a) | docs(plans): mark Areas re-root complete | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 07:12:28 EST |
 
 <!-- sase:referenced-by:start -->
 
