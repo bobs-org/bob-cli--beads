@@ -160,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 8 |
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
@@ -207,6 +207,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@2b1bc7a`](https://github.com/bobs-org/bob-mac-capture/commit/2b1bc7ac5a21a9902fb3f791d2ccd7ab474fb08a) | test(capture): await picker presentation in race-sensitive tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 21:34:11 EST |
 | bob-mac-capture | [`bob-mac-capture@1a9631e`](https://github.com/bobs-org/bob-mac-capture/commit/1a9631e2eb8857de49bb52aefd06c6f7cb7bec8a) | test(capture): await picker and preview publication | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 22:17:58 EST |
 | bob-cli | [`cf4425f`](https://github.com/bobs-org/bob-cli/commit/cf4425fb106d696d1f26e2590de203e014845306) | docs(capture): register picker-hold, gap-note, and pending-preview guards | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:48:45 EST |
+| bob-mac-capture | [`bob-mac-capture@4276872`](https://github.com/bobs-org/bob-mac-capture/commit/4276872498b1a19d6c4db9cb0407eda167f08112) | feat(capture): hold picker rows and finish presentation isolation | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:49:31 EST |
 
 <!-- sase:referenced-by:start -->
 
