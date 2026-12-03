@@ -19,10 +19,11 @@ viewport-parity: make the real-Obsidian viewport probe report which field differ
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md) | [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md) | [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5fac068`](https://github.com/bobs-org/bob-plugins/commit/5fac0684e7c3e21943dae7fac047cac45fc5dd65) | fix(editor): diagnose viewport rebuild parity | [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) | 2026-12-03 07:07:36 EST |
+| bob-plugins | [`bob-plugins@27bd635`](https://github.com/bobs-org/bob-plugins/commit/27bd635c6ad2123bce4bbc799963a351bb7e4706) | fix(bob-ledger-tools): rebuild decorations on mode changes | [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) | 2026-12-03 07:13:29 EST |
