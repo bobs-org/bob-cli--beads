@@ -29,6 +29,8 @@ The Bob vault's parent tree ends at root.md: a modern, untyped, parentless, task
 
 [2026-12-03T07:59:25Z · bob-cli-t2.land] DISCOVERED ISSUE (bob-cli-t2.land): bob-plugins docs/bob-navigation-hotkeys.md (mounted as reference/plugins/bob-navigation-hotkeys.md) is 6077/6000 words and fails bob-cli just docs-check. Counted with bob_docs.markdown.count_words: 4fc2d01b (bob-cli-t6.3, open vault root command) took it 5999 -> 6050, and c30348e4 (bob-cli-t6.8.1.2) took it 6051 -> 6077. Gap Notes (bob-cli-t2) did not touch this page. The existing headroom task bob-cli-rs is corroborated.
 
+[2026-12-03T11:47:44Z · bob-cli-s9.15.1.8.1.land] DISCOVERED ISSUE (bob-cli-s9.15.1.8.1.land--c landing audit, bob-plugins b3d5b357, bob-cli 9a592c46): (1) docs:check now fails with one hard lint error, docs/reference/plugins/bob-navigation-hotkeys.md at 6077/6000 words; the page was 5991 before this epic's 4fc2d01b (t6.3), a11850c0 (t6.2) and c30348e4 (t6.8.1.2) docs edits. Corroborated on existing headroom task bob-cli-rs. (2) scripts/test-navigation-hotkeys-vault-root.cjs, added by 4fc2d01b (t6.3), is not listed in package.json test:unit, so npm test never runs it; it passes 4/4 when run directly (node --test --require ./scripts/hermetic-bob-env.cjs scripts/test-navigation-hotkeys-vault-root.cjs). Register it before this epic lands.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -58,7 +60,7 @@ flowchart TD
     n9["bob-cli-t6.8.1: Areas re-root: the six top-level areas hang from root.md [in_progress]"]
     n10["bob-cli-t6.8.1.1: bob-cli roots the area graph at root.md [closed]"]
     n11["bob-cli-t6.8.1.2: Plugins and config follow the re-rooted tree [closed]"]
-    n12["bob-cli-t6.8.1.3: Gate on hosts, re-parent the six areas, and record the decision [in_progress]"]
+    n12["bob-cli-t6.8.1.3: Gate on hosts, re-parent the six areas, and record the decision [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -96,9 +98,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md) | [bob-cli-t6.7](bob-cli-t6.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.land/README.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
 
 ## Commits
@@ -114,8 +116,10 @@ flowchart TD
 | bob-cli | [`9ad2f2c`](https://github.com/bobs-org/bob-cli/commit/9ad2f2c88fed59467190c5b4faa251b6a2f9db28) | docs(finish): sweep vault-root docs and regenerate memory pages | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:26 EST |
 | bob-plugins | [`bob-plugins@a95fd8a`](https://github.com/bobs-org/bob-plugins/commit/a95fd8a378e0f79ca79bf482f3f909b68837bdb9) | docs(root-card): cross-link vault contract, fix org.md to root.md | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:55 EST |
 | bob-plugins | [`bob-plugins@c30348e`](https://github.com/bobs-org/bob-plugins/commit/c30348e43368113e867a7964e1b31c6ec29d6eb7) | feat(ledger-tools): hang top-level areas from the vault root | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2026-12-02 21:17:36 EST |
+| chezmoi | [`chezmoi@8af73c6`](https://github.com/bbugyi200/dotfiles/commit/8af73c6641aa084f94835d1f5e5ae7332e1d9c3e) | feat(bob): open the Root Card Areas cabinet by default | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2026-12-02 21:18:13 EST |
 | bob-cli | [`ad296c2`](https://github.com/bobs-org/bob-cli/commit/ad296c2bab952c18829a39f5b4d2c13075156466) | feat(areas)!: root the area graph at the vault root root.md | [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) | 2026-12-02 21:33:35 EST |
 | bob-cli | [`e43c9a6`](https://github.com/bobs-org/bob-cli/commit/e43c9a6c4af926238d97424b49f63840c3dc6397) | chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 2026-12-03 04:34:18 EST |
+| bob-cli | [`e8c5aa7`](https://github.com/bobs-org/bob-cli/commit/e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31) | test(areas): re-root CLI fixture expectations | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:56:25 EST |
 
 <!-- sase:referenced-by:start -->
 
