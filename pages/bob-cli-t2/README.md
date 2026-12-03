@@ -132,7 +132,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md) | [bob-cli-t2](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md) | [bob-cli-t2](README.md) | 2 |
 
 ## Commits
 
@@ -154,6 +154,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@019c84f`](https://github.com/bobs-org/bob-mac-capture/commit/019c84f42af94f1ae12b20abedd612697e7a7087) | fix(capture): await picker state and skip stale rename previews | [bob-cli-t2.12](bob-cli-t2.12.md) | 2026-12-03 01:49:52 EST |
 | bob-cli | [`eb75da6`](https://github.com/bobs-org/bob-cli/commit/eb75da6ff3b534dac5bd6e72a48afcc579c438bd) | docs(gap-notes): record annotation contract | [bob-cli-t2.13](bob-cli-t2.13.md) | 2026-12-03 02:39:09 EST |
 | bob-cli | [`d962ee6`](https://github.com/bobs-org/bob-cli/commit/d962ee6a3ba5a3c04141e2f75a0cca6e3296221d) | feat(gaps): land Gap Notes registration and condense reference prose | [bob-cli-t2](README.md) | 2026-12-03 03:39:50 EST |
+| bob-plugins | [`bob-plugins@0a73f79`](https://github.com/bobs-org/bob-plugins/commit/0a73f79c446351e0fe7792782fa68e7aeacf02d8) | docs(gaps): condense Gap Notes prose under word budget | [bob-cli-t2](README.md) | 2026-12-03 03:40:31 EST |
 
 <!-- sase:referenced-by:start -->
 
