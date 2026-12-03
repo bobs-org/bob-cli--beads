@@ -19,7 +19,7 @@ engine: add the callouts module (Lua filter, TeX header, header-line separation)
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tt.2](bob-cli-tt.2.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tt.2](bob-cli-tt.2.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -32,3 +32,15 @@ engine: add the callouts module (Lua filter, TeX header, header-line separation)
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4f48b76`](https://github.com/bobs-org/bob-cli/commit/4f48b76932c331843aa2e67c9da4bd3f79e20709) | feat(highlights): render GitHub callouts in ref PDF and HTML output | [bob-cli-tt.1](bob-cli-tt.1.md) | 2026-12-03 12:45:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tt.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tt.1/README.md
+
+<!-- sase:referenced-by:end -->
