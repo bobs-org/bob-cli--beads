@@ -40,3 +40,15 @@ bob_grammar: restore grammar-41 Go To claims and descriptors, route the item-sta
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2cd09bf`](https://github.com/bobs-org/bob-cli/commit/2cd09bffc48ded14bdcef9a0a3e44195ce8c0846) | feat(capture)!: return Go To to slash and type # from an item-start dot | [bob-cli-tk.1](bob-cli-tk.1.md) | 2026-12-03 09:23:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tk.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.1/README.md
+
+<!-- sase:referenced-by:end -->

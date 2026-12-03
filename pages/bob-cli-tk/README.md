@@ -38,7 +38,7 @@ A whole-draft `/` opens Go To Tasks and `//` opens Go To Notes again, a `.` at a
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tk.1](bob-cli-tk.1.md) | bob-cli: Go To back on \`/\` and \`//\`, item-start \`.\` types \`#\`, close epic bob-cli-sz | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tk.2](bob-cli-tk.2.md) | Mac Capture: item-start \`.\` opens the type menu with its escapes | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tk.2](bob-cli-tk.2.md) | Mac Capture: item-start \`.\` opens the type menu with its escapes | ◐ in_progress | medium | 2026-12-03 | 1 | 1 |
 
 ## Lineage
 
@@ -57,7 +57,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tk.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.1/README.md) | [bob-cli-tk.1](bob-cli-tk.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-tk.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.2/README.md) | [bob-cli-tk.2](bob-cli-tk.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-tk.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tk.2.md) | [bob-cli-tk.2](bob-cli-tk.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.land/README.md) | [bob-cli-tk](README.md) | 0 |
 
 ## Commits
@@ -65,6 +65,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2cd09bf`](https://github.com/bobs-org/bob-cli/commit/2cd09bffc48ded14bdcef9a0a3e44195ce8c0846) | feat(capture)!: return Go To to slash and type # from an item-start dot | [bob-cli-tk.1](bob-cli-tk.1.md) | 2026-12-03 09:23:27 EST |
+| bob-mac-capture | [`bob-mac-capture@58b5cfd`](https://github.com/bobs-org/bob-mac-capture/commit/58b5cfd5e3ede0fda4200cfd650e6e6840d34237) | feat(mac-capture)!: type # from an item-start dot | [bob-cli-tk.2](bob-cli-tk.2.md) | 2026-12-03 10:32:03 EST |
 
 <!-- sase:referenced-by:start -->
 
