@@ -51,6 +51,8 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-03T04:08:34Z · bob-cli-t1.11.1.land] LAND AUDIT update from bob-cli-t1.11.1.land: mac commit 1a9631e2 has successful exact-SHA push CI run 47026568175; verification snapshot baa7950b has the identical tree and run 47026931765 also passed every macOS gate. This supersedes the earlier compile and 47-picker-test failures. Green tests alone do not finish t1.11: updatePickerFilter (>80 candidates) and presentPicker clear held rows before worker completion; pure completion/menu shaping still runs on main; concurrent Gap Note commit 6671b3aa forwards every session change through CapturePanelModel.objectWillChange. Also the old t1.10 pending-label regression was masked by t1.11.1.4 test edits: Close/Start assertions became Capture, despite docs/capture-previews.md requiring disabled Close/Start. Retaining these repairs in a medium tale under t1.11.1, with its coder closing t1.11.1 then phase t1.11. The t1.9 cancellation hang and live Mac timings remain with this containing epic / t1.14; neither is claimed fixed by one green run.
 
+[2026-12-03T07:59:13Z · bob-cli-t2.land] DISCOVERED ISSUE corroboration from bob-cli-t2.land (routing PROPOSED FOLLOW-UPs t2.1 #1, t2.2 #1, t2.3 #1, t2.5 #1, t2.6 #2): at bob-cli master eb75da6f, just check still stops at clippy on the note #1 sites from t1.4 cbf6980a / t1.6 c8974a5f (collapsible_if capture_drawers.rs:491 and :648, relation_labels/scan.rs:224 and :490; items_after_test_module capture_complete/cli.rs:584), and cargo test --workspace still fails the same 4 lib tests (pomodoro_themes unchanged_ttl_sweep [3,3,3] vs [2,2,2], prose inline extract_then_inline stub-missing areas/owner.md, prose relocate relocation_round_trip, relation_labels catalog_scan_prunes_vanished_vaults). No Gap Notes code involved; no separate task filed.
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -63,7 +65,7 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 | [bob-cli-t1.10](bob-cli-t1.10.md) | Hold the last good card and rows; never spinner-blank per keystroke | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.11](bob-cli-t1.11.md) | Narrow the main-actor keystroke surface in CapturePanelModel | ✓ closed | large | 2026-12-02 | 1 | 0 |
 | [bob-cli-t1.12](bob-cli-t1.12.md) | Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show | ✓ closed | small | 2026-12-02 | 1 | 1 |
-| [bob-cli-t1.13](bob-cli-t1.13.md) | App-memory snapshots for open-task pickers and type menus | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.13](bob-cli-t1.13.md) | App-memory snapshots for open-task pickers and type menus | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.14](bob-cli-t1.14.md) | Mac acceptance, session gate verdict, and the latency decision record | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t1.2](bob-cli-t1.2.md) | Mac keystroke signposts and the capture-perf-report script | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.3](bob-cli-t1.3.md) | Linearize the mention scan and scope mention mirrors to the edit | ✓ closed | medium | 2026-12-02 | 1 | 1 |
@@ -88,7 +90,7 @@ flowchart TD
     n7["bob-cli-t1.11.1.3: Isolate completion and picker observation [closed]"]
     n8["bob-cli-t1.11.1.4: Prepare completion and picker presentations away from the main actor [closed]"]
     n9["bob-cli-t1.12: Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show [closed]"]
-    n10["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [in_progress]"]
+    n10["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [closed]"]
     n11["bob-cli-t1.14: Mac acceptance, session gate verdict, and the latency decision record [in_progress]"]
     n12["bob-cli-t1.2: Mac keystroke signposts and the capture-perf-report script [closed]"]
     n13["bob-cli-t1.3: Linearize the mention scan and scope mention mirrors to the edit [closed]"]
@@ -160,9 +162,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 8 |
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 7 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 6 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 1 |
@@ -212,7 +214,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@41cd037`](https://github.com/bobs-org/bob-mac-capture/commit/41cd0372afcf661033adecf6bf1b155b1593652d) | fix(capture): authorize preview picker filters before accept | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:37:02 EST |
 | bob-mac-capture | [`bob-mac-capture@6834c33`](https://github.com/bobs-org/bob-mac-capture/commit/6834c339901e32b82a53af521449205209f1aa19) | fix(capture): keep flipped picker rows and drop stale rename previews | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:13:05 EST |
 | bob-mac-capture | [`bob-mac-capture@84d1410`](https://github.com/bobs-org/bob-mac-capture/commit/84d1410c0ae24899c90429c66609f65d20ef4fd6) | test(capture): assert picker-hold cue before the worker barrier | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:41:18 EST |
-| bob-cli--plans | [`bob-cli--plans@8a8d8e1`](https://github.com/bobs-org/bob-cli--plans/commit/8a8d8e1a5b0787c343263ec394edca87c936bf77) | chore(plans): mark capture\_main\_actor done | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 02:14:50 EST |
+| bob-mac-capture | [`bob-mac-capture@5b326c4`](https://github.com/bobs-org/bob-mac-capture/commit/5b326c4f220851d6093fb7f5cc45c4fec6005349) | feat(capture): cache completion snapshots and lazy history | [bob-cli-t1.13](bob-cli-t1.13.md) | 2026-12-03 03:02:57 EST |
 
 <!-- sase:referenced-by:start -->
 

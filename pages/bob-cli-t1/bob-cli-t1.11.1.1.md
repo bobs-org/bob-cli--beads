@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:731ec12cb0441e6eb1bec419 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -62,8 +62,10 @@ editor_state: move editor text, selection, and parse presentation into a scoped 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.11.1.1--3][1] | Classify macos-ci-check retry of CaptureEditorState body: label fix without reopening the phase bead | 2 |
 | read-by | [agent:bob-cli-t1.11.1.3][2] | check prior phase implementation for pattern | 2 |
+| read-by | [agent:bob-cli-t1.11.1.land--5][3] | Confirm four child phases closed and capture verified notes before landing t1.11.1 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md
 
 <!-- sase:referenced-by:end -->

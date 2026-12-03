@@ -19,7 +19,7 @@ mac-background: make RefsLibrary and the note-goto watcher mark dirty while hidd
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.2](bob-cli-t1.2.md) ✓ · ⧖ 2026-12-02
 

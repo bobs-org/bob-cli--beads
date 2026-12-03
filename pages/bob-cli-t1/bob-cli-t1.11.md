@@ -24,7 +24,7 @@ Live Mac paint timings remain bob-cli-t1.14. Containing epic bob-cli-t1 and plan
 ## Dependencies
 
 - **Depends on:** [bob-cli-t1.10](bob-cli-t1.10.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
@@ -32,3 +32,15 @@ Live Mac paint timings remain bob-cli-t1.14. Containing epic bob-cli-t1 and plan
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t1.11.1.land--5][1] | Need parent phase scope and status before nested landing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md
+
+<!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_main_actor.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md
 
@@ -69,7 +69,7 @@ Follow-up triage (seven lander outcomes; this tale created no new task beads):
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 7 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 6 |
 
 ## Commits
 
@@ -81,7 +81,6 @@ Follow-up triage (seven lander outcomes; this tale created no new task beads):
 | bob-mac-capture | [`bob-mac-capture@41cd037`](https://github.com/bobs-org/bob-mac-capture/commit/41cd0372afcf661033adecf6bf1b155b1593652d) | fix(capture): authorize preview picker filters before accept | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:37:02 EST |
 | bob-mac-capture | [`bob-mac-capture@6834c33`](https://github.com/bobs-org/bob-mac-capture/commit/6834c339901e32b82a53af521449205209f1aa19) | fix(capture): keep flipped picker rows and drop stale rename previews | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:13:05 EST |
 | bob-mac-capture | [`bob-mac-capture@84d1410`](https://github.com/bobs-org/bob-mac-capture/commit/84d1410c0ae24899c90429c66609f65d20ef4fd6) | test(capture): assert picker-hold cue before the worker barrier | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:41:18 EST |
-| bob-cli--plans | [`bob-cli--plans@8a8d8e1`](https://github.com/bobs-org/bob-cli--plans/commit/8a8d8e1a5b0787c343263ec394edca87c936bf77) | chore(plans): mark capture\_main\_actor done | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 02:14:50 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -91,12 +90,14 @@ Follow-up triage (seven lander outcomes; this tale created no new task beads):
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.11.1.3][1] | need parent epic scope and notes | 2 |
 | read-by | [agent:bob-cli-t1.11.1.4--7][2] | Review parent epic scope and required phase closure semantics | 1 |
-| read-by | [agent:bob-cli-t2.11][3] | Check whether the epic that broke bob-mac-capture master Build is tracking the preview() redeclaration | 1 |
-| read-by | [agent:hd][4] | Check status before adding notes citing the mac compile fix cde14982 | 1 |
+| read-by | [agent:bob-cli-t1.11.1.land--5][3] | Need the parent link after child epic close | 2 |
+| read-by | [agent:bob-cli-t2.11][4] | Check whether the epic that broke bob-mac-capture master Build is tracking the preview() redeclaration | 1 |
+| read-by | [agent:hd][5] | Check status before adding notes citing the mac compile fix cde14982 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
 
 <!-- sase:referenced-by:end -->

@@ -21,7 +21,7 @@ task-facts: back capture_dependency_tasks::discover (&, ~, *, !, ((, closed Go T
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.3](bob-cli-t1.3.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.7](bob-cli-t1.7.md) ✓ · ⧖ 2026-12-02

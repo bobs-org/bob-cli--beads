@@ -101,10 +101,12 @@ Verification: linked checkout CHECKOUT_SHA 1a9631e2eb8857de49bb52aefd06c6f7cb7be
 | read-by | [agent:bob-cli-t1.11.1.4--5][2] | Need the assigned phase scope and current evidence before recording completion | 1 |
 | read-by | [agent:bob-cli-t1.11.1.4--7][2] | Inspect phase scope and existing implementation/evidence before final update | 2 |
 | read-by | [agent:bob-cli-t1.11.1.4--9][2] | Inspect phase scope and prior evidence before recording exact-SHA verification | 1 |
-| read-by | [agent:hd][3] | Check status before adding notes citing the mac compile fix cde14982 | 2 |
+| read-by | [agent:bob-cli-t1.11.1.land--5][3] | Confirm four child phases closed and capture verified notes before landing t1.11.1 | 1 |
+| read-by | [agent:hd][4] | Check status before adding notes citing the mac compile fix cde14982 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
 
 <!-- sase:referenced-by:end -->
