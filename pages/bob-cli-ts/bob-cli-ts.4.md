@@ -25,7 +25,7 @@ album_projection: add NoteKind::Album and NoteKind::Record, build the SnapshotVi
 
 - **Depends on:** [bob-cli-ts.2](bob-cli-ts.2.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-ts.3](bob-cli-ts.3.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-ts.5](bob-cli-ts.5.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-ts.5](bob-cli-ts.5.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -38,3 +38,15 @@ album_projection: add NoteKind::Album and NoteKind::Record, build the SnapshotVi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | [bob-cli-ts.4](bob-cli-ts.4.md) | 2026-12-03 14:26:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ts.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md
+
+<!-- sase:referenced-by:end -->

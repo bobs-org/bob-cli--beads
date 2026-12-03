@@ -37,7 +37,7 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-ts.2](bob-cli-ts.2.md) | Album edition model: membership, grouping, typed fields, chrome removal | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.3](bob-cli-ts.3.md) | Print profile: album edition typography in note.lua and note.tex | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.4](bob-cli-ts.4.md) | Album edition projection: classify, build the view, serialize the contract | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-ts.5](bob-cli-ts.5.md) | Create integration: coverage check, dry run, -S groups, summary, docs, gate | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.5](bob-cli-ts.5.md) | Create integration: coverage check, dry run, -S groups, summary, docs, gate | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 
 ## Lineage
@@ -49,7 +49,7 @@ flowchart TD
     n2["bob-cli-ts.2: Album edition model: membership, grouping, typed fields, chrome removal [closed]"]
     n3["bob-cli-ts.3: Print profile: album edition typography in note.lua and note.tex [closed]"]
     n4["bob-cli-ts.4: Album edition projection: classify, build the view, serialize the contract [closed]"]
-    n5["bob-cli-ts.5: Create integration: coverage check, dry run, -S groups, summary, docs, gate [in_progress]"]
+    n5["bob-cli-ts.5: Create integration: coverage check, dry run, -S groups, summary, docs, gate [closed]"]
     n6["bob-cli-ts.6: Acceptance: render every live album and regenerate the SASE Blog Zettel edition [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -72,7 +72,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ts.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.2/README.md) | [bob-cli-ts.2](bob-cli-ts.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md) | [bob-cli-ts.3](bob-cli-ts.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.6/README.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.land/README.md) | [bob-cli-ts](README.md) | 0 |
 
@@ -84,6 +84,7 @@ flowchart TD
 | bob-cli | [`f8f88e6`](https://github.com/bobs-org/bob-cli/commit/f8f88e6e1c135fcabb64bf65cede20e1246b5a66) | fix(note-snapshot): harden print rendering | [bob-cli-ts.1](bob-cli-ts.1.md) | 2026-12-03 11:54:42 EST |
 | bob-cli | [`8ac1c66`](https://github.com/bobs-org/bob-cli/commit/8ac1c66323f3d4c93f0ff57a5d102b027a7392c6) | feat(note-snapshot): album edition typography in print profile | [bob-cli-ts.3](bob-cli-ts.3.md) | 2026-12-03 12:51:27 EST |
 | bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | [bob-cli-ts.4](bob-cli-ts.4.md) | 2026-12-03 14:26:34 EST |
+| bob-cli | [`4a36fbf`](https://github.com/bobs-org/bob-cli/commit/4a36fbfe9fa3e042268f0377d7046128a91d50a5) | feat(highlights): wire album create integration through create and overwrite | [bob-cli-ts.5](bob-cli-ts.5.md) | 2026-12-03 15:32:29 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -13,7 +13,7 @@ zettel_edition: make sure this host runs the shipped bob. Gate and eyeball every
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ts.5](bob-cli-ts.5.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-ts.5](bob-cli-ts.5.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
