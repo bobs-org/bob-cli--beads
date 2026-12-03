@@ -32,3 +32,15 @@ gaps-check: a read-only lint over a day or a Stats range with error/warning find
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`19fa609`](https://github.com/bobs-org/bob-cli/commit/19fa60964e03d716818c6d8174dff3fe9073713e) | feat(gaps): add range diagnostics and note moves | [bob-cli-tv.2](bob-cli-tv.2.md) | 2026-12-03 15:42:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tv.2][1] | Need the phase scope, design file, and prior notes before completing this assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md
+
+<!-- sase:referenced-by:end -->
