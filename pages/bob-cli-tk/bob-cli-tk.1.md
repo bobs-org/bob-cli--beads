@@ -27,7 +27,7 @@ bob_grammar: restore grammar-41 Go To claims and descriptors, route the item-sta
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tk.2](bob-cli-tk.2.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tk.2](bob-cli-tk.2.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
