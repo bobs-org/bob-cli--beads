@@ -23,10 +23,11 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@6e1b063`](https://github.com/bobs-org/bob-mac-capture/commit/6e1b06387e63faaef8be24cfe6478742980880dd) | fix(capture): repair snapshot build and cancelled lane release | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:27:45 EST |
+| bob-mac-capture | [`bob-mac-capture@65e97d2`](https://github.com/bobs-org/bob-mac-capture/commit/65e97d2a0f1ac716afe315d0fd5fb82ef4881c77) | fix(capture): return cached completion snapshot | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:41:36 EST |
