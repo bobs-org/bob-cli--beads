@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_obsidian_mac_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 19 automatic references — see [Referenced By](#referenced-by)._
+_Plus 20 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md
 
@@ -42,6 +42,8 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 [2026-12-02T09:26:15Z · bob-cli-s9.14.1.land] DISCOVERED ISSUE: idle Long Tasks rose in the matched 5+5 background profile, baseline bob-plugins e192201 vs final a6fad5cd (fixture 2026-12-02, Obsidian 1.15.1, Bob 0.6.0): longTaskCount median 10 -> 27 (p95 11 -> 28) and longTaskTotalMs 1133 -> 3129, while idleCpu:bob-ledger-tools fell 40.22% (27138.854 -> 16224.298 ms). Proposed by bob-cli-s9.14.1.7 note #4; triaged by the bob-cli-s9.14.1 land agent. Attribution is open: the window spans s9.14.1 runtime phases and the interleaved s9.15/s9.16 editor and warm-candidate commits. Leading hypothesis from source review: the s9.14.1.6 burst coordinator (bob-ledger-tools src/169-plugin-burst-refresh.js) stays active while a fresh profile indexes 7,728 files, and every 2 s maximum-deferral flush runs all queued refresh lanes synchronously in one task, trading many short tasks for fewer long ones. To check it, run the existing repeat driver with --plugin-root/--compare-plugin-root against 7f8543e7 (all sibling changes, no s9.14.1 runtime) and 85c49bff (before the burst coordinator). If the coordinator is the cause, time-slice flushQueued across macrotasks. Evidence: file:explicit:0559841eb81f2f1827dc1de1 (comparison MD) and file:explicit:d8a6346ebaffed387b073e68 (comparison JSON). Routed to s9 acceptance (bob-cli-s9.18), which reruns the Obsidian harness against baselines.
 
 [2026-12-02T20:50:33Z · 1j8--code] DISCOVERED ISSUE (fixed): s9.14.1.5's 85c49bff stored global timers on a plain object, Blink threw 'Illegal invocation', and the Command Mode status-bar chip stopped appearing (sequences: late, frozen clock, stuck settle). Fix is in the bob-plugins working tree (plugins/bob-command-mode/src/090-plugin.js, uncommitted): fallback host now wraps globals as plain-function calls, timer arming warns once instead of throwing, and onload's trailing sync is guarded. New e2e: scripts/obsidian-command-mode-status-chip-e2e.cjs (fails pre-fix with 'status chip timer host throws', passes post-fix on athena). The s9 profiling harness measures CPU, not chip visibility, which is why acceptance missed it.
+
+[2026-12-03T22:40:48Z · bob-cli-tu.land] DISCOVERED ISSUE: Landing triage forwards bob-cli-tu.4 PROPOSED FOLLOW-UP #1 (9275-word docs budget warning). The source is bob-plugins docs/develop/validation.md, mounted as develop/plugins/validation.md, not an authored bob-cli page. Independent checkout review at 86b12ac3 counts 10056 whitespace words (not the exact docs-linter metric); tools/docs/bob_docs/lint.py still sets the develop budget to 8000 at warning severity. Recent profiler/editor commits grew this page; this corroborates existing s9 note #6 and its proposed split. No duplicate task was created after same-type/all-type searches and recent-task sweep.
 
 ## Phases
 
@@ -119,7 +121,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | [bob-cli-s9.15.1.8.1.5.4](bob-cli-s9.15.1.8.1.5.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | [bob-cli-s9.15.1.8.1.5](bob-cli-s9.15.1.8.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2 |
 
 … and 17 more agents
 
@@ -178,7 +180,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 62 more commits
+… and 63 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -201,10 +203,11 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | read-by | [agent:bob-cli-s9.3][7] | Check epic notes and sibling phases for context | 1 |
 | read-by | [agent:bob-cli-s9.7][8] | Need epic scope for dedupe-tasks dependencies | 1 |
 | read-by | [agent:bob-cli-s9.8][9] | Need parent epic context and decisions governing this phase | 1 |
-| read-by | [agent:gm][10] | Review the epic for changes that could break current behavior | 1 |
-| read-by | [agent:gm.f0][11] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
-| read-by | [agent:research.7b.cld][12] | Know scope of existing latency epic so capture perf research does not duplicate it | 1 |
-| read-by | [agent:research.7b.final][13] | Consolidating capture panel performance research; verifying cited beads on task-link discovery caching and Obsidian latency epic | 1 |
+| read-by | [agent:bob-cli-tu.land][10] | Verify ordinal of the landing triage note before correcting its cross-reference | 2 |
+| read-by | [agent:gm][11] | Review the epic for changes that could break current behavior | 1 |
+| read-by | [agent:gm.f0][12] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
+| read-by | [agent:research.7b.cld][13] | Know scope of existing latency epic so capture perf research does not duplicate it | 1 |
+| read-by | [agent:research.7b.final][14] | Consolidating capture panel performance research; verifying cited beads on task-link discovery caching and Obsidian latency epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j8.md
@@ -215,9 +218,10 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 [7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
 [8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md
 [9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
-[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.cld/README.md
-[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.final/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.cld/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.final/README.md
 
 <!-- sase:referenced-by:end -->

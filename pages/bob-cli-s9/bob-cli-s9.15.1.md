@@ -62,13 +62,14 @@ A medium tale finishes these and closes the epic.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@86b12ac`](https://github.com/bobs-org/bob-plugins/commit/86b12ac3eef5112842200d68a1b4a90f058f057a) | perf(editor): optimize daily editor update hot paths | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 16:13:26 EST |
+| bob-plugins | [`bob-plugins@b283632`](https://github.com/bobs-org/bob-plugins/commit/b2836326c43b2333204e43f54bfa0e2b66b089a2) | perf(editor): avoid proxy scans in calendar updates | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 18:21:37 EST |
 
 <!-- sase:referenced-by:start -->
 
