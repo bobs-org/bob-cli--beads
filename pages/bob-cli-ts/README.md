@@ -1,0 +1,77 @@
+# Bead: bob-cli-ts — Album editions: \`bob ref create\` compiles every record into one beautiful reading PDF
+
+[Bead Pages](../README.md) / bob-cli-ts
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ji](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ji.md) · **Assignee:** `bob-cli-ts.land`
+**Created:** 2026-12-03 10:56:53 EST
+**Plan:** [202612/album\_reading\_editions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_reading_editions.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/album_reading_editions.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_reading_editions.md
+
+<!-- sase:links:end -->
+
+## Description
+
+`bob ref create <album>` files one dated reference edition whose PDF prints every record of the album (masthead, contents, grouped record cards with all fields and authored bodies) in the album's own index order. The create fails closed instead of shipping a short or clipped PDF. Along the way, every note snapshot stops silently clipping tall callouts and embeds.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-ts.1](bob-cli-ts.1.md) | Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.2](bob-cli-ts.2.md) | Album edition model: membership, grouping, typed fields, chrome removal | ✓ closed | medium | 2026-12-03 | 1 | 1 |
+| [bob-cli-ts.3](bob-cli-ts.3.md) | Print profile: album edition typography in note.lua and note.tex | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.4](bob-cli-ts.4.md) | Album edition projection: classify, build the view, serialize the contract | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.5](bob-cli-ts.5.md) | Create integration: coverage check, dry run, -S groups, summary, docs, gate | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-ts: Album editions: `bob ref create` compiles every record into one beautiful reading PDF [in_progress]"]
+    n1["bob-cli-ts.1: Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer [in_progress]"]
+    n2["bob-cli-ts.2: Album edition model: membership, grouping, typed fields, chrome removal [closed]"]
+    n3["bob-cli-ts.3: Print profile: album edition typography in note.lua and note.tex [in_progress]"]
+    n4["bob-cli-ts.4: Album edition projection: classify, build the view, serialize the contract [in_progress]"]
+    n5["bob-cli-ts.5: Create integration: coverage check, dry run, -S groups, summary, docs, gate [in_progress]"]
+    n6["bob-cli-ts.6: Acceptance: render every live album and regenerate the SASE Blog Zettel edition [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n1 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-ts.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.1/README.md) | [bob-cli-ts.1](bob-cli-ts.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.2/README.md) | [bob-cli-ts.2](bob-cli-ts.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-ts.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md) | [bob-cli-ts.3](bob-cli-ts.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.6/README.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.land/README.md) | [bob-cli-ts](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d467a4c`](https://github.com/bobs-org/bob-cli/commit/d467a4c4777f86a8e526f8aaa5db96ef40bef305) | feat(albums): add engine-neutral album edition model | [bob-cli-ts.2](bob-cli-ts.2.md) | 2026-12-03 11:37:58 EST |
