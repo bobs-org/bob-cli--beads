@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) / bob-cli-s9.15.1.8.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) · **Assignee:** `bob-cli-s9.15.1.8.1.land`
-**Created:** 2026-12-02 06:51:34 EST
+**Created:** 2026-12-02 06:51:34 EST · **Closed:** 2026-12-03 14:53:58 EST
 **Plan:** [202612/editor\_acceptance\_real\_app.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_real_app.md)
 
 <!-- sase:links:start -->
@@ -65,6 +65,10 @@ FOLLOW-UP OUTCOMES: every note #1 disposition is rechecked and still holds. m6, 
 - Declined: a separate task for editor-performance inventory rows. Docs reconciliation is this epic's own deploy-closeout work and is carried into the child's deploy-evidence phase.
 
 HANDOFF: the child epic's land agent closes the child, then resumes here. It verifies and closes this epic normally, runs symvision if available, marks plan:202612/editor_acceptance_real_app.md done, copies the corrected acceptance summary to phase bob-cli-s9.15.1.8, and closes only that phase. bob-cli-s9.15.1 stays with its waiting land agent. Never use --force.
+
+[2026-12-03T19:53:58Z · bob-cli-s9.15.1.8.1.5.land] PARENT LANDING RESUMED: reviewed previous landing notes #1/#2, all original phase notes, completed child epic and all four child phases, parent plan, original tale and final parity plan. Rechecked post-child drift and current descendant
+
+… and 16326 more characters
 
 ## Agents
 

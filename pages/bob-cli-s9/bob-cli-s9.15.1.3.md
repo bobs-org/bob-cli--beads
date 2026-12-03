@@ -24,7 +24,7 @@ task-structure: reuse structural document facts and line indexes for requirement
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

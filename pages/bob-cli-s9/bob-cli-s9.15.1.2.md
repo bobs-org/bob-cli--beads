@@ -20,7 +20,7 @@ daily-context: migrate calendar, Pomodoro theme/home, ledger type, mail receipt,
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

@@ -32,3 +32,15 @@ surface-verdicts: run card-foot, record-card, intention-card, and frontmatter-ta
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.2.md) | [bob-cli-s9.15.1.8.1.5.2](bob-cli-s9.15.1.8.1.5.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.4][1] | Need prior phase evidence tables and refs for acceptance summary | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+
+<!-- sase:referenced-by:end -->

@@ -18,7 +18,7 @@ card-hosts: bound the remaining card, catalog, heading, banner, and editor-host 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

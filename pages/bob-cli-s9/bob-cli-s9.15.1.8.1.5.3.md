@@ -20,6 +20,8 @@
 | related | file:explicit:f022c6fe165afd5855fd18aa | attached via sase artifact create --bead |
 | related | file:explicit:f73495d8c35391c98157211e | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -74,6 +76,8 @@ Published (exactly the six matrix files):
 
 [2026-12-03T19:16:08Z · bob-cli-s9.15.1.8.1.5.3--2] Matched matrix verified and closed: focused probe 19/19 clean with metadata-index wait/private-copy/teardown/zero unsupported; six matrix reports validated (matched input/Bob 0.6.0 18bb7dea/Obsidian 1.15.1/fixture 2026-12-02/tool hashes, differing plugin SHAs 52934af1 vs e1031d4c + 5 differing managed builds, 10 samples + 3 warmups, CPU/Long Tasks, provenance/teardown, zero sentinel leakage) and published as file:explicit:f022c6fe165afd5855fd18aa, file:explicit:72d89d5eab182356c28cae43, file:explicit:e0b1e873f69dde4870e503ac, file:explicit:f73495d8c35391c98157211e, file:explicit:a67efad7874ba845791c6e7b, file:explicit:6c106aba902736edac7d6d81; baseline worktree removed; epic-symbols clean.
 
+[2026-12-03T19:47:41Z · bob-cli-s9.15.1.8.1.5.land] LANDING REPORT CORRECTION: audited the published comparison JSON/Markdown. Note #3 correctly lists the medians, but the largest positive p95 change is all-enabled walk: 5605.60 -> 14072.50 ms (+151.04%), not open_today (+123.65%). Unknown CPU fractions range from 24.5% to 98.8% across operation windows. Preserve the mixed results, high variance and post-start drift; no causal editor or Mac speedup is asserted. Artifacts themselves contain the correct numbers.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.15.1.8.1.5.1](bob-cli-s9.15.1.8.1.5.1.md) ✓ · ⧖ 2026-12-03
@@ -85,3 +89,15 @@ Published (exactly the six matrix files):
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) | [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.4][1] | Need prior phase evidence tables and refs for acceptance summary | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+
+<!-- sase:referenced-by:end -->
