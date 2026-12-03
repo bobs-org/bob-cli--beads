@@ -1,0 +1,22 @@
+# Bead: bob-cli-tu.4 — Italic stamps in Mac Capture record previews
+
+[Bead Pages](../README.md) / [bob-cli-tu](README.md) / bob-cli-tu.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1jo](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1jo.md) · **Assignee:** `bob-cli-tu.4` · **Size:** small
+**Created:** 2026-12-03 13:32:03 EST
+**Plan:** [202612/stamped\_record\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/stamped_record_notes.md)
+
+## Description
+
+mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone stamp in the record-note preview body and update diff lines of bob-mac-capture instead of literal asterisks.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-tu.1](bob-cli-tu.1.md) ✓ · ⧖ 2026-12-03
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.4/README.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |
