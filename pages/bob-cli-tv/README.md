@@ -104,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-tv.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.1/README.md) | [bob-cli-tv.1](bob-cli-tv.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md) | [bob-cli-tv.2](bob-cli-tv.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.3/README.md) | [bob-cli-tv.3](bob-cli-tv.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-tv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md) | [bob-cli-tv](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-tv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md) | [bob-cli-tv](README.md) | 3 |
 
 ## Commits
 
@@ -115,6 +115,7 @@ flowchart TD
 | bob-cli | [`19fa609`](https://github.com/bobs-org/bob-cli/commit/19fa60964e03d716818c6d8174dff3fe9073713e) | feat(gaps): add range diagnostics and note moves | [bob-cli-tv.2](bob-cli-tv.2.md) | 2026-12-03 15:42:21 EST |
 | bob-cli | [`1df9faa`](https://github.com/bobs-org/bob-cli/commit/1df9faa94db9ca940ece687e4946df225c5a3d1f) | feat(gaps): finish Gap Note following and close bob-cli-tv | [bob-cli-tv](README.md) | 2026-12-03 16:52:31 EST |
 | bob-cli | [`5249f18`](https://github.com/bobs-org/bob-cli/commit/5249f187ce44398cff0a787c2ac0d41c0f97e8b0) | fix(gaps): land Gap Note following with exact -g move lines and catalog wiring | [bob-cli-tv](README.md) | 2026-12-03 17:39:16 EST |
+| bob-cli--plans | [`bob-cli--plans@7e8a9db`](https://github.com/bobs-org/bob-cli--plans/commit/7e8a9dbbe53b1dc887cb5df68e0c7a93ed5de394) | docs(plans): mark gap\_notes\_follow\_their\_stretch and gap\_note\_follow\_finish done after bob-cli-tv close | [bob-cli-tv](README.md) | 2026-12-03 17:39:43 EST |
 
 <!-- sase:referenced-by:start -->
 
