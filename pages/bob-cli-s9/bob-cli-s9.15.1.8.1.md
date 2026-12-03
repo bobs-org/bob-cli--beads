@@ -52,7 +52,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 4 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 5 |
 
 ## Commits
 
@@ -62,6 +62,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 | bob-plugins | [`bob-plugins@44a2684`](https://github.com/bobs-org/bob-plugins/commit/44a268404982eafa13569c5730cdcb2fbaa21a85) | fix(e2e): assert viewport-visible Dataview fields | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:08:42 EST |
 | bob-plugins | [`bob-plugins@0682f35`](https://github.com/bobs-org/bob-plugins/commit/0682f359526e6c5cd6c77d49ba618926953c227a) | fix(plugins): repair editor viewport acceptance probes | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:36:02 EST |
 | bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:45:46 EST |
+| bob-plugins | [`bob-plugins@67a4518`](https://github.com/bobs-org/bob-plugins/commit/67a4518dc7ebd2a4bbec7d06565a167582c7a607) | fix(plugins): stabilize editor viewport acceptance | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:01:01 EST |
 
 <!-- sase:referenced-by:start -->
 
