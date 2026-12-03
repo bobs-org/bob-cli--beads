@@ -25,7 +25,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 4 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 5 |
 
 ## Commits
 
@@ -35,6 +35,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 | bob-mac-capture | [`bob-mac-capture@45bbf53`](https://github.com/bobs-org/bob-mac-capture/commit/45bbf5325a5eb7c8387717f6e132009f9ee2d517) | feat(capture): prepare picker presentations off main actor | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:20:32 EST |
 | bob-mac-capture | [`bob-mac-capture@fc7a993`](https://github.com/bobs-org/bob-mac-capture/commit/fc7a993abf8f57cad2e319056c5a90bba5be3d97) | fix(capture): repair picker worker Swift build | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 18:39:29 EST |
 | bob-mac-capture | [`bob-mac-capture@3c0d0c5`](https://github.com/bobs-org/bob-mac-capture/commit/3c0d0c59ee99b32f84c192f3b5c6d4b62127c1f7) | test(capture): await prepared picker rows in panel tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:10:52 EST |
+| bob-mac-capture | [`bob-mac-capture@63b25ee`](https://github.com/bobs-org/bob-mac-capture/commit/63b25ee778aeac8829b1f217c1396ba52eddbc76) | test(capture): await current picker and preview results | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:57:46 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,6 +45,7 @@ presentation_worker: extract pure response shaping and picker index preparation 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.11.1.3][1] | need child phases status | 1 |
 | read-by | [agent:bob-cli-t1.11.1.4--2][2] | Need the assigned phase scope and latest notes before final verification | 1 |
+| read-by | [agent:bob-cli-t1.11.1.4--3][2] | Need assigned phase scope and notes before verification follow-up | 1 |
 | read-by | [agent:hd][3] | Check status before adding notes citing the mac compile fix cde14982 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md

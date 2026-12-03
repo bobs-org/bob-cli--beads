@@ -157,7 +157,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 4 |
+| [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
@@ -200,6 +200,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@45bbf53`](https://github.com/bobs-org/bob-mac-capture/commit/45bbf5325a5eb7c8387717f6e132009f9ee2d517) | feat(capture): prepare picker presentations off main actor | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 17:20:32 EST |
 | bob-mac-capture | [`bob-mac-capture@fc7a993`](https://github.com/bobs-org/bob-mac-capture/commit/fc7a993abf8f57cad2e319056c5a90bba5be3d97) | fix(capture): repair picker worker Swift build | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 18:39:29 EST |
 | bob-mac-capture | [`bob-mac-capture@3c0d0c5`](https://github.com/bobs-org/bob-mac-capture/commit/3c0d0c59ee99b32f84c192f3b5c6d4b62127c1f7) | test(capture): await prepared picker rows in panel tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:10:52 EST |
+| bob-mac-capture | [`bob-mac-capture@63b25ee`](https://github.com/bobs-org/bob-mac-capture/commit/63b25ee778aeac8829b1f217c1396ba52eddbc76) | test(capture): await current picker and preview results | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 19:57:46 EST |
 
 <!-- sase:referenced-by:start -->
 
