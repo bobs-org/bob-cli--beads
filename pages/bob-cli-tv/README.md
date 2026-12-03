@@ -30,7 +30,7 @@ A Gap Note's time always reads where its stretch starts. When x= or any Bob writ
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tv.1](bob-cli-tv.1.md) | Follow engine, pin mover, vectors, capture, contract docs, and memory | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tv.2](bob-cli-tv.2.md) | bob gaps check, bob gaps note -m, and list hints | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tv.2](bob-cli-tv.2.md) | bob gaps check, bob gaps note -m, and list hints | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tv.3](bob-cli-tv.3.md) | Reconcile follows and repairs today's Gap Notes | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 
 ## Lineage
@@ -39,7 +39,7 @@ A Gap Note's time always reads where its stretch starts. When x= or any Bob writ
 flowchart TD
     n0["bob-cli-tv: Gap Notes follow their stretch [in_progress]"]
     n1["bob-cli-tv.1: Follow engine, pin mover, vectors, capture, contract docs, and memory [closed]"]
-    n2["bob-cli-tv.2: bob gaps check, bob gaps note -m, and list hints [in_progress]"]
+    n2["bob-cli-tv.2: bob gaps check, bob gaps note -m, and list hints [closed]"]
     n3["bob-cli-tv.3: Reconcile follows and repairs today's Gap Notes [closed]"]
     n0 --> n1
     n0 --> n2
@@ -53,7 +53,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tv.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.1/README.md) | [bob-cli-tv.1](bob-cli-tv.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-tv.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md) | [bob-cli-tv.2](bob-cli-tv.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-tv.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md) | [bob-cli-tv.2](bob-cli-tv.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.3/README.md) | [bob-cli-tv.3](bob-cli-tv.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md) | [bob-cli-tv](README.md) | 0 |
 
@@ -63,6 +63,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`dad9132`](https://github.com/bobs-org/bob-cli/commit/dad9132916866c1991a032d7d24fd76db890b7cd) | feat(gap-notes): Gap Notes follow their stretch (follow-core) | [bob-cli-tv.1](bob-cli-tv.1.md) | 2026-12-03 14:51:11 EST |
 | bob-cli | [`00dae03`](https://github.com/bobs-org/bob-cli/commit/00dae03b32ed2131b79a73409466a6b0bb00828b) | feat(task-reconcile): follow and repair Gap Notes | [bob-cli-tv.3](bob-cli-tv.3.md) | 2026-12-03 15:30:32 EST |
+| bob-cli | [`19fa609`](https://github.com/bobs-org/bob-cli/commit/19fa60964e03d716818c6d8174dff3fe9073713e) | feat(gaps): add range diagnostics and note moves | [bob-cli-tv.2](bob-cli-tv.2.md) | 2026-12-03 15:42:21 EST |
 
 <!-- sase:referenced-by:start -->
 

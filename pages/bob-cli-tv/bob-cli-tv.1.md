@@ -19,7 +19,7 @@ follow-core: pure follow engine (exact write rule plus proven ledger rule), writ
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tv.2](bob-cli-tv.2.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tv.2](bob-cli-tv.2.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tv.3](bob-cli-tv.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
@@ -41,7 +41,9 @@ follow-core: pure follow engine (exact write rule plus proven ledger rule), writ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tv.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-tv.3][2] | Need phase 1 follow-up notes for the inherited Clippy failure that blocks this phase's just check | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.3/README.md
 
 <!-- sase:referenced-by:end -->
