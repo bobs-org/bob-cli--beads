@@ -13,7 +13,7 @@ track_sync: plan track creates, updates, and deletes from the sync snapshot with
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tz.1](bob-cli-tz.1.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.1](bob-cli-tz.1.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tz.3](bob-cli-tz.3.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tz.4](bob-cli-tz.4.md) ◐ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tz.5](bob-cli-tz.5.md) ◐ · ⧖ 2026-12-03
