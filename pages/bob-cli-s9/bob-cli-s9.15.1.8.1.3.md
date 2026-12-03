@@ -22,7 +22,7 @@
 | related | file:explicit:dfe2df2246807b931e4d80e5 | attached via sase artifact create --bead |
 | related | file:explicit:f8206684464bbd386c4a08d5 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -96,8 +96,10 @@ PROPOSED FOLLOW-UP: retry matched baseline 52934af1 versus final gesture matrice
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-s9.15.1.8.1.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][1] | Need all parent descendant scope and notes | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->

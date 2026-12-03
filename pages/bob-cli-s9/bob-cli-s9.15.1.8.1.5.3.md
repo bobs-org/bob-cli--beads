@@ -20,7 +20,7 @@
 | related | file:explicit:f022c6fe165afd5855fd18aa | attached via sase artifact create --bead |
 | related | file:explicit:f73495d8c35391c98157211e | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -97,7 +97,9 @@ Published (exactly the six matrix files):
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.4][1] | Need prior phase evidence tables and refs for acceptance summary | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 
 <!-- sase:referenced-by:end -->

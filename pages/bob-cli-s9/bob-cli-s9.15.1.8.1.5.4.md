@@ -117,7 +117,9 @@ deploy-evidence: sync and hash-verify every editor-epic bundle, run the deployed
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][2] | Need the child scope and notes | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 
 <!-- sase:referenced-by:end -->

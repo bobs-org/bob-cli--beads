@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:06185f69398eb2e4dda44b77 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -154,9 +154,11 @@ DEPLOY-EVIDENCE ACCEPTANCE SUMMARY (phase bob-cli-s9.15.1.8.1.5.4, 2026-12-03)
 | read-by | [agent:bob-cli-s9.15.1.8][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8--1][1] | Need the phase scope, design file, epic decisions, and current notes before continuing | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8--3][1] | Review assigned phase acceptance scope and bead state before deciding whether it can be closed | 1 |
-| read-by | [agent:bob-cli-s9.15.1.8.1.land][2] | Need the parent phase scope and notes for the editor acceptance landing | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][2] | Verify parent phase completion after child plan close | 2 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][3] | Need the parent phase scope and notes for the editor acceptance landing | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->

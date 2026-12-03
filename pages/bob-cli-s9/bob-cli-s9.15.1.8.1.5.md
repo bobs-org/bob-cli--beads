@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/editor_acceptance_parity_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_parity_finish.md
 
@@ -67,7 +67,9 @@ FOLLOW-UP OUTCOMES (sase_new_task: all-status searches, all 81 last-week tasks, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.4][1] | parent epic status | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][2] | Need the parent link | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 
 <!-- sase:referenced-by:end -->

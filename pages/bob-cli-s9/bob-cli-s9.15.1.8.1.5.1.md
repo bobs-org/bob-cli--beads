@@ -103,8 +103,10 @@ The sanitized reports and logs were kept locally in /tmp/btmp (vp-final-1.json, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.1--1][1] | Need phase scope, design, and earlier work notes before continuing | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.4][2] | Need prior phase evidence tables and refs for acceptance summary | 2 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 
 <!-- sase:referenced-by:end -->
