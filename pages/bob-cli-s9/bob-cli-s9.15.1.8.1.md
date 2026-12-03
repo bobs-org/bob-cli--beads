@@ -50,7 +50,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 3 |
 
 ## Commits
 
@@ -58,3 +58,4 @@ Carry every disposition into the eventual close note. The tale must close this e
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d226213`](https://github.com/bobs-org/bob-plugins/commit/d22621323c9387b6e7aedb4a4545a327c2c113f9) | fix(editor-acceptance): guard chip reuse and strengthen viewport probe | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 18:58:24 EST |
 | bob-plugins | [`bob-plugins@44a2684`](https://github.com/bobs-org/bob-plugins/commit/44a268404982eafa13569c5730cdcb2fbaa21a85) | fix(e2e): assert viewport-visible Dataview fields | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:08:42 EST |
+| bob-plugins | [`bob-plugins@0682f35`](https://github.com/bobs-org/bob-plugins/commit/0682f359526e6c5cd6c77d49ba618926953c227a) | fix(plugins): repair editor viewport acceptance probes | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:36:02 EST |
