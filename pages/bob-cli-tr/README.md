@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-tr
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1jh](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1jh.md) · **Assignee:** `bob-cli-tr.land`
-**Created:** 2026-12-03 09:45:49 EST
+**Created:** 2026-12-03 09:45:49 EST · **Closed:** 2026-12-03 16:31:33 EST
 **Plan:** [202612/capture\_gap\_ribbon.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_gap_ribbon.md)
 
 <!-- sase:links:start -->
@@ -33,6 +33,8 @@ The idle capture panel's day ribbon renders cleanly at every width and in both a
 
 [2026-12-03T19:32:04Z · 1jl--code] DISCOVERED ISSUE: plan:202612/gap_work_red_green.md changes the idle agenda's settled Gaps and Worked metric styling, while docs/images/capture-agenda.png and capture-agenda-dark.png remain generated from the earlier agenda-headline render (docs/media.yml, run 44334788283 / commit 504531ef). They need regeneration only after green master CI. This is directly related to the ribbon presentation work; the existing post-green docs-media task bob-cli-fg now covers the refresh, so no duplicate task was filed.
 
+[2026-12-03T21:31:33Z · bob-cli-tr.land--1] gap_ribbon_finish land: writer-exact start-now projection (bare_start_final_interval_with shares writer ceil/placeholder/calendar-run/late-join-clamp/default-fit; None vault, fake-vault zero-read proof, 1h budget test; bench debug real vault 20 warm: 435.6/451.3ms to 296.4/313.9ms); Mac wall-minute floor fix, outer fixedSize removal, 1.5pt marker clamp, start-now-long 533pt hint-then-now ladder fixture. Evidence: exact-SHA macOS run 47200478375 green (all required checks, render-fixtures uploaded); inspected 46 day-ribbon PNGs incl start-now/start-now-long 533+760 light/dark/high-contrast — no clipping, no notch-as-gap, no overlap, no out-of-slot labels. Gates: just docs-check pass, portable-check 3065 pass, focused Rust suites pass (start-now 8, e2e 5, meet_event_run 13, event_conflict 12); just lint fails only on known bob-cli-tf collapsible_if sites (pomodoro_close.rs:368,385 clip_placement.rs:489 from 07aef50cf, unrelated). Post-start review: bob-cli origin/master +369985d5 records-test only; mac 518f9faa agenda metric colors already in inspected snapshot, covered post-green by bob-cli-fg; no new ribbon overlap. All children closed (tr.1-tr.4 done); epic-symbols clean. tr.1 lint follow-up duplicates bob-cli-tf (+1 recorded, no new bead).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -46,7 +48,7 @@ The idle capture panel's day ribbon renders cleanly at every width and in both a
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-tr: Capture panel Gap Time ribbon redesign with the start-now gap cost [in_progress]"]
+    n0["bob-cli-tr: Capture panel Gap Time ribbon redesign with the start-now gap cost [closed]"]
     n1["bob-cli-tr.1: bob emits day_span.start_now [closed]"]
     n2["bob-cli-tr.2: Redraw the day ribbon and fix Calendar rail labels [closed]"]
     n3["bob-cli-tr.3: Paint the start-now projection [closed]"]
@@ -70,7 +72,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-tr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.2.md) | [bob-cli-tr.2](bob-cli-tr.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-tr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md) | [bob-cli-tr.4](bob-cli-tr.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-tr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md) | [bob-cli-tr](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-tr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md) | [bob-cli-tr](README.md) | 3 |
 
 ## Commits
 
@@ -83,6 +85,7 @@ flowchart TD
 | bob-cli | [`c37870e`](https://github.com/bobs-org/bob-cli/commit/c37870e7bf058695724feb06c1a39d95101f818a) | docs(gap-time): record the channel ribbon and start-now decision | [bob-cli-tr.4](bob-cli-tr.4.md) | 2026-12-03 14:09:10 EST |
 | bob-cli | [`834b974`](https://github.com/bobs-org/bob-cli/commit/834b974815acc88cdd6b9a05c2722b3d963bee68) | feat(capture): finish start-now ribbon with writer-exact projection | [bob-cli-tr](README.md) | 2026-12-03 15:42:37 EST |
 | bob-mac-capture | [`bob-mac-capture@06c8c8f`](https://github.com/bobs-org/bob-mac-capture/commit/06c8c8fc3097e0bcca6cf0bd5df6e47262349dca) | fix(agenda): finish start-now ribbon clock, ladder, and marker | [bob-cli-tr](README.md) | 2026-12-03 15:50:37 EST |
+| bob-cli--plans | [`bob-cli--plans@4329c0f`](https://github.com/bobs-org/bob-cli--plans/commit/4329c0f61b06c92e2879f647b6fde5cd2d3b92f5) | docs(plans): mark capture\_gap\_ribbon done after green macOS CI and epic close | [bob-cli-tr](README.md) | 2026-12-03 16:32:34 EST |
 
 <!-- sase:referenced-by:start -->
 
