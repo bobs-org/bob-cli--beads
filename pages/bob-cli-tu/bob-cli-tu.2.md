@@ -20,4 +20,10 @@ tidy-restamp: teach tidy (and therefore nightly) to rewrite legacy date-colon `#
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.2/README.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3d1908e`](https://github.com/bobs-org/bob-cli/commit/3d1908e6fad4bfd92e83a79b440a693e3e088235) | feat(records): tidy restamps date-colon notes | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 15:25:18 EST |

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/stamped_record_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/stamped_record_notes.md
 
 <!-- sase:links:end -->
@@ -28,7 +30,7 @@ Every first-level `## Notes` bullet in a `dated_notes: true` album reads `*YYYY-
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tu.1](bob-cli-tu.1.md) | Minute stamps in the record-note writers | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tu.2](bob-cli-tu.2.md) | bob records tidy restamps date-colon notes | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tu.2](bob-cli-tu.2.md) | bob records tidy restamps date-colon notes | ◐ in_progress | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tu.3](bob-cli-tu.3.md) | One-time vault migration | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 | [bob-cli-tu.4](bob-cli-tu.4.md) | Italic stamps in Mac Capture record previews | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 
@@ -55,9 +57,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md) | [bob-cli-tu.1](bob-cli-tu.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.2/README.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.3/README.md) | [bob-cli-tu.3](bob-cli-tu.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.4/README.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.4.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-tu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md) | [bob-cli-tu](README.md) | 0 |
 
 ## Commits
@@ -65,3 +67,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d127f55`](https://github.com/bobs-org/bob-cli/commit/d127f550af7e5504a257532d88b36bbda4a58594) | feat(records)!: shared note stamp writer with backdate support | [bob-cli-tu.1](bob-cli-tu.1.md) | 2026-12-03 14:49:28 EST |
+| bob-cli | [`3d1908e`](https://github.com/bobs-org/bob-cli/commit/3d1908e6fad4bfd92e83a79b440a693e3e088235) | feat(records): tidy restamps date-colon notes | [bob-cli-tu.2](bob-cli-tu.2.md) | 2026-12-03 15:25:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tu.1][1] | Need epic scope | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md
+
+<!-- sase:referenced-by:end -->

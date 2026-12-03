@@ -11,6 +11,10 @@
 
 mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone stamp in the record-note preview body and update diff lines of bob-mac-capture instead of literal asterisks.
 
+## Notes
+
+[2026-12-03T20:21:20Z · bob-cli-tu.4] PROPOSED FOLLOW-UP: bob-cli docs/develop/plugins/validation.md is over its 8000-word develop/ budget (9275 words) and trips docs-check lint as a warning in every repo assembling the shared docs context (seen via bob-mac-capture just docs-check); belongs to whoever owns bob-cli docs budgets.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-tu.1](bob-cli-tu.1.md) ✓ · ⧖ 2026-12-03
@@ -19,4 +23,4 @@ mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.4/README.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.4.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 0 |

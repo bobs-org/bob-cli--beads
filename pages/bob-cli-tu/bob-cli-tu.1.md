@@ -35,3 +35,15 @@ stamp-writer: replace the `YYYY-MM-DD: ` prefix with the italic `*STAMP* — ` l
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d127f55`](https://github.com/bobs-org/bob-cli/commit/d127f550af7e5504a257532d88b36bbda4a58594) | feat(records)!: shared note stamp writer with backdate support | [bob-cli-tu.1](bob-cli-tu.1.md) | 2026-12-03 14:49:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tu.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md
+
+<!-- sase:referenced-by:end -->
