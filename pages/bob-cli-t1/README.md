@@ -49,6 +49,8 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 
 [2026-12-02T23:32:59Z · hd--1] DISCOVERED ISSUE: t1.9 lane flake. CaptureCoreTests.BobProcessClientTests.testCancelledTaskBeforeStartDoesNotBlockTheLane (Tests/CaptureCoreTests/BobProcessClientTests.swift:243, added in 1210957e 'resume cancelled lane waiters') hung on bob-mac-capture master cde14982, run 46987643301, until the 20-minute Test watchdog killed xctest after 318 test cases. The hang sample shows every thread parked in __workq_kernreturn or mach_msg with no BobProcessClient frames, so an awaited continuation never resumed. The test passed in 0.06-0.17s on the four earlier runs that reached Test (d08be92b, eb6d9ef4, 4fedae8c, 6e50efe1) and again in 0.062s on run 46992253716 (fd747384, a tree identical to cde14982). BobProcessClient.swift and its tests are unchanged since 4fedae8c. Fail rate: 1 of 6 observed CI runs; not reproduced serially. Impact: when it hangs, every later suite is skipped and Bundle/smoke/install never run. If the race is real in the app, a parse cancelled before it starts could leave a lane waiter unresumed and stall later parses on that lane. Hang samples are in run 46987643301's test-hang-samples artifact.
 
+[2026-12-03T04:08:34Z · bob-cli-t1.11.1.land] LAND AUDIT update from bob-cli-t1.11.1.land: mac commit 1a9631e2 has successful exact-SHA push CI run 47026568175; verification snapshot baa7950b has the identical tree and run 47026931765 also passed every macOS gate. This supersedes the earlier compile and 47-picker-test failures. Green tests alone do not finish t1.11: updatePickerFilter (>80 candidates) and presentPicker clear held rows before worker completion; pure completion/menu shaping still runs on main; concurrent Gap Note commit 6671b3aa forwards every session change through CapturePanelModel.objectWillChange. Also the old t1.10 pending-label regression was masked by t1.11.1.4 test edits: Close/Start assertions became Capture, despite docs/capture-previews.md requiring disabled Close/Start. Retaining these repairs in a medium tale under t1.11.1, with its coder closing t1.11.1 then phase t1.11. The t1.9 cancellation hang and live Mac timings remain with this containing epic / t1.14; neither is claimed fixed by one green run.
+
 ## Attachments
 
 - 🔒 t1-note.txt · text/plain · 674 bytes (private attachment)
@@ -84,7 +86,7 @@ flowchart TD
     n5["bob-cli-t1.11.1.1: Isolate editor and parse observation and cache the draft text [closed]"]
     n6["bob-cli-t1.11.1.2: Isolate preview observation without weakening freshness [closed]"]
     n7["bob-cli-t1.11.1.3: Isolate completion and picker observation [closed]"]
-    n8["bob-cli-t1.11.1.4: Prepare completion and picker presentations away from the main actor [in_progress]"]
+    n8["bob-cli-t1.11.1.4: Prepare completion and picker presentations away from the main actor [closed]"]
     n9["bob-cli-t1.12: Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show [closed]"]
     n10["bob-cli-t1.13: App-memory snapshots for open-task pickers and type menus [in_progress]"]
     n11["bob-cli-t1.14: Mac acceptance, session gate verdict, and the latency decision record [in_progress]"]
@@ -158,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 8 |
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
@@ -204,6 +206,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@618561e`](https://github.com/bobs-org/bob-mac-capture/commit/618561eb34c74aab9c188d436201eb14853bf1b2) | test(capture): await picker and trimmed preview publication | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 20:43:04 EST |
 | bob-mac-capture | [`bob-mac-capture@2b1bc7a`](https://github.com/bobs-org/bob-mac-capture/commit/2b1bc7ac5a21a9902fb3f791d2ccd7ab474fb08a) | test(capture): await picker presentation in race-sensitive tests | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 21:34:11 EST |
 | bob-mac-capture | [`bob-mac-capture@1a9631e`](https://github.com/bobs-org/bob-mac-capture/commit/1a9631e2eb8857de49bb52aefd06c6f7cb7bec8a) | test(capture): await picker and preview publication | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 2026-12-02 22:17:58 EST |
+| bob-cli | [`cf4425f`](https://github.com/bobs-org/bob-cli/commit/cf4425fb106d696d1f26e2590de203e014845306) | docs(capture): register picker-hold, gap-note, and pending-preview guards | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:48:45 EST |
 
 <!-- sase:referenced-by:start -->
 
