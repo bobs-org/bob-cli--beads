@@ -49,13 +49,14 @@ Verification: just check via ToolRun 22f5c9b8356fe79a384568a1d11812f4 failed onl
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.land.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 1 |
+| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.land.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9cf8851`](https://github.com/bobs-org/bob-cli/commit/9cf8851d14e70b51a0d6575566a1f2131f85fa73) | docs(capture): label paint/settle rows CLI-only with app acceptance owed on bob-cli-tq | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:07:15 EST |
+| bob-mac-capture | [`bob-mac-capture@6debe14`](https://github.com/bobs-org/bob-mac-capture/commit/6debe14d9f409494a015bcad4898baf75bcbd437) | fix(capture): epoch-aware snapshot invalidation and grammar-43 Go To probe | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:08:10 EST |
 
 <!-- sase:referenced-by:start -->
 
