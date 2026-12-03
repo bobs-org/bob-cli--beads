@@ -2,10 +2,18 @@
 
 [Bead Pages](../README.md) / bob-cli-tv
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1jn](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1jn.md) · **Assignee:** `bob-cli-tv.land`
-**Created:** 2026-12-03 13:35:05 EST · **Closed:** 2026-12-03 16:50:38 EST
+**Created:** 2026-12-03 13:35:05 EST · **Closed:** 2026-12-03 17:33:25 EST
 **Plan:** [202612/gap\_notes\_follow\_their\_stretch.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gap_notes_follow_their_stretch.md)
+
+## Previously Closed
+
+> ↺ Closed 2026-12-03T21:50:38Z · done
+>
+> (none)
+>
+> Reopened 2026-12-03T21:53:22Z by an epic work preclaim
 
 <!-- sase:links:start -->
 
@@ -47,6 +55,25 @@ Gates: cargo fmt clean after cargo fmt --all; clippy project gate stops on the 3
 
 Follow-ups: triage complete, no new beads; three collapsible_if duplicate bob-cli-tf with +1 corroboration; needless_borrow declined; no causally responsible active epic.
 
+[2026-12-03T21:53:22Z · bob-cli-tv.land] STITCH FAILED: host finalization failed (stitch_failed) for run 20261203155334 (bob-cli-tv.land); reopening this run's still-current done closes.
+Repositories without landing proof: plans (/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/plans; commit 7fbba09821ac is unpushed).
+Repositories landed or discharged: main (commit 1df9faa94db9).
+Preserved commit-message paths: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/.sase/finalizers/commit-message-2363742-1796334742497663871.txt; /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/plans/.sase/finalizers/commit-message-2363742-1796334781473552657.txt.
+Failure evidence: finalizer 'commit' exhausted 2 mutating attempt(s).
+Evidence locations: /home/bryan/.sase/projects/gh_bobs-org__bob-cli/artifacts/ace-run/202612/03/20261203155334.
+Bead: bob-cli-tv
+Close event: bob-cli-tv:000030:issue_closed:bob-cli-tv:decd2fa34a1f8a5acef07620804593f04b076623a7126361a3302b73ee3530c5
+
+[2026-12-03T22:33:25Z · bob-cli-tv.land] Second land pass (prior close reopened after a plans-repo stitch failure; main commit 1df9faa94 had landed). Verified: epic + 4 epic notes, all 6 phase notes on tv.1/tv.2/tv.3 (three PROPOSED FOLLOW-UPs), approved plan + tale gap_note_follow_finish.md, governing decisions, epic commits dad913291/00dae03b3/19fa60964/1df9faa94 and the actual follow/write/cli/capture/reconcile source. Tale repairs confirmed in source: ownership-aware ledger repair, post-write slice floor with live-tail-only exemption, write-wins destination dedupe, byte-preserving move_pin, caller-day reuse with compute-counter guard, exact-row check fixes with quoted -b vault.
+
+Remaining epic work found and finished here: (1) capture moved[].line went stale when -g sorted a row above the moved note (red: both receipts reported line 7, moved row on line 8); capture now re-resolves move lines from the final staged file, with a CLI assertion and a docs sentence. (2) Two epic-caused lib failures, masked because clippy stopped just check before tests in every earlier phase/land run: catalog public_leaves (gaps check unregistered) -> new gaps-check reads/Report row modeled on gaps-list (counts 116->117); completion every_value_arg (gaps note --move-to) -> FreeText kind like --at. (3) Cleanup: removed leftover let _ suppressions/unused params in follow.rs (plan_with_joins policy, ledger_proven session_start, cover_line day, policy_past), made COMPUTE_CALLS cfg(test).
+
+Drift: no commits after 6d5b2c49d; 48400385c (clippy fixes) and 6d5b2c49d (host-catalog guarded removals) have no Gap Note caller; capture still follows before -g. Included the behavior-identical fix for tz.3's redundant_closure at host_catalog/txn.rs:945 that stopped just check and master lint (noted on bob-cli-tz).
+
+Gates: just check fmt + clippy pass; tests 14454 passed, 6 failed -> catalog document_shape (second count assert) fixed and catalog/completion/gap_notes/day_span/capture lib tests rerun green (151); remaining 5 failures are non-epic note_snapshot goldens (below). just docs-check 450 passed. just check-full not run. epic-symbols empty; no symvision recipe in justfile.
+
+Follow-ups: tv.1/tv.2/tv.3 collapsible_if proposals duplicated bob-cli-tf (prior +1), now cleared by 48400385c (evidence noted on bob-cli-tf); tv.2 needless_borrow declined (fixed by 00dae03b3). Non-epic failures: meet_route x17 CI-only pandoc -> +1 bob-cli-sy; serializer contract + pandoc_maps escaping and album index_by_subgroups -> DISCOVERED ISSUE on active epic bob-cli-ts (ts.1/ts.4); syntax_coverage + projects_catalog callout goldens stale since 617149f80 (closed bob-cli-tt.2) -> new task bob-cli-u0 (ci, small). No parent_bead.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -77,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-tv.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.1/README.md) | [bob-cli-tv.1](bob-cli-tv.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md) | [bob-cli-tv.2](bob-cli-tv.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tv.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.3/README.md) | [bob-cli-tv.3](bob-cli-tv.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-tv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tv.land.md) | [bob-cli-tv](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-tv.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md) | [bob-cli-tv](README.md) | 2 |
 
 ## Commits
 
@@ -87,6 +114,7 @@ flowchart TD
 | bob-cli | [`00dae03`](https://github.com/bobs-org/bob-cli/commit/00dae03b32ed2131b79a73409466a6b0bb00828b) | feat(task-reconcile): follow and repair Gap Notes | [bob-cli-tv.3](bob-cli-tv.3.md) | 2026-12-03 15:30:32 EST |
 | bob-cli | [`19fa609`](https://github.com/bobs-org/bob-cli/commit/19fa60964e03d716818c6d8174dff3fe9073713e) | feat(gaps): add range diagnostics and note moves | [bob-cli-tv.2](bob-cli-tv.2.md) | 2026-12-03 15:42:21 EST |
 | bob-cli | [`1df9faa`](https://github.com/bobs-org/bob-cli/commit/1df9faa94db9ca940ece687e4946df225c5a3d1f) | feat(gaps): finish Gap Note following and close bob-cli-tv | [bob-cli-tv](README.md) | 2026-12-03 16:52:31 EST |
+| bob-cli | [`5249f18`](https://github.com/bobs-org/bob-cli/commit/5249f187ce44398cff0a787c2ac0d41c0f97e8b0) | fix(gaps): land Gap Note following with exact -g move lines and catalog wiring | [bob-cli-tv](README.md) | 2026-12-03 17:39:16 EST |
 
 <!-- sase:referenced-by:start -->
 
