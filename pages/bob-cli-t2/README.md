@@ -35,6 +35,17 @@ Every gap in a day's Gap Time can carry a short Gap Note pinned to a clock minut
 
 [2026-12-03T04:11:55Z · bob-cli-t1.11.1.land] Integration coordination from bob-cli-t1.11.1.land: Mac 6671b3aa GapNoteSession.setDraft emits several onChange notifications, all forwarded through CapturePanelModel.objectWillChange by presentGapNoteOffer. This conflicts with the concurrently completed scoped keystroke observation work. The t1.11.1 repair tale will localize the app-side Gap Note presentation observer and retain your portable session, Bob writes, receipt, recall, focus, and dismissal behavior. No separate task or change to the Gap Notes contract is proposed.
 
+[2026-12-03T08:02:43Z · bob-cli-t2.land] LANDING TRIAGE (bob-cli-t2.land) of child PROPOSED FOLLOW-UPs, epic notes, and lander findings at bob-cli eb75da6f / bob-plugins c30348e4 / bob-mac-capture 019c84f4:
+(1) Clippy gate plus 4 lib tests (t2.1 #1, t2.2 #1, t2.3 #1, t2.5 #1, t2.6 #2): not caused by Gap Notes. The t1.4/t1.6 sites and the 4 tests are already DISCOVERED ISSUE note #1 on active epic bob-cli-t1, now corroborated there. New sites clip_placement.rs:489 and pomodoro_close.rs:368/385 come from 07aef50c (closed bob-cli-sr), so I filed new task bob-cli-tf (ci, small). The albums/sync.rs:988 site is gone.
+(2) Docs word budgets (t2.1 #2, t2.4 #1, t2.8 #1, t2.10 #1, t2.11 #1, t2.12 #1, t2.13 #1, epic notes #1-#3): CAUSED BY THIS EPIC, so they stay epic work and go to the landing tale. count_words before -> after the epic: configuration.md 5996 -> 6044 (t2.1), vault-format.md 6000 -> 6091 (t2.1), json-outputs.md 5998 -> 6117 (t2.2/.3/.4/.5/.6; bob-cli-s2's current overage is entirely this epic's), and bob-plugins bob-ledger-tools.md 5999 -> 6340 (872f2fdd/861186f7/cfffc8b2/da3fc66b). develop/plugin-apis.md went 7909 -> 8116, which is warning-level only. NOT caused by the epic: bob-navigation-hotkeys.md 6077 (t6.3 4fc2d01b plus t6.8.1.2 c30348e4); I noted it on bob-cli-t6 and added +1 to bob-cli-rs. capture-previews.md was already fixed by d9f1a04a. develop/plugins/validation.md (9308/8000) is a warning-level cap, not a failing gate, and the epic did not grow it, so no task.
+(3) vault_cache E0761 (t2.6 #1): caused by t2.11's 855d084f and already fixed by b8cdc3c9 plus 3853ce41. Only vault_cache.rs remains and the crate builds, so no task.
+(4) npm MODULE_NOT_FOUND @codemirror/state (t2.7 #1, t2.9 #1): declined. It is environment-only. The linked workspace checkout has no node_modules, and the module is a declared devDependency in bob-plugins package.json. This is not a code defect.
+(5) t2.8 #2 re-sync: verified. bob plugins list shows all 12 plugins synced with the repo HEAD.
+(6) Mac Build preview() redeclaration and 7 Swift tests (t2.11 #3/#4): already fixed by cde14982 and the t1.11.1 test repairs. Exact-SHA macOS CI is green on 019c84f4 and 84d1410c.
+(7) Epic note #4 (Gap Note observer): verified that CaptureGapNotePresentationState localizes it.
+(8) Lander discovery: 9 tests/cli/areas.rs failures come from ad296c2b (t6.8.1.1). Noted as a DISCOVERED ISSUE on bob-cli-t6.8.1.
+(9) Lander discovery, CAUSED BY THIS EPIC (bob gaps registration, t2.4/t2.5/t2.6): native::catalog public_leaves_are_entries_or_excluded (gaps leaves), completion kinds every_value_arg_has_a_decision (capture:gap-note, gaps note:at, gaps offer:line), runner every_native_command_is_on_exactly_one_canonical_path (109 vs 106), and cli help root_help_matches_sectioned_short_and_long_snapshots (gaps row missing). These go to the landing tale.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -121,7 +132,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.land/README.md) | [bob-cli-t2](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md) | [bob-cli-t2](README.md) | 1 |
 
 ## Commits
 
@@ -142,6 +153,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@da3fc66`](https://github.com/bobs-org/bob-plugins/commit/da3fc66bcfdd0aa52a1385028515841a77147090) | feat(gaps): paint Obsidian Gaps section with rings, pills, and ghost rows | [bob-cli-t2.10](bob-cli-t2.10.md) | 2026-12-02 18:41:55 EST |
 | bob-mac-capture | [`bob-mac-capture@019c84f`](https://github.com/bobs-org/bob-mac-capture/commit/019c84f42af94f1ae12b20abedd612697e7a7087) | fix(capture): await picker state and skip stale rename previews | [bob-cli-t2.12](bob-cli-t2.12.md) | 2026-12-03 01:49:52 EST |
 | bob-cli | [`eb75da6`](https://github.com/bobs-org/bob-cli/commit/eb75da6ff3b534dac5bd6e72a48afcc579c438bd) | docs(gap-notes): record annotation contract | [bob-cli-t2.13](bob-cli-t2.13.md) | 2026-12-03 02:39:09 EST |
+| bob-cli | [`d962ee6`](https://github.com/bobs-org/bob-cli/commit/d962ee6a3ba5a3c04141e2f75a0cca6e3296221d) | feat(gaps): land Gap Notes registration and condense reference prose | [bob-cli-t2](README.md) | 2026-12-03 03:39:50 EST |
 
 <!-- sase:referenced-by:start -->
 
