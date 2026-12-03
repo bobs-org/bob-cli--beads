@@ -51,9 +51,11 @@ cli-sentinel: make exact root.md the area-graph sentinel and catalog host, accep
 | read-by | [agent:bob-cli-t6.8.1.2][2] | Need cli-sentinel status before plugins work | 1 |
 | read-by | [agent:bob-cli-t6.8.1.3][3] | Check what prior phases landed and their notes | 1 |
 | read-by | [agent:bob-cli-t6.8.1.3--1][3] | Need the cli-sentinel commit SHA to cite as evidence in decisions:areas-hang-from-the-vault-root | 1 |
+| read-by | [agent:bob-cli-t6.8.1.land--1][4] | Re-read phase .1 notes for new follow-ups and required triage before closing Areas re-root | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md
 
 <!-- sase:referenced-by:end -->

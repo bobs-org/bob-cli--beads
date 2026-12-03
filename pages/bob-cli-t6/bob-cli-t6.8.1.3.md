@@ -54,7 +54,9 @@ vault-reroot: wait until bob-host-currency shows every host current, then rewrit
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.8.1.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-t6.8.1.3--1][1] | Need the phase scope, design file, and prior notes before continuing vault-reroot after the gate passed | 1 |
+| read-by | [agent:bob-cli-t6.8.1.land--1][2] | Capture the final phase triage and live-vault rollout evidence in the parent epic close note | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md
 
 <!-- sase:referenced-by:end -->
