@@ -17,7 +17,7 @@
 | related | file:explicit:8692290c986564b1113c0afc | attached via sase artifact create --bead |
 | related | file:explicit:876e54b6a10120680a643d16 | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -62,7 +62,7 @@ A medium tale finishes these and closes the epic.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 3 |
 
 ## Commits
 
@@ -70,6 +70,7 @@ A medium tale finishes these and closes the epic.
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@86b12ac`](https://github.com/bobs-org/bob-plugins/commit/86b12ac3eef5112842200d68a1b4a90f058f057a) | perf(editor): optimize daily editor update hot paths | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 16:13:26 EST |
 | bob-plugins | [`bob-plugins@b283632`](https://github.com/bobs-org/bob-plugins/commit/b2836326c43b2333204e43f54bfa0e2b66b089a2) | perf(editor): avoid proxy scans in calendar updates | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 18:21:37 EST |
+| bob-plugins | [`bob-plugins@4700a4d`](https://github.com/bobs-org/bob-plugins/commit/4700a4dc64e8f4031a558213440555175f0e46bf) | perf(editor): reuse unchanged calendar event rows | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 18:50:49 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -83,11 +84,13 @@ A medium tale finishes these and closes the epic.
 | read-by | [agent:bob-cli-s9.15.1.8.1.5.land][4] | Confirm the containing epic remains with its waiting land agent | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--2][5] | Check parent phase scope and closeout conditions | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--4][5] | Need the parent phase acceptance scope and close criteria | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--2][6] | Need current landing scope, follow-ups, and status before completing approved work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md
 
 <!-- sase:referenced-by:end -->
