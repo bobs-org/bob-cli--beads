@@ -22,6 +22,8 @@
 | related | file:explicit:dfe2df2246807b931e4d80e5 | attached via sase artifact create --bead |
 | related | file:explicit:f8206684464bbd386c4a08d5 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -87,3 +89,15 @@ PROPOSED FOLLOW-UP: retry matched baseline 52934af1 versus final gesture matrice
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c929ef4`](https://github.com/bobs-org/bob-plugins/commit/c929ef4b5859b5a6e38a694f5644a683d7a6de23) | feat(perf): compare gesture matrices across plugin checkouts | [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) | 2026-12-02 09:50:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+
+<!-- sase:referenced-by:end -->

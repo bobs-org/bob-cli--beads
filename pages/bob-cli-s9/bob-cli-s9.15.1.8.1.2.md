@@ -66,7 +66,9 @@ E2E logs: /tmp/surface-sweep/ (original), /tmp/surface-sweep-base/ (base mirror 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.15.1.8.1.2--2][1] | surface-acceptance closeout: need bead state and notes before recording outcome table | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->

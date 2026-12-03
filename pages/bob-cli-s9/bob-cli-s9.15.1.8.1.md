@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/editor_acceptance_real_app.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_real_app.md
 
@@ -70,7 +70,7 @@ HANDOFF: the child epic's land agent closes the child, then resumes here. It ver
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
 
 ## Commits
 
@@ -90,6 +90,7 @@ HANDOFF: the child epic's land agent closes the child, then resumes here. It ver
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--2][1] | Reconcile the active editor viewport child epic after the real acceptance run | 1 |
 | read-by | [agent:bob-cli-s9.15.1.8.1.land--4][1] | Need the approved acceptance scope and current child disposition | 2 |
 
