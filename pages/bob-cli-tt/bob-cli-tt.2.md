@@ -34,3 +34,15 @@ snapshot: fix the snapshot callout header parser, serialize titles with their in
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`617149f`](https://github.com/bobs-org/bob-cli/commit/617149f805e2b5974b014170ee63e407a07920a6) | feat(ref): route snapshot callouts through shared renderer | [bob-cli-tt.2](bob-cli-tt.2.md) | 2026-12-03 13:36:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tt.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tt.2/README.md
+
+<!-- sase:referenced-by:end -->
