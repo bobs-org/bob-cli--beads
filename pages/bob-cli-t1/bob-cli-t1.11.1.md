@@ -53,7 +53,7 @@ Drift review: concurrent 44a4daa3 day-ribbon markers remain in their dedicated v
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 3 |
 
 ## Commits
 
@@ -61,6 +61,7 @@ Drift review: concurrent 44a4daa3 day-ribbon markers remain in their dedicated v
 |---|---|---|---|---|
 | bob-cli | [`cf4425f`](https://github.com/bobs-org/bob-cli/commit/cf4425fb106d696d1f26e2590de203e014845306) | docs(capture): register picker-hold, gap-note, and pending-preview guards | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:48:45 EST |
 | bob-mac-capture | [`bob-mac-capture@4276872`](https://github.com/bobs-org/bob-mac-capture/commit/4276872498b1a19d6c4db9cb0407eda167f08112) | feat(capture): hold picker rows and finish presentation isolation | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-02 23:49:31 EST |
+| bob-mac-capture | [`bob-mac-capture@96de9cb`](https://github.com/bobs-org/bob-mac-capture/commit/96de9cbcf9c61347dd526eb25c72cb9f01765a75) | test(capture): await picker-hold values before XCTest asserts | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:03:08 EST |
 
 <!-- sase:referenced-by:start -->
 
