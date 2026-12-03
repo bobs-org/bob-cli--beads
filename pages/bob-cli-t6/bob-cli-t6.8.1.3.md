@@ -13,7 +13,7 @@ vault-reroot: wait until bob-host-currency shows every host current, then rewrit
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents

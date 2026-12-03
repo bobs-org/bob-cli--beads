@@ -43,14 +43,13 @@ card-core: register the path-canonical root species and its ringed medallion til
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md) | [bob-cli-t6.2](bob-cli-t6.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-t6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md) | [bob-cli-t6.2](bob-cli-t6.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f68df80`](https://github.com/bobs-org/bob-cli/commit/f68df80000eda47fd45e831d402adf2932fe31c1) | docs(memory): add Root Card glossary and vault-root path-canonical decision | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:57:41 EST |
-| bob-plugins | [`bob-plugins@a11850c`](https://github.com/bobs-org/bob-plugins/commit/a11850c0de0a99eed59f985038dcede314cf7c71) | feat(ledger-tools): add path-canonical Root Card for root.md | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:58:09 EST |
 
 <!-- sase:referenced-by:start -->
 
