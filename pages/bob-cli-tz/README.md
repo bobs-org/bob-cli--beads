@@ -7,18 +7,40 @@
 **Created:** 2026-12-03 16:29:58 EST
 **Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/album_tracks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every declared value of an album's Choices fields gets a bob-owned, read-only Markdown page at `<album>/tracks/<field>/<value>.md` that holds every matching record (fields, featured claim, chrome-stripped body with headings one level deeper) under its own H2. `bob albums sync` is the only writer; capture and `bob records` never touch tracks; a hand-edited track is reported and never overwritten. In Obsidian a Track Card frames the page, and tracks are reachable from the Album Card, Record Card chips, the Schema cabinet, and the `]n` / `]N` walk.
+
+## Notes
+
+[2026-12-03T22:25:57Z · bob-cli-tv.land] DISCOVERED ISSUE (resolved in passing): 6d5b2c49d (bob-cli-tz.3) left clippy::redundant_closure at src/native/host_catalog/txn.rs:945 (.map_err(|message| changed_after_planning(message))), which stops just check/just lint before tests and fails master CI lint + macOS lint (run 47211404207). The bob-cli-tv land commit replaces it with .map_err(changed_after_planning) (behavior-identical, rustfmt-joined line); no tz action needed beyond rebasing over it.
+
+[2026-12-03T22:41:16Z · bob-cli-tu.land] DISCOVERED ISSUE: bob-cli-tu.2 PROPOSED FOLLOW-UP #2 is independently reproduced by the bob-cli-tu lander on clean 6d5b2c49 with just check (ToolRun f80ad845ebce3f4a51980fdb9f8aa512): src/native/host_catalog/txn.rs:945 .map_err(|message| changed_after_planning(message)) triggers clippy::redundant_closure. This is the exact issue already tracked in note #1 and fixed in the other lander pending commit, so no new task. Please retain that fix when it reaches master. The added removals: Vec::new() in records/tidy.rs preserves this epic’s restamp transaction behavior.
+
+[2026-12-03T22:46:44Z · bob-cli-tu.land] Resolution update from bob-cli-tu landing: 5249f187 has now landed on origin/master and this checkout fast-forwarded to it. It replaces the exact redundant closure from tu.2 #2 with .map_err(changed_after_planning). The follow-up proposal is resolved; no new task needed.
 
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 1 |
+| [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
-| [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
-| [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 0 |
+| [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ✓ closed | medium | 2026-12-03 | 1 | 1 |
+| [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.4](bob-cli-tz.4.md) | Track render: the Markdown emitter, digest, and state classifier | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.5](bob-cli-tz.5.md) | Track isolation: tracks stay out of every other bob reader and writer | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.6](bob-cli-tz.6.md) | \`bob albums sync\` writes tracks; list and check report them | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
@@ -33,7 +55,7 @@ flowchart TD
     n0["bob-cli-tz: Album tracks: read one slice of an album as one beautiful page [in_progress]"]
     n1["bob-cli-tz.1: Plugin guards: tracks are never members, records, or accidental notes [closed]"]
     n2["bob-cli-tz.10: Acceptance: live backfill, day-one narrowing, real Obsidian, memory [in_progress]"]
-    n3["bob-cli-tz.2: Track model: shared projection, `tracks:` key, membership, and path identity [in_progress]"]
+    n3["bob-cli-tz.2: Track model: shared projection, `tracks:` key, membership, and path identity [closed]"]
     n4["bob-cli-tz.3: Guarded deletes in the host-catalog transaction [closed]"]
     n5["bob-cli-tz.4: Track render: the Markdown emitter, digest, and state classifier [in_progress]"]
     n6["bob-cli-tz.5: Track isolation: tracks stay out of every other bob reader and writer [in_progress]"]
@@ -67,10 +89,10 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-tz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.1/README.md) | [bob-cli-tz.1](bob-cli-tz.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-tz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.1/README.md) | [bob-cli-tz.1](bob-cli-tz.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.10/README.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 0 |
-| [bbugyi200.apollo.bob-cli-tz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md) | [bob-cli-tz.2](bob-cli-tz.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-tz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md) | [bob-cli-tz.3](bob-cli-tz.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md) | [bob-cli-tz.2](bob-cli-tz.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-tz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md) | [bob-cli-tz.3](bob-cli-tz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.4/README.md) | [bob-cli-tz.4](bob-cli-tz.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.5/README.md) | [bob-cli-tz.5](bob-cli-tz.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md) | [bob-cli-tz.6](bob-cli-tz.6.md) | 0 |
@@ -83,4 +105,17 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@f6363af`](https://github.com/bobs-org/bob-plugins/commit/f6363af5b54725cd78c919b445d961f6858dd9b8) | feat(bob-plugins): guard album tracks as generated projections | [bob-cli-tz.1](bob-cli-tz.1.md) | 2026-12-03 17:04:46 EST |
+| bob-cli | [`6d5b2c4`](https://github.com/bobs-org/bob-cli/commit/6d5b2c49dd26afd607380b93d6b5bc30db6c35ba) | feat(host-catalog): add guarded transactional removals | [bob-cli-tz.3](bob-cli-tz.3.md) | 2026-12-03 16:52:54 EST |
+| bob-cli | [`bdfd856`](https://github.com/bobs-org/bob-cli/commit/bdfd8566fc7b7984c70428870162076d22fe8bf5) | feat(albums): extract engine-neutral projection and add tracks selection model | [bob-cli-tz.2](bob-cli-tz.2.md) | 2026-12-03 18:08:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tv.land][1] | Check whether the epic that introduced the txn.rs clippy failure is active | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tv.land/README.md
+
+<!-- sase:referenced-by:end -->

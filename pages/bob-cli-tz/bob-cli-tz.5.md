@@ -13,7 +13,7 @@ track_isolation: keep track files out of bare-name link resolution, task, stats,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tz.2](bob-cli-tz.2.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.2](bob-cli-tz.2.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
