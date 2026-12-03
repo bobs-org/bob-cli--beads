@@ -20,7 +20,7 @@ card-cabinets: add the derived Branches cabinet with the exactly-once rule, let 
 ## Dependencies
 
 - **Depends on:** [bob-cli-t6.2](bob-cli-t6.2.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -33,3 +33,15 @@ card-cabinets: add the derived Branches cabinet with the exactly-once rule, let 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d845638`](https://github.com/bobs-org/bob-plugins/commit/d8456388bb0837a315d736d950e58c435abaedf3) | feat(cabinets): add root branches and areas absorption | [bob-cli-t6.4](bob-cli-t6.4.md) | 2026-12-02 18:54:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t6.4--2][1] | Confirm the existing docs word-cap follow-up and current phase state before closing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.4.md
+
+<!-- sase:referenced-by:end -->

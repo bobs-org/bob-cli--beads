@@ -19,7 +19,7 @@ nav-root: add the Open vault root command on Ctrl+Alt+-, and make Ctrl+- on root
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t6.6](bob-cli-t6.6.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

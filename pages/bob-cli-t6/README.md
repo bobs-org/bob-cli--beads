@@ -34,7 +34,7 @@ The Bob vault's parent tree ends at root.md: a modern, untyped, parentless, task
 | [bob-cli-t6.3](bob-cli-t6.3.md) | Open vault root, and Ctrl+- at the root | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t6.4](bob-cli-t6.4.md) | Branches cabinet and Areas absorption on the root | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t6.5](bob-cli-t6.5.md) | Migrate the live vault from org.md to root.md | ✓ closed | small | 2026-12-02 | 1 | 0 |
-| [bob-cli-t6.6](bob-cli-t6.6.md) | Real-app acceptance and visual review | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [bob-cli-t6.6](bob-cli-t6.6.md) | Real-app acceptance and visual review | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t6.7](bob-cli-t6.7.md) | Docs sweep, memory, and skew cleanup | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
 | [bob-cli-t6.8](bob-cli-t6.8.md) | Plan the Areas re-root for Bryan's approval | ◐ in_progress | xlarge | 2026-12-02 | 1 | 0 |
 
@@ -48,7 +48,7 @@ flowchart TD
     n3["bob-cli-t6.3: Open vault root, and Ctrl+- at the root [closed]"]
     n4["bob-cli-t6.4: Branches cabinet and Areas absorption on the root [closed]"]
     n5["bob-cli-t6.5: Migrate the live vault from org.md to root.md [closed]"]
-    n6["bob-cli-t6.6: Real-app acceptance and visual review [in_progress]"]
+    n6["bob-cli-t6.6: Real-app acceptance and visual review [closed]"]
     n7["bob-cli-t6.7: Docs sweep, memory, and skew cleanup [in_progress]"]
     n8["bob-cli-t6.8: Plan the Areas re-root for Bryan's approval [in_progress]"]
     n0 --> n1
@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md) | [bob-cli-t6.3](bob-cli-t6.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.4.md) | [bob-cli-t6.4](bob-cli-t6.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.5/README.md) | [bob-cli-t6.5](bob-cli-t6.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-t6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md) | [bob-cli-t6.6](bob-cli-t6.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md) | [bob-cli-t6.6](bob-cli-t6.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md) | [bob-cli-t6.7](bob-cli-t6.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8/README.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
@@ -92,6 +92,7 @@ flowchart TD
 | bob-cli | [`f68df80`](https://github.com/bobs-org/bob-cli/commit/f68df80000eda47fd45e831d402adf2932fe31c1) | docs(memory): add Root Card glossary and vault-root path-canonical decision | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:57:41 EST |
 | bob-plugins | [`bob-plugins@a11850c`](https://github.com/bobs-org/bob-plugins/commit/a11850c0de0a99eed59f985038dcede314cf7c71) | feat(ledger-tools): add path-canonical Root Card for root.md | [bob-cli-t6.2](bob-cli-t6.2.md) | 2026-12-02 17:58:09 EST |
 | bob-plugins | [`bob-plugins@d845638`](https://github.com/bobs-org/bob-plugins/commit/d8456388bb0837a315d736d950e58c435abaedf3) | feat(cabinets): add root branches and areas absorption | [bob-cli-t6.4](bob-cli-t6.4.md) | 2026-12-02 18:54:04 EST |
+| bob-plugins | [`bob-plugins@606b394`](https://github.com/bobs-org/bob-plugins/commit/606b394cceff841b0e3935d892b6028cbb8e352a) | feat(root-card): prove Root Card takeover in isolated Obsidian | [bob-cli-t6.6](bob-cli-t6.6.md) | 2026-12-02 19:43:17 EST |
 
 <!-- sase:referenced-by:start -->
 

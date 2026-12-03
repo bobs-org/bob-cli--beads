@@ -14,7 +14,7 @@ finish: sweep the docs in both repos, write the accepted memory changes, drop th
 ## Dependencies
 
 - **Depends on:** [bob-cli-t6.5](bob-cli-t6.5.md) ✓ · ⧖ 2026-12-02
-- **Depends on:** [bob-cli-t6.6](bob-cli-t6.6.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.6](bob-cli-t6.6.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t6.8](bob-cli-t6.8.md) ◐ · ⧖ 2026-12-02
 
 ## Agents
