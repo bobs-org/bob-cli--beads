@@ -24,7 +24,7 @@ mentions: compute per-file derivations once in task_relations/mentions.rs (comme
 ## Dependencies
 
 - **Depends on:** [bob-cli-t1.1](bob-cli-t1.1.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.5](bob-cli-t1.5.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.6](bob-cli-t1.6.md) ✓ · ⧖ 2026-12-02
 

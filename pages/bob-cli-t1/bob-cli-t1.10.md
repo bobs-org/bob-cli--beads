@@ -20,20 +20,14 @@ mac-hold: stop scheduleAnalysis from blanking the preview before the debounce. K
 ## Dependencies
 
 - **Blocks:** [bob-cli-t1.11](bob-cli-t1.11.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.9](bob-cli-t1.9.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@eb6d9ef`](https://github.com/bobs-org/bob-mac-capture/commit/eb6d9ef4e5407e31b30e8ad2ba8220612035a16a) | feat(capture): hold the last-good preview card across keystrokes | [bob-cli-t1.10](bob-cli-t1.10.md) | 2026-12-02 13:56:44 EST |
+| [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

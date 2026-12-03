@@ -21,7 +21,7 @@ preview: make one capture --dry-run share a single theme Catalog (key-narrowed w
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.3](bob-cli-t1.3.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.4](bob-cli-t1.4.md) ✓ · ⧖ 2026-12-02
 
