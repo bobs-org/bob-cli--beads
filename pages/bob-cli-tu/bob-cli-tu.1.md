@@ -21,8 +21,8 @@ stamp-writer: replace the `YYYY-MM-DD: ` prefix with the italic `*STAMP* — ` l
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tu.2](bob-cli-tu.2.md) ◐ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tu.4](bob-cli-tu.4.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tu.2](bob-cli-tu.2.md) ✓ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tu.4](bob-cli-tu.4.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
