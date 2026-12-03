@@ -13,7 +13,7 @@ album_create: wire album editions through create and overwrite. Adds a post-rend
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ts.4](bob-cli-ts.4.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-ts.4](bob-cli-ts.4.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-ts.6](bob-cli-ts.6.md) ◐ · ⧖ 2026-12-03
 
 ## Agents

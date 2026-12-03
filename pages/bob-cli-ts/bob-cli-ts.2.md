@@ -19,7 +19,7 @@ album_model: an engine-neutral AlbumEdition built from one read of the album and
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ts.4](bob-cli-ts.4.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-ts.4](bob-cli-ts.4.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

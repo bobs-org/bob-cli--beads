@@ -20,7 +20,7 @@ album_print: render the album projected-Markdown contract in note.lua and note.t
 ## Dependencies
 
 - **Depends on:** [bob-cli-ts.1](bob-cli-ts.1.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-ts.4](bob-cli-ts.4.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-ts.4](bob-cli-ts.4.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -33,3 +33,15 @@ album_print: render the album projected-Markdown contract in note.lua and note.t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8ac1c66`](https://github.com/bobs-org/bob-cli/commit/8ac1c66323f3d4c93f0ff57a5d102b027a7392c6) | feat(note-snapshot): album edition typography in print profile | [bob-cli-ts.3](bob-cli-ts.3.md) | 2026-12-03 12:51:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ts.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md
+
+<!-- sase:referenced-by:end -->
