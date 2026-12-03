@@ -160,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md) | [bob-cli-t1.11.1.4](bob-cli-t1.11.1.4.md) | 8 |
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 5 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 6 |
 | [bbugyi200.athena.bob-cli-t1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.12.md) | [bob-cli-t1.12](bob-cli-t1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.13/README.md) | [bob-cli-t1.13](bob-cli-t1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.14/README.md) | [bob-cli-t1.14](bob-cli-t1.14.md) | 0 |
@@ -211,6 +211,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@96de9cb`](https://github.com/bobs-org/bob-mac-capture/commit/96de9cbcf9c61347dd526eb25c72cb9f01765a75) | test(capture): await picker-hold values before XCTest asserts | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:03:08 EST |
 | bob-mac-capture | [`bob-mac-capture@41cd037`](https://github.com/bobs-org/bob-mac-capture/commit/41cd0372afcf661033adecf6bf1b155b1593652d) | fix(capture): authorize preview picker filters before accept | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:37:02 EST |
 | bob-mac-capture | [`bob-mac-capture@6834c33`](https://github.com/bobs-org/bob-mac-capture/commit/6834c339901e32b82a53af521449205209f1aa19) | fix(capture): keep flipped picker rows and drop stale rename previews | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:13:05 EST |
+| bob-mac-capture | [`bob-mac-capture@84d1410`](https://github.com/bobs-org/bob-mac-capture/commit/84d1410c0ae24899c90429c66609f65d20ef4fd6) | test(capture): assert picker-hold cue before the worker barrier | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:41:18 EST |
 
 <!-- sase:referenced-by:start -->
 
