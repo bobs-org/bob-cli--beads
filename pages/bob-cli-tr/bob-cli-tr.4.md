@@ -32,3 +32,15 @@ record-design: update the Mac column and Capture panel section of docs/gap-time.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c37870e`](https://github.com/bobs-org/bob-cli/commit/c37870e7bf058695724feb06c1a39d95101f818a) | docs(gap-time): record the channel ribbon and start-now decision | [bob-cli-tr.4](bob-cli-tr.4.md) | 2026-12-03 14:09:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tr.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
+
+<!-- sase:referenced-by:end -->

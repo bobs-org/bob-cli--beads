@@ -25,7 +25,14 @@ mac-start-now: decode `day_span.start_now` tolerantly and select the step by the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@2cf367d`](https://github.com/bobs-org/bob-mac-capture/commit/2cf367df99f10ad7625d07fb1e9e9b3f8ae8b6d8) | feat(mac-capture): show Bob start-now gap cost | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 11:31:18 EST |
+| bob-mac-capture | [`bob-mac-capture@1dad917`](https://github.com/bobs-org/bob-mac-capture/commit/1dad917cf3df8c18a0d8fa6a5b861fbf5071522f) | test(capture): add generated start-now agenda fixture | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 12:16:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -34,7 +41,9 @@ mac-start-now: decode `day_span.start_now` tolerantly and select the step by the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tr.3--1][1] | Need the phase scope, design file, and prior notes before repairing failed verification | 1 |
+| read-by | [agent:bob-cli-tr.4][2] | record-design needs to know what start-now painting actually landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
 
 <!-- sase:referenced-by:end -->
