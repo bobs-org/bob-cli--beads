@@ -112,7 +112,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 3 |
-| [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 2 |
 
 ## Commits
 
@@ -133,6 +133,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@751dc49`](https://github.com/bobs-org/bob-plugins/commit/751dc496255ebd63a8abaa77d032dde2e820d491) | docs(navigation): trim hotkey reference under word cap | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 06:57:07 EST |
 | bob-cli--plans | [`bob-cli--plans@fcdb14b`](https://github.com/bobs-org/bob-cli--plans/commit/fcdb14be765430ea23d4421e608796adfce7525a) | docs(plans): mark Areas re-root complete | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 2026-12-03 07:12:28 EST |
 | bob-cli | [`1b566fd`](https://github.com/bobs-org/bob-cli/commit/1b566fd65944fc8fcb46f2116ebc337c38e04ccd) | chore(vault-root): point the temporary \[\[org\]\] allowance at its follow-up task | [bob-cli-t6](README.md) | 2026-12-03 08:01:47 EST |
+| bob-plugins | [`bob-plugins@62a1958`](https://github.com/bobs-org/bob-plugins/commit/62a19581de442db3490467a0886c9d5d0104ba17) | fix(ledger-tools): label Branches children lazily and tighten Root Card e2e | [bob-cli-t6](README.md) | 2026-12-03 08:02:20 EST |
 
 <!-- sase:referenced-by:start -->
 
