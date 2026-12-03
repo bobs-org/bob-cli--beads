@@ -92,7 +92,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md) | [bob-cli-t6.7](bob-cli-t6.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.land/README.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
@@ -110,6 +110,7 @@ flowchart TD
 | bob-cli | [`9ad2f2c`](https://github.com/bobs-org/bob-cli/commit/9ad2f2c88fed59467190c5b4faa251b6a2f9db28) | docs(finish): sweep vault-root docs and regenerate memory pages | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:26 EST |
 | bob-plugins | [`bob-plugins@a95fd8a`](https://github.com/bobs-org/bob-plugins/commit/a95fd8a378e0f79ca79bf482f3f909b68837bdb9) | docs(root-card): cross-link vault contract, fix org.md to root.md | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:55 EST |
 | bob-plugins | [`bob-plugins@c30348e`](https://github.com/bobs-org/bob-plugins/commit/c30348e43368113e867a7964e1b31c6ec29d6eb7) | feat(ledger-tools): hang top-level areas from the vault root | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2026-12-02 21:17:36 EST |
+| chezmoi | [`chezmoi@8af73c6`](https://github.com/bbugyi200/dotfiles/commit/8af73c6641aa084f94835d1f5e5ae7332e1d9c3e) | feat(bob): open the Root Card Areas cabinet by default | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2026-12-02 21:18:13 EST |
 
 <!-- sase:referenced-by:start -->
 
