@@ -26,10 +26,16 @@ obsidian_section: paint `## Gaps` rows with rings, extent pills, a heading summa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-t2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md) | [bob-cli-t2.10](bob-cli-t2.10.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@da3fc66`](https://github.com/bobs-org/bob-plugins/commit/da3fc66bcfdd0aa52a1385028515841a77147090) | feat(gaps): paint Obsidian Gaps section with rings, pills, and ghost rows | [bob-cli-t2.10](bob-cli-t2.10.md) | 2026-12-02 18:41:55 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t2.10][1] | notes check | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.10/README.md
+
+<!-- sase:referenced-by:end -->
