@@ -13,7 +13,7 @@ mac-start-now: decode `day_span.start_now` tolerantly and select the step by the
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tr.1](bob-cli-tr.1.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tr.1](bob-cli-tr.1.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tr.2](bob-cli-tr.2.md) ◐ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tr.4](bob-cli-tr.4.md) ◐ · ⧖ 2026-12-03
 
