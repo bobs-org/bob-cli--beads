@@ -19,6 +19,8 @@
 | related | file:explicit:bab3fc791c65848cbcc9d165 | attached via sase artifact create --bead |
 | related | file:explicit:ee2669a51491b8f1f324f80c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -36,7 +38,7 @@ card-proof: test the Root Card and root navigation in an isolated Obsidian with 
 - **Depends on:** [bob-cli-t6.1](bob-cli-t6.1.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t6.3](bob-cli-t6.3.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t6.4](bob-cli-t6.4.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [bob-cli-t6.7](bob-cli-t6.7.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t6.7](bob-cli-t6.7.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -49,3 +51,15 @@ card-proof: test the Root Card and root navigation in an isolated Obsidian with 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@606b394`](https://github.com/bobs-org/bob-plugins/commit/606b394cceff841b0e3935d892b6028cbb8e352a) | feat(root-card): prove Root Card takeover in isolated Obsidian | [bob-cli-t6.6](bob-cli-t6.6.md) | 2026-12-02 19:43:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t6.6][1] | Need phase notes, epic-symbol leftovers, and close constraints before retaining evidence | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md
+
+<!-- sase:referenced-by:end -->

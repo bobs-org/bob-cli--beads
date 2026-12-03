@@ -13,7 +13,7 @@ reroot: author and propose a plan that re-parents the six top-level areas to roo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t6.7](bob-cli-t6.7.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t6.7](bob-cli-t6.7.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
