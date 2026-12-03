@@ -32,3 +32,15 @@ album_model: an engine-neutral AlbumEdition built from one read of the album and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d467a4c`](https://github.com/bobs-org/bob-cli/commit/d467a4c4777f86a8e526f8aaa5db96ef40bef305) | feat(albums): add engine-neutral album edition model | [bob-cli-ts.2](bob-cli-ts.2.md) | 2026-12-03 11:37:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ts.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.2/README.md
+
+<!-- sase:referenced-by:end -->

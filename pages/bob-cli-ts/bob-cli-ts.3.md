@@ -13,7 +13,7 @@ album_print: render the album projected-Markdown contract in note.lua and note.t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ts.1](bob-cli-ts.1.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-ts.1](bob-cli-ts.1.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-ts.4](bob-cli-ts.4.md) ◐ · ⧖ 2026-12-03
 
 ## Agents

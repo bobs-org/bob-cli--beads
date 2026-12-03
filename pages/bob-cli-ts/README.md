@@ -27,7 +27,7 @@
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-ts.1](bob-cli-ts.1.md) | Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.1](bob-cli-ts.1.md) | Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.2](bob-cli-ts.2.md) | Album edition model: membership, grouping, typed fields, chrome removal | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.3](bob-cli-ts.3.md) | Print profile: album edition typography in note.lua and note.tex | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-ts.4](bob-cli-ts.4.md) | Album edition projection: classify, build the view, serialize the contract | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
@@ -39,7 +39,7 @@
 ```mermaid
 flowchart TD
     n0["bob-cli-ts: Album editions: `bob ref create` compiles every record into one beautiful reading PDF [in_progress]"]
-    n1["bob-cli-ts.1: Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer [in_progress]"]
+    n1["bob-cli-ts.1: Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer [closed]"]
     n2["bob-cli-ts.2: Album edition model: membership, grouping, typed fields, chrome removal [closed]"]
     n3["bob-cli-ts.3: Print profile: album edition typography in note.lua and note.tex [in_progress]"]
     n4["bob-cli-ts.4: Album edition projection: classify, build the view, serialize the contract [in_progress]"]
@@ -62,7 +62,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-ts.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.1/README.md) | [bob-cli-ts.1](bob-cli-ts.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.1.md) | [bob-cli-ts.1](bob-cli-ts.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.2/README.md) | [bob-cli-ts.2](bob-cli-ts.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md) | [bob-cli-ts.3](bob-cli-ts.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 0 |
@@ -75,3 +75,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d467a4c`](https://github.com/bobs-org/bob-cli/commit/d467a4c4777f86a8e526f8aaa5db96ef40bef305) | feat(albums): add engine-neutral album edition model | [bob-cli-ts.2](bob-cli-ts.2.md) | 2026-12-03 11:37:58 EST |
+| bob-cli | [`f8f88e6`](https://github.com/bobs-org/bob-cli/commit/f8f88e6e1c135fcabb64bf65cede20e1246b5a66) | fix(note-snapshot): harden print rendering | [bob-cli-ts.1](bob-cli-ts.1.md) | 2026-12-03 11:54:42 EST |
