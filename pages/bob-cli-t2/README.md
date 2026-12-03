@@ -134,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t2.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.7/README.md) | [bob-cli-t2.7](bob-cli-t2.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.8/README.md) | [bob-cli-t2.8](bob-cli-t2.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-t2.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.9/README.md) | [bob-cli-t2.9](bob-cli-t2.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.land/README.md) | [bob-cli-t2](README.md) | 4 |
+| [bbugyi200.athena.bob-cli-t2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.land/README.md) | [bob-cli-t2](README.md) | 5 |
 
 ## Commits
 
@@ -159,6 +159,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@0a73f79`](https://github.com/bobs-org/bob-plugins/commit/0a73f79c446351e0fe7792782fa68e7aeacf02d8) | docs(gaps): condense Gap Notes prose under word budget | [bob-cli-t2](README.md) | 2026-12-03 03:40:31 EST |
 | bob-cli | [`312456f`](https://github.com/bobs-org/bob-cli/commit/312456f9a1c877a3533f5234092187e3233cb96b) | docs(gap-notes): register the Gap Notes contract in llms.txt and contract tests | [bob-cli-t2](README.md) | 2026-12-03 04:44:39 EST |
 | bob-plugins | [`bob-plugins@b3d5b35`](https://github.com/bobs-org/bob-plugins/commit/b3d5b3579fca07c8e21861ec785b96901fa1b7ff) | docs(gaps): condense api.gapNotes reference under the develop budget | [bob-cli-t2](README.md) | 2026-12-03 04:45:14 EST |
+| bob-cli--plans | [`bob-cli--plans@b1a2728`](https://github.com/bobs-org/bob-cli--plans/commit/b1a27285d1e1d5fd0581d41ab006124b83d237fc) | chore(plans): mark the Gap Notes epic plan done | [bob-cli-t2](README.md) | 2026-12-03 04:45:43 EST |
 
 <!-- sase:referenced-by:start -->
 
