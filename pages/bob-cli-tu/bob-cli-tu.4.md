@@ -17,6 +17,8 @@ mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone 
 
 [2026-12-03T20:32:03Z · bob-cli-tu.4] Status 15:27 EST: portable-check green (3068 tests, 0 failures), docs-check green (only pre-existing validation.md budget warning), mac scratch typecheck-tests green (unchanged since), epic-symbols clear. macOS precommit gate staged as monitor psm3pg; in-progress run 47192567881 is a different tree (agenda changes), not this phase. Next: gate green, commit feat(records), push, exact-SHA watch, close.
 
+[2026-12-03T20:48:04Z · bob-cli-tu.4] Status 15:47 EST: rebased onto origin/master 518f9faa (agenda commit, no file overlap); portable-check green (3071 tests, 0 failures), docs-check green. Precommit gate NOT yet run: staged monitor psm3pg never adopted across turns; resume dispatched member bob-cli-tu.4--1 but no gate process/branch observed. Tree ready: same 4 files. Next: run Scripts/macos-ci-check on this tree, commit feat(records), push, exact-SHA watch, epic-symbols, close.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-tu.1](bob-cli-tu.1.md) ✓ · ⧖ 2026-12-03
