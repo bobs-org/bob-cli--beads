@@ -14,11 +14,17 @@ mac-start-now: decode `day_span.start_now` tolerantly and select the step by the
 ## Dependencies
 
 - **Depends on:** [bob-cli-tr.1](bob-cli-tr.1.md) ✓ · ⧖ 2026-12-03
-- **Depends on:** [bob-cli-tr.2](bob-cli-tr.2.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tr.2](bob-cli-tr.2.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tr.4](bob-cli-tr.4.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.3/README.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@2cf367d`](https://github.com/bobs-org/bob-mac-capture/commit/2cf367df99f10ad7625d07fb1e9e9b3f8ae8b6d8) | feat(mac-capture): show Bob start-now gap cost | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 11:31:18 EST |

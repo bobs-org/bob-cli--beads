@@ -14,7 +14,7 @@ record-design: update the Mac column and Capture panel section of docs/gap-time.
 ## Dependencies
 
 - **Depends on:** [bob-cli-tr.1](bob-cli-tr.1.md) ✓ · ⧖ 2026-12-03
-- **Depends on:** [bob-cli-tr.2](bob-cli-tr.2.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tr.2](bob-cli-tr.2.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tr.3](bob-cli-tr.3.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
