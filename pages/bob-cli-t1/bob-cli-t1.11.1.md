@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_main_actor.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md
 
@@ -48,11 +48,13 @@ CapturePanelModel updates only the views that consume each keystroke result, kee
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.11.1.3][1] | need parent epic scope and notes | 2 |
-| read-by | [agent:bob-cli-t2.11][2] | Check whether the epic that broke bob-mac-capture master Build is tracking the preview() redeclaration | 1 |
-| read-by | [agent:hd][3] | Check status before adding notes citing the mac compile fix cde14982 | 1 |
+| read-by | [agent:bob-cli-t1.11.1.4--7][2] | Review parent epic scope and required phase closure semantics | 1 |
+| read-by | [agent:bob-cli-t2.11][3] | Check whether the epic that broke bob-mac-capture master Build is tracking the preview() redeclaration | 1 |
+| read-by | [agent:hd][4] | Check status before adding notes citing the mac compile fix cde14982 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.hd.md
 
 <!-- sase:referenced-by:end -->
