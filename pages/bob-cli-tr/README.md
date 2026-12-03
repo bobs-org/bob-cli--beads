@@ -31,7 +31,7 @@ The idle capture panel's day ribbon renders cleanly at every width and in both a
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tr.1](bob-cli-tr.1.md) | bob emits day\_span.start\_now | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tr.2](bob-cli-tr.2.md) | Redraw the day ribbon and fix Calendar rail labels | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tr.3](bob-cli-tr.3.md) | Paint the start-now projection | ◐ in_progress | medium | 2026-12-03 | 1 | 1 |
+| [bob-cli-tr.3](bob-cli-tr.3.md) | Paint the start-now projection | ◐ in_progress | medium | 2026-12-03 | 1 | 2 |
 | [bob-cli-tr.4](bob-cli-tr.4.md) | Shared Gap Time docs and the decision record | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
 
 ## Lineage
@@ -60,7 +60,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tr.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.1/README.md) | [bob-cli-tr.1](bob-cli-tr.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-tr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.2.md) | [bob-cli-tr.2](bob-cli-tr.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-tr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md) | [bob-cli-tr.4](bob-cli-tr.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-tr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.land/README.md) | [bob-cli-tr](README.md) | 0 |
 
@@ -71,6 +71,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@bc20dd8`](https://github.com/bobs-org/bob-mac-capture/commit/bc20dd87d057e6a676c63bd714c8f98f583442bd) | feat(agenda): redraw the Gap Time day ribbon and align Calendar rail labels | [bob-cli-tr.2](bob-cli-tr.2.md) | 2026-12-03 10:28:44 EST |
 | bob-cli | [`93ffd7a`](https://github.com/bobs-org/bob-cli/commit/93ffd7ad392bbc6be48ef32f58853bca6c2335cc) | feat(capture): emit day\_span.start\_now projection for bare = starts | [bob-cli-tr.1](bob-cli-tr.1.md) | 2026-12-03 10:45:22 EST |
 | bob-mac-capture | [`bob-mac-capture@2cf367d`](https://github.com/bobs-org/bob-mac-capture/commit/2cf367df99f10ad7625d07fb1e9e9b3f8ae8b6d8) | feat(mac-capture): show Bob start-now gap cost | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 11:31:18 EST |
+| bob-mac-capture | [`bob-mac-capture@1dad917`](https://github.com/bobs-org/bob-mac-capture/commit/1dad917cf3df8c18a0d8fa6a5b861fbf5071522f) | test(capture): add generated start-now agenda fixture | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 12:16:48 EST |
 
 <!-- sase:referenced-by:start -->
 
