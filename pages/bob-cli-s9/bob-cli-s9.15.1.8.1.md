@@ -48,11 +48,29 @@ FOLLOW-UP OUTCOMES (sase_new_task used; all-status searches, last-week sweep, an
 
 Carry every disposition into the eventual close note. The tale must close this epic normally, run symvision if available, mark plan:202612/editor_acceptance_real_app.md done, copy corrected acceptance refs/outcomes to parent phase bob-cli-s9.15.1.8, then verify and close only that phase. Leave bob-cli-s9.15.1 to its waiting land agent. Never force successful nested landing.
 
+[2026-12-03T11:52:47Z · bob-cli-s9.15.1.8.1.land] LAND AUDIT #2 (land--c) — NOT READY TO CLOSE; remaining work proposed as child epic plan "Prove editor parity and finish real-Obsidian acceptance" (parent_bead = this epic).
+
+REVIEWED: this epic, note #1, all four closed phases and every note, plan:202612/editor_acceptance_real_app.md, the remaining-work tale plan:202612/editor_acceptance_landing.md (status done, but its coder chain land--code..land--b stopped after 12 turns on a failing viewport run with no continuation), all land--N transcripts, and the epic commits. bob-plugins: 429a33de 513c6941 78dcf65f c929ef4b d2262132 44a26840 0682f359 67a4518d 13e52c5f. bob-cli: 3853ce41. Heads: bob-plugins b3d5b357 and bob-cli 9a592c46, both at origin/master.
+
+VERIFIED DONE: tale step 1. d2262132's CopyChipLiveWidget.updateDOM refuses reuse unless payload, face text, and face class match. Listener closures then hold an equal payload, and Alt+Click still anchors on the live DOM span. scripts/test-copy-chips-live-incremental-spans.cjs is registered in test:unit and passes; the viewport offline tests pass. Most of step 2's harness repair is landed.
+
+NOT DONE: (a) The latest real viewport run (clean 13e52c5f, BOB_BIN=bob 0.6.0, 480 shim calls, 0 unsupported, no coverage failures) failed 7/27 rebuild comparisons: daily-provider-families-visible, scroll-to-end (72px), switch-to-source-mode (stale bob-calendar-event-time), switch-back-to-live-preview, switch-back-to-long-note, copy-chip-action (transient is-copied), and return-to-live-preview-after-actions. The sanitized report lacks per-field diffs. (b) Card-foot, record-card, intention-card, and frontmatter-takeover still have no valid verdicts, and the chip suites have not been rerun since d2262132. (c) No matched baseline/final matrix exists. (d) No deployed hash or smoke verification, and no docs reconciliation. Child epic phases: viewport-parity, surface-verdicts (parallel); then matched-matrix; then deploy-evidence.
+
+INTEGRATION (post-start drift): 8655c7f0, 4fc2d01b, a11850c0/606b394c, d8456388, c30348e4, the Gap Notes commits 872f2fdd/861186f7/cfffc8b2/da3fc66b, and the docs condenses introduce no duplicate of or conflict with this epic's runner, chip fix, or matrix driver. The new Gaps painter (278e) already uses the shared updateTaskMarkDecorations driver. Its missing editor-performance inventory row is assigned to the deploy-evidence phase. Lander edit in bob-cli: removed the #[path = "native/vault_cache.rs"] that 3853ce41 added. It was a workaround for a stale workspace copy of vault_cache/mod.rs that b8cdc3c9 had already deleted, and it would mask a future E0761 ambiguity. just check passes fmt and type-checks that change, then stops at 3 pre-existing clippy collapsible_if errors (bob-cli-tf). No symvision recipe in bob-cli. No epic-symbol entries for this epic. No just check-full.
+
+FOLLOW-UP OUTCOMES: every note #1 disposition is rechecked and still holds. m6, m7, t7, t8, t9, ta, tb, tc, qs, qr, td, np, ov, and gi are ready. s2 and t2 are closed, and docs:check no longer fails on configuration/vault-format/json-outputs. No child phase proposed anything new after note #1. New this landing, all via /sase_new_task:
+- Gaps section caret reveal: gapSectionPaintShouldRebuild ignores update.selectionSet, and test-ledger-tools-gap-section.cjs is not in test:unit. Created small bug bob-cli-tl, related to closed bob-cli-t2. Not epic-caused.
+- docs:check hard error: bob-navigation-hotkeys reference at 6077/6000. +1 on bob-cli-rs (now over cap) and a DISCOVERED ISSUE note on active epic bob-cli-t6, whose t6.2/t6.3/t6.8.1.2 commits pushed it over. The same note covers its unregistered test-navigation-hotkeys-vault-root.cjs (4fc2d01b, passes 4/4 directly). Not epic-caused.
+- just check clippy gate: +1 on bob-cli-tf with a repro at 9a592c46. Not epic-caused.
+- Declined: a separate task for editor-performance inventory rows. Docs reconciliation is this epic's own deploy-closeout work and is carried into the child's deploy-evidence phase.
+
+HANDOFF: the child epic's land agent closes the child, then resumes here. It verifies and closes this epic normally, runs symvision if available, marks plan:202612/editor_acceptance_real_app.md done, copies the corrected acceptance summary to phase bob-cli-s9.15.1.8, and closes only that phase. bob-cli-s9.15.1 stays with its waiting land agent. Never use --force.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 6 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
 
 ## Commits
 
@@ -64,6 +82,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 | bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:45:46 EST |
 | bob-plugins | [`bob-plugins@67a4518`](https://github.com/bobs-org/bob-plugins/commit/67a4518dc7ebd2a4bbec7d06565a167582c7a607) | fix(plugins): stabilize editor viewport acceptance | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:01:01 EST |
 | bob-plugins | [`bob-plugins@13e52c5`](https://github.com/bobs-org/bob-plugins/commit/13e52c5fe85894b44bf62ec902ab7fdbbd02d2f0) | fix(e2e): restore viewport after selection settles | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:33:08 EST |
+| bob-cli | [`a9739ea`](https://github.com/bobs-org/bob-cli/commit/a9739ea08ece404e25339cefbd0ca0102d107a11) | chore(native): drop the redundant vault\_cache path attribute | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-03 06:53:33 EST |
 
 <!-- sase:referenced-by:start -->
 
