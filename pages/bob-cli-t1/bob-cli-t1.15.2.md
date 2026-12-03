@@ -25,7 +25,7 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 4 |
+| [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 5 |
 
 ## Commits
 
@@ -35,6 +35,7 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 | bob-mac-capture | [`bob-mac-capture@65e97d2`](https://github.com/bobs-org/bob-mac-capture/commit/65e97d2a0f1ac716afe315d0fd5fb82ef4881c77) | fix(capture): return cached completion snapshot | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 04:41:36 EST |
 | bob-mac-capture | [`bob-mac-capture@73e49c0`](https://github.com/bobs-org/bob-mac-capture/commit/73e49c0a9c62e5eb711b75b413efd06693d838f9) | test(capture): align snapshot tests with picker presentation | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 05:08:56 EST |
 | bob-mac-capture | [`bob-mac-capture@6228bd3`](https://github.com/bobs-org/bob-mac-capture/commit/6228bd32c3a985c81c8e7beb6a328d2d8df528a6) | fix(capture): request open-first for incomplete targets | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 06:51:33 EST |
+| bob-mac-capture | [`bob-mac-capture@22e0d5e`](https://github.com/bobs-org/bob-mac-capture/commit/22e0d5e2906d88fee84d3d94502e5a8697c7da8b) | test(capture): align open-first assertions with presentation | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 2026-12-03 07:40:26 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,6 +45,7 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t1.15.2--1][1] | Need the phase scope, design file, and prior work notes before fixing the failed macOS build | 1 |
 | read-by | [agent:bob-cli-t1.15.2--3][1] | Inspect the assigned phase scope and status before resolving failed checks | 1 |
+| read-by | [agent:bob-cli-t1.15.2--6][1] | Review phase scope and prior validation notes before finishing | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md
 
