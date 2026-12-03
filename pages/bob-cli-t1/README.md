@@ -183,7 +183,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.15.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md) | [bob-cli-t1.15.1](bob-cli-t1.15.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.2.md) | [bob-cli-t1.15.2](bob-cli-t1.15.2.md) | 5 |
 | [bbugyi200.athena.bob-cli-t1.15.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.3/README.md) | [bob-cli-t1.15.3](bob-cli-t1.15.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.land.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 2 |
+| [bbugyi200.athena.bob-cli-t1.15.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.15.land.md) | [bob-cli-t1.15](bob-cli-t1.15.md) | 3 |
 | [bbugyi200.athena.bob-cli-t1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.2/README.md) | [bob-cli-t1.2](bob-cli-t1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.3/README.md) | [bob-cli-t1.3](bob-cli-t1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.4/README.md) | [bob-cli-t1.4](bob-cli-t1.4.md) | 1 |
@@ -244,6 +244,7 @@ flowchart TD
 | bob-cli | [`8426786`](https://github.com/bobs-org/bob-cli/commit/8426786c27a3d283be50fd4ef3c819f576c1b7d6) | docs(capture): record the Mac post-change acceptance and correct the latency evidence | [bob-cli-t1.15.3](bob-cli-t1.15.3.md) | 2026-12-03 08:53:24 EST |
 | bob-cli | [`9cf8851`](https://github.com/bobs-org/bob-cli/commit/9cf8851d14e70b51a0d6575566a1f2131f85fa73) | docs(capture): label paint/settle rows CLI-only with app acceptance owed on bob-cli-tq | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:07:15 EST |
 | bob-mac-capture | [`bob-mac-capture@6debe14`](https://github.com/bobs-org/bob-mac-capture/commit/6debe14d9f409494a015bcad4898baf75bcbd437) | fix(capture): epoch-aware snapshot invalidation and grammar-43 Go To probe | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:08:10 EST |
+| bob-cli--plans | [`bob-cli--plans@4b026e5`](https://github.com/bobs-org/bob-cli--plans/commit/4b026e54451631a5fa9ee4430a1f2d398ac551cd) | chore(plans): mark capture-latency repair and panel epics done | [bob-cli-t1.15](bob-cli-t1.15.md) | 2026-12-03 13:08:57 EST |
 
 <!-- sase:referenced-by:start -->
 
