@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-tr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.2.md) | [bob-cli-tr.2](bob-cli-tr.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-tr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md) | [bob-cli-tr.3](bob-cli-tr.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-tr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md) | [bob-cli-tr.4](bob-cli-tr.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-tr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md) | [bob-cli-tr](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-tr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md) | [bob-cli-tr](README.md) | 2 |
 
 ## Commits
 
@@ -82,6 +82,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@1dad917`](https://github.com/bobs-org/bob-mac-capture/commit/1dad917cf3df8c18a0d8fa6a5b861fbf5071522f) | test(capture): add generated start-now agenda fixture | [bob-cli-tr.3](bob-cli-tr.3.md) | 2026-12-03 12:16:48 EST |
 | bob-cli | [`c37870e`](https://github.com/bobs-org/bob-cli/commit/c37870e7bf058695724feb06c1a39d95101f818a) | docs(gap-time): record the channel ribbon and start-now decision | [bob-cli-tr.4](bob-cli-tr.4.md) | 2026-12-03 14:09:10 EST |
 | bob-cli | [`834b974`](https://github.com/bobs-org/bob-cli/commit/834b974815acc88cdd6b9a05c2722b3d963bee68) | feat(capture): finish start-now ribbon with writer-exact projection | [bob-cli-tr](README.md) | 2026-12-03 15:42:37 EST |
+| bob-mac-capture | [`bob-mac-capture@06c8c8f`](https://github.com/bobs-org/bob-mac-capture/commit/06c8c8fc3097e0bcca6cf0bd5df6e47262349dca) | fix(agenda): finish start-now ribbon clock, ladder, and marker | [bob-cli-tr](README.md) | 2026-12-03 15:50:37 EST |
 
 <!-- sase:referenced-by:start -->
 
