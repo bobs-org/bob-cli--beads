@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/editor_acceptance_real_app.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/editor_acceptance_real_app.md
 
 <!-- sase:links:end -->
@@ -50,7 +52,7 @@ Carry every disposition into the eventual close note. The tale must close this e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 3 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 4 |
 
 ## Commits
 
@@ -59,3 +61,16 @@ Carry every disposition into the eventual close note. The tale must close this e
 | bob-plugins | [`bob-plugins@d226213`](https://github.com/bobs-org/bob-plugins/commit/d22621323c9387b6e7aedb4a4545a327c2c113f9) | fix(editor-acceptance): guard chip reuse and strengthen viewport probe | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 18:58:24 EST |
 | bob-plugins | [`bob-plugins@44a2684`](https://github.com/bobs-org/bob-plugins/commit/44a268404982eafa13569c5730cdcb2fbaa21a85) | fix(e2e): assert viewport-visible Dataview fields | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:08:42 EST |
 | bob-plugins | [`bob-plugins@0682f35`](https://github.com/bobs-org/bob-plugins/commit/0682f359526e6c5cd6c77d49ba618926953c227a) | fix(plugins): repair editor viewport acceptance probes | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:36:02 EST |
+| bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:45:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land--2][1] | Reconcile the active editor viewport child epic after the real acceptance run | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+
+<!-- sase:referenced-by:end -->
