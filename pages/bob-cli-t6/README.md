@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/vault_root_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_card.md
 
@@ -51,6 +51,10 @@ flowchart TD
     n6["bob-cli-t6.6: Real-app acceptance and visual review [closed]"]
     n7["bob-cli-t6.7: Docs sweep, memory, and skew cleanup [closed]"]
     n8["bob-cli-t6.8: Plan the Areas re-root for Bryan's approval [in_progress]"]
+    n9["bob-cli-t6.8.1: Areas re-root: the six top-level areas hang from root.md [in_progress]"]
+    n10["bob-cli-t6.8.1.1: bob-cli roots the area graph at root.md [in_progress]"]
+    n11["bob-cli-t6.8.1.2: Plugins and config follow the re-rooted tree [closed]"]
+    n12["bob-cli-t6.8.1.3: Gate on hosts, re-parent the six areas, and record the decision [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -59,6 +63,10 @@ flowchart TD
     n0 --> n6
     n0 --> n7
     n0 --> n8
+    n8 --> n9
+    n9 --> n10
+    n9 --> n11
+    n9 --> n12
     n1 -.-> n5
     n1 -.-> n6
     n2 -.-> n4
@@ -67,6 +75,8 @@ flowchart TD
     n5 -.-> n7
     n6 -.-> n7
     n7 -.-> n8
+    n10 -.-> n12
+    n11 -.-> n12
 ```
 
 ## Agents
@@ -80,7 +90,11 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.5/README.md) | [bob-cli-t6.5](bob-cli-t6.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md) | [bob-cli-t6.6](bob-cli-t6.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-t6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md) | [bob-cli-t6.7](bob-cli-t6.7.md) | 2 |
-| [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8/README.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | [bob-cli-t6.8.1.1](bob-cli-t6.8.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-t6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.land/README.md) | [bob-cli-t6.8.1](bob-cli-t6.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-t6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md) | [bob-cli-t6](README.md) | 0 |
 
 ## Commits
@@ -95,6 +109,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@606b394`](https://github.com/bobs-org/bob-plugins/commit/606b394cceff841b0e3935d892b6028cbb8e352a) | feat(root-card): prove Root Card takeover in isolated Obsidian | [bob-cli-t6.6](bob-cli-t6.6.md) | 2026-12-02 19:43:17 EST |
 | bob-cli | [`9ad2f2c`](https://github.com/bobs-org/bob-cli/commit/9ad2f2c88fed59467190c5b4faa251b6a2f9db28) | docs(finish): sweep vault-root docs and regenerate memory pages | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:26 EST |
 | bob-plugins | [`bob-plugins@a95fd8a`](https://github.com/bobs-org/bob-plugins/commit/a95fd8a378e0f79ca79bf482f3f909b68837bdb9) | docs(root-card): cross-link vault contract, fix org.md to root.md | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:55 EST |
+| bob-plugins | [`bob-plugins@c30348e`](https://github.com/bobs-org/bob-plugins/commit/c30348e43368113e867a7964e1b31c6ec29d6eb7) | feat(ledger-tools): hang top-level areas from the vault root | [bob-cli-t6.8.1.2](bob-cli-t6.8.1.2.md) | 2026-12-02 21:17:36 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -105,9 +120,11 @@ flowchart TD
 | read-by | [agent:bob-cli-t6.1][1] | parent epic scope | 1 |
 | read-by | [agent:bob-cli-t6.2][2] | Need parent epic DECISIONS, notes, and whether earlier phases already landed the card-core work | 1 |
 | read-by | [agent:bob-cli-t6.6][3] | Need parent epic status and phase progress | 1 |
+| read-by | [agent:bob-cli-t6.7][4] | need epic status and remaining phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md
 
 <!-- sase:referenced-by:end -->

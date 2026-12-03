@@ -45,3 +45,15 @@ finish: sweep the docs in both repos, write the accepted memory changes, drop th
 |---|---|---|---|---|
 | bob-cli | [`9ad2f2c`](https://github.com/bobs-org/bob-cli/commit/9ad2f2c88fed59467190c5b4faa251b6a2f9db28) | docs(finish): sweep vault-root docs and regenerate memory pages | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:26 EST |
 | bob-plugins | [`bob-plugins@a95fd8a`](https://github.com/bobs-org/bob-plugins/commit/a95fd8a378e0f79ca79bf482f3f909b68837bdb9) | docs(root-card): cross-link vault contract, fix org.md to root.md | [bob-cli-t6.7](bob-cli-t6.7.md) | 2026-12-02 20:02:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-t6.7][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md
+
+<!-- sase:referenced-by:end -->
