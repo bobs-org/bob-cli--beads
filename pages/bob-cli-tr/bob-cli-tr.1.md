@@ -19,8 +19,8 @@ bob-start-now: add the additive, today-only, open-gap-only `day_span.start_now` 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tr.3](bob-cli-tr.3.md) ◐ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tr.4](bob-cli-tr.4.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tr.3](bob-cli-tr.3.md) ✓ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tr.4](bob-cli-tr.4.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
