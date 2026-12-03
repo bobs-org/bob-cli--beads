@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-t1.15](bob-cli-t1.15.md) / bob-cli-t1.15.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.land.md) · **Assignee:** `bob-cli-t1.15.2` · **Size:** medium
-**Created:** 2026-12-03 03:54:30 EST
+**Created:** 2026-12-03 03:54:30 EST · **Closed:** 2026-12-03 08:26:11 EST
 **Plan:** [202612/capture\_latency\_land\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_latency_land_repairs.md)
 
 ## Description
@@ -17,9 +17,11 @@ mac-repair: in bob-mac-capture, fix the t1.13 build break at CapturePanelModel.s
 
 [2026-12-03T09:56:10Z · ha.w0--n] DISCOVERED ISSUE: origin 65e97d2a run 47078552780 Lint SUCCESS, Build SUCCESS, Test FAILED compiling CaptureCompletionSnapshotPanelTests.swift (implicit self at :165; CapturePickerPresentation has no member 'rows' at :196/:219/:246). No named XCTest cases executed. The 6e1b0638 missing-return Build error is gone. Recorded from bob-cli-sz.2; do not fix in sz.
 
+[2026-12-03T13:26:11Z · bob-cli-t1.15.2--8] Scratch Mac validation passed: Scripts/bundle.sh --identity - and Scripts/typecheck-tests.sh succeeded. just portable-check passed. Exact-SHA macOS CI passed at snapshot SHA c7c1531adccedd21803ffa96ab6fd98b1a2969a7, GitHub Actions run 47109572222: Set up job, Check out repository, Check scripts, Show toolchain, Lint Swift formatting, Build, Test, Upload render fixtures, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall, Post Check out repository, and Complete job. Conditional test-hang and launch-diagnostics uploads were skipped. Full validation command exited 0.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.15.3](bob-cli-t1.15.3.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-t1.15.3](bob-cli-t1.15.3.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
