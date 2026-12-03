@@ -17,7 +17,7 @@ mac-snapshots: extend the CaptureTargetsCache/NoteGotoSnapshotStore pattern to t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-t1.11](bob-cli-t1.11.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [bob-cli-t1.11](bob-cli-t1.11.md) ✓ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.12](bob-cli-t1.12.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.6](bob-cli-t1.6.md) ✓ · ⧖ 2026-12-02

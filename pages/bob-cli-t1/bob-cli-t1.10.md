@@ -19,7 +19,7 @@ mac-hold: stop scheduleAnalysis from blanking the preview before the debounce. K
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t1.11](bob-cli-t1.11.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [bob-cli-t1.11](bob-cli-t1.11.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ◐ · ⧖ 2026-12-02
 - **Depends on:** [bob-cli-t1.9](bob-cli-t1.9.md) ✓ · ⧖ 2026-12-02
 

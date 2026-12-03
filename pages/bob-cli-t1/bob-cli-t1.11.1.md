@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-t1.11](bob-cli-t1.11.md) / bob-cli-t1.11.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) · **Assignee:** `bob-cli-t1.11.1.land`
-**Created:** 2026-12-02 14:06:07 EST
+**Created:** 2026-12-02 14:06:07 EST · **Closed:** 2026-12-03 02:12:47 EST
 **Plan:** [202612/capture\_main\_actor.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_main_actor.md)
 
 <!-- sase:links:start -->
@@ -45,6 +45,22 @@ No newly created task beads. Keep these outcomes in the eventual epic close note
 Remaining epic work for a medium tale: (A) presentPicker and >80-candidate updatePickerFilter clear pickerPresentation while awaiting work; preserve last-good rows with delayed dim cue and current-filter accept guards; adapt test waiters to wait for current publication, not merely nonnil held data. (B) applyNonActiveTaskCompletion and placeMenuPresentation/taskTypeMenuPresentation still shape candidates/menu groups synchronously on the main actor; move pure response shaping to the bounded worker and cache finished values, with complete deduplicated shell layout inputs. (C) .4 masked t1.10 pending preview labels by changing Close/Start expectations to Capture; restore documented disabled labels without granting submit authority. (D) integrate concurrent Mac 6671b3aa Gap Notes: every GapNoteSession.setDraft update currently forwards objectWillChange to CapturePanelModel, so scope its observation locally and project shell lifecycle only.
 Drift review: concurrent 44a4daa3 day-ribbon markers remain in their dedicated view/core; d9f1a04a trims docs; cde14982 compilation repairs are incorporated. The immediately preceding 4fedae8c clip UI and 6e50efe1 held-card layout remain intact. bob-cli Gap Notes/clip/root/cache commits since e85a7268 add no replacement state owner; they remain Bob-authored semantics, and Gap Note UI is the integration gap above. No Rust behavior change is needed for this repair. No --epic-symbol entries currently exist for this epic or parent phase bob-cli-t1.11. Live Mac timing proof remains explicitly owed to bob-cli-t1.14. Epic and parent phase remain in_progress, plan remains wip; a tale coder must finish both closes in its final code turn before its own commit/push, leaving bob-cli-t1 to its waiting land agent. Follow-up outcomes are in the preceding triage note.
 
+[2026-12-03T07:12:47Z · bob-cli-t1.11.1.land--5] Verified remaining work A–D plus docs after green macos-ci-check. Children .1–.4 already closed; epic-symbols empty. Parent is phase bob-cli-t1.11.
+
+Held picker last-good rows, delayed dim cue, current-filter accept guards, first-open intent, waiter latest-wins. Off-main inline completion preparation, cached menus, shell layout projections. Gap Note owner so draft/recall does not parent-broadcast. Restored pending Close/Start labels with submit still refused.
+
+Guards: picker-hold, gap-note, pending-preview-labels; signpost completion-prepare.
+
+Commits: bob-mac-capture 42768724 feat(capture): hold picker rows and finish presentation isolation; bob-cli cf4425fb docs(capture): register picker-hold, gap-note, and pending-preview guards; bob-mac-capture 96de9cbc test(capture): await picker-hold values before XCTest asserts; bob-mac-capture 41cd0372 fix(capture): authorize preview picker filters before accept; bob-mac-capture 6834c339 fix(capture): keep flipped picker rows and drop stale rename previews; bob-mac-capture 84d1410c test(capture): assert picker-hold cue before the worker barrier.
+
+portable-check 3040 tests, 1 skipped (cannot type-check BobMacCapture targets). macos-ci-check snapshot SHA 231221f80d832ee82a538ad88c9d5cc1a830b222 tree 84d95416d419807ecea96eb941d53b15dac18d78 (same tree as 84d1410c); run https://github.com/bobs-org/bob-mac-capture/actions/runs/47052034309. Lint Swift formatting ok, Build ok, Test ok, Bundle ok, Verify plist and signature ok, Launch smoke test ok, Install and reinstall ok. Live Mac timings left to bob-cli-t1.14.
+
+Follow-up triage (seven lander outcomes; this tale created no new task beads):
+1. note_goto search smoke corroborated on bob-cli-sz; Go To phase .sz.1 owns source change.
+2. seven baseline macOS failures: current exact-SHA CI passed before this tale; Close/St
+
+… and 1885 more characters
+
 ## Attachments
 
 - 🔒 cde14982-test-failures.txt · text/plain · 4.34082 KiB (private attachment)
@@ -53,7 +69,7 @@ Drift review: concurrent 44a4daa3 day-ribbon markers remain in their dedicated v
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 6 |
+| [bbugyi200.athena.bob-cli-t1.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 7 |
 
 ## Commits
 
@@ -65,6 +81,7 @@ Drift review: concurrent 44a4daa3 day-ribbon markers remain in their dedicated v
 | bob-mac-capture | [`bob-mac-capture@41cd037`](https://github.com/bobs-org/bob-mac-capture/commit/41cd0372afcf661033adecf6bf1b155b1593652d) | fix(capture): authorize preview picker filters before accept | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 00:37:02 EST |
 | bob-mac-capture | [`bob-mac-capture@6834c33`](https://github.com/bobs-org/bob-mac-capture/commit/6834c339901e32b82a53af521449205209f1aa19) | fix(capture): keep flipped picker rows and drop stale rename previews | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:13:05 EST |
 | bob-mac-capture | [`bob-mac-capture@84d1410`](https://github.com/bobs-org/bob-mac-capture/commit/84d1410c0ae24899c90429c66609f65d20ef4fd6) | test(capture): assert picker-hold cue before the worker barrier | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 01:41:18 EST |
+| bob-cli--plans | [`bob-cli--plans@8a8d8e1`](https://github.com/bobs-org/bob-cli--plans/commit/8a8d8e1a5b0787c343263ec394edca87c936bf77) | chore(plans): mark capture\_main\_actor done | [bob-cli-t1.11.1](bob-cli-t1.11.1.md) | 2026-12-03 02:14:50 EST |
 
 <!-- sase:referenced-by:start -->
 
