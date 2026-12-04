@@ -24,7 +24,7 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 3 |
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 4 |
 
 ## Commits
 
@@ -33,6 +33,7 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 | bob-plugins | [`bob-plugins@bd0b546`](https://github.com/bobs-org/bob-plugins/commit/bd0b546c3cb947c65f3c8a394c023e48d3cac0fc) | feat(track-card): polish cabinets and section styling | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 11:51:17 EST |
 | bob-plugins | [`bob-plugins@5880025`](https://github.com/bobs-org/bob-plugins/commit/5880025446fc8051e3b55a479af489e2c2fb82d3) | fix(e2e): avoid duplicate nouns in track floor fixture | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:15:26 EST |
 | bob-plugins | [`bob-plugins@2d01b20`](https://github.com/bobs-org/bob-plugins/commit/2d01b20340bd333aec806dfaccc77f56eaf72ac6) | fix(ledger): honor Track Card cabinet rule defaults | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:34:34 EST |
+| bob-plugins | [`bob-plugins@e8fb1e6`](https://github.com/bobs-org/bob-plugins/commit/e8fb1e6215789bf27862ea108e5511315b83cfcf) | test(track-card): report floor runtime diagnostics | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:46:23 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,6 +42,7 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.4--3][1] | Inspect phase scope and recorded verification before closeout | 1 |
+| read-by | [agent:bob-cli-uc.4--5][1] | Verify phase scope and closeout criteria | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md
 
