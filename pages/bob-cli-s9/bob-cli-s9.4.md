@@ -44,7 +44,7 @@ Indexer surface leaving Obsidian metadata cache: ~698 PDFs in old_lib, 1131 _gen
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
 <!-- sase:referenced-by:start -->
 

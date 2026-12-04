@@ -20,7 +20,7 @@ plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding dec
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.13](bob-cli-s9.13.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
@@ -42,6 +42,7 @@ plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding dec
 | read-by | [agent:bob-cli-s9.15.1.land--4][3] | Resume parent phase landing checklist and verify current state | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--5][3] | Confirm parent phase status before normal closeout | 2 |
 | read-by | [agent:bob-cli-s9.15.1.land--9][3] | Need the parent phase lifecycle and descendants before normal closeout | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--b][3] | Verify the parent editor phase status after normal child closeout | 2 |
 | read-by | [agent:gm][4] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md

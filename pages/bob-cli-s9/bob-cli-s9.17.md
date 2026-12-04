@@ -23,7 +23,7 @@ mac-walks: when walk_marks_lazy is accepted, record the superseding decision and
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

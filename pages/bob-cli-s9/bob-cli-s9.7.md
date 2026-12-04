@@ -18,7 +18,7 @@ dedupe-tasks: make plan evaluate its NEXT and PENDING lanes against one shared R
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.9](bob-cli-s9.9.md) ✓ · ⧖ 2026-11-30
 
 ## Agents

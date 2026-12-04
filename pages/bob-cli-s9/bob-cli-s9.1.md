@@ -88,7 +88,7 @@ Mac attempt succeeded: ssh mac available, lid open, roost off; copied scripts/de
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.7](bob-cli-s9.7.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.8](bob-cli-s9.8.md) ✓ · ⧖ 2026-11-30
 

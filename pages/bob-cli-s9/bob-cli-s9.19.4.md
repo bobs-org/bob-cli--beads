@@ -1,0 +1,23 @@
+# Bead: bob-cli-s9.19.4 — Route card-host and Branches refreshes through relevance filters and burst lanes
+
+[Bead Pages](../README.md) / [bob-cli-s9.19](bob-cli-s9.19.md) / bob-cli-s9.19.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.land.md) · **Assignee:** `bob-cli-s9.19.4` · **Size:** medium
+**Created:** 2026-12-04 04:01:47 EST
+**Plan:** [202612/s9\_landing\_remainder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md)
+
+## Description
+
+card-refresh: in bob-plugins, stop the Track Card, Root Card, shared property-card host, and Branches cabinet from refreshing every open editor on every vault write: filter by relevant paths, drop unfiltered resolved listeners, and schedule through burst-coordinator lanes.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-s9.19.3](bob-cli-s9.19.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-s9.19.5](bob-cli-s9.19.5.md) ◐ · ⧖ 2026-12-04
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.19.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.4/README.md) | [bob-cli-s9.19.4](bob-cli-s9.19.4.md) | 0 |

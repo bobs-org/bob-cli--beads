@@ -18,7 +18,7 @@ sync-lock: make bob vault-sync run its read-only work check (recovery markers, g
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.11](bob-cli-s9.11.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

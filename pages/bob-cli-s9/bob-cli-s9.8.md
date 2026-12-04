@@ -21,7 +21,7 @@ dedupe-notes: make props show resolve roles without a vault-wide record discover
 
 - **Depends on:** [bob-cli-s9.1](bob-cli-s9.1.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.10](bob-cli-s9.10.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 

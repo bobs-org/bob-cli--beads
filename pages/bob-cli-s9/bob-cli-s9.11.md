@@ -20,7 +20,7 @@ reconcile-lock: record lock owner and hold time on bob_sync.lock, make task reco
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.12](bob-cli-s9.12.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.5](bob-cli-s9.5.md) ✓ · ⧖ 2026-11-30
 
 <!-- sase:referenced-by:start -->

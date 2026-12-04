@@ -23,7 +23,7 @@ cache-core: build one content-keyed per-file fact cache in the bob CLI cache dir
 
 - **Blocks:** [bob-cli-s9.10](bob-cli-s9.10.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.12](bob-cli-s9.12.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.7](bob-cli-s9.7.md) ✓ · ⧖ 2026-11-30
 
 ## Agents

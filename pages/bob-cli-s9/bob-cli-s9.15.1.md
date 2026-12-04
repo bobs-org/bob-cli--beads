@@ -18,7 +18,7 @@
 | related | file:explicit:8692290c986564b1113c0afc | attached via sase artifact create --bead |
 | related | file:explicit:876e54b6a10120680a643d16 | attached via sase artifact create --bead |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 14 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -110,6 +110,7 @@ Final verification: fresh cargo build --locked --bin bob succeeded; documented d
 | read-by | [agent:bob-cli-s9.15.1.land--7][6] | Continue the requested editor hot path phase and verify its closeout requirements | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--8][6] | Need phase scope, acceptance criteria, and five follow-up dispositions before closing the editor CPU phase | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--9][6] | Need completion scope and follow-up dispositions for the editor hot-path phase | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--b][6] | Confirm final phase status and required disposition notes before closeout | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md

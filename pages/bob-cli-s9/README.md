@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_obsidian_mac_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 22 automatic references — see [Referenced By](#referenced-by)._
+_Plus 23 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md
 
@@ -45,6 +45,30 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 
 [2026-12-03T22:40:48Z · bob-cli-tu.land] DISCOVERED ISSUE: Landing triage forwards bob-cli-tu.4 PROPOSED FOLLOW-UP #1 (9275-word docs budget warning). The source is bob-plugins docs/develop/validation.md, mounted as develop/plugins/validation.md, not an authored bob-cli page. Independent checkout review at 86b12ac3 counts 10056 whitespace words (not the exact docs-linter metric); tools/docs/bob_docs/lint.py still sets the develop budget to 8000 at warning severity. Recent profiler/editor commits grew this page; this corroborates existing s9 note #6 and its proposed split. No duplicate task was created after same-type/all-type searches and recent-task sweep.
 
+[2026-12-04T06:54:29Z · bob-cli-tz.land] DISCOVERED ISSUE (from bob-cli-tz.land, triaging bob-cli-tz.1 PROPOSED FOLLOW-UP #2): bob-plugins scripts/test-editor-update-cpu-performance.cjs 'expanded editor workload registers and paints migrated renderer families' fails its cursorAndScroll ceiling (34.5 ms/op, line 601, calibrated by bob-cli-s9.15.1 in 0dd1fe9a) on apollo (16 CPUs, node v24.15.0, load ~4-5). A/B on the same host: pre-tz commit 7cec2b94 best 35.14 / 37.23 ms/op, HEAD c553787a best 35.44 / 35.87 ms/op, so the album-tracks commits do not move it; the 1.25x headroom over the 27.31 ms calibration sample is too tight for apollo under normal agent load. test-ledger-tools-nav-groups-tree-performance.cjs (the other tz.1-reported perf failure) now passes 2/2 at HEAD.
+
+[2026-12-04T08:56:30Z · bob-cli-s9.land] LANDING TRIAGE (bob-cli-s9.land, 2026-12-04). Every PROPOSED FOLLOW-UP and DISCOVERED ISSUE on the epic and its 18 phases, with outcome:
+
+New tasks (not caused by the epic):
+- bob-cli-u8 (feature, large): walks/refs/task-reconcile/capture-pomodoros/logs missed the several-times-faster warm goal (s9.18 #5, s9.10 #4).
+- bob-cli-u9 (feature, large): Mac no-change refs full scan ~171 s every six hours (s9.12 #3).
+- bob-cli-ua (bug, medium): Log Recall cache stores today-clamped facts keyed by mtime/size, reads Local::now, ignores BOB_NO_CACHE, never sweeps catalogs (landing integration review).
+- bob-cli-ub (feature, medium): Dataview 0.5.68 ignores excludedFolders (s9.4 #2, s9.18 #11).
+
+Corroborated duplicate: capture-related misses its 50 ms budget (s9.18 #6/#9, s9.10 #3) -> +1 on bob-cli-tg with the Mac p95 243 ms and spawn-is-not-the-cost evidence.
+
+Closed as fixed: bob-cli-sb (collapsible_if in env.rs/ob.rs from s9.1/s9.11; also s9.7 and s9.8 follow-ups). just lint exits 0 at b931016d6.
+
+Already resolved on master (no action): epic #1-#4 guard tale (c68e4970e, acceptance re-verified all guards); epic #5 perf Markdown table (bob-plugins cdba25d6 plus a contiguity assertion); epic #6/#9 validation.md budget (now 7,938 words after the editor-performance.md split; bob-cli just docs-check passes with no budget warnings); epic #8 Command Mode chip (bob-plugins 8655c7f0); s9.2 #1 decisions.md drift (s9.13 landing docs:check passed); s9.6 #1 Mac bob-copy-chips leftover (s9.18 confirmed gone); s9.9 #2 idle-agenda link (ba7339f2); s9.12 #4 reference word caps (93784f454; docs-check passes); s9.12 #5 unused BTreeSet import (gone). s9.6 #2 meetings time-bomb test stays with bob-cli-s7.
+
+Declined, with reasons:
+- s9.18 #4 cold-cache first-use penalty: the epic did cause it, but it is the documented one-time cost of the build-keyed cache (docs/develop/vault-cache.md). It is paid once per command per installed build. The worst cases (stats 0.46x, periods 0.45x) go away with the stats/periods fix below. Of the two proposed remedies, reusing the previous build's facts contradicts the s9.9/s9.10 GUARD that binaries never trust each other's facts, and writing off the response path would add a detached writer that the subprocess model does not have.
+- s9.18 #8 close_task/walk CPU attribution shifts: medians are flat (close_task ~2150 ms) or better (walk 2227 -> 1756). The cycler shift is the s9.16 move of dependency work into the warm-candidate path. The harness's third-party-only control swings -89%..+531%. The remaining plugin phase re-profiles after the burst-coordinator fix and records any walk Long Task excess that is left.
+- s9.12 #2 rebase tick gates on the vault_cache inventory: vault_cache::inventory returns paths only, while the gate needs full stat identity (inode/ctime/mode), done/ inclusion, and album-tracks pruning, so rebasing removes no syscalls.
+- s9.3 #1 github.com multiplexing noise: kept as epic wor
+
+… and 2282 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -58,7 +82,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.16](bob-cli-s9.16.md) | Dependency gestures and the freshness memo | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.17](bob-cli-s9.17.md) | Lazy hidden-panel walk refresh in Mac Capture | ✓ closed | medium | 2026-11-30 | 1 | 1 |
-| [bob-cli-s9.18](bob-cli-s9.18.md) | Before/after acceptance and follow-up triage | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.18](bob-cli-s9.18.md) | Before/after acceptance and follow-up triage | ✓ closed | small | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.2](bob-cli-s9.2.md) | Gate the Gmail receipt refresh and scope the Find-panel observer | ✓ closed | medium | 2026-11-30 | 1 | 2 |
 | [bob-cli-s9.3](bob-cli-s9.3.md) | Mac dotfiles for sync cadence, Hammerspoon, and SSH multiplexing | ✓ closed | small | 2026-11-30 | 0 | 0 |
 | [bob-cli-s9.4](bob-cli-s9.4.md) | Audit and apply Obsidian indexer settings in the vault | ✓ closed | medium | 2026-11-30 | 0 | 0 |
@@ -123,7 +147,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
 | [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 10 |
 
-… and 17 more agents
+… and 24 more agents
 
 ## Commits
 
@@ -180,7 +204,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 71 more commits
+… and 72 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -199,6 +223,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | read-by | [agent:bob-cli-s9.13.1.land--g][3] | Need parent epic scope and acceptance criteria before deciding whether to keep it open | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--2][4] | Need parent epic state and closure constraints | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--4][4] | Ensure the root epic stays open while closing the child landing scope | 2 |
+| read-by | [agent:bob-cli-s9.15.1.land--b][4] | Re-read the editor hot path epic before normal closeout | 3 |
 | read-by | [agent:bob-cli-s9.16.1.4--6][5] | Verify the outer epic remains open after phase close | 2 |
 | read-by | [agent:bob-cli-s9.16.1.land--1][6] | Verify the parent epic remains open after landing closeout | 2 |
 | read-by | [agent:bob-cli-s9.2][7] | need epic plan path | 1 |

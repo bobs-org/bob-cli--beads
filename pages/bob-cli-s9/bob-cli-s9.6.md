@@ -21,7 +21,7 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
 ## Agents
 
