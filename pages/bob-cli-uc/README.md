@@ -23,6 +23,10 @@
 
 Opening any album track in desktop Obsidian shows exactly one Track Card in place of native Properties, the inline title, the stored walk line, and the stored `[!track]` callout, in Live Preview and Reading view, with a cold or warm report. The card answers what collection this is, what is here, where to go next, and where changes belong. Source mode and every card-less reader still see clean stored bytes, a real-Obsidian e2e proves all of it, and "Track Card" is its own glossary term instead of an alias of Album Track.
 
+## Notes
+
+[2026-12-04T14:43:12Z · bob-cli-uc.2.1.land] DISCOVERED ISSUE: From bob-cli-uc.2.1.2 note #3 and bob-cli-uc.2.1.3 note #2 (same proposal): populated Track pages show the stored <!-- bob:track v1 sha256:... --> writer trailer as grey source text below the final record in desktop Live Preview; Reading hides it. Both real-Obsidian screenshots in those phase notes show it. The uc.2.1 land audit confirmed the current bundle hash matches the ownership report. This is outside header ownership and belongs with this epic’s remaining body polish (uc.4): preserve the writer bytes and digest, and consider a track-surface-scoped trailer decoration with Source/fallback restoration. Empty-track adjacent trailers already belong to the header claim; do not break that special case. No separate task was created because the active outer Track Card epic owns the remaining body presentation.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -73,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md) | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 3 |
 | [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.land/README.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 0 |
@@ -89,3 +93,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@af7ac7c`](https://github.com/bobs-org/bob-plugins/commit/af7ac7c4a0fd75dc167fb3a65db88b90cd9b3c36) | fix(e2e): harden Track mounts Obsidian harness startup and gating | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:44:30 EST |
 | bob-plugins | [`bob-plugins@512e65b`](https://github.com/bobs-org/bob-plugins/commit/512e65b9a96c8b7fdc4b6a3814d306fb7d91f185) | fix(e2e): pass real-Obsidian Track mounts acceptance | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 08:33:25 EST |
 | bob-plugins | [`bob-plugins@7f7abc5`](https://github.com/bobs-org/bob-plugins/commit/7f7abc5af35b7d8791f1ec59e2069c50f50510d4) | feat(track-card): absorb only verified track headers and prove ownership | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 2026-12-04 09:36:31 EST |
+| bob-plugins | [`bob-plugins@701e128`](https://github.com/bobs-org/bob-plugins/commit/701e128668a1598b3b760c2902f265dfa23e85dd) | docs(track-card): title-slot-only ownership with both fallback paths failing open | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:08:14 EST |

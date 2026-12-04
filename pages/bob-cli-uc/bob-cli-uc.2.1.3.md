@@ -7,6 +7,20 @@
 **Created:** 2026-12-04 06:24:11 EST · **Closed:** 2026-12-04 09:35:37 EST
 **Plan:** [202612/track\_card\_ownership.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card_ownership.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-ue][1] | Proposed by phase note 3; real-Obsidian report records the singleton notice |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ue/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 header-ownership: use one track-specific source recognizer for both stored header formats and both rendering paths, tie claims to live mounts and current source, prove fail-open behavior and navigation in the real harness, and complete the ownership documentation and deployment evidence for bob-cli-uc.2.
@@ -52,3 +66,15 @@ header-ownership: use one track-specific source recognizer for both stored heade
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@7f7abc5`](https://github.com/bobs-org/bob-plugins/commit/7f7abc5af35b7d8791f1ec59e2069c50f50510d4) | feat(track-card): absorb only verified track headers and prove ownership | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 2026-12-04 09:36:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.2.1.3][1] | Final check of phase scope and done criteria before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md
+
+<!-- sase:referenced-by:end -->

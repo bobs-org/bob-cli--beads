@@ -11,6 +11,10 @@
 
 card-floor: make the Records cabinet closed by default with occurrence-exact row mapping, fix the cursor-relative open-record command, add the Tracks cabinet to the Track Card, give the read-only Properties cabinet a truthful stamp and locked `+` editor, refine the rail, and fix the body CSS for record sections and featured quotes.
 
+## Notes
+
+[2026-12-04T14:43:17Z · bob-cli-uc.2.1.land] LANDER FOLLOW-UP: bob-cli-uc.2.1.2 #3 and bob-cli-uc.2.1.3 #2 both report the visible writer trailer below populated tracks in Live Preview. Routed as DISCOVERED ISSUE on bob-cli-uc for body-polish review; screenshots are attached to those proposing beads. Preserve stored bytes/digest and empty-track header ownership. This is not a blocker for the nested header-ownership closeout.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-uc.3](bob-cli-uc.3.md) ◐ · ⧖ 2026-12-04
