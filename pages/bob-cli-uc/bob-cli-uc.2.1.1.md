@@ -30,3 +30,15 @@ harness-and-split: preserve behavior while splitting the 999-line Track Card hos
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b896064`](https://github.com/bobs-org/bob-plugins/commit/b896064b59ebd235da8376c8b3ac42aaffc81150) | feat(track-card): split host into fragments and establish real-Obsidian baseline harness | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 2026-12-04 06:47:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.2.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md
+
+<!-- sase:referenced-by:end -->

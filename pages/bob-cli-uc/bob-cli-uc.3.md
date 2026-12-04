@@ -13,7 +13,7 @@ card-head: build the divider tile, kicker, title, and data-driven dek chips with
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uc.1](bob-cli-uc.1.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-uc.1](bob-cli-uc.1.md) ✓ · ⧖ 2026-12-04
 - **Depends on:** [bob-cli-uc.2](bob-cli-uc.2.md) ◐ · ⧖ 2026-12-04
 - **Blocks:** [bob-cli-uc.4](bob-cli-uc.4.md) ◐ · ⧖ 2026-12-04
 
