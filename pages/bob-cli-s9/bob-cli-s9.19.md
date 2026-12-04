@@ -7,6 +7,18 @@
 **Created:** 2026-12-04 04:01:46 EST
 **Plan:** [202612/s9\_landing\_remainder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/s9_landing_remainder.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Bob stats and periods are no slower than before the latency epic, the burst refresh coordinator no longer merges refresh lanes into long tasks, the editor CPU gate passes on apollo, github.com SSH multiplexing stays on the Mac, and code that landed during the epic uses its cache-write admission, tick time boundaries, burst refresh lanes, and editor CPU gate.
