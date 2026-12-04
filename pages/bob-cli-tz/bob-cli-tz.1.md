@@ -21,7 +21,7 @@ plugin_guards: in bob-plugins, keep `<album>/tracks/` files out of the album wat
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

@@ -18,7 +18,7 @@ track_render: render one track's exact bytes (frontmatter, walk ring line, `[!tr
 ## Dependencies
 
 - **Depends on:** [bob-cli-tz.2](bob-cli-tz.2.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

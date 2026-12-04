@@ -18,7 +18,7 @@ track_isolation: keep track files out of bare-name link resolution, task, stats,
 ## Dependencies
 
 - **Depends on:** [bob-cli-tz.2](bob-cli-tz.2.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.6](bob-cli-tz.6.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -31,3 +31,15 @@ track_isolation: keep track files out of bare-name link resolution, task, stats,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d1418cf`](https://github.com/bobs-org/bob-cli/commit/d1418cf1870a35a63fc3f98f8ef414daa6e9273e) | feat(albums): isolate track projections from readers and writers | [bob-cli-tz.5](bob-cli-tz.5.md) | 2026-12-03 19:28:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.5/README.md
+
+<!-- sase:referenced-by:end -->

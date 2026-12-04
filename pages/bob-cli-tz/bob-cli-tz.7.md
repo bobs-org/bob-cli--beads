@@ -13,7 +13,7 @@ track_card: add the `track` property-card species (tile, kicker, title, tally de
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tz.6](bob-cli-tz.6.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.6](bob-cli-tz.6.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tz.8](bob-cli-tz.8.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
