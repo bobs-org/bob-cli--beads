@@ -34,7 +34,7 @@ Opening any album track in desktop Obsidian shows exactly one Track Card in plac
 | [bob-cli-uc.1](bob-cli-uc.1.md) | Honest stored header and additive track report fields (bob-cli) | ✓ closed | medium | 2026-12-04 | 1 | 1 |
 | [bob-cli-uc.2](bob-cli-uc.2.md) | Mount the shipped Track Card reliably in both views (bob-plugins) | ✓ closed | large | 2026-12-04 | 1 | 0 |
 | [bob-cli-uc.3](bob-cli-uc.3.md) | Header polish, truthful state, and actions (bob-plugins) | ✓ closed | medium | 2026-12-04 | 1 | 1 |
-| [bob-cli-uc.4](bob-cli-uc.4.md) | Cabinets, rail, and body styling (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 1 |
+| [bob-cli-uc.4](bob-cli-uc.4.md) | Cabinets, rail, and body styling (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 2 |
 | [bob-cli-uc.5](bob-cli-uc.5.md) | Acceptance matrix, docs, and the glossary split | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
 
 ## Lineage
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 0 |
 
@@ -97,3 +97,4 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@a806eab`](https://github.com/bobs-org/bob-cli--plans/commit/a806eab2ae8697298150911486aa9b2d46fc86d2) | chore(plans): mark 202612/track\_card\_ownership done after closeout verification | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:18:32 EST |
 | bob-plugins | [`bob-plugins@e96f881`](https://github.com/bobs-org/bob-plugins/commit/e96f8811fd08f67233935a433a2552e91bab3aad) | feat(track-card): implement card-head divider, dek, provenance and actions | [bob-cli-uc.3](bob-cli-uc.3.md) | 2026-12-04 10:54:54 EST |
 | bob-plugins | [`bob-plugins@bd0b546`](https://github.com/bobs-org/bob-plugins/commit/bd0b546c3cb947c65f3c8a394c023e48d3cac0fc) | feat(track-card): polish cabinets and section styling | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 11:51:17 EST |
+| bob-plugins | [`bob-plugins@5880025`](https://github.com/bobs-org/bob-plugins/commit/5880025446fc8051e3b55a479af489e2c2fb82d3) | fix(e2e): avoid duplicate nouns in track floor fixture | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:15:26 EST |

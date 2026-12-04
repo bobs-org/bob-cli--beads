@@ -24,10 +24,11 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@bd0b546`](https://github.com/bobs-org/bob-plugins/commit/bd0b546c3cb947c65f3c8a394c023e48d3cac0fc) | feat(track-card): polish cabinets and section styling | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 11:51:17 EST |
+| bob-plugins | [`bob-plugins@5880025`](https://github.com/bobs-org/bob-plugins/commit/5880025446fc8051e3b55a479af489e2c2fb82d3) | fix(e2e): avoid duplicate nouns in track floor fixture | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:15:26 EST |
