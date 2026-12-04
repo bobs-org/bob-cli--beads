@@ -37,14 +37,14 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 0 |
+| [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.4](bob-cli-tz.4.md) | Track render: the Markdown emitter, digest, and state classifier | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.5](bob-cli-tz.5.md) | Track isolation: tracks stay out of every other bob reader and writer | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.6](bob-cli-tz.6.md) | \`bob albums sync\` writes tracks; list and check report them | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tz.7](bob-cli-tz.7.md) | Track Card: the property card, members cabinet, rail, and record styling | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tz.7](bob-cli-tz.7.md) | Track Card: the property card, members cabinet, rail, and record styling | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.8](bob-cli-tz.8.md) | Track UX: open the record, edit guard, stale-on-open refresh, Restore | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.9](bob-cli-tz.9.md) | Entry points: Tracks cabinet, record chips, schema chips, index headings | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 
@@ -60,7 +60,7 @@ flowchart TD
     n5["bob-cli-tz.4: Track render: the Markdown emitter, digest, and state classifier [closed]"]
     n6["bob-cli-tz.5: Track isolation: tracks stay out of every other bob reader and writer [closed]"]
     n7["bob-cli-tz.6: `bob albums sync` writes tracks; list and check report them [closed]"]
-    n8["bob-cli-tz.7: Track Card: the property card, members cabinet, rail, and record styling [in_progress]"]
+    n8["bob-cli-tz.7: Track Card: the property card, members cabinet, rail, and record styling [closed]"]
     n9["bob-cli-tz.8: Track UX: open the record, edit guard, stale-on-open refresh, Restore [in_progress]"]
     n10["bob-cli-tz.9: Entry points: Tracks cabinet, record chips, schema chips, index headings [in_progress]"]
     n0 --> n1
@@ -89,14 +89,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-tz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.1/README.md) | [bob-cli-tz.1](bob-cli-tz.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.1/README.md) | [bob-cli-tz.1](bob-cli-tz.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.10/README.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md) | [bob-cli-tz.2](bob-cli-tz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md) | [bob-cli-tz.3](bob-cli-tz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.4/README.md) | [bob-cli-tz.4](bob-cli-tz.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.5/README.md) | [bob-cli-tz.5](bob-cli-tz.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md) | [bob-cli-tz.6](bob-cli-tz.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.land/README.md) | [bob-cli-tz](README.md) | 0 |
@@ -106,10 +106,12 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6d5b2c4`](https://github.com/bobs-org/bob-cli/commit/6d5b2c49dd26afd607380b93d6b5bc30db6c35ba) | feat(host-catalog): add guarded transactional removals | [bob-cli-tz.3](bob-cli-tz.3.md) | 2026-12-03 16:52:54 EST |
+| bob-plugins | [`bob-plugins@f6363af`](https://github.com/bobs-org/bob-plugins/commit/f6363af5b54725cd78c919b445d961f6858dd9b8) | feat(bob-plugins): guard album tracks as generated projections | [bob-cli-tz.1](bob-cli-tz.1.md) | 2026-12-03 17:04:46 EST |
 | bob-cli | [`bdfd856`](https://github.com/bobs-org/bob-cli/commit/bdfd8566fc7b7984c70428870162076d22fe8bf5) | feat(albums): extract engine-neutral projection and add tracks selection model | [bob-cli-tz.2](bob-cli-tz.2.md) | 2026-12-03 18:08:10 EST |
 | bob-cli | [`f418a5b`](https://github.com/bobs-org/bob-cli/commit/f418a5b9f4abcd866fa45b75be3a11ba05116a96) | feat(albums): render and classify track projections | [bob-cli-tz.4](bob-cli-tz.4.md) | 2026-12-03 19:01:55 EST |
 | bob-cli | [`d1418cf`](https://github.com/bobs-org/bob-cli/commit/d1418cf1870a35a63fc3f98f8ef414daa6e9273e) | feat(albums): isolate track projections from readers and writers | [bob-cli-tz.5](bob-cli-tz.5.md) | 2026-12-03 19:28:39 EST |
 | bob-cli | [`410ab89`](https://github.com/bobs-org/bob-cli/commit/410ab8984574db5a362215922ac00f3e16bf7efe) | feat(albums): sync stored track projections and reporting | [bob-cli-tz.6](bob-cli-tz.6.md) | 2026-12-03 20:36:49 EST |
+| bob-plugins | [`bob-plugins@70f4eb1`](https://github.com/bobs-org/bob-plugins/commit/70f4eb100a44264a0724d97e240dc4e0b61feb8e) | feat(bob-plugins): paint the Track Card for stored album tracks | [bob-cli-tz.7](bob-cli-tz.7.md) | 2026-12-03 21:05:12 EST |
 
 <!-- sase:referenced-by:start -->
 

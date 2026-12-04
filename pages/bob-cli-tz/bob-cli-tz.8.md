@@ -13,7 +13,7 @@ track_card_ux: add the open-record-at-this-section command, the first-edit notic
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tz.7](bob-cli-tz.7.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.7](bob-cli-tz.7.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tz.9](bob-cli-tz.9.md) ◐ · ⧖ 2026-12-03
 
 ## Agents

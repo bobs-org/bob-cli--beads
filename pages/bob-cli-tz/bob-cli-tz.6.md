@@ -23,7 +23,7 @@ track_sync: plan track creates, updates, and deletes from the sync snapshot with
 - **Depends on:** [bob-cli-tz.3](bob-cli-tz.3.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tz.4](bob-cli-tz.4.md) ✓ · ⧖ 2026-12-03
 - **Depends on:** [bob-cli-tz.5](bob-cli-tz.5.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.7](bob-cli-tz.7.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.7](bob-cli-tz.7.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -36,3 +36,15 @@ track_sync: plan track creates, updates, and deletes from the sync snapshot with
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`410ab89`](https://github.com/bobs-org/bob-cli/commit/410ab8984574db5a362215922ac00f3e16bf7efe) | feat(albums): sync stored track projections and reporting | [bob-cli-tz.6](bob-cli-tz.6.md) | 2026-12-03 20:36:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.6][1] | Confirm the phase note and status before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md
+
+<!-- sase:referenced-by:end -->
