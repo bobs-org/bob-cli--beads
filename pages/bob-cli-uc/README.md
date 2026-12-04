@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/track_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md
 
@@ -91,7 +91,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md) | [bob-cli-uc](README.md) | 2 |
 
 ## Commits
 
@@ -114,6 +114,7 @@ flowchart TD
 | bob-cli | [`0af091a`](https://github.com/bobs-org/bob-cli/commit/0af091a405836f73a03d88c2b8305d3d94c2922a) | docs(memory): publish glossary split with cross-links | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:18 EST |
 | bob-plugins | [`bob-plugins@9ff8e38`](https://github.com/bobs-org/bob-plugins/commit/9ff8e387ce68e2363c9b11be99a050c32d116dd1) | test(track-ui): add Obsidian track UI e2e acceptance suite and docs | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:44 EST |
 | bob-cli | [`2c83b5b`](https://github.com/bobs-org/bob-cli/commit/2c83b5b72434ecbbb32d4a79836136c37ec5a11d) | docs(glossary): regenerate reference glossary for the Track Card split | [bob-cli-uc](README.md) | 2026-12-04 16:15:35 EST |
+| bob-plugins | [`bob-plugins@cbbf8a3`](https://github.com/bobs-org/bob-plugins/commit/cbbf8a3939144c9d44a63a53497e69db7205ceb8) | feat(track-card): implement approved landing plan | [bob-cli-uc](README.md) | 2026-12-04 16:51:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -122,7 +123,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.5][1] | epic context | 1 |
+| read-by | [agent:bob-cli-uc.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md
 
 <!-- sase:referenced-by:end -->

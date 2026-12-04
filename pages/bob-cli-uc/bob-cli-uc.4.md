@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:83422d7b77ee554da65b57d2 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -62,7 +62,9 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 | read-by | [agent:bob-cli-uc.4--5][1] | Verify phase scope and closeout criteria | 1 |
 | read-by | [agent:bob-cli-uc.4--6][1] | Determine whether the floor-suite cabinet failure falls within this phase's scope | 1 |
 | read-by | [agent:bob-cli-uc.4--7][1] | Check the phase acceptance scope for the newly exposed real Obsidian Track Card body style assertion before repairing the floor suite. | 3 |
+| read-by | [agent:bob-cli-uc.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md
 
 <!-- sase:referenced-by:end -->

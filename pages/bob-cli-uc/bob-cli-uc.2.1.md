@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/track_card_ownership.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card_ownership.md
 
@@ -59,9 +59,11 @@ REMAINING EPIC WORK: docs/track-card.md says the Live Preview fallback widget ca
 | read-by | [agent:bob-cli-uc.2.1.1][1] | Need parent epic plan and decisions | 1 |
 | read-by | [agent:bob-cli-uc.2.1.3][2] | Need the parent epic decisions and phase notes | 1 |
 | read-by | [agent:bob-cli-uc.2.1.land--1][3] | Confirm closeout epic closed | 2 |
+| read-by | [agent:bob-cli-uc.land][4] | Need the child epic scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md
 
 <!-- sase:referenced-by:end -->

@@ -38,7 +38,9 @@ track-bytes: put the tally alone on the stored `[!track]` title line, move the m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.1][1] | Need the phase scope, prior notes, decisions, and design file before implementation | 1 |
+| read-by | [agent:bob-cli-uc.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md
 
 <!-- sase:referenced-by:end -->
