@@ -21,7 +21,7 @@
 | related | file:explicit:c2a6ee699dc4cee07bfa8883 | attached via sase artifact create --bead |
 | related | file:explicit:ea5acd6dc9c165ce77a154a8 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -136,11 +136,13 @@ STILL WAITING ON BRYAN (s9.4):
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1ib--code][1] | Check which plan-required guard notes are still missing | 4 |
-| read-by | [agent:gm][2] | Map phase dependencies for breaking-change review | 1 |
-| read-by | [agent:gp--code][3] | Check whether this active epic child owns the generated decision URL failure or lint failures | 2 |
+| read-by | [agent:bob-cli-s9.19.3.1.2][2] | Find the Obsidian executable and bob binary used for s9.18 profiler runs | 1 |
+| read-by | [agent:gm][3] | Map phase dependencies for breaking-change review | 1 |
+| read-by | [agent:gp--code][4] | Check whether this active epic child owns the generated decision URL failure or lint failures | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.gp.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.gp.md
 
 <!-- sase:referenced-by:end -->

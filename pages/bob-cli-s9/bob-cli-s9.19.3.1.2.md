@@ -16,6 +16,8 @@
 | related | file:explicit:0bf1638ccf5974a26cc2a213 | attached via sase artifact create --bead |
 | related | file:explicit:4f5e003ab50210fb6dfb9e46 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -32,7 +34,7 @@ lane-trace: in bob-plugins, add an opt-in --lane-trace to obsidian-perf.cjs and 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.19.3.1.3](bob-cli-s9.19.3.1.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-s9.19.3.1.3](bob-cli-s9.19.3.1.3.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
@@ -45,3 +47,15 @@ lane-trace: in bob-plugins, add an opt-in --lane-trace to obsidian-perf.cjs and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@90187e5`](https://github.com/bobs-org/bob-plugins/commit/90187e52536304e599104ebc5a75b7d0491f80a1) | feat(perf): attribute idle Long Tasks to burst lanes with --lane-trace | [bob-cli-s9.19.3.1.2](bob-cli-s9.19.3.1.2.md) | 2026-12-04 13:08:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.3.1.2][1] | Check which lane-trace report artifacts are already registered on this bead | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
+
+<!-- sase:referenced-by:end -->

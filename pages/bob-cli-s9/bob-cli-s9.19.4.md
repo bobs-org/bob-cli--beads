@@ -7,6 +7,18 @@
 **Created:** 2026-12-04 04:01:47 EST
 **Plan:** [202612/s9\_landing\_remainder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-ui][1] | The tree-index handler is distinct from the downstream cabinet refresh scheduling but changes must coexist |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ui/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 card-refresh: in bob-plugins, stop the Track Card, Root Card, shared property-card host, and Branches cabinet from refreshing every open editor on every vault write: filter by relevant paths, drop unfiltered resolved listeners, and schedule through burst-coordinator lanes.

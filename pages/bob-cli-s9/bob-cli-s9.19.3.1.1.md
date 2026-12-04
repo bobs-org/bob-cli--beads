@@ -21,7 +21,7 @@ freshness-snapshot: in bob-plugins, make freshnessSnapshotDateField represent a 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.19.3.1.3](bob-cli-s9.19.3.1.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-s9.19.3.1.3](bob-cli-s9.19.3.1.3.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
@@ -42,7 +42,9 @@ freshness-snapshot: in bob-plugins, make freshnessSnapshotDateField represent a 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.3.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-s9.19.3.1.2][2] | Compare freshness-snapshot phase results with the lane-trace sample showing freshness-status-bar still slow | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
 
 <!-- sase:referenced-by:end -->
