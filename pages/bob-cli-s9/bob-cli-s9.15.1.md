@@ -18,7 +18,7 @@
 | related | file:explicit:8692290c986564b1113c0afc | attached via sase artifact create --bead |
 | related | file:explicit:876e54b6a10120680a643d16 | attached via sase artifact create --bead |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -63,7 +63,7 @@ A medium tale finishes these and closes the epic.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 5 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 6 |
 
 ## Commits
 
@@ -74,6 +74,7 @@ A medium tale finishes these and closes the epic.
 | bob-plugins | [`bob-plugins@4700a4d`](https://github.com/bobs-org/bob-plugins/commit/4700a4dc64e8f4031a558213440555175f0e46bf) | perf(editor): reuse unchanged calendar event rows | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 18:50:49 EST |
 | bob-plugins | [`bob-plugins@d8f1797`](https://github.com/bobs-org/bob-plugins/commit/d8f17974fae271e9b055e9e29707125b33c1e08f) | perf(plugins): recalibrate editor CPU gate ceilings | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 19:39:03 EST |
 | bob-plugins | [`bob-plugins@0dd1fe9`](https://github.com/bobs-org/bob-plugins/commit/0dd1fe9a15474e6d7b1d2866c6b5f5e4120e260b) | perf(editor): recalibrate editor CPU budgets across runtimes | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:13:21 EST |
+| bob-plugins | [`bob-plugins@9fb275c`](https://github.com/bobs-org/bob-plugins/commit/9fb275cb7baf0920752bc123dd73afc1415fb0f3) | fix(editor): preserve fallback rows for lightweight documents | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:40:33 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -90,6 +91,7 @@ A medium tale finishes these and closes the epic.
 | read-by | [agent:bob-cli-s9.15.1.land--2][6] | Need current landing scope, follow-ups, and status before completing approved work | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--3][6] | Continue the editor CPU landing from its open epic scope | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--4][6] | Resume child epic landing checklist and verify current state | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--5][6] | Read epic scope and its five follow-up dispositions before completing verification and closeout | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md
