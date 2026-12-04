@@ -42,7 +42,7 @@ local-mounts: make report data optional, adopt the title slot in both views with
 ## Dependencies
 
 - **Depends on:** [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) ✓ · ⧖ 2026-12-04
-- **Blocks:** [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
@@ -57,3 +57,15 @@ local-mounts: make report data optional, adopt the title slot in both views with
 | bob-plugins | [`bob-plugins@6f0b642`](https://github.com/bobs-org/bob-plugins/commit/6f0b64262a05419d38990d0dbd130257b60ce337) | feat(tracks): mount local-first Track Cards in previews | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:22:07 EST |
 | bob-plugins | [`bob-plugins@af7ac7c`](https://github.com/bobs-org/bob-plugins/commit/af7ac7c4a0fd75dc167fb3a65db88b90cd9b3c36) | fix(e2e): harden Track mounts Obsidian harness startup and gating | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:44:30 EST |
 | bob-plugins | [`bob-plugins@512e65b`](https://github.com/bobs-org/bob-plugins/commit/512e65b9a96c8b7fdc4b6a3814d306fb7d91f185) | fix(e2e): pass real-Obsidian Track mounts acceptance | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 08:33:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.2.1.2][1] | Check for notes from earlier attempts | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md
+
+<!-- sase:referenced-by:end -->

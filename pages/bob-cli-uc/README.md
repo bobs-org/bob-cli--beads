@@ -43,7 +43,7 @@ flowchart TD
     n3["bob-cli-uc.2.1: Make Track Card mounts and header ownership reliable [in_progress]"]
     n4["bob-cli-uc.2.1.1: Split the Track Card host and establish the real Obsidian harness [closed]"]
     n5["bob-cli-uc.2.1.2: Mount local-first Track Cards in Live Preview and Reading [closed]"]
-    n6["bob-cli-uc.2.1.3: Absorb only verified track headers and prove the complete ownership contract [in_progress]"]
+    n6["bob-cli-uc.2.1.3: Absorb only verified track headers and prove the complete ownership contract [closed]"]
     n7["bob-cli-uc.3: Header polish, truthful state, and actions (bob-plugins) [in_progress]"]
     n8["bob-cli-uc.4: Cabinets, rail, and body styling (bob-plugins) [in_progress]"]
     n9["bob-cli-uc.5: Acceptance matrix, docs, and the glossary split [in_progress]"]
@@ -72,7 +72,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) | [bob-cli-uc.2](bob-cli-uc.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md) | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 3 |
-| [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.land/README.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
@@ -88,3 +88,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@6f0b642`](https://github.com/bobs-org/bob-plugins/commit/6f0b64262a05419d38990d0dbd130257b60ce337) | feat(tracks): mount local-first Track Cards in previews | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:22:07 EST |
 | bob-plugins | [`bob-plugins@af7ac7c`](https://github.com/bobs-org/bob-plugins/commit/af7ac7c4a0fd75dc167fb3a65db88b90cd9b3c36) | fix(e2e): harden Track mounts Obsidian harness startup and gating | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:44:30 EST |
 | bob-plugins | [`bob-plugins@512e65b`](https://github.com/bobs-org/bob-plugins/commit/512e65b9a96c8b7fdc4b6a3814d306fb7d91f185) | fix(e2e): pass real-Obsidian Track mounts acceptance | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 08:33:25 EST |
+| bob-plugins | [`bob-plugins@7f7abc5`](https://github.com/bobs-org/bob-plugins/commit/7f7abc5af35b7d8791f1ec59e2069c50f50510d4) | feat(track-card): absorb only verified track headers and prove ownership | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 2026-12-04 09:36:31 EST |
