@@ -38,6 +38,7 @@ plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding dec
 | read-by | [agent:1ib--code][1] | Check current phase states and required guard-note targets before implementing the approved plan | 1 |
 | read-by | [agent:bob-cli-s9.15.1.5][2] | Need parent-phase decisions and notes for this plugin performance work | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--2][3] | Need parent phase state before planned epic-symbols closure | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--3][3] | Check parent phase requirements before completing the child landing | 1 |
 | read-by | [agent:gm][4] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
