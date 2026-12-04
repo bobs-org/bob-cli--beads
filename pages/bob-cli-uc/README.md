@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-uc
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ju](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ju.md) · **Assignee:** `bob-cli-uc.land`
-**Created:** 2026-12-04 06:15:18 EST
+**Created:** 2026-12-04 06:15:18 EST · **Closed:** 2026-12-04 17:49:51 EST
 **Plan:** [202612/track\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,13 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/track_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:03377d0abeb3dbbb5d77c0b9 | attached via sase artifact create --bead |
+| related | file:explicit:302887b85c5c082080fda326 | attached via sase artifact create --bead |
+| related | file:explicit:325e3a154f2595f0f02e27d9 | attached via sase artifact create --bead |
+| related | file:explicit:8de10b62c3d5e060a40de4d7 | attached via sase artifact create --bead |
+| related | file:explicit:a979f64133dc9dc70fe68a5c | attached via sase artifact create --bead |
+| related | file:explicit:cbc2ce11f7c6036373f0097c | attached via sase artifact create --bead |
+| related | file:explicit:da9f3bdc088eac51aba98e9c | attached via sase artifact create --bead |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
@@ -37,6 +44,14 @@ FOLLOW-UP OUTCOMES: (1) uc.4 #2 task-link-marks viewport CPU timing variance: se
 
 REMAINING EPIC WORK (caused by this epic, verified in source): new-shape tally truncated at 'Every'; cold-report noun trimming the trailing s; empty-strip casing; kicker wrap CSS; provenance live region rebuilt with no outcome announcements; empty-track trailer guard off by one (1-based vs 0-based), and the trailer is hidden in fallback layout; narrow rail drops prev/next and paints the arrows on the album link; two-field arm always shows the wrap glyph; Track Records cabinet shows a false 'syncing' badge and Sync action beside the provenance slot; zero-row Records cabinet; docs rail wording; forced-colors current chip. Planned as one landing tale that also performs the closeout.
 
+[2026-12-04T22:49:51Z · bob-cli-uc.land--1] Land audit: all five phases, nested uc.2.1, and their notes were reviewed; governing decisions were honored; the glossary split and generated glossary docs were reconciled.
+
+Fixes in bob-plugins cbbf8a3939144c9d44a63a53497e69db7205ceb8: (1) preserve Every in new-shape tallies while parsing legacy linked titles; (2) resolve singulars from report/local record without trimming a trailing s; (3) correct empty-strip field casing; (4) keep the kicker on one line; (5) retain a live region across repaint and announce settled refresh outcomes; (6) hide the writer trailer only under an owned header and restore it in fallbacks; (7) keep real prev/next rail links and k/n at narrow widths; (8) remove the two-field wrap glyph; (9) remove false Records syncing state/action and omit an empty cabinet; (10) mark current track chips in forced colors; (11) update Track Card and cabinet docs.
+
+Follow-ups: the task-link-marks timing variance was corroborated to bob-cli-rh; the orphan concern was declined because orphans never appear in tracks.items[]; a separate tree-index timing overrun was recorded on uc.5 after one 32.02 ms result, with the targeted rerun and final perf suite passing.
+
+Verification: final npm run build, build:check, and npm test passed (11,293 unit tests and 47 perf tests); plugin docs inventory and npm run docs:check passed; bob-cli just docs-check passed (450 passed, 1 skipped). Real Obsidian passed full light 278/278, floor dark 42/42, and acceptance dark 46/46, including the 360px pane. bob plugins sync without -F deployed main.js and styles.css. The three reports and four narrow screenshots are attached to this epic.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -51,7 +66,7 @@ REMAINING EPIC WORK (caused by this epic, verified in source): new-shape tally t
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-uc: Track Card: make the shipped card own the track page, then make it beautiful [in_progress]"]
+    n0["bob-cli-uc: Track Card: make the shipped card own the track page, then make it beautiful [closed]"]
     n1["bob-cli-uc.1: Honest stored header and additive track report fields (bob-cli) [closed]"]
     n2["bob-cli-uc.2: Mount the shipped Track Card reliably in both views (bob-plugins) [closed]"]
     n3["bob-cli-uc.2.1: Make Track Card mounts and header ownership reliable [closed]"]
@@ -91,7 +106,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md) | [bob-cli-uc](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md) | [bob-cli-uc](README.md) | 3 |
 
 ## Commits
 
@@ -115,6 +130,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@9ff8e38`](https://github.com/bobs-org/bob-plugins/commit/9ff8e387ce68e2363c9b11be99a050c32d116dd1) | test(track-ui): add Obsidian track UI e2e acceptance suite and docs | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:44 EST |
 | bob-cli | [`2c83b5b`](https://github.com/bobs-org/bob-cli/commit/2c83b5b72434ecbbb32d4a79836136c37ec5a11d) | docs(glossary): regenerate reference glossary for the Track Card split | [bob-cli-uc](README.md) | 2026-12-04 16:15:35 EST |
 | bob-plugins | [`bob-plugins@cbbf8a3`](https://github.com/bobs-org/bob-plugins/commit/cbbf8a3939144c9d44a63a53497e69db7205ceb8) | feat(track-card): implement approved landing plan | [bob-cli-uc](README.md) | 2026-12-04 16:51:48 EST |
+| bob-plugins | [`bob-plugins@062df60`](https://github.com/bobs-org/bob-plugins/commit/062df6083e774b71f0c30f238c2ca9137efd23ed) | test(track-card): fix singular fixture and floor probe | [bob-cli-uc](README.md) | 2026-12-04 17:55:56 EST |
 
 <!-- sase:referenced-by:start -->
 

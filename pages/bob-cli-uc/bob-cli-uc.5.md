@@ -7,6 +7,18 @@
 **Created:** 2026-12-04 06:15:18 EST · **Closed:** 2026-12-04 15:53:08 EST
 **Plan:** [202612/track\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:f3afecaa022a7ff9e2c0cabd | attached via sase artifact create --bead |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+<!-- sase:links:end -->
+
 ## Description
 
 acceptance: run the full real-Obsidian matrix over the representative track set in both themes, attach screenshots, finish the plugin and bob-cli docs, deploy with `bob plugins sync`, and apply the approved glossary and decision memory changes.
@@ -14,6 +26,8 @@ acceptance: run the full real-Obsidian matrix over the representative track set 
 ## Notes
 
 [2026-12-04T20:53:08Z · bob-cli-uc.5] Acceptance matrix green in real Obsidian on both themes (acceptance suite 46/46 light + 46/46 dark, realBob workspace 0.6.0): long-title, empty, 88-record, emoji-less tag-icon tile, 16-choice rail, narrow 360px, 200% zoom, keyboard-only cabinet toggle, vault unchanged; 10 screenshots + 2 JSON reports attached as artifacts. Fixed e2e stray-probe H2-ink false positive (ownership re-passes 134/134), 336 related unit tests green, both docs gates pass, track-card/cabinets/albums/records.md consistent with cross-links, approved glossary split applied + memory republished (no decision edits), bob plugins sync clean, no epic symbols left.
+
+[2026-12-04T22:46:33Z · bob-cli-uc.land--1] PROPOSED FOLLOW-UP: The unrelated scripts/test-ledger-tools-nav-groups-tree-performance.cjs check exceeded its 30 ms CPU budget once during full test:perf (32.02 ms; file:explicit:f3afecaa022a7ff9e2c0cabd). The named test passed alone on the unchanged tree and the final full npm test passed all 47 perf tests; consider hardening the timing gate if it recurs.
 
 ## Dependencies
 
