@@ -55,7 +55,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bob-cli-s9.12](bob-cli-s9.12.md) | Dirty-input gates for no-change tick steps | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.13](bob-cli-s9.13.md) | Real-Obsidian profiling harness and plugin performance budgets | ✓ closed | large | 2026-11-30 | 0 | 0 |
 | [bob-cli-s9.14](bob-cli-s9.14.md) | Plugin startup and background work | ✓ closed | large | 2026-11-30 | 1 | 0 |
-| [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ◐ in_progress | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-s9.15](bob-cli-s9.15.md) | Editor hot path in the Bob plugins | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.16](bob-cli-s9.16.md) | Dependency gestures and the freshness memo | ✓ closed | large | 2026-11-30 | 1 | 0 |
 | [bob-cli-s9.17](bob-cli-s9.17.md) | Lazy hidden-panel walk refresh in Mac Capture | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s9.18](bob-cli-s9.18.md) | Before/after acceptance and follow-up triage | ◐ in_progress | small | 2026-11-30 | 1 | 0 |
@@ -121,7 +121,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | [bob-cli-s9.15.1.8.1.5.4](bob-cli-s9.15.1.8.1.5.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | [bob-cli-s9.15.1.8.1.5](bob-cli-s9.15.1.8.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 9 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 10 |
 
 … and 17 more agents
 
@@ -180,7 +180,7 @@ Bob gestures in Obsidian on the MacBook stop paying for full-vault rescans, unga
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 70 more commits
+… and 71 more commits
 
 <!-- sase:referenced-by:start -->
 

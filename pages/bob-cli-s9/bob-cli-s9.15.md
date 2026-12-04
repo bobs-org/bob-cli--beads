@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9](README.md) / bob-cli-s9.15
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.15` · **Size:** large
-**Created:** 2026-11-30 10:22:04 EST
+**Created:** 2026-11-30 10:22:04 EST · **Closed:** 2026-12-03 21:59:24 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 ## Description
@@ -41,6 +41,7 @@ plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding dec
 | read-by | [agent:bob-cli-s9.15.1.land--3][3] | Check parent phase requirements before completing the child landing | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--4][3] | Resume parent phase landing checklist and verify current state | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--5][3] | Confirm parent phase status before normal closeout | 2 |
+| read-by | [agent:bob-cli-s9.15.1.land--9][3] | Need the parent phase lifecycle and descendants before normal closeout | 1 |
 | read-by | [agent:gm][4] | Map phase dependencies for breaking-change review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md

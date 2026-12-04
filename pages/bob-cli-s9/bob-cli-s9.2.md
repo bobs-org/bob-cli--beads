@@ -20,7 +20,7 @@ mail-observer: in bob-plugins, stop the whole-vault gmail list refresh firing on
 ## Dependencies
 
 - **Blocks:** [bob-cli-s9.14](bob-cli-s9.14.md) ✓ · ⧖ 2026-11-30
-- **Blocks:** [bob-cli-s9.15](bob-cli-s9.15.md) ◐ · ⧖ 2026-11-30
+- **Blocks:** [bob-cli-s9.15](bob-cli-s9.15.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.16](bob-cli-s9.16.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ◐ · ⧖ 2026-11-30
 

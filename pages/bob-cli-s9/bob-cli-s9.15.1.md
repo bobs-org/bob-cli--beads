@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.15](bob-cli-s9.15.md) / bob-cli-s9.15.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.md) · **Assignee:** `bob-cli-s9.15.1.land`
-**Created:** 2026-12-01 16:52:05 EST
+**Created:** 2026-12-01 16:52:05 EST · **Closed:** 2026-12-03 21:59:24 EST
 **Plan:** [202612/plugin\_editor\_hot\_path.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md)
 
 <!-- sase:links:start -->
@@ -18,7 +18,7 @@
 | related | file:explicit:8692290c986564b1113c0afc | attached via sase artifact create --bead |
 | related | file:explicit:876e54b6a10120680a643d16 | attached via sase artifact create --bead |
 
-_Plus 12 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_editor_hot_path.md
 
@@ -59,11 +59,22 @@ A medium tale finishes these and closes the epic.
 - Epic note #1(a) (anatomy toString and coverage): resolved by 22c3cf62. Anatomy skips toString on a cache hit, and the gate covers anatomy 5+1. Declined.
 - bob-cli-s9.15.1.8 note #5 dispositions (bob-cli-tw, tx, ty, l8 +1, and retained m6/m7/t7/t8/t9/gi/ta/tb/tc/qs/qr/np/td/ov/tl/rs/t6/tf) carry forward unchanged. Not refiled.
 
+[2026-12-04T02:57:32Z · bob-cli-s9.15.1.land--b] FINAL DISPOSITIONS (bob-cli-s9.15.1 landing):
+1. Legacy typing regression — resolved by the daily-context and task-requirement changes; the accepted legacy CPU gates pass.
+2. Legacy timed loop — restored with chips:livePreview included in timed workloads.
+3. Cross-runtime calibration — all six requested gates were calibrated and accepted across Node 20 and Node 22.
+4. CodeMirror setup — npm ci preflight and setup documentation are present.
+5. Bundle growth and inventory — ledger-tools growth since the A/B build is attributed (+69,504 bytes for Track Card and +1,660 bytes from other intervening editor updates); the final bundle is 9,128,196 bytes, 85,646 below its 9,213,842-byte ceiling. After the no-force sync, all five deployed main.js sizes and SHA-256 values match the final inventory in docs/develop/editor-performance.md.
+
+Final verification: fresh cargo build --locked --bin bob succeeded; documented dry-run and real sync used --repo "$PWD" --no-pull without force; monitor tp44tfqtn6tg reported exit 0. The deployed startup smoke report at /tmp/bob-cli-editor-deployed-smoke.json passes with no failures, layout ready in 896 ms, 52,784,200-byte peak heap, no runtime errors, and all four editor probes opening the expected paths and modes. The docs:check gate also passed with 449 tests passed and 1 expected font-generation skip.
+
+[2026-12-04T02:59:24Z · bob-cli-s9.15.1.land--b] Completed all eight child phases; appended the five final dispositions; the plan is marked done and validates; docs:check, fresh build, no-force sync, five deployed bundle comparisons, and deployed startup smoke passed. epic-symbols returned no rows.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 9 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 10 |
 
 ## Commits
 
@@ -78,6 +89,7 @@ A medium tale finishes these and closes the epic.
 | bob-plugins | [`bob-plugins@7cec2b9`](https://github.com/bobs-org/bob-plugins/commit/7cec2b948e57ea22c9fb899f0e4c9b5f6f7121d2) | fix(editor): preserve incremental daily context updates | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:55:52 EST |
 | bob-plugins | [`bob-plugins@a94ea87`](https://github.com/bobs-org/bob-plugins/commit/a94ea879e01a8a31aaff58c7f3dd053c4ab3a4ba) | fix(editor): repair daily context and editor validation docs | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 21:08:32 EST |
 | bob-plugins | [`bob-plugins@83d2533`](https://github.com/bobs-org/bob-plugins/commit/83d253308e769c20f1dba9d026b2b17ca3b8f7db) | docs(perf): record final editor bundle inventory | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 21:32:51 EST |
+| bob-cli--plans | [`bob-cli--plans@551442e`](https://github.com/bobs-org/bob-cli--plans/commit/551442e07df472903bc6311d07655f257ea89cfd) | docs(plan): mark editor hot path plan complete | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 22:01:25 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -97,6 +109,7 @@ A medium tale finishes these and closes the epic.
 | read-by | [agent:bob-cli-s9.15.1.land--5][6] | Read epic scope and its five follow-up dispositions before completing verification and closeout | 3 |
 | read-by | [agent:bob-cli-s9.15.1.land--7][6] | Continue the requested editor hot path phase and verify its closeout requirements | 1 |
 | read-by | [agent:bob-cli-s9.15.1.land--8][6] | Need phase scope, acceptance criteria, and five follow-up dispositions before closing the editor CPU phase | 1 |
+| read-by | [agent:bob-cli-s9.15.1.land--9][6] | Need completion scope and follow-up dispositions for the editor hot-path phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md
