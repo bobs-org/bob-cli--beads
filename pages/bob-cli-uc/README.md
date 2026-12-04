@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.1/README.md) | [bob-cli-uc.1](bob-cli-uc.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) | [bob-cli-uc.2](bob-cli-uc.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md) | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.2.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.2.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.land/README.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 0 |
@@ -86,3 +86,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b896064`](https://github.com/bobs-org/bob-plugins/commit/b896064b59ebd235da8376c8b3ac42aaffc81150) | feat(track-card): split host into fragments and establish real-Obsidian baseline harness | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 2026-12-04 06:47:12 EST |
 | bob-cli | [`e05de38`](https://github.com/bobs-org/bob-cli/commit/e05de38ae8b5673e2054adad77c681c9a8e8beab) | feat(albums): report track summaries and clarify stored header | [bob-cli-uc.1](bob-cli-uc.1.md) | 2026-12-04 06:48:06 EST |
 | bob-plugins | [`bob-plugins@6f0b642`](https://github.com/bobs-org/bob-plugins/commit/6f0b64262a05419d38990d0dbd130257b60ce337) | feat(tracks): mount local-first Track Cards in previews | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:22:07 EST |
+| bob-plugins | [`bob-plugins@af7ac7c`](https://github.com/bobs-org/bob-plugins/commit/af7ac7c4a0fd75dc167fb3a65db88b90cd9b3c36) | fix(e2e): harden Track mounts Obsidian harness startup and gating | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 07:44:30 EST |
