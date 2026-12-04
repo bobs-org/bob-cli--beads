@@ -14,10 +14,14 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_reading_editions.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-u0][2] | Active epic owning the adjacent serializer-contract, pandoc_maps, and album index_by golden failures in the same note_snapshot module |
+| related | [bead:bob-cli-u5][3] | Album editions epic extended this gate to render albums; its acceptance needs the gate to pass |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_reading_editions.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-u0/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-u5/README.md
 
 <!-- sase:links:end -->
 
@@ -29,6 +33,30 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [2026-12-03T18:43:02Z · bob-cli-tt.land] DISCOVERED ISSUE: bob-cli-tt.2 PROPOSED FOLLOW-UP note #1 reports serializer_matches_the_hand_authored_complete_contract failing on clean HEAD. Land audit at 617149f8 traces the two mismatching metadata fields to bob-cli-ts.1 commit f8f88e6e: contract_view now uses Snapshot-Contract and Snapshot-Contract · Dec 3, 2026, while the golden writes those unescaped. serialize.rs render_inlines/escape_text escapes every ASCII punctuation character, so the expected display-title needs Snapshot\-Contract and footer also needs escaped hyphen and comma. The callout shape hunk in 617149f8 is separate and correct. This is remaining album-epic work, not a new task or bob-cli-tt blocker; please refresh only the stale metadata expectations and verify the contract test.
 
+[2026-12-03T22:21:40Z · bob-cli-tv.land] DISCOVERED ISSUE: (bob-cli-tv land) Two more note_snapshot lib failures trace to this epic. (1) album::tests::index_by_subgroups_appear_above_twelve_members panics at note_snapshot/album.rs:1934 'missing subgroup value prints as No <field>'; first red on master CI run 47185043397 @3eb3e17e4 (bob-cli-ts.4), green before; still red at 6d5b2c49d (run 47211404207) and locally. (2) profile::tests::pandoc_maps_every_contract_construct_to_tex (pandoc-gated, so local-only) fails with the same root cause as note #1: actual bob-display-title 'Snapshot\-Contract' and footer 'Snapshot\-Contract · Dec 3\, 2026' vs unescaped expectations from f8f88e6e (bob-cli-ts.1). Refresh both expectations with the serializer contract golden.
+
+[2026-12-03T22:40:42Z · bob-cli-tu.land] DISCOVERED ISSUE: Landing triage forwards bob-cli-tu.1 PROPOSED FOLLOW-UP #2 (serializer_matches_the_hand_authored_complete_contract and pandoc_maps_every_contract_construct_to_tex). Independent source/history review at 6d5b2c49 confirms the f8f88e6e title/footer punctuation change and stale serializer/Pandoc expectations already described in notes #1-2. These failures belong to album editions, not stamped record notes; no new task. bob-cli-u0 is adjacent but has different callout goldens and is not the duplicate for this proposal.
+
+[2026-12-03T22:56:30Z · bob-cli-tu.land] Fresh runtime corroboration from bob-cli-tu land: on unchanged 5249f187, just check ToolRun 17462ffa785d5e8538e358345d2eae29 passed formatting and Clippy but reproduced the three failures already owned here: album::index_by_subgroups_appear_above_twelve_members, profile::pandoc_maps_every_contract_construct_to_tex, tests::serializer_matches_the_hand_authored_complete_contract. Full run totals 14454 pass / 6 fail / 6 ignored; the other three failures are the two bob-cli-u0 goldens plus a callout flake filed separately as bob-cli-u1. Stamp tests and current-vault checks pass.
+
+[2026-12-04T00:06:01Z · bob-cli-ts.land] LAND TRIAGE (bob-cli-ts land, 2026-12-03 ~19:05 EST, HEAD bdfd8566f). Verification: all six phases closed but bob-cli-ts.6 acceptance FAILED, so the epic is not complete; remaining epic work goes to a lander-authored tale that ends with this epic's closeout.
+
+Fixed in this landing commit (epic-caused, notes #1-#4): tests/fixtures/note_snapshot/contract.projected.md now expects the serializer's escaped `Snapshot\-Contract` / `Snapshot\-Contract · Dec 3\, 2026` (fixes serializer_matches_the_hand_authored_complete_contract and pandoc_maps_every_contract_construct_to_tex); album.rs index_by test now expects `No Visited` (ts.4 deliberately switched to the field label per plan). just check at bdfd8566f+fix: fmt and clippy clean; only the two bob-cli-u0 goldens fail.
+
+PROPOSED FOLLOW-UP outcomes:
+- ts.1#1, ts.2#1, ts.3#1, ts.4#1, ts.5#1 clippy collapsible_if: declined as new work; tracked by bob-cli-tf and already fixed on master by 48400385c (clippy passes now; noted on bob-cli-tf).
+- ts.5#2 five lib goldens: 3 epic-caused fixed here; syntax_coverage_golden and projects_catalog_snapshot... are owned by task bob-cli-u0 (no new task).
+- ts.5#3 install_ui live PTY frame test: duplicate of bob-cli-rf (+1 recorded).
+- ts.4#3 U+FE0F uncovered-glyph warning noise: not epic-caused (create.rs prints an intentionally-uncovered selector) -> new task bob-cli-u2.
+- ts.4#4 and ts.6 "compact rows paginate too sparsely": epic work -> tale.
+- ts.6 scratch-render identity collision, record source arrows become self-links, raw wikilinks in field values (eat 68), heading/subgroup orphans, legacy album chrome (Records heading, Schema line, teaching/.base sentences): epic work -> tale. Land audit also found the masthead kicker printing `ALBUM · SASE\_BLOG` (parent stem) instead of `ALBUM · SASE BLOG` -> tale.
+- ts.6 bob.md missing U+21C4: not epic-caused -> new task bob-cli-u3.
+- ts.6 body.md overfull 554pt: root-caused to tab-indented paragraph keeping its tab (pandoc indented code), not epic-caused -> new task bob-cli-u4.
+- ts.6 bob.md raw block-ID residue: gate false positive on authored `@foo\^bar` -> new task bob-cli-u5.
+- ts.6 concurrent live-vault writers: declined as a task (operational, no code defect; the 18:24 EST sase_blog_zettel_261203 overwrite already produced a pre-fix album edition). The tale reruns acceptance with an album-only gate pass and coordinates via re-reading ref state before regenerating.
+- Plan "Out of scope" pre-existing glitches: `-S` help says exit 2 but code exits 1 -> new task bob-cli-u6; vault-note -f overwrite stores pre-asset projected Markdown -> new task bob-cli-u7. Other out-of-scope ideas (print: key, records.json, ref show summary/source_note JSON, cross-day 0-highlight overwrite, inlining albums into project snapshots) declined: speculative features with no demand surfaced during acceptance.
+Integration: bob-cli-tz.2 (bdfd8566f) already moved the record-field projection/chrome pass into albums::projection and note_snapshot/album.rs consumes it; no duplicate or conflict to undo. The tale's field-link fix lands in that shared module, so coordinate with active epic bob-cli-tz.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -38,7 +66,7 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-ts.3](bob-cli-ts.3.md) | Print profile: album edition typography in note.lua and note.tex | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.4](bob-cli-ts.4.md) | Album edition projection: classify, build the view, serialize the contract | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.5](bob-cli-ts.5.md) | Create integration: coverage check, dry run, -S groups, summary, docs, gate | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ◐ in_progress | small | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ✓ closed | small | 2026-12-03 | 1 | 0 |
 
 ## Lineage
 
@@ -50,7 +78,7 @@ flowchart TD
     n3["bob-cli-ts.3: Print profile: album edition typography in note.lua and note.tex [closed]"]
     n4["bob-cli-ts.4: Album edition projection: classify, build the view, serialize the contract [closed]"]
     n5["bob-cli-ts.5: Create integration: coverage check, dry run, -S groups, summary, docs, gate [closed]"]
-    n6["bob-cli-ts.6: Acceptance: render every live album and regenerate the SASE Blog Zettel edition [in_progress]"]
+    n6["bob-cli-ts.6: Acceptance: render every live album and regenerate the SASE Blog Zettel edition [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -73,8 +101,8 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ts.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md) | [bob-cli-ts.3](bob-cli-ts.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.6/README.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.land/README.md) | [bob-cli-ts](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.6.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.land/README.md) | [bob-cli-ts](README.md) | 1 |
 
 ## Commits
 
@@ -85,6 +113,7 @@ flowchart TD
 | bob-cli | [`8ac1c66`](https://github.com/bobs-org/bob-cli/commit/8ac1c66323f3d4c93f0ff57a5d102b027a7392c6) | feat(note-snapshot): album edition typography in print profile | [bob-cli-ts.3](bob-cli-ts.3.md) | 2026-12-03 12:51:27 EST |
 | bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | [bob-cli-ts.4](bob-cli-ts.4.md) | 2026-12-03 14:26:34 EST |
 | bob-cli | [`4a36fbf`](https://github.com/bobs-org/bob-cli/commit/4a36fbfe9fa3e042268f0377d7046128a91d50a5) | feat(highlights): wire album create integration through create and overwrite | [bob-cli-ts.5](bob-cli-ts.5.md) | 2026-12-03 15:32:29 EST |
+| bob-cli | [`b21a899`](https://github.com/bobs-org/bob-cli/commit/b21a899505063cfcca39f1a6feb616b4802ccb95) | test(note-snapshot): refresh stale album-edition expectations | [bob-cli-ts](README.md) | 2026-12-03 19:09:04 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -93,7 +122,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ts.3][1] | need epic scope and plan | 1 |
+| read-by | [agent:bob-cli-ts.5][2] | parent epic context | 1 |
+| read-by | [agent:bob-cli-tu.land][3] | Need causal ownership and latest resolution of proposed Pandoc snapshot failures | 1 |
+| read-by | [agent:bob-cli-tv.land][4] | Check whether the album editions epic is causally linked to note_snapshot golden test failures | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
 
 <!-- sase:referenced-by:end -->

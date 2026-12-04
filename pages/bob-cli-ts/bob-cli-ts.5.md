@@ -24,7 +24,7 @@ album_create: wire album editions through create and overwrite. Adds a post-rend
 ## Dependencies
 
 - **Depends on:** [bob-cli-ts.4](bob-cli-ts.4.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-ts.6](bob-cli-ts.6.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-ts.6](bob-cli-ts.6.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -37,3 +37,15 @@ album_create: wire album editions through create and overwrite. Adds a post-rend
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4a36fbf`](https://github.com/bobs-org/bob-cli/commit/4a36fbfe9fa3e042268f0377d7046128a91d50a5) | feat(highlights): wire album create integration through create and overwrite | [bob-cli-ts.5](bob-cli-ts.5.md) | 2026-12-03 15:32:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ts.5][1] | check notes and remaining work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md
+
+<!-- sase:referenced-by:end -->
