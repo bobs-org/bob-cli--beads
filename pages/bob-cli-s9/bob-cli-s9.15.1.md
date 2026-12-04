@@ -63,7 +63,7 @@ A medium tale finishes these and closes the epic.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 6 |
+| [bbugyi200.athena.bob-cli-s9.15.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md) | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 7 |
 
 ## Commits
 
@@ -75,6 +75,7 @@ A medium tale finishes these and closes the epic.
 | bob-plugins | [`bob-plugins@d8f1797`](https://github.com/bobs-org/bob-plugins/commit/d8f17974fae271e9b055e9e29707125b33c1e08f) | perf(plugins): recalibrate editor CPU gate ceilings | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 19:39:03 EST |
 | bob-plugins | [`bob-plugins@0dd1fe9`](https://github.com/bobs-org/bob-plugins/commit/0dd1fe9a15474e6d7b1d2866c6b5f5e4120e260b) | perf(editor): recalibrate editor CPU budgets across runtimes | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:13:21 EST |
 | bob-plugins | [`bob-plugins@9fb275c`](https://github.com/bobs-org/bob-plugins/commit/9fb275cb7baf0920752bc123dd73afc1415fb0f3) | fix(editor): preserve fallback rows for lightweight documents | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:40:33 EST |
+| bob-plugins | [`bob-plugins@7cec2b9`](https://github.com/bobs-org/bob-plugins/commit/7cec2b948e57ea22c9fb899f0e4c9b5f6f7121d2) | fix(editor): preserve incremental daily context updates | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 20:55:52 EST |
 
 <!-- sase:referenced-by:start -->
 
