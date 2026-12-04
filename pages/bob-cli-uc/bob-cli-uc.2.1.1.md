@@ -17,7 +17,7 @@ harness-and-split: preserve behavior while splitting the 999-line Track Card hos
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 

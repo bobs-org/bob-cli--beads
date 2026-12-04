@@ -13,7 +13,7 @@ header-ownership: use one track-specific source recognizer for both stored heade
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
