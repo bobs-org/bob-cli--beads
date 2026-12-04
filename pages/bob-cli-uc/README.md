@@ -35,7 +35,7 @@ Opening any album track in desktop Obsidian shows exactly one Track Card in plac
 | [bob-cli-uc.2](bob-cli-uc.2.md) | Mount the shipped Track Card reliably in both views (bob-plugins) | ✓ closed | large | 2026-12-04 | 1 | 0 |
 | [bob-cli-uc.3](bob-cli-uc.3.md) | Header polish, truthful state, and actions (bob-plugins) | ✓ closed | medium | 2026-12-04 | 1 | 1 |
 | [bob-cli-uc.4](bob-cli-uc.4.md) | Cabinets, rail, and body styling (bob-plugins) | ✓ closed | medium | 2026-12-04 | 1 | 5 |
-| [bob-cli-uc.5](bob-cli-uc.5.md) | Acceptance matrix, docs, and the glossary split | ✓ closed | medium | 2026-12-04 | 1 | 1 |
+| [bob-cli-uc.5](bob-cli-uc.5.md) | Acceptance matrix, docs, and the glossary split | ✓ closed | medium | 2026-12-04 | 1 | 2 |
 
 ## Lineage
 
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 5 |
-| [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 0 |
 
 ## Commits
@@ -102,3 +102,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@e8fb1e6`](https://github.com/bobs-org/bob-plugins/commit/e8fb1e6215789bf27862ea108e5511315b83cfcf) | test(track-card): report floor runtime diagnostics | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 12:46:23 EST |
 | bob-plugins | [`bob-plugins@ce4d752`](https://github.com/bobs-org/bob-plugins/commit/ce4d7528af7b4a974c47a743fe76f854baa14fca) | fix(track-card): resolve cabinet and reading regressions | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 14:56:36 EST |
 | bob-cli | [`0af091a`](https://github.com/bobs-org/bob-cli/commit/0af091a405836f73a03d88c2b8305d3d94c2922a) | docs(memory): publish glossary split with cross-links | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:18 EST |
+| bob-plugins | [`bob-plugins@9ff8e38`](https://github.com/bobs-org/bob-plugins/commit/9ff8e387ce68e2363c9b11be99a050c32d116dd1) | test(track-ui): add Obsidian track UI e2e acceptance suite and docs | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:44 EST |
