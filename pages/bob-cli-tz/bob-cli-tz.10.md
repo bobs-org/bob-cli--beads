@@ -19,10 +19,11 @@ acceptance: add the `track.md` type note and day-one `tracks:` narrowing, backfi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 1 |
+| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6b8ccba`](https://github.com/bobs-org/bob-cli/commit/6b8ccba851d2277fb6c99251d856363fb38f2f53) | docs(memory): document album tracks | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 22:46:47 EST |
+| bob-cli | [`cf6dd4f`](https://github.com/bobs-org/bob-cli/commit/cf6dd4f3ae37a8489c53613a585c58d2a4cc47a3) | fix(refs): infer parents for album track snapshots | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 23:56:26 EST |
