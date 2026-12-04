@@ -17,7 +17,7 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uc.3](bob-cli-uc.3.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-uc.3](bob-cli-uc.3.md) ✓ · ⧖ 2026-12-04
 - **Blocks:** [bob-cli-uc.5](bob-cli-uc.5.md) ◐ · ⧖ 2026-12-04
 
 ## Agents

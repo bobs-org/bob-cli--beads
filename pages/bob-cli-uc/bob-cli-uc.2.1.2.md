@@ -66,8 +66,10 @@ local-mounts: make report data optional, adopt the title slot in both views with
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.2.1.2][1] | Check for notes from earlier attempts | 2 |
 | read-by | [agent:bob-cli-uc.2.1.3][2] | Need prior phase notes for context | 1 |
+| read-by | [agent:bob-cli-uc.2.1.land--1][3] | Verify child still closed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md
 
 <!-- sase:referenced-by:end -->

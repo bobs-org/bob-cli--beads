@@ -19,10 +19,22 @@ own-the-page: fix the Live Preview and Reading hosts so the card adopts the titl
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uc.3](bob-cli-uc.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uc.3](bob-cli-uc.3.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) | [bob-cli-uc.2](bob-cli-uc.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.2.1.land--1][1] | Check parent phase state after epic close | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md
+
+<!-- sase:referenced-by:end -->

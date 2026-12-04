@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/track_card_ownership.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card_ownership.md
 
@@ -41,14 +41,13 @@ REMAINING EPIC WORK: docs/track-card.md says the Live Preview fallback widget ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@701e128`](https://github.com/bobs-org/bob-plugins/commit/701e128668a1598b3b760c2902f265dfa23e85dd) | docs(track-card): title-slot-only ownership with both fallback paths failing open | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:08:14 EST |
-| bob-cli--plans | [`bob-cli--plans@a806eab`](https://github.com/bobs-org/bob-cli--plans/commit/a806eab2ae8697298150911486aa9b2d46fc86d2) | chore(plans): mark 202612/track\_card\_ownership done after closeout verification | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:18:32 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -58,8 +57,10 @@ REMAINING EPIC WORK: docs/track-card.md says the Live Preview fallback widget ca
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.2.1.1][1] | Need parent epic plan and decisions | 1 |
 | read-by | [agent:bob-cli-uc.2.1.3][2] | Need the parent epic decisions and phase notes | 1 |
+| read-by | [agent:bob-cli-uc.2.1.land--1][3] | Confirm closeout epic closed | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-ue][1] | Proposed by phase note 3; real-Obsidian report records the singleton notice |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ue/README.md
 
@@ -74,7 +74,9 @@ header-ownership: use one track-specific source recognizer for both stored heade
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.2.1.3][1] | Final check of phase scope and done criteria before closing | 2 |
+| read-by | [agent:bob-cli-uc.2.1.land--1][2] | Verify child still closed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md
 
 <!-- sase:referenced-by:end -->

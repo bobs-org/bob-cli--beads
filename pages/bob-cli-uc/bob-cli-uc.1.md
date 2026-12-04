@@ -17,7 +17,7 @@ track-bytes: put the tally alone on the stored `[!track]` title line, move the m
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uc.3](bob-cli-uc.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uc.3](bob-cli-uc.3.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
