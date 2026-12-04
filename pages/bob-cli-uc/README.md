@@ -1,0 +1,74 @@
+# Bead: bob-cli-uc — Track Card: make the shipped card own the track page, then make it beautiful
+
+[Bead Pages](../README.md) / bob-cli-uc
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ju](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ju.md) · **Assignee:** `bob-cli-uc.land`
+**Created:** 2026-12-04 06:15:18 EST
+**Plan:** [202612/track\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md)
+
+## Description
+
+Opening any album track in desktop Obsidian shows exactly one Track Card in place of native Properties, the inline title, the stored walk line, and the stored `[!track]` callout, in Live Preview and Reading view, with a cold or warm report. The card answers what collection this is, what is here, where to go next, and where changes belong. Source mode and every card-less reader still see clean stored bytes, a real-Obsidian e2e proves all of it, and "Track Card" is its own glossary term instead of an alias of Album Track.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-uc.1](bob-cli-uc.1.md) | Honest stored header and additive track report fields (bob-cli) | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
+| [bob-cli-uc.2](bob-cli-uc.2.md) | Mount the shipped Track Card reliably in both views (bob-plugins) | ◐ in_progress | large | 2026-12-04 | 1 | 0 |
+| [bob-cli-uc.3](bob-cli-uc.3.md) | Header polish, truthful state, and actions (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
+| [bob-cli-uc.4](bob-cli-uc.4.md) | Cabinets, rail, and body styling (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
+| [bob-cli-uc.5](bob-cli-uc.5.md) | Acceptance matrix, docs, and the glossary split | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-uc: Track Card: make the shipped card own the track page, then make it beautiful [in_progress]"]
+    n1["bob-cli-uc.1: Honest stored header and additive track report fields (bob-cli) [in_progress]"]
+    n2["bob-cli-uc.2: Mount the shipped Track Card reliably in both views (bob-plugins) [in_progress]"]
+    n3["bob-cli-uc.2.1: Make Track Card mounts and header ownership reliable [in_progress]"]
+    n4["bob-cli-uc.2.1.1: Split the Track Card host and establish the real Obsidian harness [closed]"]
+    n5["bob-cli-uc.2.1.2: Mount local-first Track Cards in Live Preview and Reading [in_progress]"]
+    n6["bob-cli-uc.2.1.3: Absorb only verified track headers and prove the complete ownership contract [in_progress]"]
+    n7["bob-cli-uc.3: Header polish, truthful state, and actions (bob-plugins) [in_progress]"]
+    n8["bob-cli-uc.4: Cabinets, rail, and body styling (bob-plugins) [in_progress]"]
+    n9["bob-cli-uc.5: Acceptance matrix, docs, and the glossary split [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n2 --> n3
+    n3 --> n4
+    n3 --> n5
+    n3 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n1 -.-> n7
+    n2 -.-> n7
+    n4 -.-> n5
+    n5 -.-> n6
+    n7 -.-> n8
+    n8 -.-> n9
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-uc.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.1/README.md) | [bob-cli-uc.1](bob-cli-uc.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) | [bob-cli-uc.2](bob-cli-uc.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md) | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.land/README.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@b896064`](https://github.com/bobs-org/bob-plugins/commit/b896064b59ebd235da8376c8b3ac42aaffc81150) | feat(track-card): split host into fragments and establish real-Obsidian baseline harness | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 2026-12-04 06:47:12 EST |

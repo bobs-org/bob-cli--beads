@@ -1,0 +1,23 @@
+# Bead: bob-cli-uc.4 — Cabinets, rail, and body styling (bob-plugins)
+
+[Bead Pages](../README.md) / [bob-cli-uc](README.md) / bob-cli-uc.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ju](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ju.md) · **Assignee:** `bob-cli-uc.4` · **Size:** medium
+**Created:** 2026-12-04 06:15:18 EST
+**Plan:** [202612/track\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md)
+
+## Description
+
+card-floor: make the Records cabinet closed by default with occurrence-exact row mapping, fix the cursor-relative open-record command, add the Tracks cabinet to the Track Card, give the read-only Properties cabinet a truthful stamp and locked `+` editor, refine the rail, and fix the body CSS for record sections and featured quotes.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-uc.3](bob-cli-uc.3.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uc.5](bob-cli-uc.5.md) ◐ · ⧖ 2026-12-04
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
