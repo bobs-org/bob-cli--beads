@@ -47,7 +47,9 @@ PROPOSED FOLLOW-UP: Athena Snap Obsidian 1.15.1 under Xvfb opened ~/bob but stay
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tz.10--4][1] | Need recorded scope, acceptance facts, and budget values before completing closure | 1 |
+| read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->

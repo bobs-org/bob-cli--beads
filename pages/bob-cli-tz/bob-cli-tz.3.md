@@ -39,8 +39,10 @@ txn_removals: teach `host_catalog::txn` exact-preimage file removals that roll b
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tu.land][1] | Verify ownership of the host-catalog lint reported by bob-cli-tu.2 | 1 |
 | read-by | [agent:bob-cli-tz.3][2] | Confirm closed status and final phase note | 4 |
+| read-by | [agent:bob-cli-tz.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tu.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->

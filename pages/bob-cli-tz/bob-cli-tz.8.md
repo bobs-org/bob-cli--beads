@@ -41,7 +41,9 @@ track_card_ux: add the open-record-at-this-section command, the first-edit notic
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tz.8][1] | Confirm the verified completion and recorded clean-base docs follow-up before closing this phase | 3 |
+| read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->

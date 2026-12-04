@@ -41,7 +41,9 @@ track_entry_points: add the Album Card Tracks cabinet, turn Record Card choice c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tz.9][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->

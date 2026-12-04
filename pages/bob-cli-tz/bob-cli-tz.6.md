@@ -44,7 +44,9 @@ track_sync: plan track creates, updates, and deletes from the sync snapshot with
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tz.6][1] | Confirm the phase note and status before closing | 3 |
+| read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->

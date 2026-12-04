@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-tz
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7g.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7g.final.w0.md) · **Assignee:** `bob-cli-tz.land`
-**Created:** 2026-12-03 16:29:58 EST
+**Created:** 2026-12-03 16:29:58 EST · **Closed:** 2026-12-04 02:29:34 EST
 **Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_tracks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md
 
@@ -40,6 +40,8 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 - tz.6 #1 / tz.7 #2 / tz.8 #1 (docs privacy lint editor-performance.md:231): DECLINED, already fixed by bob-cli-s9.15.1 commit a94ea879, which replaced the home path with the /home/alex placeholder.
 - tz.7 #3 / tz.9 #1 / tz.10 #1 (real-Obsidian Track Card, entry-point, and live acceptance e2e never exercised): caused by this epic (the plan required them) and kept as epic work in the landing tale.
 
+[2026-12-04T07:29:34Z · bob-cli-tz.land] Landing tale complete. Fixes 1-8 in bob-plugins with tests: (1) Ctrl+Shift+P on track opens Schema Card at field via 551 track-fallback reading cached track_field with path fallback, tested in test-navigation-album-schema-fallback (track routes with field; path fallback); (2) record-section CSS rewritten for Reading (.el-h2, .el-h2+.el-p) and Live Preview (.cm-line.HyperMD-header-2, .HyperMD-header-2+.cm-line+.cm-line), pinned in test-ledger-tools-track-card; (3) album hue resolved like Album Card via notebookHostHueName on albumPath, set as data-root-hue + accent on card and surface scope, never spawning bob, tested via trackCardAlbumHue/ApplyHue; (4) dek reuses stored [!track] head with breakdown via trackCardDekFromSource with count-only fallback, model passes sourceText through host cache; (5) edit guard now reads Tracks are generated — this edit stops bob from refreshing <choice>. Edit the <singular> instead, keeping Open/Undo, tested in track-card-ux; (6) Track Card title-block ↗ Record action runs bob-ledger-tools:open-track-record, falling back to first record outside any section, pinned in track-card tests; (7) missing-track notice uses cached album title via missingTrackAlbumTitle with stem fallback, tested in group-links; (8) Record Card chips resolve anchor from track metadata cache H2 whose section holds the ↗ link, falling back to raw title only when cache not ready, tested for escaped + untitled in cabinet-tracks. Docs updated: track-card.md (dek, Ctrl+Shift+P, action, styling selectors, guard text, missing-track title), albums.md (Ctrl+Shift+P, sanitized H2 chips), record-card.md (sanitized H2 fallback). Verification: bob-plugins npm run build + build:check clean; focused suites pass (fallback, track-card, track-card-ux, cabinet-tracks, group-links, record-sheet 59, bundle-budget 2, track e2e offline 3 pass + 1 UNRUN without BOB_BIN); test:unit 11203 pass / 0 fail / 7 skipped; test:perf 46 pass / 1 fail = known apollo editor-update-cpu-performance expanded cursor+scroll 35.32ms vs 34.5ms ceiling (recorded on bob-cli-s9, reproduces on unmodified HEAD per land triage); docs:check passed (449 passed, 1 skipped); bob plugins sync from primary: 0 copied, all up to date (linked landing changes deploy on next sync after commit lands). Athena real-Obsidian CDP probe 15/15 PASS, bob 0.6.0 with album_tracks_v1, Electron /snap/obsidian/current/app/obsidian under xvfb-run: bob-sync-json ok, track-generated liked.md, capability ok, plugin-loaded, track-opened Reading, card-mounts with hue green + action + H2, track-absorbed hidden, rail k-of-n '2 of 2', card-action, member-h2, source-absent (0 visible cards in Source), live-card + live-hairline 1px + live-meta muted small + live-hue green; report /tmp/track-cdp-report.json on athena (also /tmp/track-cdp-report-athena.json locally). Offline track e2e self-test with BOB_BIN on athena: offline self-test complete (bob 0.6.0). Restating land findings: bob-cli verified against source, master CI green except 15 meet_route pandoc tests tracked by bob-cli-sy; stale #[allow(dead_code)] removed from src/native/albums/{tracks,projection}.rs, parse_track_path deleted, parse_trailer test-only; follow-up triage per LANDING TRIAGE note on bob-cli-tz (no new task beads).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -59,7 +61,7 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-tz: Album tracks: read one slice of an album as one beautiful page [in_progress]"]
+    n0["bob-cli-tz: Album tracks: read one slice of an album as one beautiful page [closed]"]
     n1["bob-cli-tz.1: Plugin guards: tracks are never members, records, or accidental notes [closed]"]
     n2["bob-cli-tz.10: Acceptance: live backfill, day-one narrowing, real Obsidian, memory [closed]"]
     n3["bob-cli-tz.2: Track model: shared projection, `tracks:` key, membership, and path identity [closed]"]
@@ -106,7 +108,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.land/README.md) | [bob-cli-tz](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md) | [bob-cli-tz](README.md) | 2 |
 
 ## Commits
 
@@ -126,6 +128,7 @@ flowchart TD
 | bob-cli | [`e473614`](https://github.com/bobs-org/bob-cli/commit/e473614d2dfb1bc96571239ff8cbd6a725c8bb84) | test(albums): update stored track expectations | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:20:52 EST |
 | bob-cli | [`be0ab9d`](https://github.com/bobs-org/bob-cli/commit/be0ab9d0532fc078c2e2323b750d85f7a6b6c9f9) | test: update Pandoc nested callout syntax golden | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:41:23 EST |
 | bob-cli | [`b931016`](https://github.com/bobs-org/bob-cli/commit/b931016d6546d255391d06a26fb86af3e23c0c72) | refactor(albums): drop stale phase dead-code allowances from album tracks | [bob-cli-tz](README.md) | 2026-12-04 01:58:07 EST |
+| bob-plugins | [`bob-plugins@75441d4`](https://github.com/bobs-org/bob-plugins/commit/75441d4040f530c617c941448f271d6c86ce9ca3) | feat(tracks): land Track Card gaps with real-Obsidian proof | [bob-cli-tz](README.md) | 2026-12-04 02:31:30 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -136,9 +139,11 @@ flowchart TD
 | read-by | [agent:bob-cli-ts.land][1] | Concurrent epic touching album projection; check overlap with album editions landing | 1 |
 | read-by | [agent:bob-cli-tu.land][2] | Need causal ownership and latest resolution of host_catalog redundant closure | 1 |
 | read-by | [agent:bob-cli-tv.land][3] | Check whether the epic that introduced the txn.rs clippy failure is active | 1 |
+| read-by | [agent:bob-cli-tz.land][4] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ts.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tu.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tv.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
 
 <!-- sase:referenced-by:end -->
