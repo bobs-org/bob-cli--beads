@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_tracks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md
 
@@ -42,7 +42,7 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 | [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.4](bob-cli-tz.4.md) | Track render: the Markdown emitter, digest, and state classifier | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tz.5](bob-cli-tz.5.md) | Track isolation: tracks stay out of every other bob reader and writer | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tz.5](bob-cli-tz.5.md) | Track isolation: tracks stay out of every other bob reader and writer | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.6](bob-cli-tz.6.md) | \`bob albums sync\` writes tracks; list and check report them | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.7](bob-cli-tz.7.md) | Track Card: the property card, members cabinet, rail, and record styling | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
 | [bob-cli-tz.8](bob-cli-tz.8.md) | Track UX: open the record, edit guard, stale-on-open refresh, Restore | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
@@ -58,7 +58,7 @@ flowchart TD
     n3["bob-cli-tz.2: Track model: shared projection, `tracks:` key, membership, and path identity [closed]"]
     n4["bob-cli-tz.3: Guarded deletes in the host-catalog transaction [closed]"]
     n5["bob-cli-tz.4: Track render: the Markdown emitter, digest, and state classifier [closed]"]
-    n6["bob-cli-tz.5: Track isolation: tracks stay out of every other bob reader and writer [in_progress]"]
+    n6["bob-cli-tz.5: Track isolation: tracks stay out of every other bob reader and writer [closed]"]
     n7["bob-cli-tz.6: `bob albums sync` writes tracks; list and check report them [in_progress]"]
     n8["bob-cli-tz.7: Track Card: the property card, members cabinet, rail, and record styling [in_progress]"]
     n9["bob-cli-tz.8: Track UX: open the record, edit guard, stale-on-open refresh, Restore [in_progress]"]
@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-tz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md) | [bob-cli-tz.2](bob-cli-tz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md) | [bob-cli-tz.3](bob-cli-tz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.4/README.md) | [bob-cli-tz.4](bob-cli-tz.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.5/README.md) | [bob-cli-tz.5](bob-cli-tz.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.5/README.md) | [bob-cli-tz.5](bob-cli-tz.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md) | [bob-cli-tz.6](bob-cli-tz.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 0 |
@@ -108,6 +108,7 @@ flowchart TD
 | bob-cli | [`6d5b2c4`](https://github.com/bobs-org/bob-cli/commit/6d5b2c49dd26afd607380b93d6b5bc30db6c35ba) | feat(host-catalog): add guarded transactional removals | [bob-cli-tz.3](bob-cli-tz.3.md) | 2026-12-03 16:52:54 EST |
 | bob-cli | [`bdfd856`](https://github.com/bobs-org/bob-cli/commit/bdfd8566fc7b7984c70428870162076d22fe8bf5) | feat(albums): extract engine-neutral projection and add tracks selection model | [bob-cli-tz.2](bob-cli-tz.2.md) | 2026-12-03 18:08:10 EST |
 | bob-cli | [`f418a5b`](https://github.com/bobs-org/bob-cli/commit/f418a5b9f4abcd866fa45b75be3a11ba05116a96) | feat(albums): render and classify track projections | [bob-cli-tz.4](bob-cli-tz.4.md) | 2026-12-03 19:01:55 EST |
+| bob-cli | [`d1418cf`](https://github.com/bobs-org/bob-cli/commit/d1418cf1870a35a63fc3f98f8ef414daa6e9273e) | feat(albums): isolate track projections from readers and writers | [bob-cli-tz.5](bob-cli-tz.5.md) | 2026-12-03 19:28:39 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -115,10 +116,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-tu.land][1] | Need causal ownership and latest resolution of host_catalog redundant closure | 1 |
-| read-by | [agent:bob-cli-tv.land][2] | Check whether the epic that introduced the txn.rs clippy failure is active | 1 |
+| read-by | [agent:bob-cli-ts.land][1] | Concurrent epic touching album projection; check overlap with album editions landing | 1 |
+| read-by | [agent:bob-cli-tu.land][2] | Need causal ownership and latest resolution of host_catalog redundant closure | 1 |
+| read-by | [agent:bob-cli-tv.land][3] | Check whether the epic that introduced the txn.rs clippy failure is active | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tu.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tv.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ts.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tu.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tv.land/README.md
 
 <!-- sase:referenced-by:end -->

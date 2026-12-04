@@ -20,7 +20,7 @@ track_model: move the engine-neutral record projection out of the note-snapshot 
 ## Dependencies
 
 - **Blocks:** [bob-cli-tz.4](bob-cli-tz.4.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.5](bob-cli-tz.5.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.5](bob-cli-tz.5.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
