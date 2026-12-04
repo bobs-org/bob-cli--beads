@@ -32,3 +32,15 @@ card-head: build the divider tile, kicker, title, and data-driven dek chips with
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e96f881`](https://github.com/bobs-org/bob-plugins/commit/e96f8811fd08f67233935a433a2552e91bab3aad) | feat(track-card): implement card-head divider, dek, provenance and actions | [bob-cli-uc.3](bob-cli-uc.3.md) | 2026-12-04 10:54:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md
+
+<!-- sase:referenced-by:end -->

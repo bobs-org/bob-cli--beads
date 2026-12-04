@@ -24,4 +24,10 @@ card-floor: make the Records cabinet closed by default with occurrence-exact row
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@bd0b546`](https://github.com/bobs-org/bob-plugins/commit/bd0b546c3cb947c65f3c8a394c023e48d3cac0fc) | feat(track-card): polish cabinets and section styling | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 11:51:17 EST |
