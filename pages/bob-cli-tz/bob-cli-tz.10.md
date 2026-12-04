@@ -19,4 +19,10 @@ acceptance: add the `track.md` type note and day-one `tracks:` narrowing, backfi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.10/README.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6b8ccba`](https://github.com/bobs-org/bob-cli/commit/6b8ccba851d2277fb6c99251d856363fb38f2f53) | docs(memory): document album tracks | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 22:46:47 EST |

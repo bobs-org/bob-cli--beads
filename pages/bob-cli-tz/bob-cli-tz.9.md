@@ -33,3 +33,15 @@ track_entry_points: add the Album Card Tracks cabinet, turn Record Card choice c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c553787`](https://github.com/bobs-org/bob-plugins/commit/c553787a94e4b0cab4caa876fa9829bd982531ec) | feat(tracks): add Tracks cabinet and track entry-point links | [bob-cli-tz.9](bob-cli-tz.9.md) | 2026-12-03 22:20:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.9][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md
+
+<!-- sase:referenced-by:end -->
