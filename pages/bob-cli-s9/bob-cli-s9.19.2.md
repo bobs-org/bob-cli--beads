@@ -15,4 +15,10 @@ cli-integration: in bob-cli, make the Log Recall cache persist only under ob::tr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.2.md) | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.19.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.2.md) | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`771d371`](https://github.com/bobs-org/bob-cli/commit/771d37119d3c624985153aaa610f84bced329f68) | feat(log-recall): admit cache writes and publish Gap Note tick boundary | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 2026-12-04 05:09:57 EST |

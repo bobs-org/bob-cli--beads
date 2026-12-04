@@ -28,3 +28,15 @@ stats-scan: in bob-cli, route StatsIndex::read back to the parallel read_with sc
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0bf7074`](https://github.com/bobs-org/bob-cli/commit/0bf707434fca1230cba0c1849e4c02b36b4227a8) | feat(stats): restore parallel direct scan and retire stats-facts cache | [bob-cli-s9.19.1](bob-cli-s9.19.1.md) | 2026-12-04 04:42:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.1/README.md
+
+<!-- sase:referenced-by:end -->

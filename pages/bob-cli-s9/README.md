@@ -141,7 +141,7 @@ Declined, with reasons:
 | [bbugyi200.athena.bob-cli-s9.17](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.17.md) | [bob-cli-s9.17](bob-cli-s9.17.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.19.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.1/README.md) | [bob-cli-s9.19.1](bob-cli-s9.19.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-s9.19.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.2.md) | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.19.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.2.md) | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.19.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.3.md) | [bob-cli-s9.19.3](bob-cli-s9.19.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.19.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.4/README.md) | [bob-cli-s9.19.4](bob-cli-s9.19.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-s9.19.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.5/README.md) | [bob-cli-s9.19.5](bob-cli-s9.19.5.md) | 0 |
@@ -194,6 +194,7 @@ Declined, with reasons:
 | bob-cli--plans | [`bob-cli--plans@489a2b7`](https://github.com/bobs-org/bob-cli--plans/commit/489a2b702e4ee8b3aa77126b26414c9dc705fdf6) | docs(plans): complete editor acceptance epic landings | [bob-cli-s9.15.1.8.1.5](bob-cli-s9.15.1.8.1.5.md) | 2026-12-03 14:55:23 EST |
 | bob-cli--plans | [`bob-cli--plans@551442e`](https://github.com/bobs-org/bob-cli--plans/commit/551442e07df472903bc6311d07655f257ea89cfd) | docs(plan): mark editor hot path plan complete | [bob-cli-s9.15.1](bob-cli-s9.15.1.md) | 2026-12-03 22:01:25 EST |
 | bob-cli | [`0bf7074`](https://github.com/bobs-org/bob-cli/commit/0bf707434fca1230cba0c1849e4c02b36b4227a8) | feat(stats): restore parallel direct scan and retire stats-facts cache | [bob-cli-s9.19.1](bob-cli-s9.19.1.md) | 2026-12-04 04:42:41 EST |
+| bob-cli | [`771d371`](https://github.com/bobs-org/bob-cli/commit/771d37119d3c624985153aaa610f84bced329f68) | feat(log-recall): admit cache writes and publish Gap Note tick boundary | [bob-cli-s9.19.2](bob-cli-s9.19.2.md) | 2026-12-04 05:09:57 EST |
 
 <!-- sase:referenced-by:start -->
 
