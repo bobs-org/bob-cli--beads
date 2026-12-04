@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/track_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md
 
 <!-- sase:links:end -->
@@ -26,6 +28,14 @@ Opening any album track in desktop Obsidian shows exactly one Track Card in plac
 ## Notes
 
 [2026-12-04T14:43:12Z · bob-cli-uc.2.1.land] DISCOVERED ISSUE: From bob-cli-uc.2.1.2 note #3 and bob-cli-uc.2.1.3 note #2 (same proposal): populated Track pages show the stored <!-- bob:track v1 sha256:... --> writer trailer as grey source text below the final record in desktop Live Preview; Reading hides it. Both real-Obsidian screenshots in those phase notes show it. The uc.2.1 land audit confirmed the current bundle hash matches the ownership report. This is outside header ownership and belongs with this epic’s remaining body polish (uc.4): preserve the writer bytes and digest, and consider a track-surface-scoped trailer decoration with Source/fallback restoration. Empty-track adjacent trailers already belong to the header claim; do not break that special case. No separate task was created because the active outer Track Card epic owns the remaining body presentation.
+
+[2026-12-04T21:13:13Z · bob-cli-uc.land] LAND AUDIT (bob-cli-uc.land): Read the epic, its DISCOVERED ISSUE note, all five phases plus nested epic uc.2.1 (already landed with its own audited follow-ups) and every note, and plan:202612/track_card.md. Inspected bob-cli e05de38ae/0af091a40 and bob-plugins b896064b..9ff8e387 (card-head e96f8811, card-floor bd0b546c/58800254/2d01b203/e8fb1e62/ce4d7528, acceptance 9ff8e387) at current HEAD source. Governing decisions (album-tracks-are-stored-projections, cabinets-absorb-catalogs-at-render-time, tree-notes-walk-sibling-rings, release train) are honored; memory edits are limited to the four approved glossary strands, and decisions are unchanged. bob-cli track-bytes is verified: split header goldens, latest/breakdown JSON, and the legacy-v1 stale regression test. The writer-trailer DISCOVERED ISSUE was addressed in uc.4 (track-surface line class). No --epic-symbol entries.
+
+INTEGRATION: Since the epic started, bob-cli added 2448cc678 (tracks write parent; glossary album-track updated) and capture sigil commits 76cb35158/b6c3fdbb3. bob-plugins added 34f42009 (parent is a managed track key, already integrated), 00a5cde2, 7df35a63, and 90187e52 (unrelated). Lander fix: uc.5's glossary split (0af091a40) never regenerated docs/reference/glossary.md, so bob-docs check failed on master with generated drift. Regenerated it with bob-docs gen (Track Card term, album-track aliases, property-card and cabinet text); bob-docs check now passes.
+
+FOLLOW-UP OUTCOMES: (1) uc.4 #2 task-link-marks viewport CPU timing variance: semantic duplicate of ready flake bob-cli-rh, corroborated with sase bead +1 and evidence ref file:explicit:83422d7b77ee554da65b57d2; not caused by this epic. (2) Reviewer observation that an 'orphan' item state would read Needs refresh: declined, because orphans are reported in a separate tracks.orphans list and never appear as a matching tracks.items[] entry. No other PROPOSED FOLLOW-UP entries exist on uc.1-uc.5.
+
+REMAINING EPIC WORK (caused by this epic, verified in source): new-shape tally truncated at 'Every'; cold-report noun trimming the trailing s; empty-strip casing; kicker wrap CSS; provenance live region rebuilt with no outcome announcements; empty-track trailer guard off by one (1-based vs 0-based), and the trailer is hidden in fallback layout; narrow rail drops prev/next and paints the arrows on the album link; two-field arm always shows the wrap glyph; Track Records cabinet shows a false 'syncing' badge and Sync action beside the provenance slot; zero-row Records cabinet; docs rail wording; forced-colors current chip. Planned as one landing tale that also performs the closeout.
 
 ## Phases
 
@@ -81,7 +91,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.land/README.md) | [bob-cli-uc](README.md) | 1 |
 
 ## Commits
 
@@ -103,3 +113,16 @@ flowchart TD
 | bob-plugins | [`bob-plugins@ce4d752`](https://github.com/bobs-org/bob-plugins/commit/ce4d7528af7b4a974c47a743fe76f854baa14fca) | fix(track-card): resolve cabinet and reading regressions | [bob-cli-uc.4](bob-cli-uc.4.md) | 2026-12-04 14:56:36 EST |
 | bob-cli | [`0af091a`](https://github.com/bobs-org/bob-cli/commit/0af091a405836f73a03d88c2b8305d3d94c2922a) | docs(memory): publish glossary split with cross-links | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:18 EST |
 | bob-plugins | [`bob-plugins@9ff8e38`](https://github.com/bobs-org/bob-plugins/commit/9ff8e387ce68e2363c9b11be99a050c32d116dd1) | test(track-ui): add Obsidian track UI e2e acceptance suite and docs | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:44 EST |
+| bob-cli | [`2c83b5b`](https://github.com/bobs-org/bob-cli/commit/2c83b5b72434ecbbb32d4a79836136c37ec5a11d) | docs(glossary): regenerate reference glossary for the Track Card split | [bob-cli-uc](README.md) | 2026-12-04 16:15:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uc.5][1] | epic context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md
+
+<!-- sase:referenced-by:end -->
