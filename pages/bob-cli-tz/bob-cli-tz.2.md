@@ -19,7 +19,7 @@ track_model: move the engine-neutral record projection out of the note-snapshot 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-tz.4](bob-cli-tz.4.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.4](bob-cli-tz.4.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-tz.5](bob-cli-tz.5.md) ◐ · ⧖ 2026-12-03
 
 ## Agents
@@ -33,3 +33,15 @@ track_model: move the engine-neutral record projection out of the note-snapshot 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bdfd856`](https://github.com/bobs-org/bob-cli/commit/bdfd8566fc7b7984c70428870162076d22fe8bf5) | feat(albums): extract engine-neutral projection and add tracks selection model | [bob-cli-tz.2](bob-cli-tz.2.md) | 2026-12-03 18:08:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md
+
+<!-- sase:referenced-by:end -->
