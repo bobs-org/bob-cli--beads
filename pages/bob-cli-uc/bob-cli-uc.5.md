@@ -13,7 +13,7 @@ acceptance: run the full real-Obsidian matrix over the representative track set 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uc.4](bob-cli-uc.4.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-uc.4](bob-cli-uc.4.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
