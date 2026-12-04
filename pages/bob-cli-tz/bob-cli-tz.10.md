@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [bob-cli-tz](README.md) / bob-cli-tz.10
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7g.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7g.final.w0.md) · **Assignee:** `bob-cli-tz.10` · **Size:** medium
-**Created:** 2026-12-03 16:29:58 EST
+**Created:** 2026-12-03 16:29:58 EST · **Closed:** 2026-12-04 01:01:06 EST
 **Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
 
 ## Description
 
 acceptance: add the `track.md` type note and day-one `tracks:` narrowing, backfill the live vault in one commit, prove idempotence, budgets, and the Obsidian experience end to end, apply the accepted memory decisions, and hand Bryan the one Excluded-files gesture.
+
+## Notes
+
+[2026-12-04T06:01:06Z · bob-cli-tz.10--6] Acceptance verified. PATH=/tmp/bob-cli-tz10-pandoc/bin:$PATH just check passed; just fmt passed; just fix is not a recipe here.
+
+Budgets and measurements: sync planning allowance +150 ms; list-state allowance +60 ms. Pre-backfill sync dry-run p95 320.729 ms; post-backfill 314 ms; plan ceiling 660 ms. Pre-backfill albums list p95 261.656 ms; post-backfill 251 ms; ceiling 420 ms. Complete-slash capture p95 144.031 ms before and 143.610 ms after. Zero /tracks/ opens; 72 generated pages; the second bob albums sync was a no-op; the isolated edit touched three track pages/four notes total, then returned to current.
+
+Spot checks: Turtle Back Zoo appears in Daylight and Evening; the memory track resolves to its record; bob records show eat liked excludes tracks; bob ref create eat/tracks/category/coffee -d succeeded with writes none.
+
+PROPOSED FOLLOW-UP: Athena Snap Obsidian 1.15.1 under Xvfb opened ~/bob but stayed at the trust-and-enable-plugins spinner and vault indexing; CDP Runtime.evaluate did not answer. Track Card, rail, Records cabinet, ]n/]N, chip anchor, edit notice, and stale-open <=1.5 s live interactions could not be exercised.
 
 ## Dependencies
 

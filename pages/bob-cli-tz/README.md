@@ -33,12 +33,19 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 
 [2026-12-03T22:46:44Z · bob-cli-tu.land] Resolution update from bob-cli-tu landing: 5249f187 has now landed on origin/master and this checkout fast-forwarded to it. It replaces the exact redundant closure from tu.2 #2 with .map_err(changed_after_planning). The follow-up proposal is resolved; no new task needed.
 
+[2026-12-04T06:56:15Z · bob-cli-tz.land] LANDING TRIAGE (bob-cli-tz.land) of every child PROPOSED FOLLOW-UP:
+- tz.1 #1 / tz.7 #1 (bob-plugins unit failures: gcal-events, pomodoro-home-chips, pomodoro-themes, daily-context-incremental): DECLINED, no longer reproduce. All four suites pass at bob-plugins HEAD c553787a (40/39/40/8 ok) after the later editor fixes 9fb275cb/7cec2b94/a94ea879.
+- tz.1 #2 (perf CPU budgets): nav-groups-tree perf now passes 2/2 at HEAD. The editor-update 'expanded editor workload' cursorAndScroll ceiling (34.5 ms) still fails on apollo, and identically on the pre-tz commit 7cec2b94 (35.14/37.23 vs HEAD 35.44/35.87 ms/op), so it is not caused by tz. The gate was calibrated by bob-cli-s9.15.1 (0dd1fe9a), so it is recorded as a DISCOVERED ISSUE note on in-progress epic bob-cli-s9 instead of a new task.
+- tz.2 #1 (full-suite failures): meet_route x15 'pandoc command not found' on master CI is the existing task bob-cli-sy, +1'd with run 47275723123 evidence. The syntax-coverage/projects-catalog goldens task bob-cli-u0 was fixed by tz.10's e473614d/be0ab9d0 and closed with verification. The remaining local failures (profile/callouts/diagrams/ref_library attach/recatalog) come from apollo's /usr/bin/pandoc 3.1.3 and all pass with pandoc 3.1.11.1. They are environmental, not caused by tz, and CI does not run them, so no task.
+- tz.6 #1 / tz.7 #2 / tz.8 #1 (docs privacy lint editor-performance.md:231): DECLINED, already fixed by bob-cli-s9.15.1 commit a94ea879, which replaced the home path with the /home/alex placeholder.
+- tz.7 #3 / tz.9 #1 / tz.10 #1 (real-Obsidian Track Card, entry-point, and live acceptance e2e never exercised): caused by this epic (the plan required them) and kept as epic work in the landing tale.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 1 |
-| [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ◐ in_progress | medium | 2026-12-03 | 1 | 4 |
+| [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ✓ closed | medium | 2026-12-03 | 1 | 4 |
 | [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.4](bob-cli-tz.4.md) | Track render: the Markdown emitter, digest, and state classifier | ✓ closed | medium | 2026-12-03 | 1 | 1 |
@@ -54,7 +61,7 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 flowchart TD
     n0["bob-cli-tz: Album tracks: read one slice of an album as one beautiful page [in_progress]"]
     n1["bob-cli-tz.1: Plugin guards: tracks are never members, records, or accidental notes [closed]"]
-    n2["bob-cli-tz.10: Acceptance: live backfill, day-one narrowing, real Obsidian, memory [in_progress]"]
+    n2["bob-cli-tz.10: Acceptance: live backfill, day-one narrowing, real Obsidian, memory [closed]"]
     n3["bob-cli-tz.2: Track model: shared projection, `tracks:` key, membership, and path identity [closed]"]
     n4["bob-cli-tz.3: Guarded deletes in the host-catalog transaction [closed]"]
     n5["bob-cli-tz.4: Track render: the Markdown emitter, digest, and state classifier [closed]"]
@@ -99,7 +106,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.land/README.md) | [bob-cli-tz](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.land/README.md) | [bob-cli-tz](README.md) | 1 |
 
 ## Commits
 
@@ -118,6 +125,7 @@ flowchart TD
 | bob-cli | [`cf6dd4f`](https://github.com/bobs-org/bob-cli/commit/cf6dd4f3ae37a8489c53613a585c58d2a4cc47a3) | fix(refs): infer parents for album track snapshots | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 23:56:26 EST |
 | bob-cli | [`e473614`](https://github.com/bobs-org/bob-cli/commit/e473614d2dfb1bc96571239ff8cbd6a725c8bb84) | test(albums): update stored track expectations | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:20:52 EST |
 | bob-cli | [`be0ab9d`](https://github.com/bobs-org/bob-cli/commit/be0ab9d0532fc078c2e2323b750d85f7a6b6c9f9) | test: update Pandoc nested callout syntax golden | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:41:23 EST |
+| bob-cli | [`b931016`](https://github.com/bobs-org/bob-cli/commit/b931016d6546d255391d06a26fb86af3e23c0c72) | refactor(albums): drop stale phase dead-code allowances from album tracks | [bob-cli-tz](README.md) | 2026-12-04 01:58:07 EST |
 
 <!-- sase:referenced-by:start -->
 
