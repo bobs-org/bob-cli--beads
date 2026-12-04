@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md) | [bob-cli-tz](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md) | [bob-cli-tz](README.md) | 3 |
 
 ## Commits
 
@@ -129,6 +129,7 @@ flowchart TD
 | bob-cli | [`be0ab9d`](https://github.com/bobs-org/bob-cli/commit/be0ab9d0532fc078c2e2323b750d85f7a6b6c9f9) | test: update Pandoc nested callout syntax golden | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:41:23 EST |
 | bob-cli | [`b931016`](https://github.com/bobs-org/bob-cli/commit/b931016d6546d255391d06a26fb86af3e23c0c72) | refactor(albums): drop stale phase dead-code allowances from album tracks | [bob-cli-tz](README.md) | 2026-12-04 01:58:07 EST |
 | bob-plugins | [`bob-plugins@75441d4`](https://github.com/bobs-org/bob-plugins/commit/75441d4040f530c617c941448f271d6c86ce9ca3) | feat(tracks): land Track Card gaps with real-Obsidian proof | [bob-cli-tz](README.md) | 2026-12-04 02:31:30 EST |
+| bob-cli--plans | [`bob-cli--plans@eee0bcb`](https://github.com/bobs-org/bob-cli--plans/commit/eee0bcb74dd1b0116c8b40bb1d93acefd3c5a0af) | chore(plans): mark album tracks epic plan done | [bob-cli-tz](README.md) | 2026-12-04 02:32:14 EST |
 
 <!-- sase:referenced-by:start -->
 
