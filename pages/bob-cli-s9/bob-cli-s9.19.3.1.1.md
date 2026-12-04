@@ -34,3 +34,15 @@ freshness-snapshot: in bob-plugins, make freshnessSnapshotDateField represent a 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@7df35a6`](https://github.com/bobs-org/bob-plugins/commit/7df35a6309898b8b0ff71ad77128f45d94d90335) | perf(ledger): keep the freshness note cache incremental for Tasks dates | [bob-cli-s9.19.3.1.1](bob-cli-s9.19.3.1.1.md) | 2026-12-04 12:54:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.3.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->
