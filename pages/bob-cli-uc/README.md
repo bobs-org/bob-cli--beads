@@ -32,7 +32,7 @@ Opening any album track in desktop Obsidian shows exactly one Track Card in plac
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-uc.1](bob-cli-uc.1.md) | Honest stored header and additive track report fields (bob-cli) | ✓ closed | medium | 2026-12-04 | 1 | 1 |
-| [bob-cli-uc.2](bob-cli-uc.2.md) | Mount the shipped Track Card reliably in both views (bob-plugins) | ◐ in_progress | large | 2026-12-04 | 1 | 0 |
+| [bob-cli-uc.2](bob-cli-uc.2.md) | Mount the shipped Track Card reliably in both views (bob-plugins) | ✓ closed | large | 2026-12-04 | 1 | 0 |
 | [bob-cli-uc.3](bob-cli-uc.3.md) | Header polish, truthful state, and actions (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
 | [bob-cli-uc.4](bob-cli-uc.4.md) | Cabinets, rail, and body styling (bob-plugins) | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
 | [bob-cli-uc.5](bob-cli-uc.5.md) | Acceptance matrix, docs, and the glossary split | ◐ in_progress | medium | 2026-12-04 | 1 | 0 |
@@ -43,8 +43,8 @@ Opening any album track in desktop Obsidian shows exactly one Track Card in plac
 flowchart TD
     n0["bob-cli-uc: Track Card: make the shipped card own the track page, then make it beautiful [in_progress]"]
     n1["bob-cli-uc.1: Honest stored header and additive track report fields (bob-cli) [closed]"]
-    n2["bob-cli-uc.2: Mount the shipped Track Card reliably in both views (bob-plugins) [in_progress]"]
-    n3["bob-cli-uc.2.1: Make Track Card mounts and header ownership reliable [in_progress]"]
+    n2["bob-cli-uc.2: Mount the shipped Track Card reliably in both views (bob-plugins) [closed]"]
+    n3["bob-cli-uc.2.1: Make Track Card mounts and header ownership reliable [closed]"]
     n4["bob-cli-uc.2.1.1: Split the Track Card host and establish the real Obsidian harness [closed]"]
     n5["bob-cli-uc.2.1.2: Mount local-first Track Cards in Live Preview and Reading [closed]"]
     n6["bob-cli-uc.2.1.3: Absorb only verified track headers and prove the complete ownership contract [closed]"]
@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.1/README.md) | [bob-cli-uc.2.1.1](bob-cli-uc.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.2/README.md) | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 3 |
 | [bbugyi200.athena.bob-cli-uc.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.2.1.3/README.md) | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.4/README.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 0 |
@@ -94,3 +94,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@512e65b`](https://github.com/bobs-org/bob-plugins/commit/512e65b9a96c8b7fdc4b6a3814d306fb7d91f185) | fix(e2e): pass real-Obsidian Track mounts acceptance | [bob-cli-uc.2.1.2](bob-cli-uc.2.1.2.md) | 2026-12-04 08:33:25 EST |
 | bob-plugins | [`bob-plugins@7f7abc5`](https://github.com/bobs-org/bob-plugins/commit/7f7abc5af35b7d8791f1ec59e2069c50f50510d4) | feat(track-card): absorb only verified track headers and prove ownership | [bob-cli-uc.2.1.3](bob-cli-uc.2.1.3.md) | 2026-12-04 09:36:31 EST |
 | bob-plugins | [`bob-plugins@701e128`](https://github.com/bobs-org/bob-plugins/commit/701e128668a1598b3b760c2902f265dfa23e85dd) | docs(track-card): title-slot-only ownership with both fallback paths failing open | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:08:14 EST |
+| bob-cli--plans | [`bob-cli--plans@a806eab`](https://github.com/bobs-org/bob-cli--plans/commit/a806eab2ae8697298150911486aa9b2d46fc86d2) | chore(plans): mark 202612/track\_card\_ownership done after closeout verification | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:18:32 EST |

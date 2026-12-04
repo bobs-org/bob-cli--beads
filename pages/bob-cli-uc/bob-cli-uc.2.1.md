@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-uc.2](bob-cli-uc.2.md) / bob-cli-uc.2.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) · **Assignee:** `bob-cli-uc.2.1.land`
-**Created:** 2026-12-04 06:24:11 EST
+**Created:** 2026-12-04 06:24:11 EST · **Closed:** 2026-12-04 10:17:15 EST
 **Plan:** [202612/track\_card\_ownership.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card_ownership.md)
 
 <!-- sase:links:start -->
@@ -35,17 +35,20 @@ ALL PROPOSED FOLLOW-UP OUTCOMES: (1) uc.2.1.2 #2 ranker CPU clock flake corrobor
 
 REMAINING EPIC WORK: docs/track-card.md says the Live Preview fallback widget can own the header, but 249zf3 explicitly releases both frontmatter/header claims; 249zf2 does likewise for Reading body fallback. The fail-open bullet names only Reading. The recognizer paragraph also overstates verification: grammar and canonical local identity are checked, but arbitrary grammar-preserving edits are not detected, and no report/schema authenticates field display text or the tally. A small tale corrects only this documentation, verifies it, and must itself close uc.2.1, mark 202612/track_card_ownership.md done, and close parent phase uc.2 normally. It must leave outer uc and its plan to the waiting land agent. Neither uc.2.1 nor uc.2 has any epic-symbol entries. No runtime integration edit is needed; closing now would leave the inaccurate ownership reference unresolved.
 
+[2026-12-04T15:17:15Z · bob-cli-uc.2.1.land--1] Closeout tale verified: plugin npm run docs:check 449 passed and docs:inventory:check up to date; bob-cli just docs-check 450 passed; just check green (monitor vy0v6d, exit 0). docs/track-card.md correction (bob-plugins 701e1286, only change since audited 7f7abc5a, docs-only, no runtime drift): ownership requires the title-slot mount; Live Preview fallback widget and Reading body mount explicitly non-owning with fail-open covering both fallback paths; recognizer is generated-grammar plus local-identity only with no schema/report tally authentication; intact-header/edited-body distinction preserved. All three children closed (uc.2.1.1, uc.2.1.2, uc.2.1.3). Follow-ups: ranker CPU-clock flake corroborated to bob-cli-3w; writer trailer presentation routed to outer bob-cli-uc/uc.4 body polish; singleton-navigation notice filed as bob-cli-ue. No epic-symbol entries on uc.2.1; just symvision has no recipe in bob-cli or bob-plugins checkouts.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-uc.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.1.land.md) | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@701e128`](https://github.com/bobs-org/bob-plugins/commit/701e128668a1598b3b760c2902f265dfa23e85dd) | docs(track-card): title-slot-only ownership with both fallback paths failing open | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:08:14 EST |
+| bob-cli--plans | [`bob-cli--plans@a806eab`](https://github.com/bobs-org/bob-cli--plans/commit/a806eab2ae8697298150911486aa9b2d46fc86d2) | chore(plans): mark 202612/track\_card\_ownership done after closeout verification | [bob-cli-uc.2.1](bob-cli-uc.2.1.md) | 2026-12-04 10:18:32 EST |
 
 <!-- sase:referenced-by:start -->
 
