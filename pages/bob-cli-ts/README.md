@@ -104,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.6.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md) | [bob-cli-ts](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md) | [bob-cli-ts](README.md) | 3 |
 
 ## Commits
 
@@ -117,6 +117,7 @@ flowchart TD
 | bob-cli | [`4a36fbf`](https://github.com/bobs-org/bob-cli/commit/4a36fbfe9fa3e042268f0377d7046128a91d50a5) | feat(highlights): wire album create integration through create and overwrite | [bob-cli-ts.5](bob-cli-ts.5.md) | 2026-12-03 15:32:29 EST |
 | bob-cli | [`b21a899`](https://github.com/bobs-org/bob-cli/commit/b21a899505063cfcca39f1a6feb616b4802ccb95) | test(note-snapshot): refresh stale album-edition expectations | [bob-cli-ts](README.md) | 2026-12-03 19:09:04 EST |
 | bob-cli | [`5c3d17e`](https://github.com/bobs-org/bob-cli/commit/5c3d17ebf85ceff34f660fa4b2d3050103ea5ad0) | feat(albums): finish album editions acceptance defects and land bob-cli-ts | [bob-cli-ts](README.md) | 2026-12-03 20:32:13 EST |
+| bob-cli--plans | [`bob-cli--plans@7f6937e`](https://github.com/bobs-org/bob-cli--plans/commit/7f6937ed8ee6e2f494cfc0ba646875e7436645f4) | docs(plans): mark album reading editions done | [bob-cli-ts](README.md) | 2026-12-03 20:32:51 EST |
 
 <!-- sase:referenced-by:start -->
 
