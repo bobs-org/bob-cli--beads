@@ -38,7 +38,7 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tz.1](bob-cli-tz.1.md) | Plugin guards: tracks are never members, records, or accidental notes | ✓ closed | small | 2026-12-03 | 1 | 1 |
-| [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ◐ in_progress | medium | 2026-12-03 | 1 | 3 |
+| [bob-cli-tz.10](bob-cli-tz.10.md) | Acceptance: live backfill, day-one narrowing, real Obsidian, memory | ◐ in_progress | medium | 2026-12-03 | 1 | 4 |
 | [bob-cli-tz.2](bob-cli-tz.2.md) | Track model: shared projection, \`tracks:\` key, membership, and path identity | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.3](bob-cli-tz.3.md) | Guarded deletes in the host-catalog transaction | ✓ closed | small | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.4](bob-cli-tz.4.md) | Track render: the Markdown emitter, digest, and state classifier | ✓ closed | medium | 2026-12-03 | 1 | 1 |
@@ -90,7 +90,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-tz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.1/README.md) | [bob-cli-tz.1](bob-cli-tz.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 3 |
+| [bbugyi200.apollo.bob-cli-tz.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.10.md) | [bob-cli-tz.10](bob-cli-tz.10.md) | 4 |
 | [bbugyi200.apollo.bob-cli-tz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.2/README.md) | [bob-cli-tz.2](bob-cli-tz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.3/README.md) | [bob-cli-tz.3](bob-cli-tz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.4/README.md) | [bob-cli-tz.4](bob-cli-tz.4.md) | 1 |
@@ -117,6 +117,7 @@ flowchart TD
 | bob-cli | [`6b8ccba`](https://github.com/bobs-org/bob-cli/commit/6b8ccba851d2277fb6c99251d856363fb38f2f53) | docs(memory): document album tracks | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 22:46:47 EST |
 | bob-cli | [`cf6dd4f`](https://github.com/bobs-org/bob-cli/commit/cf6dd4f3ae37a8489c53613a585c58d2a4cc47a3) | fix(refs): infer parents for album track snapshots | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-03 23:56:26 EST |
 | bob-cli | [`e473614`](https://github.com/bobs-org/bob-cli/commit/e473614d2dfb1bc96571239ff8cbd6a725c8bb84) | test(albums): update stored track expectations | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:20:52 EST |
+| bob-cli | [`be0ab9d`](https://github.com/bobs-org/bob-cli/commit/be0ab9d0532fc078c2e2323b750d85f7a6b6c9f9) | test: update Pandoc nested callout syntax golden | [bob-cli-tz.10](bob-cli-tz.10.md) | 2026-12-04 00:41:23 EST |
 
 <!-- sase:referenced-by:start -->
 
