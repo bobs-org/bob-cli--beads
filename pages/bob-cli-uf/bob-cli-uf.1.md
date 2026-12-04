@@ -19,7 +19,7 @@ bob: swap the item-start dispatch so `.` reaches route_item_start and `\` reache
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uf.2](bob-cli-uf.2.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-uf.2](bob-cli-uf.2.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
