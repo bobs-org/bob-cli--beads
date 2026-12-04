@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-uc](README.md) / bob-cli-uc.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ju](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ju.md) · **Assignee:** `bob-cli-uc.5` · **Size:** medium
-**Created:** 2026-12-04 06:15:18 EST
+**Created:** 2026-12-04 06:15:18 EST · **Closed:** 2026-12-04 15:53:08 EST
 **Plan:** [202612/track\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_card.md)
 
 ## Description
 
 acceptance: run the full real-Obsidian matrix over the representative track set in both themes, attach screenshots, finish the plugin and bob-cli docs, deploy with `bob plugins sync`, and apply the approved glossary and decision memory changes.
+
+## Notes
+
+[2026-12-04T20:53:08Z · bob-cli-uc.5] Acceptance matrix green in real Obsidian on both themes (acceptance suite 46/46 light + 46/46 dark, realBob workspace 0.6.0): long-title, empty, 88-record, emoji-less tag-icon tile, 16-choice rail, narrow 360px, 200% zoom, keyboard-only cabinet toggle, vault unchanged; 10 screenshots + 2 JSON reports attached as artifacts. Fixed e2e stray-probe H2-ink false positive (ownership re-passes 134/134), 336 related unit tests green, both docs gates pass, track-card/cabinets/albums/records.md consistent with cross-links, approved glossary split applied + memory republished (no decision edits), bob plugins sync clean, no epic symbols left.
 
 ## Dependencies
 
@@ -19,4 +23,10 @@ acceptance: run the full real-Obsidian matrix over the representative track set 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0af091a`](https://github.com/bobs-org/bob-cli/commit/0af091a405836f73a03d88c2b8305d3d94c2922a) | docs(memory): publish glossary split with cross-links | [bob-cli-uc.5](bob-cli-uc.5.md) | 2026-12-04 15:54:18 EST |
