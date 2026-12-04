@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-ts
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ji](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ji.md) · **Assignee:** `bob-cli-ts.land`
-**Created:** 2026-12-03 10:56:53 EST
+**Created:** 2026-12-03 10:56:53 EST · **Closed:** 2026-12-03 20:30:33 EST
 **Plan:** [202612/album\_reading\_editions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_reading_editions.md)
 
 <!-- sase:links:start -->
@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-u0][2] | Active epic owning the adjacent serializer-contract, pandoc_maps, and album index_by golden failures in the same note_snapshot module |
 | related | [bead:bob-cli-u5][3] | Album editions epic extended this gate to render albums; its acceptance needs the gate to pass |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_reading_editions.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-u0/README.md
@@ -57,6 +57,8 @@ PROPOSED FOLLOW-UP outcomes:
 - Plan "Out of scope" pre-existing glitches: `-S` help says exit 2 but code exits 1 -> new task bob-cli-u6; vault-note -f overwrite stores pre-asset projected Markdown -> new task bob-cli-u7. Other out-of-scope ideas (print: key, records.json, ref show summary/source_note JSON, cross-day 0-highlight overwrite, inlining albums into project snapshots) declined: speculative features with no demand surfaced during acceptance.
 Integration: bob-cli-tz.2 (bdfd8566f) already moved the record-field projection/chrome pass into albums::projection and note_snapshot/album.rs consumes it; no duplicate or conflict to undo. The tale's field-link fix lands in that shared module, so coordinate with active epic bob-cli-tz.
 
+[2026-12-04T01:30:33Z · bob-cli-ts.land] Album editions finish: fixed acceptance defects, live gate passes, eat regrouped, zettel regenerated. Fixes: (1) source arrow kept out of same-album rewrite, appended after (unit: no meta links to own anchor; PDF: >=1 Obsidian URI per record, titles earn no return pill); (2) MetaText projected via edition-body pipeline with record identity (labels, URIs with fragments, same-album->internal, no raw [[ or ^ outside code; synthetic district covers aliased block-fragment + same-album); (3) legacy intro chrome removed conservatively (empty Records heading, Schema line for noun, teaching/.base sentences; keeps Categories and Related; near-miss stays; counted in walk lines, surfaced in omitted when non-zero; docs sentence added); (4) kicker uses parent display title (frontmatter/H1/humanized; sase_blog with no title -> SASE BLOG); (5) group opener needspace 12 + nopagebreak, subgroup needspace 4 + nopagebreak, row path adds no break (profile orphan test with many rows, per-page pdftotext asserts no trailing kicker/heading/subgroup); (6) rows reserve 2 lines (not 7), hairline 4->2pt, meta leading 11.5->10.5 and end 1->0pt (TV 4->2p, podcasts 4->3p, eat 21->15p, movies 3->2p, subs 10->8p); (7) gate scratch_render=gate (BOB_NOW next-day retry, logged and counted, never -f) plus --albums-only (root albums only, skips area/project and dry runs, keeps vault-status/Type3; gate_test covers both). Verification: cargo fmt clean, clippy clean, docs-check 450 passed, check-scripts gate-test ok (only known install_ui bob-cli-rf failure), album lib 24 passed, profile synthetic + orphan passed, u0 goldens fail as allowed (syntax_coverage, projects_catalog). Album gate --albums-only exit 0: 7 albums (adventures 10p, eat 15p, movies 2p, podcasts 3p, zettel 16p, subs 8p, tv 2p), 0 render/dry failures, 0 missing-glyph/overfull/Type3/raw-residue/false warnings, 1 render date fallback (same-day zettel), vault clean. Inspected all 53+ pages via pdftotext (kicker SASE BLOG, dek, no chrome, contents complete, claims/Notes print, arrows Obsidian, no self-pills/orphans, dense). eat_order=category applied via props update + albums sync (check clean, index groups by category, scratch eat groups by category). Zettel stem sase_blog_zettel_261203 via -f overwrite on 2026-12-03 with 0 annotations (dry-run -d -f overwrite previewed, real overwrite committed d097acd, show reports ready, 16p installed PDF spot-checked). ^ref-sase-blog-zettel-261203 now stale and his to cancel; old reading task kept per plan. Mac checklist pending with Bryan: open edition in Highlights and select wrapped claim; annotate across page break; follow Contents, same-album jump + return pill, and arrow into Obsidian; let scan sync back. Land triage: epic note #5. No memory edited, no Cargo.toml/CHANGELOG, no !.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -72,7 +74,7 @@ Integration: bob-cli-tz.2 (bdfd8566f) already moved the record-field projection/
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-ts: Album editions: `bob ref create` compiles every record into one beautiful reading PDF [in_progress]"]
+    n0["bob-cli-ts: Album editions: `bob ref create` compiles every record into one beautiful reading PDF [closed]"]
     n1["bob-cli-ts.1: Snapshot engine: breakable boxes, escapes, clip tripwire, clean footer [closed]"]
     n2["bob-cli-ts.2: Album edition model: membership, grouping, typed fields, chrome removal [closed]"]
     n3["bob-cli-ts.3: Print profile: album edition typography in note.lua and note.tex [closed]"]
@@ -102,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.6.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.land/README.md) | [bob-cli-ts](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md) | [bob-cli-ts](README.md) | 2 |
 
 ## Commits
 
@@ -114,6 +116,7 @@ flowchart TD
 | bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | [bob-cli-ts.4](bob-cli-ts.4.md) | 2026-12-03 14:26:34 EST |
 | bob-cli | [`4a36fbf`](https://github.com/bobs-org/bob-cli/commit/4a36fbfe9fa3e042268f0377d7046128a91d50a5) | feat(highlights): wire album create integration through create and overwrite | [bob-cli-ts.5](bob-cli-ts.5.md) | 2026-12-03 15:32:29 EST |
 | bob-cli | [`b21a899`](https://github.com/bobs-org/bob-cli/commit/b21a899505063cfcca39f1a6feb616b4802ccb95) | test(note-snapshot): refresh stale album-edition expectations | [bob-cli-ts](README.md) | 2026-12-03 19:09:04 EST |
+| bob-cli | [`5c3d17e`](https://github.com/bobs-org/bob-cli/commit/5c3d17ebf85ceff34f660fa4b2d3050103ea5ad0) | feat(albums): finish album editions acceptance defects and land bob-cli-ts | [bob-cli-ts](README.md) | 2026-12-03 20:32:13 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -123,12 +126,14 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ts.3][1] | need epic scope and plan | 1 |
 | read-by | [agent:bob-cli-ts.5][2] | parent epic context | 1 |
-| read-by | [agent:bob-cli-tu.land][3] | Need causal ownership and latest resolution of proposed Pandoc snapshot failures | 1 |
-| read-by | [agent:bob-cli-tv.land][4] | Check whether the album editions epic is causally linked to note_snapshot golden test failures | 3 |
+| read-by | [agent:bob-cli-ts.land][3] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-tu.land][4] | Need causal ownership and latest resolution of proposed Pandoc snapshot failures | 1 |
+| read-by | [agent:bob-cli-tv.land][5] | Check whether the album editions epic is causally linked to note_snapshot golden test failures | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
 
 <!-- sase:referenced-by:end -->

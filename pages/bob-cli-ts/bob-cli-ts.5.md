@@ -45,7 +45,9 @@ album_create: wire album editions through create and overwrite. Adds a post-rend
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ts.5][1] | check notes and remaining work | 2 |
+| read-by | [agent:bob-cli-ts.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md
 
 <!-- sase:referenced-by:end -->
