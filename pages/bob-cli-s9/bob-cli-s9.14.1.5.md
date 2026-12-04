@@ -22,6 +22,18 @@ command-chip: use command-run and sequence events to start and stop status-chip 
 - **Depends on:** [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) ✓ · ⧖ 2026-12-01
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.14.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@85c49bf`](https://github.com/bobs-org/bob-plugins/commit/85c49bfffb6eaa66401e3d67236400a8b65275fc) | feat(bob-command-mode): poll the status chip only while a run is live | [bob-cli-s9.14.1.5](bob-cli-s9.14.1.5.md) | 2026-12-02 00:58:33 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -27,13 +27,14 @@ plugins-retire: add a retired-plugins manifest to bob-plugins and teach bob plug
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.6.md) | [bob-cli-s9.6](bob-cli-s9.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:29:47 EST |
+| bob-plugins | [`bob-plugins@749e4ee`](https://github.com/bobs-org/bob-plugins/commit/749e4eee5cf29f9498e24e155ee8aaa167f453a6) | feat(plugins): list bob-copy-chips in retired-plugins.json | [bob-cli-s9.6](bob-cli-s9.6.md) | 2026-11-30 11:30:37 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -44,12 +44,13 @@ Landing tale plan:202612/s9_14_1_landing_background_fixes.md on the uncommitted 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.land.md) | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.14.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.land.md) | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-plugins | [`bob-plugins@cc25d83`](https://github.com/bobs-org/bob-plugins/commit/cc25d8315cdd22ea48503fb2da26bdff72603f37) | fix(bob-ledger-tools): repaint plan blocks and catch up midnight ticks | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 2026-12-02 04:53:26 EST |
 | bob-cli--plans | [`bob-cli--plans@c049c40`](https://github.com/bobs-org/bob-cli--plans/commit/c049c40a83bf34cf85c29b1f7a64c3f96694cd2f) | chore(plans): mark plugin-background epic and landing tale done | [bob-cli-s9.14.1](bob-cli-s9.14.1.md) | 2026-12-02 04:54:51 EST |
 
 <!-- sase:referenced-by:start -->

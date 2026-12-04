@@ -74,13 +74,18 @@ HANDOFF: the child epic's land agent closes the child, then resumes here. It ver
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-plugins | [`bob-plugins@d226213`](https://github.com/bobs-org/bob-plugins/commit/d22621323c9387b6e7aedb4a4545a327c2c113f9) | fix(editor-acceptance): guard chip reuse and strengthen viewport probe | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 18:58:24 EST |
+| bob-plugins | [`bob-plugins@44a2684`](https://github.com/bobs-org/bob-plugins/commit/44a268404982eafa13569c5730cdcb2fbaa21a85) | fix(e2e): assert viewport-visible Dataview fields | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:08:42 EST |
+| bob-plugins | [`bob-plugins@0682f35`](https://github.com/bobs-org/bob-plugins/commit/0682f359526e6c5cd6c77d49ba618926953c227a) | fix(plugins): repair editor viewport acceptance probes | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:36:02 EST |
 | bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 19:45:46 EST |
+| bob-plugins | [`bob-plugins@67a4518`](https://github.com/bobs-org/bob-plugins/commit/67a4518dc7ebd2a4bbec7d06565a167582c7a607) | fix(plugins): stabilize editor viewport acceptance | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:01:01 EST |
+| bob-plugins | [`bob-plugins@13e52c5`](https://github.com/bobs-org/bob-plugins/commit/13e52c5fe85894b44bf62ec902ab7fdbbd02d2f0) | fix(e2e): restore viewport after selection settles | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-02 20:33:08 EST |
 | bob-cli | [`a9739ea`](https://github.com/bobs-org/bob-cli/commit/a9739ea08ece404e25339cefbd0ca0102d107a11) | chore(native): drop the redundant vault\_cache path attribute | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 2026-12-03 06:53:33 EST |
 
 <!-- sase:referenced-by:start -->

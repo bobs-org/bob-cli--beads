@@ -22,6 +22,18 @@ freshness: retain per-note rows and evaluated results, invalidate changed inputs
 - **Depends on:** [bob-cli-s9.16.1.1](bob-cli-s9.16.1.1.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ✓ · ⧖ 2026-12-01
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.16.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@4e45d0c`](https://github.com/bobs-org/bob-plugins/commit/4e45d0c5133f80ab77a5f0be74ffd90650280206) | feat(ledger-tools): reuse freshness evals for unchanged notes | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 2026-12-01 20:54:32 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

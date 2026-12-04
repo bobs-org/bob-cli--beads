@@ -24,6 +24,18 @@ navigation: integrate warm candidates into dependency recovery and dependency an
 - **Depends on:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ✓ · ⧖ 2026-12-01
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.16.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ddcd116`](https://github.com/bobs-org/bob-plugins/commit/ddcd116b2b14871132b25b96dabd3828efaf6fbd) | feat(nav): integrate warm candidates into dependency recovery and stage fallbacks | [bob-cli-s9.16.1.3](bob-cli-s9.16.1.3.md) | 2026-12-01 21:03:24 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

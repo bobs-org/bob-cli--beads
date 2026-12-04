@@ -56,6 +56,18 @@ Sanitized artifacts (privacy flags all false): baseline-replay JSON file:explici
 - **Depends on:** [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) ✓ · ⧖ 2026-12-01
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@7f8543e`](https://github.com/bobs-org/bob-plugins/commit/7f8543e74f86ea86693cd6310248e9f438805a2d) | test(perf): pin navigation warm inventory to zero body reads | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 2026-12-01 23:47:53 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

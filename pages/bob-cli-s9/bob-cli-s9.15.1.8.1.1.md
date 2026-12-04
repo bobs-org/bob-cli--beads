@@ -36,7 +36,14 @@ PROPOSED FOLLOW-UP: Diagnose why the real-Obsidian probe DOM wait finds a `.bob-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@429a33d`](https://github.com/bobs-org/bob-plugins/commit/429a33de8561adb484623c0faf2f712be125aa02) | test(plugins): add real Obsidian viewport acceptance | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2026-12-02 07:17:55 EST |
+| bob-plugins | [`bob-plugins@513c694`](https://github.com/bobs-org/bob-plugins/commit/513c694198e6274be65c01b6a2474bb95d1320a7) | fix(editor-viewport): use parser-compatible bank heading | [bob-cli-s9.15.1.8.1.1](bob-cli-s9.15.1.8.1.1.md) | 2026-12-02 07:38:41 EST |
 
 <!-- sase:referenced-by:start -->
 
