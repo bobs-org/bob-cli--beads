@@ -32,3 +32,15 @@ bob: swap the item-start dispatch so `.` reaches route_item_start and `\` reache
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b6c3fdb`](https://github.com/bobs-org/bob-cli/commit/b6c3fdbb303fc5b1d06f8ed4f2fe692b3a82c5c4) | feat(capture): type @ from an item-start dot and # from an item-start backslash | [bob-cli-uf.1](bob-cli-uf.1.md) | 2026-12-04 13:26:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uf.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uf.1/README.md
+
+<!-- sase:referenced-by:end -->

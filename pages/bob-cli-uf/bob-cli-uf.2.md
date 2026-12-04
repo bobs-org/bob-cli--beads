@@ -19,4 +19,10 @@ mac: flip fake-bob, fixtures, tests, comments, and mounted docs to the restored 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-uf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uf.2/README.md) | [bob-cli-uf.2](bob-cli-uf.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-uf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uf.2.md) | [bob-cli-uf.2](bob-cli-uf.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@36ddf4e`](https://github.com/bobs-org/bob-mac-capture/commit/36ddf4ed2102bfacf10700a7c8ed85faeb1d02cc) | feat(mac-capture): document and test item-start . for @ and \\ for # | [bob-cli-uf.2](bob-cli-uf.2.md) | 2026-12-04 13:55:09 EST |
