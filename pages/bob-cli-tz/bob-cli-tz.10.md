@@ -13,7 +13,7 @@ acceptance: add the `track.md` type note and day-one `tracks:` narrowing, backfi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-tz.9](bob-cli-tz.9.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.9](bob-cli-tz.9.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

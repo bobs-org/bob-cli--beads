@@ -46,7 +46,7 @@ Every declared value of an album's Choices fields gets a bob-owned, read-only Ma
 | [bob-cli-tz.6](bob-cli-tz.6.md) | \`bob albums sync\` writes tracks; list and check report them | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.7](bob-cli-tz.7.md) | Track Card: the property card, members cabinet, rail, and record styling | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tz.8](bob-cli-tz.8.md) | Track UX: open the record, edit guard, stale-on-open refresh, Restore | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-tz.9](bob-cli-tz.9.md) | Entry points: Tracks cabinet, record chips, schema chips, index headings | ◐ in_progress | medium | 2026-12-03 | 1 | 0 |
+| [bob-cli-tz.9](bob-cli-tz.9.md) | Entry points: Tracks cabinet, record chips, schema chips, index headings | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 
 ## Lineage
 
@@ -62,7 +62,7 @@ flowchart TD
     n7["bob-cli-tz.6: `bob albums sync` writes tracks; list and check report them [closed]"]
     n8["bob-cli-tz.7: Track Card: the property card, members cabinet, rail, and record styling [closed]"]
     n9["bob-cli-tz.8: Track UX: open the record, edit guard, stale-on-open refresh, Restore [closed]"]
-    n10["bob-cli-tz.9: Entry points: Tracks cabinet, record chips, schema chips, index headings [in_progress]"]
+    n10["bob-cli-tz.9: Entry points: Tracks cabinet, record chips, schema chips, index headings [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-tz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md) | [bob-cli-tz.6](bob-cli-tz.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md) | [bob-cli-tz.7](bob-cli-tz.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md) | [bob-cli-tz.8](bob-cli-tz.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-tz.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.9/README.md) | [bob-cli-tz.9](bob-cli-tz.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-tz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.land/README.md) | [bob-cli-tz](README.md) | 0 |
 
 ## Commits
@@ -113,6 +113,7 @@ flowchart TD
 | bob-cli | [`410ab89`](https://github.com/bobs-org/bob-cli/commit/410ab8984574db5a362215922ac00f3e16bf7efe) | feat(albums): sync stored track projections and reporting | [bob-cli-tz.6](bob-cli-tz.6.md) | 2026-12-03 20:36:49 EST |
 | bob-plugins | [`bob-plugins@70f4eb1`](https://github.com/bobs-org/bob-plugins/commit/70f4eb100a44264a0724d97e240dc4e0b61feb8e) | feat(bob-plugins): paint the Track Card for stored album tracks | [bob-cli-tz.7](bob-cli-tz.7.md) | 2026-12-03 21:05:12 EST |
 | bob-plugins | [`bob-plugins@426ff11`](https://github.com/bobs-org/bob-plugins/commit/426ff11b5362c336c55cd300a4715465bca03f71) | feat(track-card): add track record UX and restore | [bob-cli-tz.8](bob-cli-tz.8.md) | 2026-12-03 21:45:50 EST |
+| bob-plugins | [`bob-plugins@c553787`](https://github.com/bobs-org/bob-plugins/commit/c553787a94e4b0cab4caa876fa9829bd982531ec) | feat(tracks): add Tracks cabinet and track entry-point links | [bob-cli-tz.9](bob-cli-tz.9.md) | 2026-12-03 22:20:55 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -20,7 +20,7 @@ track_card_ux: add the open-record-at-this-section command, the first-edit notic
 ## Dependencies
 
 - **Depends on:** [bob-cli-tz.7](bob-cli-tz.7.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.9](bob-cli-tz.9.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.9](bob-cli-tz.9.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -33,3 +33,15 @@ track_card_ux: add the open-record-at-this-section command, the first-edit notic
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@426ff11`](https://github.com/bobs-org/bob-plugins/commit/426ff11b5362c336c55cd300a4715465bca03f71) | feat(track-card): add track record UX and restore | [bob-cli-tz.8](bob-cli-tz.8.md) | 2026-12-03 21:45:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.8][1] | Confirm the verified completion and recorded clean-base docs follow-up before closing this phase | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.8/README.md
+
+<!-- sase:referenced-by:end -->
