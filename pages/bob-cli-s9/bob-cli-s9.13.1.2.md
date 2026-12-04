@@ -19,18 +19,6 @@ budgets: add checked-in bundle ceilings and a synthetic editor-update CPU gate t
 
 - **Blocks:** [bob-cli-s9.13.1.3](bob-cli-s9.13.1.3.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@3494568`](https://github.com/bobs-org/bob-plugins/commit/349456833baf38284905495c3263cbeb93cfde46) | feat(perf): enforce plugin bundle ceilings and synthetic editor-update CPU budgets | [bob-cli-s9.13.1.2](bob-cli-s9.13.1.2.md) | 2026-11-30 10:59:35 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

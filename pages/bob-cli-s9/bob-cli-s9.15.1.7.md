@@ -24,13 +24,7 @@ card-hosts: bound the remaining card, catalog, heading, banner, and editor-host 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@db304fa`](https://github.com/bobs-org/bob-plugins/commit/db304fafef2cdd23aefa3277ecc01536679c1b5a) | perf(ledger-tools): rebuild record sheet only on walk-line reveal crossings | [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) | 2026-12-01 19:35:48 EST |
+| [bbugyi200.athena.bob-cli-s9.15.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | [bob-cli-s9.15.1.7](bob-cli-s9.15.1.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

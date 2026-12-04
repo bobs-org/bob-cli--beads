@@ -63,27 +63,12 @@ Fidelity audit against current HEAD: the source now uses a real timed Quick Swit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 16 |
+| [bbugyi200.athena.bob-cli-s9.13.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@b9f2168`](https://github.com/bobs-org/bob-plugins/commit/b9f21686245a22bd97d2b6f33bbd6d2a883cb340) | feat(perf): repair Obsidian profiler and repeat harness | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:03:01 EST |
-| bob-plugins | [`bob-plugins@9a9b795`](https://github.com/bobs-org/bob-plugins/commit/9a9b7957ffe31f162b20afbc5fceb2c7c87eafe1) | fix(perf): wait for quick-switcher result to settle | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:18:57 EST |
-| bob-plugins | [`bob-plugins@2b9fb27`](https://github.com/bobs-org/bob-plugins/commit/2b9fb2747b704cf7c61b51b4a479b87eb4860b4c) | fix(perf): verify quick-switcher query before selection | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:27:22 EST |
-| bob-plugins | [`bob-plugins@da8152b`](https://github.com/bobs-org/bob-plugins/commit/da8152b77488ce8c9686baebac5c0ac5d6af17b8) | fix(perf): diagnose synthetic Obsidian gesture routes | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:45:09 EST |
-| bob-plugins | [`bob-plugins@4a263bc`](https://github.com/bobs-org/bob-plugins/commit/4a263bc96aa2ac8217f5c8594ef49db96d19dada) | fix(perf): forward opt-in smoke key diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 04:54:36 EST |
-| bob-plugins | [`bob-plugins@703b9ff`](https://github.com/bobs-org/bob-plugins/commit/703b9ffae2f096a44ac3d6ef8e00f07eb0b8e8ed) | fix(perf): bind Ctrl+Enter in profiler fixture | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 05:04:05 EST |
-| bob-plugins | [`bob-plugins@4004379`](https://github.com/bobs-org/bob-plugins/commit/40043799e8226b532022f4b9612130ce439dc8e6) | fix(perf): make scratch Quick Switcher binding deterministic | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:20:59 EST |
-| bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
-| bob-plugins | [`bob-plugins@8e7cf97`](https://github.com/bobs-org/bob-plugins/commit/8e7cf978d728e45dc9875426e138827824c52bb4) | fix(perf): enable switcher in scratch vault | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:12:00 EST |
-| bob-plugins | [`bob-plugins@449f1cb`](https://github.com/bobs-org/bob-plugins/commit/449f1cb0d230deb79291544b10cce9a560af2be1) | fix(perf): allow Quick Switcher dispatch on large vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:22:08 EST |
-| bob-plugins | [`bob-plugins@2df14ea`](https://github.com/bobs-org/bob-plugins/commit/2df14ea9239ec40a38a84000d076146fe7c5261e) | fix(obsidian-perf): send virtual key codes for named keys | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 07:47:21 EST |
-| bob-plugins | [`bob-plugins@1bae5e9`](https://github.com/bobs-org/bob-plugins/commit/1bae5e950da0e49a1ba5bbcadf3447eaa94a6a99) | fix(perf): seed the task-close hotkey in scratch vaults | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 08:03:31 EST |
-| bob-plugins | [`bob-plugins@c1246c0`](https://github.com/bobs-org/bob-plugins/commit/c1246c04f594fc4aaeb0c6c0bea0ceb15493ecf4) | fix(perf): record concurrent live-vault edits instead of failing the profile | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 09:05:48 EST |
-| bob-plugins | [`bob-plugins@156169c`](https://github.com/bobs-org/bob-plugins/commit/156169c9ecf2ec292925f95ff290bd4121591573) | fix(perf): share one step budget between profiler input and postcondition | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 10:38:24 EST |
-| bob-plugins | [`bob-plugins@4518975`](https://github.com/bobs-org/bob-plugins/commit/4518975a97c61428de5cd1e3dc14013b435df167) | fix(perf): probe plugin source dirtiness outside the profiler sandbox | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 13:35:47 EST |
 | bob-cli--plans | [`bob-cli--plans@f0f7a84`](https://github.com/bobs-org/bob-cli--plans/commit/f0f7a841b443decce7d03a9e298608427e5d7ba2) | chore(plans): mark obsidian performance harness plan done | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 16:38:25 EST |
 
 <!-- sase:referenced-by:start -->

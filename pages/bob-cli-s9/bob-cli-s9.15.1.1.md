@@ -34,13 +34,7 @@ editor-core: establish shared visible-line facts, document-fact caching, selecti
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.1.md) | [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@33b4bfe`](https://github.com/bobs-org/bob-plugins/commit/33b4bfe162758e54f8ede8bfdbf69df697ba6576) | perf(editor): share facts and update priority marks incrementally | [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) | 2026-12-01 17:57:28 EST |
+| [bbugyi200.athena.bob-cli-s9.15.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.1.md) | [bob-cli-s9.15.1.1](bob-cli-s9.15.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

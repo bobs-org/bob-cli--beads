@@ -82,13 +82,7 @@ PROPOSED FOLLOW-UP: retry matched baseline 52934af1 versus final gesture matrice
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.3.md) | [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@c929ef4`](https://github.com/bobs-org/bob-plugins/commit/c929ef4b5859b5a6e38a694f5644a683d7a6de23) | feat(perf): compare gesture matrices across plugin checkouts | [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) | 2026-12-02 09:50:27 EST |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.3.md) | [bob-cli-s9.15.1.8.1.3](bob-cli-s9.15.1.8.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

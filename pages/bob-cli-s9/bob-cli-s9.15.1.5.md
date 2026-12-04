@@ -26,13 +26,7 @@ link-marks: migrate dependency, BLOCKS, relation, block-fold, task-link, frees, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@d9f08fb`](https://github.com/bobs-org/bob-plugins/commit/d9f08fb55e0bfc715fd66172e27288eb67caad73) | feat(ledger-tools): share visible editor mark facts | [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) | 2026-12-01 20:38:27 EST |
+| [bbugyi200.athena.bob-cli-s9.15.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | [bob-cli-s9.15.1.5](bob-cli-s9.15.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

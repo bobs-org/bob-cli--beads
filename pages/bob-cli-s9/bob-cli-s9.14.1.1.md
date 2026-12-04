@@ -51,19 +51,6 @@ Sanitized snapshots: file:explicit:55947a093f169e3f3281f396 (JSON) and file:expl
 
 - **Blocks:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ✓ · ⧖ 2026-12-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.1.md) | [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@88bae8e`](https://github.com/bobs-org/bob-plugins/commit/88bae8e1d685411d59f9215eb271a00e6822ab90) | feat(perf): add focused background startup profiling | [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) | 2026-12-01 17:27:15 EST |
-| bob-plugins | [`bob-plugins@e192201`](https://github.com/bobs-org/bob-plugins/commit/e19220198b0eb22c0249e15c070093ab54e7f2d4) | test(perf): align dependency hotkey assertion with fix | [bob-cli-s9.14.1.1](bob-cli-s9.14.1.1.md) | 2026-12-01 17:59:34 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

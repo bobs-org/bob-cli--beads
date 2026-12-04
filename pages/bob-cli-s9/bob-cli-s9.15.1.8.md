@@ -134,16 +134,7 @@ DEPLOY-EVIDENCE ACCEPTANCE SUMMARY (phase bob-cli-s9.15.1.8.1.5.4, 2026-12-03)
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 4 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@027874c`](https://github.com/bobs-org/bob-plugins/commit/027874c055fb90d1153938fb73f2c31cce67af17) | test(perf): expand editor acceptance coverage | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-01 21:32:31 EST |
-| bob-plugins | [`bob-plugins@5c73a03`](https://github.com/bobs-org/bob-plugins/commit/5c73a03db8809d38b89c100fdddf813f98e405ae) | build(task-status-cycler): refresh generated warm candidate bundle | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-01 21:50:15 EST |
-| bob-plugins | [`bob-plugins@b39442f`](https://github.com/bobs-org/bob-plugins/commit/b39442f3d760827b064cce30af7b83fa88abf69c) | perf(editor): calibrate measured update budgets | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-02 01:00:07 EST |
-| bob-plugins | [`bob-plugins@cdba25d`](https://github.com/bobs-org/bob-plugins/commit/cdba25d6de3c7799e84b6b12f1509a8efd208aa7) | fix(perf): wait for a clean metadata index before profiler gestures | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 2026-12-02 06:49:16 EST |
+| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

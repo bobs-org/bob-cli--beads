@@ -54,15 +54,3 @@ background-acceptance: compare matched baseline and final profiles, enforce oper
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.14.1.6](bob-cli-s9.14.1.6.md) ✓ · ⧖ 2026-12-01
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.1.7.md) | [bob-cli-s9.14.1.7](bob-cli-s9.14.1.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@a6fad5c`](https://github.com/bobs-org/bob-plugins/commit/a6fad5cd8017033474eb41d7ea7f6c7d078cfb56) | test(plugins): match background profiles and enforce CPU budgets | [bob-cli-s9.14.1.7](bob-cli-s9.14.1.7.md) | 2026-12-02 02:53:49 EST |

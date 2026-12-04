@@ -22,18 +22,6 @@ relation-publish: keep chunked relation reads but suppress scan-only intermediat
 - **Depends on:** [bob-cli-s9.14.1.2](bob-cli-s9.14.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.14.1.4](bob-cli-s9.14.1.4.md) ✓ · ⧖ 2026-12-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@33490e2`](https://github.com/bobs-org/bob-plugins/commit/33490e2e64e2d69011af008809572895b8f1be5a) | perf(ledger-tools): publish the initial relation scan once | [bob-cli-s9.14.1.3](bob-cli-s9.14.1.3.md) | 2026-12-02 00:23:22 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -22,19 +22,6 @@ cycler: integrate warm candidates into 120, 130, and 135 identity, reference, re
 - **Depends on:** [bob-cli-s9.16.1.2](bob-cli-s9.16.1.2.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) ✓ · ⧖ 2026-12-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.16.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ecefecb`](https://github.com/bobs-org/bob-plugins/commit/ecefecbdaf8a59f4f0759e73426e00f7d04631a6) | feat(task-status-cycler): integrate warm candidate discovery | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2026-12-01 21:06:15 EST |
-| bob-plugins | [`bob-plugins@4f3e79e`](https://github.com/bobs-org/bob-plugins/commit/4f3e79eb17b1fb6ecec821b8d78ae2c355b612b0) | fix(task-status-cycler): wire successor offer close handling | [bob-cli-s9.16.1.4](bob-cli-s9.16.1.4.md) | 2026-12-01 22:01:34 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
