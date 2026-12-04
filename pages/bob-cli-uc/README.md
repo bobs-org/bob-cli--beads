@@ -106,7 +106,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-uc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.3/README.md) | [bob-cli-uc.3](bob-cli-uc.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-uc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.4.md) | [bob-cli-uc.4](bob-cli-uc.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-uc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md) | [bob-cli-uc.5](bob-cli-uc.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md) | [bob-cli-uc](README.md) | 3 |
+| [bbugyi200.athena.bob-cli-uc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md) | [bob-cli-uc](README.md) | 4 |
 
 ## Commits
 
@@ -131,6 +131,7 @@ flowchart TD
 | bob-cli | [`2c83b5b`](https://github.com/bobs-org/bob-cli/commit/2c83b5b72434ecbbb32d4a79836136c37ec5a11d) | docs(glossary): regenerate reference glossary for the Track Card split | [bob-cli-uc](README.md) | 2026-12-04 16:15:35 EST |
 | bob-plugins | [`bob-plugins@cbbf8a3`](https://github.com/bobs-org/bob-plugins/commit/cbbf8a3939144c9d44a63a53497e69db7205ceb8) | feat(track-card): implement approved landing plan | [bob-cli-uc](README.md) | 2026-12-04 16:51:48 EST |
 | bob-plugins | [`bob-plugins@062df60`](https://github.com/bobs-org/bob-plugins/commit/062df6083e774b71f0c30f238c2ca9137efd23ed) | test(track-card): fix singular fixture and floor probe | [bob-cli-uc](README.md) | 2026-12-04 17:55:56 EST |
+| bob-cli--plans | [`bob-cli--plans@195e4db`](https://github.com/bobs-org/bob-cli--plans/commit/195e4db0950bdd9bd066e5733ba65abe38ee5812) | docs(plan): mark Track Card landing done | [bob-cli-uc](README.md) | 2026-12-04 17:56:22 EST |
 
 <!-- sase:referenced-by:start -->
 
