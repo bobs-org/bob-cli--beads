@@ -14,7 +14,7 @@ track_entry_points: add the Album Card Tracks cabinet, turn Record Card choice c
 ## Dependencies
 
 - **Blocks:** [bob-cli-tz.10](bob-cli-tz.10.md) ◐ · ⧖ 2026-12-03
-- **Depends on:** [bob-cli-tz.8](bob-cli-tz.8.md) ◐ · ⧖ 2026-12-03
+- **Depends on:** [bob-cli-tz.8](bob-cli-tz.8.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 

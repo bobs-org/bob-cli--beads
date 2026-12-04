@@ -24,7 +24,7 @@ track_card: add the `track` property-card species (tile, kicker, title, tally de
 ## Dependencies
 
 - **Depends on:** [bob-cli-tz.6](bob-cli-tz.6.md) ✓ · ⧖ 2026-12-03
-- **Blocks:** [bob-cli-tz.8](bob-cli-tz.8.md) ◐ · ⧖ 2026-12-03
+- **Blocks:** [bob-cli-tz.8](bob-cli-tz.8.md) ✓ · ⧖ 2026-12-03
 
 ## Agents
 
@@ -37,3 +37,15 @@ track_card: add the `track` property-card species (tile, kicker, title, tally de
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@70f4eb1`](https://github.com/bobs-org/bob-plugins/commit/70f4eb100a44264a0724d97e240dc4e0b61feb8e) | feat(bob-plugins): paint the Track Card for stored album tracks | [bob-cli-tz.7](bob-cli-tz.7.md) | 2026-12-03 21:05:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tz.7][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.7/README.md
+
+<!-- sase:referenced-by:end -->
