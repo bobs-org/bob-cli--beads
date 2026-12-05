@@ -29,6 +29,15 @@ Any choice of a single-value Choices field can name another choice of the same f
 
 [2026-12-05T16:47:58Z · research.7y.cld] DISCOVERED ISSUE: uj.7's capture breadcrumb is not visible in the live Mac app. In a real record draft (e.g. 'Post @sase_blog_zettel/' + '- section:: '), record_value candidates route to CaptureRecordCompletionSurface .cardValue and render in RecordCardView.valueScroller (bob-mac-capture Sources/BobMacCapture/RecordCardView.swift ~691-739): a horizontal capsule strip that reads only display/label/value/replacement and never reads candidate.detail. Commit 52cc0e31 mapped detail only into CompletionRowContent (the generic CompletionList), which appears only as a fallback when no Record Card is up. Impact: uj.12 pilot acceptance of 'capture breadcrumbs' will fail on the Mac unless the Record Card renders detail (a vertical choice list with depth indentation is proposed in research:202612/album_choice_meaning_beside_every_name__cld.md §4.4/§6). Ref: file:explicit:f539e8ce8db291f53fde3ea0
 
+[2026-12-05T17:44:34Z · bob-cli-uk.1] Hand-off from bob-cli-uk (described album choices), for any rebase onto uk.1's contract:
+
+1. RecordChoice gains `description: Option<String>`. Add `description: None` to any new struct literal when you rebase.
+2. `description` is a sibling of `label` and `parent` in the choice mapping. The capture `detail` field keeps its exact uj.7 breadcrumb meaning.
+3. Clearing a parent keeps every other key. An entry compacts to `key: label` only when `label` is its sole remaining key. This lands in uk.2 (update_ops).
+4. `bob albums check` reports `album_choice_description_missing` warnings on every album until the backfill. They are not regressions for "no new findings" or zero-change proofs, and they never reach stored bytes.
+5. No `description:` reaches the vault until uj.4 and uj.6 have finished their live-vault zero-change proofs, because backfill waits on stored_pages (uk.5), which waits on them. The blog's description write takes a separate guarded envelope from uj.12's outline write.
+6. Capture breadcrumbs become visible in the Mac Record Card when uk.6 (mac_choice_list) lands. uj.12's acceptance should not block on that.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -41,10 +50,10 @@ Any choice of a single-value Choices field can name another choice of the same f
 | [bob-cli-uj.3](bob-cli-uj.3.md) | Subtrack pages: nested paths, sibling rings, inclusive membership, JSON | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.4](bob-cli-uj.4.md) | Chapter pages: a parent track reads its whole subtree | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.5](bob-cli-uj.5.md) | Outline order: record walk and \`\[!records\]\` index follow the tree | ✓ closed | medium | 2026-12-05 | 1 | 4 |
-| [bob-cli-uj.6](bob-cli-uj.6.md) | Edition chapters: album PDFs nest outline groups | ✓ closed | small | 2026-12-05 | 1 | 1 |
+| [bob-cli-uj.6](bob-cli-uj.6.md) | Edition chapters: album PDFs nest outline groups | ✓ closed | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.7](bob-cli-uj.7.md) | Capture breadcrumbs: record-value completions show where a choice lives | ✓ closed | small | 2026-12-05 | 1 | 1 |
-| [bob-cli-uj.8](bob-cli-uj.8.md) | Plugin paths: every track parser, ring, and heading reader learns nesting | ✓ closed | medium | 2026-12-05 | 1 | 0 |
-| [bob-cli-uj.9](bob-cli-uj.9.md) | Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uj.8](bob-cli-uj.8.md) | Plugin paths: every track parser, ring, and heading reader learns nesting | ✓ closed | medium | 2026-12-05 | 1 | 1 |
+| [bob-cli-uj.9](bob-cli-uj.9.md) | Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 
 ## Lineage
 
@@ -62,7 +71,7 @@ flowchart TD
     n9["bob-cli-uj.6: Edition chapters: album PDFs nest outline groups [closed]"]
     n10["bob-cli-uj.7: Capture breadcrumbs: record-value completions show where a choice lives [closed]"]
     n11["bob-cli-uj.8: Plugin paths: every track parser, ring, and heading reader learns nesting [closed]"]
-    n12["bob-cli-uj.9: Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e [in_progress]"]
+    n12["bob-cli-uj.9: Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -107,10 +116,10 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md) | [bob-cli-uj.3](bob-cli-uj.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md) | [bob-cli-uj.4](bob-cli-uj.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md) | [bob-cli-uj.5](bob-cli-uj.5.md) | 4 |
-| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 0 |
-| [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.land/README.md) | [bob-cli-uj](README.md) | 0 |
 
 ## Commits
@@ -124,9 +133,10 @@ flowchart TD
 | bob-cli | [`00cf41b`](https://github.com/bobs-org/bob-cli/commit/00cf41b14372afd2df6943064f3e7c7b6c1d4aa3) | feat(albums): write subtracks at nested paths with sibling rings and inclusive JSON | [bob-cli-uj.3](bob-cli-uj.3.md) | 2026-12-05 10:55:04 EST |
 | bob-cli | [`7bd5bee`](https://github.com/bobs-org/bob-cli/commit/7bd5bee9d29e7314be4dd78bcc316eb90d084ac9) | test(albums): fix outline-order membership assertion | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 10:55:17 EST |
 | bob-cli | [`c0a0c24`](https://github.com/bobs-org/bob-cli/commit/c0a0c24dbfd7ccd112b9f9cd26b7f7abc5b4b436) | fix(albums): pass declaration to track projection test | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 11:11:10 EST |
+| bob-plugins | [`bob-plugins@13b93e7`](https://github.com/bobs-org/bob-plugins/commit/13b93e73975852be1b9bc1bcd2f20e068db4f3ef) | feat(track-cards): support nested card\_paths with ancestors | [bob-cli-uj.8](bob-cli-uj.8.md) | 2026-12-05 11:19:41 EST |
 | bob-cli | [`8e2e3e3`](https://github.com/bobs-org/bob-cli/commit/8e2e3e3c1004d9f31866d831eccfbc4ffabf325b) | test(albums): update report capability expectations | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 11:33:44 EST |
 | bob-cli | [`25180b1`](https://github.com/bobs-org/bob-cli/commit/25180b1db139b953241f9e0a6ac6d4ed9af4cab4) | feat(albums): render parent tracks as nested chapter pages | [bob-cli-uj.4](bob-cli-uj.4.md) | 2026-12-05 12:16:35 EST |
-| bob-cli | [`0cf840d`](https://github.com/bobs-org/bob-cli/commit/0cf840d291f674bc14dacaf32651f01eeb3c782d) | feat(highlights): nest album PDF edition chapters | [bob-cli-uj.6](bob-cli-uj.6.md) | 2026-12-05 12:38:08 EST |
+| bob-plugins | [`bob-plugins@a1cc6bc`](https://github.com/bobs-org/bob-plugins/commit/a1cc6bcf077868d1e6bb24d6058e7966324beef9) | feat(track-cards): render nested album track outlines | [bob-cli-uj.9](bob-cli-uj.9.md) | 2026-12-05 12:52:59 EST |
 
 <!-- sase:referenced-by:start -->
 
