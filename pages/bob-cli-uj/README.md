@@ -33,7 +33,7 @@ Any choice of a single-value Choices field can name another choice of the same f
 | [bob-cli-uj.10](bob-cli-uj.10.md) | Album Card outline: nested \`\[!records\]\` groups fold and link at every level | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.11](bob-cli-uj.11.md) | Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.12](bob-cli-uj.12.md) | Pilot: nest the SASE blog's abstraction sections, accept, and record memory | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
-| [bob-cli-uj.2](bob-cli-uj.2.md) | Outline-safe \`bob albums update\`: preserve, refuse, and reparent | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uj.2](bob-cli-uj.2.md) | Outline-safe \`bob albums update\`: preserve, refuse, and reparent | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.3](bob-cli-uj.3.md) | Subtrack pages: nested paths, sibling rings, inclusive membership, JSON | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.4](bob-cli-uj.4.md) | Chapter pages: a parent track reads its whole subtree | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.5](bob-cli-uj.5.md) | Outline order: record walk and \`\[!records\]\` index follow the tree | ◐ in_progress | medium | 2026-12-05 | 1 | 1 |
@@ -51,7 +51,7 @@ flowchart TD
     n2["bob-cli-uj.10: Album Card outline: nested `[!records]` groups fold and link at every level [in_progress]"]
     n3["bob-cli-uj.11: Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker [in_progress]"]
     n4["bob-cli-uj.12: Pilot: nest the SASE blog's abstraction sections, accept, and record memory [in_progress]"]
-    n5["bob-cli-uj.2: Outline-safe `bob albums update`: preserve, refuse, and reparent [in_progress]"]
+    n5["bob-cli-uj.2: Outline-safe `bob albums update`: preserve, refuse, and reparent [closed]"]
     n6["bob-cli-uj.3: Subtrack pages: nested paths, sibling rings, inclusive membership, JSON [in_progress]"]
     n7["bob-cli-uj.4: Chapter pages: a parent track reads its whole subtree [in_progress]"]
     n8["bob-cli-uj.5: Outline order: record walk and `[!records]` index follow the tree [in_progress]"]
@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.12/README.md) | [bob-cli-uj.12](bob-cli-uj.12.md) | 0 |
-| [bbugyi200.apollo.bob-cli-uj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md) | [bob-cli-uj.2](bob-cli-uj.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md) | [bob-cli-uj.2](bob-cli-uj.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md) | [bob-cli-uj.3](bob-cli-uj.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md) | [bob-cli-uj.4](bob-cli-uj.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md) | [bob-cli-uj.5](bob-cli-uj.5.md) | 1 |
@@ -115,6 +115,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`475d3ca`](https://github.com/bobs-org/bob-cli/commit/475d3ca262f1e07f8b34cdaef7528cf3e9c6bec4) | feat(records): add choice outline hierarchy with parent validation | [bob-cli-uj.1](bob-cli-uj.1.md) | 2026-12-05 09:35:53 EST |
 | bob-cli | [`3bc5da9`](https://github.com/bobs-org/bob-cli/commit/3bc5da90dfa76903b0dc73541b7cb65a861bef2d) | feat(albums): order walk and index by choice outline | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 10:15:13 EST |
+| bob-cli | [`d1741d2`](https://github.com/bobs-org/bob-cli/commit/d1741d25c8abe5b36f2e648f90ea8e53ef993fcd) | feat(albums): keep mapping-form choices through albums update | [bob-cli-uj.2](bob-cli-uj.2.md) | 2026-12-05 10:29:41 EST |
 
 <!-- sase:referenced-by:start -->
 

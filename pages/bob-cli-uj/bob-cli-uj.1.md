@@ -19,7 +19,7 @@ choice_outline: in bob-cli, accept the mapping-form choice `key: {label, parent}
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uj.2](bob-cli-uj.2.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.2](bob-cli-uj.2.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.3](bob-cli-uj.3.md) ◐ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.5](bob-cli-uj.5.md) ◐ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.7](bob-cli-uj.7.md) ◐ · ⧖ 2026-12-05
