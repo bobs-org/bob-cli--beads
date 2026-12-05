@@ -23,7 +23,7 @@
 | related | file:explicit:d12f563dbd02d0d257fe8241 | attached via sase artifact create --bead |
 | related | file:explicit:e32c07177b8759cd18ce7dfb | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -102,8 +102,10 @@ Artifacts registered on this bead (sanitized; no raw profiles or snapshots):
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.3--2][1] | Need current acceptance notes and status before evaluating verification results | 1 |
 | read-by | [agent:bob-cli-s9.19.3.1.2][2] | Find the exact obsidian-perf invocation (executable, bob binary, xvfb) used by earlier background runs | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3--4][3] | Review the destination bead for acceptance report registration | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
 
 <!-- sase:referenced-by:end -->
