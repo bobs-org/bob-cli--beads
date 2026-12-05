@@ -20,4 +20,10 @@ burst-acceptance: in bob-plugins, use paired attributed diagnostics to find and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3/README.md) | [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md) | [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@087e3cb`](https://github.com/bobs-org/bob-plugins/commit/087e3cb95a72b66e6526730d76a783b595df671b) | fix(bob-ledger-tools): ignore cold-index metadata when activating refresh bursts | [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) | 2026-12-05 09:00:35 EST |

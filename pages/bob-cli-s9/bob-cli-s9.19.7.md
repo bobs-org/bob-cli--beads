@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/s9_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_closeout.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ The burst coordinator's freshness lanes stop producing idle Long Tasks and its m
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.19.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.land/README.md) | [bob-cli-s9.19.7](bob-cli-s9.19.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.2][1] | Need parent epic DECISIONS, phase list, and design context for freshness-slicing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.2/README.md
+
+<!-- sase:referenced-by:end -->

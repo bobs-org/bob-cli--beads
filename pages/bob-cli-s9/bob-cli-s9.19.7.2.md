@@ -19,6 +19,8 @@
 | related | file:explicit:7f36f986e0660e1973e9d949 | attached via sase artifact create --bead |
 | related | file:explicit:b0df841217e233733b3650ec | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -45,3 +47,15 @@ freshness-slicing: in bob-plugins bob-ledger-tools, make the freshness-status-ba
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5e4ec4c`](https://github.com/bobs-org/bob-plugins/commit/5e4ec4ca97901b34de578a7ca4203f1c048cb668) | feat(bob-ledger-tools): slice freshness memo builds across macrotasks | [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) | 2026-12-05 07:50:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.2][1] | Need the phase scope, design file, notes, and earlier work status | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.2/README.md
+
+<!-- sase:referenced-by:end -->

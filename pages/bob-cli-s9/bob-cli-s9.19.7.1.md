@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:2a1f082d9ab46f82b28ba1e9 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -50,7 +50,9 @@ lane-attribution: in bob-plugins, extend the Obsidian profiler's --lane-trace so
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-s9.19.7.2][2] | Need lane-attribution diagnostic protocol and scratch-control method to reuse for freshness-slicing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.2/README.md
 
 <!-- sase:referenced-by:end -->
