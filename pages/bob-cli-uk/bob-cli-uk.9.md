@@ -31,11 +31,16 @@ schema_editor: after bob-cli-uj.11 closes, add the Description and How-to-choose
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 2 |
+| [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`d6c9cb3`](https://github.com/bobs-org/bob-cli/commit/d6c9cb373198ace77f4ffc1721cf8376a00cdc1c) | feat(albums)!: require a description on every new album choice | [bob-cli-uk.9](bob-cli-uk.9.md) | 2026-12-05 16:34:51 EST |
-| bob-plugins | [`bob-plugins@b0b891f`](https://github.com/bobs-org/bob-plugins/commit/b0b891f2d46521358a27b3e9249b17f3a9dc6a01) | feat(albums): author choice descriptions in the Schema Card | [bob-cli-uk.9](bob-cli-uk.9.md) | 2026-12-05 16:35:34 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uk.9][1] | need phase notes/design | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md
+
+<!-- sase:referenced-by:end -->
