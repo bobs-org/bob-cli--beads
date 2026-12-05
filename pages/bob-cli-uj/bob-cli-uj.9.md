@@ -15,7 +15,7 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 
 - **Blocks:** [bob-cli-uj.10](bob-cli-uj.10.md) ◐ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.8](bob-cli-uj.8.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.8](bob-cli-uj.8.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
