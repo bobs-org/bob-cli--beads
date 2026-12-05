@@ -34,3 +34,15 @@ outline_updates: make every `bob albums update` choice op and the span writer ca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d1741d2`](https://github.com/bobs-org/bob-cli/commit/d1741d25c8abe5b36f2e648f90ea8e53ef993fcd) | feat(albums): keep mapping-form choices through albums update | [bob-cli-uj.2](bob-cli-uj.2.md) | 2026-12-05 10:29:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uj.2][1] | Need the phase scope, design file, notes, and DECISIONS before implementing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md
+
+<!-- sase:referenced-by:end -->
