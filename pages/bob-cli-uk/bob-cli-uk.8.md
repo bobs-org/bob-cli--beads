@@ -28,7 +28,13 @@ record_picker: after bob-cli-uj.11 closes, render two-line choice rows with the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e7a3291`](https://github.com/bobs-org/bob-plugins/commit/e7a32914cfc002bd3aa6381e525e6876ee90804c) | feat(record-card): show choice descriptions and the field rule in the = picker | [bob-cli-uk.8](bob-cli-uk.8.md) | 2026-12-05 14:45:21 EST |
 
 <!-- sase:referenced-by:start -->
 
