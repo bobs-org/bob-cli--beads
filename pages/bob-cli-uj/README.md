@@ -124,7 +124,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md) | [bob-cli-uj](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md) | [bob-cli-uj](README.md) | 3 |
 
 ## Commits
 
@@ -148,6 +148,7 @@ flowchart TD
 | bob-cli | [`0343abc`](https://github.com/bobs-org/bob-cli/commit/0343abcc0d2f32d622e08c2f189deb496bd69042) | docs(memory): pilot album-subtrack glossary term, strand corrections, and decision record | [bob-cli-uj.12](bob-cli-uj.12.md) | 2026-12-05 14:23:09 EST |
 | bob-cli | [`0ed2923`](https://github.com/bobs-org/bob-cli/commit/0ed2923239bd61bcfb04591a7d91ba84ad96e753) | fix(highlights): move test-only group\_records import into album edition tests | [bob-cli-uj](README.md) | 2026-12-05 15:15:18 EST |
 | bob-plugins | [`bob-plugins@e687ed8`](https://github.com/bobs-org/bob-plugins/commit/e687ed8d547e841a496bdc4bf58f8b18269fd764) | fix(track-card): recognize nested parent chapter headers | [bob-cli-uj](README.md) | 2026-12-05 16:53:01 EST |
+| bob-cli--plans | [`bob-cli--plans@cc9bcd8`](https://github.com/bobs-org/bob-cli--plans/commit/cc9bcd8f87ee214405bb3f19a5678dd47b647d32) | docs(plan): mark album subtracks plan complete | [bob-cli-uj](README.md) | 2026-12-05 16:53:53 EST |
 
 <!-- sase:referenced-by:start -->
 
