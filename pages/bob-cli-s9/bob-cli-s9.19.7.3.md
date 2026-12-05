@@ -13,7 +13,7 @@ burst-acceptance: in bob-plugins, use paired attributed diagnostics to find and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ◐ · ⧖ 2026-12-05
 
 ## Agents

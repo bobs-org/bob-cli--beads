@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:2a1f082d9ab46f82b28ba1e9 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -27,7 +29,7 @@ lane-attribution: in bob-plugins, extend the Obsidian profiler's --lane-trace so
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -40,3 +42,15 @@ lane-attribution: in bob-plugins, extend the Obsidian profiler's --lane-trace so
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@2c0b411`](https://github.com/bobs-org/bob-plugins/commit/2c0b411a2d3c12bfd19b7db4f97327f862646f48) | feat(perf): attribute idle Long Tasks to sanitized subsystem buckets | [bob-cli-s9.19.7.1](bob-cli-s9.19.7.1.md) | 2026-12-05 06:50:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.1/README.md
+
+<!-- sase:referenced-by:end -->
