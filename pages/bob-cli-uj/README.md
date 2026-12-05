@@ -44,7 +44,7 @@ Any choice of a single-value Choices field can name another choice of the same f
 |---|---|---|---|---|---:|---:|
 | [bob-cli-uj.1](bob-cli-uj.1.md) | Choice outline: parse \`{label, parent}\`, derive one canonical tree, hold bad outlines | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.10](bob-cli-uj.10.md) | Album Card outline: nested \`\[!records\]\` groups fold and link at every level | ✓ closed | small | 2026-12-05 | 1 | 1 |
-| [bob-cli-uj.11](bob-cli-uj.11.md) | Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uj.11](bob-cli-uj.11.md) | Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.12](bob-cli-uj.12.md) | Pilot: nest the SASE blog's abstraction sections, accept, and record memory | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.2](bob-cli-uj.2.md) | Outline-safe \`bob albums update\`: preserve, refuse, and reparent | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.3](bob-cli-uj.3.md) | Subtrack pages: nested paths, sibling rings, inclusive membership, JSON | ✓ closed | medium | 2026-12-05 | 1 | 1 |
@@ -62,7 +62,7 @@ flowchart TD
     n0["bob-cli-uj: Album subtracks: a choice outline whose tracks read as chapters [in_progress]"]
     n1["bob-cli-uj.1: Choice outline: parse `{label, parent}`, derive one canonical tree, hold bad outlines [closed]"]
     n2["bob-cli-uj.10: Album Card outline: nested `[!records]` groups fold and link at every level [closed]"]
-    n3["bob-cli-uj.11: Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker [in_progress]"]
+    n3["bob-cli-uj.11: Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker [closed]"]
     n4["bob-cli-uj.12: Pilot: nest the SASE blog's abstraction sections, accept, and record memory [in_progress]"]
     n5["bob-cli-uj.2: Outline-safe `bob albums update`: preserve, refuse, and reparent [closed]"]
     n6["bob-cli-uj.3: Subtrack pages: nested paths, sibling rings, inclusive membership, JSON [closed]"]
@@ -110,7 +110,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-uj.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.1/README.md) | [bob-cli-uj.1](bob-cli-uj.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.12/README.md) | [bob-cli-uj.12](bob-cli-uj.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md) | [bob-cli-uj.2](bob-cli-uj.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md) | [bob-cli-uj.3](bob-cli-uj.3.md) | 1 |
@@ -139,6 +139,7 @@ flowchart TD
 | bob-cli | [`0cf840d`](https://github.com/bobs-org/bob-cli/commit/0cf840d291f674bc14dacaf32651f01eeb3c782d) | feat(highlights): nest album PDF edition chapters | [bob-cli-uj.6](bob-cli-uj.6.md) | 2026-12-05 12:38:08 EST |
 | bob-plugins | [`bob-plugins@a1cc6bc`](https://github.com/bobs-org/bob-plugins/commit/a1cc6bcf077868d1e6bb24d6058e7966324beef9) | feat(track-cards): render nested album track outlines | [bob-cli-uj.9](bob-cli-uj.9.md) | 2026-12-05 12:52:59 EST |
 | bob-plugins | [`bob-plugins@cd2872d`](https://github.com/bobs-org/bob-plugins/commit/cd2872d7696a922768f3cf21dead34944449178c) | feat(album-cards): fold nested \[!records\] outline groups at every level | [bob-cli-uj.10](bob-cli-uj.10.md) | 2026-12-05 13:13:44 EST |
+| bob-plugins | [`bob-plugins@30e550e`](https://github.com/bobs-org/bob-plugins/commit/30e550e59dbbaeca54c2323c36b37a8a025bb1ef) | feat(album-cards): nest choice pickers with breadcrumbs and Schema Parent | [bob-cli-uj.11](bob-cli-uj.11.md) | 2026-12-05 13:54:04 EST |
 
 <!-- sase:referenced-by:start -->
 

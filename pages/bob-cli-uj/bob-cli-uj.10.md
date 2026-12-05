@@ -30,7 +30,7 @@ index_card_outline: teach the Album Card `[!records]` recognizer and the Records
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-uj.11](bob-cli-uj.11.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.11](bob-cli-uj.11.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.9](bob-cli-uj.9.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.7](../bob-cli-uk/bob-cli-uk.7.md) ◐ · ⧖ 2026-12-05
@@ -53,8 +53,10 @@ index_card_outline: teach the Album Card `[!records]` recognizer and the Records
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.7y.cld][1] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 1 |
+| read-by | [agent:bob-cli-uj.10][1] | Need the phase scope, design file, notes, and DECISIONS before planning | 1 |
+| read-by | [agent:research.7y.cld][2] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->
