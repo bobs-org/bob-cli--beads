@@ -19,10 +19,11 @@ index-tail: in bob-plugins, add idle-relative index milestones, a pre/post-index
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.1.md) | [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.1.md) | [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@deebb8f`](https://github.com/bobs-org/bob-plugins/commit/deebb8f42c1f516471e5ad656e1092771230473d) | feat(bob-plugins): record cold-index profiler milestones | [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) | 2026-12-05 13:04:39 EST |
+| bob-plugins | [`bob-plugins@b1937af`](https://github.com/bobs-org/bob-plugins/commit/b1937aff42d900f68a16805128239695fe8c1366) | fix(profiler): extend cold-index measurement window | [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) | 2026-12-05 14:53:44 EST |
