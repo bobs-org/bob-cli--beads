@@ -1,0 +1,101 @@
+# Bead: bob-cli-uk — Described album choices: the meaning beside every name
+
+[Bead Pages](../README.md) / bob-cli-uk
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7y.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7y.final.w0.md) · **Assignee:** `bob-cli-uk.land`
+**Created:** 2026-12-05 12:34:59 EST
+**Plan:** [202612/album\_choice\_descriptions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/album_choice_descriptions.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Every album choice carries one short, plain-text description that says what qualifies and where its boundary with its neighbours lies. New choices are born described; legacy gaps warn without ever holding an album. The description appears on the choice's stored track page and Track Card, and beside the choice in every menu that offers it: the Record Card `=` picker, the Schema Card, the Bob Mac Capture Record Card, and zsh completion. All 82 live choices in the vault are backfilled with reviewed copy. The work runs beside `bob-cli-uj` without changing its plan, and waits for an in-flight uj phase only where both touch the same surface.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-uk.1](bob-cli-uk.1.md) | bob-cli contract: parse, warn, fingerprint, report, and advertise descriptions | ✓ closed | medium | 2026-12-05 | 1 | 1 |
+| [bob-cli-uk.10](bob-cli-uk.10.md) | Backfill the vault's 82 choices and accept every surface | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.2](bob-cli-uk.2.md) | \`bob albums update\` reads and writes descriptions, byte-safe and undoable | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.3](bob-cli-uk.3.md) | Capture completion and zsh menus carry descriptions | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.4](bob-cli-uk.4.md) | Plugin data layer: normalizers and report models keep descriptions | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.5](bob-cli-uk.5.md) | Stored track pages, chapters, and editions open with the definition | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.7](bob-cli-uk.7.md) | Track Card: the definition under the headword | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.8](bob-cli-uk.8.md) | Record Card \`=\` picker: two-line choice rows and the field rule | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-uk: Described album choices: the meaning beside every name [in_progress]"]
+    n1["bob-cli-uk.1: bob-cli contract: parse, warn, fingerprint, report, and advertise descriptions [closed]"]
+    n2["bob-cli-uk.10: Backfill the vault's 82 choices and accept every surface [in_progress]"]
+    n3["bob-cli-uk.2: `bob albums update` reads and writes descriptions, byte-safe and undoable [in_progress]"]
+    n4["bob-cli-uk.3: Capture completion and zsh menus carry descriptions [in_progress]"]
+    n5["bob-cli-uk.4: Plugin data layer: normalizers and report models keep descriptions [in_progress]"]
+    n6["bob-cli-uk.5: Stored track pages, chapters, and editions open with the definition [in_progress]"]
+    n7["bob-cli-uk.6: Bob Mac Capture: the Record Card's vertical choice list [in_progress]"]
+    n8["bob-cli-uk.7: Track Card: the definition under the headword [in_progress]"]
+    n9["bob-cli-uk.8: Record Card `=` picker: two-line choice rows and the field rule [in_progress]"]
+    n10["bob-cli-uk.9: Schema Card authoring, then bob requires a description on new choices [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n3
+    n1 -.-> n4
+    n1 -.-> n5
+    n1 -.-> n6
+    n3 -.-> n2
+    n3 -.-> n10
+    n4 -.-> n7
+    n5 -.-> n8
+    n5 -.-> n9
+    n5 -.-> n10
+    n6 -.-> n2
+    n6 -.-> n8
+    n8 -.-> n2
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-uk.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md) | [bob-cli-uk.1](bob-cli-uk.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uk.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.10/README.md) | [bob-cli-uk.10](bob-cli-uk.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.2/README.md) | [bob-cli-uk.2](bob-cli-uk.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.3/README.md) | [bob-cli-uk.3](bob-cli-uk.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.6/README.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.land/README.md) | [bob-cli-uk](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3f839e7`](https://github.com/bobs-org/bob-cli/commit/3f839e72467ecdb712b5ef04d2e1b141f616263e) | feat(albums): parse and report choice and field descriptions | [bob-cli-uk.1](bob-cli-uk.1.md) | 2026-12-05 13:51:38 EST |
