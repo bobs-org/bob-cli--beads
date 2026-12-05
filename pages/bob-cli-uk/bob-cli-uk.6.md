@@ -19,7 +19,15 @@ mac_choice_list: replace the Record Card's horizontal choice strip with a two-li
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 3 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6de9540`](https://github.com/bobs-org/bob-mac-capture/commit/6de9540323d53fd903c15ade05c7cdf3080f54a7) | feat(record-card): show described choice lists | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:43:29 EST |
+| bob-mac-capture | [`bob-mac-capture@a2277db`](https://github.com/bobs-org/bob-mac-capture/commit/a2277dbd669607f675755456fade42779d413899) | test(record-card): align assertions with refreshed fixtures | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:57:23 EST |
+| bob-mac-capture | [`bob-mac-capture@5c4f063`](https://github.com/bobs-org/bob-mac-capture/commit/5c4f063113eda69c0b7d1c2a84a36a64aeb1334c) | fix(record-card): return choice schema rows | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 16:13:23 EST |
 
 <!-- sase:referenced-by:start -->
 

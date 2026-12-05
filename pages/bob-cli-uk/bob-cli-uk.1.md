@@ -22,7 +22,7 @@ contract: parse choice and field `description`, add the three warning families, 
 - **Blocks:** [bob-cli-uk.2](bob-cli-uk.2.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.3](bob-cli-uk.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.4](bob-cli-uk.4.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.5](bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.5](bob-cli-uk.5.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
