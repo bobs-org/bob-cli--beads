@@ -21,7 +21,7 @@ outline_order: make `walk_by` group records in outline pre-order, and make `inde
 
 - **Depends on:** [bob-cli-uj.1](bob-cli-uj.1.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.10](bob-cli-uj.10.md) ◐ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uj.6](bob-cli-uj.6.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.6](bob-cli-uj.6.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

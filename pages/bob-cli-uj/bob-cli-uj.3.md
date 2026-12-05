@@ -40,7 +40,9 @@ subtrack_pages: write each subtrack at `<album>/tracks/<field>/<ancestors…>/<k
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-uj.4][2] | Need subtrack_pages recorded sync budget and landed work for chapter_pages to build on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md
 
 <!-- sase:referenced-by:end -->

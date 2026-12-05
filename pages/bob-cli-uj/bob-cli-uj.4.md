@@ -43,8 +43,10 @@ chapter_pages: render every parent track as a chapter. Its own records come firs
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.7y.cld][1] | Check overlap with album choice description work | 1 |
+| read-by | [agent:bob-cli-uj.4][1] | Confirm chapter_pages closed after verification | 4 |
+| read-by | [agent:research.7y.cld][2] | Check overlap with album choice description work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->
