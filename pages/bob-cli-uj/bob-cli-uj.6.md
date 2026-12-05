@@ -19,7 +19,7 @@ edition_chapters: album and record PDF editions follow the nested index tree. Ea
 
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.5](../bob-cli-uk/bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.5](../bob-cli-uk/bob-cli-uk.5.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -40,7 +40,11 @@ edition_chapters: album and record PDF editions follow the nested index tree. Ea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.6][1] | Final pre-close audit after implementing nested edition groups and authorized memory corrections | 4 |
+| read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-uk.5][3] | gate check for stored_pages | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md
 
 <!-- sase:referenced-by:end -->

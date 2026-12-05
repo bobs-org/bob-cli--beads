@@ -33,7 +33,7 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 - **Blocks:** [bob-cli-uj.10](bob-cli-uj.10.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.8](bob-cli-uj.8.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.7](../bob-cli-uk/bob-cli-uk.7.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.7](../bob-cli-uk/bob-cli-uk.7.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -55,10 +55,12 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.10][1] | Need predecessor card_outline work to know what already landed in plugins | 1 |
 | read-by | [agent:bob-cli-uj.9][2] | Final scope and notes check before closing the assigned phase | 2 |
-| read-by | [agent:research.7y.cld][3] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
+| read-by | [agent:bob-cli-uj.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:research.7y.cld][4] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->

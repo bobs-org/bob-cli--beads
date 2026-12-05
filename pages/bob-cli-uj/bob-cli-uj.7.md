@@ -42,7 +42,9 @@ capture_breadcrumbs: in bob-cli, order Choices record-value completions in outli
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.7][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
 
 <!-- sase:referenced-by:end -->

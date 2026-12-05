@@ -42,7 +42,9 @@ outline_updates: make every `bob albums update` choice op and the span writer ca
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.2][1] | Need the phase scope, design file, notes, and DECISIONS before implementing | 3 |
+| read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
 
 <!-- sase:referenced-by:end -->

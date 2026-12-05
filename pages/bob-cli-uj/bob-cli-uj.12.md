@@ -58,8 +58,10 @@ pilot: after every host reports `album_subtracks_v1`, nest the SASE blog's abstr
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.12][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-uj.7][2] | Need dependency status | 1 |
+| read-by | [agent:bob-cli-uj.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.12/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
 
 <!-- sase:referenced-by:end -->

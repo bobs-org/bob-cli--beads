@@ -24,7 +24,7 @@ chapter_pages: render every parent track as a chapter. Its own records come firs
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.3](bob-cli-uj.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.9](bob-cli-uj.9.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.5](../bob-cli-uk/bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.5](../bob-cli-uk/bob-cli-uk.5.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -45,9 +45,13 @@ chapter_pages: render every parent track as a chapter. Its own records come firs
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.4][1] | Confirm chapter_pages closed after verification | 4 |
-| read-by | [agent:research.7y.cld][2] | Check overlap with album choice description work | 1 |
+| read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-uk.5][3] | gate check for stored_pages | 1 |
+| read-by | [agent:research.7y.cld][4] | Check overlap with album choice description work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->

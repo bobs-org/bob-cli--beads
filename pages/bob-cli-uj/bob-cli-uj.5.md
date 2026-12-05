@@ -46,7 +46,9 @@ outline_order: make `walk_by` group records in outline pre-order, and make `inde
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.5--1][1] | Need the phase scope and design file, and to determine how to handle the completed repository check | 1 |
 | read-by | [agent:bob-cli-uj.5--3][1] | Review assigned phase scope, notes, parent relationship, and completion criteria before documenting verification and closing this phase only. | 1 |
+| read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
 
 <!-- sase:referenced-by:end -->

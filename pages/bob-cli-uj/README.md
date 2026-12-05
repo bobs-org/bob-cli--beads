@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-uj
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.land`
-**Created:** 2026-12-05 07:53:57 EST
+**Created:** 2026-12-05 07:53:57 EST · **Closed:** 2026-12-05 16:51:40 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_subtracks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md
 
@@ -40,6 +40,8 @@ Any choice of a single-value Choices field can name another choice of the same f
 
 [2026-12-05T20:12:39Z · bob-cli-uj.land] LAND TRIAGE of PROPOSED FOLLOW-UPs and notes: (1) pandoc 3.1.3 commonmark_x+alerts failures (uj.1, uj.2, uj.4, uj.5) -> NEW task bob-cli-ul; not caused by uj, introduced by 617149f8 (bob-cli-tt.2, closed); linked related to bob-cli-sy. (2) bob-plugins test-editor-update-cpu-performance budget (uj.10, uj.11) -> NEW flake task bob-cli-um; fails on clean master. (3) Schema-writer e2e 'repaired source must report no issues' (uj.11 #3) -> NEW bug task bob-cli-un; the root cause is the assertion counting warnings (album_tracks_stale since 410ab898, plus uk.1's description warning); not caused by uj; linked related to bob-cli-uk. (4) uj.11 block-id-prompt-task-links-api-performance 51.6>50 ms: DECLINED, a single observation on a dirty tree that passed at 37 ms on HEAD, below the bar for a flake report. (5) Docs-check drift (uj.4 #2 json-outputs budget; uj.9/10/11 generated glossary/decisions): DECLINED, already resolved by c6e024ad and 0343abcc; just docs-check passes on 0343abcc. (6) uj.7 macOS CI for 52cc0e31: DECLINED, resolved; the bob-mac-capture CI run 47537702828 is green on that exact SHA. (7) uj.12 #2 unused group_records import (clippy -D unused, caused by uj.6): FIXED by the land agent (moved to the album.rs test module); just lint passes. (8) uj.12 #3 athena/mac host train lag: DECLINED, the daily release train ships album_subtracks_v1 with no agent action needed, and old bob already fails closed (schema_invalid) per uj.12. (9) Epic note #1, Mac Record Card not showing breadcrumb detail: owned by active epic bob-cli-uk phase uk.6 (mac_choice_list), per the uk.1 hand-off note #6; no new task. (10) uj.9 #3 / uj.12 #4 real-Obsidian nested acceptance: RUN by the land agent on athena (snap Obsidian + xvfb, HEAD bob first on PATH) and it FAILS in light and dark at acceptance-root-live. The header on parent chapter pages is not absorbed because bob-plugins 249zf0-track-card-header-region.js trackHeaderParseClause rejects uj.4's ' or nested under it' membership clause ('the membership sentence is edited' on root/branch/peer), and trackHeaderParseTally rejects the 'all in subtracks' tally fragment. This is epic-caused remaining work -> lander tale. (11) uk.2's failing unit test choice_and_field_descriptions_normalize_set_clear_and_keep_parents -> DISCOVERED ISSUE note on bob-cli-uk.
 
+[2026-12-05T21:51:40Z · bob-cli-uj.land] Implemented the approved plan: parent track ownership now recognizes the writer's split chapter tally and exact nested-under marker; Records cabinet Reading navigation resolves the active preview and target heading. Plugin build and build:check passed; focused plugin tests passed 72/72. Real Obsidian acceptance on athena passed 72/72 in light and dark themes. Synced bob-ledger-tools to ~/bob after inclusion proof b0b891f; read-only live-vault parsing confirmed the parent track and macros subtrack headers with damage=null. cargo clippy --all-targets --all-features and just docs-check passed. Full plugin test:unit had 11,363 pass, 7 skipped, 1 unrelated CLI perf-option test failure recorded as bob-cli-uo. Athena all-suite acceptance also exposed 4 ownership/floor failures reproduced against the pre-uk bundle and recorded on bob-cli-uk; outside this plan's scope. Apollo's post-sync startup smoke command could not run because /snap/bin/obsidian is absent; the real Obsidian acceptance suite did run on athena.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -61,7 +63,7 @@ Any choice of a single-value Choices field can name another choice of the same f
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-uj: Album subtracks: a choice outline whose tracks read as chapters [in_progress]"]
+    n0["bob-cli-uj: Album subtracks: a choice outline whose tracks read as chapters [closed]"]
     n1["bob-cli-uj.1: Choice outline: parse `{label, parent}`, derive one canonical tree, hold bad outlines [closed]"]
     n2["bob-cli-uj.10: Album Card outline: nested `[!records]` groups fold and link at every level [closed]"]
     n3["bob-cli-uj.11: Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker [closed]"]
@@ -122,7 +124,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.land/README.md) | [bob-cli-uj](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md) | [bob-cli-uj](README.md) | 2 |
 
 ## Commits
 
@@ -145,6 +147,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@30e550e`](https://github.com/bobs-org/bob-plugins/commit/30e550e59dbbaeca54c2323c36b37a8a025bb1ef) | feat(album-cards): nest choice pickers with breadcrumbs and Schema Parent | [bob-cli-uj.11](bob-cli-uj.11.md) | 2026-12-05 13:54:04 EST |
 | bob-cli | [`0343abc`](https://github.com/bobs-org/bob-cli/commit/0343abcc0d2f32d622e08c2f189deb496bd69042) | docs(memory): pilot album-subtrack glossary term, strand corrections, and decision record | [bob-cli-uj.12](bob-cli-uj.12.md) | 2026-12-05 14:23:09 EST |
 | bob-cli | [`0ed2923`](https://github.com/bobs-org/bob-cli/commit/0ed2923239bd61bcfb04591a7d91ba84ad96e753) | fix(highlights): move test-only group\_records import into album edition tests | [bob-cli-uj](README.md) | 2026-12-05 15:15:18 EST |
+| bob-plugins | [`bob-plugins@e687ed8`](https://github.com/bobs-org/bob-plugins/commit/e687ed8d547e841a496bdc4bf58f8b18269fd764) | fix(track-card): recognize nested parent chapter headers | [bob-cli-uj](README.md) | 2026-12-05 16:53:01 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -157,21 +160,23 @@ flowchart TD
 | read-by | [agent:bob-cli-uj.4][3] | Need parent epic DECISIONS, phases, and overall design | 1 |
 | read-by | [agent:bob-cli-uj.7][4] | Need parent epic context | 1 |
 | read-by | [agent:bob-cli-uj.8][5] | check epic status | 1 |
-| read-by | [agent:bob-cli-uk.1][6] | Need uj phase IDs for coordination edges and notes | 1 |
-| read-by | [agent:research.7y.cdx][7] | Determine whether choice-description work can proceed concurrently | 2 |
-| read-by | [agent:research.7y.cld][8] | Understand in-progress epic to plan parallel album choice description work | 1 |
-| read-by | [agent:research.7y.grk][9] | Need epic scope and status to judge coordination with choice descriptions | 1 |
-| read-by | [agent:research.7y.mus][10] | research album choice descriptions coordination with subtracks epic | 1 |
+| read-by | [agent:bob-cli-uj.land][6] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-uk.1][7] | Need uj phase IDs for coordination edges and notes | 1 |
+| read-by | [agent:research.7y.cdx][8] | Determine whether choice-description work can proceed concurrently | 2 |
+| read-by | [agent:research.7y.cld][9] | Understand in-progress epic to plan parallel album choice description work | 1 |
+| read-by | [agent:research.7y.grk][10] | Need epic scope and status to judge coordination with choice descriptions | 1 |
+| read-by | [agent:research.7y.mus][11] | research album choice descriptions coordination with subtracks epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cdx/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.grk/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.mus/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cdx/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.grk/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.mus/README.md
 
 <!-- sase:referenced-by:end -->
