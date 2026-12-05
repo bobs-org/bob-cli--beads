@@ -13,7 +13,7 @@ backfill: once every host runs the described build, re-enumerate the live schema
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uk.2](bob-cli-uk.2.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uk.2](bob-cli-uk.2.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.5](bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.7](bob-cli-uk.7.md) ◐ · ⧖ 2026-12-05
 
