@@ -16,7 +16,7 @@ track_card: after bob-cli-uj.9 and bob-cli-uj.10 close, paint the description as
 - **Depends on:** [bob-cli-uj.10](../bob-cli-uj/bob-cli-uj.10.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.9](../bob-cli-uj/bob-cli-uj.9.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uk.4](bob-cli-uk.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uk.4](bob-cli-uk.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.5](bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
 
 ## Agents

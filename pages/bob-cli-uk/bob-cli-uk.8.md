@@ -13,8 +13,8 @@ record_picker: after bob-cli-uj.11 closes, render two-line choice rows with the 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uj.11](../bob-cli-uj/bob-cli-uj.11.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uk.4](bob-cli-uk.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.11](../bob-cli-uj/bob-cli-uj.11.md) ✓ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uk.4](bob-cli-uk.4.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

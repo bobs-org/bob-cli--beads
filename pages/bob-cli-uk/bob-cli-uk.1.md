@@ -21,7 +21,7 @@ contract: parse choice and field `description`, add the three warning families, 
 
 - **Blocks:** [bob-cli-uk.2](bob-cli-uk.2.md) ◐ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.3](bob-cli-uk.3.md) ◐ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.4](bob-cli-uk.4.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.4](bob-cli-uk.4.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.5](bob-cli-uk.5.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
@@ -35,3 +35,15 @@ contract: parse choice and field `description`, add the three warning families, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3f839e7`](https://github.com/bobs-org/bob-cli/commit/3f839e72467ecdb712b5ef04d2e1b141f616263e) | feat(albums): parse and report choice and field descriptions | [bob-cli-uk.1](bob-cli-uk.1.md) | 2026-12-05 13:51:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uk.1][1] | Need current status, notes, and whether earlier remainder remains before closing | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
+
+<!-- sase:referenced-by:end -->
