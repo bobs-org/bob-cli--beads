@@ -18,7 +18,7 @@ subtrack_pages: write each subtrack at `<album>/tracks/<field>/<ancestors…>/<k
 ## Dependencies
 
 - **Depends on:** [bob-cli-uj.1](bob-cli-uj.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uj.4](bob-cli-uj.4.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.4](bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.8](bob-cli-uj.8.md) ✓ · ⧖ 2026-12-05
 
 ## Agents

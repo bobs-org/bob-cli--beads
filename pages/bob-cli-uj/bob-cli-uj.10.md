@@ -14,7 +14,7 @@ index_card_outline: teach the Album Card `[!records]` recognizer and the Records
 ## Dependencies
 
 - **Blocks:** [bob-cli-uj.11](bob-cli-uj.11.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.9](bob-cli-uj.9.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
@@ -22,3 +22,15 @@ index_card_outline: teach the Album Card `[!records]` recognizer and the Records
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.7y.cld][1] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+
+<!-- sase:referenced-by:end -->

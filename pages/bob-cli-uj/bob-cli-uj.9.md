@@ -14,7 +14,7 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 ## Dependencies
 
 - **Blocks:** [bob-cli-uj.10](bob-cli-uj.10.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.8](bob-cli-uj.8.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
@@ -22,3 +22,15 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.7y.cld][1] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+
+<!-- sase:referenced-by:end -->

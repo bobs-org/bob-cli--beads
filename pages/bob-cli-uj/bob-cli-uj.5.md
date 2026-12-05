@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [bob-cli-uj](README.md) / bob-cli-uj.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.5` · **Size:** medium
-**Created:** 2026-12-05 07:53:57 EST
+**Created:** 2026-12-05 07:53:57 EST · **Closed:** 2026-12-05 11:54:56 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
 ## Description
 
 outline_order: make `walk_by` group records in outline pre-order, and make `index_group_by` render a nested `[!records]` index (inclusive heading counts, own records before child groups, empty subtrees omitted). Held outlines fall back to today's flat declared order. Track members and `bob records show` group stops follow the new order.
+
+## Notes
+
+[2026-12-05T16:54:39Z · bob-cli-uj.5--4] PROPOSED FOLLOW-UP: Fix the existing Pandoc callout conversion so it does not pass the unsupported alerts extension to commonmark_x. The 2026-12-05 full check (monitor 820qp7zwdd6v) had 23 bob-obsidian library failures and one CLI failure; every failure reported “The extension alerts is not supported for commonmark_x”. The same error was reproduced on the clean parent revision before this phase work, so it is outside this phase scope. The track_members_follow_outline_preorder_walk test passed.
+
+[2026-12-05T16:54:56Z · bob-cli-uj.5--4] Verified in just check monitor 820qp7zwdd6v: track_members_follow_outline_preorder_walk passed, and the updated album report capability assertions no longer fail. The only remaining failures were 23 library tests and one CLI test, all reporting the unsupported Pandoc alerts extension for commonmark_x, which had already reproduced on the clean parent revision. epic-symbols reported no entries. Closed this phase only.
 
 ## Dependencies
 
@@ -39,6 +45,7 @@ outline_order: make `walk_by` group records in outline pre-order, and make `inde
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.5--1][1] | Need the phase scope and design file, and to determine how to handle the completed repository check | 1 |
+| read-by | [agent:bob-cli-uj.5--3][1] | Review assigned phase scope, notes, parent relationship, and completion criteria before documenting verification and closing this phase only. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md
 

@@ -15,7 +15,7 @@ pilot: after every host reports `album_subtracks_v1`, nest the SASE blog's abstr
 
 - **Depends on:** [bob-cli-uj.11](bob-cli-uj.11.md) ◐ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.2](bob-cli-uj.2.md) ✓ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.4](bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.6](bob-cli-uj.6.md) ◐ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.7](bob-cli-uj.7.md) ✓ · ⧖ 2026-12-05
 

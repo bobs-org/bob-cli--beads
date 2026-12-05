@@ -14,7 +14,7 @@ edition_chapters: album and record PDF editions follow the nested index tree. Ea
 ## Dependencies
 
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.5](bob-cli-uj.5.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
