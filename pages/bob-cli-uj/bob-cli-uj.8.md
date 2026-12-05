@@ -13,7 +13,7 @@ card_paths: in bob-plugins, generalize the 4-segment track path parsers to any d
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uj.3](bob-cli-uj.3.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.3](bob-cli-uj.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.9](bob-cli-uj.9.md) ◐ · ⧖ 2026-12-05
 
 ## Agents

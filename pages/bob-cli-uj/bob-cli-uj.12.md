@@ -24,3 +24,15 @@ pilot: after every host reports `album_subtracks_v1`, nest the SASE blog's abstr
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-uj.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.12/README.md) | [bob-cli-uj.12](bob-cli-uj.12.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uj.7][1] | Need dependency status | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
+
+<!-- sase:referenced-by:end -->

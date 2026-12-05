@@ -20,7 +20,7 @@ choice_outline: in bob-cli, accept the mapping-form choice `key: {label, parent}
 ## Dependencies
 
 - **Blocks:** [bob-cli-uj.2](bob-cli-uj.2.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uj.3](bob-cli-uj.3.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.3](bob-cli-uj.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.5](bob-cli-uj.5.md) ◐ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.7](bob-cli-uj.7.md) ✓ · ⧖ 2026-12-05
 
@@ -43,7 +43,9 @@ choice_outline: in bob-cli, accept the mapping-form choice `key: {label, parent}
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-uj.7][2] | Need dependency status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
 
 <!-- sase:referenced-by:end -->

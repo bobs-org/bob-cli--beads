@@ -14,7 +14,7 @@ chapter_pages: render every parent track as a chapter. Its own records come firs
 ## Dependencies
 
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ◐ · ⧖ 2026-12-05
-- **Depends on:** [bob-cli-uj.3](bob-cli-uj.3.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.3](bob-cli-uj.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.9](bob-cli-uj.9.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
