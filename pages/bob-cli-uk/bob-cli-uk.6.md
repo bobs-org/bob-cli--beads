@@ -13,7 +13,7 @@ mac_choice_list: replace the Record Card's horizontal choice strip with a two-li
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uk.3](bob-cli-uk.3.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uk.3](bob-cli-uk.3.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
