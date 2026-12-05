@@ -41,7 +41,7 @@ Every album choice carries one short, plain-text description that says what qual
 | [bob-cli-uk.3](bob-cli-uk.3.md) | Capture completion and zsh menus carry descriptions | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.4](bob-cli-uk.4.md) | Plugin data layer: normalizers and report models keep descriptions | ✓ closed | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.5](bob-cli-uk.5.md) | Stored track pages, chapters, and editions open with the definition | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
-| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 1 |
+| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 2 |
 | [bob-cli-uk.7](bob-cli-uk.7.md) | Track Card: the definition under the headword | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.8](bob-cli-uk.8.md) | Record Card \`=\` picker: two-line choice rows and the field rule | ✓ closed | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.3.md) | [bob-cli-uk.3](bob-cli-uk.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 0 |
@@ -110,6 +110,7 @@ flowchart TD
 | bob-cli | [`0e2ad1c`](https://github.com/bobs-org/bob-cli/commit/0e2ad1c62f8d77da8f97af3721a3b1c2e1658e97) | feat(albums): support descriptions in schema updates | [bob-cli-uk.2](bob-cli-uk.2.md) | 2026-12-05 14:21:33 EST |
 | bob-cli | [`a8cdcb3`](https://github.com/bobs-org/bob-cli/commit/a8cdcb3b32e1b5d8af3fd1482fab8dbcd46adf8e) | feat(capture): describe record value completions | [bob-cli-uk.3](bob-cli-uk.3.md) | 2026-12-05 15:04:40 EST |
 | bob-mac-capture | [`bob-mac-capture@6de9540`](https://github.com/bobs-org/bob-mac-capture/commit/6de9540323d53fd903c15ade05c7cdf3080f54a7) | feat(record-card): show described choice lists | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:43:29 EST |
+| bob-mac-capture | [`bob-mac-capture@a2277db`](https://github.com/bobs-org/bob-mac-capture/commit/a2277dbd669607f675755456fade42779d413899) | test(record-card): align assertions with refreshed fixtures | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:57:23 EST |
 
 <!-- sase:referenced-by:start -->
 
