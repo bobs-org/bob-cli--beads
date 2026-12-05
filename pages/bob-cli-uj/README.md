@@ -43,14 +43,14 @@ Any choice of a single-value Choices field can name another choice of the same f
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-uj.1](bob-cli-uj.1.md) | Choice outline: parse \`{label, parent}\`, derive one canonical tree, hold bad outlines | ✓ closed | medium | 2026-12-05 | 1 | 1 |
-| [bob-cli-uj.10](bob-cli-uj.10.md) | Album Card outline: nested \`\[!records\]\` groups fold and link at every level | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-uj.10](bob-cli-uj.10.md) | Album Card outline: nested \`\[!records\]\` groups fold and link at every level | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.11](bob-cli-uj.11.md) | Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.12](bob-cli-uj.12.md) | Pilot: nest the SASE blog's abstraction sections, accept, and record memory | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uj.2](bob-cli-uj.2.md) | Outline-safe \`bob albums update\`: preserve, refuse, and reparent | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.3](bob-cli-uj.3.md) | Subtrack pages: nested paths, sibling rings, inclusive membership, JSON | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.4](bob-cli-uj.4.md) | Chapter pages: a parent track reads its whole subtree | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.5](bob-cli-uj.5.md) | Outline order: record walk and \`\[!records\]\` index follow the tree | ✓ closed | medium | 2026-12-05 | 1 | 4 |
-| [bob-cli-uj.6](bob-cli-uj.6.md) | Edition chapters: album PDFs nest outline groups | ✓ closed | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-uj.6](bob-cli-uj.6.md) | Edition chapters: album PDFs nest outline groups | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.7](bob-cli-uj.7.md) | Capture breadcrumbs: record-value completions show where a choice lives | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.8](bob-cli-uj.8.md) | Plugin paths: every track parser, ring, and heading reader learns nesting | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.9](bob-cli-uj.9.md) | Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e | ✓ closed | medium | 2026-12-05 | 1 | 1 |
@@ -61,7 +61,7 @@ Any choice of a single-value Choices field can name another choice of the same f
 flowchart TD
     n0["bob-cli-uj: Album subtracks: a choice outline whose tracks read as chapters [in_progress]"]
     n1["bob-cli-uj.1: Choice outline: parse `{label, parent}`, derive one canonical tree, hold bad outlines [closed]"]
-    n2["bob-cli-uj.10: Album Card outline: nested `[!records]` groups fold and link at every level [in_progress]"]
+    n2["bob-cli-uj.10: Album Card outline: nested `[!records]` groups fold and link at every level [closed]"]
     n3["bob-cli-uj.11: Choice pickers: Record Card breadcrumb and tree picker, Schema Card parent picker [in_progress]"]
     n4["bob-cli-uj.12: Pilot: nest the SASE blog's abstraction sections, accept, and record memory [in_progress]"]
     n5["bob-cli-uj.2: Outline-safe `bob albums update`: preserve, refuse, and reparent [closed]"]
@@ -109,14 +109,14 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-uj.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.1/README.md) | [bob-cli-uj.1](bob-cli-uj.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.12/README.md) | [bob-cli-uj.12](bob-cli-uj.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md) | [bob-cli-uj.2](bob-cli-uj.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md) | [bob-cli-uj.3](bob-cli-uj.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md) | [bob-cli-uj.4](bob-cli-uj.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md) | [bob-cli-uj.5](bob-cli-uj.5.md) | 4 |
-| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 1 |
@@ -136,7 +136,9 @@ flowchart TD
 | bob-plugins | [`bob-plugins@13b93e7`](https://github.com/bobs-org/bob-plugins/commit/13b93e73975852be1b9bc1bcd2f20e068db4f3ef) | feat(track-cards): support nested card\_paths with ancestors | [bob-cli-uj.8](bob-cli-uj.8.md) | 2026-12-05 11:19:41 EST |
 | bob-cli | [`8e2e3e3`](https://github.com/bobs-org/bob-cli/commit/8e2e3e3c1004d9f31866d831eccfbc4ffabf325b) | test(albums): update report capability expectations | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 11:33:44 EST |
 | bob-cli | [`25180b1`](https://github.com/bobs-org/bob-cli/commit/25180b1db139b953241f9e0a6ac6d4ed9af4cab4) | feat(albums): render parent tracks as nested chapter pages | [bob-cli-uj.4](bob-cli-uj.4.md) | 2026-12-05 12:16:35 EST |
+| bob-cli | [`0cf840d`](https://github.com/bobs-org/bob-cli/commit/0cf840d291f674bc14dacaf32651f01eeb3c782d) | feat(highlights): nest album PDF edition chapters | [bob-cli-uj.6](bob-cli-uj.6.md) | 2026-12-05 12:38:08 EST |
 | bob-plugins | [`bob-plugins@a1cc6bc`](https://github.com/bobs-org/bob-plugins/commit/a1cc6bcf077868d1e6bb24d6058e7966324beef9) | feat(track-cards): render nested album track outlines | [bob-cli-uj.9](bob-cli-uj.9.md) | 2026-12-05 12:52:59 EST |
+| bob-plugins | [`bob-plugins@cd2872d`](https://github.com/bobs-org/bob-plugins/commit/cd2872d7696a922768f3cf21dead34944449178c) | feat(album-cards): fold nested \[!records\] outline groups at every level | [bob-cli-uj.10](bob-cli-uj.10.md) | 2026-12-05 13:13:44 EST |
 
 <!-- sase:referenced-by:start -->
 

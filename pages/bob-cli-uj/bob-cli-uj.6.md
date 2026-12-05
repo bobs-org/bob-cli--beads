@@ -25,7 +25,13 @@ edition_chapters: album and record PDF editions follow the nested index tree. Ea
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0cf840d`](https://github.com/bobs-org/bob-cli/commit/0cf840d291f674bc14dacaf32651f01eeb3c782d) | feat(highlights): nest album PDF edition chapters | [bob-cli-uj.6](bob-cli-uj.6.md) | 2026-12-05 12:38:08 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -24,7 +24,7 @@ choice_pickers: give Record Card choice chips the breadcrumb and the nested trac
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-uj.10](bob-cli-uj.10.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-uj.10](bob-cli-uj.10.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ◐ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.2](bob-cli-uj.2.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.8](../bob-cli-uk/bob-cli-uk.8.md) ◐ · ⧖ 2026-12-05
