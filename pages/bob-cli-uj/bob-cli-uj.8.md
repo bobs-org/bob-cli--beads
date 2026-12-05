@@ -24,10 +24,16 @@ card_paths: in bob-plugins, generalize the 4-segment track path parsers to any d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@13b93e7`](https://github.com/bobs-org/bob-plugins/commit/13b93e73975852be1b9bc1bcd2f20e068db4f3ef) | feat(track-cards): support nested card\_paths with ancestors | [bob-cli-uj.8](bob-cli-uj.8.md) | 2026-12-05 11:19:41 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uj.8][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md
+
+<!-- sase:referenced-by:end -->
