@@ -123,12 +123,6 @@ STILL WAITING ON BRYAN (s9.4):
 - **Depends on:** [bob-cli-s9.8](bob-cli-s9.8.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.9](bob-cli-s9.9.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.18](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.18/README.md) | [bob-cli-s9.18](bob-cli-s9.18.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

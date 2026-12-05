@@ -134,7 +134,7 @@ DEPLOY-EVIDENCE ACCEPTANCE SUMMARY (phase bob-cli-s9.15.1.8.1.5.4, 2026-12-03)
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 4 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | [bob-cli-s9.15.1.8](bob-cli-s9.15.1.8.md) | 4 |
 
 ## Commits
 

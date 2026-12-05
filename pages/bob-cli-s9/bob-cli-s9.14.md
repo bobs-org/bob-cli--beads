@@ -49,12 +49,6 @@ Sanitized snapshots: file:explicit:55947a093f169e3f3281f396 (JSON) and file:expl
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.14.md) | [bob-cli-s9.14](bob-cli-s9.14.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

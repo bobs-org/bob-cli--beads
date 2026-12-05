@@ -29,12 +29,6 @@ cache-notes: extend the cache with note-level fact namespaces (frontmatter and r
 - **Depends on:** [bob-cli-s9.8](bob-cli-s9.8.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.9](bob-cli-s9.9.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.10.md) | [bob-cli-s9.10](bob-cli-s9.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

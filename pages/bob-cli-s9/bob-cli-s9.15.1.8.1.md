@@ -74,7 +74,7 @@ HANDOFF: the child epic's land agent closes the child, then resumes here. It ver
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
+| [bbugyi200.athena.bob-cli-s9.15.1.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | [bob-cli-s9.15.1.8.1](bob-cli-s9.15.1.8.1.md) | 7 |
 
 ## Commits
 

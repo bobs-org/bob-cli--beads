@@ -84,12 +84,6 @@ Published (exactly the six matrix files):
 - **Depends on:** [bob-cli-s9.15.1.8.1.5.2](bob-cli-s9.15.1.8.1.5.2.md) ✓ · ⧖ 2026-12-03
 - **Blocks:** [bob-cli-s9.15.1.8.1.5.4](bob-cli-s9.15.1.8.1.5.4.md) ✓ · ⧖ 2026-12-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) | [bob-cli-s9.15.1.8.1.5.3](bob-cli-s9.15.1.8.1.5.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

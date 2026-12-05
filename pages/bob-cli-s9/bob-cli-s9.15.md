@@ -23,12 +23,6 @@ plugin-editor: viewport-scope the full-document ViewPlugins, stop rebuilding dec
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 - **Depends on:** [bob-cli-s9.2](bob-cli-s9.2.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.md) | [bob-cli-s9.15](bob-cli-s9.15.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
