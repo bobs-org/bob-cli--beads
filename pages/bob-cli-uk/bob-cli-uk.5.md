@@ -11,6 +11,16 @@
 
 stored_pages: after bob-cli-uj.4 and bob-cli-uj.6 close, project `summary:` into track frontmatter, add the italic callout lede, add chapter-section and edition-group ledes, and keep undescribed pages byte-identical.
 
+## Notes
+
+[2026-12-05T21:07:52Z · bob-cli-uk.5] PROPOSED FOLLOW-UP: just lint fails on pre-existing unused import group_records in note_snapshot/album.rs:24 (test-only use; identical on clean base)
+
+[2026-12-05T21:08:09Z · bob-cli-uk.5] PROPOSED FOLLOW-UP: just docs-check fails on pre-existing generated drift in docs/reference/glossary.md and docs/develop/decisions.md (identical on clean base; needs just docs-gen)
+
+[2026-12-05T21:08:17Z · bob-cli-uk.5] PROPOSED FOLLOW-UP: 21 highlights_ref tests fail because system pandoc lacks the alerts extension for commonmark_x (exit 23; reproduced on clean base)
+
+[2026-12-05T21:08:41Z · bob-cli-uk.5] PROOF stored_pages: live bob albums sync -d reports zero changes (exit 0, ~1s); bob ref create sase_blog_zettel -d succeeds with no writes; scratch vault + Appendix (82/82 choices, 4 field rules, check 0 errors/0 desc warnings): sync updates 70 track pages +10472 B (+10.2KB), zero non-track changes, second sync no-op; tests: 255 albums + 31 render/projection green, existing goldens unchanged (undescribed byte-identical); docs lint ok
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-uj.4](../bob-cli-uj/bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
@@ -23,4 +33,10 @@ stored_pages: after bob-cli-uj.4 and bob-cli-uj.6 close, project `summary:` into
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`5751140`](https://github.com/bobs-org/bob-cli/commit/575114002e5e29b59b270f0cebf30d73fca5a84b) | feat(albums): project choice descriptions onto stored track pages, chapters, and editions | [bob-cli-uk.5](bob-cli-uk.5.md) | 2026-12-05 16:09:56 EST |
