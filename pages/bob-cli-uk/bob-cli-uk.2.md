@@ -21,7 +21,7 @@ update_ops: accept `description` on choice.add, field.add choices, choice.set, a
 
 - **Depends on:** [bob-cli-uk.1](bob-cli-uk.1.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ◐ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.9](bob-cli-uk.9.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.9](bob-cli-uk.9.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

@@ -24,13 +24,19 @@ plugin_data: carry choice and field descriptions through every bob-plugins norma
 - **Depends on:** [bob-cli-uk.1](bob-cli-uk.1.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.7](bob-cli-uk.7.md) ◐ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.8](bob-cli-uk.8.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.9](bob-cli-uk.9.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.9](bob-cli-uk.9.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@1b106b0`](https://github.com/bobs-org/bob-plugins/commit/1b106b026c19bb146f0f01610ff5673027413fb1) | feat(albums): carry choice and field descriptions through plugin data | [bob-cli-uk.4](bob-cli-uk.4.md) | 2026-12-05 14:13:32 EST |
 
 <!-- sase:referenced-by:start -->
 
