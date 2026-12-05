@@ -20,7 +20,7 @@ capture_breadcrumbs: in bob-cli, order Choices record-value completions in outli
 ## Dependencies
 
 - **Depends on:** [bob-cli-uj.1](bob-cli-uj.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
