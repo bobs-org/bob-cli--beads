@@ -44,7 +44,7 @@ Every album choice carries one short, plain-text description that says what qual
 | [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.7](bob-cli-uk.7.md) | Track Card: the definition under the headword | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.8](bob-cli-uk.8.md) | Record Card \`=\` picker: two-line choice rows and the field rule | ✓ closed | small | 2026-12-05 | 1 | 1 |
-| [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ✓ closed | medium | 2026-12-05 | 1 | 1 |
+| [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ✓ closed | medium | 2026-12-05 | 1 | 2 |
 
 ## Lineage
 
@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 2 |
 | [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.land/README.md) | [bob-cli-uk](README.md) | 0 |
 
 ## Commits
@@ -113,6 +113,7 @@ flowchart TD
 | bob-cli | [`a8cdcb3`](https://github.com/bobs-org/bob-cli/commit/a8cdcb3b32e1b5d8af3fd1482fab8dbcd46adf8e) | feat(capture): describe record value completions | [bob-cli-uk.3](bob-cli-uk.3.md) | 2026-12-05 15:04:40 EST |
 | bob-cli | [`5751140`](https://github.com/bobs-org/bob-cli/commit/575114002e5e29b59b270f0cebf30d73fca5a84b) | feat(albums): project choice descriptions onto stored track pages, chapters, and editions | [bob-cli-uk.5](bob-cli-uk.5.md) | 2026-12-05 16:09:56 EST |
 | bob-cli | [`d6c9cb3`](https://github.com/bobs-org/bob-cli/commit/d6c9cb373198ace77f4ffc1721cf8376a00cdc1c) | feat(albums)!: require a description on every new album choice | [bob-cli-uk.9](bob-cli-uk.9.md) | 2026-12-05 16:34:51 EST |
+| bob-plugins | [`bob-plugins@b0b891f`](https://github.com/bobs-org/bob-plugins/commit/b0b891f2d46521358a27b3e9249b17f3a9dc6a01) | feat(albums): author choice descriptions in the Schema Card | [bob-cli-uk.9](bob-cli-uk.9.md) | 2026-12-05 16:35:34 EST |
 
 <!-- sase:referenced-by:start -->
 
