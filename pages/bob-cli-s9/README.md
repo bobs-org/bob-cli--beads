@@ -147,7 +147,7 @@ Declined, with reasons:
 | [bbugyi200.athena.bob-cli-s9.16.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | [bob-cli-s9.16.1.5](bob-cli-s9.16.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-s9.16.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md) | [bob-cli-s9.16.1.6](bob-cli-s9.16.1.6.md) | 1 |
 
-… and 25 more agents
+… and 29 more agents
 
 ## Commits
 
@@ -204,7 +204,7 @@ Declined, with reasons:
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 82 more commits
+… and 83 more commits
 
 <!-- sase:referenced-by:start -->
 

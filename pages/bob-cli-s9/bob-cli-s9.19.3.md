@@ -14,16 +14,43 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | file:explicit:016c3155b2b33eb3d9bf9272 | attached via sase artifact create --bead |
+| related | file:explicit:06274b661c9dccafaa09624d | attached via sase artifact create --bead |
+| related | file:explicit:06348ed915c5d21e33640fdf | attached via sase artifact create --bead |
+| related | file:explicit:1065cdbc5de19dee67d4f1e0 | attached via sase artifact create --bead |
+| related | file:explicit:1562440cfdb1fb61b4611646 | attached via sase artifact create --bead |
 | related | file:explicit:17c29306311995cb6ab77a86 | attached via sase artifact create --bead |
 | related | file:explicit:1dfd12d27b10852c22f8000f | attached via sase artifact create --bead |
+| related | file:explicit:31ef8423f442dcf078be26a9 | attached via sase artifact create --bead |
+| related | file:explicit:35902869913857156e413885 | attached via sase artifact create --bead |
+| related | file:explicit:37270fc30d261e96db5bfb9e | attached via sase artifact create --bead |
+| related | file:explicit:38572b3e71297a01f7e37068 | attached via sase artifact create --bead |
+| related | file:explicit:3b638c1fd1bf220b85e1366e | attached via sase artifact create --bead |
+| related | file:explicit:401e9c3e5ab468bb22224d16 | attached via sase artifact create --bead |
+| related | file:explicit:406387da1e67a4a268e6ad84 | attached via sase artifact create --bead |
 | related | file:explicit:58a7694fd9e980fe900804e5 | attached via sase artifact create --bead |
+| related | file:explicit:5931ab528717bc398cffa304 | attached via sase artifact create --bead |
 | related | file:explicit:647bc5801fc39f887f54f2e6 | attached via sase artifact create --bead |
+| related | file:explicit:6545671bf0196984203630df | attached via sase artifact create --bead |
+| related | file:explicit:6626bd061a18f40ce29ee9bd | attached via sase artifact create --bead |
+| related | file:explicit:6732a17da9918c11f21eb8f8 | attached via sase artifact create --bead |
+| related | file:explicit:72cd4f1b34f1a3e7dc8aa2f0 | attached via sase artifact create --bead |
+| related | file:explicit:769eaad7985b7250cd05fc85 | attached via sase artifact create --bead |
+| related | file:explicit:7d6a6bc572d5cac57b6c75d5 | attached via sase artifact create --bead |
+| related | file:explicit:8117a0487f9d86f0e338ddb2 | attached via sase artifact create --bead |
+| related | file:explicit:8454d753aa0b90b19e5c134a | attached via sase artifact create --bead |
+| related | file:explicit:848e14fdcd6ee712f1e4ecd8 | attached via sase artifact create --bead |
+| related | file:explicit:a2eb8859e0d66bfcbb17e4bb | attached via sase artifact create --bead |
+| related | file:explicit:ae01becd63ad3224f1df1d6b | attached via sase artifact create --bead |
 | related | file:explicit:b4748c3c3dc090f12e5ed2ee | attached via sase artifact create --bead |
+| related | file:explicit:baf9c05669218cef2231564d | attached via sase artifact create --bead |
+| related | file:explicit:c61790aa2f4e3e9dd8ab228b | attached via sase artifact create --bead |
 | related | file:explicit:d093d1fc5ac0cf3628614f6c | attached via sase artifact create --bead |
 | related | file:explicit:d12f563dbd02d0d257fe8241 | attached via sase artifact create --bead |
+| related | file:explicit:d834b8cb24298cfba89fee17 | attached via sase artifact create --bead |
 | related | file:explicit:e32c07177b8759cd18ce7dfb | attached via sase artifact create --bead |
+| related | file:explicit:fb2123e43ba053bef946a19d | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -103,6 +130,7 @@ Artifacts registered on this bead (sanitized; no raw profiles or snapshots):
 | read-by | [agent:bob-cli-s9.19.3--2][1] | Need current acceptance notes and status before evaluating verification results | 1 |
 | read-by | [agent:bob-cli-s9.19.3.1.2][2] | Find the exact obsidian-perf invocation (executable, bob binary, xvfb) used by earlier background runs | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3--4][3] | Review the destination bead for acceptance report registration | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3--6][3] | Inspect coordinator bead for artifact registration targets | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
