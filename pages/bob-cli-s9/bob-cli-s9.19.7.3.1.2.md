@@ -13,11 +13,17 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-s9.19.7.3.1.3](bob-cli-s9.19.7.3.1.3.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.2/README.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@b0157f3`](https://github.com/bobs-org/bob-plugins/commit/b0157f3d93df5493848bb6e55ae2a62556ab0423) | fix(bob-ledger-tools): let cold-index metadata start refresh bursts again | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2026-12-05 16:47:40 EST |
