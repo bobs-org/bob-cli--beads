@@ -35,14 +35,20 @@ choice_pickers: give Record Card choice chips the breadcrumb and the nested trac
 - **Depends on:** [bob-cli-uj.10](bob-cli-uj.10.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uj.12](bob-cli-uj.12.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.2](bob-cli-uj.2.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.8](../bob-cli-uk/bob-cli-uk.8.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.8](../bob-cli-uk/bob-cli-uk.8.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.9](../bob-cli-uk/bob-cli-uk.9.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md) | [bob-cli-uj.11](bob-cli-uj.11.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@30e550e`](https://github.com/bobs-org/bob-plugins/commit/30e550e59dbbaeca54c2323c36b37a8a025bb1ef) | feat(album-cards): nest choice pickers with breadcrumbs and Schema Parent | [bob-cli-uj.11](bob-cli-uj.11.md) | 2026-12-05 13:54:04 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,9 +57,11 @@ choice_pickers: give Record Card choice chips the breadcrumb and the nested trac
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uj.11][1] | Need the phase scope, notes, design file, and epic DECISIONS | 2 |
-| read-by | [agent:research.7y.cld][2] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
+| read-by | [agent:bob-cli-uk.8][2] | Gate check for record_picker phase | 1 |
+| read-by | [agent:research.7y.cld][3] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.11/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->

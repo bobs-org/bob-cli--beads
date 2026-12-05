@@ -39,7 +39,13 @@ index_card_outline: teach the Album Card `[!records]` recognizer and the Records
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uj.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md) | [bob-cli-uj.10](bob-cli-uj.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@cd2872d`](https://github.com/bobs-org/bob-plugins/commit/cd2872d7696a922768f3cf21dead34944449178c) | feat(album-cards): fold nested \[!records\] outline groups at every level | [bob-cli-uj.10](bob-cli-uj.10.md) | 2026-12-05 13:13:44 EST |
 
 <!-- sase:referenced-by:start -->
 
