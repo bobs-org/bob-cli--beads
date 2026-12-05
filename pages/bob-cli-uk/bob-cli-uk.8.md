@@ -42,8 +42,10 @@ record_picker: after bob-cli-uj.11 closes, render two-line choice rows with the 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-uk.8][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-uk.7][1] | Cite existing PROPOSED FOLLOW-UP for the editor CPU perf flake | 1 |
+| read-by | [agent:bob-cli-uk.8][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
 
 <!-- sase:referenced-by:end -->
