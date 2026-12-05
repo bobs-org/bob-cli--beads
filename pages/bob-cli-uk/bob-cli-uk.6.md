@@ -19,4 +19,22 @@ mac_choice_list: replace the Record Card's horizontal choice strip with a two-li
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.6/README.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6de9540`](https://github.com/bobs-org/bob-mac-capture/commit/6de9540323d53fd903c15ade05c7cdf3080f54a7) | feat(record-card): show described choice lists | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:43:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-uj.land][1] | Confirm uk.6 covers the Mac Record Card breadcrumb gap from uj epic note #1 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+
+<!-- sase:referenced-by:end -->

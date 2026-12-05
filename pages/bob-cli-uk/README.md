@@ -14,16 +14,22 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_choice_descriptions.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-un][2] | uk.1 added the album_choice_description_missing warning, which is one of the two warnings tripping this assertion; uk.9/uk.10 may also run this e2e |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-un/README.md
 
 <!-- sase:links:end -->
 
 ## Description
 
 Every album choice carries one short, plain-text description that says what qualifies and where its boundary with its neighbours lies. New choices are born described; legacy gaps warn without ever holding an album. The description appears on the choice's stored track page and Track Card, and beside the choice in every menu that offers it: the Record Card `=` picker, the Schema Card, the Bob Mac Capture Record Card, and zsh completion. All 82 live choices in the vault are backfilled with reviewed copy. The work runs beside `bob-cli-uj` without changing its plan, and waits for an in-flight uj phase only where both touch the same surface.
+
+## Notes
+
+[2026-12-05T20:12:20Z · bob-cli-uj.land] DISCOVERED ISSUE: uk.2's own unit test native::albums::update::ops::tests::choice_and_field_descriptions_normalize_set_clear_and_keep_parents (added in 0e2ad1c6) fails on master 0343abcc, as seen in the bob-cli-uj land agent's just check. At ops.rs:5070 the inverse op for a description-only choice.set is ChoiceSet{set:{label:"Macros", description:"Reusable code sections.", emoji:""}}, but the test expects set:{description:"Reusable code sections."} only. Either the inverse should restore only the touched description component, or the test expectation is stale. Separately, the bob-plugins schema-writer e2e full self-test trips on the album_choice_description_missing warning (filed as bob-cli-un).
 
 ## Phases
 
@@ -35,7 +41,7 @@ Every album choice carries one short, plain-text description that says what qual
 | [bob-cli-uk.3](bob-cli-uk.3.md) | Capture completion and zsh menus carry descriptions | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.4](bob-cli-uk.4.md) | Plugin data layer: normalizers and report models keep descriptions | ✓ closed | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.5](bob-cli-uk.5.md) | Stored track pages, chapters, and editions open with the definition | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
-| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ◐ in_progress | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.7](bob-cli-uk.7.md) | Track Card: the definition under the headword | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.8](bob-cli-uk.8.md) | Record Card \`=\` picker: two-line choice rows and the field rule | ✓ closed | small | 2026-12-05 | 1 | 0 |
 | [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
@@ -90,7 +96,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.3.md) | [bob-cli-uk.3](bob-cli-uk.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.6/README.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 0 |
@@ -103,6 +109,7 @@ flowchart TD
 | bob-cli | [`3f839e7`](https://github.com/bobs-org/bob-cli/commit/3f839e72467ecdb712b5ef04d2e1b141f616263e) | feat(albums): parse and report choice and field descriptions | [bob-cli-uk.1](bob-cli-uk.1.md) | 2026-12-05 13:51:38 EST |
 | bob-cli | [`0e2ad1c`](https://github.com/bobs-org/bob-cli/commit/0e2ad1c62f8d77da8f97af3721a3b1c2e1658e97) | feat(albums): support descriptions in schema updates | [bob-cli-uk.2](bob-cli-uk.2.md) | 2026-12-05 14:21:33 EST |
 | bob-cli | [`a8cdcb3`](https://github.com/bobs-org/bob-cli/commit/a8cdcb3b32e1b5d8af3fd1482fab8dbcd46adf8e) | feat(capture): describe record value completions | [bob-cli-uk.3](bob-cli-uk.3.md) | 2026-12-05 15:04:40 EST |
+| bob-mac-capture | [`bob-mac-capture@6de9540`](https://github.com/bobs-org/bob-mac-capture/commit/6de9540323d53fd903c15ade05c7cdf3080f54a7) | feat(record-card): show described choice lists | [bob-cli-uk.6](bob-cli-uk.6.md) | 2026-12-05 15:43:29 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -110,10 +117,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-uk.1][1] | Need parent epic scope, notes, and whether earlier work landed | 1 |
-| read-by | [agent:bob-cli-uk.8][2] | Need epic context and plan scope | 1 |
+| read-by | [agent:bob-cli-uj.land][1] | Check uk epic phases that cover uj follow-ups (Mac Record Card detail, descriptions) | 1 |
+| read-by | [agent:bob-cli-uk.1][2] | Need parent epic scope, notes, and whether earlier work landed | 1 |
+| read-by | [agent:bob-cli-uk.8][3] | Need epic context and plan scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
 
 <!-- sase:referenced-by:end -->
