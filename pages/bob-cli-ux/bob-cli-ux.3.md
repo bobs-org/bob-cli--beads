@@ -18,7 +18,7 @@ guards: Reconcile holds the residents of a project whose cascade is still pendin
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.1](bob-cli-ux.1.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

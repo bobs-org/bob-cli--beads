@@ -20,7 +20,7 @@ task-card: In bob-navigation-hotkeys, Task Card x on a lone ^prj shows bob's cas
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -33,3 +33,15 @@ task-card: In bob-navigation-hotkeys, Task Card x on a lone ^prj shows bob's cas
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e98fe2d`](https://github.com/bobs-org/bob-plugins/commit/e98fe2db7a89fa6dff96b52e2c836e63fdd85631) | feat(bob-navigation-hotkeys): cascade Task Card project cancel through bob | [bob-cli-ux.7](bob-cli-ux.7.md) | 2026-12-06 13:54:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.7][1] | Need the phase scope, design file, notes, and epic DECISIONS | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md
+
+<!-- sase:referenced-by:end -->
