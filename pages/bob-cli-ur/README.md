@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md) | [bob-cli-ur](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md) | [bob-cli-ur](README.md) | 3 |
 
 ## Commits
 
@@ -91,6 +91,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@ed8fccc`](https://github.com/bobs-org/bob-mac-capture/commit/ed8fccc14bf11f3c3cab66cd3a203f27ff68c904) | feat(record-card): render field descriptions in candidate rows and rule lines | [bob-cli-ur.4](bob-cli-ur.4.md) | 2026-12-06 08:39:53 EST |
 | bob-cli | [`66d654d`](https://github.com/bobs-org/bob-cli/commit/66d654da1d1fd3d3992a3ea31f776002d3a7e8e7) | docs(albums): document field descriptions in capture menus and records show | [bob-cli-ur](README.md) | 2026-12-06 09:15:29 EST |
 | bob-mac-capture | [`bob-mac-capture@a42401f`](https://github.com/bobs-org/bob-mac-capture/commit/a42401f3ad93cfcba87cff0660cfd83a56bd073f) | feat(capture): add described fields to album records | [bob-cli-ur](README.md) | 2026-12-06 12:57:00 EST |
+| bob-plugins | [`bob-plugins@84244d0`](https://github.com/bobs-org/bob-plugins/commit/84244d031b64387ec768bf8036b6863f2b051063) | feat(ledger): add described album fields to track cards | [bob-cli-ur](README.md) | 2026-12-06 12:57:43 EST |
 
 <!-- sase:referenced-by:start -->
 
