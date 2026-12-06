@@ -16,3 +16,9 @@ backfill: after bob-cli-uk.10 closes, apply the approved field copy one guarded 
 - **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ◐ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ur.2](bob-cli-ur.2.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ur.3](bob-cli-ur.3.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 0 |

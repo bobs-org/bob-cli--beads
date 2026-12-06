@@ -14,3 +14,9 @@ mac: decode field-key descriptions, give the Record Card field list two-line row
 ## Dependencies
 
 - **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 0 |

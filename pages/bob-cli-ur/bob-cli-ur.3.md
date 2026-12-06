@@ -15,3 +15,9 @@ schema_card: add the required Description input to Add field, rename How to choo
 
 - **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ◐ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 0 |

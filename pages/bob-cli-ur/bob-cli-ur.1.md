@@ -16,3 +16,15 @@ contract: let field.add carry a field description and emit it from field.remove 
 - **Blocks:** [bob-cli-ur.3](bob-cli-ur.3.md) ◐ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ur.4](bob-cli-ur.4.md) ◐ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-ur.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.1.md) | [bob-cli-ur.1](bob-cli-ur.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`4a9bdfd`](https://github.com/bobs-org/bob-cli/commit/4a9bdfd948303efea8f3da85f0fbda0220ed4ffd) | feat(albums): add described field metadata | [bob-cli-ur.1](bob-cli-ur.1.md) | 2026-12-06 04:37:47 EST |
