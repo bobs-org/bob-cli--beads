@@ -1,0 +1,96 @@
+# Bead: bob-cli-ux — Project cancel takes its work
+
+[Bead Pages](../README.md) / bob-cli-ux
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1kg](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1kg.md) · **Assignee:** `bob-cli-ux.land`
+**Created:** 2026-12-06 09:02:25 EST
+**Plan:** [202612/project\_cancel\_takes\_its\_work.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_cancel_takes_its_work.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/project_cancel_takes_its_work.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_cancel_takes_its_work.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Canceling a project's ^prj cancels every open task in its note and its open sub-projects in the same gesture, and each task says why. Reopening the project brings that work back exactly as it was, with no Bob log left behind, unless you have since given a task your own reason.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-ux.1](bob-cli-ux.1.md) | Cascade and restore planner | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-ux.2](bob-cli-ux.2.md) | bob projects sync cascades and restores | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.3](bob-cli-ux.3.md) | Reconcile, archive, Gmail, and move guards | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.4](bob-cli-ux.4.md) | bob projects cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.7](bob-cli-ux.7.md) | Task Card project cancel | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.8](bob-cli-ux.8.md) | Cycler project cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.9](bob-cli-ux.9.md) | Rehearsal, docs pass, and live verification | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-ux: Project cancel takes its work [in_progress]"]
+    n1["bob-cli-ux.1: Cascade and restore planner [in_progress]"]
+    n2["bob-cli-ux.2: bob projects sync cascades and restores [in_progress]"]
+    n3["bob-cli-ux.3: Reconcile, archive, Gmail, and move guards [in_progress]"]
+    n4["bob-cli-ux.4: bob projects cancel and reopen [in_progress]"]
+    n5["bob-cli-ux.5: Rust cancel writers settle projects [in_progress]"]
+    n6["bob-cli-ux.6: Ledger-tools project lifecycle API [in_progress]"]
+    n7["bob-cli-ux.7: Task Card project cancel [in_progress]"]
+    n8["bob-cli-ux.8: Cycler project cancel and reopen [in_progress]"]
+    n9["bob-cli-ux.9: Rehearsal, docs pass, and live verification [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n1 -.-> n2
+    n1 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
+    n3 -.-> n9
+    n4 -.-> n6
+    n5 -.-> n8
+    n5 -.-> n9
+    n6 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n9
+    n8 -.-> n9
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-ux.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ux.1.md) | [bob-cli-ux.1](bob-cli-ux.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-ux.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.2/README.md) | [bob-cli-ux.2](bob-cli-ux.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md) | [bob-cli-ux.3](bob-cli-ux.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md) | [bob-cli-ux.4](bob-cli-ux.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.9/README.md) | [bob-cli-ux.9](bob-cli-ux.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md) | [bob-cli-ux](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`cbd6817`](https://github.com/bobs-org/bob-cli/commit/cbd68179a9db663247f88efb10faf61fda5b0187) | feat(project-cancel): add cascade and restore planner | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 09:39:55 EST |

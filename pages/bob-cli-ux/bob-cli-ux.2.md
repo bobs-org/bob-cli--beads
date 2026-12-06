@@ -1,0 +1,24 @@
+# Bead: bob-cli-ux.2 — bob projects sync cascades and restores
+
+[Bead Pages](../README.md) / [bob-cli-ux](README.md) / bob-cli-ux.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1kg](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1kg.md) · **Assignee:** `bob-cli-ux.2` · **Size:** medium
+**Created:** 2026-12-06 09:02:25 EST
+**Plan:** [202612/project\_cancel\_takes\_its\_work.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_cancel_takes_its_work.md)
+
+## Description
+
+sync: Wire the planner into bob projects sync. Cascade when a ^prj turns canceled, restore on every run, and keep a refused project pending. Add JSON events and human lines, add -o/--offline, and rewrite the docs/projects.md cancel contract as a ! break.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-ux.1](bob-cli-ux.1.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.4](bob-cli-ux.4.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.5](bob-cli-ux.5.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-ux.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.2/README.md) | [bob-cli-ux.2](bob-cli-ux.2.md) | 0 |
