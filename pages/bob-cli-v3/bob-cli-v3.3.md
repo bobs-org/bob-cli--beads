@@ -13,7 +13,7 @@ sync-hooks: run the planner inside the atomic daily-note writes of capture, bob 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v3.2](bob-cli-v3.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v3.2](bob-cli-v3.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

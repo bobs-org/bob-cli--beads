@@ -28,9 +28,9 @@ Every settled gap of at least gaps.note_prompt minutes on today's daily note has
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-v3.1](bob-cli-v3.1.md) | bob-cli empty row kind, read-time join, JSON, and list/check | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v3.2](bob-cli-v3.2.md) | bob-cli bullet sync planner, gaps.track\_empty, and bob gaps sync | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v3.2](bob-cli-v3.2.md) | bob-cli bullet sync planner, gaps.track\_empty, and bob gaps sync | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v3.3](bob-cli-v3.3.md) | bob-cli capture, reconcile, and gcal sync hooks | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-v3.4](bob-cli-v3.4.md) | bob-plugins empty-row paint, flag layers, and ghost dedup | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-v3.4](bob-cli-v3.4.md) | bob-plugins empty-row paint, flag layers, and ghost dedup | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v3.5](bob-cli-v3.5.md) | bob-plugins Ctrl+Enter claim, Alt+G gap picker, and card fixes | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v3.6](bob-cli-v3.6.md) | Bob Mac Capture needs-note count on the idle ribbon | ✓ closed | small | 2026-12-06 | 1 | 0 |
 | [bob-cli-v3.7](bob-cli-v3.7.md) | Launch-week backfill and memory records | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
@@ -41,7 +41,7 @@ Every settled gap of at least gaps.note_prompt minutes on today's daily note has
 flowchart TD
     n0["bob-cli-v3: Empty gap bullets: track every noteworthy gap in ## Gaps [in_progress]"]
     n1["bob-cli-v3.1: bob-cli empty row kind, read-time join, JSON, and list/check [closed]"]
-    n2["bob-cli-v3.2: bob-cli bullet sync planner, gaps.track_empty, and bob gaps sync [in_progress]"]
+    n2["bob-cli-v3.2: bob-cli bullet sync planner, gaps.track_empty, and bob gaps sync [closed]"]
     n3["bob-cli-v3.3: bob-cli capture, reconcile, and gcal sync hooks [in_progress]"]
     n4["bob-cli-v3.4: bob-plugins empty-row paint, flag layers, and ghost dedup [closed]"]
     n5["bob-cli-v3.5: bob-plugins Ctrl+Enter claim, Alt+G gap picker, and card fixes [in_progress]"]
@@ -69,9 +69,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-v3.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.1/README.md) | [bob-cli-v3.1](bob-cli-v3.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-v3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.2/README.md) | [bob-cli-v3.2](bob-cli-v3.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-v3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.2/README.md) | [bob-cli-v3.2](bob-cli-v3.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-v3.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.3/README.md) | [bob-cli-v3.3](bob-cli-v3.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-v3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.4/README.md) | [bob-cli-v3.4](bob-cli-v3.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-v3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.4/README.md) | [bob-cli-v3.4](bob-cli-v3.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-v3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md) | [bob-cli-v3.5](bob-cli-v3.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-v3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-v3.6.md) | [bob-cli-v3.6](bob-cli-v3.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-v3.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.7/README.md) | [bob-cli-v3.7](bob-cli-v3.7.md) | 0 |
@@ -82,4 +82,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`34b936c`](https://github.com/bobs-org/bob-cli/commit/34b936ca66d9f3674b9f9f787b8b410ee0802e7c) | feat(gap-notes): handle empty gap rows end to end | [bob-cli-v3.1](bob-cli-v3.1.md) | 2026-12-06 16:04:06 EST |
-| bob-plugins | [`bob-plugins@f99fe6f`](https://github.com/bobs-org/bob-plugins/commit/f99fe6f14a4d3a7d34df7b89e3f018abef655bb6) | feat(gaps): paint empty rows and suppress duplicate ghosts | [bob-cli-v3.4](bob-cli-v3.4.md) | 2026-12-06 16:49:43 EST |
+| bob-cli | [`ca29d5f`](https://github.com/bobs-org/bob-cli/commit/ca29d5f030127953aab34cc72fa7f9bd2b7106d7) | feat(gap-notes): add empty-bullet planner and bob gaps sync | [bob-cli-v3.2](bob-cli-v3.2.md) | 2026-12-06 17:33:25 EST |
