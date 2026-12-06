@@ -19,7 +19,7 @@ numbered-schema-key: add the Choices-only numbered key to the record schema, fin
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-va.2](bob-cli-va.2.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-va.2](bob-cli-va.2.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -32,3 +32,15 @@ numbered-schema-key: add the Choices-only numbered key to the record schema, fin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e49923c`](https://github.com/bobs-org/bob-cli/commit/e49923cd35b9201a7fcceb6ee4e1c3c969a942c9) | feat(albums): accept a numbered choices-field key | [bob-cli-va.1](bob-cli-va.1.md) | 2026-12-06 17:34:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-va.1][1] | Need the phase scope, notes, and design file before diagnosing remaining check failures | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.1/README.md
+
+<!-- sase:referenced-by:end -->

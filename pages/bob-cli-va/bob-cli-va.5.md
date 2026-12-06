@@ -13,7 +13,7 @@ pdf-track-editions: plan, then number structured track PDF editions through the 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-va.2](bob-cli-va.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-va.2](bob-cli-va.2.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

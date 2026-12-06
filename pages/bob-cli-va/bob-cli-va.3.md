@@ -11,6 +11,10 @@
 
 plugin-numbered-headings: in bob-plugins, add the strict section/record/body classifier and the de-number helper, fix jump fragments, Edit Guard labels, member rows, and managed keys, and keep bob-articles off track pages.
 
+## Notes
+
+[2026-12-06T22:34:11Z · bob-cli-va.3--2] PROPOSED FOLLOW-UP: Stabilize bob-plugins npm performance gates — the expanded editor workload failed at 53.58 ms/op on clean base f99fe6f1 and 53.36 ms/op on phase 9dfe01d1 against 47.5 ms/op; the 8,000-file tree index failed at 35.31 and 35.59 ms CPU respectively against 30 ms under comparable high load. Both same threshold failures reproduce on the parent baseline, so this phase did not introduce them. Existing task bob-cli-um tracks the editor-performance family; bob-cli-uk.8 #1 already proposed the tree-index follow-up.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-va.4](bob-cli-va.4.md) ◐ · ⧖ 2026-12-06
