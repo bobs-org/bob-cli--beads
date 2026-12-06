@@ -32,3 +32,17 @@ mac: decode field-key descriptions, give the Record Card field list two-line row
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@ed8fccc`](https://github.com/bobs-org/bob-mac-capture/commit/ed8fccc14bf11f3c3cab66cd3a203f27ff68c904) | feat(record-card): render field descriptions in candidate rows and rule lines | [bob-cli-ur.4](bob-cli-ur.4.md) | 2026-12-06 08:39:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ur.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-ur.5][2] | Need the current Mac Capture acceptance status to report in the backfill hand-off | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
+
+<!-- sase:referenced-by:end -->

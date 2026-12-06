@@ -22,6 +22,8 @@
 | related | file:explicit:bdd79769b42fe05c39787465 | attached via sase artifact create --bead |
 | related | file:explicit:dfd1f3be06cc4d9977a05e3a | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -51,3 +53,15 @@ backfill: after bob-cli-uk.10 closes, apply the approved field copy one guarded 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ed67c2c`](https://github.com/bobs-org/bob-cli/commit/ed67c2c4a403c9d6a6490bcd7a6b8765e1a670f9) | feat(albums): backfill field descriptions without page churn | [bob-cli-ur.5](bob-cli-ur.5.md) | 2026-12-06 08:39:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ur.5][1] | Confirm the assigned phase is still open before completing its authorized memory and closure steps | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
+
+<!-- sase:referenced-by:end -->
