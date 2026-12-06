@@ -91,7 +91,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-up.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md) | [bob-cli-up.3](bob-cli-up.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-up.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.4.md) | [bob-cli-up.4](bob-cli-up.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-up.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.5/README.md) | [bob-cli-up.5](bob-cli-up.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-up.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.land.md) | [bob-cli-up](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-up.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.land.md) | [bob-cli-up](README.md) | 2 |
 
 ## Commits
 
@@ -103,6 +103,7 @@ flowchart TD
 | bob-cli | [`3d3a418`](https://github.com/bobs-org/bob-cli/commit/3d3a4183c95899b68f62e42826b60e37420e4e53) | feat(refs)!: add source-based track editions | [bob-cli-up.4](bob-cli-up.4.md) | 2026-12-06 00:33:20 EST |
 | bob-cli | [`11b31ee`](https://github.com/bobs-org/bob-cli/commit/11b31ee1c815187837e9ddca7220998a9e9e699c) | test(refs): align track dry-run place count | [bob-cli-up.4](bob-cli-up.4.md) | 2026-12-06 01:39:42 EST |
 | bob-cli | [`53da7f2`](https://github.com/bobs-org/bob-cli/commit/53da7f259d89811d293c28615fb06af979ff9cd4) | fix(ref): land printed-outline gaps for -M, Key, and track order | [bob-cli-up](README.md) | 2026-12-06 06:03:02 EST |
+| bob-cli--plans | [`bob-cli--plans@6932500`](https://github.com/bobs-org/bob-cli--plans/commit/69325003d02fbd62451b24d5e8181e7e21bec0bb) | docs(plans): mark printed outlines epic and landing tale done | [bob-cli-up](README.md) | 2026-12-06 06:03:52 EST |
 
 <!-- sase:referenced-by:start -->
 
