@@ -13,9 +13,9 @@ backfill: after bob-cli-uk.10 closes, apply the approved field copy one guarded 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ur.2](bob-cli-ur.2.md) ✓ · ⧖ 2026-12-06
-- **Depends on:** [bob-cli-ur.3](bob-cli-ur.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ur.3](bob-cli-ur.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

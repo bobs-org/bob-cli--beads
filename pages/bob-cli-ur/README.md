@@ -25,13 +25,17 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 Every new album field is born with a one-sentence description of what belongs in it and how to decide it; legacy gaps warn without ever holding an album; every surface that asks someone to fill or read a field shows that sentence; and all 44 live fields in the vault are described.
 
+## Notes
+
+[2026-12-06T11:01:20Z · bob-cli-up.land] DISCOVERED ISSUE: On master 4a9bdfd9 (feat(albums): add described field metadata), just check's bob-obsidian --test cli fails 5 tests whose expectations predate album_field_description_missing / album_field_descriptions_v1: albums::albums_human_list_groups_by_root_and_shows_freshness (~1 vs ~4), albums::albums_list_and_check_json_shape (warnings 13 vs 9), albums::albums_root_filter_accepts_md_suffix (warnings 10 vs 7), albums::albums_schema_suggestion_and_healthy_neighbour_are_isolated (extra album_field_description_missing), records::update_envelope_capability_in_album_reports (got album_field_descriptions_v1). HEAD tests/cli/records.rs:3824 still omits that capability. Reproduced 2026-12-06 during bob-cli-up landing just check on this SHA. ur.1 note #2 already lists the same five. Not caused by printed-outlines landing (highlights_ref only).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-ur.1](bob-cli-ur.1.md) | bob-cli: field.add carries a description, legacy gaps warn, menus and records show say it | ◐ in_progress | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-ur.2](bob-cli-ur.2.md) | bob-plugins: field descriptions on every read surface | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-ur.3](bob-cli-ur.3.md) | Schema Card authoring, then bob requires a description on every new field | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ur.1](bob-cli-ur.1.md) | bob-cli: field.add carries a description, legacy gaps warn, menus and records show say it | ✓ closed | medium | 2026-12-06 | 1 | 2 |
+| [bob-cli-ur.2](bob-cli-ur.2.md) | bob-plugins: field descriptions on every read surface | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-ur.3](bob-cli-ur.3.md) | Schema Card authoring, then bob requires a description on every new field | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ur.4](bob-cli-ur.4.md) | Bob Mac Capture: the field list and every active field show their rule | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ur.5](bob-cli-ur.5.md) | Describe the vault's 40 remaining fields and accept every surface | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
@@ -40,9 +44,9 @@ Every new album field is born with a one-sentence description of what belongs in
 ```mermaid
 flowchart TD
     n0["bob-cli-ur: Described album fields: every field says what belongs in it [in_progress]"]
-    n1["bob-cli-ur.1: bob-cli: field.add carries a description, legacy gaps warn, menus and records show say it [in_progress]"]
+    n1["bob-cli-ur.1: bob-cli: field.add carries a description, legacy gaps warn, menus and records show say it [closed]"]
     n2["bob-cli-ur.2: bob-plugins: field descriptions on every read surface [closed]"]
-    n3["bob-cli-ur.3: Schema Card authoring, then bob requires a description on every new field [in_progress]"]
+    n3["bob-cli-ur.3: Schema Card authoring, then bob requires a description on every new field [closed]"]
     n4["bob-cli-ur.4: Bob Mac Capture: the field list and every active field show their rule [in_progress]"]
     n5["bob-cli-ur.5: Describe the vault's 40 remaining fields and accept every surface [in_progress]"]
     n0 --> n1
@@ -62,8 +66,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-ur.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.1.md) | [bob-cli-ur.1](bob-cli-ur.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-ur.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md) | [bob-cli-ur.2](bob-cli-ur.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-ur.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md) | [bob-cli-ur.2](bob-cli-ur.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 0 |
@@ -72,8 +76,10 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-plugins | [`bob-plugins@189250b`](https://github.com/bobs-org/bob-plugins/commit/189250b90229e686f66b6411285073a175155537) | feat(bob-ledger-tools): paint field descriptions on every read surface | [bob-cli-ur.2](bob-cli-ur.2.md) | 2026-12-06 04:10:06 EST |
 | bob-cli | [`4a9bdfd`](https://github.com/bobs-org/bob-cli/commit/4a9bdfd948303efea8f3da85f0fbda0220ed4ffd) | feat(albums): add described field metadata | [bob-cli-ur.1](bob-cli-ur.1.md) | 2026-12-06 04:37:47 EST |
 | bob-cli | [`4734540`](https://github.com/bobs-org/bob-cli/commit/4734540a82a0763607a72918a12fe6f6359b0004) | test(albums): update field description expectations | [bob-cli-ur.1](bob-cli-ur.1.md) | 2026-12-06 06:01:17 EST |
+| bob-cli | [`b978bd0`](https://github.com/bobs-org/bob-cli/commit/b978bd0d74f8a8b0681ae77c8d69a479b15978f2) | feat(albums)!: require a description on every new album field | [bob-cli-ur.3](bob-cli-ur.3.md) | 2026-12-06 07:34:07 EST |
 
 <!-- sase:referenced-by:start -->
 
