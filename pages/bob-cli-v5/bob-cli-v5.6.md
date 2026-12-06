@@ -13,7 +13,7 @@ subtrack_stages: ship `C` Add subtrack, the chip `＋` affordance, All-actions r
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v5.5](bob-cli-v5.5.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.5](bob-cli-v5.5.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v5.7](bob-cli-v5.7.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

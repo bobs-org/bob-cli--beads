@@ -34,7 +34,7 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 | [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.7](bob-cli-v5.7.md) | Nest, lift, and remove-and-lift as pending structure edits | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.8](bob-cli-v5.8.md) | Depth-aware pointer drag with an honest drop caret | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
@@ -50,7 +50,7 @@ flowchart TD
     n3["bob-cli-v5.2: DOM-free choice tree, bob-semantics replay, and declared-order compiler [closed]"]
     n4["bob-cli-v5.3: Sibling-scoped arrangement and declared-order writes in the Schema Card [closed]"]
     n5["bob-cli-v5.4: Quiet outline painting for nested Choices fields [closed]"]
-    n6["bob-cli-v5.5: One rebuilt, keyboard-first Parent picker widget [in_progress]"]
+    n6["bob-cli-v5.5: One rebuilt, keyboard-first Parent picker widget [closed]"]
     n7["bob-cli-v5.6: Add subtrack and the Parent row in add and edit stages [in_progress]"]
     n8["bob-cli-v5.7: Nest, lift, and remove-and-lift as pending structure edits [in_progress]"]
     n9["bob-cli-v5.8: Depth-aware pointer drag with an honest drop caret [in_progress]"]
@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.3.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md) | [bob-cli-v5.7](bob-cli-v5.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md) | [bob-cli-v5.8](bob-cli-v5.8.md) | 0 |
@@ -101,6 +101,7 @@ flowchart TD
 | bob-cli | [`034c348`](https://github.com/bobs-org/bob-cli/commit/034c348cf7f2d590ba4bf608dd4ac58229172d0d) | feat(albums): truthful track consequence pages and pre-order walk replans | [bob-cli-v5.1](bob-cli-v5.1.md) | 2026-12-06 15:50:21 EST |
 | bob-plugins | [`bob-plugins@7416cbf`](https://github.com/bobs-org/bob-plugins/commit/7416cbfd5d0e99103fd268d84341a2add144ebc4) | fix(bob-ledger-tools): verify album track moves before undo | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 16:22:08 EST |
 | bob-plugins | [`bob-plugins@792706e`](https://github.com/bobs-org/bob-plugins/commit/792706e2ec38b505bdcbd9e9532a0f79d8741565) | feat(albums): paint nested Schema Card choices as a quiet outline | [bob-cli-v5.4](bob-cli-v5.4.md) | 2026-12-06 17:06:58 EST |
+| bob-plugins | [`bob-plugins@faf4b1a`](https://github.com/bobs-org/bob-plugins/commit/faf4b1a68ee3ef3b9f67b6bc10f8f126cb56a2e5) | feat(albums): rebuild Parent picker as keyboard-first Move combobox | [bob-cli-v5.5](bob-cli-v5.5.md) | 2026-12-06 17:40:41 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -22,7 +22,7 @@ outline_visuals: paint nested fields as a hairline-rail outline with child talli
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.3](bob-cli-v5.3.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v5.5](bob-cli-v5.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.5](bob-cli-v5.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -35,3 +35,15 @@ outline_visuals: paint nested fields as a hairline-rail outline with child talli
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@792706e`](https://github.com/bobs-org/bob-plugins/commit/792706e2ec38b505bdcbd9e9532a0f79d8741565) | feat(albums): paint nested Schema Card choices as a quiet outline | [bob-cli-v5.4](bob-cli-v5.4.md) | 2026-12-06 17:06:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.4][1] | Need the phase scope, design file, notes, and DECISIONS | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md
+
+<!-- sase:referenced-by:end -->
