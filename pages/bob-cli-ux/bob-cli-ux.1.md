@@ -18,7 +18,7 @@ planner: Build the pure Rust project_cancel module. It works out membership acro
 ## Dependencies
 
 - **Blocks:** [bob-cli-ux.2](bob-cli-ux.2.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.3](bob-cli-ux.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.3](bob-cli-ux.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -32,3 +32,15 @@ planner: Build the pure Rust project_cancel module. It works out membership acro
 |---|---|---|---|---|
 | bob-cli | [`cbd6817`](https://github.com/bobs-org/bob-cli/commit/cbd68179a9db663247f88efb10faf61fda5b0187) | feat(project-cancel): add cascade and restore planner | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 09:39:55 EST |
 | bob-cli | [`e9183a1`](https://github.com/bobs-org/bob-cli/commit/e9183a1120ddbe7e6a89bc52f15c1253bc2deec9) | fix(project-cancel): satisfy strict clippy lints | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 10:06:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.1--1][1] | Need the current phase notes and history before closing after verification | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ux.1.md
+
+<!-- sase:referenced-by:end -->

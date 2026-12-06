@@ -29,7 +29,7 @@ Canceling a project's ^prj cancels every open task in its note and its open sub-
 |---|---|---|---|---|---:|---:|
 | [bob-cli-ux.1](bob-cli-ux.1.md) | Cascade and restore planner | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-ux.2](bob-cli-ux.2.md) | bob projects sync cascades and restores | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-ux.3](bob-cli-ux.3.md) | Reconcile, archive, Gmail, and move guards | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.3](bob-cli-ux.3.md) | Reconcile, archive, Gmail, and move guards | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.4](bob-cli-ux.4.md) | bob projects cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
@@ -44,7 +44,7 @@ flowchart TD
     n0["bob-cli-ux: Project cancel takes its work [in_progress]"]
     n1["bob-cli-ux.1: Cascade and restore planner [closed]"]
     n2["bob-cli-ux.2: bob projects sync cascades and restores [in_progress]"]
-    n3["bob-cli-ux.3: Reconcile, archive, Gmail, and move guards [in_progress]"]
+    n3["bob-cli-ux.3: Reconcile, archive, Gmail, and move guards [closed]"]
     n4["bob-cli-ux.4: bob projects cancel and reopen [in_progress]"]
     n5["bob-cli-ux.5: Rust cancel writers settle projects [in_progress]"]
     n6["bob-cli-ux.6: Ledger-tools project lifecycle API [in_progress]"]
@@ -80,7 +80,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-ux.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ux.1.md) | [bob-cli-ux.1](bob-cli-ux.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-ux.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.2/README.md) | [bob-cli-ux.2](bob-cli-ux.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-ux.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md) | [bob-cli-ux.3](bob-cli-ux.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md) | [bob-cli-ux.3](bob-cli-ux.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md) | [bob-cli-ux.4](bob-cli-ux.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 0 |
@@ -95,3 +95,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`cbd6817`](https://github.com/bobs-org/bob-cli/commit/cbd68179a9db663247f88efb10faf61fda5b0187) | feat(project-cancel): add cascade and restore planner | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 09:39:55 EST |
 | bob-cli | [`e9183a1`](https://github.com/bobs-org/bob-cli/commit/e9183a1120ddbe7e6a89bc52f15c1253bc2deec9) | fix(project-cancel): satisfy strict clippy lints | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 10:06:19 EST |
+| bob-cli | [`73676be`](https://github.com/bobs-org/bob-cli/commit/73676be1dff19169cd91d49252e16efc8f3b77d4) | feat(project-cancel): hold reconcile, archive, gmail, and move while cascade is pending | [bob-cli-ux.3](bob-cli-ux.3.md) | 2026-12-06 10:52:48 EST |

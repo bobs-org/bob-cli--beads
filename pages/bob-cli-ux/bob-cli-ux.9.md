@@ -13,7 +13,7 @@ acceptance: Install bob, deploy the plugins, rehearse the whole round trip on a 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ux.3](bob-cli-ux.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ux.3](bob-cli-ux.3.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ux.5](bob-cli-ux.5.md) ◐ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ux.7](bob-cli-ux.7.md) ◐ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ux.8](bob-cli-ux.8.md) ◐ · ⧖ 2026-12-06
