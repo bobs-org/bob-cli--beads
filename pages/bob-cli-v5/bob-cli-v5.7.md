@@ -13,7 +13,7 @@ structure_gestures: add `>` nest and `<` lift as batchable pending arrangement e
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v5.6](bob-cli-v5.6.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.6](bob-cli-v5.6.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v5.8](bob-cli-v5.8.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

@@ -18,7 +18,7 @@ parent_picker: replace the broken Parent picker with a shared combobox widget (l
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.4](bob-cli-v5.4.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v5.6](bob-cli-v5.6.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.6](bob-cli-v5.6.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -31,3 +31,15 @@ parent_picker: replace the broken Parent picker with a shared combobox widget (l
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@faf4b1a`](https://github.com/bobs-org/bob-plugins/commit/faf4b1a68ee3ef3b9f67b6bc10f8f126cb56a2e5) | feat(albums): rebuild Parent picker as keyboard-first Move combobox | [bob-cli-v5.5](bob-cli-v5.5.md) | 2026-12-06 17:40:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.5][1] | Need full bead state including notes and attachments | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md
+
+<!-- sase:referenced-by:end -->
