@@ -17,10 +17,12 @@ track_editions: route album track pages to a new Track edition kind built by the
 
 [2026-12-06T06:37:43Z · bob-cli-up.4--3] Track edition phase verified: cargo fmt --check, all 25 track unit tests, scratch PDF creation with Pandoc 3.1.11.1, and the corrected dry-run CLI test passed; docs-gen and all docs-check gates passed. just check failed only on baseline Pandoc 3.1.3 commonmark_x alerts errors; the same 17 library and 5 CLI failures were reproduced on clean parent 911d146b and recorded as PROPOSED FOLLOW-UP. epic-symbols reported no entries.
 
+[2026-12-06T06:43:04Z · bob-cli-up.4--4] Verified track edition gates: cargo fmt --check passed again on 2026-12-06; prior close note records passing track unit, real-create, dry-run, and docs gates, plus clean-parent reproduction of the baseline Pandoc 3.1.3 failures as a PROPOSED FOLLOW-UP. epic-symbols has no entries.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-up.3](bob-cli-up.3.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-up.5](bob-cli-up.5.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-up.5](bob-cli-up.5.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -42,6 +44,7 @@ track_editions: route album track pages to a new Track edition kind built by the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-up.4--1][1] | Need phase scope, design, governing epic decisions, and prior notes | 1 |
+| read-by | [agent:bob-cli-up.4--3][1] | Verify phase closure and the final verification note before ending this turn | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.4.md
 
