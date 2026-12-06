@@ -19,6 +19,8 @@ green-master: root-cause the two macOS flakes, sweep every remaining red node at
 
 [2026-12-06T14:37:53Z · bob-cli-us.1] PROPOSED FOLLOW-UP: Replace hard-link no-clobber installs with an atomic no-clobber rename — capture::commit install_new_file, vault_rewrite install_create, periods/ensure, gmail attach/save, and capture_clip persist all use hard_link(temp,target)+unlink(temp); macOS FSEvents then never reports deleting those files, which is why vault sync can no longer enable Git fsmonitor (bob-cli-us.1 root cause). renamex_np(RENAME_EXCL) on macOS (already used by highlights_ref/io.rs) and renameat2(RENAME_NOREPLACE) on Linux give the same no-clobber guarantee without a second link; only after that (plus rewriting already hard-linked notes) could fsmonitor be reconsidered for the bob-cli-s9 Mac-speed goal.
 
+[2026-12-06T15:16:12Z · bob-cli-us.1--1] PROGRESS (2026-12-06 15:20Z): macOS proof run https://github.com/bobs-org/bob-cli/actions/runs/47661897652 (sha 639fadcf4, scratch branch since deleted) green: vault_sync::+albums_sync:: 75/75, and 30x loops each 0/30 failures for albums_sync::edited_track_is_preserved_and_deleting_it_allows_regeneration, native::ob::tests::diagnostics_notify_on_contention_and_once_at_the_terminal_outcome, and vault_sync::vault_sync_turns_off_an_fsmonitor_earlier_bob_enabled (total 0/90). Lock fix landed as ba9618177 test(ob). Vault-sync fix re-applied on master e9183a112 (identical to the proven branch), Linux fmt + 75 tests + just lint green; lands as "fix(vault-sync): never enable Git fsmonitor", after which a monitor dispatches the release dry run for acceptance.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-us.3](bob-cli-us.3.md) ◐ · ⧖ 2026-12-06
@@ -27,13 +29,14 @@ green-master: root-cause the two macOS flakes, sweep every remaining red node at
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-us.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md) | [bob-cli-us.1](bob-cli-us.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-us.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md) | [bob-cli-us.1](bob-cli-us.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ba96181`](https://github.com/bobs-org/bob-cli/commit/ba9618177464faab3f1026a2136bd3fb590d5e5b) | test(ob): drive lock-wait diagnostics with a fake clock | [bob-cli-us.1](bob-cli-us.1.md) | 2026-12-06 09:39:27 EST |
+| bob-cli | [`f0e1dbc`](https://github.com/bobs-org/bob-cli/commit/f0e1dbca6fb79998ce99b8050123520d8cf5b9e2) | fix(vault-sync): never enable Git fsmonitor | [bob-cli-us.1](bob-cli-us.1.md) | 2026-12-06 10:17:27 EST |
 
 <!-- sase:referenced-by:start -->
 
