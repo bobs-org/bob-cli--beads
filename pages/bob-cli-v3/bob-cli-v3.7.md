@@ -15,7 +15,7 @@ closeout: run the approved launch-week backfill and write the approved decision 
 
 - **Depends on:** [bob-cli-v3.3](bob-cli-v3.3.md) ◐ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-v3.5](bob-cli-v3.5.md) ◐ · ⧖ 2026-12-06
-- **Depends on:** [bob-cli-v3.6](bob-cli-v3.6.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v3.6](bob-cli-v3.6.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

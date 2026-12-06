@@ -13,7 +13,7 @@ plugin-keys: route Ctrl+Enter on a ## Gaps row through task-status-cycler to the
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v3.4](bob-cli-v3.4.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v3.4](bob-cli-v3.4.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

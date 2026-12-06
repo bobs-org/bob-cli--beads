@@ -20,8 +20,8 @@ empty-rows: parse `- **HHMM**` as a pin-only Empty row, classify it in the join 
 ## Dependencies
 
 - **Blocks:** [bob-cli-v3.2](bob-cli-v3.2.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v3.4](bob-cli-v3.4.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v3.6](bob-cli-v3.6.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v3.4](bob-cli-v3.4.md) ✓ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v3.6](bob-cli-v3.6.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
