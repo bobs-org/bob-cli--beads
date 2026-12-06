@@ -14,8 +14,10 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/described_album_fields.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:b77fc7a5b50661c49c694edd | attached via sase artifact create --bead |
+| related | file:explicit:bf1a1881b4f132c175b6dec9 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_album_fields.md
 
@@ -74,7 +76,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md) | [bob-cli-ur](README.md) | 2 |
 
 ## Commits
 
@@ -88,6 +90,7 @@ flowchart TD
 | bob-cli | [`ed67c2c`](https://github.com/bobs-org/bob-cli/commit/ed67c2c4a403c9d6a6490bcd7a6b8765e1a670f9) | feat(albums): backfill field descriptions without page churn | [bob-cli-ur.5](bob-cli-ur.5.md) | 2026-12-06 08:39:30 EST |
 | bob-mac-capture | [`bob-mac-capture@ed8fccc`](https://github.com/bobs-org/bob-mac-capture/commit/ed8fccc14bf11f3c3cab66cd3a203f27ff68c904) | feat(record-card): render field descriptions in candidate rows and rule lines | [bob-cli-ur.4](bob-cli-ur.4.md) | 2026-12-06 08:39:53 EST |
 | bob-cli | [`66d654d`](https://github.com/bobs-org/bob-cli/commit/66d654da1d1fd3d3992a3ea31f776002d3a7e8e7) | docs(albums): document field descriptions in capture menus and records show | [bob-cli-ur](README.md) | 2026-12-06 09:15:29 EST |
+| bob-mac-capture | [`bob-mac-capture@a42401f`](https://github.com/bobs-org/bob-mac-capture/commit/a42401f3ad93cfcba87cff0660cfd83a56bd073f) | feat(capture): add described fields to album records | [bob-cli-ur](README.md) | 2026-12-06 12:57:00 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -97,8 +100,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.2][1] | parent epic scope | 1 |
 | read-by | [agent:bob-cli-ur.4][2] | Need parent epic scope | 1 |
+| read-by | [agent:bob-cli-ur.land][3] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md
 
 <!-- sase:referenced-by:end -->

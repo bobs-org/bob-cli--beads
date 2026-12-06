@@ -45,8 +45,10 @@ schema_card: add the required Description input to Add field, rename How to choo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.3][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-ur.5][2] | Need Schema Card phase acceptance details for this phase's hand-off | 1 |
+| read-by | [agent:bob-cli-ur.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md
 
 <!-- sase:referenced-by:end -->

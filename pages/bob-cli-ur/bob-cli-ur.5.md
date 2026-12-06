@@ -22,7 +22,7 @@
 | related | file:explicit:bdd79769b42fe05c39787465 | attached via sase artifact create --bead |
 | related | file:explicit:dfd1f3be06cc4d9977a05e3a | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -61,7 +61,9 @@ backfill: after bob-cli-uk.10 closes, apply the approved field copy one guarded 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.5][1] | Confirm the assigned phase is still open before completing its authorized memory and closure steps | 2 |
+| read-by | [agent:bob-cli-ur.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md
 
 <!-- sase:referenced-by:end -->

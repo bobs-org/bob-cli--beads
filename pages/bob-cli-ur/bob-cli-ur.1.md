@@ -47,7 +47,9 @@ contract: let field.add carry a field description and emit it from field.remove 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.1--3][1] | Review assigned album field bead before recording clean-parent comparison | 1 |
+| read-by | [agent:bob-cli-ur.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md
 
 <!-- sase:referenced-by:end -->

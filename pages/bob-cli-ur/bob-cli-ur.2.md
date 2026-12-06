@@ -49,8 +49,10 @@ Prior close: 2026-12-06T09:08:45Z · done.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-ur.5][2] | Check whether the already-recorded Obsidian acceptance follow-up also covers the blocked UI acceptance in bob-cli-ur.5 | 2 |
+| read-by | [agent:bob-cli-ur.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.land.md
 
 <!-- sase:referenced-by:end -->
