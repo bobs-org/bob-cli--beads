@@ -17,7 +17,7 @@ record_anchor: every `bob ref create <album>/<record>` refuses today with `album
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-up.2](bob-cli-up.2.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-up.2](bob-cli-up.2.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -30,3 +30,15 @@ record_anchor: every `bob ref create <album>/<record>` refuses today with `album
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bb73311`](https://github.com/bobs-org/bob-cli/commit/bb73311435744b653628355b48f88dbc71aebf6a) | fix(ref): emit record edition destination anchors | [bob-cli-up.1](bob-cli-up.1.md) | 2026-12-05 18:46:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-up.1][1] | Need the phase scope and design file, including prior notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.1/README.md
+
+<!-- sase:referenced-by:end -->

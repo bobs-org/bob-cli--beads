@@ -13,7 +13,7 @@ described_print: give group ledes their own quiet style, print the group field's
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-up.2](bob-cli-up.2.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-up.2](bob-cli-up.2.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-up.4](bob-cli-up.4.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
