@@ -35,7 +35,7 @@ Canceling a project's ^prj cancels every open task in its note and its open sub-
 | [bob-cli-ux.4](bob-cli-ux.4.md) | bob projects cancel and reopen | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ✓ closed | small | 2026-12-06 | 1 | 1 |
-| [bob-cli-ux.7](bob-cli-ux.7.md) | Task Card project cancel | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.7](bob-cli-ux.7.md) | Task Card project cancel | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.8](bob-cli-ux.8.md) | Cycler project cancel and reopen | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.9](bob-cli-ux.9.md) | Rehearsal, docs pass, and live verification | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
 
@@ -50,7 +50,7 @@ flowchart TD
     n4["bob-cli-ux.4: bob projects cancel and reopen [closed]"]
     n5["bob-cli-ux.5: Rust cancel writers settle projects [closed]"]
     n6["bob-cli-ux.6: Ledger-tools project lifecycle API [closed]"]
-    n7["bob-cli-ux.7: Task Card project cancel [in_progress]"]
+    n7["bob-cli-ux.7: Task Card project cancel [closed]"]
     n8["bob-cli-ux.8: Cycler project cancel and reopen [closed]"]
     n9["bob-cli-ux.9: Rehearsal, docs pass, and live verification [in_progress]"]
     n0 --> n1
@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ux.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md) | [bob-cli-ux.4](bob-cli-ux.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.9/README.md) | [bob-cli-ux.9](bob-cli-ux.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md) | [bob-cli-ux](README.md) | 0 |
@@ -103,6 +103,7 @@ flowchart TD
 | bob-cli | [`b0cf3ef`](https://github.com/bobs-org/bob-cli/commit/b0cf3efb4d90c7e80c40e5242dc39f79298e17ee) | feat(projects): add cancel and reopen commands with guarded sync transaction | [bob-cli-ux.4](bob-cli-ux.4.md) | 2026-12-06 12:55:30 EST |
 | bob-plugins | [`bob-plugins@abd6ffa`](https://github.com/bobs-org/bob-plugins/commit/abd6ffa92943d071b73fd60b330db21d7c380a83) | feat(ledger-tools): add project lifecycle API | [bob-cli-ux.6](bob-cli-ux.6.md) | 2026-12-06 13:15:20 EST |
 | bob-plugins | [`bob-plugins@11195e7`](https://github.com/bobs-org/bob-plugins/commit/11195e7a3796cfc271a21a614eba76553a2ef5db) | feat(task-status-cycler): route ^prj cancel/reopen through bob's project lifecycle | [bob-cli-ux.8](bob-cli-ux.8.md) | 2026-12-06 13:41:47 EST |
+| bob-plugins | [`bob-plugins@e98fe2d`](https://github.com/bobs-org/bob-plugins/commit/e98fe2db7a89fa6dff96b52e2c836e63fdd85631) | feat(bob-navigation-hotkeys): cascade Task Card project cancel through bob | [bob-cli-ux.7](bob-cli-ux.7.md) | 2026-12-06 13:54:55 EST |
 
 <!-- sase:referenced-by:start -->
 

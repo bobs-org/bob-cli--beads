@@ -18,7 +18,7 @@ lifecycle-api: Add a desktop-only api.projectLifecycle to bob-ledger-tools (capa
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.4](bob-cli-ux.4.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.7](bob-cli-ux.7.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.7](bob-cli-ux.7.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.8](bob-cli-ux.8.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
