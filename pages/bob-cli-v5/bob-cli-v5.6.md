@@ -24,10 +24,11 @@ subtrack_stages: ship `C` Add subtrack, the chip `＋` affordance, All-actions r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`33e1add`](https://github.com/bobs-org/bob-cli/commit/33e1add3904a4122f3d91887cdc2f21ecc3bd123) | docs(memory): record subtrack card and parent decisions | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:10 EST |
+| bob-plugins | [`bob-plugins@164ed2b`](https://github.com/bobs-org/bob-plugins/commit/164ed2b19892f52bbf0ca2104987b8d097d2015d) | feat(album-schema): add inline subtrack stages and parent editing | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:42 EST |
