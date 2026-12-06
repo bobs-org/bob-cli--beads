@@ -20,4 +20,4 @@ blog-ready: enable footnotes, required excerpts, and an author byline; emit per-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.2/README.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.2.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |

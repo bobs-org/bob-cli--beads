@@ -62,7 +62,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-vb.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.1/README.md) | [bob-cli-vb.1](bob-cli-vb.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.2/README.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.2.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.3/README.md) | [bob-cli-vb.3](bob-cli-vb.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.4/README.md) | [bob-cli-vb.4](bob-cli-vb.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.5/README.md) | [bob-cli-vb.5](bob-cli-vb.5.md) | 0 |
