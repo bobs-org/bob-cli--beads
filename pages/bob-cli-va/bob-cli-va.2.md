@@ -13,7 +13,7 @@ numbered-track-render: move the prose token grammar into a shared markdown modul
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-va.1](bob-cli-va.1.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-va.1](bob-cli-va.1.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-va.5](bob-cli-va.5.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
