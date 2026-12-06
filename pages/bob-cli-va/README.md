@@ -29,7 +29,7 @@ Track pages of an opted-in Choices field carry prose-style section numbers (1., 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-va.1](bob-cli-va.1.md) | Parse, validate, fingerprint, report, and update the numbered field key | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-va.2](bob-cli-va.2.md) | Render page-local prose-grammar numbers on numbered-field track pages | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-va.3](bob-cli-va.3.md) | Teach the Track Card model to classify and de-number numbered headings | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-va.3](bob-cli-va.3.md) | Teach the Track Card model to classify and de-number numbered headings | ◐ in_progress | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-va.4](bob-cli-va.4.md) | Give track section numbers prose's muted hanging look | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-va.5](bob-cli-va.5.md) | Number structured track PDF editions with the same tokens | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
 
@@ -59,7 +59,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-va.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.1/README.md) | [bob-cli-va.1](bob-cli-va.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-va.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.2/README.md) | [bob-cli-va.2](bob-cli-va.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-va.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.3.md) | [bob-cli-va.3](bob-cli-va.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-va.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.3.md) | [bob-cli-va.3](bob-cli-va.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-va.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.4/README.md) | [bob-cli-va.4](bob-cli-va.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.5/README.md) | [bob-cli-va.5](bob-cli-va.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-va.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.land/README.md) | [bob-cli-va](README.md) | 0 |
@@ -69,3 +69,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`62d4efb`](https://github.com/bobs-org/bob-cli/commit/62d4efb59b39b8dacafbe029a89500d1eaba2e50) | docs(memory): define numbered album heading semantics | [bob-cli-va.3](bob-cli-va.3.md) | 2026-12-06 16:58:24 EST |
+| bob-plugins | [`bob-plugins@9dfe01d`](https://github.com/bobs-org/bob-plugins/commit/9dfe01d1e11725987392bd503905fd6231980ff8) | feat(track-card): support gated numbered headings | [bob-cli-va.3](bob-cli-va.3.md) | 2026-12-06 16:59:10 EST |
