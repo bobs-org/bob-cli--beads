@@ -38,7 +38,9 @@ record_anchor: every `bob ref create <album>/<record>` refuses today with `album
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-up.1][1] | Need the phase scope and design file, including prior notes | 1 |
+| read-by | [agent:bob-cli-up.3][2] | verify what phase 1 proved about record edition renders | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md
 
 <!-- sase:referenced-by:end -->

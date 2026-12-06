@@ -20,4 +20,10 @@ track_editions: route album track pages to a new Track edition kind built by the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-up.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.4/README.md) | [bob-cli-up.4](bob-cli-up.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-up.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.4.md) | [bob-cli-up.4](bob-cli-up.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3d3a418`](https://github.com/bobs-org/bob-cli/commit/3d3a4183c95899b68f62e42826b60e37420e4e53) | feat(refs)!: add source-based track editions | [bob-cli-up.4](bob-cli-up.4.md) | 2026-12-06 00:33:20 EST |

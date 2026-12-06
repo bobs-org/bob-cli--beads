@@ -33,3 +33,15 @@ described_print: give group ledes their own quiet style, print the group field's
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`911d146`](https://github.com/bobs-org/bob-cli/commit/911d146bd87523fd0eced8e0a1b4ca2fb35afa95) | feat(highlights): described print editions for album and record notes | [bob-cli-up.3](bob-cli-up.3.md) | 2026-12-05 23:13:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-up.3][1] | check phase notes and remaining work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md
+
+<!-- sase:referenced-by:end -->
