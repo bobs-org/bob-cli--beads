@@ -27,7 +27,7 @@ Prior close: 2026-12-06T09:08:45Z · done.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

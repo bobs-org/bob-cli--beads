@@ -25,7 +25,7 @@ contract: let field.add carry a field description and emit it from field.remove 
 
 - **Blocks:** [bob-cli-ur.3](bob-cli-ur.3.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ur.4](bob-cli-ur.4.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

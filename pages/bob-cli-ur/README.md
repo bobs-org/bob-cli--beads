@@ -37,7 +37,7 @@ Every new album field is born with a one-sentence description of what belongs in
 | [bob-cli-ur.2](bob-cli-ur.2.md) | bob-plugins: field descriptions on every read surface | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ur.3](bob-cli-ur.3.md) | Schema Card authoring, then bob requires a description on every new field | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-ur.4](bob-cli-ur.4.md) | Bob Mac Capture: the field list and every active field show their rule | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-ur.5](bob-cli-ur.5.md) | Describe the vault's 40 remaining fields and accept every surface | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ur.5](bob-cli-ur.5.md) | Describe the vault's 40 remaining fields and accept every surface | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
@@ -48,7 +48,7 @@ flowchart TD
     n2["bob-cli-ur.2: bob-plugins: field descriptions on every read surface [closed]"]
     n3["bob-cli-ur.3: Schema Card authoring, then bob requires a description on every new field [closed]"]
     n4["bob-cli-ur.4: Bob Mac Capture: the field list and every active field show their rule [in_progress]"]
-    n5["bob-cli-ur.5: Describe the vault's 40 remaining fields and accept every surface [in_progress]"]
+    n5["bob-cli-ur.5: Describe the vault's 40 remaining fields and accept every surface [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -69,7 +69,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ur.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md) | [bob-cli-ur.2](bob-cli-ur.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 0 |
 
 ## Commits
@@ -81,6 +81,7 @@ flowchart TD
 | bob-cli | [`4734540`](https://github.com/bobs-org/bob-cli/commit/4734540a82a0763607a72918a12fe6f6359b0004) | test(albums): update field description expectations | [bob-cli-ur.1](bob-cli-ur.1.md) | 2026-12-06 06:01:17 EST |
 | bob-cli | [`b978bd0`](https://github.com/bobs-org/bob-cli/commit/b978bd0d74f8a8b0681ae77c8d69a479b15978f2) | feat(albums)!: require a description on every new album field | [bob-cli-ur.3](bob-cli-ur.3.md) | 2026-12-06 07:34:07 EST |
 | bob-plugins | [`bob-plugins@e71130c`](https://github.com/bobs-org/bob-plugins/commit/e71130c0df576475c8efc622a499a0be85599215) | feat(bob-ledger-tools): author field descriptions in the Schema Card | [bob-cli-ur.3](bob-cli-ur.3.md) | 2026-12-06 07:34:48 EST |
+| bob-cli | [`ed67c2c`](https://github.com/bobs-org/bob-cli/commit/ed67c2c4a403c9d6a6490bcd7a6b8765e1a670f9) | feat(albums): backfill field descriptions without page churn | [bob-cli-ur.5](bob-cli-ur.5.md) | 2026-12-06 08:39:30 EST |
 
 <!-- sase:referenced-by:start -->
 
