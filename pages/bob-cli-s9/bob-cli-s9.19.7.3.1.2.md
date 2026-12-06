@@ -70,7 +70,7 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-s9.19.7.3.1.3](bob-cli-s9.19.7.3.1.3.md) ✓ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.3.1.3](bob-cli-s9.19.7.3.1.3.md) ○ · ⧖ 2026-12-05
 
 ## Agents
 

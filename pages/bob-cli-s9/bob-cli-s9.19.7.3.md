@@ -69,6 +69,8 @@ Corrected preliminary reports and summary:
 
 [2026-12-05T17:20:55Z · bob-cli-s9.19.7.3] DIAGNOSIS + HANDOFF (run --10): The only failing target, idleCpu:bob-ledger-tools (+0.85%), was caused by this phase's own bob-plugins 087e3cb9, which stopped metadata events from starting a burst. In the matched 5+5 at 7ee9308e (file:explicit:c61790aa2f4e3e9dd8ab228b) the relation-index-publish lane alone took a median 24,700 ms. Without a burst, each cold-index task republishes the whole relation index; with activation allowed, the same lane took 88.9 ms (bob-cli-s9.19.3 note #4), and bob-cli-s9.19.7.2 measured CPU 34.8% below control. The activation-on "excess" that prompted 087e3cb9 looks like a cut-off index tail, not new work. In the corrected 2+2 (file:explicit:baf9c05669218cef2231564d), every control idle Long Task (dataview/obsidian) starts at 67.2-69.4 s of the 70 s window. The candidate's matching ~120 ms dataview task starts at ~40 s, with a post-index cluster at ~49-51 s and ~60 s. So faster indexing pulls into the window the tail that the control only reaches after 70 s. In a 70 s window the count and CPU targets conflict. This is two samples with no index-completion marker. Remaining work is more than one agent: profiler index milestones plus a longer matched window, restoring cold-index activation, then the matched 5+5 and closeout. Proposed child epic plan sase_plan_burst_index_tail_acceptance.md, with reviewer decision idle_window (default index_complete). No source edits this run.
 
+[2026-12-06T17:41:06Z · bob-cli-s9.19.7.3.1.land] LANDING BLOCKER from child bob-cli-s9.19.7.3.1: the 5+5 numerical targets pass, but the raw comparison has five null Dataview readiness timestamps that cannot distinguish ready-before-window from never-ready (confirmed with the actual instrumentation scripts). The claimed complete-index settle margin is therefore unproven in those samples. Also the actual candidate crashes the gesture check; the successful run was a Gaps-only probe, with the underlying defect now bob-cli-uy. The child lander has triaged all five proposals (full outcome note on .7.3.1) and validated a medium tale, sase_plan_burst_acceptance_proof.md, to add explicit readiness proof, repair ghost decoration ownership, collect final candidate matched/gesture evidence, and perform the child epic and this parent phase closeout itself. This phase remains open; do not close the containing .7 epic from this child landing. Existing implementation and 181 focused tests pass, as does plugin validate; no force-close is warranted.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ✓ · ⧖ 2026-12-05
@@ -95,7 +97,9 @@ Corrected preliminary reports and summary:
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3--4][1] | Check the assigned acceptance phase scope, prior evidence, and closure prerequisites | 2 |
 | read-by | [agent:bob-cli-s9.19.7.3--6][1] | Read complete phase notes with acceptance status and required triage | 3 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | matched-closeout: need note #1 gesture/background baseline for comparison | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
 
 <!-- sase:referenced-by:end -->

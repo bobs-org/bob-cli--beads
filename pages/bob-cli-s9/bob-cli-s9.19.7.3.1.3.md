@@ -2,10 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) / bob-cli-s9.19.7.3.1.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Status:** ○ open · **Type:** ↳ phase · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.19.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md) · **Assignee:** `bob-cli-s9.19.7.3.1.3` · **Size:** medium
-**Created:** 2026-12-05 12:22:19 EST · **Closed:** 2026-12-06 12:25:18 EST
+**Created:** 2026-12-05 12:22:19 EST
 **Plan:** [202612/burst\_index\_tail\_acceptance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_index_tail_acceptance.md)
+
+## Previously Closed
+
+> ↺ Closed 2026-12-06T17:25:18Z · done
+>
+> (none)
+>
+> Reopened 2026-12-06T17:41:24Z by `sase bead open`
 
 ## Description
 
@@ -62,6 +70,8 @@ CLOSEOUT
 
 [2026-12-06T17:25:32Z · bob-cli-s9.19.7.3.1.3--2] PROPOSED FOLLOW-UP: Document (or reconsider) upward auto-close in the sase_beads memory note. Running 'sase bead close bob-cli-s9.19.3.1' also closed its parent phase bob-cli-s9.19.3 (output line '↳ Closed bob-cli-s9.19.3'; issue_closed event at 17:23:57Z, resolution done, no close note). The sase_beads reference memory says only that 'Closing never cascades' and does not mention that closing a phase's last child epic closes the phase too. Because nothing warned about it, the plan-required close note for bob-cli-s9.19.3 had to be appended afterwards as note #11. Candidate: a memory-type task to describe the upward close, or a CLI option or warning so a plan-required parent close note can be supplied.
 
+[2026-12-06T17:41:29Z · bob-cli-s9.19.7.3.1.land] Reopened by the land audit: numerical targets pass, but complete-index readiness is unproven for five null-Dataview samples, and the successful gesture used a modified Gaps probe instead of the actual candidate. See the full audit and all five follow-up outcomes on bob-cli-s9.19.7.3.1. The validated remaining-work tale must repair readiness evidence, integrate bob-cli-uy, collect valid matched and actual-candidate gesture reports, and close this phase normally before closing the epic.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) ✓ · ⧖ 2026-12-05
@@ -85,7 +95,9 @@ CLOSEOUT
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check sibling phase status, since it depends on my bead | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | continue matched-closeout after rerun monitor finished; need notes #1-#4 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
 
 <!-- sase:referenced-by:end -->

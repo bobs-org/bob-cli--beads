@@ -7,6 +7,18 @@
 **Created:** 2026-12-05 06:25:32 EST
 **Plan:** [202612/s9\_closeout.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_closeout.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-uy][1] | Upcoming Gaps performance work shares this renderer; acceptance remainder must first make ghost decorations legal |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-uy/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 editor-gate: in bob-plugins, carry out bob-cli-s9.19.5: recalibrate the expanded editor CPU ceilings over athena and apollo runs, measure and memoize the Gaps-section painter, fail the gate on unmeasured registered editor extensions, deploy, and close bob-cli-s9.19.5.

@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/burst_long_task_remainder.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:15575a3da72589300a9ef251 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_long_task_remainder.md
 
@@ -106,8 +106,10 @@ ARTIFACTS (on bob-cli-s9.19.3)
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.3.1.2][1] | Need epic context and notes | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3--6][2] | Review inherited acceptance report and closure criteria for coordinator burst | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.3--2][3] | matched-closeout: need closeout note requirements and note #2 triage | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
 
 <!-- sase:referenced-by:end -->
