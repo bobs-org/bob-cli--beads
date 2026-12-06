@@ -17,12 +17,6 @@ ssh-scope: in chezmoi, apply the github_mux decision to the managed github.conf 
 
 [2026-12-04T09:23:10Z · bob-cli-s9.19.6] github_mux=mac_only applied in chezmoi: private_github.conf is now a .tmpl, github-bob keeps ControlMaster/ControlPath/ControlPersist everywhere while github.com gets them only on darwin, both aliases keep ServerAliveInterval 15/ServerAliveCountMax 2/ConnectTimeout 10 everywhere. Tests: tailnet_ssh_identity_test.sh 12/12 pass incl. new per-OS split tests; hook hash/include-first tests green; just fmt-check+lint+nvim+hammerspoon+python pass; full bash suite 742/743 with the single cronctl failure reproduced identically on clean base 78b6ece8 (recorded as PROPOSED FOLLOW-UP). Applied on athena via chezmoi apply for that file: ssh -G github.com shows controlmaster false/no controlpath with keepalives, ssh -G github-bob shows controlmaster auto + cm-github-bob socket with keepalives. Mac preview via its own chezmoi execute-template renders both aliases multiplexed. No epic-symbol leftovers.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.6/README.md) | [bob-cli-s9.19.6](bob-cli-s9.19.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

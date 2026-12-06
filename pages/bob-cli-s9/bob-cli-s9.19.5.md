@@ -14,9 +14,3 @@ editor-gate: in bob-plugins, recalibrate the expanded editor CPU ceilings over a
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.4](bob-cli-s9.19.4.md) ◐ · ⧖ 2026-12-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.5/README.md) | [bob-cli-s9.19.5](bob-cli-s9.19.5.md) | 0 |

@@ -29,7 +29,7 @@ index-tail: in bob-plugins, add idle-relative index milestones, a pre/post-index
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/burst_index_tail_acceptance.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_index_tail_acceptance.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ bob-ledger-tools's burst coordinator coalesces cold-index work again; a matched 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-s9.19.7.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md) | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check parent epic notes for T2 calibration decision | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+
+<!-- sase:referenced-by:end -->

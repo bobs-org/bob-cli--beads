@@ -25,11 +25,5 @@ card-refresh: in bob-plugins, stop the Track Card, Root Card, shared property-ca
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.3](bob-cli-s9.19.3.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-s9.19.3](bob-cli-s9.19.3.md) ✓ · ⧖ 2026-12-04
 - **Blocks:** [bob-cli-s9.19.5](bob-cli-s9.19.5.md) ◐ · ⧖ 2026-12-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.4/README.md) | [bob-cli-s9.19.4](bob-cli-s9.19.4.md) | 0 |

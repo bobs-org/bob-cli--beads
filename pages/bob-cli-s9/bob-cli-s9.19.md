@@ -22,9 +22,3 @@
 ## Description
 
 Bob stats and periods are no slower than before the latency epic, the burst refresh coordinator no longer merges refresh lanes into long tasks, the editor CPU gate passes on apollo, github.com SSH multiplexing stays on the Mac, and code that landed during the epic uses its cache-write admission, tick time boundaries, burst refresh lanes, and editor CPU gate.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.land/README.md) | [bob-cli-s9.19](bob-cli-s9.19.md) | 0 |

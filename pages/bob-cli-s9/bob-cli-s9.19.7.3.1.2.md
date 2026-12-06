@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) / bob-cli-s9.19.7.3.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.19.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md) · **Assignee:** `bob-cli-s9.19.7.3.1.2` · **Size:** medium
-**Created:** 2026-12-05 12:22:19 EST
+**Created:** 2026-12-05 12:22:19 EST · **Closed:** 2026-12-06 05:38:41 EST
 **Plan:** [202612/burst\_index\_tail\_acceptance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_index_tail_acceptance.md)
 
 <!-- sase:links:start -->
@@ -18,6 +18,8 @@
 | related | file:explicit:ac05c4c0691b2232e3835d7c | attached via sase artifact create --bead |
 | related | file:explicit:c33800090c5383d32b48b52e | attached via sase artifact create --bead |
 | related | file:explicit:c43626b0cb65c29f772f6e3b | attached via sase artifact create --bead |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -63,18 +65,18 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 
 [2026-12-05T23:42:17Z · bob-cli-s9.19.7.3.1.2--1] Round-3 2+2 verdict: MISS 3-of-4. Fresh samples verified OK (frozen fingerprint): control idl
 
-… and 5332 more characters
+… and 7153 more characters
 
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.3.1.1](bob-cli-s9.19.7.3.1.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-s9.19.7.3.1.3](bob-cli-s9.19.7.3.1.3.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.3.1.3](bob-cli-s9.19.7.3.1.3.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.2/README.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2 |
 
 ## Commits
 
@@ -82,3 +84,15 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b0157f3`](https://github.com/bobs-org/bob-plugins/commit/b0157f3d93df5493848bb6e55ae2a62556ab0423) | fix(bob-ledger-tools): let cold-index metadata start refresh bursts again | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2026-12-05 16:47:40 EST |
 | bob-plugins | [`bob-plugins@1a0ef77`](https://github.com/bobs-org/bob-plugins/commit/1a0ef77510affe2cb069cdb655ed6b85b8a3207f) | test(profiler): align idle-window rejection with the 300 s cap | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2026-12-06 03:46:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+
+<!-- sase:referenced-by:end -->

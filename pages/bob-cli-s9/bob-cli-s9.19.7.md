@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/s9_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_closeout.md
 
@@ -24,6 +24,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 The burst coordinator's freshness lanes stop producing idle Long Tasks and its matched background profile meets the chosen bar, the Track Card, Root Card, shared property-card host, and Branches cabinet stop refreshing on unrelated vault writes, the editor CPU gate passes on athena and apollo and measures the Gaps-section painter, and bob-cli-s9.19.3, bob-cli-s9.19.3.1, bob-cli-s9.19.4, and bob-cli-s9.19.5 are closed so the landing chain can close bob-cli-s9.19 and bob-cli-s9.
+
+## Notes
+
+[2026-12-06T15:42:48Z · bob-cli-ur.land--2] DISCOVERED ISSUE: Independent clean-master confirmation of the editor CPU gate failure already tracked by bob-cli-um (CI Flake). On Bob Plugins master 0a6a69fb, expanded editor CPU workload fails cursor+scroll at 35.22 ms/op against 34.5; the album-field branch also saw 35.73 and 36.26 on its unrelated tree. This phase owns editor CPU gate recalibration, so this reproduction is available for its athena/apollo comparison.
 
 ## Agents
 
@@ -38,7 +42,9 @@ The burst coordinator's freshness lanes stop producing idle Long Tasks and its m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.2][1] | Need parent epic DECISIONS, phase list, and design context for freshness-slicing | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.2][2] | Read burst_bar decision wording to interpret the count target | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
 
 <!-- sase:referenced-by:end -->

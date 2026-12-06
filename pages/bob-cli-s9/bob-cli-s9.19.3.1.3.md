@@ -19,9 +19,3 @@ burst-acceptance: in bob-plugins, run the matched 5+5 lane-traced background pro
 
 - **Depends on:** [bob-cli-s9.19.3.1.1](bob-cli-s9.19.3.1.1.md) ✓ · ⧖ 2026-12-04
 - **Depends on:** [bob-cli-s9.19.3.1.2](bob-cli-s9.19.3.1.2.md) ✓ · ⧖ 2026-12-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.3.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.3.1.3.md) | [bob-cli-s9.19.3.1.3](bob-cli-s9.19.3.1.3.md) | 0 |

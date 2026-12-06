@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19](bob-cli-s9.19.md) / bob-cli-s9.19.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.land.md) · **Assignee:** `bob-cli-s9.19.3` · **Size:** medium
-**Created:** 2026-12-04 04:01:46 EST
+**Created:** 2026-12-04 04:01:46 EST · **Closed:** 2026-12-06 12:23:57 EST
 **Plan:** [202612/s9\_landing\_remainder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md)
 
 <!-- sase:links:start -->
@@ -16,19 +16,24 @@
 | related | file:explicit:016c3155b2b33eb3d9bf9272 | attached via sase artifact create --bead |
 | related | file:explicit:06274b661c9dccafaa09624d | attached via sase artifact create --bead |
 | related | file:explicit:06348ed915c5d21e33640fdf | attached via sase artifact create --bead |
+| related | file:explicit:086c29a28a433b50de6e7a3d | attached via sase artifact create --bead |
 | related | file:explicit:1065cdbc5de19dee67d4f1e0 | attached via sase artifact create --bead |
 | related | file:explicit:1562440cfdb1fb61b4611646 | attached via sase artifact create --bead |
 | related | file:explicit:17c29306311995cb6ab77a86 | attached via sase artifact create --bead |
+| related | file:explicit:1d76bf8088eaef28f6474103 | attached via sase artifact create --bead |
 | related | file:explicit:1dfd12d27b10852c22f8000f | attached via sase artifact create --bead |
 | related | file:explicit:31ef8423f442dcf078be26a9 | attached via sase artifact create --bead |
 | related | file:explicit:35902869913857156e413885 | attached via sase artifact create --bead |
 | related | file:explicit:37270fc30d261e96db5bfb9e | attached via sase artifact create --bead |
 | related | file:explicit:38572b3e71297a01f7e37068 | attached via sase artifact create --bead |
 | related | file:explicit:3b638c1fd1bf220b85e1366e | attached via sase artifact create --bead |
+| related | file:explicit:3d0b50d996378e3558afcf0e | attached via sase artifact create --bead |
 | related | file:explicit:401e9c3e5ab468bb22224d16 | attached via sase artifact create --bead |
 | related | file:explicit:406387da1e67a4a268e6ad84 | attached via sase artifact create --bead |
+| related | file:explicit:43d3c404cae723c5b5acf272 | attached via sase artifact create --bead |
 | related | file:explicit:58a7694fd9e980fe900804e5 | attached via sase artifact create --bead |
 | related | file:explicit:5931ab528717bc398cffa304 | attached via sase artifact create --bead |
+| related | file:explicit:5f87d4995359d549157b6179 | attached via sase artifact create --bead |
 | related | file:explicit:647bc5801fc39f887f54f2e6 | attached via sase artifact create --bead |
 | related | file:explicit:6545671bf0196984203630df | attached via sase artifact create --bead |
 | related | file:explicit:6626bd061a18f40ce29ee9bd | attached via sase artifact create --bead |
@@ -39,15 +44,21 @@
 | related | file:explicit:8117a0487f9d86f0e338ddb2 | attached via sase artifact create --bead |
 | related | file:explicit:8454d753aa0b90b19e5c134a | attached via sase artifact create --bead |
 | related | file:explicit:848e14fdcd6ee712f1e4ecd8 | attached via sase artifact create --bead |
+| related | file:explicit:a02514ae6bb8ef83da9d0aa7 | attached via sase artifact create --bead |
 | related | file:explicit:a2eb8859e0d66bfcbb17e4bb | attached via sase artifact create --bead |
 | related | file:explicit:ae01becd63ad3224f1df1d6b | attached via sase artifact create --bead |
 | related | file:explicit:b4748c3c3dc090f12e5ed2ee | attached via sase artifact create --bead |
+| related | file:explicit:b78bcd9828fb66102a7eb5d7 | attached via sase artifact create --bead |
 | related | file:explicit:baf9c05669218cef2231564d | attached via sase artifact create --bead |
 | related | file:explicit:c61790aa2f4e3e9dd8ab228b | attached via sase artifact create --bead |
+| related | file:explicit:cff9dff67317565a302d4159 | attached via sase artifact create --bead |
 | related | file:explicit:d093d1fc5ac0cf3628614f6c | attached via sase artifact create --bead |
 | related | file:explicit:d12f563dbd02d0d257fe8241 | attached via sase artifact create --bead |
 | related | file:explicit:d834b8cb24298cfba89fee17 | attached via sase artifact create --bead |
+| related | file:explicit:e10ac32996ad695afe27c8cd | attached via sase artifact create --bead |
 | related | file:explicit:e32c07177b8759cd18ce7dfb | attached via sase artifact create --bead |
+| related | file:explicit:e5a9b2cd64cd857752520baa | attached via sase artifact create --bead |
+| related | file:explicit:f5b5d4eda50fce6a5ea48621 | attached via sase artifact create --bead |
 | related | file:explicit:fb2123e43ba053bef946a19d | attached via sase artifact create --bead |
 
 _Plus 4 automatic references — see [Referenced By](#referenced-by)._
@@ -102,7 +113,7 @@ Artifacts registered on this bead (sanitized; no raw profiles or snapshots):
 
 [2026-12-04T20:53:27Z · bob-cli-s9.19.3.1.3--1] PROPOSED FOLLOW-UP: Bound bob-ledger-tools relationIndexApplyFile work per task during cold indexing. relationIndexScheduleFileRead resolves one cachedRead per changed file, and each continuation runs parseTaskRelationFile and then schedules a publish (plugins/bob-ledger-tools/src/171-rel
 
-… and 2804 more characters
+… and 7806 more characters
 
 ## Dependencies
 
