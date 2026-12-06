@@ -18,7 +18,7 @@ sync: Wire the planner into bob projects sync. Cascade when a ^prj turns cancele
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.1](bob-cli-ux.1.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.4](bob-cli-ux.4.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.4](bob-cli-ux.4.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.5](bob-cli-ux.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
