@@ -14,7 +14,7 @@ cycler: In task-status-cycler, Alt+[ into Cancelled and Alt+] out of it on a ^pr
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.5](bob-cli-ux.5.md) ✓ · ⧖ 2026-12-06
-- **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

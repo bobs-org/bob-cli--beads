@@ -34,7 +34,7 @@ Canceling a project's ^prj cancels every open task in its note and its open sub-
 | [bob-cli-ux.3](bob-cli-ux.3.md) | Reconcile, archive, Gmail, and move guards | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.4](bob-cli-ux.4.md) | bob projects cancel and reopen | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ✓ closed | small | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.7](bob-cli-ux.7.md) | Task Card project cancel | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.8](bob-cli-ux.8.md) | Cycler project cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.9](bob-cli-ux.9.md) | Rehearsal, docs pass, and live verification | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
@@ -49,7 +49,7 @@ flowchart TD
     n3["bob-cli-ux.3: Reconcile, archive, Gmail, and move guards [closed]"]
     n4["bob-cli-ux.4: bob projects cancel and reopen [closed]"]
     n5["bob-cli-ux.5: Rust cancel writers settle projects [closed]"]
-    n6["bob-cli-ux.6: Ledger-tools project lifecycle API [in_progress]"]
+    n6["bob-cli-ux.6: Ledger-tools project lifecycle API [closed]"]
     n7["bob-cli-ux.7: Task Card project cancel [in_progress]"]
     n8["bob-cli-ux.8: Cycler project cancel and reopen [in_progress]"]
     n9["bob-cli-ux.9: Rehearsal, docs pass, and live verification [in_progress]"]
@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ux.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md) | [bob-cli-ux.3](bob-cli-ux.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md) | [bob-cli-ux.4](bob-cli-ux.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.9/README.md) | [bob-cli-ux.9](bob-cli-ux.9.md) | 0 |
@@ -101,6 +101,7 @@ flowchart TD
 | bob-cli | [`e2e9705`](https://github.com/bobs-org/bob-cli/commit/e2e9705a45884862f9e88ddd65c5bf55165bed03) | feat(projects)!: cancel a project's open work with it | [bob-cli-ux.2](bob-cli-ux.2.md) | 2026-12-06 11:23:38 EST |
 | bob-cli | [`55c2f49`](https://github.com/bobs-org/bob-cli/commit/55c2f49f6a8bd460238c685a3b91e840cb7d8f35) | feat!: make project cancellation take its work | [bob-cli-ux.5](bob-cli-ux.5.md) | 2026-12-06 12:34:13 EST |
 | bob-cli | [`b0cf3ef`](https://github.com/bobs-org/bob-cli/commit/b0cf3efb4d90c7e80c40e5242dc39f79298e17ee) | feat(projects): add cancel and reopen commands with guarded sync transaction | [bob-cli-ux.4](bob-cli-ux.4.md) | 2026-12-06 12:55:30 EST |
+| bob-plugins | [`bob-plugins@abd6ffa`](https://github.com/bobs-org/bob-plugins/commit/abd6ffa92943d071b73fd60b330db21d7c380a83) | feat(ledger-tools): add project lifecycle API | [bob-cli-ux.6](bob-cli-ux.6.md) | 2026-12-06 13:15:20 EST |
 
 <!-- sase:referenced-by:start -->
 

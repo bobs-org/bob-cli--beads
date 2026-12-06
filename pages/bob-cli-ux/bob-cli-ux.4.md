@@ -18,7 +18,7 @@ commands: Add bob projects cancel and bob projects reopen. Each one edits the ^p
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.2](bob-cli-ux.2.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.6](bob-cli-ux.6.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -31,3 +31,15 @@ commands: Add bob projects cancel and bob projects reopen. Each one edits the ^p
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b0cf3ef`](https://github.com/bobs-org/bob-cli/commit/b0cf3efb4d90c7e80c40e5242dc39f79298e17ee) | feat(projects): add cancel and reopen commands with guarded sync transaction | [bob-cli-ux.4](bob-cli-ux.4.md) | 2026-12-06 12:55:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md
+
+<!-- sase:referenced-by:end -->

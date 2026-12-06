@@ -13,7 +13,7 @@ task-card: In bob-navigation-hotkeys, Task Card x on a lone ^prj shows bob's cas
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
