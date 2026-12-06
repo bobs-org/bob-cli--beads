@@ -13,7 +13,7 @@ track_editions: route album track pages to a new Track edition kind built by the
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-up.3](bob-cli-up.3.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-up.3](bob-cli-up.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-up.5](bob-cli-up.5.md) ◐ · ⧖ 2026-12-05
 
 ## Agents

@@ -20,7 +20,7 @@ nested_print: make album editions print the outline correctly at every depth. Cl
 ## Dependencies
 
 - **Depends on:** [bob-cli-up.1](bob-cli-up.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-up.3](bob-cli-up.3.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-up.3](bob-cli-up.3.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -33,3 +33,15 @@ nested_print: make album editions print the outline correctly at every depth. Cl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`79ab753`](https://github.com/bobs-org/bob-cli/commit/79ab75399086c2c0ca7394017b17942d5eca4ac7) | feat(ref): print nested album editions with depth-aware outlines | [bob-cli-up.2](bob-cli-up.2.md) | 2026-12-05 20:43:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-up.2][1] | Need notes field for earlier remainder | 7 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.2/README.md
+
+<!-- sase:referenced-by:end -->

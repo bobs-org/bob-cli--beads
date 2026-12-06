@@ -29,7 +29,7 @@
 |---|---|---|---|---|---:|---:|
 | [bob-cli-up.1](bob-cli-up.1.md) | Record editions print again: emit the record's own destination | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-up.2](bob-cli-up.2.md) | Nested print: depth-aware openers, records, Contents, bookmarks, kickers, and subtree \`-S\` | ✓ closed | medium | 2026-12-05 | 1 | 1 |
-| [bob-cli-up.3](bob-cli-up.3.md) | Described print: styled ledes, Contents abstracts and rule, and the Key | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-up.3](bob-cli-up.3.md) | Described print: styled ledes, Contents abstracts and rule, and the Key | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-up.4](bob-cli-up.4.md) | Track editions: \`bob ref create \<track\>\` prints the chapter from source records | ◐ in_progress | medium | 2026-12-05 | 1 | 0 |
 | [bob-cli-up.5](bob-cli-up.5.md) | Acceptance: real renders on a scratch vault, visual review, and hand-off | ◐ in_progress | small | 2026-12-05 | 1 | 0 |
 
@@ -40,7 +40,7 @@ flowchart TD
     n0["bob-cli-up: Printed outlines: album, track, and record PDFs that read like the album [in_progress]"]
     n1["bob-cli-up.1: Record editions print again: emit the record's own destination [closed]"]
     n2["bob-cli-up.2: Nested print: depth-aware openers, records, Contents, bookmarks, kickers, and subtree `-S` [closed]"]
-    n3["bob-cli-up.3: Described print: styled ledes, Contents abstracts and rule, and the Key [in_progress]"]
+    n3["bob-cli-up.3: Described print: styled ledes, Contents abstracts and rule, and the Key [closed]"]
     n4["bob-cli-up.4: Track editions: `bob ref create &lt;track&gt;` prints the chapter from source records [in_progress]"]
     n5["bob-cli-up.5: Acceptance: real renders on a scratch vault, visual review, and hand-off [in_progress]"]
     n0 --> n1
@@ -60,7 +60,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-up.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.1/README.md) | [bob-cli-up.1](bob-cli-up.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-up.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.2/README.md) | [bob-cli-up.2](bob-cli-up.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-up.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md) | [bob-cli-up.3](bob-cli-up.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-up.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md) | [bob-cli-up.3](bob-cli-up.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-up.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.4/README.md) | [bob-cli-up.4](bob-cli-up.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-up.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.5/README.md) | [bob-cli-up.5](bob-cli-up.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-up.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.land/README.md) | [bob-cli-up](README.md) | 0 |
@@ -71,3 +71,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`bb73311`](https://github.com/bobs-org/bob-cli/commit/bb73311435744b653628355b48f88dbc71aebf6a) | fix(ref): emit record edition destination anchors | [bob-cli-up.1](bob-cli-up.1.md) | 2026-12-05 18:46:54 EST |
 | bob-cli | [`79ab753`](https://github.com/bobs-org/bob-cli/commit/79ab75399086c2c0ca7394017b17942d5eca4ac7) | feat(ref): print nested album editions with depth-aware outlines | [bob-cli-up.2](bob-cli-up.2.md) | 2026-12-05 20:43:27 EST |
+| bob-cli | [`911d146`](https://github.com/bobs-org/bob-cli/commit/911d146bd87523fd0eced8e0a1b4ca2fb35afa95) | feat(highlights): described print editions for album and record notes | [bob-cli-up.3](bob-cli-up.3.md) | 2026-12-05 23:13:38 EST |
