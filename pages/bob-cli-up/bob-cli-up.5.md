@@ -13,7 +13,7 @@ print_acceptance: render album, track (parent, leaf, other field), and record ed
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-up.4](bob-cli-up.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-up.4](bob-cli-up.4.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
