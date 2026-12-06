@@ -93,7 +93,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.9/README.md) | [bob-cli-ux.9](bob-cli-ux.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-ux.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md) | [bob-cli-ux](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-ux.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md) | [bob-cli-ux](README.md) | 2 |
 
 ## Commits
 
@@ -109,6 +109,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@11195e7`](https://github.com/bobs-org/bob-plugins/commit/11195e7a3796cfc271a21a614eba76553a2ef5db) | feat(task-status-cycler): route ^prj cancel/reopen through bob's project lifecycle | [bob-cli-ux.8](bob-cli-ux.8.md) | 2026-12-06 13:41:47 EST |
 | bob-plugins | [`bob-plugins@e98fe2d`](https://github.com/bobs-org/bob-plugins/commit/e98fe2db7a89fa6dff96b52e2c836e63fdd85631) | feat(bob-navigation-hotkeys): cascade Task Card project cancel through bob | [bob-cli-ux.7](bob-cli-ux.7.md) | 2026-12-06 13:54:55 EST |
 | bob-cli | [`01e231a`](https://github.com/bobs-org/bob-cli/commit/01e231ad757df617145a914e08a20d40c1a95070) | fix(projects): land project-cancel epic: restore re-derives project blocking, shared cancel copy | [bob-cli-ux](README.md) | 2026-12-06 16:20:59 EST |
+| bob-plugins | [`bob-plugins@60619a6`](https://github.com/bobs-org/bob-plugins/commit/60619a61ceff9441cecef5b8f27f549fa158b3ca) | fix(task-status-cycler): match bob's ^prj cancel scope copy | [bob-cli-ux](README.md) | 2026-12-06 16:21:32 EST |
 
 <!-- sase:referenced-by:start -->
 
