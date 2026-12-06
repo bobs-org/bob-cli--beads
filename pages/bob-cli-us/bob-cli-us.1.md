@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-us](README.md) / bob-cli-us.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1kb](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1kb.md) · **Assignee:** `bob-cli-us.1` · **Size:** medium
-**Created:** 2026-12-06 06:49:49 EST
+**Created:** 2026-12-06 06:49:49 EST · **Closed:** 2026-12-06 11:21:05 EST
 **Plan:** [202612/ship\_bob\_cli\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ship_bob_cli_release_train.md)
 
 ## Description
@@ -21,9 +21,15 @@ green-master: root-cause the two macOS flakes, sweep every remaining red node at
 
 [2026-12-06T15:16:12Z · bob-cli-us.1--1] PROGRESS (2026-12-06 15:20Z): macOS proof run https://github.com/bobs-org/bob-cli/actions/runs/47661897652 (sha 639fadcf4, scratch branch since deleted) green: vault_sync::+albums_sync:: 75/75, and 30x loops each 0/30 failures for albums_sync::edited_track_is_preserved_and_deleting_it_allows_regeneration, native::ob::tests::diagnostics_notify_on_contention_and_once_at_the_terminal_outcome, and vault_sync::vault_sync_turns_off_an_fsmonitor_earlier_bob_enabled (total 0/90). Lock fix landed as ba9618177 test(ob). Vault-sync fix re-applied on master e9183a112 (identical to the proven branch), Linux fmt + 75 tests + just lint green; lands as "fix(vault-sync): never enable Git fsmonitor", after which a monitor dispatches the release dry run for acceptance.
 
+[2026-12-06T16:20:02Z · bob-cli-us.1--2] ACCEPTANCE (2026-12-06 16:20Z): release dry run https://github.com/bobs-org/bob-cli/actions/runs/47666049423 (workflow_dispatch dry_run=true on master) is fully green on head SHA f0e1dbca6fb79998ce99b8050123520d8cf5b9e2 = "fix(vault-sync): never enable Git fsmonitor", which contains ba9618177 test(ob). Guard (plan job): "dry run: last release was 2026-11-22 (New York), today is 2026-12-06; the next scheduled run would ship" -> preview summary "guard: GO"; preview resolves bob-obsidian 0.6.0 -> 0.7.0 (tag v0.7.0), bob-obsidian-assets 0.1.0 unchanged. Per-job durations (startedAt->completedAt): plan 0m08s; ci / lint 6m48s; ci / package 3m17s; ci / test (ubuntu-latest) 16m43s; ci / test (macos-latest) 56m26s (critical path); preview 1m14s; release, binaries, binaries-retry skipped (dry run). Run wall 57m58s (15:17:59Z-16:15:57Z). Master moved twice during the gate (aa488a1cc docs, 73676be1d feat(project-cancel)), and the preview's integrate_bump --dry-run merged the local chore(release): v0.7.0 bump back over those 2 raced commits with no conflict - nothing was pushed (preview job has contents: read; origin has no 3800cc0 commit and no v0.7.0 tag).
+
+[2026-12-06T16:20:08Z · bob-cli-us.1--2] PROPOSED FOLLOW-UP: Make integrate_bump.py stdout honest under --dry-run — main() prints "merge-back: pushed <sha> over N raced commits" (and "fast-forward: pushed ...") even with --dry-run, so dry-run run 47666049423's preview log claims a push of 3800cc0 that never happened (only the step summary says "dry run: no push made"). Print "would push"/"dry run" wording when args.dry_run, and assert it in tools/release/test_integrate_bump.py.
+
+[2026-12-06T16:21:05Z · bob-cli-us.1--2] green-master done. Both macOS "flakes" were root-caused and fixed on master: ba9618177 test(ob) (fake-clock lock-wait diagnostics; sase-1wm) and f0e1dbca6 fix(vault-sync): never enable Git fsmonitor (hard-link installs + macOS FSEvents hid deletions from Git fsmonitor; real product bug; sase-1wn). Proof: macOS loops 47655809142/47657959537 (lock 60/60) and 47661897652 (0/90 failures across edited-track, lock-diagnostics, fsmonitor-reset; vault_sync+albums_sync 75/75). Acceptance: release dry run https://github.com/bobs-org/bob-cli/actions/runs/47666049423 on f0e1dbca6 is green on lint, package, full Ubuntu, and macOS; guard GO; preview names bob-obsidian 0.6.0 -> 0.7.0; merge-back dry run cleanly merged over 2 raced commits. Durations in note #5. Closed sase-1wm, sase-1wn (filed in the wrong project) and bob-cli-sy (fixed by 29654ba9f, now green on both OSes). Open proposals: note #3 (replace hard-link no-clobber installs) and note #6 (honest integrate_bump dry-run stdout).
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-us.3](bob-cli-us.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-us.3](bob-cli-us.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -44,6 +50,7 @@ green-master: root-cause the two macOS flakes, sweep every remaining red node at
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-us.1--1][1] | Re-check acceptance criteria before staging the dry-run monitor | 1 |
 | read-by | [agent:bob-cli-us.1--2][1] | Need the complete prior phase notes and instructions before continuing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md

@@ -23,7 +23,7 @@ train-race: per race_fix, add a tested merge-back integration step to release.ym
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-us.3](bob-cli-us.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-us.3](bob-cli-us.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
