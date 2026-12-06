@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/subtrack_schema_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/subtrack_schema_card.md
 
 <!-- sase:links:end -->
@@ -27,10 +29,10 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
@@ -43,7 +45,7 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 ```mermaid
 flowchart TD
     n0["bob-cli-v5: Subtrack authoring in the album Schema Card [in_progress]"]
-    n1["bob-cli-v5.1: Truthful tracks consequence and outline-aware walk replans in bob [in_progress]"]
+    n1["bob-cli-v5.1: Truthful tracks consequence and outline-aware walk replans in bob [closed]"]
     n2["bob-cli-v5.10: Real-Obsidian acceptance, docs coherence, and the usability check [in_progress]"]
     n3["bob-cli-v5.2: DOM-free choice tree, bob-semantics replay, and declared-order compiler [closed]"]
     n4["bob-cli-v5.3: Sibling-scoped arrangement and declared-order writes in the Schema Card [in_progress]"]
@@ -81,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-v5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md) | [bob-cli-v5.1](bob-cli-v5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.3/README.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.3.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 0 |
@@ -95,3 +97,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@cf7e183`](https://github.com/bobs-org/bob-plugins/commit/cf7e183e662b28588e961851f6e964681c4f119b) | feat(ledger-tools): add DOM-free choice tree compiler | [bob-cli-v5.2](bob-cli-v5.2.md) | 2026-12-06 15:12:39 EST |
+| bob-plugins | [`bob-plugins@55df8bf`](https://github.com/bobs-org/bob-plugins/commit/55df8bf8cf272476d86984aeb30229eb16da2cc0) | feat(albums): add sibling-aware schema arrangement | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 15:50:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.2][1] | Need parent epic plan and phase graph | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md
+
+<!-- sase:referenced-by:end -->
