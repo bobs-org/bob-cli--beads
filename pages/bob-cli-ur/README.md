@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 4 |
+| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 5 |
 
 ## Commits
 
@@ -101,6 +101,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@a42401f`](https://github.com/bobs-org/bob-mac-capture/commit/a42401f3ad93cfcba87cff0660cfd83a56bd073f) | feat(capture): add described fields to album records | [bob-cli-ur](README.md) | 2026-12-06 12:57:00 EST |
 | bob-plugins | [`bob-plugins@84244d0`](https://github.com/bobs-org/bob-plugins/commit/84244d031b64387ec768bf8036b6863f2b051063) | feat(ledger): add described album fields to track cards | [bob-cli-ur](README.md) | 2026-12-06 12:57:43 EST |
 | bob-mac-capture | [`bob-mac-capture@5732896`](https://github.com/bobs-org/bob-mac-capture/commit/573289661a097141176668187e171332aa9cf83b) | test(record-card): repair described-field expectations and assist-driven keyboard test | [bob-cli-ur](README.md) | 2026-12-06 14:35:32 EST |
+| bob-cli--plans | [`bob-cli--plans@5f97ac4`](https://github.com/bobs-org/bob-cli--plans/commit/5f97ac422321caf7826e990f95284e547468555f) | chore(plans): mark described album fields epic and landing tale done | [bob-cli-ur](README.md) | 2026-12-06 14:36:04 EST |
 
 <!-- sase:referenced-by:start -->
 
