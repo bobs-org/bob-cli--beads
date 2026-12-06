@@ -28,7 +28,7 @@ stored_pages: after bob-cli-uj.4 and bob-cli-uj.6 close, project `summary:` into
 - **Depends on:** [bob-cli-uj.4](../bob-cli-uj/bob-cli-uj.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.6](../bob-cli-uj/bob-cli-uj.6.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.1](bob-cli-uk.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-uk.7](bob-cli-uk.7.md) ✓ · ⧖ 2026-12-05
 
 ## Agents

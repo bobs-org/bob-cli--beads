@@ -27,7 +27,7 @@ track_card: after bob-cli-uj.9 and bob-cli-uj.10 close, paint the description as
 
 - **Depends on:** [bob-cli-uj.10](../bob-cli-uj/bob-cli-uj.10.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uj.9](../bob-cli-uj/bob-cli-uj.9.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.10](bob-cli-uk.10.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.4](bob-cli-uk.4.md) ✓ · ⧖ 2026-12-05
 - **Depends on:** [bob-cli-uk.5](bob-cli-uk.5.md) ✓ · ⧖ 2026-12-05
 
@@ -49,8 +49,10 @@ track_card: after bob-cli-uj.9 and bob-cli-uj.10 close, paint the description as
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-uk.7][1] | Need notes and comments from earlier agents | 3 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check whether the failing track-card choice-description test is tracked | 1 |
+| read-by | [agent:bob-cli-uk.7][2] | Need notes and comments from earlier agents | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s9.19.7.3.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md
 
 <!-- sase:referenced-by:end -->

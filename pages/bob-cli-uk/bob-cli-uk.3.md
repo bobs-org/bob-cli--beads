@@ -20,7 +20,7 @@ completion_payloads: add `description`, `depth`, and `record.field_description` 
 ## Dependencies
 
 - **Depends on:** [bob-cli-uk.1](bob-cli-uk.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-uk.6](bob-cli-uk.6.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-uk.6](bob-cli-uk.6.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
