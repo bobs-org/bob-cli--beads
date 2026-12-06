@@ -19,7 +19,7 @@ lifecycle-api: Add a desktop-only api.projectLifecycle to bob-ledger-tools (capa
 
 - **Depends on:** [bob-cli-ux.4](bob-cli-ux.4.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.7](bob-cli-ux.7.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.8](bob-cli-ux.8.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.8](bob-cli-ux.8.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -32,3 +32,15 @@ lifecycle-api: Add a desktop-only api.projectLifecycle to bob-ledger-tools (capa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@abd6ffa`](https://github.com/bobs-org/bob-plugins/commit/abd6ffa92943d071b73fd60b330db21d7c380a83) | feat(ledger-tools): add project lifecycle API | [bob-cli-ux.6](bob-cli-ux.6.md) | 2026-12-06 13:15:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.6][1] | Confirming this assigned phase is closed before finalizing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md
+
+<!-- sase:referenced-by:end -->

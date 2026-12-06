@@ -18,7 +18,7 @@ writers: Stop recovering residents when a project is canceled (flip the locked t
 ## Dependencies
 
 - **Depends on:** [bob-cli-ux.2](bob-cli-ux.2.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-ux.8](bob-cli-ux.8.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.8](bob-cli-ux.8.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
