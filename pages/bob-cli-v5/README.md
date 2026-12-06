@@ -29,11 +29,11 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ✓ closed | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ◐ in_progress | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ✓ closed | medium | 2026-12-06 | 1 | 2 |
+| [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-v5.7](bob-cli-v5.7.md) | Nest, lift, and remove-and-lift as pending structure edits | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
@@ -48,8 +48,8 @@ flowchart TD
     n1["bob-cli-v5.1: Truthful tracks consequence and outline-aware walk replans in bob [closed]"]
     n2["bob-cli-v5.10: Real-Obsidian acceptance, docs coherence, and the usability check [in_progress]"]
     n3["bob-cli-v5.2: DOM-free choice tree, bob-semantics replay, and declared-order compiler [closed]"]
-    n4["bob-cli-v5.3: Sibling-scoped arrangement and declared-order writes in the Schema Card [in_progress]"]
-    n5["bob-cli-v5.4: Quiet outline painting for nested Choices fields [in_progress]"]
+    n4["bob-cli-v5.3: Sibling-scoped arrangement and declared-order writes in the Schema Card [closed]"]
+    n5["bob-cli-v5.4: Quiet outline painting for nested Choices fields [closed]"]
     n6["bob-cli-v5.5: One rebuilt, keyboard-first Parent picker widget [in_progress]"]
     n7["bob-cli-v5.6: Add subtrack and the Parent row in add and edit stages [in_progress]"]
     n8["bob-cli-v5.7: Nest, lift, and remove-and-lift as pending structure edits [in_progress]"]
@@ -80,11 +80,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-v5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md) | [bob-cli-v5.1](bob-cli-v5.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md) | [bob-cli-v5.1](bob-cli-v5.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.3.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md) | [bob-cli-v5.7](bob-cli-v5.7.md) | 0 |
@@ -98,7 +98,9 @@ flowchart TD
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@cf7e183`](https://github.com/bobs-org/bob-plugins/commit/cf7e183e662b28588e961851f6e964681c4f119b) | feat(ledger-tools): add DOM-free choice tree compiler | [bob-cli-v5.2](bob-cli-v5.2.md) | 2026-12-06 15:12:39 EST |
 | bob-plugins | [`bob-plugins@55df8bf`](https://github.com/bobs-org/bob-plugins/commit/55df8bf8cf272476d86984aeb30229eb16da2cc0) | feat(albums): add sibling-aware schema arrangement | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 15:50:09 EST |
+| bob-cli | [`034c348`](https://github.com/bobs-org/bob-cli/commit/034c348cf7f2d590ba4bf608dd4ac58229172d0d) | feat(albums): truthful track consequence pages and pre-order walk replans | [bob-cli-v5.1](bob-cli-v5.1.md) | 2026-12-06 15:50:21 EST |
 | bob-plugins | [`bob-plugins@7416cbf`](https://github.com/bobs-org/bob-plugins/commit/7416cbfd5d0e99103fd268d84341a2add144ebc4) | fix(bob-ledger-tools): verify album track moves before undo | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 16:22:08 EST |
+| bob-plugins | [`bob-plugins@792706e`](https://github.com/bobs-org/bob-plugins/commit/792706e2ec38b505bdcbd9e9532a0f79d8741565) | feat(albums): paint nested Schema Card choices as a quiet outline | [bob-cli-v5.4](bob-cli-v5.4.md) | 2026-12-06 17:06:58 EST |
 
 <!-- sase:referenced-by:start -->
 

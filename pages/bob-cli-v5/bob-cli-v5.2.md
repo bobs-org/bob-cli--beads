@@ -17,7 +17,7 @@ choice_tree_core: add a pure bob-ledger-tools module that models a Choices field
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-v5.3](bob-cli-v5.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.3](bob-cli-v5.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

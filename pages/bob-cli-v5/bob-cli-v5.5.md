@@ -13,7 +13,7 @@ parent_picker: replace the broken Parent picker with a shared combobox widget (l
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v5.4](bob-cli-v5.4.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.4](bob-cli-v5.4.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v5.6](bob-cli-v5.6.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
