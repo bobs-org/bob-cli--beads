@@ -110,7 +110,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 2 |
-| [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.land.md) | [bob-cli-uk](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.land.md) | [bob-cli-uk](README.md) | 3 |
 
 ## Commits
 
@@ -128,6 +128,7 @@ flowchart TD
 | bob-cli | [`33ba75d`](https://github.com/bobs-org/bob-cli/commit/33ba75dabbc2fea5ae203eff3584c84a3579f094) | docs(memory): record album-choice policy and backfill gate | [bob-cli-uk.10](bob-cli-uk.10.md) | 2026-12-05 17:18:11 EST |
 | bob-cli | [`e6eafe5`](https://github.com/bobs-org/bob-cli/commit/e6eafe59b6f28d28587a6e43d3a2ccc7b46a9da7) | fix(albums): scrub invalid description sentinels from completion and name choice.set edits | [bob-cli-uk](README.md) | 2026-12-06 09:11:06 EST |
 | bob-plugins | [`bob-plugins@889af15`](https://github.com/bobs-org/bob-plugins/commit/889af153f518f9b777f3d1311fd613b00f56ef1b) | fix(track-ui): assert head-schema-at-field by Status row DOM, not text prefix | [bob-cli-uk](README.md) | 2026-12-06 09:12:08 EST |
+| bob-cli--plans | [`bob-cli--plans@bdf5fd7`](https://github.com/bobs-org/bob-cli--plans/commit/bdf5fd7b5e8d7bde9288ff9eaf5ef90a3906447c) | chore(plans): mark bob-cli-uk epic plan done | [bob-cli-uk](README.md) | 2026-12-06 09:12:57 EST |
 
 <!-- sase:referenced-by:start -->
 
