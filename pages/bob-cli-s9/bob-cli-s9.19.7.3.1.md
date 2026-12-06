@@ -50,13 +50,14 @@ Earlier basename/tree follow-ups remain tracked by bob-cli-uh and bob-cli-ui, re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md) | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md) | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@2c386ec`](https://github.com/bobs-org/bob-plugins/commit/2c386ec21a5c93da6c3fe75723ee7b52e55bd622) | fix(bob-plugins): prove index readiness and render gap ghosts | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-06 13:19:17 EST |
+| bob-plugins | [`bob-plugins@1510efd`](https://github.com/bobs-org/bob-plugins/commit/1510efded004723cd9a3ec5e93bad0c533b0bc8c) | fix(ledger-tools): install project lifecycle API mixin | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-06 13:44:30 EST |
 
 <!-- sase:referenced-by:start -->
 
