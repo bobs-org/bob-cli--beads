@@ -34,3 +34,15 @@ empty-rows: parse `- **HHMM**` as a pin-only Empty row, classify it in the join 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`34b936c`](https://github.com/bobs-org/bob-cli/commit/34b936ca66d9f3674b9f9f787b8b410ee0802e7c) | feat(gap-notes): handle empty gap rows end to end | [bob-cli-v3.1](bob-cli-v3.1.md) | 2026-12-06 16:04:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v3.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.1/README.md
+
+<!-- sase:referenced-by:end -->
