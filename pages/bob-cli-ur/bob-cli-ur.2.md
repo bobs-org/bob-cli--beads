@@ -19,6 +19,12 @@ display: paint the field description where Obsidian shows a field label: Record 
 
 [2026-12-06T09:08:45Z · bob-cli-ur.2] display done: = picker rule has stable id + aria-describedby on filter/listbox/typed inputs; Record Card + record sheet labels carry title/aria-description with ghost Add Label — sentence and missing Label is required — sentence; Track kicker crumb + Tracks cabinet rows tooltip Status — rule; Schema cabinet paints muted one-line second line + Open Label track — sentence chips with styles. New test-ledger-tools-field-descriptions-display.cjs 10/10 green; record-card/stages/choice-pickers/record-sheet/cabinet-tracks/album-schema-descriptions + track-ui offline self-test all green (194 tests). docs record-card/track-card/albums/cabinets updated; manifest 1.187.6; build:check + validate + docs:check green. Pre-existing track-card line-247 failure reproduced on clean base, recorded as follow-up. bob plugins sync deferred: ws12 codex agent still RUNNING with uncommitted b0b891f deploy (no -F per deployment.md); land agent to sync after commit. Real-Obsidian e2e + cabinet screenshots recorded as follow-up (no Obsidian/Xvfb here).
 
+[2026-12-06T10:38:46Z · bob-cli-ur.2] CLOSED-BEAD LAUNCH: agent bob-cli-ur.2 launched against this closed bead; status left closed.
+Launch submitted 2026-12-06T10:37:24.494208Z; run 20261206053727.
+Prior close: 2026-12-06T09:08:45Z · done.
+
+[2026-12-06T10:43:19Z · bob-cli-ur.2] PROPOSED FOLLOW-UP: deploy bob-ledger-tools 1.187.6 to the vault — relaunch verified 189250b9 on origin/master (display test 10/10, build:check, validate 12/12 green), but `bob plugins sync -p bob-ledger-tools` still refuses: vault holds a dirty ws12 build stamped b0b891f (2026-12-05T21:47Z, v1.187.5) that no commit on master reproduces byte for byte; land agent should confirm that build is abandoned, then sync with -F
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-ur.5](bob-cli-ur.5.md) ◐ · ⧖ 2026-12-06
