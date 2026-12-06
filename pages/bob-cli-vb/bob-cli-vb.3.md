@@ -13,7 +13,7 @@ blog-import: add tools/blog_import, a deterministic converter with a word-token 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vb.2](bob-cli-vb.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vb.2](bob-cli-vb.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vb.4](bob-cli-vb.4.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

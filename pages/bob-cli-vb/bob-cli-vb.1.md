@@ -19,7 +19,7 @@ retire-posts: delete the July post (and the May drafts per decision), redirect l
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vb.2](bob-cli-vb.2.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vb.2](bob-cli-vb.2.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
