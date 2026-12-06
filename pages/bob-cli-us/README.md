@@ -28,7 +28,7 @@ bob-cli's next version (release-plz expects 0.7.0) ships through release.yml fro
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-us.1](bob-cli-us.1.md) | Make an exact master SHA pass the train's full gate | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-us.2](bob-cli-us.2.md) | Stop a moving master from dropping a green release | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-us.2](bob-cli-us.2.md) | Stop a moving master from dropping a green release | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-us.3](bob-cli-us.3.md) | Dispatch, shepherd, and verify the release | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-us.4](bob-cli-us.4.md) | Research report with figures | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
@@ -55,7 +55,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-us.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md) | [bob-cli-us.1](bob-cli-us.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-us.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md) | [bob-cli-us.2](bob-cli-us.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-us.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md) | [bob-cli-us.2](bob-cli-us.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-us.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.3/README.md) | [bob-cli-us.3](bob-cli-us.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-us.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md) | [bob-cli-us.4](bob-cli-us.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-us.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md) | [bob-cli-us](README.md) | 0 |
@@ -65,3 +65,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`14d02c1`](https://github.com/bobs-org/bob-cli/commit/14d02c199cd1609e7a83c442c70f70a1ebef71b9) | feat(release): merge the version bump back into a moved master | [bob-cli-us.2](bob-cli-us.2.md) | 2026-12-06 07:20:34 EST |
+| bob-mac-capture | [`bob-mac-capture@74868d4`](https://github.com/bobs-org/bob-mac-capture/commit/74868d4ff48a8be790ec8768ffaa9425ee2bf64e) | chore(mac-capture): snapshot concurrent record-card tree for turn finalization | [bob-cli-us.2](bob-cli-us.2.md) | 2026-12-06 07:21:01 EST |
