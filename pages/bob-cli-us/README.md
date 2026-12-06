@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ship_bob_cli_release_train.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ship_bob_cli_release_train.md
 
@@ -67,7 +67,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`14d02c1`](https://github.com/bobs-org/bob-cli/commit/14d02c199cd1609e7a83c442c70f70a1ebef71b9) | feat(release): merge the version bump back into a moved master | [bob-cli-us.2](bob-cli-us.2.md) | 2026-12-06 07:20:34 EST |
-| bob-cli | [`57f207e`](https://github.com/bobs-org/bob-cli/commit/57f207edefb60195b4ffd9fab8f6375d387fb29c) | ci: add temporary macOS flake reproduction loop | [bob-cli-us.1](bob-cli-us.1.md) | 2026-12-06 07:51:27 EST |
+| bob-cli | [`ba96181`](https://github.com/bobs-org/bob-cli/commit/ba9618177464faab3f1026a2136bd3fb590d5e5b) | test(ob): drive lock-wait diagnostics with a fake clock | [bob-cli-us.1](bob-cli-us.1.md) | 2026-12-06 09:39:27 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -75,8 +75,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-us.2][1] | need epic scope for phase us.2 | 1 |
+| read-by | [agent:bob-cli-us.1--2][1] | Need parent epic scope and decision context before continuing phase work | 1 |
+| read-by | [agent:bob-cli-us.2][2] | need epic scope for phase us.2 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md
 
 <!-- sase:referenced-by:end -->
