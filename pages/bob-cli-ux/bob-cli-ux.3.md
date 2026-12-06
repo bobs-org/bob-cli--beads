@@ -31,3 +31,15 @@ guards: Reconcile holds the residents of a project whose cascade is still pendin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`73676be`](https://github.com/bobs-org/bob-cli/commit/73676be1dff19169cd91d49252e16efc8f3b77d4) | feat(project-cancel): hold reconcile, archive, gmail, and move while cascade is pending | [bob-cli-ux.3](bob-cli-ux.3.md) | 2026-12-06 10:52:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.3][1] | Need the phase scope, design file, notes, and epic DECISIONS | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md
+
+<!-- sase:referenced-by:end -->
