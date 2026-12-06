@@ -32,3 +32,15 @@ report: collect the train and CI run data, render charts and Mermaid diagrams, a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--research | [`bob-cli--research@8e96132`](https://github.com/bobs-org/bob-cli--research/commit/8e96132d2f31a8d4f78f4751b92f9a81ca35081b) | docs(research): add bob-cli release train recovery report | [bob-cli-us.4](bob-cli-us.4.md) | 2026-12-06 13:28:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-us.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md
+
+<!-- sase:referenced-by:end -->

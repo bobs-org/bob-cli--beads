@@ -52,7 +52,9 @@ green-master: root-cause the two macOS flakes, sweep every remaining red node at
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-us.1--1][1] | Re-check acceptance criteria before staging the dry-run monitor | 1 |
 | read-by | [agent:bob-cli-us.1--2][1] | Need the complete prior phase notes and instructions before continuing | 2 |
+| read-by | [agent:bob-cli-us.4][2] | Need prior phase evidence for the report | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md
 
 <!-- sase:referenced-by:end -->

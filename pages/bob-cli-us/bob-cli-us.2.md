@@ -44,7 +44,9 @@ train-race: per race_fix, add a tested merge-back integration step to release.ym
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-us.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-us.4][2] | Need prior phase evidence for the report | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md
 
 <!-- sase:referenced-by:end -->
