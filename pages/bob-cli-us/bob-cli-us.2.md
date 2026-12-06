@@ -29,11 +29,22 @@ train-race: per race_fix, add a tested merge-back integration step to release.ym
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-us.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md) | [bob-cli-us.2](bob-cli-us.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-us.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md) | [bob-cli-us.2](bob-cli-us.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`14d02c1`](https://github.com/bobs-org/bob-cli/commit/14d02c199cd1609e7a83c442c70f70a1ebef71b9) | feat(release): merge the version bump back into a moved master | [bob-cli-us.2](bob-cli-us.2.md) | 2026-12-06 07:20:34 EST |
-| bob-mac-capture | [`bob-mac-capture@74868d4`](https://github.com/bobs-org/bob-mac-capture/commit/74868d4ff48a8be790ec8768ffaa9425ee2bf64e) | chore(mac-capture): snapshot concurrent record-card tree for turn finalization | [bob-cli-us.2](bob-cli-us.2.md) | 2026-12-06 07:21:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-us.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md
+
+<!-- sase:referenced-by:end -->
