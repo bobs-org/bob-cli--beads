@@ -13,7 +13,7 @@ commands: Add bob projects cancel and bob projects reopen. Each one edits the ^p
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-ux.2](bob-cli-ux.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-ux.2](bob-cli-ux.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.6](bob-cli-ux.6.md) ◐ · ⧖ 2026-12-06
 
 ## Agents

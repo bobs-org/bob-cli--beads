@@ -17,7 +17,7 @@ planner: Build the pure Rust project_cancel module. It works out membership acro
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ux.2](bob-cli-ux.2.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-ux.2](bob-cli-ux.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.3](bob-cli-ux.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents

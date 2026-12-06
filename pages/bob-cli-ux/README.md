@@ -30,10 +30,10 @@ Canceling a project's ^prj cancels every open task in its note and its open sub-
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-ux.1](bob-cli-ux.1.md) | Cascade and restore planner | ✓ closed | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-ux.2](bob-cli-ux.2.md) | bob projects sync cascades and restores | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-ux.2](bob-cli-ux.2.md) | bob projects sync cascades and restores | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.3](bob-cli-ux.3.md) | Reconcile, archive, Gmail, and move guards | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.4](bob-cli-ux.4.md) | bob projects cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-ux.5](bob-cli-ux.5.md) | Rust cancel writers settle projects | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ux.6](bob-cli-ux.6.md) | Ledger-tools project lifecycle API | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.7](bob-cli-ux.7.md) | Task Card project cancel | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-ux.8](bob-cli-ux.8.md) | Cycler project cancel and reopen | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
@@ -45,10 +45,10 @@ Canceling a project's ^prj cancels every open task in its note and its open sub-
 flowchart TD
     n0["bob-cli-ux: Project cancel takes its work [in_progress]"]
     n1["bob-cli-ux.1: Cascade and restore planner [closed]"]
-    n2["bob-cli-ux.2: bob projects sync cascades and restores [in_progress]"]
+    n2["bob-cli-ux.2: bob projects sync cascades and restores [closed]"]
     n3["bob-cli-ux.3: Reconcile, archive, Gmail, and move guards [closed]"]
     n4["bob-cli-ux.4: bob projects cancel and reopen [in_progress]"]
-    n5["bob-cli-ux.5: Rust cancel writers settle projects [in_progress]"]
+    n5["bob-cli-ux.5: Rust cancel writers settle projects [closed]"]
     n6["bob-cli-ux.6: Ledger-tools project lifecycle API [in_progress]"]
     n7["bob-cli-ux.7: Task Card project cancel [in_progress]"]
     n8["bob-cli-ux.8: Cycler project cancel and reopen [in_progress]"]
@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ux.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ux.2.md) | [bob-cli-ux.2](bob-cli-ux.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md) | [bob-cli-ux.3](bob-cli-ux.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.4/README.md) | [bob-cli-ux.4](bob-cli-ux.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-ux.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md) | [bob-cli-ux.5](bob-cli-ux.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-ux.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.6/README.md) | [bob-cli-ux.6](bob-cli-ux.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 0 |
@@ -99,6 +99,7 @@ flowchart TD
 | bob-cli | [`e9183a1`](https://github.com/bobs-org/bob-cli/commit/e9183a1120ddbe7e6a89bc52f15c1253bc2deec9) | fix(project-cancel): satisfy strict clippy lints | [bob-cli-ux.1](bob-cli-ux.1.md) | 2026-12-06 10:06:19 EST |
 | bob-cli | [`73676be`](https://github.com/bobs-org/bob-cli/commit/73676be1dff19169cd91d49252e16efc8f3b77d4) | feat(project-cancel): hold reconcile, archive, gmail, and move while cascade is pending | [bob-cli-ux.3](bob-cli-ux.3.md) | 2026-12-06 10:52:48 EST |
 | bob-cli | [`e2e9705`](https://github.com/bobs-org/bob-cli/commit/e2e9705a45884862f9e88ddd65c5bf55165bed03) | feat(projects)!: cancel a project's open work with it | [bob-cli-ux.2](bob-cli-ux.2.md) | 2026-12-06 11:23:38 EST |
+| bob-cli | [`55c2f49`](https://github.com/bobs-org/bob-cli/commit/55c2f49f6a8bd460238c685a3b91e840cb7d8f35) | feat!: make project cancellation take its work | [bob-cli-ux.5](bob-cli-ux.5.md) | 2026-12-06 12:34:13 EST |
 
 <!-- sase:referenced-by:start -->
 
