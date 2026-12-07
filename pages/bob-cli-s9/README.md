@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-s9
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i8.md) · **Assignee:** `bob-cli-s9.land`
-**Created:** 2026-11-30 10:22:03 EST
+**Created:** 2026-11-30 10:22:03 EST · **Closed:** 2026-12-07 11:33:15 EST
 **Plan:** [202611/bob\_obsidian\_mac\_latency.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_obsidian_mac_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 24 automatic references — see [Referenced By](#referenced-by)._
+_Plus 25 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_obsidian_mac_latency.md
 
@@ -67,7 +67,7 @@ Declined, with reasons:
 - s9.12 #2 rebase tick gates on the vault_cache inventory: vault_cache::inventory returns paths only, while the gate needs full stat identity (inode/ctime/mode), done/ inclusion, and album-tracks pruning, so rebasing removes no syscalls.
 - s9.3 #1 github.com multiplexing noise: kept as epic wor
 
-… and 4160 more characters
+… and 5163 more characters
 
 ## Phases
 
@@ -204,7 +204,7 @@ Declined, with reasons:
 | bob-plugins | [`bob-plugins@040c360`](https://github.com/bobs-org/bob-plugins/commit/040c360a2b5a0d44458992d3e72e3b5b61f98769) | fix(perf): add Quick Switcher runtime diagnostics | [bob-cli-s9.13.1](bob-cli-s9.13.1.md) | 2026-12-01 06:57:32 EST |
 | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | [bob-cli-s9.10.1.7](bob-cli-s9.10.1.7.md) | 2026-12-01 07:11:33 EST |
 
-… and 93 more commits
+… and 94 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -226,16 +226,17 @@ Declined, with reasons:
 | read-by | [agent:bob-cli-s9.15.1.land--b][4] | Re-read the editor hot path epic before normal closeout | 3 |
 | read-by | [agent:bob-cli-s9.16.1.4--6][5] | Verify the outer epic remains open after phase close | 2 |
 | read-by | [agent:bob-cli-s9.16.1.land--1][6] | Verify the parent epic remains open after landing closeout | 2 |
-| read-by | [agent:bob-cli-s9.2][7] | need epic plan path | 1 |
-| read-by | [agent:bob-cli-s9.3][8] | Check epic notes and sibling phases for context | 1 |
-| read-by | [agent:bob-cli-s9.7][9] | Need epic scope for dedupe-tasks dependencies | 1 |
-| read-by | [agent:bob-cli-s9.8][10] | Need parent epic context and decisions governing this phase | 1 |
-| read-by | [agent:bob-cli-tu.land][11] | Verify ordinal of the landing triage note before correcting its cross-reference | 2 |
-| read-by | [agent:bob-cli-us.land][12] | Check causal link between s9.5 fsmonitor tuning and the hard-link deletion bug proposed by bob-cli-us.1 | 1 |
-| read-by | [agent:gm][13] | Review the epic for changes that could break current behavior | 1 |
-| read-by | [agent:gm.f0][14] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
-| read-by | [agent:research.7b.cld][15] | Know scope of existing latency epic so capture perf research does not duplicate it | 1 |
-| read-by | [agent:research.7b.final][16] | Consolidating capture panel performance research; verifying cited beads on task-link discovery caching and Obsidian latency epic | 1 |
+| read-by | [agent:bob-cli-s9.19.7.5][7] | Read note #10 apollo failure for editor gate | 3 |
+| read-by | [agent:bob-cli-s9.2][8] | need epic plan path | 1 |
+| read-by | [agent:bob-cli-s9.3][9] | Check epic notes and sibling phases for context | 1 |
+| read-by | [agent:bob-cli-s9.7][10] | Need epic scope for dedupe-tasks dependencies | 1 |
+| read-by | [agent:bob-cli-s9.8][11] | Need parent epic context and decisions governing this phase | 1 |
+| read-by | [agent:bob-cli-tu.land][12] | Verify ordinal of the landing triage note before correcting its cross-reference | 2 |
+| read-by | [agent:bob-cli-us.land][13] | Check causal link between s9.5 fsmonitor tuning and the hard-link deletion bug proposed by bob-cli-us.1 | 1 |
+| read-by | [agent:gm][14] | Review the epic for changes that could break current behavior | 1 |
+| read-by | [agent:gm.f0][15] | Follow-up risk review: check epic status and notes for changes since the first report | 1 |
+| read-by | [agent:research.7b.cld][16] | Know scope of existing latency epic so capture perf research does not duplicate it | 1 |
+| read-by | [agent:research.7b.final][17] | Consolidating capture panel performance research; verifying cited beads on task-link discovery caching and Obsidian latency epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1ib.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1j8.md
@@ -243,15 +244,16 @@ Declined, with reasons:
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.land.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md
-[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
-[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
-[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
-[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
-[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.cld/README.md
-[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.final/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.5/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.2/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.7/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.8/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm/README.md
+[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.gm.f0/README.md
+[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.cld/README.md
+[17]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7b.final/README.md
 
 <!-- sase:referenced-by:end -->

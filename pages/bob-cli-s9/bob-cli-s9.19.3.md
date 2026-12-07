@@ -122,7 +122,7 @@ Artifacts registered on this bead (sanitized; no raw profiles or snapshots):
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-s9.19.4](bob-cli-s9.19.4.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-s9.19.4](bob-cli-s9.19.4.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 

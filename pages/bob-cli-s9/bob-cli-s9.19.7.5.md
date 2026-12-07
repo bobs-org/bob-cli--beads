@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-uy][1] | Upcoming Gaps performance work shares this renderer; acceptance remainder must first make ghost decorations legal |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-uy/README.md
 
 <!-- sase:links:end -->
@@ -55,3 +57,15 @@ editor-gate: in bob-plugins, carry out bob-cli-s9.19.5: recalibrate the expanded
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@cb36bb3`](https://github.com/bobs-org/bob-plugins/commit/cb36bb3439ed7f1bac5aceb33cc522279b12689c) | perf(ledger-tools): memoize the Gaps-section painter and recalibrate the editor CPU gate | [bob-cli-s9.19.7.5](bob-cli-s9.19.7.5.md) | 2026-12-07 10:40:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.5][1] | Check for prior notes/work on this phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19](bob-cli-s9.19.md) / bob-cli-s9.19.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.land.md) · **Assignee:** `bob-cli-s9.19.5` · **Size:** medium
-**Created:** 2026-12-04 04:01:47 EST
+**Created:** 2026-12-04 04:01:47 EST · **Closed:** 2026-12-07 11:30:38 EST
 **Plan:** [202612/s9\_landing\_remainder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_landing_remainder.md)
 
 ## Description
@@ -17,6 +17,20 @@ editor-gate: in bob-plugins, recalibrate the expanded editor CPU ceilings over a
 
 [2026-12-07T15:38:49Z · bob-cli-s9.19.7.5] CLOSE REFUSED (bob-cli-s9.19.7.5, 2026-12-07): `sase bead close bob-cli-s9.19.5` failed with "`bob-cli-s9.19.5` is not your assigned bead `bob-cli-s9.19.7.5`; the target differs from the assigned bead by one segment" (a near-miss ID guard; close has no override, and --force was not used). The editor-gate work is complete; the preceding EDITOR-GATE RESULT note holds the evidence. Left open for the land agent to close normally; it also still depends on bob-cli-s9.19.4 (in progress).
 
+[2026-12-07T16:30:38Z · bob-cli-s9.19.7.land] Editor-gate work complete per phase note 1 (recalled in full): commit cb36bb34. New expanded ceilings typing 73, cursor+scroll 54, selection 3.5, viewport 55 ms/op. Gaps per-op costs from note 1 (createGapSectionPaintExtension painter plus ghost field; typing outside 0.36-0.40/0.46-0.61, inside 0.92-1.06/1.17-1.26; cursor+scroll 0.12/0.13-0.24; viewport 0.10/0.11-0.13; in-gate medians athena outside 0.22-0.28 inside 1.01-1.11, apollo Node 24 outside 0.25-0.30 inside 1.15-1.45). Gate 12/12 on athena and apollo, rechecked 12/12 on athena by the land agent at 48c26af1. Coverage guard for 68 registrations (58 timed, 10 exempt). Follow-ups bob-cli-vp and bob-cli-vq filed. Prior close refused only by assigned-bead guard (left open for land agent); dependency bob-cli-s9.19.4 now closed.
+
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.4](bob-cli-s9.19.4.md) ◐ · ⧖ 2026-12-04
+- **Depends on:** [bob-cli-s9.19.4](bob-cli-s9.19.4.md) ✓ · ⧖ 2026-12-04
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s9.19.7.5][1] | Phase delegates to this bead's scope | 6 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.5/README.md
+
+<!-- sase:referenced-by:end -->
