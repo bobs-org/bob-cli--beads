@@ -73,4 +73,10 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-vb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.4/README.md) | [bob-cli-vb.4](bob-cli-vb.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.5.md) | [bob-cli-vb.5](bob-cli-vb.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.6/README.md) | [bob-cli-vb.6](bob-cli-vb.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.land.md) | [bob-cli-vb](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-vb.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.land.md) | [bob-cli-vb](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--plans | [`bob-cli--plans@27c8302`](https://github.com/bobs-org/bob-cli--plans/commit/27c8302d671b66e9826ff14f6dedaff66faac228) | chore(plan): mark sase blog epic done | [bob-cli-vb](README.md) | 2026-12-06 22:09:00 EST |
