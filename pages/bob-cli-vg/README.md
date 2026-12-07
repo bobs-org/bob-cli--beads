@@ -31,7 +31,7 @@ Changing where a reference lives is one intuitive, reliable gesture on every sur
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vg.1](bob-cli-vg.1.md) | Shared residence rule in the Rust task-move engine | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-vg.2](bob-cli-vg.2.md) | The bob ref reparent command | ✓ closed | large | 2026-12-06 | 1 | 2 |
-| [bob-cli-vg.3](bob-cli-vg.3.md) | bob-cli surfaces, diagnostics, and loud scan reverts | ✓ closed | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.3](bob-cli-vg.3.md) | bob-cli surfaces, diagnostics, and loud scan reverts | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-vg.4](bob-cli-vg.4.md) | Archive transplant for done/ reading tasks | ✓ closed | large | 2026-12-06 | 1 | 1 |
 | [bob-cli-vg.5](bob-cli-vg.5.md) | JavaScript twin of the residence rule behind Ctrl+Shift+M | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-vg.6](bob-cli-vg.6.md) | Reference-side gestures in Obsidian | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
@@ -71,7 +71,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vg.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.1/README.md) | [bob-cli-vg.1](bob-cli-vg.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-vg.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.3.md) | [bob-cli-vg.3](bob-cli-vg.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.3.md) | [bob-cli-vg.3](bob-cli-vg.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.4.md) | [bob-cli-vg.4](bob-cli-vg.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md) | [bob-cli-vg.5](bob-cli-vg.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6/README.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |
@@ -86,6 +86,7 @@ flowchart TD
 | bob-cli | [`54e5f56`](https://github.com/bobs-org/bob-cli/commit/54e5f56fd93e2ec9cf40921188327c2083cbe5e4) | feat(ref): add safe reference reparent command | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 01:14:38 EST |
 | bob-cli | [`1300db2`](https://github.com/bobs-org/bob-cli/commit/1300db265884d90c7d564972613cecb684c3ead5) | fix(ref): satisfy reparent check gate | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 02:03:54 EST |
 | bob-cli | [`4816230`](https://github.com/bobs-org/bob-cli/commit/4816230f2f06bbf469b5289e97860d5ea19dc855) | feat(ref)!: transplant closed archived reading tasks on reparent | [bob-cli-vg.4](bob-cli-vg.4.md) | 2026-12-07 03:06:17 EST |
+| bob-cli | [`e0af090`](https://github.com/bobs-org/bob-cli/commit/e0af090414e314adfd24b187bdf766e06b3152ad) | feat(ref): surface reparent on scan, catalog, props, and capture-targets | [bob-cli-vg.3](bob-cli-vg.3.md) | 2026-12-07 03:31:38 EST |
 
 <!-- sase:referenced-by:start -->
 
