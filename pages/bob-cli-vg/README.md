@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 14 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 15 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
@@ -129,6 +129,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@9ee6bf6`](https://github.com/bobs-org/bob-plugins/commit/9ee6bf6cb3b5d6b3b3710d24e03dc932bdc17670) | test(acceptance): activate property rows before routing | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:15:02 EST |
 | bob-plugins | [`bob-plugins@35988fa`](https://github.com/bobs-org/bob-plugins/commit/35988fa2adec55c98ab988a61ca81d9064ae4d4e) | test(acceptance): choose an eligible residence in picker flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:31:05 EST |
 | bob-plugins | [`bob-plugins@c2929de`](https://github.com/bobs-org/bob-plugins/commit/c2929de78aa7ea0ab5c3220639683f3b8e1e0820) | test(refs): align reparent acceptance with rename handoff | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:53:44 EST |
+| bob-plugins | [`bob-plugins@78fd4a0`](https://github.com/bobs-org/bob-plugins/commit/78fd4a065ca9aef3da18fd8b4910623c2813c5f9) | test(refs): correct reparent acceptance assertions | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:19:22 EST |
 
 <!-- sase:referenced-by:start -->
 
