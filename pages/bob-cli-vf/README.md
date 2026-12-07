@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.2/README.md) | [bob-cli-vf.2](bob-cli-vf.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vf.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.3.md) | [bob-cli-vf.3](bob-cli-vf.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.land.md) | [bob-cli-vf](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.land.md) | [bob-cli-vf](README.md) | 2 |
 
 ## Commits
 
@@ -95,6 +95,7 @@ flowchart TD
 | bob-cli | [`95e6968`](https://github.com/bobs-org/bob-cli/commit/95e6968999f639b7490f39cea00f998339ab31b6) | perf(ref): resolve reading-task parents lazily, once per scan | [bob-cli-vf.1](bob-cli-vf.1.md) | 2026-12-07 06:49:45 EST |
 | bob-mac-capture | [`bob-mac-capture@5cdf149`](https://github.com/bobs-org/bob-mac-capture/commit/5cdf14906decf583bc3c9837dd0c1b52bc069ce8) | feat(mac-capture): scope Highlights Cmd-S scan to the saved PDF | [bob-cli-vf.3](bob-cli-vf.3.md) | 2026-12-07 07:01:00 EST |
 | bob-cli | [`011c2dc`](https://github.com/bobs-org/bob-cli/commit/011c2dc5443533dc11c9a64b524d1218553094fb) | fix(ref): isolate selected-PDF scans from xlib membership walks | [bob-cli-vf](README.md) | 2026-12-07 12:06:51 EST |
+| bob-mac-capture | [`bob-mac-capture@936179e`](https://github.com/bobs-org/bob-mac-capture/commit/936179e7d174c558a577b895f348fbb08dbd401c) | fix(mac-capture): settle held-save retries across deactivate races | [bob-cli-vf](README.md) | 2026-12-07 12:07:52 EST |
 
 <!-- sase:referenced-by:start -->
 
