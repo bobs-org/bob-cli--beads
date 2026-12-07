@@ -61,13 +61,14 @@ Burst follow-ups (s9.19.3 notes #5-9; .7.3.1 proposals) already carry outcomes f
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.land.md) | [bob-cli-s9.19.7](bob-cli-s9.19.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-s9.19.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.land.md) | [bob-cli-s9.19.7](bob-cli-s9.19.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@be0a265`](https://github.com/bobs-org/bob-plugins/commit/be0a265130e6e141efe30db324d23a28a161e8eb) | fix(ledger-tools): gate Track Card album refreshes on open leaf and visible key | [bob-cli-s9.19.7](bob-cli-s9.19.7.md) | 2026-12-07 11:35:15 EST |
+| bob-cli--plans | [`bob-cli--plans@ffbf8b4`](https://github.com/bobs-org/bob-cli--plans/commit/ffbf8b4781e048244f478d8de83921d7ddd2ffaa) | chore(plans): mark s9 closeout, landing remainder, and latency plans done | [bob-cli-s9.19.7](bob-cli-s9.19.7.md) | 2026-12-07 11:37:07 EST |
 
 <!-- sase:referenced-by:start -->
 
