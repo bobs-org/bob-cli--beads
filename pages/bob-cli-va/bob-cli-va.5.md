@@ -19,4 +19,10 @@ pdf-track-editions: plan, then number structured track PDF editions through the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.5/README.md) | [bob-cli-va.5](bob-cli-va.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.5.md) | [bob-cli-va.5](bob-cli-va.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`9645fe8`](https://github.com/bobs-org/bob-cli/commit/9645fe880e695861a5aac265b227ce8a03b91b74) | feat(albums): number track PDF editions | [bob-cli-va.5](bob-cli-va.5.md) | 2026-12-06 20:53:27 EST |

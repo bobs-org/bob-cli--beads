@@ -31,7 +31,7 @@ Track pages of an opted-in Choices field carry prose-style section numbers (1., 
 | [bob-cli-va.2](bob-cli-va.2.md) | Render page-local prose-grammar numbers on numbered-field track pages | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-va.3](bob-cli-va.3.md) | Teach the Track Card model to classify and de-number numbered headings | ◐ in_progress | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-va.4](bob-cli-va.4.md) | Give track section numbers prose's muted hanging look | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-va.5](bob-cli-va.5.md) | Number structured track PDF editions with the same tokens | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
+| [bob-cli-va.5](bob-cli-va.5.md) | Number structured track PDF editions with the same tokens | ◐ in_progress | large | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
@@ -61,7 +61,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-va.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.2/README.md) | [bob-cli-va.2](bob-cli-va.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-va.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.3.md) | [bob-cli-va.3](bob-cli-va.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-va.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.4/README.md) | [bob-cli-va.4](bob-cli-va.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.5/README.md) | [bob-cli-va.5](bob-cli-va.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.5.md) | [bob-cli-va.5](bob-cli-va.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-va.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.land/README.md) | [bob-cli-va](README.md) | 0 |
 
 ## Commits
@@ -72,3 +72,4 @@ flowchart TD
 | bob-cli | [`fba71ef`](https://github.com/bobs-org/bob-cli/commit/fba71ef9bf6e4844e54b7b081a022dd779d7e062) | docs(reference): regenerate numbered track glossary | [bob-cli-va.3](bob-cli-va.3.md) | 2026-12-06 17:18:00 EST |
 | bob-cli | [`e49923c`](https://github.com/bobs-org/bob-cli/commit/e49923cd35b9201a7fcceb6ee4e1c3c969a942c9) | feat(albums): accept a numbered choices-field key | [bob-cli-va.1](bob-cli-va.1.md) | 2026-12-06 17:34:42 EST |
 | bob-cli | [`230c837`](https://github.com/bobs-org/bob-cli/commit/230c837f1ae65fcd0ff661672ed9117f144e227c) | feat(albums): number sections on opted-in track pages | [bob-cli-va.2](bob-cli-va.2.md) | 2026-12-06 18:27:45 EST |
+| bob-cli | [`9645fe8`](https://github.com/bobs-org/bob-cli/commit/9645fe880e695861a5aac265b227ce8a03b91b74) | feat(albums): number track PDF editions | [bob-cli-va.5](bob-cli-va.5.md) | 2026-12-06 20:53:27 EST |

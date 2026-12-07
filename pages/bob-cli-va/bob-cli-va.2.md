@@ -33,3 +33,15 @@ numbered-track-render: move the prose token grammar into a shared markdown modul
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`230c837`](https://github.com/bobs-org/bob-cli/commit/230c837f1ae65fcd0ff661672ed9117f144e227c) | feat(albums): number sections on opted-in track pages | [bob-cli-va.2](bob-cli-va.2.md) | 2026-12-06 18:27:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-va.2][1] | Need full bead with notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.2/README.md
+
+<!-- sase:referenced-by:end -->
