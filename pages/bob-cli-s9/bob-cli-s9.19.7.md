@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/s9_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_closeout.md
 
@@ -46,11 +46,13 @@ The burst coordinator's freshness lanes stop producing idle Long Tasks and its m
 | read-by | [agent:bob-cli-s9.19.7.2][1] | Need parent epic DECISIONS, phase list, and design context for freshness-slicing | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][2] | Read burst_bar decision wording to interpret the count target | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.land--2][3] | Read parent epic requirements for the burst acceptance continuation | 1 |
-| read-by | [agent:bob-cli-us.land][4] | Need the active landing scope | 1 |
+| read-by | [agent:bob-cli-s9.19.7.4][4] | Need parent epic DECISIONS, phases, and card-refresh design | 1 |
+| read-by | [agent:bob-cli-us.land][5] | Need the active landing scope | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
 
 <!-- sase:referenced-by:end -->
