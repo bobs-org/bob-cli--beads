@@ -14,7 +14,7 @@ track_follow_through: land Track Card `=` on the track's own choice, request the
 ## Dependencies
 
 - **Blocks:** [bob-cli-v5.10](bob-cli-v5.10.md) ◐ · ⧖ 2026-12-06
-- **Depends on:** [bob-cli-v5.8](bob-cli-v5.8.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.8](bob-cli-v5.8.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

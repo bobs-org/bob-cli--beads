@@ -26,7 +26,7 @@ structure_gestures: add `>` nest and `<` lift as batchable pending arrangement e
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.6](bob-cli-v5.6.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v5.8](bob-cli-v5.8.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.8](bob-cli-v5.8.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -39,3 +39,15 @@ structure_gestures: add `>` nest and `<` lift as batchable pending arrangement e
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@88a99c7`](https://github.com/bobs-org/bob-plugins/commit/88a99c7ad4432419a0118bdd2d69c4370cdc99a5) | feat(album-schema): nest, lift, and remove-and-lift as pending structure edits | [bob-cli-v5.7](bob-cli-v5.7.md) | 2026-12-06 19:21:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.7][1] | Need notes, remaining work, and whether an earlier agent already started this phase | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md
+
+<!-- sase:referenced-by:end -->

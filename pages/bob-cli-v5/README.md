@@ -37,7 +37,7 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 | [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-v5.7](bob-cli-v5.7.md) | Nest, lift, and remove-and-lift as pending structure edits | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.8](bob-cli-v5.8.md) | Depth-aware pointer drag with an honest drop caret | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.8](bob-cli-v5.8.md) | Depth-aware pointer drag with an honest drop caret | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.9](bob-cli-v5.9.md) | Track Card entry, post-apply track sync, and the Tracks cabinet ghost | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
 ## Lineage
@@ -53,7 +53,7 @@ flowchart TD
     n6["bob-cli-v5.5: One rebuilt, keyboard-first Parent picker widget [closed]"]
     n7["bob-cli-v5.6: Add subtrack and the Parent row in add and edit stages [closed]"]
     n8["bob-cli-v5.7: Nest, lift, and remove-and-lift as pending structure edits [closed]"]
-    n9["bob-cli-v5.8: Depth-aware pointer drag with an honest drop caret [in_progress]"]
+    n9["bob-cli-v5.8: Depth-aware pointer drag with an honest drop caret [closed]"]
     n10["bob-cli-v5.9: Track Card entry, post-apply track sync, and the Tracks cabinet ghost [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -88,7 +88,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-v5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md) | [bob-cli-v5.7](bob-cli-v5.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md) | [bob-cli-v5.8](bob-cli-v5.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md) | [bob-cli-v5.8](bob-cli-v5.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md) | [bob-cli-v5.9](bob-cli-v5.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-v5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.land/README.md) | [bob-cli-v5](README.md) | 0 |
 
@@ -105,6 +105,7 @@ flowchart TD
 | bob-cli | [`33e1add`](https://github.com/bobs-org/bob-cli/commit/33e1add3904a4122f3d91887cdc2f21ecc3bd123) | docs(memory): record subtrack card and parent decisions | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:10 EST |
 | bob-plugins | [`bob-plugins@164ed2b`](https://github.com/bobs-org/bob-plugins/commit/164ed2b19892f52bbf0ca2104987b8d097d2015d) | feat(album-schema): add inline subtrack stages and parent editing | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:42 EST |
 | bob-plugins | [`bob-plugins@88a99c7`](https://github.com/bobs-org/bob-plugins/commit/88a99c7ad4432419a0118bdd2d69c4370cdc99a5) | feat(album-schema): nest, lift, and remove-and-lift as pending structure edits | [bob-cli-v5.7](bob-cli-v5.7.md) | 2026-12-06 19:21:03 EST |
+| bob-plugins | [`bob-plugins@5ba2c58`](https://github.com/bobs-org/bob-plugins/commit/5ba2c580e31e519158744f002e61651221c3bb53) | feat(album-schema): depth-aware pointer drag with an honest drop caret | [bob-cli-v5.8](bob-cli-v5.8.md) | 2026-12-06 19:55:18 EST |
 
 <!-- sase:referenced-by:start -->
 
