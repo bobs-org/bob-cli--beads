@@ -19,7 +19,7 @@ plugin-numbered-headings: in bob-plugins, add the strict section/record/body cla
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-va.4](bob-cli-va.4.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-va.4](bob-cli-va.4.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
