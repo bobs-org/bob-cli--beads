@@ -31,6 +31,7 @@ plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed em
 | read-by | [agent:bob-cli-vg.6.1.land][1] | Need the parent phase scope for the landing tale's closeout | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--3][1] | Check parent phase requirements and closeout conditions | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--4][1] | Need parent phase closeout requirements and descendants before finalizing | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--6][1] | Review the parent epic scope and closeout requirements before diagnosing its failed acceptance | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
 
