@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-vf](README.md) / bob-cli-vf.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8a.plan.md) · **Assignee:** `bob-cli-vf.3` · **Size:** medium
-**Created:** 2026-12-06 21:42:35 EST
+**Created:** 2026-12-06 21:42:35 EST · **Closed:** 2026-12-07 07:36:46 EST
 **Plan:** [202612/highlights\_cmd\_s\_scoped\_ref\_scan.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/highlights_cmd_s_scoped_ref_scan.md)
 
 ## Description
@@ -20,6 +20,12 @@ mac-save-scope: pass the saved path from FSEvents or a post-settle AX read, run 
 [2026-12-07T11:48:46Z · bob-cli-vf.3] PROPOSED FOLLOW-UP: Polish — shrink the NSFileCoordinator critical section; run GUI-launched full scans at .utility QoS; refresh tick refs fingerprint after a successful writing scan; audit vault_cache needs_persist ping-pong; skip the post-scan bob ref list refresh when a targeted scan changed nothing; revisit the panel 300 s timeout.
 
 [2026-12-07T11:48:53Z · bob-cli-vf.3] PROPOSED FOLLOW-UP: Note-first deferral split — defer unless held-save lag is reported after this epic lands (moot under save_argv=keep_attended).
+
+[2026-12-07T12:36:33Z · bob-cli-vf.3--1] PROPOSED FOLLOW-UP: Master CI run 47815776517 on 5cdf1490 failed Test on CaptureCoreTests.testBackgroundCompletionLaneDoesNotKillKeystrokeCompletion (bounded wait expired after 7.78s). Identical tree snapshot 9263ec46 macos-ci-check run 47815973913 passed. Unrelated to scoped -p scan; no existing flake bead found. Rerun exact-SHA GHA rather than keep this phase open.
+
+[2026-12-07T12:36:46Z · bob-cli-vf.3--1] Scoped Highlights Cmd-S: FSEvents-first path, -n -w -p targeted scan, editor_active flush on deactivate, old-bob -p retry; portable-check 3101 tests, Mac typecheck PASS, docs-check, macos-ci-check green. Doctor: pre_scan_hook none.
+
+[2026-12-07T13:02:45Z · bob-cli-vf.3--2] PROPOSED FOLLOW-UP: Exact-SHA master CI run 47815776517 attempt 2 on 5cdf1490 failed Test on BobMacCaptureTests.SnoozeWakeHUDTests.testHUDHoverPausesCountdownAndResumesWithoutRestarting: XCTAssertLessThan (11.715466976165771 is not less than 11.7) after a 700ms sleep from secondsRemaining=12±0.5. The known completion-lane flake passed (2.529s). HUD test is not in 5cdf1490 (last touched by snooze HUD commits). Unrelated to scoped -p scan. Do not reopen this phase.
 
 ## Dependencies
 

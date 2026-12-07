@@ -40,7 +40,7 @@ Close event: bob-cli-vf:000015:issue_closed:bob-cli-vf.2:77c965bef809a598b803bf0
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vf.3](bob-cli-vf.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vf.3](bob-cli-vf.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
