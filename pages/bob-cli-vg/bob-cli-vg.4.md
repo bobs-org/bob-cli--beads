@@ -13,7 +13,7 @@ archive-transplant: let `bob ref reparent` move a closed reading task archived u
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.2](bob-cli-vg.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vg.2](bob-cli-vg.2.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

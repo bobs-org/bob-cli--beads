@@ -30,7 +30,7 @@ Changing where a reference lives is one intuitive, reliable gesture on every sur
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vg.1](bob-cli-vg.1.md) | Shared residence rule in the Rust task-move engine | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-vg.2](bob-cli-vg.2.md) | The bob ref reparent command | ◐ in_progress | large | 2026-12-06 | 1 | 1 |
+| [bob-cli-vg.2](bob-cli-vg.2.md) | The bob ref reparent command | ✓ closed | large | 2026-12-06 | 1 | 2 |
 | [bob-cli-vg.3](bob-cli-vg.3.md) | bob-cli surfaces, diagnostics, and loud scan reverts | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-vg.4](bob-cli-vg.4.md) | Archive transplant for done/ reading tasks | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
 | [bob-cli-vg.5](bob-cli-vg.5.md) | JavaScript twin of the residence rule behind Ctrl+Shift+M | ✓ closed | medium | 2026-12-06 | 1 | 0 |
@@ -43,7 +43,7 @@ Changing where a reference lives is one intuitive, reliable gesture on every sur
 flowchart TD
     n0["bob-cli-vg: Reparent references through one shared residence rule [in_progress]"]
     n1["bob-cli-vg.1: Shared residence rule in the Rust task-move engine [closed]"]
-    n2["bob-cli-vg.2: The bob ref reparent command [in_progress]"]
+    n2["bob-cli-vg.2: The bob ref reparent command [closed]"]
     n3["bob-cli-vg.3: bob-cli surfaces, diagnostics, and loud scan reverts [in_progress]"]
     n4["bob-cli-vg.4: Archive transplant for done/ reading tasks [in_progress]"]
     n5["bob-cli-vg.5: JavaScript twin of the residence rule behind Ctrl+Shift+M [closed]"]
@@ -70,7 +70,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vg.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.1/README.md) | [bob-cli-vg.1](bob-cli-vg.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vg.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.3/README.md) | [bob-cli-vg.3](bob-cli-vg.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.4/README.md) | [bob-cli-vg.4](bob-cli-vg.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md) | [bob-cli-vg.5](bob-cli-vg.5.md) | 0 |
@@ -84,6 +84,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`3fb7344`](https://github.com/bobs-org/bob-cli/commit/3fb73444ffa1487316878d8513247c214aca216b) | feat(task-move): moved reading tasks drag their reference note along | [bob-cli-vg.1](bob-cli-vg.1.md) | 2026-12-06 23:20:16 EST |
 | bob-cli | [`54e5f56`](https://github.com/bobs-org/bob-cli/commit/54e5f56fd93e2ec9cf40921188327c2083cbe5e4) | feat(ref): add safe reference reparent command | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 01:14:38 EST |
+| bob-cli | [`1300db2`](https://github.com/bobs-org/bob-cli/commit/1300db265884d90c7d564972613cecb684c3ead5) | fix(ref): satisfy reparent check gate | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 02:03:54 EST |
 
 <!-- sase:referenced-by:start -->
 

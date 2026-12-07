@@ -13,7 +13,7 @@ cli-surfaces: make the scan report every parent revert with the honoring command
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.2](bob-cli-vg.2.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vg.2](bob-cli-vg.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vg.6](bob-cli-vg.6.md) ◐ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vg.7](bob-cli-vg.7.md) ◐ · ⧖ 2026-12-06
 

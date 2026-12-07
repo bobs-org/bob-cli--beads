@@ -19,7 +19,7 @@ residence-rule: add a pure Rust residence rule that updates a moved reading task
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vg.2](bob-cli-vg.2.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vg.2](bob-cli-vg.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vg.5](bob-cli-vg.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
