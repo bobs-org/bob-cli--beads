@@ -17,6 +17,10 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 [2026-12-07T14:08:26Z · bob-cli-vg.7.1.2--1] Fixed 14 RefsReparentPanelTests failures: support() cleared the shared target cache via updateRefsConfiguration and never re-published, so every preview waited on empty targets (reparentCalls stayed 0). support() now re-publishes cached targets after the capability probe; supportWithoutTargets covers the one missing-snapshot test. Re-running macos-ci-check.
 
+[2026-12-07T14:27:03Z · bob-cli-vg.7.1.2--2] macos-ci-check retry failed on infra, not tests: run 47838556482 queued ~903s then reported no macOS steps and empty failed-job logs (snapshot e885575344f729dc823937a1548bec8c1ebb2f7f). Test-harness fix intact (support() re-publishes cachedTargets; supportWithoutTargets present). Re-running macos-ci-check unchanged. --message
+
+[2026-12-07T14:59:06Z · bob-cli-vg.7.1.2--3] CI failure 47842675621 was a real footer-contract bug, not infra: testSuccessfulMoveOffersMoveBack got Optional("Moved back") vs Optional("Moved back under areas/alpha") at RefsReparentPanelTests.swift:535. Root cause: reparentFooterStatus preferred moveBackStatus(offer) even after completion, which is generic "Moved back" (offer.route is the pre-move-back route, so it cannot render the new destination). Fix: footer returns moveBackStatus(offer) only while offer.phase != .completed, otherwise reparentStatus (movedBackStatus(response), detailed). Failed-phase footer unchanged. Re-running macos-ci-check. --message
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) ✓ · ⧖ 2026-12-07
@@ -25,4 +29,10 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e4db0e7`](https://github.com/bobs-org/bob-cli/commit/e4db0e78a861d8cf8738d09aa707d6c515894140) | docs(glossary): mention Change Parent card in ref panel | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2026-12-07 10:01:00 EST |
