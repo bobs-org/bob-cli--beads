@@ -23,10 +23,4 @@ parent-once: cache read-only parent candidates per ScanContext, evaluate archive
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`95e6968`](https://github.com/bobs-org/bob-cli/commit/95e6968999f639b7490f39cea00f998339ab31b6) | perf(ref): resolve reading-task parents lazily, once per scan | [bob-cli-vf.1](bob-cli-vf.1.md) | 2026-12-07 06:49:45 EST |
+| [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 0 |
