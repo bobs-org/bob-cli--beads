@@ -29,6 +29,7 @@ plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed em
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.land][1] | Need the parent phase scope for the landing tale's closeout | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--3][1] | Check parent phase requirements and closeout conditions | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
 
