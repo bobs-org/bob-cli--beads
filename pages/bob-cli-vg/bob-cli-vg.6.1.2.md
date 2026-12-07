@@ -22,7 +22,7 @@ reparent-surfaces: reuse the Lives under presentation for one reference home pic
 ## Dependencies
 
 - **Depends on:** [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) ✓ · ⧖ 2026-12-07
-- **Blocks:** [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) ◐ · ⧖ 2026-12-07
+- **Blocks:** [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) ✓ · ⧖ 2026-12-07
 
 ## Agents
 
@@ -43,7 +43,9 @@ reparent-surfaces: reuse the Lives under presentation for one reference home pic
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.1][1] | Check sibling phase state since it shows in_progress while blocked by mine | 1 |
+| read-by | [agent:bob-cli-vg.6.1.2][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
 
 <!-- sase:referenced-by:end -->

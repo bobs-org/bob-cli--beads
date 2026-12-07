@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ref_reparent_obsidian_gestures.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.land/README.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vg.6.1.2][1] | Need parent epic decisions and symbols | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
+
+<!-- sase:referenced-by:end -->

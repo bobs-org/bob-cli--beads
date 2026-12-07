@@ -13,7 +13,7 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) ◐ · ⧖ 2026-12-07
+- **Depends on:** [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) ✓ · ⧖ 2026-12-07
 
 ## Agents
 
