@@ -20,10 +20,22 @@ launch-tools: add a title-card mode to render_social_card used when the note has
 ## Dependencies
 
 - **Depends on:** [bob-cli-vb.3](bob-cli-vb.3.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-vb.5](bob-cli-vb.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vb.5](bob-cli-vb.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-vb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.4/README.md) | [bob-cli-vb.4](bob-cli-vb.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vb.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.4/README.md
+
+<!-- sase:referenced-by:end -->
