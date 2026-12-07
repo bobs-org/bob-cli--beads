@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19.7](bob-cli-s9.19.7.md) / bob-cli-s9.19.7.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1k4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1k4.md) · **Assignee:** `bob-cli-s9.19.7.3` · **Size:** medium
-**Created:** 2026-12-05 06:25:32 EST
+**Created:** 2026-12-05 06:25:32 EST · **Closed:** 2026-12-07 08:04:34 EST
 **Plan:** [202612/s9\_closeout.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/s9_closeout.md)
 
 ## Description
@@ -71,6 +71,8 @@ Corrected preliminary reports and summary:
 
 [2026-12-06T17:41:06Z · bob-cli-s9.19.7.3.1.land] LANDING BLOCKER from child bob-cli-s9.19.7.3.1: the 5+5 numerical targets pass, but the raw comparison has five null Dataview readiness timestamps that cannot distinguish ready-before-window from never-ready (confirmed with the actual instrumentation scripts). The claimed complete-index settle margin is therefore unproven in those samples. Also the actual candidate crashes the gesture check; the successful run was a Gaps-only probe, with the underlying defect now bob-cli-uy. The child lander has triaged all five proposals (full outcome note on .7.3.1) and validated a medium tale, sase_plan_burst_acceptance_proof.md, to add explicit readiness proof, repair ghost decoration ownership, collect final candidate matched/gesture evidence, and perform the child epic and this parent phase closeout itself. This phase remains open; do not close the containing .7 epic from this child landing. Existing implementation and 181 focused tests pass, as does plugin validate; no force-close is warranted.
 
+[2026-12-07T13:04:51Z · bob-cli-s9.19.7.3.1.land] CLOSEOUT (bob-cli-s9.19.7.3.1 land, 2026-12-07). Closing child epic bob-cli-s9.19.7.3.1 auto-closed this phase, so this note is the required close note. Phase scope verified complete under burst_bar = matched_control, with Bryan's one-sided count from gate 9135cb8a. Remediation: the coordinator-caused CPU miss in note #2 came from 087e3cb9's activation gating. b0157f3d reverted it, so cold-index metadata starts bursts again. Epic commits deebb8f4/b1937aff/1a0ef775 added index milestones and a pre/post-index split under the index_complete 300 s window. 2c386ec2 added explicit readiness proof and moved Gaps ghost rows to a StateField. New matched report, RUN 6: candidate 8ec424f1 vs a coordinator-off control. 10/10 samples are complete-index eligible: metadata ready in-window in all 10; Dataview ready in-window in 9, before-window in 1; settle >=117 s; 19/19 plugins. Targets: lane median 0; idle count 10 vs control 13 (one-sided <=15); idle max 116 vs control p95 187; ledger idle CPU -64.9%. All PASS. Reports file:explicit:ebc6a677703fea0f093f8b29 and file:explicit:e83e6840666ef9c94f597e87, plus the control and candidate sample reports. Actual-candidate gesture: walk 129.4 ms / 0 Long Tasks, no RangeError (file:explicit:277f29ddac084f9a868ccbc2). Earlier closes verified: bob-cli-s9.19.3.1 and bob-cli-s9.19.3 are CLOSED and carry corrective-evidence notes that supersede the 12-06 readiness-ambiguous report. bob-cli-uy is closed with real-Obsidian Gaps ghost proof. Full verification and follow-up triage: see the bob-cli-s9.19.7.3.1 close note. Containing epic bob-cli-s9.19.7 is left to its land agent; blocked sibling .7.4 can proceed.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ✓ · ⧖ 2026-12-05
@@ -98,8 +100,10 @@ Corrected preliminary reports and summary:
 | read-by | [agent:bob-cli-s9.19.7.3--4][1] | Check the assigned acceptance phase scope, prior evidence, and closure prerequisites | 2 |
 | read-by | [agent:bob-cli-s9.19.7.3--6][1] | Read complete phase notes with acceptance status and required triage | 3 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | matched-closeout: need note #1 gesture/background baseline for comparison | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land--2][3] | Read burst acceptance phase decisions and prior notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
 
 <!-- sase:referenced-by:end -->

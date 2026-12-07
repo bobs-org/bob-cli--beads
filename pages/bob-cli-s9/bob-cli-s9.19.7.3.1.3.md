@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) / bob-cli-s9.19.7.3.1.3
 
-**Status:** ○ open · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-s9.19.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md) · **Assignee:** `bob-cli-s9.19.7.3.1.3` · **Size:** medium
-**Created:** 2026-12-05 12:22:19 EST
+**Created:** 2026-12-05 12:22:19 EST · **Closed:** 2026-12-07 03:21:15 EST
 **Plan:** [202612/burst\_index\_tail\_acceptance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_index_tail_acceptance.md)
 
 ## Previously Closed
@@ -71,6 +71,21 @@ CLOSEOUT
 [2026-12-06T17:25:32Z · bob-cli-s9.19.7.3.1.3--2] PROPOSED FOLLOW-UP: Document (or reconsider) upward auto-close in the sase_beads memory note. Running 'sase bead close bob-cli-s9.19.3.1' also closed its parent phase bob-cli-s9.19.3 (output line '↳ Closed bob-cli-s9.19.3'; issue_closed event at 17:23:57Z, resolution done, no close note). The sase_beads reference memory says only that 'Closing never cascades' and does not mention that closing a phase's last child epic closes the phase too. Because nothing warned about it, the plan-required close note for bob-cli-s9.19.3 had to be appended afterwards as note #11. Candidate: a memory-type task to describe the upward close, or a CLI option or warning so a plan-required parent close note can be supplied.
 
 [2026-12-06T17:41:29Z · bob-cli-s9.19.7.3.1.land] Reopened by the land audit: numerical targets pass, but complete-index readiness is unproven for five null-Dataview samples, and the successful gesture used a modified Gaps probe instead of the actual candidate. See the full audit and all five follow-up outcomes on bob-cli-s9.19.7.3.1. The validated remaining-work tale must repair readiness evidence, integrate bob-cli-uy, collect valid matched and actual-candidate gesture reports, and close this phase normally before closing the epic.
+
+[2026-12-06T21:49:57Z · bob-cli-s9.19.7.3.1.land--3] RUN 3 (tool run e226163be52bd52cc73f5380b576ac69, athena, 151m wall, exit 1) ABORTED ON LOAD GATE, nothing scored. Candidate 8ec424f1 (ledger-tools bundle 9956c016), control /tmp/burst-accept-final/control (one-line setupBurstRefreshCoordinator removal, bundle 5db5f4b7), frozen bob 7a187f98 (0.7.0 from bob-cli 55c2f49f), frozen vault /tmp/burst-accept-final/input, fixture 2026-12-03, idle-ms 300000,obsidian snap. Control matrix completed all 5 background samples; candidate matrix never started: 1-min load stayed 6-48 (other agents hammering the 64cpu box, spikes to 48) and the runner 120-min sub-5 gate expired, so no reports were published (run1 empty). Failure is environmental, not a target miss: no eligibility or scoring evidence exists for this candidate. Freeze and control remain intact for relaunch. RELAUNCH (from the bob-plugins checkout, when 1-min load
+
+… and 7518 more characters
+
+## Attachments
+
+- 🔒 gesture-actual-8ec424f1.json · application/json · 57.5029 KiB (private attachment)
+- 🔒 gesture-actual-8ec424f1.md · text/markdown · 1.05078 KiB (private attachment)
+- 🔒 obsidian-perf-background-baseline.json · application/json · 48.3408 KiB (private attachment)
+- 🔒 obsidian-perf-background-baseline.md · text/markdown · 7.2207 KiB (private attachment)
+- 🔒 obsidian-perf-background-comparison.json · application/json · 165.238 KiB (private attachment)
+- 🔒 obsidian-perf-background-comparison.md · text/markdown · 8.12305 KiB (private attachment)
+- 🔒 obsidian-perf-background-final.json · application/json · 99.0488 KiB (private attachment)
+- 🔒 obsidian-perf-background-final.md · text/markdown · 9.46191 KiB (private attachment)
 
 ## Dependencies
 

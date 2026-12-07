@@ -84,7 +84,7 @@ ARTIFACTS (on bob-cli-s9.19.3)
 - Runner comparison JSON/MD: file:explicit:e10ac32996ad695afe27c8cd, file:explicit:f5b5d4eda50fce6a5ea48621
 - Control samples JSON/MD: file:explicit:cff9dff67317565
 
-… and 2279 more characters
+… and 4524 more characters
 
 ## Agents
 

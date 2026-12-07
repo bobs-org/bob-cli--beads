@@ -34,7 +34,7 @@ freshness-slicing: in bob-plugins bob-ledger-tools, make the freshness-status-ba
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.1](bob-cli-s9.19.7.1.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

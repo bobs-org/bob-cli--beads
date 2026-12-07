@@ -13,7 +13,7 @@ card-refresh: in bob-plugins bob-ledger-tools, carry out bob-cli-s9.19.4: filter
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-s9.19.7.5](bob-cli-s9.19.7.5.md) ◐ · ⧖ 2026-12-05
 
 ## Agents
