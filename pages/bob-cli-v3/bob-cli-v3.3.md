@@ -20,7 +20,7 @@ sync-hooks: run the planner inside the atomic daily-note writes of capture, bob 
 ## Dependencies
 
 - **Depends on:** [bob-cli-v3.2](bob-cli-v3.2.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -33,3 +33,15 @@ sync-hooks: run the planner inside the atomic daily-note writes of capture, bob 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`93fc009`](https://github.com/bobs-org/bob-cli/commit/93fc009ed220f8ae021e9301198313d313177ac0) | feat(gaps): hook empty-bullet planner into capture, reconcile, and gcal | [bob-cli-v3.3](bob-cli-v3.3.md) | 2026-12-06 18:55:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v3.3][1] | Need the phase scope, notes, and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.3/README.md
+
+<!-- sase:referenced-by:end -->

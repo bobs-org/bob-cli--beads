@@ -18,7 +18,7 @@ mac-flag: decode the additive empty_count and show a quiet needs-note count besi
 ## Dependencies
 
 - **Depends on:** [bob-cli-v3.1](bob-cli-v3.1.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
