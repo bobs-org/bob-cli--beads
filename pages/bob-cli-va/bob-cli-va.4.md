@@ -13,10 +13,16 @@ plugin-secno-look: in bob-plugins, wrap the number token in Reading view and Liv
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-va.3](bob-cli-va.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-va.3](bob-cli-va.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-va.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.4/README.md) | [bob-cli-va.4](bob-cli-va.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-va.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.4.md) | [bob-cli-va.4](bob-cli-va.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e36818b`](https://github.com/bobs-org/bob-plugins/commit/e36818b27774c452000f5764032ce25f3a2c9f89) | feat(track-card): style numbered track headings | [bob-cli-va.4](bob-cli-va.4.md) | 2026-12-06 21:36:39 EST |
