@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/refs_change_parent.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_change_parent.md
 
@@ -29,11 +29,13 @@ Bob Refs can preview and apply a reference parent change through Bob's existing 
 
 [2026-12-07T15:07:33Z · bob-cli-vg.6.1.land] DISCOVERED ISSUE: bob-cli master e4db0e78 (SASE_BEAD bob-cli-vg.7.1.2, 'docs(glossary): mention Change Parent card in ref panel') edits only sase/memory/glossary/ref-panel.md and does not regenerate docs/reference/glossary.md. Reproduction (2026-12-07 15:06Z, bob-cli-vg.6.1.land): bob-plugins 'npm run docs:check' against a managed bob-cli clone at e4db0e78 passes lint, then fails 'docs-check: generated drift — out of date: docs/reference/glossary.md (run just docs-gen)'. The same gate passed at 1ee82527. Impact: every just docs-check / plugin docs:check on master is red until 'just docs-gen' output is committed; this blocks sibling landings (bob-cli-vg.6.1). Fix: run just docs-gen on master and commit docs/reference/glossary.md before closing bob-cli-vg.7.1.2. No task created: causal owner is this active epic.
 
+[2026-12-07T15:42:59Z · bob-cli-vg.7.1.land] LANDING AUDIT / FOLLOW-UP TRIAGE: Read this epic note #1, all three notes on bob-cli-vg.7.1.1, all seven notes on bob-cli-vg.7.1.2, both approved plans, and parent phase bob-cli-vg.7. Collected zero PROPOSED FOLLOW-UP entries. No new unrelated task or corroboration is warranted: the phase-2 support-cache harness and completed move-back footer failures are fixed in 89511f58; dispatch/discovery delays are superseded by exact-SHA macOS CI success. Independently confirmed run 47849020065 for 89511f58851c337fa9376b307f94aea8713deeb8 and all required macOS job steps through the GitHub API. Audited 5408dc51 and 89511f58 source, protocol/reducer/panel tests, argv and Rust report compatibility. Reviewed post-start Mac 5cdf1490 scoped Highlights-save scans and bob-cli e2753506, 95e69689, f159d8e1, and 1ee82527; both repos still equal origin/master after fresh fetch. The scoped-scan JSON and parent-resolution integration are retained; the reparent/queued-scan lifecycle still needs regression coverage and repair. Reproduced note #1 with bob-docs gen --check, regenerated only docs/reference/glossary.md, and confirmed generated-content check passes. This fix will be committed by this turn finalizer. No full file-change gate is claimed yet; the repair tale runs just check and docs gates. Both epic-symbols queries (this epic and bob-cli-vg.7) are currently empty. Remaining work is caused by this epic, not follow-up tasks: running move-back can be dismissed and lose its completion; direct/menu actions omit its busy guard; operation scope can cross a configuration change; old offers survive rename/removal or a partial later move; timeout refresh depends on a visible watcher; canceled preview cleanup can erase a replacement worker; matching-report destination and focus-aware close-key checks are incomplete. The keyboard table and full approved Mac performance record also need completion. A medium tale will repair these and perform this epic and parent-phase closeout itself, without waiting for its own final commit. Current epic and parent phase deliberately remain open.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.7.1.land/README.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +44,9 @@ Bob Refs can preview and apply a reference parent change through Bob's existing 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.land][1] | Need the epic scope for causal routing of glossary drift | 1 |
+| read-by | [agent:bob-cli-vg.7.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md
 
 <!-- sase:referenced-by:end -->

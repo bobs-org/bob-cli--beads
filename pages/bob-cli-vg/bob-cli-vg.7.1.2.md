@@ -51,8 +51,10 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.land][1] | Check sibling notes | 2 |
 | read-by | [agent:bob-cli-vg.7.1.2--3][2] | Diagnose testSuccessfulMoveOffersMoveBack failure to fix and re-run macos-ci-check | 1 |
+| read-by | [agent:bob-cli-vg.7.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md
 
 <!-- sase:referenced-by:end -->

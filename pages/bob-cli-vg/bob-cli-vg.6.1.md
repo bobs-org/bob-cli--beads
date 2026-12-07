@@ -39,11 +39,13 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 [2026-12-07T15:09:56Z · bob-cli-vg.6.1.land] FOLLOW-UP TRIAGE (land audit 2): re-read every note on .1/.2/.3 - no new PROPOSED FOLLOW-UP entries since note #1; all seven entries keep the outcomes recorded there (+1 bob-cli-vh; +1 bob-cli-um with DISCOVERED ISSUE on bob-cli-s9.19.7; .2 #1 fixed by f159d8e1, recorded on bob-cli-vf, task declined; real-Obsidian acceptance declined as external task because it is epic work). New discoveries: 174e line-limit break caused by the epic rebase -> fixed by this lander (174ea split), not a task; dead apiBurstRefresh hook caused by the epic -> planned in the remaining tale; bob-cli e4db0e78 glossary generated drift not caused by this epic -> /sase_new_task found no duplicate task and routed it as DISCOVERED ISSUE to causal active epic bob-cli-vg.7.1, no task created. Remaining work proposed as medium tale 'Prove reference reparent gestures in real Obsidian and land bob-cli-vg.6.1' (runs acceptance on athena, which has xvfb + Obsidian).
 
+[2026-12-07T15:52:12Z · bob-cli-s9.19.7.land] DISCOVERED ISSUE (bob-cli-s9.19.7 land agent, 2026-12-07 ~15:50Z): bob-plugins master 48c26af1 (feat(ref-reparent): repair refresh and acceptance coverage, from bob-cli-vg.6.1.land) changed plugins/bob-ledger-tools/src/174e-plugin-ref-reparent-picker.js but did not regenerate main.js. npm run build:check now fails ('stale generated bundle: plugins/bob-ledger-tools/main.js'), so npm test and npm run validate are red on master. The committed and deployed main.js (sha256 16966f29..., from cb36bb34) still calls the dead plugin.apiBurstRefresh, and the TODAY_RELOAD_EVENT and schedulePlanBlockRerender repair is not deployed. Fix: npm run build, commit main.js, then bob plugins sync. The s9.19.7 landing did not regenerate it, to avoid colliding with this landing. Its remaining-work coder may regenerate it as part of its own build if this landing has not, and will note that if it does.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 3 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 4 |
 
 ## Commits
 
@@ -52,6 +54,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | bob-plugins | [`bob-plugins@e1cd8c2`](https://github.com/bobs-org/bob-plugins/commit/e1cd8c297ae61a2f693f70ff4e687692804f8a53) | feat(ref): finish safe reparent gesture guards and acceptance harness | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 09:31:29 EST |
 | bob-plugins | [`bob-plugins@2293a17`](https://github.com/bobs-org/bob-plugins/commit/2293a177e1f1f738e3b70b8df3af2c8af80b00ff) | refactor(ledger-tools): split reparent picker path helpers under the fragment limit | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:10:53 EST |
 | bob-plugins | [`bob-plugins@48c26af`](https://github.com/bobs-org/bob-plugins/commit/48c26af1b5347927c5f3d677d0c96852e398f8bf) | feat(ref-reparent): repair refresh and acceptance coverage | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:42:57 EST |
+| bob-plugins | [`bob-plugins@d48e1db`](https://github.com/bobs-org/bob-plugins/commit/d48e1db1e29c6de2b4687fe926d6939370671f41) | fix(ref-reparent): repair refresh hook and acceptance checks | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:53:04 EST |
 
 <!-- sase:referenced-by:start -->
 
