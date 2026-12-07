@@ -13,7 +13,7 @@ launch-tools: add a title-card mode to render_social_card used when the note has
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vb.3](bob-cli-vb.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vb.3](bob-cli-vb.3.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vb.5](bob-cli-vb.5.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
