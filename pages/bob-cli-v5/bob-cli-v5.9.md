@@ -17,7 +17,7 @@ track_follow_through: land Track Card `=` on the track's own choice, request the
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-v5.10](bob-cli-v5.10.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.10](bob-cli-v5.10.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-v5.8](bob-cli-v5.8.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
@@ -31,3 +31,15 @@ track_follow_through: land Track Card `=` on the track's own choice, request the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@2570b7e`](https://github.com/bobs-org/bob-plugins/commit/2570b7ecf189835a2ba9e160e5ad6afa12a9ca86) | feat(album): complete Track Card schema follow-through | [bob-cli-v5.9](bob-cli-v5.9.md) | 2026-12-06 20:31:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.9][1] | Need the phase scope, notes, design file, and governing epic decisions before continuing this reserved phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md
+
+<!-- sase:referenced-by:end -->

@@ -34,7 +34,7 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ✓ closed | medium | 2026-12-06 | 1 | 1 |
@@ -50,7 +50,7 @@ Bryan can create, nest, lift, reparent, reorder, and remove album subtracks from
 flowchart TD
     n0["bob-cli-v5: Subtrack authoring in the album Schema Card [in_progress]"]
     n1["bob-cli-v5.1: Truthful tracks consequence and outline-aware walk replans in bob [closed]"]
-    n2["bob-cli-v5.10: Real-Obsidian acceptance, docs coherence, and the usability check [in_progress]"]
+    n2["bob-cli-v5.10: Real-Obsidian acceptance, docs coherence, and the usability check [closed]"]
     n3["bob-cli-v5.2: DOM-free choice tree, bob-semantics replay, and declared-order compiler [closed]"]
     n4["bob-cli-v5.3: Sibling-scoped arrangement and declared-order writes in the Schema Card [closed]"]
     n5["bob-cli-v5.4: Quiet outline painting for nested Choices fields [closed]"]
@@ -85,7 +85,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-v5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md) | [bob-cli-v5.1](bob-cli-v5.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.3.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 1 |
@@ -111,6 +111,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@88a99c7`](https://github.com/bobs-org/bob-plugins/commit/88a99c7ad4432419a0118bdd2d69c4370cdc99a5) | feat(album-schema): nest, lift, and remove-and-lift as pending structure edits | [bob-cli-v5.7](bob-cli-v5.7.md) | 2026-12-06 19:21:03 EST |
 | bob-plugins | [`bob-plugins@5ba2c58`](https://github.com/bobs-org/bob-plugins/commit/5ba2c580e31e519158744f002e61651221c3bb53) | feat(album-schema): depth-aware pointer drag with an honest drop caret | [bob-cli-v5.8](bob-cli-v5.8.md) | 2026-12-06 19:55:18 EST |
 | bob-plugins | [`bob-plugins@2570b7e`](https://github.com/bobs-org/bob-plugins/commit/2570b7ecf189835a2ba9e160e5ad6afa12a9ca86) | feat(album): complete Track Card schema follow-through | [bob-cli-v5.9](bob-cli-v5.9.md) | 2026-12-06 20:31:23 EST |
+| bob-plugins | [`bob-plugins@ee433e9`](https://github.com/bobs-org/bob-plugins/commit/ee433e984e972be3a2131045cc561b845f905ec1) | test(albums): walk subtrack authoring in the Schema Card e2e | [bob-cli-v5.10](bob-cli-v5.10.md) | 2026-12-06 21:40:35 EST |
 
 <!-- sase:referenced-by:start -->
 

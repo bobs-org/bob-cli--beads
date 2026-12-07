@@ -39,7 +39,9 @@ parent_picker: replace the broken Parent picker with a shared combobox widget (l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-v5.5][1] | Need full bead state including notes and attachments | 2 |
+| read-by | [agent:research.8b.cld][2] | Check whether the rebuilt Parent picker widget can be reused for ref reparent | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8b.cld/README.md
 
 <!-- sase:referenced-by:end -->

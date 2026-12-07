@@ -21,7 +21,7 @@ cli_truthful_tracks: make bob's dry-run tracks consequence list exactly the page
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-v5.10](bob-cli-v5.10.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.10](bob-cli-v5.10.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
