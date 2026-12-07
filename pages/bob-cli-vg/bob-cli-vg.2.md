@@ -21,4 +21,10 @@ reparent-command: add the reference-addressed `bob ref reparent` facade over the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`54e5f56`](https://github.com/bobs-org/bob-cli/commit/54e5f56fd93e2ec9cf40921188327c2083cbe5e4) | feat(ref): add safe reference reparent command | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 01:14:38 EST |

@@ -24,10 +24,16 @@ plugin-twin: implement the residence rule inside bob-plugins' JS task mover unde
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md) | [bob-cli-vg.5](bob-cli-vg.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md) | [bob-cli-vg.5](bob-cli-vg.5.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@610d7fe`](https://github.com/bobs-org/bob-plugins/commit/610d7fe1fc5e0ae20386032cc500a310e0fc482f) | feat(navigation): keep reference parents aligned on task moves | [bob-cli-vg.5](bob-cli-vg.5.md) | 2026-12-06 23:54:44 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vg.5][1] | Need the phase scope, recorded notes, epic decisions, and design file before implementation | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md
+
+<!-- sase:referenced-by:end -->
