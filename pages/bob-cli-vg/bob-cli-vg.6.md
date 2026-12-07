@@ -1,0 +1,23 @@
+# Bead: bob-cli-vg.6 — Reference-side gestures in Obsidian
+
+[Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.6` · **Size:** large
+**Created:** 2026-12-06 21:46:06 EST
+**Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
+
+## Description
+
+plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed embed line, the capability-gated Ref Card Lives under row, and a YAML-excursion offer through a new ledger-tools `refReparent` API over `bob ref reparent -f json`.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vg.5](bob-cli-vg.5.md) ◐ · ⧖ 2026-12-06
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6/README.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |

@@ -1,0 +1,83 @@
+# Bead: bob-cli-vg — Reparent references through one shared residence rule
+
+[Bead Pages](../README.md) / bob-cli-vg
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.land`
+**Created:** 2026-12-06 21:46:04 EST
+**Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/ref_reparent_residence_rule.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Changing where a reference lives is one intuitive, reliable gesture on every surface: every Bob writer that moves a reading task updates the task, the managed embed, and frontmatter `parent:` in one write batch; `bob ref reparent` is the reference-addressed front door; reference-side gestures (Ctrl+Shift+-, Ref Card, Bob Refs) become real reparents; and the scan stops silently reverting `parent:` edits.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-vg.1](bob-cli-vg.1.md) | Shared residence rule in the Rust task-move engine | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-vg.2](bob-cli-vg.2.md) | The bob ref reparent command | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.3](bob-cli-vg.3.md) | bob-cli surfaces, diagnostics, and loud scan reverts | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.4](bob-cli-vg.4.md) | Archive transplant for done/ reading tasks | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.5](bob-cli-vg.5.md) | JavaScript twin of the residence rule behind Ctrl+Shift+M | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.6](bob-cli-vg.6.md) | Reference-side gestures in Obsidian | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
+| [bob-cli-vg.7](bob-cli-vg.7.md) | Change Parent card in Bob Mac Capture's Refs panel | ◐ in_progress | large | 2026-12-06 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-vg: Reparent references through one shared residence rule [in_progress]"]
+    n1["bob-cli-vg.1: Shared residence rule in the Rust task-move engine [closed]"]
+    n2["bob-cli-vg.2: The bob ref reparent command [in_progress]"]
+    n3["bob-cli-vg.3: bob-cli surfaces, diagnostics, and loud scan reverts [in_progress]"]
+    n4["bob-cli-vg.4: Archive transplant for done/ reading tasks [in_progress]"]
+    n5["bob-cli-vg.5: JavaScript twin of the residence rule behind Ctrl+Shift+M [in_progress]"]
+    n6["bob-cli-vg.6: Reference-side gestures in Obsidian [in_progress]"]
+    n7["bob-cli-vg.7: Change Parent card in Bob Mac Capture's Refs panel [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n1 -.-> n2
+    n1 -.-> n5
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n6
+    n3 -.-> n7
+    n5 -.-> n6
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-vg.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.1/README.md) | [bob-cli-vg.1](bob-cli-vg.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.2/README.md) | [bob-cli-vg.2](bob-cli-vg.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.3/README.md) | [bob-cli-vg.3](bob-cli-vg.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.4/README.md) | [bob-cli-vg.4](bob-cli-vg.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.5/README.md) | [bob-cli-vg.5](bob-cli-vg.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6/README.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.7/README.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.land/README.md) | [bob-cli-vg](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3fb7344`](https://github.com/bobs-org/bob-cli/commit/3fb73444ffa1487316878d8513247c214aca216b) | feat(task-move): moved reading tasks drag their reference note along | [bob-cli-vg.1](bob-cli-vg.1.md) | 2026-12-06 23:20:16 EST |
