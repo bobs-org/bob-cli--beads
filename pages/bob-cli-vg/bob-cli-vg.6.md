@@ -21,3 +21,15 @@ plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed em
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vg.6.1.land][1] | Need the parent phase scope for the landing tale's closeout | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+
+<!-- sase:referenced-by:end -->

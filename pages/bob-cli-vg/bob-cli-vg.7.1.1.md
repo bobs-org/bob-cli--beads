@@ -21,7 +21,7 @@ reparent-core: add portable Refs reparent JSON and transport contracts, optional
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) ◐ · ⧖ 2026-12-07
+- **Blocks:** [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) ✓ · ⧖ 2026-12-07
 
 ## Agents
 

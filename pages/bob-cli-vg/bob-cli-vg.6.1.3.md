@@ -45,7 +45,9 @@ yaml-reparent-offer: capture the original parent span during property YAML excur
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.3][1] | Need remaining description, notes, DECISIONS, and design file after compaction | 7 |
+| read-by | [agent:bob-cli-vg.6.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
 
 <!-- sase:referenced-by:end -->

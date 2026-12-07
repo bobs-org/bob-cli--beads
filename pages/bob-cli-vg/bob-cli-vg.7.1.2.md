@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-vg.7.1](bob-cli-vg.7.1.md) / bob-cli-vg.7.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) · **Assignee:** `bob-cli-vg.7.1.2` · **Size:** medium
-**Created:** 2026-12-07 03:43:21 EST
+**Created:** 2026-12-07 03:43:21 EST · **Closed:** 2026-12-07 10:34:59 EST
 **Plan:** [202612/refs\_change\_parent.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_change_parent.md)
 
 ## Description
@@ -21,6 +21,12 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 [2026-12-07T14:59:06Z · bob-cli-vg.7.1.2--3] CI failure 47842675621 was a real footer-contract bug, not infra: testSuccessfulMoveOffersMoveBack got Optional("Moved back") vs Optional("Moved back under areas/alpha") at RefsReparentPanelTests.swift:535. Root cause: reparentFooterStatus preferred moveBackStatus(offer) even after completion, which is generic "Moved back" (offer.route is the pre-move-back route, so it cannot render the new destination). Fix: footer returns moveBackStatus(offer) only while offer.phase != .completed, otherwise reparentStatus (movedBackStatus(response), detailed). Failed-phase footer unchanged. Re-running macos-ci-check. --message
 
+[2026-12-07T15:11:42Z · bob-cli-vg.7.1.2--4] macos-ci-check exit 2 is CI dispatch infra, not a code verdict: no matching push run found within 300s discovery for snapshot f3d4004275af97e71aeb6b8a302f4cd8ee6d932a on ci/precommit/c95a180ed3084d58f436e5b236a82003, zero macOS steps reported. Post-hoc gh shows run 47849263387 for that exact SHA/branch/event exists (queued, created 15:03:17Z) but was undiscovered before the deadline; branch was deleted by the script. Snapshot tree c10f9fd9d0c02306c0417374dccc53210b4978af equals master tree at 89511f58851c337fa9376b307f94aea8713deeb8 (fix intact: reparentFooterStatus gates moveBackStatus on offer.phase != .completed). Master push run 47849020065 for 89511f58 is in_progress and covers the same tree, so watching it to green instead of re-pushing an identical snapshot. Bead stays open; macOS Build/Test remain unverified.
+
+[2026-12-07T15:34:43Z · bob-cli-vg.7.1.2--5] Master CI run 47849020065 SUCCESS on SHA 89511f58851c337fa9376b307f94aea8713deeb8 (https://github.com/bobs-org/bob-mac-capture/actions/runs/47849020065). Same tree as undiscovered snapshot f3d40042 (snapshot tree c10f9fd9 equals master tree). macOS 26 SwiftPM job 146732416763 success: Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall all green. Move-back footer fix (reparentFooterStatus detailed when offer.phase==completed) verified on exact-SHA master tree. -n
+
+[2026-12-07T15:34:59Z · bob-cli-vg.7.1.2--5] Verified exact-SHA master CI run 47849020065 success on SHA 89511f58851c337fa9376b307f94aea8713deeb8 (https://github.com/bobs-org/bob-mac-capture/actions/runs/47849020065): macOS 26 SwiftPM Lint/Build/Test/Bundle/Verify/Launch/Install all green on tree containing move-back footer fix.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) ✓ · ⧖ 2026-12-07
@@ -29,7 +35,13 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e4db0e7`](https://github.com/bobs-org/bob-cli/commit/e4db0e78a861d8cf8738d09aa707d6c515894140) | docs(glossary): mention Change Parent card in ref panel | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2026-12-07 10:01:00 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -37,8 +49,10 @@ reparent-panel: integrate the card with the shared target cache, menu and keyboa
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-vg.7.1.2--3][1] | Diagnose testSuccessfulMoveOffersMoveBack failure to fix and re-run macos-ci-check | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land][1] | Check sibling notes | 2 |
+| read-by | [agent:bob-cli-vg.7.1.2--3][2] | Diagnose testSuccessfulMoveOffersMoveBack failure to fix and re-run macos-ci-check | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md
 
 <!-- sase:referenced-by:end -->
