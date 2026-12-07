@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 7 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 8 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
@@ -122,6 +122,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@968ebec`](https://github.com/bobs-org/bob-plugins/commit/968ebec250c0898209de2bebd7c4046b17f79e9b) | test(property-editor): await async stale excursion cleanup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 11:19:14 EST |
 | bob-plugins | [`bob-plugins@65f79be`](https://github.com/bobs-org/bob-plugins/commit/65f79beeed01248a24760a30c19d1e0cd78acd05) | fix(ref-reparent): align preview checks and use current Obsidian API | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 12:32:04 EST |
 | bob-plugins | [`bob-plugins@01cdd10`](https://github.com/bobs-org/bob-plugins/commit/01cdd10fe4d7da91cac0a86a6c6d49af39e5d29a) | fix(ref-reparent): initialize offer lifecycle and repair acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 13:50:40 EST |
+| bob-plugins | [`bob-plugins@042e068`](https://github.com/bobs-org/bob-plugins/commit/042e06898f10f968a553474eb09d47580519a49e) | fix(refs): refresh open panes after reparent | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 14:30:44 EST |
 
 <!-- sase:referenced-by:start -->
 
