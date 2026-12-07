@@ -42,7 +42,9 @@ cli_truthful_tracks: make bob's dry-run tracks consequence list exactly the page
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-v5.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-v5.10][2] | Check cli_truthful_tracks landed work for BOB_BIN and docs/records.md | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md
 
 <!-- sase:referenced-by:end -->

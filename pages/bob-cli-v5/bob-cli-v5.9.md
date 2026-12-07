@@ -38,8 +38,10 @@ track_follow_through: land Track Card `=` on the track's own choice, request the
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-v5.9][1] | Need the phase scope, notes, design file, and governing epic decisions before continuing this reserved phase | 1 |
+| read-by | [agent:bob-cli-v5.10][1] | Check track_follow_through landed work so acceptance does not redo it | 1 |
+| read-by | [agent:bob-cli-v5.9][2] | Need the phase scope, notes, design file, and governing epic decisions before continuing this reserved phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md
 
 <!-- sase:referenced-by:end -->
