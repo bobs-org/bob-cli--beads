@@ -13,7 +13,7 @@ mac-change-parent: add a ⌘K Change Parent card to the Bob Refs panel that rank
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

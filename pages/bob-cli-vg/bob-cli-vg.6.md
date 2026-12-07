@@ -13,7 +13,7 @@ plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed em
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-vg.5](bob-cli-vg.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents

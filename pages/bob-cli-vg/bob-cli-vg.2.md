@@ -20,8 +20,8 @@ reparent-command: add the reference-addressed `bob ref reparent` facade over the
 ## Dependencies
 
 - **Depends on:** [bob-cli-vg.1](bob-cli-vg.1.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-vg.3](bob-cli-vg.3.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-vg.4](bob-cli-vg.4.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vg.3](bob-cli-vg.3.md) ✓ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vg.4](bob-cli-vg.4.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -35,3 +35,15 @@ reparent-command: add the reference-addressed `bob ref reparent` facade over the
 |---|---|---|---|---|
 | bob-cli | [`54e5f56`](https://github.com/bobs-org/bob-cli/commit/54e5f56fd93e2ec9cf40921188327c2083cbe5e4) | feat(ref): add safe reference reparent command | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 01:14:38 EST |
 | bob-cli | [`1300db2`](https://github.com/bobs-org/bob-cli/commit/1300db265884d90c7d564972613cecb684c3ead5) | fix(ref): satisfy reparent check gate | [bob-cli-vg.2](bob-cli-vg.2.md) | 2026-12-07 02:03:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vg.2--1][1] | Confirm phase closed with follow-up note and remaining parent open | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md
+
+<!-- sase:referenced-by:end -->
