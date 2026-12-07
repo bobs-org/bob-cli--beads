@@ -71,7 +71,7 @@ READINESS PROOF AND TARGETS (RUN 6, monitor qmmpnb7g1gp8). Candidate 8ec424f1 cl
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md) | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 3 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md) | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 4 |
 
 ## Commits
 
@@ -80,6 +80,7 @@ READINESS PROOF AND TARGETS (RUN 6, monitor qmmpnb7g1gp8). Candidate 8ec424f1 cl
 | bob-plugins | [`bob-plugins@2c386ec`](https://github.com/bobs-org/bob-plugins/commit/2c386ec21a5c93da6c3fe75723ee7b52e55bd622) | fix(bob-plugins): prove index readiness and render gap ghosts | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-06 13:19:17 EST |
 | bob-plugins | [`bob-plugins@1510efd`](https://github.com/bobs-org/bob-plugins/commit/1510efded004723cd9a3ec5e93bad0c533b0bc8c) | fix(ledger-tools): install project lifecycle API mixin | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-06 13:44:30 EST |
 | bob-plugins | [`bob-plugins@2e957a1`](https://github.com/bobs-org/bob-plugins/commit/2e957a1d2746a77d3de35878e49eb66e81d2b293) | test(editor-viewport): seed the Gaps ghost report under a stable request key | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-07 08:06:13 EST |
+| bob-cli--plans | [`bob-cli--plans@9e66204`](https://github.com/bobs-org/bob-cli--plans/commit/9e662048f4c703fbe67c422308d859362a1f87e7) | chore(plans): mark burst\_index\_tail\_acceptance done | [bob-cli-s9.19.7.3.1](bob-cli-s9.19.7.3.1.md) | 2026-12-07 08:07:58 EST |
 
 <!-- sase:referenced-by:start -->
 
