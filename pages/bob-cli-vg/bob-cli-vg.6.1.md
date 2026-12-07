@@ -45,7 +45,26 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 14 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e1cd8c2`](https://github.com/bobs-org/bob-plugins/commit/e1cd8c297ae61a2f693f70ff4e687692804f8a53) | feat(ref): finish safe reparent gesture guards and acceptance harness | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 09:31:29 EST |
+| bob-plugins | [`bob-plugins@2293a17`](https://github.com/bobs-org/bob-plugins/commit/2293a177e1f1f738e3b70b8df3af2c8af80b00ff) | refactor(ledger-tools): split reparent picker path helpers under the fragment limit | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:10:53 EST |
+| bob-plugins | [`bob-plugins@48c26af`](https://github.com/bobs-org/bob-plugins/commit/48c26af1b5347927c5f3d677d0c96852e398f8bf) | feat(ref-reparent): repair refresh and acceptance coverage | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:42:57 EST |
+| bob-plugins | [`bob-plugins@d48e1db`](https://github.com/bobs-org/bob-plugins/commit/d48e1db1e29c6de2b4687fe926d6939370671f41) | fix(ref-reparent): repair refresh hook and acceptance checks | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:53:04 EST |
+| bob-plugins | [`bob-plugins@968ebec`](https://github.com/bobs-org/bob-plugins/commit/968ebec250c0898209de2bebd7c4046b17f79e9b) | test(property-editor): await async stale excursion cleanup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 11:19:14 EST |
+| bob-plugins | [`bob-plugins@65f79be`](https://github.com/bobs-org/bob-plugins/commit/65f79beeed01248a24760a30c19d1e0cd78acd05) | fix(ref-reparent): align preview checks and use current Obsidian API | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 12:32:04 EST |
+| bob-plugins | [`bob-plugins@01cdd10`](https://github.com/bobs-org/bob-plugins/commit/01cdd10fe4d7da91cac0a86a6c6d49af39e5d29a) | fix(ref-reparent): initialize offer lifecycle and repair acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 13:50:40 EST |
+| bob-plugins | [`bob-plugins@042e068`](https://github.com/bobs-org/bob-plugins/commit/042e06898f10f968a553474eb09d47580519a49e) | fix(refs): refresh open panes after reparent | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 14:30:44 EST |
+| bob-plugins | [`bob-plugins@995a53a`](https://github.com/bobs-org/bob-plugins/commit/995a53aa95a2c10dde029d9b3838cc98ea9fe680) | test(acceptance): repair reparent harness setup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:00:40 EST |
+| bob-plugins | [`bob-plugins@265ca30`](https://github.com/bobs-org/bob-plugins/commit/265ca30e48071fa17fd2420e86ef25696d2fe651) | test(acceptance): repair reparent harness observations | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:30:45 EST |
+| bob-plugins | [`bob-plugins@4a3f84c`](https://github.com/bobs-org/bob-plugins/commit/4a3f84c42cb866994cb4e81dd2453f744c157370) | test(acceptance): place managed ref embed in designated slot | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:55:25 EST |
+| bob-plugins | [`bob-plugins@9ee6bf6`](https://github.com/bobs-org/bob-plugins/commit/9ee6bf6cb3b5d6b3b3710d24e03dc932bdc17670) | test(acceptance): activate property rows before routing | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:15:02 EST |
+| bob-plugins | [`bob-plugins@35988fa`](https://github.com/bobs-org/bob-plugins/commit/35988fa2adec55c98ab988a61ca81d9064ae4d4e) | test(acceptance): choose an eligible residence in picker flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:31:05 EST |
+| bob-plugins | [`bob-plugins@c2929de`](https://github.com/bobs-org/bob-plugins/commit/c2929de78aa7ea0ab5c3220639683f3b8e1e0820) | test(refs): align reparent acceptance with rename handoff | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:53:44 EST |
 
 <!-- sase:referenced-by:start -->
 
