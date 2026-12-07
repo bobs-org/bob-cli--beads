@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ref_reparent_obsidian_gestures.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
@@ -45,7 +45,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 9 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 10 |
 
 ## Commits
 
@@ -60,6 +60,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | bob-plugins | [`bob-plugins@01cdd10`](https://github.com/bobs-org/bob-plugins/commit/01cdd10fe4d7da91cac0a86a6c6d49af39e5d29a) | fix(ref-reparent): initialize offer lifecycle and repair acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 13:50:40 EST |
 | bob-plugins | [`bob-plugins@042e068`](https://github.com/bobs-org/bob-plugins/commit/042e06898f10f968a553474eb09d47580519a49e) | fix(refs): refresh open panes after reparent | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 14:30:44 EST |
 | bob-plugins | [`bob-plugins@995a53a`](https://github.com/bobs-org/bob-plugins/commit/995a53aa95a2c10dde029d9b3838cc98ea9fe680) | test(acceptance): repair reparent harness setup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:00:40 EST |
+| bob-plugins | [`bob-plugins@265ca30`](https://github.com/bobs-org/bob-plugins/commit/265ca30e48071fa17fd2420e86ef25696d2fe651) | test(acceptance): repair reparent harness observations | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:30:45 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -74,6 +75,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | read-by | [agent:bob-cli-vg.6.1.land--4][2] | Need approved child epic scope and acceptance checklist before finalizing | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--6][2] | Review the active Ref Card epic scope and notes before diagnosing its failed acceptance | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--a][2] | Record final integrated validation, acceptance artifacts, deployment evidence, and completion status | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--c][2] | Need the active epic state and linked plan before recording failed acceptance evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
