@@ -30,7 +30,7 @@ Once Bryan finishes ~/bob/sase_blog_contents.md, publishing it is mechanical: on
 | [bob-cli-vb.1](bob-cli-vb.1.md) | Retire old posts and remove July-slug couplings | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-vb.2](bob-cli-vb.2.md) | Blog configuration and frozen-essay guards | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-vb.3](bob-cli-vb.3.md) | Fail-closed vault-to-post converter and recipes | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.4](bob-cli-vb.4.md) | Post card, portable mirror, and live verification | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-vb.4](bob-cli-vb.4.md) | Post card, portable mirror, and live verification | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [bob-cli-vb.5](bob-cli-vb.5.md) | Fire drill, live checks, and GitHub launch settings | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
 | [bob-cli-vb.6](bob-cli-vb.6.md) | Vault launch checklist project | ✓ closed | small | 2026-12-06 | 1 | 0 |
 
@@ -42,7 +42,7 @@ flowchart TD
     n1["bob-cli-vb.1: Retire old posts and remove July-slug couplings [closed]"]
     n2["bob-cli-vb.2: Blog configuration and frozen-essay guards [closed]"]
     n3["bob-cli-vb.3: Fail-closed vault-to-post converter and recipes [closed]"]
-    n4["bob-cli-vb.4: Post card, portable mirror, and live verification [in_progress]"]
+    n4["bob-cli-vb.4: Post card, portable mirror, and live verification [closed]"]
     n5["bob-cli-vb.5: Fire drill, live checks, and GitHub launch settings [in_progress]"]
     n6["bob-cli-vb.6: Vault launch checklist project [closed]"]
     n0 --> n1

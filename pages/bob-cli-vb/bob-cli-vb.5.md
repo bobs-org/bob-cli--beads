@@ -13,7 +13,7 @@ launch-readiness: verify the deployed site state, run a build-only preview again
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vb.4](bob-cli-vb.4.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-vb.4](bob-cli-vb.4.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
