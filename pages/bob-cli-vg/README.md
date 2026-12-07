@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.land/README.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
@@ -115,6 +115,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@2138f15`](https://github.com/bobs-org/bob-plugins/commit/2138f159592765a4c12e148e62e21170bfabd2b9) | feat(ledger-tools): add api.refReparent reference reparent service | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 2026-12-07 06:31:26 EST |
 | bob-plugins | [`bob-plugins@630aa88`](https://github.com/bobs-org/bob-plugins/commit/630aa882514ae23b900d5f0d21a530c9efe71ce1) | feat(reference): shared home picker for reference reparent gestures (reparent-surfaces) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 2026-12-07 07:26:14 EST |
 | bob-cli | [`1ee8252`](https://github.com/bobs-org/bob-cli/commit/1ee82527f73c3235992d8fbf59da26fe20875c0e) | docs(memory): route Ref Card residence through bob ref reparent | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:19:18 EST |
+| bob-plugins | [`bob-plugins@6c104d4`](https://github.com/bobs-org/bob-plugins/commit/6c104d4096624bb5e018bfa22d83c5934ab36aaa) | feat(ref): offer YAML parent reparent after props Source | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:20:06 EST |
 
 <!-- sase:referenced-by:start -->
 
