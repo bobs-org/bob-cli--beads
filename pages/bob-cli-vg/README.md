@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 16 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 17 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
@@ -131,6 +131,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c2929de`](https://github.com/bobs-org/bob-plugins/commit/c2929de78aa7ea0ab5c3220639683f3b8e1e0820) | test(refs): align reparent acceptance with rename handoff | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:53:44 EST |
 | bob-plugins | [`bob-plugins@78fd4a0`](https://github.com/bobs-org/bob-plugins/commit/78fd4a065ca9aef3da18fd8b4910623c2813c5f9) | test(refs): correct reparent acceptance assertions | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:19:22 EST |
 | bob-plugins | [`bob-plugins@468c5b5`](https://github.com/bobs-org/bob-plugins/commit/468c5b5248acca0295e09d18514c05aa7d0e7f3d) | test(refs): isolate YAML acceptance flow lifecycle | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:42:54 EST |
+| bob-plugins | [`bob-plugins@edaa546`](https://github.com/bobs-org/bob-plugins/commit/edaa54652ce89dab6c1c93a32f0164c4e8ced146) | test(refs): return scalar modal state in acceptance flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 18:01:53 EST |
 
 <!-- sase:referenced-by:start -->
 
