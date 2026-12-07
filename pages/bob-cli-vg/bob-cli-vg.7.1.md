@@ -43,17 +43,7 @@ Follow-up disposition: zero original PROPOSED FOLLOW-UP entries; all audit defec
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 5 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`532d660`](https://github.com/bobs-org/bob-cli/commit/532d660633bed46e089d1bec68f618d12814078d) | docs(refs): regenerate Change Parent glossary entry | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 10:44:12 EST |
-| bob-mac-capture | [`bob-mac-capture@57c9e88`](https://github.com/bobs-org/bob-mac-capture/commit/57c9e8867a157eac6c52d8c8fbc84601ca68a763) | fix(mac-capture): keep Change Parent writes across hide and scan | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 11:50:08 EST |
-| bob-mac-capture | [`bob-mac-capture@f628ba5`](https://github.com/bobs-org/bob-mac-capture/commit/f628ba563d41b880104297def8a97b8ba767e918) | fix(mac-capture): admit Change Parent writes before scan queue | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 12:37:54 EST |
-| bob-mac-capture | [`bob-mac-capture@9effd5e`](https://github.com/bobs-org/bob-mac-capture/commit/9effd5ea0974b1137d8da7c4259ee24220fcaebf) | fix(mac-capture): drain Change Parent previews on MainActor | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 13:32:25 EST |
-| bob-mac-capture | [`bob-mac-capture@d7aa74a`](https://github.com/bobs-org/bob-mac-capture/commit/d7aa74a6ebdef1fc06b0b2c1cdf4788c1cd1416a) | fix(mac-capture): keep Change Parent preview handle by Task identity | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 14:43:47 EST |
+| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
