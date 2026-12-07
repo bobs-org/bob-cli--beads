@@ -66,7 +66,7 @@
 
 _… and 5 more_
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -148,10 +148,12 @@ Artifacts registered on this bead (sanitized; no raw profiles or snapshots):
 | read-by | [agent:bob-cli-s9.19.7.3--4][3] | Review the destination bead for acceptance report registration | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3--6][3] | Inspect coordinator bead for artifact registration targets | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.3--2][4] | verify close status and the appended close note rendered | 3 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][5] | Need latest closeout notes to see whether corrective evidence was appended | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.3.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
 
 <!-- sase:referenced-by:end -->

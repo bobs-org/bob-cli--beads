@@ -111,8 +111,10 @@ CLOSEOUT
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check sibling phase status, since it depends on my bead | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | continue matched-closeout after rerun monitor finished; need notes #1-#4 | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
 
 <!-- sase:referenced-by:end -->

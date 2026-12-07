@@ -14,6 +14,7 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:bob-cli-ui][1] | The tree-index handler is distinct from the downstream cabinet refresh scheduling but changes must coexist |
+| related | file:explicit:6a3801a08d516d4a814c175c | attached via sase artifact create --bead |
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ui/README.md
 
@@ -22,6 +23,10 @@
 ## Description
 
 card-refresh: in bob-plugins, stop the Track Card, Root Card, shared property-card host, and Branches cabinet from refreshing every open editor on every vault write: filter by relevant paths, drop unfiltered resolved listeners, and schedule through burst-coordinator lanes.
+
+## Notes
+
+[2026-12-07T13:37:55Z · bob-cli-s9.19.7.4] Measured 20-note unrelated burst on scratch vault. Root editor refreshes 2→0, Track 3→2, new card lanes attributed 0 Long Tasks. Artifact file:explicit:6a3801a08d516d4a814c175c. Deployed bob-ledger-tools with bob plugins sync --no-pull (never -F).
 
 ## Dependencies
 

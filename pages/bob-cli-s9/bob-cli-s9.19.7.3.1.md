@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/burst_index_tail_acceptance.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/burst_index_tail_acceptance.md
 
@@ -90,10 +90,12 @@ READINESS PROOF AND TARGETS (RUN 6, monitor qmmpnb7g1gp8). Candidate 8ec424f1 cl
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check parent epic notes for T2 calibration decision | 1 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | matched-closeout: epic status, children and commits for close notes | 1 |
-| read-by | [agent:bob-cli-s9.19.7.3.1.land--2][3] | Read matched acceptance closeout evidence and current task notes | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][3] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land--2][4] | Read matched acceptance closeout evidence and current task notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
 
 <!-- sase:referenced-by:end -->

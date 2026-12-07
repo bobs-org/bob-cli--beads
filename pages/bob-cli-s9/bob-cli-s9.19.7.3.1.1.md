@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b97c305d84df03d807464f85 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -51,7 +51,9 @@ index-tail: in bob-plugins, add idle-relative index milestones, a pre/post-index
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3.1.1--7][1] | Need phase scope and acceptance criteria for the cold-index tail report | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
 
 <!-- sase:referenced-by:end -->

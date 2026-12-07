@@ -25,7 +25,7 @@ editor-gate: in bob-plugins, carry out bob-cli-s9.19.5: recalibrate the expanded
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ◐ · ⧖ 2026-12-05
+- **Depends on:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 

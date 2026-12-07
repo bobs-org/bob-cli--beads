@@ -29,6 +29,8 @@ The burst coordinator's freshness lanes stop producing idle Long Tasks and its m
 
 [2026-12-06T15:42:48Z · bob-cli-ur.land--2] DISCOVERED ISSUE: Independent clean-master confirmation of the editor CPU gate failure already tracked by bob-cli-um (CI Flake). On Bob Plugins master 0a6a69fb, expanded editor CPU workload fails cursor+scroll at 35.22 ms/op against 34.5; the album-field branch also saw 35.73 and 36.26 on its unrelated tree. This phase owns editor CPU gate recalibration, so this reproduction is available for its athena/apollo comparison.
 
+[2026-12-07T13:26:28Z · bob-cli-vg.6.1.land] DISCOVERED ISSUE corroboration from bob-cli-vg.6.1.1 #2 and bob-cli-vg.6.1.3 #3, triaged by their lander: expanded editor cursor+scroll 34.89 phase / 34.55 clean 72a70271 at load 7-15, then 35.56 phase, versus 34.5 budget. Added +1 to existing bob-cli-um. These are relayed phase measurements; active phase bob-cli-s9.19.7.5 owns the exact calibration. No extra task or change to the budget.
+
 ## Agents
 
 | Agent | Bead | Commits |

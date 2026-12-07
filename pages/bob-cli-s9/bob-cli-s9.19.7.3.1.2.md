@@ -19,7 +19,7 @@
 | related | file:explicit:c33800090c5383d32b48b52e | attached via sase artifact create --bead |
 | related | file:explicit:c43626b0cb65c29f772f6e3b | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -92,7 +92,9 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -76,7 +76,7 @@ Corrected preliminary reports and summary:
 ## Dependencies
 
 - **Depends on:** [bob-cli-s9.19.7.2](bob-cli-s9.19.7.2.md) ✓ · ⧖ 2026-12-05
-- **Blocks:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ◐ · ⧖ 2026-12-05
+- **Blocks:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ✓ · ⧖ 2026-12-05
 
 ## Agents
 
@@ -100,10 +100,12 @@ Corrected preliminary reports and summary:
 | read-by | [agent:bob-cli-s9.19.7.3--4][1] | Check the assigned acceptance phase scope, prior evidence, and closure prerequisites | 2 |
 | read-by | [agent:bob-cli-s9.19.7.3--6][1] | Read complete phase notes with acceptance status and required triage | 3 |
 | read-by | [agent:bob-cli-s9.19.7.3.1.3--2][2] | matched-closeout: need note #1 gesture/background baseline for comparison | 1 |
-| read-by | [agent:bob-cli-s9.19.7.3.1.land--2][3] | Read burst acceptance phase decisions and prior notes | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land][3] | Confirm parent phase closed after epic landing | 2 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.land--2][4] | Read burst acceptance phase decisions and prior notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.land.md
 
 <!-- sase:referenced-by:end -->
