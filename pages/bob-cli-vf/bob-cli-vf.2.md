@@ -53,3 +53,15 @@ Close event: bob-cli-vf:000015:issue_closed:bob-cli-vf.2:77c965bef809a598b803bf0
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e275350`](https://github.com/bobs-org/bob-cli/commit/e2753506169f2cede530e19dc1c2b1a4c6aaaad1) | feat(ref): add repeatable -p/--pdf selector to bob ref scan | [bob-cli-vf.2](bob-cli-vf.2.md) | 2026-12-07 06:09:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vf.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.2/README.md
+
+<!-- sase:referenced-by:end -->

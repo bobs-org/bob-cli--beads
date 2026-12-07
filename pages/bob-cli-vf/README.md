@@ -27,7 +27,7 @@ Saving a library PDF in Highlights syncs just that PDF in about a second without
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-vf.1](bob-cli-vf.1.md) | Resolve reading-task parents lazily, once per scan | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-vf.1](bob-cli-vf.1.md) | Resolve reading-task parents lazily, once per scan | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-vf.2](bob-cli-vf.2.md) | Add a repeatable PDF selector to bob ref scan | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-vf.3](bob-cli-vf.3.md) | Scope the Highlights ⌘S scan to the saved PDF in Bob Mac Capture | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
@@ -36,7 +36,7 @@ Saving a library PDF in Highlights syncs just that PDF in about a second without
 ```mermaid
 flowchart TD
     n0["bob-cli-vf: Highlights ⌘S scans only the saved PDF [in_progress]"]
-    n1["bob-cli-vf.1: Resolve reading-task parents lazily, once per scan [in_progress]"]
+    n1["bob-cli-vf.1: Resolve reading-task parents lazily, once per scan [closed]"]
     n2["bob-cli-vf.2: Add a repeatable PDF selector to bob ref scan [closed]"]
     n3["bob-cli-vf.3: Scope the Highlights ⌘S scan to the saved PDF in Bob Mac Capture [in_progress]"]
     n0 --> n1
@@ -49,7 +49,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.2/README.md) | [bob-cli-vf.2](bob-cli-vf.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vf.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.3/README.md) | [bob-cli-vf.3](bob-cli-vf.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.land/README.md) | [bob-cli-vf](README.md) | 0 |
@@ -59,3 +59,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e275350`](https://github.com/bobs-org/bob-cli/commit/e2753506169f2cede530e19dc1c2b1a4c6aaaad1) | feat(ref): add repeatable -p/--pdf selector to bob ref scan | [bob-cli-vf.2](bob-cli-vf.2.md) | 2026-12-07 06:09:25 EST |
+| bob-cli | [`95e6968`](https://github.com/bobs-org/bob-cli/commit/95e6968999f639b7490f39cea00f998339ab31b6) | perf(ref): resolve reading-task parents lazily, once per scan | [bob-cli-vf.1](bob-cli-vf.1.md) | 2026-12-07 06:49:45 EST |

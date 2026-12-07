@@ -11,6 +11,10 @@
 
 mac-save-scope: pass the saved path from FSEvents or a post-settle AX read, run a targeted scan without -a, flush editor_active holds on deactivate, and fall back for old bob.
 
+## Notes
+
+[2026-12-07T11:45:07Z · bob-cli-vf.3] Doctor (Mac, /Users/bbugyi/.cargo/bin/bob ref doctor): pre_scan_hook: none; pdf_write_coordination: on; pdf_count: 865; result ok. Rules out a stray BOB_HIGHLIGHTS_PRE_SCAN_HOOK override. Warnings were missing sidecars, xelatex PATH, listen launcher, 2 diagnostics, 5 orphans.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-vf.2](bob-cli-vf.2.md) ✓ · ⧖ 2026-12-06
