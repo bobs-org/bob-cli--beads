@@ -149,7 +149,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-v5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md) | [bob-cli-v5.7](bob-cli-v5.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md) | [bob-cli-v5.8](bob-cli-v5.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-v5.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md) | [bob-cli-v5.9](bob-cli-v5.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.land.md) | [bob-cli-v5](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-v5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.land.md) | [bob-cli-v5](README.md) | 2 |
 
 ## Commits
 
@@ -168,6 +168,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@2570b7e`](https://github.com/bobs-org/bob-plugins/commit/2570b7ecf189835a2ba9e160e5ad6afa12a9ca86) | feat(album): complete Track Card schema follow-through | [bob-cli-v5.9](bob-cli-v5.9.md) | 2026-12-06 20:31:23 EST |
 | bob-plugins | [`bob-plugins@ee433e9`](https://github.com/bobs-org/bob-plugins/commit/ee433e984e972be3a2131045cc561b845f905ec1) | test(albums): walk subtrack authoring in the Schema Card e2e | [bob-cli-v5.10](bob-cli-v5.10.md) | 2026-12-06 21:40:35 EST |
 | bob-cli | [`2d96ff3`](https://github.com/bobs-org/bob-cli/commit/2d96ff35e1de5d22802b858791f2a3319ddc30f6) | fix(albums): include numbered flag in track page signatures | [bob-cli-v5](README.md) | 2026-12-06 23:31:49 EST |
+| bob-plugins | [`bob-plugins@f52c7f3`](https://github.com/bobs-org/bob-plugins/commit/f52c7f329fd1804f6a426fb8edaf4b9ffedc2a65) | feat(album-schema): land subtrack save, undo, and post-apply sync | [bob-cli-v5](README.md) | 2026-12-06 23:32:35 EST |
 
 <!-- sase:referenced-by:start -->
 
