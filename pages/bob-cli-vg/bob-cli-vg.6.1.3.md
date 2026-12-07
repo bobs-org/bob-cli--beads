@@ -13,7 +13,7 @@ yaml-reparent-offer: capture the original parent span during property YAML excur
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) ◐ · ⧖ 2026-12-07
+- **Depends on:** [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) ✓ · ⧖ 2026-12-07
 
 ## Agents
 

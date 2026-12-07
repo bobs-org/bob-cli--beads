@@ -25,13 +25,19 @@ reparent-service: add the desktop ledger-tools refReparent API, capability avail
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) ◐ · ⧖ 2026-12-07
+- **Blocks:** [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) ✓ · ⧖ 2026-12-07
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@2138f15`](https://github.com/bobs-org/bob-plugins/commit/2138f159592765a4c12e148e62e21170bfabd2b9) | feat(ledger-tools): add api.refReparent reference reparent service | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 2026-12-07 06:31:26 EST |
 
 <!-- sase:referenced-by:start -->
 
