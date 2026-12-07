@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.land/README.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.7.1.land/README.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.land/README.md) | [bob-cli-vg](README.md) | 0 |
 
@@ -114,6 +114,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@5408dc5`](https://github.com/bobs-org/bob-mac-capture/commit/5408dc511d7de225338c1711823b026e7a581655) | feat(refs): add Change Parent reparent contracts, ranking, and card state | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 2026-12-07 06:48:42 EST |
 | bob-cli | [`1ee8252`](https://github.com/bobs-org/bob-cli/commit/1ee82527f73c3235992d8fbf59da26fe20875c0e) | docs(memory): route Ref Card residence through bob ref reparent | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:19:18 EST |
 | bob-cli | [`e4db0e7`](https://github.com/bobs-org/bob-cli/commit/e4db0e78a861d8cf8738d09aa707d6c515894140) | docs(glossary): mention Change Parent card in ref panel | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2026-12-07 10:01:00 EST |
+| bob-mac-capture | [`bob-mac-capture@89511f5`](https://github.com/bobs-org/bob-mac-capture/commit/89511f58851c337fa9376b307f94aea8713deeb8) | feat(mac-capture): wire Change Parent card and show detailed move-back footer | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2026-12-07 10:02:00 EST |
 
 <!-- sase:referenced-by:start -->
 
