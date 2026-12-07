@@ -23,6 +23,10 @@
 
 Bob Refs can preview and apply a reference parent change through Bob's existing command, refresh the selected reference, and offer an offline move-back action.
 
+## Notes
+
+[2026-12-07T15:07:33Z · bob-cli-vg.6.1.land] DISCOVERED ISSUE: bob-cli master e4db0e78 (SASE_BEAD bob-cli-vg.7.1.2, 'docs(glossary): mention Change Parent card in ref panel') edits only sase/memory/glossary/ref-panel.md and does not regenerate docs/reference/glossary.md. Reproduction (2026-12-07 15:06Z, bob-cli-vg.6.1.land): bob-plugins 'npm run docs:check' against a managed bob-cli clone at e4db0e78 passes lint, then fails 'docs-check: generated drift — out of date: docs/reference/glossary.md (run just docs-gen)'. The same gate passed at 1ee82527. Impact: every just docs-check / plugin docs:check on master is red until 'just docs-gen' output is committed; this blocks sibling landings (bob-cli-vg.6.1). Fix: run just docs-gen on master and commit docs/reference/glossary.md before closing bob-cli-vg.7.1.2. No task created: causal owner is this active epic.
+
 ## Agents
 
 | Agent | Bead | Commits |
