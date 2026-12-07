@@ -94,12 +94,12 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) | [bob-cli-vg.6](bob-cli-vg.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 5 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.3/README.md) | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 6 |
 | [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.land/README.md) | [bob-cli-vg](README.md) | 0 |
 
 ## Commits
@@ -114,15 +114,13 @@ flowchart TD
 | bob-cli | [`e0af090`](https://github.com/bobs-org/bob-cli/commit/e0af090414e314adfd24b187bdf766e06b3152ad) | feat(ref): surface reparent on scan, catalog, props, and capture-targets | [bob-cli-vg.3](bob-cli-vg.3.md) | 2026-12-07 03:31:38 EST |
 | bob-plugins | [`bob-plugins@2138f15`](https://github.com/bobs-org/bob-plugins/commit/2138f159592765a4c12e148e62e21170bfabd2b9) | feat(ledger-tools): add api.refReparent reference reparent service | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 2026-12-07 06:31:26 EST |
 | bob-plugins | [`bob-plugins@630aa88`](https://github.com/bobs-org/bob-plugins/commit/630aa882514ae23b900d5f0d21a530c9efe71ce1) | feat(reference): shared home picker for reference reparent gestures (reparent-surfaces) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 2026-12-07 07:26:14 EST |
-| bob-cli | [`1ee8252`](https://github.com/bobs-org/bob-cli/commit/1ee82527f73c3235992d8fbf59da26fe20875c0e) | docs(memory): route Ref Card residence through bob ref reparent | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:19:18 EST |
 | bob-plugins | [`bob-plugins@6c104d4`](https://github.com/bobs-org/bob-plugins/commit/6c104d4096624bb5e018bfa22d83c5934ab36aaa) | feat(ref): offer YAML parent reparent after props Source | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:20:06 EST |
 | bob-plugins | [`bob-plugins@e1cd8c2`](https://github.com/bobs-org/bob-plugins/commit/e1cd8c297ae61a2f693f70ff4e687692804f8a53) | feat(ref): finish safe reparent gesture guards and acceptance harness | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 09:31:29 EST |
-| bob-cli | [`e4db0e7`](https://github.com/bobs-org/bob-cli/commit/e4db0e78a861d8cf8738d09aa707d6c515894140) | docs(glossary): mention Change Parent card in ref panel | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2026-12-07 10:01:00 EST |
 | bob-plugins | [`bob-plugins@2293a17`](https://github.com/bobs-org/bob-plugins/commit/2293a177e1f1f738e3b70b8df3af2c8af80b00ff) | refactor(ledger-tools): split reparent picker path helpers under the fragment limit | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:10:53 EST |
 | bob-plugins | [`bob-plugins@48c26af`](https://github.com/bobs-org/bob-plugins/commit/48c26af1b5347927c5f3d677d0c96852e398f8bf) | feat(ref-reparent): repair refresh and acceptance coverage | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:42:57 EST |
-| bob-cli | [`532d660`](https://github.com/bobs-org/bob-cli/commit/532d660633bed46e089d1bec68f618d12814078d) | docs(refs): regenerate Change Parent glossary entry | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 10:44:12 EST |
 | bob-plugins | [`bob-plugins@d48e1db`](https://github.com/bobs-org/bob-plugins/commit/d48e1db1e29c6de2b4687fe926d6939370671f41) | fix(ref-reparent): repair refresh hook and acceptance checks | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:53:04 EST |
 | bob-plugins | [`bob-plugins@968ebec`](https://github.com/bobs-org/bob-plugins/commit/968ebec250c0898209de2bebd7c4046b17f79e9b) | test(property-editor): await async stale excursion cleanup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 11:19:14 EST |
+| bob-plugins | [`bob-plugins@65f79be`](https://github.com/bobs-org/bob-plugins/commit/65f79beeed01248a24760a30c19d1e0cd78acd05) | fix(ref-reparent): align preview checks and use current Obsidian API | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 12:32:04 EST |
 
 <!-- sase:referenced-by:start -->
 
