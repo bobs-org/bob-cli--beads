@@ -26,7 +26,13 @@ plugin-keys: route Ctrl+Enter on a ## Gaps row through task-status-cycler to the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-v3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md) | [bob-cli-v3.5](bob-cli-v3.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-v3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md) | [bob-cli-v3.5](bob-cli-v3.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@62be652`](https://github.com/bobs-org/bob-plugins/commit/62be6526e97d23daf115a1dd13272d26cf0373ce) | feat(gap-notes): claim gap rows via card API, picker, and Ctrl+Enter | [bob-cli-v3.5](bob-cli-v3.5.md) | 2026-12-06 17:35:54 EST |
 
 <!-- sase:referenced-by:start -->
 
