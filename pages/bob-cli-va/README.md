@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-va.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.3.md) | [bob-cli-va.3](bob-cli-va.3.md) | 3 |
 | [bbugyi200.apollo.bob-cli-va.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.4.md) | [bob-cli-va.4](bob-cli-va.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-va.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.5.md) | [bob-cli-va.5](bob-cli-va.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-va.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.land.md) | [bob-cli-va](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-va.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-va.land.md) | [bob-cli-va](README.md) | 2 |
 
 ## Commits
 
@@ -98,3 +98,4 @@ flowchart TD
 | bob-cli | [`9645fe8`](https://github.com/bobs-org/bob-cli/commit/9645fe880e695861a5aac265b227ce8a03b91b74) | feat(albums): number track PDF editions | [bob-cli-va.5](bob-cli-va.5.md) | 2026-12-06 20:53:27 EST |
 | bob-plugins | [`bob-plugins@e36818b`](https://github.com/bobs-org/bob-plugins/commit/e36818b27774c452000f5764032ce25f3a2c9f89) | feat(track-card): style numbered track headings | [bob-cli-va.4](bob-cli-va.4.md) | 2026-12-06 21:36:39 EST |
 | bob-plugins | [`bob-plugins@72a7027`](https://github.com/bobs-org/bob-plugins/commit/72a70271d484e1e6dde3818b33721b30c1c4f57e) | feat(track-card): exact escape recovery plus real-Obsidian look/acceptance proof | [bob-cli-va](README.md) | 2026-12-07 00:42:48 EST |
+| bob-cli--plans | [`bob-cli--plans@b62f130`](https://github.com/bobs-org/bob-cli--plans/commit/b62f1305b30296c1d4ff74cd89e686c64a05f4f1) | chore(plans): mark track numbering tale and epic plans done | [bob-cli-va](README.md) | 2026-12-07 00:43:26 EST |
