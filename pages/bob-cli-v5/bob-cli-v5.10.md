@@ -14,7 +14,7 @@ acceptance: run the full writer and UI e2e suites against a bob built from maste
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.1](bob-cli-v5.1.md) ✓ · ⧖ 2026-12-06
-- **Depends on:** [bob-cli-v5.9](bob-cli-v5.9.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.9](bob-cli-v5.9.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

@@ -22,7 +22,7 @@ depth_drag: let a deliberate horizontal drag offset choose a new depth, with a c
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.7](bob-cli-v5.7.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v5.9](bob-cli-v5.9.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.9](bob-cli-v5.9.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -35,3 +35,15 @@ depth_drag: let a deliberate horizontal drag offset choose a new depth, with a c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5ba2c58`](https://github.com/bobs-org/bob-plugins/commit/5ba2c580e31e519158744f002e61651221c3bb53) | feat(album-schema): depth-aware pointer drag with an honest drop caret | [bob-cli-v5.8](bob-cli-v5.8.md) | 2026-12-06 19:55:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.8][1] | check prior progress notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md
+
+<!-- sase:referenced-by:end -->
