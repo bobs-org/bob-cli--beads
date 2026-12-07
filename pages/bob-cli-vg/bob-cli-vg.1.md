@@ -20,7 +20,7 @@ residence-rule: add a pure Rust residence rule that updates a moved reading task
 ## Dependencies
 
 - **Blocks:** [bob-cli-vg.2](bob-cli-vg.2.md) ◐ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-vg.5](bob-cli-vg.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vg.5](bob-cli-vg.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -33,3 +33,15 @@ residence-rule: add a pure Rust residence rule that updates a moved reading task
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3fb7344`](https://github.com/bobs-org/bob-cli/commit/3fb73444ffa1487316878d8513247c214aca216b) | feat(task-move): moved reading tasks drag their reference note along | [bob-cli-vg.1](bob-cli-vg.1.md) | 2026-12-06 23:20:16 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vg.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.1/README.md
+
+<!-- sase:referenced-by:end -->
