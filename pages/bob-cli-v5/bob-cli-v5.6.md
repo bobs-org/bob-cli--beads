@@ -18,7 +18,7 @@ subtrack_stages: ship `C` Add subtrack, the chip `＋` affordance, All-actions r
 ## Dependencies
 
 - **Depends on:** [bob-cli-v5.5](bob-cli-v5.5.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-v5.7](bob-cli-v5.7.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-v5.7](bob-cli-v5.7.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -32,3 +32,15 @@ subtrack_stages: ship `C` Add subtrack, the chip `＋` affordance, All-actions r
 |---|---|---|---|---|
 | bob-cli | [`33e1add`](https://github.com/bobs-org/bob-cli/commit/33e1add3904a4122f3d91887cdc2f21ecc3bd123) | docs(memory): record subtrack card and parent decisions | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:10 EST |
 | bob-plugins | [`bob-plugins@164ed2b`](https://github.com/bobs-org/bob-plugins/commit/164ed2b19892f52bbf0ca2104987b8d097d2015d) | feat(album-schema): add inline subtrack stages and parent editing | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v5.6][1] | Need the phase scope, design file, decisions, and prior-work notes before completing this reserved phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md
+
+<!-- sase:referenced-by:end -->

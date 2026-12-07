@@ -13,7 +13,7 @@ depth_drag: let a deliberate horizontal drag offset choose a new depth, with a c
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-v5.7](bob-cli-v5.7.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [bob-cli-v5.7](bob-cli-v5.7.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v5.9](bob-cli-v5.9.md) ◐ · ⧖ 2026-12-06
 
 ## Agents
