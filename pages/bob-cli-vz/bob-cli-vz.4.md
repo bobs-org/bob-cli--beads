@@ -23,7 +23,7 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 3 |
+| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 4 |
 
 ## Commits
 
@@ -32,6 +32,7 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 | bob-mac-capture | [`bob-mac-capture@7418f43`](https://github.com/bobs-org/bob-mac-capture/commit/7418f43ab4fc2cbdc3076ea02fc216e5b3fbf3d1) | feat(mac-capture): add Keep status store and title-row mark | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 13:59:22 EST |
 | bob-mac-capture | [`bob-mac-capture@d40eb22`](https://github.com/bobs-org/bob-mac-capture/commit/d40eb224b8b0425a1338a6ce2247cb62b6d2523e) | fix(capture): handle copy follow-ups in task ID prompt | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 14:19:29 EST |
 | bob-mac-capture | [`bob-mac-capture@412c04b`](https://github.com/bobs-org/bob-mac-capture/commit/412c04b59e329e3a4162fa7c45e0db345a559f4d) | test(mac-capture): fix picker context argument order | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 15:02:29 EST |
+| bob-mac-capture | [`bob-mac-capture@4a40773`](https://github.com/bobs-org/bob-mac-capture/commit/4a407736d3eb59beeafb6590b84adbc04b5a8a4d) | fix(mac-capture): clear stale Keep status after unchanged refresh | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 17:25:55 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -40,6 +41,7 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vz.4--1][1] | Need the phase scope, design, and prior notes before completing verification | 1 |
+| read-by | [agent:bob-cli-vz.4--4][1] | Verify phase proposals and remaining work before completing its gates | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md
 
