@@ -50,6 +50,7 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vu.3][1] | Need remaining description, notes, and design file path | 5 |
 | read-by | [agent:bob-cli-vu.land--1][2] | Re-read every phase and notes before final epic closeout. | 1 |
+| read-by | [agent:bob-cli-vu.land--3][2] | Review every child phase before finishing the mint-confirm epic closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md
