@@ -13,7 +13,7 @@ ref-note-count: stamp a hidden_notes marker extra when hiding removed notes, reg
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-w1.4](bob-cli-w1.4.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w1.4](bob-cli-w1.4.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

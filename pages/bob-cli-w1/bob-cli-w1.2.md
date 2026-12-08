@@ -17,7 +17,7 @@ edition-masthead: fix note.lua so bob-omitted renders without bob-stats, give Al
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w1.4](bob-cli-w1.4.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w1.4](bob-cli-w1.4.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
@@ -30,3 +30,15 @@ edition-masthead: fix note.lua so bob-omitted renders without bob-stats, give Al
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`64c8199`](https://github.com/bobs-org/bob-cli/commit/64c8199bc34fe703bc14d2a62f3b12b9b3e0b003) | feat(highlights): report bob-omitted independently of bob-stats | [bob-cli-w1.2](bob-cli-w1.2.md) | 2026-12-08 16:26:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md
+
+<!-- sase:referenced-by:end -->

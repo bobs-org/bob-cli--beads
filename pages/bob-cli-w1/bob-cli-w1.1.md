@@ -17,7 +17,7 @@ hide-core: add one crate-wide #hide note predicate and a line-based pass that dr
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w1.4](bob-cli-w1.4.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w1.4](bob-cli-w1.4.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ◐ · ⧖ 2026-12-08
 
 ## Agents
@@ -31,3 +31,15 @@ hide-core: add one crate-wide #hide note predicate and a line-based pass that dr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`10005b1`](https://github.com/bobs-org/bob-cli/commit/10005b1f8c9404acb937743f5a89e7981fd0e465) | feat(hide): add shared #hide note predicate and subtree pass | [bob-cli-w1.1](bob-cli-w1.1.md) | 2026-12-08 16:29:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.1--3][1] | Inspect phase scope to close after verification | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.1.md
+
+<!-- sase:referenced-by:end -->

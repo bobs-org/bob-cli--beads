@@ -14,7 +14,7 @@ track-hiding: run the shared pass before empty-Notes stripping in the track body
 ## Dependencies
 
 - **Depends on:** [bob-cli-w1.1](bob-cli-w1.1.md) ✓ · ⧖ 2026-12-08
-- **Depends on:** [bob-cli-w1.4](bob-cli-w1.4.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w1.4](bob-cli-w1.4.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
