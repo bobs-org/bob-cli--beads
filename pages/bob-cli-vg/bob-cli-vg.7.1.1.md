@@ -27,7 +27,13 @@ reparent-core: add portable Refs reparent JSON and transport contracts, optional
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@5408dc5`](https://github.com/bobs-org/bob-mac-capture/commit/5408dc511d7de225338c1711823b026e7a581655) | feat(refs): add Change Parent reparent contracts, ranking, and card state | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 2026-12-07 06:48:42 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.7` · **Size:** large
-**Created:** 2026-12-06 21:46:06 EST
+**Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 19:53:59 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
 ## Description
 
 mac-change-parent: add a ⌘K Change Parent card to the Bob Refs panel that ranks destinations from cached capture-targets, previews by dry-run, runs `bob ref reparent -o -f json` in its own mutation lane, and offers move-back.
+
+## Notes
+
+[2026-12-08T00:54:41Z · bob-cli-vg.7.1.land--c] mac-change-parent is complete: child epic bob-cli-vg.7.1 (Change Parent in Bob Refs) and both of its phases are closed.
+
+Bob Refs now previews and applies `bob ref reparent` from the ⌘K Change Parent card (⌘⇧M), ranks destinations from the shared capture-targets cache, runs apply/move-back on the serialized mutation lane, and offers offline ⌘Z move-back.
+
+Verified by snapshot macOS CI run https://github.com/bobs-org/bob-mac-capture/actions/runs/47953026090 (monitor 7amrq8k5w9yc, Scripts/macos-ci-check exit 0) on snapshot SHA b47291ab / HEAD 03afdc5c: Lint, Build, Test, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall all green. Athena portable-check 3184/0 and Mac scratch bundle+typecheck passed on the landing-repair tree.
+
+Do not close parent epic bob-cli-vg; Obsidian reference-side gestures (bob-cli-vg.6) remain in progress. Honor original approvals unchanged.
 
 ## Dependencies
 

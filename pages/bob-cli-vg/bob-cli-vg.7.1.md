@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-vg.7](bob-cli-vg.7.md) / bob-cli-vg.7.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) · **Assignee:** `bob-cli-vg.7.1.land`
-**Created:** 2026-12-07 03:43:21 EST
+**Created:** 2026-12-07 03:43:21 EST · **Closed:** 2026-12-07 19:53:59 EST
 **Plan:** [202612/refs\_change\_parent.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_change_parent.md)
 
 <!-- sase:links:start -->
@@ -39,11 +39,41 @@ Performance: this tale did not change ranking or File-under. Cited 7.1.1 Linux d
 
 Follow-up disposition: zero original PROPOSED FOLLOW-UP entries; all audit defects above are repaired here. No unrelated task created. macos-ci-check snapshot of this dirty tree is the remaining closeout gate; do not close bob-cli-vg.
 
+[2026-12-08T00:53:59Z · bob-cli-vg.7.1.land--c] Change Parent in Bob Refs is verified and complete.
+
+Lifecycle and integration: portable reparent protocol, destination ranking, and card reducer (bob-cli-vg.7.1.1, 5408dc51) plus AppKit wiring (bob-cli-vg.7.1.2, 89511f58) landed on origin/master. Landing repairs on bob-mac-capture origin/master 03afdc5c cover frozen write scope, isMutationBusy across keyboard/menu/direct paths, Esc/q during apply/move-back, hidden completion replay, destination-validated preview/apply, lock-protected ReparentPreviewSlot ownership, Highlights-save scan coalescing, timeout/partial refresh without auto-retry, obsolete move-back retirement, and analysis-loop worker tokens so a cancelled Start preview cannot steal the next pending request.
+
+Local checks: Athena just portable-check 3184 tests / 0 failures. Mac scratch bundle.sh and Scripts/typecheck-tests.sh PASS (XCTest stub typecheck); scratch copies removed. just docs-check and just check passed on the repair tale. Glossary Change Parent text regenerated at bob-cli 532d6606.
+
+Snapshot macOS CI (monitor 7amrq8k5w9yc, Scripts/macos-ci-check exit 0): run https://github.com/bobs-org/bob-mac-capture/actions/runs/47953026090 snapshot SHA b47291ab of HEAD 03afdc5c (trees identical). macOS 26 SwiftPM Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall all green. Upload test hang samples and launch-smoke diagnostics skipped after success.
+
+CI retries that produced this green: testPreviewWorkerOwnershipSurvivesDismissAndReopen failed on GCD-hop (1deffac6 / 2fk2cnezyefj), detached-worker (7e612584 / e2w24qfys906), Task-identity hop (d7aa74a6 / 573gm38sgf42), and lock-flag (0c7bbcd9 / sxtjj706cahb) then passed on the lock-slot tree; testQueuedHighlightsSavesMergeAcrossReparent passed from that retry onward; testClearingSettledStartPreviewRestoresCachedAgendaImmediately failed on 7110b903 (d934zmz74ety, cancelled analysis loop stole the replacement Start preview) and passed on the analysis-loop token/restore/restart fix. Infra-only misses (a4eaq1azse3d discovery timeout; k8hg06rxc3wj no-runner cancel 47905434793) did not edit Swift.
+
+Performance (unchanged by lifecycle repairs): 7.1.1 File-under one-letter p95 150.7ms -> 2.9ms at 1000; reparent rank p95 1.4ms at 1000 / 0.35ms at 250. 7.1.2 Mac local-filter p95 2.1ms@1000 / 4.6ms@4000 (16ms budget).
+
+Follow-up: zero original PROPOSED FOLLOW-UP entries; all landing-audit defects resolved in this epic; no unrelated task created. Post-audit drift: bob-mac-capture equals origin/master at 03afdc5c; this bob-cli workspace is behind origin/master by unrelated bob-cli-vf 011c2dc5 (selected-PDF scan isolation) and 781fa172 (v0.8.0). Do not close bob-cli-vg.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 11 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`532d660`](https://github.com/bobs-org/bob-cli/commit/532d660633bed46e089d1bec68f618d12814078d) | docs(refs): regenerate Change Parent glossary entry | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 10:44:12 EST |
+| bob-mac-capture | [`bob-mac-capture@57c9e88`](https://github.com/bobs-org/bob-mac-capture/commit/57c9e8867a157eac6c52d8c8fbc84601ca68a763) | fix(mac-capture): keep Change Parent writes across hide and scan | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 11:50:08 EST |
+| bob-mac-capture | [`bob-mac-capture@f628ba5`](https://github.com/bobs-org/bob-mac-capture/commit/f628ba563d41b880104297def8a97b8ba767e918) | fix(mac-capture): admit Change Parent writes before scan queue | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 12:37:54 EST |
+| bob-mac-capture | [`bob-mac-capture@9effd5e`](https://github.com/bobs-org/bob-mac-capture/commit/9effd5ea0974b1137d8da7c4259ee24220fcaebf) | fix(mac-capture): drain Change Parent previews on MainActor | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 13:32:25 EST |
+| bob-mac-capture | [`bob-mac-capture@d7aa74a`](https://github.com/bobs-org/bob-mac-capture/commit/d7aa74a6ebdef1fc06b0b2c1cdf4788c1cd1416a) | fix(mac-capture): keep Change Parent preview handle by Task identity | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 14:43:47 EST |
+| bob-mac-capture | [`bob-mac-capture@7e61258`](https://github.com/bobs-org/bob-mac-capture/commit/7e612584ab63889ed96f824626304bb644e46ddc) | fix(mac-capture): detach Change Parent preview worker from MainActor | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 16:03:08 EST |
+| bob-mac-capture | [`bob-mac-capture@1deffac`](https://github.com/bobs-org/bob-mac-capture/commit/1deffac60fd6b044ab6429213680c0df6cbe01c2) | fix(mac-capture): hop Change Parent preview handle on the main queue | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 16:52:28 EST |
+| bob-mac-capture | [`bob-mac-capture@0c7bbcd`](https://github.com/bobs-org/bob-mac-capture/commit/0c7bbcd98ee5ec3dec6b14f42476ae4a39c58104) | fix(mac-capture): lock Change Parent preview worker retirement | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 17:33:07 EST |
+| bob-mac-capture | [`bob-mac-capture@7110b90`](https://github.com/bobs-org/bob-mac-capture/commit/7110b9031a3004d9b833b93133d88a33a171a4be) | fix(mac-capture): slot Change Parent preview worker ownership | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 18:22:31 EST |
+| bob-mac-capture | [`bob-mac-capture@03afdc5`](https://github.com/bobs-org/bob-mac-capture/commit/03afdc5c598cd3a10030e8d03a1ceacfb0cc8b2a) | fix(mac-capture): keep analysis loop ownership across clear-and-retype | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 19:20:56 EST |
+| bob-cli--plans | [`bob-cli--plans@b782e21`](https://github.com/bobs-org/bob-cli--plans/commit/b782e21da4c691aa45b418dfcc8080febbc1be7f) | docs(plan): mark Change Parent in Bob Refs done | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 2026-12-07 19:56:03 EST |
 
 <!-- sase:referenced-by:start -->
 
