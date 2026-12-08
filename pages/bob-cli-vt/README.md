@@ -31,7 +31,7 @@ Cmd+Y then B copies the canonical block link of the list item under the cursor (
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vt.1](bob-cli-vt.1.md) | The B Bullet link row (read-only) | ✓ closed | medium | 2026-12-08 | 1 | 2 |
 | [bob-cli-vt.2](bob-cli-vt.2.md) | block-id-prompt api.blockIdNaming v1 | ✓ closed | small | 2026-12-08 | 1 | 1 |
-| [bob-cli-vt.3](bob-cli-vt.3.md) | B names a bare note bullet, then copies | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-vt.3](bob-cli-vt.3.md) | B names a bare note bullet, then copies | ✓ closed | small | 2026-12-08 | 1 | 1 |
 
 ## Lineage
 
@@ -40,7 +40,7 @@ flowchart TD
     n0["bob-cli-vt: Copy card: copy the bullet's link with B [in_progress]"]
     n1["bob-cli-vt.1: The B Bullet link row (read-only) [closed]"]
     n2["bob-cli-vt.2: block-id-prompt api.blockIdNaming v1 [closed]"]
-    n3["bob-cli-vt.3: B names a bare note bullet, then copies [in_progress]"]
+    n3["bob-cli-vt.3: B names a bare note bullet, then copies [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -54,7 +54,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.1.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-vt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md) | [bob-cli-vt.2](bob-cli-vt.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-vt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.land/README.md) | [bob-cli-vt](README.md) | 0 |
 
 ## Commits
@@ -64,6 +64,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@874b569`](https://github.com/bobs-org/bob-plugins/commit/874b5692563e837f0409a175f66611b56acf8595) | feat(block-id-prompt): add api.blockIdNaming v1 nameLine prompt | [bob-cli-vt.2](bob-cli-vt.2.md) | 2026-12-08 07:11:25 EST |
 | bob-plugins | [`bob-plugins@45e1ac8`](https://github.com/bobs-org/bob-plugins/commit/45e1ac8c55017a181043c53f8ac0637bdfd8ce41) | feat(copy-card): add read-only bullet link row | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 07:27:32 EST |
 | bob-plugins | [`bob-plugins@7cb8d5b`](https://github.com/bobs-org/bob-plugins/commit/7cb8d5b38f8a70941c54c63c58d035acc58b6333) | fix(navigation-hotkeys): clean empty copied bullet titles | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 08:08:22 EST |
+| bob-plugins | [`bob-plugins@632c54e`](https://github.com/bobs-org/bob-plugins/commit/632c54e9cbd7d32a9edbfac9b1e76fafdef607bc) | feat(copy-card): name bare note bullets before copying links | [bob-cli-vt.3](bob-cli-vt.3.md) | 2026-12-08 08:30:53 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -17,7 +17,7 @@ block-id-naming-api: expose a never-rejecting nameLine API that opens the existi
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vt.3](bob-cli-vt.3.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-vt.3](bob-cli-vt.3.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
