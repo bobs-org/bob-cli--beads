@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.6` · **Size:** large
-**Created:** 2026-12-06 21:46:06 EST
+**Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 20:34:17 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
 ## Description

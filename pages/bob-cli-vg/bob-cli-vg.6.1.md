@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-vg.6](bob-cli-vg.6.md) / bob-cli-vg.6.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) · **Assignee:** `bob-cli-vg.6.1.land`
-**Created:** 2026-12-07 03:40:43 EST
+**Created:** 2026-12-07 03:40:43 EST · **Closed:** 2026-12-07 20:34:17 EST
 **Plan:** [202612/ref\_reparent\_obsidian\_gestures.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md)
 
 <!-- sase:links:start -->
@@ -14,8 +14,11 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/ref_reparent_obsidian_gestures.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:0bbfee99b39ae3f0aba98020 | attached via sase artifact create --bead |
+| related | file:explicit:6dde190b64c1b611429c3b41 | attached via sase artifact create --bead |
+| related | file:explicit:ffdc27c991ced35e6a9bdee9 | attached via sase artifact create --bead |
 
-_Plus 15 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
@@ -41,11 +44,15 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 [2026-12-07T15:52:12Z · bob-cli-s9.19.7.land] DISCOVERED ISSUE (bob-cli-s9.19.7 land agent, 2026-12-07 ~15:50Z): bob-plugins master 48c26af1 (feat(ref-reparent): repair refresh and acceptance coverage, from bob-cli-vg.6.1.land) changed plugins/bob-ledger-tools/src/174e-plugin-ref-reparent-picker.js but did not regenerate main.js. npm run build:check now fails ('stale generated bundle: plugins/bob-ledger-tools/main.js'), so npm test and npm run validate are red on master. The committed and deployed main.js (sha256 16966f29..., from cb36bb34) still calls the dead plugin.apiBurstRefresh, and the TODAY_RELOAD_EVENT and schedulePlanBlockRerender repair is not deployed. Fix: npm run build, commit main.js, then bob plugins sync. The s9.19.7 landing did not regenerate it, to avoid colliding with this landing. Its remaining-work coder may regenerate it as part of its own build if this landing has not, and will note that if it does.
 
+[2026-12-08T01:34:17Z · bob-cli-vg.6.1.land--o] Integrated validation is GO on bob-plugins source 4c8c38a50fe038d9dc2531e9843cacf9b
+
+… and 1470 more characters
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 21 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 22 |
 
 ## Commits
 
@@ -72,6 +79,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | bob-plugins | [`bob-plugins@01a9174`](https://github.com/bobs-org/bob-plugins/commit/01a917470c7107a23800f82fa4a1c0266d6caf28) | test(refs): verify open pane conflicts through picker creation | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 19:17:07 EST |
 | bob-plugins | [`bob-plugins@0b59353`](https://github.com/bobs-org/bob-plugins/commit/0b59353662e908dd9dab8dca58b5daebda9dc388) | fix(refs): scope q dismissal to reparent panels | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 19:41:10 EST |
 | bob-plugins | [`bob-plugins@4c8c38a`](https://github.com/bobs-org/bob-plugins/commit/4c8c38a50fe038d9dc2531e9843cacf9b6de0f4f) | test(refs): preserve divergent pane acceptance setup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 20:06:20 EST |
+| bob-cli | [`0b6c3ad`](https://github.com/bobs-org/bob-cli/commit/0b6c3ade22e92f9a3b93cb2671d6211b999a26df) | test(refs): retain Athena reference reparent acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 20:37:10 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -94,6 +102,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | read-by | [agent:bob-cli-vg.6.1.land--k][2] | Inspect the assigned epic status and linked plan before closeout | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--l][2] | Need assigned epic requirements and existing validation notes before completing closeout | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--m][2] | Review assigned epic progress and referenced completion evidence | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--n][2] | Verify remaining integrated acceptance ownership, plan link, and closeout prerequisites | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md

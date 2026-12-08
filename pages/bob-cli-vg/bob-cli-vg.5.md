@@ -18,7 +18,7 @@ plugin-twin: implement the residence rule inside bob-plugins' JS task mover unde
 ## Dependencies
 
 - **Depends on:** [bob-cli-vg.1](bob-cli-vg.1.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [bob-cli-vg.6](bob-cli-vg.6.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [bob-cli-vg.6](bob-cli-vg.6.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
