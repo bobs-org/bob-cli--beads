@@ -126,7 +126,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.2.md) | [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vg.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md) | [bob-cli-vg.7.1](bob-cli-vg.7.1.md) | 11 |
-| [bbugyi200.apollo.bob-cli-vg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.land/README.md) | [bob-cli-vg](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-vg.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.land/README.md) | [bob-cli-vg](README.md) | 3 |
 
 ## Commits
 
@@ -180,6 +180,7 @@ flowchart TD
 | bob-cli | [`0b6c3ad`](https://github.com/bobs-org/bob-cli/commit/0b6c3ade22e92f9a3b93cb2671d6211b999a26df) | test(refs): retain Athena reference reparent acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 20:37:10 EST |
 | bob-cli | [`8dc7275`](https://github.com/bobs-org/bob-cli/commit/8dc7275e7d7848b87c67f53dddb14fcda54e59fa) | docs(memory): record eager reference parent projection decision | [bob-cli-vg](README.md) | 2026-12-07 21:21:44 EST |
 | bob-plugins | [`bob-plugins@8075e73`](https://github.com/bobs-org/bob-plugins/commit/8075e7388bdeaec85d221ff5903499082a490966) | docs(develop): move reference reparent API to its own page | [bob-cli-vg](README.md) | 2026-12-07 21:22:28 EST |
+| bob-cli--plans | [`bob-cli--plans@b2bf470`](https://github.com/bobs-org/bob-cli--plans/commit/b2bf4708a98c49b77d5a8c4e56a0a5fd9d172933) | chore(plans): mark ref\_reparent\_residence\_rule done | [bob-cli-vg](README.md) | 2026-12-07 21:23:10 EST |
 
 <!-- sase:referenced-by:start -->
 
