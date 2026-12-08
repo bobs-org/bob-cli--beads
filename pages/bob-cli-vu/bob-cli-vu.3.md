@@ -2,14 +2,26 @@
 
 [Bead Pages](../README.md) / [bob-cli-vu](README.md) / bob-cli-vu.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1l7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1l7.md) · **Assignee:** `bob-cli-vu.3` · **Size:** small
-**Created:** 2026-12-08 07:14:19 EST
+**Created:** 2026-12-08 07:14:19 EST · **Closed:** 2026-12-08 08:50:48 EST
 **Plan:** [202612/prompt\_before\_minting\_task\_ids.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prompt_before_minting_task_ids.md)
 
 ## Description
 
 relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and plain-tie relation gestures to the same prompt, update the relation contract docs, deploy, and propose the remaining silent paths as follow-ups.
+
+## Notes
+
+[2026-12-08T13:50:07Z · bob-cli-vu.3] PROPOSED FOLLOW-UP: task-status-cycler successor and keep-moving picks (§12, KM1) still mint silently — remaining interactive-but-silent path from the epic plan; out of this phase.
+
+[2026-12-08T13:50:12Z · bob-cli-vu.3] PROPOSED FOLLOW-UP: capture & on an explicit existing dependent still mints silently (CLI and Bob Mac Capture) — remaining path from the epic plan; out of this phase.
+
+[2026-12-08T13:50:17Z · bob-cli-vu.3] PROPOSED FOLLOW-UP: plugins npm test unit fail openCopyCard naming API closes first, names captured line, and copies the canonical link (scripts/test-navigation-copy-card-view.cjs:964) reproduces identically on HEAD main.js; does not keep this phase open.
+
+[2026-12-08T13:50:23Z · bob-cli-vu.3] PROPOSED FOLLOW-UP: just docs-check / npm run docs:check over-budget on docs/reference/plugins/bob-navigation-hotkeys.md (6026 words, cap 6000) already fails on HEAD; this phase added one word to the generated description. Do not rewrite the huge description here.
+
+[2026-12-08T13:50:48Z · bob-cli-vu.3] Wired confirmMintedIds on Links-to, Linked-from, labelled relabel, Tab-marked, counted N<Ctrl+Shift+L>, merge/move (commitRelationEdit), and plain-link tie chords. LG33/LG34/LG35, LG7 Linked-from, counted two-source queue, LG14 kill switch, and LG3 relabel mint-confirm tests pass (29/29 with seam suite). npm run build:check green after regenerating main.js. batch_accept=each. Esc cancels with no writes and no notice. Remaining silent paths and HEAD-identical copy-card-view/docs-budget fails recorded as PROPOSED FOLLOW-UP. Live vault Ctrl+Shift+L waits on gated bob plugins sync (never -F).
 
 ## Dependencies
 
@@ -19,4 +31,10 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |

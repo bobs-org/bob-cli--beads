@@ -38,7 +38,9 @@ mint-confirm-seam: planners accept dependent/source ID overrides and report the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vu.1][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-vu.2][2] | Need phase 1 close notes to see what landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md
 
 <!-- sase:referenced-by:end -->
