@@ -15,7 +15,7 @@ Cmd+Y then B copies the canonical block link of the list item under the cursor (
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-vt.1](bob-cli-vt.1.md) | The B Bullet link row (read-only) | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-vt.1](bob-cli-vt.1.md) | The B Bullet link row (read-only) | ◐ in_progress | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-vt.2](bob-cli-vt.2.md) | block-id-prompt api.blockIdNaming v1 | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-vt.3](bob-cli-vt.3.md) | B names a bare note bullet, then copies | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
 
@@ -38,7 +38,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.1/README.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.1.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-vt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md) | [bob-cli-vt.2](bob-cli-vt.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-vt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.land/README.md) | [bob-cli-vt](README.md) | 0 |
@@ -48,3 +48,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@874b569`](https://github.com/bobs-org/bob-plugins/commit/874b5692563e837f0409a175f66611b56acf8595) | feat(block-id-prompt): add api.blockIdNaming v1 nameLine prompt | [bob-cli-vt.2](bob-cli-vt.2.md) | 2026-12-08 07:11:25 EST |
+| bob-plugins | [`bob-plugins@45e1ac8`](https://github.com/bobs-org/bob-plugins/commit/45e1ac8c55017a181043c53f8ac0637bdfd8ce41) | feat(copy-card): add read-only bullet link row | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 07:27:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vt.2][1] | Need epic decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md
+
+<!-- sase:referenced-by:end -->
