@@ -19,7 +19,7 @@ audiobook_route: build and render the dossier, plan books/<title_stem>, and stam
 
 - **Depends on:** [bob-cli-w0.3](bob-cli-w0.3.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-w0.4](bob-cli-w0.4.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-w0.6](bob-cli-w0.6.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.6](bob-cli-w0.6.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
@@ -40,7 +40,9 @@ audiobook_route: build and render the dossier, plan books/<title_stem>, and stam
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.4][1] | Coordinate the renderer payload contract with the dependent audiobook route phase | 1 |
+| read-by | [agent:bob-cli-w0.5][2] | Confirm the completed phase scope and notes before closing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md
 
 <!-- sase:referenced-by:end -->

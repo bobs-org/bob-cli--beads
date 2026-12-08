@@ -14,7 +14,7 @@ rollout: add the refs.base books branch and upgrade the Phase-0 note in place to
 ## Dependencies
 
 - **Depends on:** [bob-cli-w0.1](bob-cli-w0.1.md) ✓ · ⧖ 2026-12-08
-- **Depends on:** [bob-cli-w0.6](bob-cli-w0.6.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w0.6](bob-cli-w0.6.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

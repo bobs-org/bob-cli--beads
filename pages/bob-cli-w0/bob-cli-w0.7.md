@@ -30,3 +30,15 @@ audible_search: add a read-only `bob audible search WORDS` command over the publ
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8101ac9`](https://github.com/bobs-org/bob-cli/commit/8101ac93dbbf8af12df2f1e4110acbd6770a4247) | feat(highlights): add bob audible search for catalog book links | [bob-cli-w0.7](bob-cli-w0.7.md) | 2026-12-08 17:07:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.7][1] | Need the phase scope, design file, notes, and DECISIONS before planning | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.7/README.md
+
+<!-- sase:referenced-by:end -->
