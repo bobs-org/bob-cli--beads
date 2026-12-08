@@ -31,7 +31,7 @@ Ctrl+Shift+B and every other interactive Depends-On, Blocks, and relation gestur
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vu.1](bob-cli-vu.1.md) | Planner overrides, mint reports, and the commit callback | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-vu.2](bob-cli-vu.2.md) | Depends-On and Blocks gestures ask first | ✓ closed | medium | 2026-12-08 | 1 | 2 |
-| [bob-cli-vu.3](bob-cli-vu.3.md) | Links and Linked-from gestures ask first | ✓ closed | small | 2026-12-08 | 1 | 1 |
+| [bob-cli-vu.3](bob-cli-vu.3.md) | Links and Linked-from gestures ask first | ✓ closed | small | 2026-12-08 | 1 | 2 |
 
 ## Lineage
 
@@ -54,7 +54,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.land/README.md) | [bob-cli-vu](README.md) | 0 |
 
 ## Commits
@@ -65,6 +65,7 @@ flowchart TD
 | bob-cli | [`aab29d2`](https://github.com/bobs-org/bob-cli/commit/aab29d2a014e5a96c7dc98b5daf3349a2aa3fc7c) | docs(task-dependencies): document mint-confirm for Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:31:52 EST |
 | bob-plugins | [`bob-plugins@b8ead91`](https://github.com/bobs-org/bob-plugins/commit/b8ead91057723f938a918267e5607425713d1c23) | feat(navigation-hotkeys): prompt before minting ids on Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:32:21 EST |
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
+| bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
 
 <!-- sase:referenced-by:start -->
 
