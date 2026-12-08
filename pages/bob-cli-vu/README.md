@@ -1,0 +1,50 @@
+# Bead: bob-cli-vu — Prompt, pre-filled, before a gesture names an existing task
+
+[Bead Pages](../README.md) / bob-cli-vu
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1l7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1l7.md) · **Assignee:** `bob-cli-vu.land`
+**Created:** 2026-12-08 07:14:19 EST
+**Plan:** [202612/prompt\_before\_minting\_task\_ids.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prompt_before_minting_task_ids.md)
+
+## Description
+
+Ctrl+Shift+B and every other interactive Depends-On, Blocks, and relation gesture stop silently appending a ^block-id to an existing task: they show nav's New block ID stage pre-filled with the ID that would have been minted, ↵ writes it in the same transaction, and Esc cancels the whole gesture with nothing written.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-vu.1](bob-cli-vu.1.md) | Planner overrides, mint reports, and the commit callback | ✓ closed | medium | 2026-12-08 | 1 | 1 |
+| [bob-cli-vu.2](bob-cli-vu.2.md) | Depends-On and Blocks gestures ask first | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-vu.3](bob-cli-vu.3.md) | Links and Linked-from gestures ask first | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-vu: Prompt, pre-filled, before a gesture names an existing task [in_progress]"]
+    n1["bob-cli-vu.1: Planner overrides, mint reports, and the commit callback [closed]"]
+    n2["bob-cli-vu.2: Depends-On and Blocks gestures ask first [in_progress]"]
+    n3["bob-cli-vu.3: Links and Linked-from gestures ask first [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n1 -.-> n2
+    n2 -.-> n3
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.land/README.md) | [bob-cli-vu](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@cac0be2`](https://github.com/bobs-org/bob-plugins/commit/cac0be2057938abaf1a204901a0bd6eed6714fc4) | feat(navigation-hotkeys): add mint-confirm seam with planner overrides and commit callback | [bob-cli-vu.1](bob-cli-vu.1.md) | 2026-12-08 07:43:45 EST |
