@@ -18,7 +18,7 @@
 | related | file:explicit:6dde190b64c1b611429c3b41 | attached via sase artifact create --bead |
 | related | file:explicit:ffdc27c991ced35e6a9bdee9 | attached via sase artifact create --bead |
 
-_Plus 16 automatic references — see [Referenced By](#referenced-by)._
+_Plus 17 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
@@ -103,6 +103,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | read-by | [agent:bob-cli-vg.6.1.land--l][2] | Need assigned epic requirements and existing validation notes before completing closeout | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--m][2] | Review assigned epic progress and referenced completion evidence | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--n][2] | Verify remaining integrated acceptance ownership, plan link, and closeout prerequisites | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--o][2] | Confirm phase scope, status, linked plan, and descendants before closeout | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md

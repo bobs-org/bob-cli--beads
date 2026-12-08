@@ -39,6 +39,7 @@ plugin-gestures: route Ctrl+Shift+- on ref notes, Ctrl+Shift+M on the managed em
 | read-by | [agent:bob-cli-vg.6.1.land--f][1] | Inspect parent epic lifecycle and child requirements for the requested ordered closeout. | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--k][1] | Inspect the parent epic status and ownership before the requested closeout | 2 |
 | read-by | [agent:bob-cli-vg.6.1.land--m][1] | Check parent epic dependencies and closure ordering | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--o][1] | Confirm parent epic structure and remaining phase ownership | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
 

@@ -7,6 +7,20 @@
 **Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 02:02:32 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-vs][1] | Proposing phase: PROPOSED FOLLOW-UP note #1 asked for this skill update after the reparent command contract landed |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-vs/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 reparent-command: add the reference-addressed `bob ref reparent` facade over the Rust engine for live v2 and frontmatter-owned references, with batch, dry-run, JSON, same-parent repair, undo argv, completion, and docs.
