@@ -11,6 +11,10 @@
 
 mac-mark: the presence-gated store, the title-row mark view and design renders, Settings diagnostic, docs, and the optional decision record.
 
+## Notes
+
+[2026-12-08T19:38:56Z · bob-cli-vz.4--3] PROPOSED FOLLOW-UP: Make the clean-base mac-capture docs strict build account for the copy-task-text page. Reproduced from baseline de1b652684a429250a94d6cee19b7b5d0ae9c8c5: strict Zensical build reports reference/mac-capture/index.md:19 linking copy-task-text.md where the baseline page is absent. ANSI escape sequences split the filename in the captured log, so stripping ANSI confirms the missing-page failure.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-vz.3](bob-cli-vz.3.md) ✓ · ⧖ 2026-12-08
@@ -19,7 +23,7 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 2 |
+| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 3 |
 
 ## Commits
 
@@ -27,3 +31,16 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@7418f43`](https://github.com/bobs-org/bob-mac-capture/commit/7418f43ab4fc2cbdc3076ea02fc216e5b3fbf3d1) | feat(mac-capture): add Keep status store and title-row mark | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 13:59:22 EST |
 | bob-mac-capture | [`bob-mac-capture@d40eb22`](https://github.com/bobs-org/bob-mac-capture/commit/d40eb224b8b0425a1338a6ce2247cb62b6d2523e) | fix(capture): handle copy follow-ups in task ID prompt | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 14:19:29 EST |
+| bob-mac-capture | [`bob-mac-capture@412c04b`](https://github.com/bobs-org/bob-mac-capture/commit/412c04b59e329e3a4162fa7c45e0db345a559f4d) | test(mac-capture): fix picker context argument order | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 15:02:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vz.4--1][1] | Need the phase scope, design, and prior notes before completing verification | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md
+
+<!-- sase:referenced-by:end -->
