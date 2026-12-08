@@ -1,0 +1,22 @@
+# Bead: bob-cli-vy.2 — Bob Mac Capture binds Command-Shift-Return to submit and copy
+
+[Bead Pages](../README.md) / [bob-cli-vy](README.md) / bob-cli-vy.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i5.md) · **Assignee:** `bob-cli-vy.2` · **Size:** medium
+**Created:** 2026-12-08 11:02:18 EST
+**Plan:** [202612/capture\_copy\_task\_text.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md)
+
+## Description
+
+mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy intent that survives choice cards, then write bob's copy_text strings to the pasteboard, with docs, tests, and macOS CI.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-vy.1](bob-cli-vy.1.md) ✓ · ⧖ 2026-12-08
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.2/README.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 0 |
