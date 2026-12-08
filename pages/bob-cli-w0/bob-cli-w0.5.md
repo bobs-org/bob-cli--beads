@@ -13,7 +13,7 @@ audiobook_route: build and render the dossier, plan books/<title_stem>, and stam
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-w0.3](bob-cli-w0.3.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w0.3](bob-cli-w0.3.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-w0.4](bob-cli-w0.4.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w0.6](bob-cli-w0.6.md) ◐ · ⧖ 2026-12-08
 

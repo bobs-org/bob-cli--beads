@@ -19,7 +19,7 @@ audible_identity: add the pure audible.rs marketplace and ASIN grammar. It gives
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w0.3](bob-cli-w0.3.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.3](bob-cli-w0.3.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
@@ -32,3 +32,15 @@ audible_identity: add the pure audible.rs marketplace and ASIN grammar. It gives
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cfc1218`](https://github.com/bobs-org/bob-cli/commit/cfc1218dd06c346945f15dd8c537b6811b588cda) | feat(highlights): add Audible identity layer | [bob-cli-w0.2](bob-cli-w0.2.md) | 2026-12-08 13:17:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md
+
+<!-- sase:referenced-by:end -->

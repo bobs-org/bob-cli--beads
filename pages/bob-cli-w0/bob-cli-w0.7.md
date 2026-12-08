@@ -13,7 +13,7 @@ audible_search: add a read-only `bob audible search WORDS` command over the publ
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-w0.3](bob-cli-w0.3.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w0.3](bob-cli-w0.3.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
