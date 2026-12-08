@@ -13,7 +13,7 @@ bullet-name-and-copy: make the no-id bullet row actionable when api.blockIdNamin
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vt.1](bob-cli-vt.1.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-vt.1](bob-cli-vt.1.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-vt.2](bob-cli-vt.2.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
