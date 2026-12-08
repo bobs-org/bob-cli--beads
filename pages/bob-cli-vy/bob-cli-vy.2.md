@@ -19,10 +19,11 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`982ae29`](https://github.com/bobs-org/bob-cli/commit/982ae298aacb8bf229265f8264507dfcc1dffc14) | docs(mac-capture): link copy task text reference | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:27:35 EST |
+| bob-mac-capture | [`bob-mac-capture@06f4d01`](https://github.com/bobs-org/bob-mac-capture/commit/06f4d0174757e1f0c014313a9e5f0afc7ad43558) | feat(capture): add copy task text submit action | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:28:10 EST |
