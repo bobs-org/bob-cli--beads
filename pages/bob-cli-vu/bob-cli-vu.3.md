@@ -13,7 +13,7 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-vu.2](bob-cli-vu.2.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-vu.2](bob-cli-vu.2.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

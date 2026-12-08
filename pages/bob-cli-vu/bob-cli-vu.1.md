@@ -17,7 +17,7 @@ mint-confirm-seam: planners accept dependent/source ID overrides and report the 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-vu.2](bob-cli-vu.2.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-vu.2](bob-cli-vu.2.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
@@ -30,3 +30,15 @@ mint-confirm-seam: planners accept dependent/source ID overrides and report the 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@cac0be2`](https://github.com/bobs-org/bob-plugins/commit/cac0be2057938abaf1a204901a0bd6eed6714fc4) | feat(navigation-hotkeys): add mint-confirm seam with planner overrides and commit callback | [bob-cli-vu.1](bob-cli-vu.1.md) | 2026-12-08 07:43:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vu.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md
+
+<!-- sase:referenced-by:end -->
