@@ -35,7 +35,7 @@ yaml-reparent-offer: capture the original parent span during property YAML excur
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@6c104d4`](https://github.com/bobs-org/bob-plugins/commit/6c104d4096624bb5e018bfa22d83c5934ab36aaa) | feat(ref): offer YAML parent reparent after props Source | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:20:06 EST |
+| bob-cli | [`1ee8252`](https://github.com/bobs-org/bob-cli/commit/1ee82527f73c3235992d8fbf59da26fe20875c0e) | docs(memory): route Ref Card residence through bob ref reparent | [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) | 2026-12-07 08:19:18 EST |
 
 <!-- sase:referenced-by:start -->
 
