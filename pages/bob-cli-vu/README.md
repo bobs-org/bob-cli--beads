@@ -65,7 +65,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 2 |
 
 ## Commits
 
@@ -77,6 +77,7 @@ flowchart TD
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
 | bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
 | bob-plugins | [`bob-plugins@461e8c1`](https://github.com/bobs-org/bob-plugins/commit/461e8c1e95430e34b5e2e8ab4519c0bc446771fd) | fix(navigation): revalidate mint-confirm writes | [bob-cli-vu](README.md) | 2026-12-08 10:45:29 EST |
+| bob-plugins | [`bob-plugins@ddda50a`](https://github.com/bobs-org/bob-plugins/commit/ddda50aae9fce3f6e3841f5120d78f8c1f4b55ac) | fix(navigation): unlock mint-confirm prompt acceptance | [bob-cli-vu](README.md) | 2026-12-08 10:56:39 EST |
 
 <!-- sase:referenced-by:start -->
 
