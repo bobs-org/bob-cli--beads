@@ -24,4 +24,10 @@ hide-core: add one crate-wide #hide note predicate and a line-based pass that dr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.1.md) | [bob-cli-w1.1](bob-cli-w1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.1.md) | [bob-cli-w1.1](bob-cli-w1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`10005b1`](https://github.com/bobs-org/bob-cli/commit/10005b1f8c9404acb937743f5a89e7981fd0e465) | feat(hide): add shared #hide note predicate and subtree pass | [bob-cli-w1.1](bob-cli-w1.1.md) | 2026-12-08 16:29:14 EST |
