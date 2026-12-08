@@ -38,6 +38,7 @@ Do not close parent epic bob-cli-vg; Obsidian reference-side gestures (bob-cli-v
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.7.1.land][1] | Need parent phase scope and closeout requirements | 1 |
+| read-by | [agent:bob-cli-vg.7.1.land--c][1] | Confirm close note with macOS evidence is on phase 7 | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md
 
