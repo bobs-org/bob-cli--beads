@@ -1,0 +1,83 @@
+# Bead: bob-cli-w0 — Audible books become first-class book references
+
+[Bead Pages](../README.md) / bob-cli-w0
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.land`
+**Created:** 2026-12-08 11:49:58 EST
+**Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
+
+## Description
+
+An Audible book link given to `bob ref create`, capture, or Keep files one deduplicated `books` reference. Its PDF is a quiet Book Dossier (cover, byline, narrator, runtime, a chapter table, and the publisher overview), and it gets one reading task. No browser, login, or DRM is involved. Every other Audible link, and every Amazon product page, is refused or kept as an ordinary item, with a hint that says what to do instead. Four Thousand Weeks is filed this week and upgraded to the dossier once the route lands. The Ref Card, Reading Board, Bob Refs, and refs.base present books properly.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-w0.1](bob-cli-w0.1.md) | File Four Thousand Weeks today from authored Markdown | ✓ closed | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.10](bob-cli-w0.10.md) | refs.base books branch, upgrade the filed book, and live smoke | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.2](bob-cli-w0.2.md) | Audible link identity, canonical dedupe, and routing guards | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.3](bob-cli-w0.3.md) | Browserless catalog ladder, chapters, and cover | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.4](bob-cli-w0.4.md) | The audiobook Book Dossier layout in the offline renderer | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.5](bob-cli-w0.5.md) | The audiobook route in bob ref create | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.6](bob-cli-w0.6.md) | Capture jobs and Keep file Audible books through the same route | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.7](bob-cli-w0.7.md) | bob audible search for canonical book links | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.8](bob-cli-w0.8.md) | Ref Card byline, generalized Listen chip, and Reading Board books | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.9](bob-cli-w0.9.md) | Bob Refs shows books with cover, tint, and search words | ◐ in_progress | small | 2026-12-08 | 1 | 1 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-w0: Audible books become first-class book references [in_progress]"]
+    n1["bob-cli-w0.1: File Four Thousand Weeks today from authored Markdown [closed]"]
+    n2["bob-cli-w0.10: refs.base books branch, upgrade the filed book, and live smoke [in_progress]"]
+    n3["bob-cli-w0.2: Audible link identity, canonical dedupe, and routing guards [in_progress]"]
+    n4["bob-cli-w0.3: Browserless catalog ladder, chapters, and cover [in_progress]"]
+    n5["bob-cli-w0.4: The audiobook Book Dossier layout in the offline renderer [in_progress]"]
+    n6["bob-cli-w0.5: The audiobook route in bob ref create [in_progress]"]
+    n7["bob-cli-w0.6: Capture jobs and Keep file Audible books through the same route [in_progress]"]
+    n8["bob-cli-w0.7: bob audible search for canonical book links [in_progress]"]
+    n9["bob-cli-w0.8: Ref Card byline, generalized Listen chip, and Reading Board books [in_progress]"]
+    n10["bob-cli-w0.9: Bob Refs shows books with cover, tint, and search words [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n2
+    n3 -.-> n4
+    n4 -.-> n6
+    n4 -.-> n8
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n2
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-w0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.1/README.md) | [bob-cli-w0.1](bob-cli-w0.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.10/README.md) | [bob-cli-w0.10](bob-cli-w0.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md) | [bob-cli-w0.2](bob-cli-w0.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md) | [bob-cli-w0.3](bob-cli-w0.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md) | [bob-cli-w0.4](bob-cli-w0.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md) | [bob-cli-w0.5](bob-cli-w0.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.6/README.md) | [bob-cli-w0.6](bob-cli-w0.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.7/README.md) | [bob-cli-w0.7](bob-cli-w0.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.9.md) | [bob-cli-w0.9](bob-cli-w0.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.land/README.md) | [bob-cli-w0](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@f2e3314`](https://github.com/bobs-org/bob-mac-capture/commit/f2e331482f0a721a5411338a2dca983f716572f9) | feat(refs): present audiobook books in Bob Refs | [bob-cli-w0.9](bob-cli-w0.9.md) | 2026-12-08 12:11:41 EST |
