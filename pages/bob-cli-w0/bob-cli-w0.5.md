@@ -22,3 +22,15 @@ audiobook_route: build and render the dossier, plan books/<title_stem>, and stam
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md) | [bob-cli-w0.5](bob-cli-w0.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.4][1] | Coordinate the renderer payload contract with the dependent audiobook route phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md
+
+<!-- sase:referenced-by:end -->

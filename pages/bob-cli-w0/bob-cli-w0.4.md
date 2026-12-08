@@ -30,3 +30,15 @@ dossier_render: teach web_clip_render.py the `audiobook` payload kind, meaning c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c511f18`](https://github.com/bobs-org/bob-cli/commit/c511f18fba2d723b5d4188bb0c4620da10c5db15) | feat(web-clip): render audiobook book dossiers | [bob-cli-w0.4](bob-cli-w0.4.md) | 2026-12-08 12:17:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.4][1] | Need the phase scope, design file, and prior work notes before implementation | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md
+
+<!-- sase:referenced-by:end -->

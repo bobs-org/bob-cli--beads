@@ -13,7 +13,7 @@ audible_metadata: fetch book metadata from the public catalog API, with product-
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-w0.2](bob-cli-w0.2.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w0.2](bob-cli-w0.2.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w0.5](bob-cli-w0.5.md) ◐ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w0.7](bob-cli-w0.7.md) ◐ · ⧖ 2026-12-08
 
