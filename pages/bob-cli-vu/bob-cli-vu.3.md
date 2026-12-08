@@ -23,6 +23,8 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 
 [2026-12-08T13:50:48Z · bob-cli-vu.3] Wired confirmMintedIds on Links-to, Linked-from, labelled relabel, Tab-marked, counted N<Ctrl+Shift+L>, merge/move (commitRelationEdit), and plain-link tie chords. LG33/LG34/LG35, LG7 Linked-from, counted two-source queue, LG14 kill switch, and LG3 relabel mint-confirm tests pass (29/29 with seam suite). npm run build:check green after regenerating main.js. batch_accept=each. Esc cancels with no writes and no notice. Remaining silent paths and HEAD-identical copy-card-view/docs-budget fails recorded as PROPOSED FOLLOW-UP. Live vault Ctrl+Shift+L waits on gated bob plugins sync (never -F).
 
+[2026-12-08T13:59:25Z · bob-cli-vu.3--1] Live-vault Ctrl+Shift+L confirm was not possible this gate turn. Athena ~/bob bob-navigation-hotkeys main.js/manifest.json match linked bob-plugins (sha256 3461a54e / d992a248) with both relation-stage confirmMintedIds sites. Mac Obsidian is open on 20261208 - bob but plugins are still the 13:47:54Z deploy (sha256 a0edb1ff) missing those two relation sites; no CDP, no Advanced URI, no screen-recording permission for screencapture -l, no computer-use MCP. Did not send keys into the live session. Parent epic left open.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-vu.2](bob-cli-vu.2.md) ✓ · ⧖ 2026-12-08
@@ -31,7 +33,7 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
 
 ## Commits
 
@@ -39,3 +41,15 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 |---|---|---|---|---|
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
 | bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vu.3][1] | Need remaining description, notes, and design file path | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md
+
+<!-- sase:referenced-by:end -->

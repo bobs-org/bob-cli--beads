@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/prompt_before_minting_task_ids.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:3376c692993a264dbaeeb745 | attached via sase artifact create --bead |
+| related | file:explicit:3b020387628076d7a6769b8d | attached via sase artifact create --bead |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
@@ -24,6 +26,14 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Ctrl+Shift+B and every other interactive Depends-On, Blocks, and relation gesture stop silently appending a ^block-id to an existing task: they show nav's New block ID stage pre-filled with the ID that would have been minted, ↵ writes it in the same transaction, and Esc cancels the whole gesture with nothing written.
+
+## Notes
+
+[2026-12-08T14:10:15Z · bob-cli-vu.land] FOLLOW-UP TRIAGE COMPLETE via sase_new_task. vu.2 #1 empty-bullet copy display: declined as resolved by concurrent bob-plugins 7cb8d5b3; current copy-card-model suite passes. vu.2 #2 protected live deploy: not an independent task; deployment and required live prompt confirmation remain vu landing obligations (vu.3 #6 confirms Athena bundle present but Mac stale and no live relation exercise). vu.3 #1 successor/keep-moving naming: created large feature task bob-cli-vv, ready; explicitly excluded by the vu plan, not a defect in active 5w offer behavior. vu.3 #2 capture & / Mac naming consent: created large feature task bob-cli-vw, ready, with capture never-prompts constraint and thin-client design requirement. vu.3 #3 copy-card naming test: declined as not reproducible on current cd663b5b; both model/view suites pass in 142 focused tests. vu.3 #4 docs overage: corroborated bob-cli-rs (+1) and attached DISCOVERED ISSUE to active bob-cli-vt, which caused 6026/6000 navigation and 8166/8000 API growth and already plans the repair. No duplicate task. Searches across statuses, last-week task sweep and all 16 active epic scopes were reviewed.
+
+[2026-12-08T14:10:37Z · bob-cli-vu.land] LAND AUDIT: Read every vu phase and all notes plus approved plan and governing task-deps/task-anatomy decisions; reviewer batch_accept=each is honored. Reviewed actual planners, callback seam, picker and writer routes, docs, and commits: plugins cac0be20/b8ead910/cd663b5b; CLI aab29d2a/6d80ef6a. Integration: fetched CLI master, reviewed all intervening plugins commits 7cb8d5b3/632c54e9 plus 45e1ac8c during epic startup. Copy-card blockIdNaming must stay separate because it writes immediately; no appropriate reuse/conflicting implementation found. Current 142 focused mint/copy tests pass and build:check passes. NOT COMPLETE: (1) applyRelationEdit looks up a source override using its shifted sourceLine, so two sources named chosen-1/chosen-2 write chosen-1/second-source instead; reproducible file:explicit:3376c692993a264dbaeeb745. (2) dependency/Blocks/relation confirmation helpers re-plan cached pre-prompt inputs; with a dependent edited during prompt, applyDependencyEdit returns stale-editor after changing cross-note target [id::]; reproducible file:explicit:3b020387628076d7a6769b8d. No whole-set fresh revalidation before the first write. Tests only checked a wrong callback key, not real concurrent edits; counted relation test checked link count, not all custom IDs. (3) real acceptance runner calls picker methods/confirmBlockId directly, checks only a nonempty suggestion, and lacks relation coverage; required live Ctrl+Shift+L remains unverified per vu.3 #6. These are bounded remaining epic work for a medium tale, including honest keyboard/prefill/undo/cancel acceptance and live deploy. epic-symbols is empty; parent_id is null. No just check-full run; no product edits during audit.
+
+[2026-12-08T14:12:45Z · bob-cli-vu.land] LANDING HANDOFF: Validated medium tale sase_plan_mint_confirm_landing_repairs.md (0 warnings) repairs stable confirmation identities and whole-set post-prompt revalidation, adds regressions plus real keyboard/live acceptance, incorporates relevant drift, and finishes this epic close/symvision-if-available/original-plan status in the coder turn. Follow-up triage was completed before proposal (see prior note). No source changes to commit in this audit. just check remains required for repair file changes; just check-full was not run.
 
 ## Phases
 
@@ -54,8 +64,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.land/README.md) | [bob-cli-vu](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 1 |
 
 ## Commits
 
@@ -66,6 +76,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b8ead91`](https://github.com/bobs-org/bob-plugins/commit/b8ead91057723f938a918267e5607425713d1c23) | feat(navigation-hotkeys): prompt before minting ids on Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:32:21 EST |
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
 | bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
+| bob-plugins | [`bob-plugins@461e8c1`](https://github.com/bobs-org/bob-plugins/commit/461e8c1e95430e34b5e2e8ab4519c0bc446771fd) | fix(navigation): revalidate mint-confirm writes | [bob-cli-vu](README.md) | 2026-12-08 10:45:29 EST |
 
 <!-- sase:referenced-by:start -->
 
