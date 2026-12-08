@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-vz](README.md) / bob-cli-vz.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i4.md) · **Assignee:** `bob-cli-vz.3` · **Size:** medium
-**Created:** 2026-12-08 11:09:01 EST
+**Created:** 2026-12-08 11:09:01 EST · **Closed:** 2026-12-08 13:13:04 EST
 **Plan:** [202612/capture\_panel\_keep\_mark.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_keep_mark.md)
 
 ## Description
 
 mac-core: CaptureCore models, the gkeep-status client lane, refresh policy, KeepMarkTone, presentation threading, and tests.
+
+## Notes
+
+[2026-12-08T18:13:04Z · bob-cli-vz.3--1] mac-core Keep work verified: KeepIndicatorModels decode/client/policy/tone/presentation with 45 new Keep tests passing, full suite 3231 tests 0 failures on Linux, swift format lint clean, and exact-SHA macOS CI run 48120513414 green (SHA 8dbeb119)
 
 ## Dependencies
 

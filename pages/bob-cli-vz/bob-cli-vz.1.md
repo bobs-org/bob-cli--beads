@@ -18,7 +18,7 @@ bob-indicator: add the additive keep.indicator block to bob gkeep status JSON, K
 ## Dependencies
 
 - **Blocks:** [bob-cli-vz.2](bob-cli-vz.2.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-vz.3](bob-cli-vz.3.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-vz.3](bob-cli-vz.3.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
