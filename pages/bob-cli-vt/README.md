@@ -75,7 +75,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.1.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-vt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md) | [bob-cli-vt.2](bob-cli-vt.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-vt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.land.md) | [bob-cli-vt](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-vt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.land.md) | [bob-cli-vt](README.md) | 2 |
 
 ## Commits
 
@@ -86,6 +86,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@7cb8d5b`](https://github.com/bobs-org/bob-plugins/commit/7cb8d5b38f8a70941c54c63c58d035acc58b6333) | fix(navigation-hotkeys): clean empty copied bullet titles | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 08:08:22 EST |
 | bob-plugins | [`bob-plugins@632c54e`](https://github.com/bobs-org/bob-plugins/commit/632c54e9cbd7d32a9edbfac9b1e76fafdef607bc) | feat(copy-card): name bare note bullets before copying links | [bob-cli-vt.3](bob-cli-vt.3.md) | 2026-12-08 08:30:53 EST |
 | bob-plugins | [`bob-plugins@2a28b6a`](https://github.com/bobs-org/bob-plugins/commit/2a28b6a301ba01639339f426c17d95d0d12cb019) | fix(copy-card): repair naming guards, settlement, and single notice | [bob-cli-vt](README.md) | 2026-12-08 09:20:35 EST |
+| bob-cli--plans | [`bob-cli--plans@05ed433`](https://github.com/bobs-org/bob-cli--plans/commit/05ed4330541c0ab256c2d87d6b488c29479b18b6) | chore(plans): mark copy\_card\_bullet\_link done | [bob-cli-vt](README.md) | 2026-12-08 09:21:04 EST |
 
 <!-- sase:referenced-by:start -->
 
