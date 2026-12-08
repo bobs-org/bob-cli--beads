@@ -34,7 +34,7 @@ An Audible book link given to `bob ref create`, capture, or Keep files one dedup
 | [bob-cli-w0.2](bob-cli-w0.2.md) | Audible link identity, canonical dedupe, and routing guards | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.3](bob-cli-w0.3.md) | Browserless catalog ladder, chapters, and cover | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.4](bob-cli-w0.4.md) | The audiobook Book Dossier layout in the offline renderer | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-w0.5](bob-cli-w0.5.md) | The audiobook route in bob ref create | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.5](bob-cli-w0.5.md) | The audiobook route in bob ref create | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.6](bob-cli-w0.6.md) | Capture jobs and Keep file Audible books through the same route | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
 | [bob-cli-w0.7](bob-cli-w0.7.md) | bob audible search for canonical book links | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
 | [bob-cli-w0.8](bob-cli-w0.8.md) | Ref Card byline, generalized Listen chip, and Reading Board books | ✓ closed | medium | 2026-12-08 | 1 | 0 |
@@ -50,7 +50,7 @@ flowchart TD
     n3["bob-cli-w0.2: Audible link identity, canonical dedupe, and routing guards [closed]"]
     n4["bob-cli-w0.3: Browserless catalog ladder, chapters, and cover [closed]"]
     n5["bob-cli-w0.4: The audiobook Book Dossier layout in the offline renderer [closed]"]
-    n6["bob-cli-w0.5: The audiobook route in bob ref create [in_progress]"]
+    n6["bob-cli-w0.5: The audiobook route in bob ref create [closed]"]
     n7["bob-cli-w0.6: Capture jobs and Keep file Audible books through the same route [in_progress]"]
     n8["bob-cli-w0.7: bob audible search for canonical book links [in_progress]"]
     n9["bob-cli-w0.8: Ref Card byline, generalized Listen chip, and Reading Board books [closed]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md) | [bob-cli-w0.2](bob-cli-w0.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md) | [bob-cli-w0.3](bob-cli-w0.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md) | [bob-cli-w0.4](bob-cli-w0.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md) | [bob-cli-w0.5](bob-cli-w0.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md) | [bob-cli-w0.5](bob-cli-w0.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.6/README.md) | [bob-cli-w0.6](bob-cli-w0.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.7/README.md) | [bob-cli-w0.7](bob-cli-w0.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 0 |
@@ -97,6 +97,7 @@ flowchart TD
 | bob-cli | [`c511f18`](https://github.com/bobs-org/bob-cli/commit/c511f18fba2d723b5d4188bb0c4620da10c5db15) | feat(web-clip): render audiobook book dossiers | [bob-cli-w0.4](bob-cli-w0.4.md) | 2026-12-08 12:17:57 EST |
 | bob-cli | [`cfc1218`](https://github.com/bobs-org/bob-cli/commit/cfc1218dd06c346945f15dd8c537b6811b588cda) | feat(highlights): add Audible identity layer | [bob-cli-w0.2](bob-cli-w0.2.md) | 2026-12-08 13:17:58 EST |
 | bob-cli | [`191b8c4`](https://github.com/bobs-org/bob-cli/commit/191b8c49448c4058b4240e55596573de6846ff51) | feat(highlights): add Audible book metadata ladder, chapters, and cover | [bob-cli-w0.3](bob-cli-w0.3.md) | 2026-12-08 14:58:39 EST |
+| bob-cli | [`e114e1b`](https://github.com/bobs-org/bob-cli/commit/e114e1b48e29f427609a588fe5e3b3edc30789e4) | feat(ref)!: add Audible book create route | [bob-cli-w0.5](bob-cli-w0.5.md) | 2026-12-08 16:44:08 EST |
 
 <!-- sase:referenced-by:start -->
 

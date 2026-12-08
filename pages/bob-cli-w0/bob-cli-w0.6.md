@@ -14,7 +14,7 @@ audiobook_ingest: route admitted Audible book URLs from capture jobs and Keep th
 ## Dependencies
 
 - **Blocks:** [bob-cli-w0.10](bob-cli-w0.10.md) ◐ · ⧖ 2026-12-08
-- **Depends on:** [bob-cli-w0.5](bob-cli-w0.5.md) ◐ · ⧖ 2026-12-08
+- **Depends on:** [bob-cli-w0.5](bob-cli-w0.5.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

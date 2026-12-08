@@ -18,7 +18,7 @@ audible_metadata: fetch book metadata from the public catalog API, with product-
 ## Dependencies
 
 - **Depends on:** [bob-cli-w0.2](bob-cli-w0.2.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-w0.5](bob-cli-w0.5.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.5](bob-cli-w0.5.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w0.7](bob-cli-w0.7.md) ◐ · ⧖ 2026-12-08
 
 ## Agents
@@ -32,3 +32,15 @@ audible_metadata: fetch book metadata from the public catalog API, with product-
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`191b8c4`](https://github.com/bobs-org/bob-cli/commit/191b8c49448c4058b4240e55596573de6846ff51) | feat(highlights): add Audible book metadata ladder, chapters, and cover | [bob-cli-w0.3](bob-cli-w0.3.md) | 2026-12-08 14:58:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md
+
+<!-- sase:referenced-by:end -->

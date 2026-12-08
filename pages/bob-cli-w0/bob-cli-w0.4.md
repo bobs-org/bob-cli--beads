@@ -17,7 +17,7 @@ dossier_render: teach web_clip_render.py the `audiobook` payload kind, meaning c
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w0.5](bob-cli-w0.5.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.5](bob-cli-w0.5.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
