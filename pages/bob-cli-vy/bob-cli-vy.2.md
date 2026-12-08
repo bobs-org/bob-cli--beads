@@ -19,7 +19,7 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 4 |
+| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 5 |
 
 ## Commits
 
@@ -29,6 +29,7 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 | bob-mac-capture | [`bob-mac-capture@06f4d01`](https://github.com/bobs-org/bob-mac-capture/commit/06f4d0174757e1f0c014313a9e5f0afc7ad43558) | feat(capture): add copy task text submit action | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:28:10 EST |
 | bob-mac-capture | [`bob-mac-capture@6dcdd97`](https://github.com/bobs-org/bob-mac-capture/commit/6dcdd9728b8cac9392b95456657c12eee1fd0d97) | fix(capture): correct copy-text test argument order | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:43:51 EST |
 | bob-mac-capture | [`bob-mac-capture@bbe281f`](https://github.com/bobs-org/bob-mac-capture/commit/bbe281f624b923b58ae7940dde6ce258b0eab199) | fix(mac-capture): make copy text sequence test discoverable | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 14:05:54 EST |
+| bob-mac-capture | [`bob-mac-capture@0052e88`](https://github.com/bobs-org/bob-mac-capture/commit/0052e88aeafef13c91a82123aa1b84bb5a1650ca) | test(mac-capture): fix async helper in test closure | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 15:09:25 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -37,6 +38,7 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vy.2--1][1] | Need the assigned phase scope, design file, and prior work notes before finishing verification | 1 |
+| read-by | [agent:bob-cli-vy.2--2][1] | Review assigned phase scope, prior notes, and completion criteria after verification failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md
 
