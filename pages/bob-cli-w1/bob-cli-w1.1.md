@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-w1](README.md) / bob-cli-w1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8n.plan.md) · **Assignee:** `bob-cli-w1.1` · **Size:** medium
-**Created:** 2026-12-08 14:29:05 EST
+**Created:** 2026-12-08 14:29:05 EST · **Closed:** 2026-12-08 15:56:41 EST
 **Plan:** [202612/hide\_tag\_note\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md)
 
 ## Description
 
 hide-core: add one crate-wide #hide note predicate and a line-based pass that drops tagged subtrees, counts roots, never touches tasks, and removes emptied Notes sections, pinned by a shared vector fixture and property tests.
+
+## Notes
+
+[2026-12-08T20:56:41Z · bob-cli-w1.1--3] hide-core verified: shared #hide predicate and subtree pass with vector fixture and property tests. cargo fmt --check passes. Full just check clippy phase Finished with no errors (5m40s); test-phase rustc got SIGTERM signal 15 with no code diagnostics (environmental, both lib and lib-test). Targeted rerun green: cargo test -p bob-obsidian --lib native::markdown::hidden_notes, 5 passed; incremental clippy on lib+tests for collapsible_if/question_mark exits 0. epic-symbols reports no entries; no Justfile changes to re-key. Glossary note-bullet edit preserved; tree left uncommitted for host.
 
 ## Dependencies
 

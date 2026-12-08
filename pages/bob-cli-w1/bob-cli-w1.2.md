@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-w1](README.md) / bob-cli-w1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8n.plan.md) · **Assignee:** `bob-cli-w1.2` · **Size:** small
-**Created:** 2026-12-08 14:29:06 EST
+**Created:** 2026-12-08 14:29:06 EST · **Closed:** 2026-12-08 16:24:18 EST
 **Plan:** [202612/hide\_tag\_note\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md)
 
 ## Description
 
 edition-masthead: fix note.lua so bob-omitted renders without bob-stats, give Album, Track, and Record editions one shared omitted builder, and keep bookkeeping counters in the dry-run line only.
+
+## Notes
+
+[2026-12-08T21:24:18Z · bob-cli-w1.2] edition-masthead done: note.lua renders bob-omitted without bob-stats; shared masthead/dry-run omitted helpers with per-member legacy_omitted summed over printed records for Album/Track/Record; dry-run omitted lines now print for all three kinds; docs updated; 262 note_snapshot + 1402 highlights_ref lib tests pass, just lint and docs-check green, 5 album goldens + contract fixture regenerated
 
 ## Dependencies
 
@@ -19,4 +23,10 @@ edition-masthead: fix note.lua so bob-omitted renders without bob-stats, give Al
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md) | [bob-cli-w1.2](bob-cli-w1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md) | [bob-cli-w1.2](bob-cli-w1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`64c8199`](https://github.com/bobs-org/bob-cli/commit/64c8199bc34fe703bc14d2a62f3b12b9b3e0b003) | feat(highlights): report bob-omitted independently of bob-stats | [bob-cli-w1.2](bob-cli-w1.2.md) | 2026-12-08 16:26:06 EST |

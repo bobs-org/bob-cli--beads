@@ -27,8 +27,8 @@ A record note bullet tagged #hide stays in its record but drops, with its whole 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-w1.1](bob-cli-w1.1.md) | Shared hidden-note predicate and subtree pass | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
-| [bob-cli-w1.2](bob-cli-w1.2.md) | Make the edition omitted line print on every record-bearing edition | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w1.1](bob-cli-w1.1.md) | Shared hidden-note predicate and subtree pass | ✓ closed | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w1.2](bob-cli-w1.2.md) | Make the edition omitted line print on every record-bearing edition | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.3](bob-cli-w1.3.md) | Accept #hide on record note lines in bob capture | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.4](bob-cli-w1.4.md) | Hide notes in bob ref create editions and add --show-hidden | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
 | [bob-cli-w1.5](bob-cli-w1.5.md) | Carry the hidden-note count into the reference note | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
@@ -39,8 +39,8 @@ A record note bullet tagged #hide stays in its record but drops, with its whole 
 ```mermaid
 flowchart TD
     n0["bob-cli-w1: Hide #hide note bullets from album tracks and reading editions [in_progress]"]
-    n1["bob-cli-w1.1: Shared hidden-note predicate and subtree pass [in_progress]"]
-    n2["bob-cli-w1.2: Make the edition omitted line print on every record-bearing edition [in_progress]"]
+    n1["bob-cli-w1.1: Shared hidden-note predicate and subtree pass [closed]"]
+    n2["bob-cli-w1.2: Make the edition omitted line print on every record-bearing edition [closed]"]
     n3["bob-cli-w1.3: Accept #hide on record note lines in bob capture [closed]"]
     n4["bob-cli-w1.4: Hide notes in bob ref create editions and add --show-hidden [in_progress]"]
     n5["bob-cli-w1.5: Carry the hidden-note count into the reference note [in_progress]"]
@@ -63,7 +63,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.1.md) | [bob-cli-w1.1](bob-cli-w1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-w1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md) | [bob-cli-w1.2](bob-cli-w1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md) | [bob-cli-w1.2](bob-cli-w1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.3/README.md) | [bob-cli-w1.3](bob-cli-w1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.4/README.md) | [bob-cli-w1.4](bob-cli-w1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.5/README.md) | [bob-cli-w1.5](bob-cli-w1.5.md) | 0 |
@@ -75,3 +75,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9ca9e2e`](https://github.com/bobs-org/bob-cli/commit/9ca9e2e17ab30dfffad65bc3bea9202b4ed7f901) | feat(capture): accept #hide on record note lines | [bob-cli-w1.3](bob-cli-w1.3.md) | 2026-12-08 15:27:12 EST |
+| bob-cli | [`64c8199`](https://github.com/bobs-org/bob-cli/commit/64c8199bc34fe703bc14d2a62f3b12b9b3e0b003) | feat(highlights): report bob-omitted independently of bob-stats | [bob-cli-w1.2](bob-cli-w1.2.md) | 2026-12-08 16:26:06 EST |
