@@ -23,7 +23,7 @@ edition-hiding: run the shared pass on every edition record body before density,
 
 - **Depends on:** [bob-cli-w1.1](bob-cli-w1.1.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-w1.2](bob-cli-w1.2.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-w1.5](bob-cli-w1.5.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w1.5](bob-cli-w1.5.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ◐ · ⧖ 2026-12-08
 
 ## Agents
@@ -37,3 +37,15 @@ edition-hiding: run the shared pass on every edition record body before density,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`36ef626`](https://github.com/bobs-org/bob-cli/commit/36ef6260eb04a8129142e820fd826a0c4f4ad296) | feat(hide): hide tagged notes in bob ref create editions | [bob-cli-w1.4](bob-cli-w1.4.md) | 2026-12-08 18:01:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.4][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.4/README.md
+
+<!-- sase:referenced-by:end -->

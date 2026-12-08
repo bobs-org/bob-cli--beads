@@ -36,6 +36,8 @@ cargo test -p bob-obsidian --lib hide_is_accepted_only_as_a_whole_tag failed det
 
 just docs-check also failed with generated drift on docs/reference/glossary.md (run just docs-gen). That page is generated from the glossary memory web; neither the audible-search stitch nor the audiobook create-route commit touched it. w1 authorized glossary:note-bullet, so this drift is likely the same epic's memory update without a regenerated page.
 
+[2026-12-08T23:51:06Z · bob-cli-w1.5--1] DISCOVERED ISSUE: corroboration from bob-cli-w1.5 just check recovery — hide_is_accepted_only_as_a_whole_tag_on_record_note_lines and record_hide_note_tags_are_not_task_type_spans_or_completions still fail identically on a clean tree (stash of hidden_notes work) and with that work applied. Nested #hide is not on lines[0]; update path is CaptureKind::RecordUpdate not RecordNote. No task bead found.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -44,7 +46,7 @@ just docs-check also failed with generated drift on docs/reference/glossary.md (
 | [bob-cli-w1.2](bob-cli-w1.2.md) | Make the edition omitted line print on every record-bearing edition | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.3](bob-cli-w1.3.md) | Accept #hide on record note lines in bob capture | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.4](bob-cli-w1.4.md) | Hide notes in bob ref create editions and add --show-hidden | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-w1.5](bob-cli-w1.5.md) | Carry the hidden-note count into the reference note | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w1.5](bob-cli-w1.5.md) | Carry the hidden-note count into the reference note | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.6](bob-cli-w1.6.md) | Hide notes in stored album tracks | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
 
 ## Lineage
@@ -56,7 +58,7 @@ flowchart TD
     n2["bob-cli-w1.2: Make the edition omitted line print on every record-bearing edition [closed]"]
     n3["bob-cli-w1.3: Accept #hide on record note lines in bob capture [closed]"]
     n4["bob-cli-w1.4: Hide notes in bob ref create editions and add --show-hidden [closed]"]
-    n5["bob-cli-w1.5: Carry the hidden-note count into the reference note [in_progress]"]
+    n5["bob-cli-w1.5: Carry the hidden-note count into the reference note [closed]"]
     n6["bob-cli-w1.6: Hide notes in stored album tracks [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -79,7 +81,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.2/README.md) | [bob-cli-w1.2](bob-cli-w1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.3/README.md) | [bob-cli-w1.3](bob-cli-w1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.4/README.md) | [bob-cli-w1.4](bob-cli-w1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.5/README.md) | [bob-cli-w1.5](bob-cli-w1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md) | [bob-cli-w1.5](bob-cli-w1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md) | [bob-cli-w1.6](bob-cli-w1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.land/README.md) | [bob-cli-w1](README.md) | 0 |
 
@@ -91,3 +93,4 @@ flowchart TD
 | bob-cli | [`64c8199`](https://github.com/bobs-org/bob-cli/commit/64c8199bc34fe703bc14d2a62f3b12b9b3e0b003) | feat(highlights): report bob-omitted independently of bob-stats | [bob-cli-w1.2](bob-cli-w1.2.md) | 2026-12-08 16:26:06 EST |
 | bob-cli | [`10005b1`](https://github.com/bobs-org/bob-cli/commit/10005b1f8c9404acb937743f5a89e7981fd0e465) | feat(hide): add shared #hide note predicate and subtree pass | [bob-cli-w1.1](bob-cli-w1.1.md) | 2026-12-08 16:29:14 EST |
 | bob-cli | [`36ef626`](https://github.com/bobs-org/bob-cli/commit/36ef6260eb04a8129142e820fd826a0c4f4ad296) | feat(hide): hide tagged notes in bob ref create editions | [bob-cli-w1.4](bob-cli-w1.4.md) | 2026-12-08 18:01:29 EST |
+| bob-cli | [`54c74a6`](https://github.com/bobs-org/bob-cli/commit/54c74a6ef843338e42820a805c053256d03f9169) | feat(hide): stamp hidden\_notes on vault-note markers | [bob-cli-w1.5](bob-cli-w1.5.md) | 2026-12-08 18:58:28 EST |
