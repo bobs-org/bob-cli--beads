@@ -28,10 +28,11 @@ dependency-gestures-prompt: add the picker's mint-confirm stage pre-filled with 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`aab29d2`](https://github.com/bobs-org/bob-cli/commit/aab29d2a014e5a96c7dc98b5daf3349a2aa3fc7c) | docs(task-dependencies): document mint-confirm for Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:31:52 EST |
+| bob-plugins | [`bob-plugins@b8ead91`](https://github.com/bobs-org/bob-plugins/commit/b8ead91057723f938a918267e5607425713d1c23) | feat(navigation-hotkeys): prompt before minting ids on Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:32:21 EST |
