@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / [bob-cli-vy](README.md) / bob-cli-vy.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i5.md) · **Assignee:** `bob-cli-vy.2` · **Size:** medium
 **Created:** 2026-12-08 11:02:18 EST
 **Plan:** [202612/capture\_copy\_task\_text.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md)
@@ -10,6 +10,10 @@
 ## Description
 
 mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy intent that survives choice cards, then write bob's copy_text strings to the pasteboard, with docs, tests, and macOS CI.
+
+## Notes
+
+[2026-12-08T22:28:34Z · bob-cli-vy.2--9] All five gates passed: Scripts/docs-check.sh, Athena just portable-check, Mac Scripts/bundle.sh, Mac Scripts/typecheck-tests.sh, and Scripts/macos-ci-check (CI run 48170080395, snapshot e1a02f16a1bec37458a9335e501208d55f988f6d).
 
 ## Dependencies
 
@@ -39,6 +43,7 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vy.2--1][1] | Need the assigned phase scope, design file, and prior work notes before finishing verification | 1 |
 | read-by | [agent:bob-cli-vy.2--2][1] | Review assigned phase scope, prior notes, and completion criteria after verification failure | 1 |
+| read-by | [agent:bob-cli-vy.2--4][1] | Check phase scope and remaining symbols before completing its required gates | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md
 
