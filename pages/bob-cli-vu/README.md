@@ -17,7 +17,7 @@
 | related | file:explicit:3376c692993a264dbaeeb745 | attached via sase artifact create --bead |
 | related | file:explicit:3b020387628076d7a6769b8d | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prompt_before_minting_task_ids.md
 
@@ -65,7 +65,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 3 |
 
 ## Commits
 
@@ -78,6 +78,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
 | bob-plugins | [`bob-plugins@461e8c1`](https://github.com/bobs-org/bob-plugins/commit/461e8c1e95430e34b5e2e8ab4519c0bc446771fd) | fix(navigation): revalidate mint-confirm writes | [bob-cli-vu](README.md) | 2026-12-08 10:45:29 EST |
 | bob-plugins | [`bob-plugins@ddda50a`](https://github.com/bobs-org/bob-plugins/commit/ddda50aae9fce3f6e3841f5120d78f8c1f4b55ac) | fix(navigation): unlock mint-confirm prompt acceptance | [bob-cli-vu](README.md) | 2026-12-08 10:56:39 EST |
+| bob-plugins | [`bob-plugins@8eff0b1`](https://github.com/bobs-org/bob-plugins/commit/8eff0b1212b9ace71211a66cd3a5a112b38d15dd) | fix(navigation): verify rendered mint-confirm prompts | [bob-cli-vu](README.md) | 2026-12-08 11:08:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -87,8 +88,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vu.1][1] | need epic context | 1 |
 | read-by | [agent:bob-cli-vu.2][2] | Need parent epic DECISIONS and status | 1 |
+| read-by | [agent:bob-cli-vu.land--1][3] | Review the approved mint-confirm epic and its current closeout state. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md
 
 <!-- sase:referenced-by:end -->

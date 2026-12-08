@@ -45,8 +45,10 @@ dependency-gestures-prompt: add the picker's mint-confirm stage pre-filled with 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vu.2][1] | Need the phase scope, design file, and DECISIONS before finishing remaining tests and close | 5 |
 | read-by | [agent:bob-cli-vu.3][2] | Check phase 2 landed work and remaining relation seam | 1 |
+| read-by | [agent:bob-cli-vu.land--1][3] | Re-read every phase and notes before final epic closeout. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md
 
 <!-- sase:referenced-by:end -->
