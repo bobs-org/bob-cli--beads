@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ref_reparent_obsidian_gestures.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 12 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
@@ -45,7 +45,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 18 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 19 |
 
 ## Commits
 
@@ -69,6 +69,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | bob-plugins | [`bob-plugins@468c5b5`](https://github.com/bobs-org/bob-plugins/commit/468c5b5248acca0295e09d18514c05aa7d0e7f3d) | test(refs): isolate YAML acceptance flow lifecycle | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:42:54 EST |
 | bob-plugins | [`bob-plugins@edaa546`](https://github.com/bobs-org/bob-plugins/commit/edaa54652ce89dab6c1c93a32f0164c4e8ced146) | test(refs): return scalar modal state in acceptance flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 18:01:53 EST |
 | bob-plugins | [`bob-plugins@09c48c7`](https://github.com/bobs-org/bob-plugins/commit/09c48c7698ba6026970d3268595fde18e923e15e) | fix(refs): refuse reparent with conflicting open panes | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 18:54:38 EST |
+| bob-plugins | [`bob-plugins@01a9174`](https://github.com/bobs-org/bob-plugins/commit/01a917470c7107a23800f82fa4a1c0266d6caf28) | test(refs): verify open pane conflicts through picker creation | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 19:17:07 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -88,6 +89,7 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | read-by | [agent:bob-cli-vg.6.1.land--e][2] | Review epic acceptance and closeout obligations after the monitored validation failure | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--f][2] | Inspect phase ownership, linked plan, and current evidence while the gate runs. | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land--i][2] | Inspect epic status, linked plan, and existing integrated-validation notes before final closure | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--k][2] | Inspect the assigned epic status and linked plan before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
