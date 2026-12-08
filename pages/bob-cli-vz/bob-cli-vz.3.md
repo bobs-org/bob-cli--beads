@@ -20,4 +20,10 @@ mac-core: CaptureCore models, the gkeep-status client lane, refresh policy, Keep
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.3/README.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@de1b652`](https://github.com/bobs-org/bob-mac-capture/commit/de1b652684a429250a94d6cee19b7b5d0ae9c8c5) | feat(mac-capture): Keep status decode, client lane, policy, tone, and presentation | [bob-cli-vz.3](bob-cli-vz.3.md) | 2026-12-08 12:36:45 EST |

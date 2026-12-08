@@ -31,3 +31,15 @@ bob-indicator: add the additive keep.indicator block to bob gkeep status JSON, K
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`880368e`](https://github.com/bobs-org/bob-cli/commit/880368ed97e37195524fcdffedb7429dd7dd2e28) | feat(gkeep): add keep.indicator to status JSON | [bob-cli-vz.1](bob-cli-vz.1.md) | 2026-12-08 11:54:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-vz.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md
+
+<!-- sase:referenced-by:end -->
