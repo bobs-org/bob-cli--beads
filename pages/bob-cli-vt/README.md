@@ -1,0 +1,50 @@
+# Bead: bob-cli-vt — Copy card: copy the bullet's link with B
+
+[Bead Pages](../README.md) / bob-cli-vt
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1l6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1l6.md) · **Assignee:** `bob-cli-vt.land`
+**Created:** 2026-12-08 06:53:33 EST
+**Plan:** [202612/copy\_card\_bullet\_link.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/copy_card_bullet_link.md)
+
+## Description
+
+Cmd+Y then B copies the canonical block link of the list item under the cursor (bank rows, notebook notes, note bullets under tasks), and a note bullet with no ID is named through the pre-filled Block ID prompt and copied in one gesture, without disturbing any existing Copy card key, row, or invariant.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-vt.1](bob-cli-vt.1.md) | The B Bullet link row (read-only) | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-vt.2](bob-cli-vt.2.md) | block-id-prompt api.blockIdNaming v1 | ✓ closed | small | 2026-12-08 | 1 | 1 |
+| [bob-cli-vt.3](bob-cli-vt.3.md) | B names a bare note bullet, then copies | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-vt: Copy card: copy the bullet's link with B [in_progress]"]
+    n1["bob-cli-vt.1: The B Bullet link row (read-only) [in_progress]"]
+    n2["bob-cli-vt.2: block-id-prompt api.blockIdNaming v1 [closed]"]
+    n3["bob-cli-vt.3: B names a bare note bullet, then copies [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n1 -.-> n3
+    n2 -.-> n3
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.1/README.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-vt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md) | [bob-cli-vt.2](bob-cli-vt.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-vt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.land/README.md) | [bob-cli-vt](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@874b569`](https://github.com/bobs-org/bob-plugins/commit/874b5692563e837f0409a175f66611b56acf8595) | feat(block-id-prompt): add api.blockIdNaming v1 nameLine prompt | [bob-cli-vt.2](bob-cli-vt.2.md) | 2026-12-08 07:11:25 EST |
