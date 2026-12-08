@@ -28,7 +28,7 @@ Command-Shift-Return in the capture panel captures the draft like Return, refuse
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vy.1](bob-cli-vy.1.md) | bob capture -y/--copy-text contract and Bryan's config key | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vy.2](bob-cli-vy.2.md) | Bob Mac Capture binds Command-Shift-Return to submit and copy | ◐ in_progress | medium | 2026-12-08 | 1 | 2 |
+| [bob-cli-vy.2](bob-cli-vy.2.md) | Bob Mac Capture binds Command-Shift-Return to submit and copy | ◐ in_progress | medium | 2026-12-08 | 1 | 3 |
 
 ## Lineage
 
@@ -47,7 +47,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vy.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md) | [bob-cli-vy.1](bob-cli-vy.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 2 |
+| [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 3 |
 | [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.land/README.md) | [bob-cli-vy](README.md) | 0 |
 
 ## Commits
@@ -57,3 +57,4 @@ flowchart TD
 | bob-cli | [`36daa4e`](https://github.com/bobs-org/bob-cli/commit/36daa4eb89d560375480bf315ffd255072ce1927) | feat(capture): add -y/--copy-text and capture.copy\_template | [bob-cli-vy.1](bob-cli-vy.1.md) | 2026-12-08 12:37:48 EST |
 | bob-cli | [`982ae29`](https://github.com/bobs-org/bob-cli/commit/982ae298aacb8bf229265f8264507dfcc1dffc14) | docs(mac-capture): link copy task text reference | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:27:35 EST |
 | bob-mac-capture | [`bob-mac-capture@06f4d01`](https://github.com/bobs-org/bob-mac-capture/commit/06f4d0174757e1f0c014313a9e5f0afc7ad43558) | feat(capture): add copy task text submit action | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:28:10 EST |
+| bob-mac-capture | [`bob-mac-capture@6dcdd97`](https://github.com/bobs-org/bob-mac-capture/commit/6dcdd9728b8cac9392b95456657c12eee1fd0d97) | fix(capture): correct copy-text test argument order | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 13:43:51 EST |
