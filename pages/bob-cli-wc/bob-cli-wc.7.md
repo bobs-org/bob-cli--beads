@@ -14,7 +14,7 @@ mac-record-capture: render bob's `record_ref`, `record_tag`, and `record_section
 ## Dependencies
 
 - **Depends on:** [bob-cli-wc.5](bob-cli-wc.5.md) ✓ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-wc.6](bob-cli-wc.6.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wc.6](bob-cli-wc.6.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

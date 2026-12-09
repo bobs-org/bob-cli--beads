@@ -20,7 +20,7 @@ record-ref-completion: claim `record_ref` for `+` on record note text before tas
 ## Dependencies
 
 - **Depends on:** [bob-cli-wc.4](bob-cli-wc.4.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wc.6](bob-cli-wc.6.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.6](bob-cli-wc.6.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ◐ · ⧖ 2026-12-09
 
 ## Agents
@@ -34,3 +34,15 @@ record-ref-completion: claim `record_ref` for `+` on record note text before tas
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`21d00ce`](https://github.com/bobs-org/bob-cli/commit/21d00ce37be8bbcabb8579f1cd4df144a26d7660) | feat(capture): claim record\_ref for + on record note text | [bob-cli-wc.5](bob-cli-wc.5.md) | 2026-12-09 15:08:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wc.5][1] | notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.5/README.md
+
+<!-- sase:referenced-by:end -->
