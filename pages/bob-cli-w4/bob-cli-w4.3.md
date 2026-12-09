@@ -30,3 +30,15 @@ coverage-parity-test: in bob-cli, classify every authored property-card key fami
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`965e61c`](https://github.com/bobs-org/bob-cli/commit/965e61c3b64590ad4bee7344128cfd538dbbefee) | feat(props): guard authored editor coverage | [bob-cli-w4.3](bob-cli-w4.3.md) | 2026-12-09 09:05:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w4.3][1] | Need the phase scope, prior notes, and design file before completing assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md
+
+<!-- sase:referenced-by:end -->
