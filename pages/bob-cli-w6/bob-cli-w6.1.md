@@ -17,7 +17,7 @@ inbox-facts: add `is_inbox` to every `capture-targets` row; drop inbox rows from
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w6.2](bob-cli-w6.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-w6.2](bob-cli-w6.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -30,3 +30,15 @@ inbox-facts: add `is_inbox` to every `capture-targets` row; drop inbox rows from
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c3340e0`](https://github.com/bobs-org/bob-cli/commit/c3340e0440c9f59d93f4f09ddb7b52497025c0a4) | feat(capture): expose inbox facts and rank reference routes | [bob-cli-w6.1](bob-cli-w6.1.md) | 2026-12-09 10:42:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w6.1][1] | Need the phase scope, design file, epic decisions, and prior phase notes before continuing the reserved work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md
+
+<!-- sase:referenced-by:end -->

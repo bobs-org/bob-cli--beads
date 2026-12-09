@@ -13,7 +13,7 @@ ref-refusal: refuse the whole batch in the capture planner when a ref item would
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-w6.2](bob-cli-w6.2.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-w6.2](bob-cli-w6.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
