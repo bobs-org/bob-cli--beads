@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.4/README.md) | [bob-cli-w1.4](bob-cli-w1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md) | [bob-cli-w1.5](bob-cli-w1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md) | [bob-cli-w1.6](bob-cli-w1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.land/README.md) | [bob-cli-w1](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.land/README.md) | [bob-cli-w1](README.md) | 2 |
 
 ## Commits
 
@@ -109,6 +109,7 @@ flowchart TD
 | bob-cli | [`54c74a6`](https://github.com/bobs-org/bob-cli/commit/54c74a6ef843338e42820a805c053256d03f9169) | feat(hide): stamp hidden\_notes on vault-note markers | [bob-cli-w1.5](bob-cli-w1.5.md) | 2026-12-08 18:58:28 EST |
 | bob-cli | [`9c46f81`](https://github.com/bobs-org/bob-cli/commit/9c46f8192d878c989c489496690b78e41ce9cc92) | feat(albums): hide #hide note subtrees on album track sync | [bob-cli-w1.6](bob-cli-w1.6.md) | 2026-12-08 19:08:04 EST |
 | bob-cli | [`2e4c932`](https://github.com/bobs-org/bob-cli/commit/2e4c932e0f4d6049f63ab0c39724d8ffc86cba3d) | fix(hide): keep task-block notes visible and repair #hide capture tests | [bob-cli-w1](README.md) | 2026-12-08 20:02:58 EST |
+| bob-cli--plans | [`bob-cli--plans@12872dc`](https://github.com/bobs-org/bob-cli--plans/commit/12872dcddd9849a1d98c5cc18ae0662703899044) | chore(plans): mark hide\_tag\_note\_bullets done | [bob-cli-w1](README.md) | 2026-12-08 20:03:33 EST |
 
 <!-- sase:referenced-by:start -->
 
