@@ -24,7 +24,7 @@ edition-hiding: run the shared pass on every edition record body before density,
 - **Depends on:** [bob-cli-w1.1](bob-cli-w1.1.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-w1.2](bob-cli-w1.2.md) ✓ · ⧖ 2026-12-08
 - **Blocks:** [bob-cli-w1.5](bob-cli-w1.5.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

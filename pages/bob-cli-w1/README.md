@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/hide_tag_note_bullets.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md
 
 <!-- sase:links:end -->
@@ -47,7 +49,7 @@ just docs-check also failed with generated drift on docs/reference/glossary.md (
 | [bob-cli-w1.3](bob-cli-w1.3.md) | Accept #hide on record note lines in bob capture | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.4](bob-cli-w1.4.md) | Hide notes in bob ref create editions and add --show-hidden | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w1.5](bob-cli-w1.5.md) | Carry the hidden-note count into the reference note | ✓ closed | small | 2026-12-08 | 1 | 1 |
-| [bob-cli-w1.6](bob-cli-w1.6.md) | Hide notes in stored album tracks | ◐ in_progress | medium | 2026-12-08 | 1 | 0 |
+| [bob-cli-w1.6](bob-cli-w1.6.md) | Hide notes in stored album tracks | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 
 ## Lineage
 
@@ -59,7 +61,7 @@ flowchart TD
     n3["bob-cli-w1.3: Accept #hide on record note lines in bob capture [closed]"]
     n4["bob-cli-w1.4: Hide notes in bob ref create editions and add --show-hidden [closed]"]
     n5["bob-cli-w1.5: Carry the hidden-note count into the reference note [closed]"]
-    n6["bob-cli-w1.6: Hide notes in stored album tracks [in_progress]"]
+    n6["bob-cli-w1.6: Hide notes in stored album tracks [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -82,7 +84,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.3/README.md) | [bob-cli-w1.3](bob-cli-w1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.4/README.md) | [bob-cli-w1.4](bob-cli-w1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md) | [bob-cli-w1.5](bob-cli-w1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md) | [bob-cli-w1.6](bob-cli-w1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md) | [bob-cli-w1.6](bob-cli-w1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.land/README.md) | [bob-cli-w1](README.md) | 0 |
 
 ## Commits
@@ -94,3 +96,16 @@ flowchart TD
 | bob-cli | [`10005b1`](https://github.com/bobs-org/bob-cli/commit/10005b1f8c9404acb937743f5a89e7981fd0e465) | feat(hide): add shared #hide note predicate and subtree pass | [bob-cli-w1.1](bob-cli-w1.1.md) | 2026-12-08 16:29:14 EST |
 | bob-cli | [`36ef626`](https://github.com/bobs-org/bob-cli/commit/36ef6260eb04a8129142e820fd826a0c4f4ad296) | feat(hide): hide tagged notes in bob ref create editions | [bob-cli-w1.4](bob-cli-w1.4.md) | 2026-12-08 18:01:29 EST |
 | bob-cli | [`54c74a6`](https://github.com/bobs-org/bob-cli/commit/54c74a6ef843338e42820a805c053256d03f9169) | feat(hide): stamp hidden\_notes on vault-note markers | [bob-cli-w1.5](bob-cli-w1.5.md) | 2026-12-08 18:58:28 EST |
+| bob-cli | [`9c46f81`](https://github.com/bobs-org/bob-cli/commit/9c46f8192d878c989c489496690b78e41ce9cc92) | feat(albums): hide #hide note subtrees on album track sync | [bob-cli-w1.6](bob-cli-w1.6.md) | 2026-12-08 19:08:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.5--1][1] | Need epic phases to see who owns capture-language hide tests | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md
+
+<!-- sase:referenced-by:end -->

@@ -34,3 +34,15 @@ ref-note-count: stamp a hidden_notes marker extra when hiding removed notes, reg
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`54c74a6`](https://github.com/bobs-org/bob-cli/commit/54c74a6ef843338e42820a805c053256d03f9169) | feat(hide): stamp hidden\_notes on vault-note markers | [bob-cli-w1.5](bob-cli-w1.5.md) | 2026-12-08 18:58:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.5--1][1] | Need phase scope, notes, and whether earlier work landed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md
+
+<!-- sase:referenced-by:end -->

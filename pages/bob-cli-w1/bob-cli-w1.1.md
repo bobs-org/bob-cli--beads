@@ -18,7 +18,7 @@ hide-core: add one crate-wide #hide note predicate and a line-based pass that dr
 ## Dependencies
 
 - **Blocks:** [bob-cli-w1.4](bob-cli-w1.4.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w1.6](bob-cli-w1.6.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 
