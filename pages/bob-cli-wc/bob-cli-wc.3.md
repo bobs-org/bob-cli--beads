@@ -13,7 +13,7 @@ links-cabinet: add the derived `links` cabinet kind to record cards (new extras 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wc.2](bob-cli-wc.2.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wc.2](bob-cli-wc.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
