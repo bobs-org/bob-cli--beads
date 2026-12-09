@@ -19,7 +19,13 @@ plugin_surfaces: in bob-plugins, extend the Ref Card byline with narrator and ru
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@b034a10`](https://github.com/bobs-org/bob-plugins/commit/b034a109895dd3f08d338413094e0293d42a0266) | feat(ref-card): show narrator, runtime, and audio-primary Listen | [bob-cli-w0.8](bob-cli-w0.8.md) | 2026-12-08 12:16:46 EST |
 
 <!-- sase:referenced-by:start -->
 

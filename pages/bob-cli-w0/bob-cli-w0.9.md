@@ -19,4 +19,10 @@ mac_surfaces: in bob-mac-capture, show the dossier cover thumbnail for .book row
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.9.md) | [bob-cli-w0.9](bob-cli-w0.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.9.md) | [bob-cli-w0.9](bob-cli-w0.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@f2e3314`](https://github.com/bobs-org/bob-mac-capture/commit/f2e331482f0a721a5411338a2dca983f716572f9) | feat(refs): present audiobook books in Bob Refs | [bob-cli-w0.9](bob-cli-w0.9.md) | 2026-12-08 12:11:41 EST |

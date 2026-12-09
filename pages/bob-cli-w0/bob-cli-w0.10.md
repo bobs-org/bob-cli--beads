@@ -37,3 +37,15 @@ rollout: add the refs.base books branch and upgrade the Phase-0 note in place to
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f13b8a9`](https://github.com/bobs-org/bob-cli/commit/f13b8a9af947f7bbc7293a8dbd557dca28114166) | fix(ref): accept live Audible article\_json in the book renderer | [bob-cli-w0.10](bob-cli-w0.10.md) | 2026-12-08 19:42:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.10--1][1] | Need the phase scope, design, notes, and current status after just check failed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.10.md
+
+<!-- sase:referenced-by:end -->
