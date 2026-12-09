@@ -38,7 +38,9 @@ coverage-parity-test: in bob-cli, classify every authored property-card key fami
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w4.3][1] | Need the phase scope, prior notes, and design file before completing assigned work | 1 |
+| read-by | [agent:bob-cli-w4.4][2] | Need close notes and phase-commit evidence for the coverage decision | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
 
 <!-- sase:referenced-by:end -->

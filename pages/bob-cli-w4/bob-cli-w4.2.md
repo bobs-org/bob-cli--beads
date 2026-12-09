@@ -40,7 +40,9 @@ numbered-toggle: in bob-plugins, add the album_track_numbers_v1 gate, authored-p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w4.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-w4.4][2] | Need close notes and phase-commit evidence for the coverage decision | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
 
 <!-- sase:referenced-by:end -->

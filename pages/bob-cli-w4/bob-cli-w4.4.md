@@ -32,3 +32,15 @@ coverage-decision: write decisions:card-editors-cover-authored-type-fields citin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a77f43f`](https://github.com/bobs-org/bob-cli/commit/a77f43fa1fef55372d5ef517af610af34a50a7ae) | docs(memory): record that card editors cover authored type-specific fields | [bob-cli-w4.4](bob-cli-w4.4.md) | 2026-12-09 09:24:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w4.4][1] | Need notes, evidence, and remaining work before writing the decision | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
+
+<!-- sase:referenced-by:end -->

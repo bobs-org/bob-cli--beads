@@ -42,8 +42,10 @@ schema-kind-gating: in bob-plugins, render bounds only on Number fields as two b
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w4.1][1] | Need notes, history, and whether earlier work already landed | 3 |
 | read-by | [agent:bob-cli-w4.2][2] | dependency check | 1 |
+| read-by | [agent:bob-cli-w4.4][3] | Need close notes and phase-commit evidence for the coverage decision | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
 
 <!-- sase:referenced-by:end -->
