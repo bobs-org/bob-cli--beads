@@ -13,7 +13,7 @@ birth: every books reference is born with a settled book_<id> project, chained #
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.1](bob-cli-wa.1.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.1](bob-cli-wa.1.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.3](bob-cli-wa.3.md) ◐ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.4](bob-cli-wa.4.md) ◐ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.5](bob-cli-wa.5.md) ◐ · ⧖ 2026-12-09
@@ -23,4 +23,4 @@ birth: every books reference is born with a settled book_<id> project, chained #
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2/README.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |

@@ -27,7 +27,7 @@ Every new `books` reference is born with a book project whose `^prj` is the book
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-wa.1](bob-cli-wa.1.md) | Phase outline: book outline model and chapter sources | ◐ in_progress | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-wa.1](bob-cli-wa.1.md) | Phase outline: book outline model and chapter sources | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wa.2](bob-cli-wa.2.md) | Phase birth: book project birth at the shared layer | ◐ in_progress | large | 2026-12-09 | 1 | 0 |
 | [bob-cli-wa.3](bob-cli-wa.3.md) | Phase state: reading state, JSON, and \`bob ref today\` | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-wa.4](bob-cli-wa.4.md) | Phase catalog: Chapters projection upkeep, scan backstop, doctor | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -42,37 +42,50 @@ Every new `books` reference is born with a book project whose `^prj` is the book
 ```mermaid
 flowchart TD
     n0["bob-cli-wa: Books as chaptered projects [in_progress]"]
-    n1["bob-cli-wa.1: Phase outline: book outline model and chapter sources [in_progress]"]
+    n1["bob-cli-wa.1: Phase outline: book outline model and chapter sources [closed]"]
     n2["bob-cli-wa.2: Phase birth: book project birth at the shared layer [in_progress]"]
-    n3["bob-cli-wa.3: Phase state: reading state, JSON, and `bob ref today` [in_progress]"]
-    n4["bob-cli-wa.4: Phase catalog: Chapters projection upkeep, scan backstop, doctor [in_progress]"]
-    n5["bob-cli-wa.5: Phase promotion: overwrite promotion and chapter reconciliation [in_progress]"]
-    n6["bob-cli-wa.6: Phase moves: reparent and rename book branches [in_progress]"]
-    n7["bob-cli-wa.7: Phase plugins: Chapters cabinet and queue kickers (bob-plugins) [in_progress]"]
-    n8["bob-cli-wa.8: Phase docs: contract docs and glossary [in_progress]"]
-    n9["bob-cli-wa.9: Phase verify: live verification in the vault [in_progress]"]
+    n3["bob-cli-wa.2.1: Book project birth at the shared reference layer [in_progress]"]
+    n4["bob-cli-wa.2.1.1: Durable book birth inputs and chapter source storage [closed]"]
+    n5["bob-cli-wa.2.1.2: Settled book project and reference catalog planning [in_progress]"]
+    n6["bob-cli-wa.2.1.3: Shared guarded book birth execution [in_progress]"]
+    n7["bob-cli-wa.2.1.4: Book creation flags, complete previews, and acceptance [in_progress]"]
+    n8["bob-cli-wa.3: Phase state: reading state, JSON, and `bob ref today` [in_progress]"]
+    n9["bob-cli-wa.4: Phase catalog: Chapters projection upkeep, scan backstop, doctor [in_progress]"]
+    n10["bob-cli-wa.5: Phase promotion: overwrite promotion and chapter reconciliation [in_progress]"]
+    n11["bob-cli-wa.6: Phase moves: reparent and rename book branches [in_progress]"]
+    n12["bob-cli-wa.7: Phase plugins: Chapters cabinet and queue kickers (bob-plugins) [in_progress]"]
+    n13["bob-cli-wa.8: Phase docs: contract docs and glossary [in_progress]"]
+    n14["bob-cli-wa.9: Phase verify: live verification in the vault [in_progress]"]
     n0 --> n1
     n0 --> n2
-    n0 --> n3
-    n0 --> n4
-    n0 --> n5
-    n0 --> n6
-    n0 --> n7
+    n2 --> n3
+    n3 --> n4
+    n3 --> n5
+    n3 --> n6
+    n3 --> n7
     n0 --> n8
     n0 --> n9
+    n0 --> n10
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n0 --> n14
     n1 -.-> n2
-    n2 -.-> n3
-    n2 -.-> n4
-    n2 -.-> n5
-    n2 -.-> n6
-    n3 -.-> n7
-    n3 -.-> n8
-    n4 -.-> n7
-    n4 -.-> n8
-    n5 -.-> n8
-    n6 -.-> n8
-    n7 -.-> n8
-    n8 -.-> n9
+    n2 -.-> n8
+    n2 -.-> n9
+    n2 -.-> n10
+    n2 -.-> n11
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n8 -.-> n12
+    n8 -.-> n13
+    n9 -.-> n12
+    n9 -.-> n13
+    n10 -.-> n13
+    n11 -.-> n13
+    n12 -.-> n13
+    n13 -.-> n14
 ```
 
 ## Agents
@@ -80,7 +93,12 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-wa.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.1.md) | [bob-cli-wa.1](bob-cli-wa.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2/README.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.1/README.md) | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.2/README.md) | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.3/README.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md) | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.land/README.md) | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md) | [bob-cli-wa.3](bob-cli-wa.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.4/README.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5/README.md) | [bob-cli-wa.5](bob-cli-wa.5.md) | 0 |
@@ -95,3 +113,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`fdebac2`](https://github.com/bobs-org/bob-cli/commit/fdebac212e07b1dbb8f6152501dd944ae6816bce) | feat(ref): add book outline model and create dry-run chapter outline | [bob-cli-wa.1](bob-cli-wa.1.md) | 2026-12-09 12:24:35 EST |
+| bob-cli | [`7ff6ccc`](https://github.com/bobs-org/bob-cli/commit/7ff6cccdbeefeb75ec4027901ab2984c5834ebf2) | feat(books): add durable book birth inputs | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 2026-12-09 13:04:17 EST |
