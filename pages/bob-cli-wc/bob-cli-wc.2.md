@@ -1,0 +1,28 @@
+# Bead: bob-cli-wc.2 — Record Link index model (bob-plugins)
+
+[Bead Pages](../README.md) / [bob-cli-wc](README.md) / bob-cli-wc.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6d.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6d.plan.md) · **Assignee:** `bob-cli-wc.2` · **Size:** medium
+**Created:** 2026-12-09 12:07:36 EST
+**Plan:** [202612/record\_ref\_plus\_and\_sections.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_ref_plus_and_sections.md)
+
+## Description
+
+record-link-index: build the synchronous, read-only, same-album Record Link index in bob-ledger-tools with content-aware invalidation and a cold/warm state, plus the Record links rule in bob-cli docs/records.md.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-wc.3](bob-cli-wc.3.md) ◐ · ⧖ 2026-12-09
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-wc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.2.md) | [bob-cli-wc.2](bob-cli-wc.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c2b6b5e`](https://github.com/bobs-org/bob-cli/commit/c2b6b5eb0f8e615d47cf1dfb189793ad881fab0a) | docs(records): document Record Link behavior | [bob-cli-wc.2](bob-cli-wc.2.md) | 2026-12-09 12:54:55 EST |
