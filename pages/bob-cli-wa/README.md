@@ -47,8 +47,8 @@ flowchart TD
     n3["bob-cli-wa.2.1: Book project birth at the shared reference layer [in_progress]"]
     n4["bob-cli-wa.2.1.1: Durable book birth inputs and chapter source storage [closed]"]
     n5["bob-cli-wa.2.1.2: Settled book project and reference catalog planning [closed]"]
-    n6["bob-cli-wa.2.1.3: Shared guarded book birth execution [in_progress]"]
-    n7["bob-cli-wa.2.1.4: Book creation flags, complete previews, and acceptance [in_progress]"]
+    n6["bob-cli-wa.2.1.3: Shared guarded book birth execution [closed]"]
+    n7["bob-cli-wa.2.1.4: Book creation flags, complete previews, and acceptance [closed]"]
     n8["bob-cli-wa.3: Phase state: reading state, JSON, and `bob ref today` [in_progress]"]
     n9["bob-cli-wa.4: Phase catalog: Chapters projection upkeep, scan backstop, doctor [in_progress]"]
     n10["bob-cli-wa.5: Phase promotion: overwrite promotion and chapter reconciliation [in_progress]"]
@@ -97,7 +97,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.1/README.md) | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.2/README.md) | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.3.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md) | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md) | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.land/README.md) | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md) | [bob-cli-wa.3](bob-cli-wa.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.4/README.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 0 |
@@ -116,3 +116,4 @@ flowchart TD
 | bob-cli | [`7ff6ccc`](https://github.com/bobs-org/bob-cli/commit/7ff6cccdbeefeb75ec4027901ab2984c5834ebf2) | feat(books): add durable book birth inputs | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 2026-12-09 13:04:17 EST |
 | bob-cli | [`f757172`](https://github.com/bobs-org/bob-cli/commit/f75717219104cdff2b5040460cb476473c3a17f7) | feat(books): add settled book birth plan and reference catalog | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 2026-12-09 13:42:21 EST |
 | bob-cli | [`bd9dd0c`](https://github.com/bobs-org/bob-cli/commit/bd9dd0cd39a40120ab7faeabf2ff34f91b22be0e) | feat(ref): execute shared guarded book project birth | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 2026-12-09 15:55:59 EST |
+| bob-cli | [`b0a191f`](https://github.com/bobs-org/bob-cli/commit/b0a191f86b84646a41f83ff8a54abadc5bed2838) | feat(ref): add chapters and whole-book birth to ref create | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 2026-12-09 17:54:41 EST |

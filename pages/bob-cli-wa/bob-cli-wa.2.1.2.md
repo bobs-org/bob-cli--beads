@@ -20,7 +20,7 @@ shape: build a pure BookBirthPlan with the project, chapter chain, parent catalo
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
