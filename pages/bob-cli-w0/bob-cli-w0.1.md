@@ -17,7 +17,7 @@ file_the_book: file the purchased edition as a `books` reference from a small au
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w0.10](bob-cli-w0.10.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.10](bob-cli-w0.10.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

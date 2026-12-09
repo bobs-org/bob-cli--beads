@@ -30,7 +30,7 @@ An Audible book link given to `bob ref create`, capture, or Keep files one dedup
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-w0.1](bob-cli-w0.1.md) | File Four Thousand Weeks today from authored Markdown | ✓ closed | small | 2026-12-08 | 1 | 0 |
-| [bob-cli-w0.10](bob-cli-w0.10.md) | refs.base books branch, upgrade the filed book, and live smoke | ◐ in_progress | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.10](bob-cli-w0.10.md) | refs.base books branch, upgrade the filed book, and live smoke | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.2](bob-cli-w0.2.md) | Audible link identity, canonical dedupe, and routing guards | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.3](bob-cli-w0.3.md) | Browserless catalog ladder, chapters, and cover | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.4](bob-cli-w0.4.md) | The audiobook Book Dossier layout in the offline renderer | ✓ closed | medium | 2026-12-08 | 1 | 1 |
@@ -46,7 +46,7 @@ An Audible book link given to `bob ref create`, capture, or Keep files one dedup
 flowchart TD
     n0["bob-cli-w0: Audible books become first-class book references [in_progress]"]
     n1["bob-cli-w0.1: File Four Thousand Weeks today from authored Markdown [closed]"]
-    n2["bob-cli-w0.10: refs.base books branch, upgrade the filed book, and live smoke [in_progress]"]
+    n2["bob-cli-w0.10: refs.base books branch, upgrade the filed book, and live smoke [closed]"]
     n3["bob-cli-w0.2: Audible link identity, canonical dedupe, and routing guards [closed]"]
     n4["bob-cli-w0.3: Browserless catalog ladder, chapters, and cover [closed]"]
     n5["bob-cli-w0.4: The audiobook Book Dossier layout in the offline renderer [closed]"]
@@ -79,7 +79,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.1/README.md) | [bob-cli-w0.1](bob-cli-w0.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-w0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.10/README.md) | [bob-cli-w0.10](bob-cli-w0.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.10.md) | [bob-cli-w0.10](bob-cli-w0.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md) | [bob-cli-w0.2](bob-cli-w0.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md) | [bob-cli-w0.3](bob-cli-w0.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md) | [bob-cli-w0.4](bob-cli-w0.4.md) | 1 |
@@ -100,6 +100,7 @@ flowchart TD
 | bob-cli | [`e114e1b`](https://github.com/bobs-org/bob-cli/commit/e114e1b48e29f427609a588fe5e3b3edc30789e4) | feat(ref)!: add Audible book create route | [bob-cli-w0.5](bob-cli-w0.5.md) | 2026-12-08 16:44:08 EST |
 | bob-cli | [`8101ac9`](https://github.com/bobs-org/bob-cli/commit/8101ac93dbbf8af12df2f1e4110acbd6770a4247) | feat(highlights): add bob audible search for catalog book links | [bob-cli-w0.7](bob-cli-w0.7.md) | 2026-12-08 17:07:40 EST |
 | bob-cli | [`7e1de9f`](https://github.com/bobs-org/bob-cli/commit/7e1de9f5f5bbe32b115d906d3ff32c88129888fb) | feat(ref)!: file Audible books from capture and Keep | [bob-cli-w0.6](bob-cli-w0.6.md) | 2026-12-08 18:32:33 EST |
+| bob-cli | [`f13b8a9`](https://github.com/bobs-org/bob-cli/commit/f13b8a9af947f7bbc7293a8dbd557dca28114166) | fix(ref): accept live Audible article\_json in the book renderer | [bob-cli-w0.10](bob-cli-w0.10.md) | 2026-12-08 19:42:25 EST |
 
 <!-- sase:referenced-by:start -->
 

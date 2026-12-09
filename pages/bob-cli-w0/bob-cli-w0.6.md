@@ -21,7 +21,7 @@ audiobook_ingest: route admitted Audible book URLs from capture jobs and Keep th
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w0.10](bob-cli-w0.10.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-w0.10](bob-cli-w0.10.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-w0.5](bob-cli-w0.5.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
@@ -35,3 +35,15 @@ audiobook_ingest: route admitted Audible book URLs from capture jobs and Keep th
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7e1de9f`](https://github.com/bobs-org/bob-cli/commit/7e1de9f5f5bbe32b115d906d3ff32c88129888fb) | feat(ref)!: file Audible books from capture and Keep | [bob-cli-w0.6](bob-cli-w0.6.md) | 2026-12-08 18:32:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w0.6--1][1] | Need phase scope after just check failure | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.6.md
+
+<!-- sase:referenced-by:end -->
