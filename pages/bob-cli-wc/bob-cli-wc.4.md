@@ -17,7 +17,7 @@ record-ref-grammar: lex `+stem` in record note text, resolve it exact-or-refuse 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wc.5](bob-cli-wc.5.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.5](bob-cli-wc.5.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

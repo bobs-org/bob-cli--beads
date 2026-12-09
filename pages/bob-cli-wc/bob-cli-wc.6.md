@@ -13,7 +13,7 @@ record-section-bullets: make `- #Section` and `- /` on record items open a recor
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wc.5](bob-cli-wc.5.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wc.5](bob-cli-wc.5.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ◐ · ⧖ 2026-12-09
 
 ## Agents
