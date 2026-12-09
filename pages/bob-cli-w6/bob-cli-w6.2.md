@@ -27,6 +27,12 @@ mac-picker: replace the auto-opening File under list with a parent picker opened
 
 [2026-12-09T19:46:06Z · bob-cli-w6.2--7] macos-ci-check SHA 149394f83bf851335ba69ca97af6c79d12224bc0 (run 48381100904) required macOS steps passed: Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall. Prior Athena just portable-check (3258 tests), Mac scratch just typecheck-tests after CaptureFileUnderPanelTests assertion repairs, just docs-check, sase bead epic-symbols bob-cli-w6.2 with no leftovers.
 
+[2026-12-09T20:07:42Z · bob-cli-w6.2--8] Post-push exact-SHA ci.yml run 48390264875 for da24d7626effa03bde620ebb92549e4e2a887c21 cancelled: macos-26 never acquired a hosted runner (~15m queue, runner_name empty, steps=[], billable 0ms, empty logs). Annotation: The job was not acquired by Runner of type hosted even after multiple attempts plus macOS arm64 capacity notice. First master-push miss after green pre-land macos-ci-check 48381100904; sixth consecutive GitHub hosted-runner miss counting the five pre-land snapshots. Retrying watch of the same SHA via gh run rerun; no Swift repair. Phase stays closed.
+
+[2026-12-09T20:55:10Z · bob-cli-w6.2--9] PROPOSED FOLLOW-UP: Add a File-under panel test that Return while live preview is still in flight still opens the parent picker (hold dry-run with FAKE_BOB_CAPTURE_DRY_RUN_DELAY_SECONDS), so the submitAfterLivePreview wait is locked independently of CaptureAliasTipPanelTests.testSubmitBeforeReplyRetiresTipDisplay.
+
+[2026-12-09T20:57:19Z · bob-cli-w6.2--9] Post-push exact-SHA ci.yml run 48390264875 attempt 2 (job 148625480452, runner GitHub Actions 1000010277) failed Test: CaptureAliasTipPanelTests.testSubmitBeforeReplyRetiresTipDisplay XCTAssertTrue at line 275. Lint and Build passed; 6151 tests, 1 failure. File-under submitAfterLivePreview waits for an in-flight live preview so queued-default / ref_parent_required dry-runs can open the picker; the alias-tip test asserted isSubmitting synchronously. Repair retires the alias tip when Return commits to submit and the test awaits submit/inbox. Mac scratch typecheck and Athena portable-check (3258 tests, 0 failures) passed. Staging Scripts/macos-ci-check. Phase stays closed.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-w6.1](bob-cli-w6.1.md) ✓ · ⧖ 2026-12-09
@@ -36,10 +42,23 @@ mac-picker: replace the auto-opening File under list with a parent picker opened
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@da24d76`](https://github.com/bobs-org/bob-mac-capture/commit/da24d7626effa03bde620ebb92549e4e2a887c21) | feat(mac-capture): File-under parent picker card that never offers inbox | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 14:48:33 EST |
+| bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w6.2--7][1] | Confirm phase status before close after green macos-ci-check | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md
+
+<!-- sase:referenced-by:end -->
