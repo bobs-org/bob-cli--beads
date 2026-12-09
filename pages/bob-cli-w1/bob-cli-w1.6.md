@@ -31,3 +31,15 @@ track-hiding: run the shared pass before empty-Notes stripping in the track body
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9c46f81`](https://github.com/bobs-org/bob-cli/commit/9c46f8192d878c989c489496690b78e41ce9cc92) | feat(albums): hide #hide note subtrees on album track sync | [bob-cli-w1.6](bob-cli-w1.6.md) | 2026-12-08 19:08:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md
+
+<!-- sase:referenced-by:end -->
