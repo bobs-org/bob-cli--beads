@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.7/README.md) | [bob-cli-w0.7](bob-cli-w0.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.9.md) | [bob-cli-w0.9](bob-cli-w0.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.land.md) | [bob-cli-w0](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.land.md) | [bob-cli-w0](README.md) | 2 |
 
 ## Commits
 
@@ -110,6 +110,7 @@ flowchart TD
 | bob-cli | [`7e1de9f`](https://github.com/bobs-org/bob-cli/commit/7e1de9f5f5bbe32b115d906d3ff32c88129888fb) | feat(ref)!: file Audible books from capture and Keep | [bob-cli-w0.6](bob-cli-w0.6.md) | 2026-12-08 18:32:33 EST |
 | bob-cli | [`f13b8a9`](https://github.com/bobs-org/bob-cli/commit/f13b8a9af947f7bbc7293a8dbd557dca28114166) | fix(ref): accept live Audible article\_json in the book renderer | [bob-cli-w0.10](bob-cli-w0.10.md) | 2026-12-08 19:42:25 EST |
 | bob-cli | [`4a1f724`](https://github.com/bobs-org/bob-cli/commit/4a1f72488d2199367bf65e5407aeaa796676a8d8) | fix(ref): keep Audible outages retryable and read the audiobook contract natively | [bob-cli-w0](README.md) | 2026-12-08 21:04:59 EST |
+| bob-cli--plans | [`bob-cli--plans@f2a31d1`](https://github.com/bobs-org/bob-cli--plans/commit/f2a31d11684d518b6426fff24efbd5058f51fed0) | docs(plan): mark Audible books epic and landing tale done | [bob-cli-w0](README.md) | 2026-12-08 21:06:03 EST |
 
 <!-- sase:referenced-by:start -->
 
