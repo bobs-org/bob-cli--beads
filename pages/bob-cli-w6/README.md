@@ -30,8 +30,8 @@ A `bob capture` item that would queue a new reference job must name its parent (
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-w6.1](bob-cli-w6.1.md) | bob-cli additive inbox facts, ref-context route ranking, and listen hint | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 1 | 2 |
-| [bob-cli-w6.3](bob-cli-w6.3.md) | bob-cli \`ref\_parent\_required\` planner refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-w6.3](bob-cli-w6.3.md) | bob-cli \`ref\_parent\_required\` planner refusal | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 
 ## Lineage
 
@@ -40,7 +40,7 @@ flowchart TD
     n0["bob-cli-w6: Require a named parent for queued capture references [in_progress]"]
     n1["bob-cli-w6.1: bob-cli additive inbox facts, ref-context route ranking, and listen hint [closed]"]
     n2["bob-cli-w6.2: Bob Mac Capture parent picker that never offers or defaults to an inbox [closed]"]
-    n3["bob-cli-w6.3: bob-cli `ref_parent_required` planner refusal [in_progress]"]
+    n3["bob-cli-w6.3: bob-cli `ref_parent_required` planner refusal [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -53,8 +53,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md) | [bob-cli-w6.1](bob-cli-w6.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.land/README.md) | [bob-cli-w6](README.md) | 0 |
 
 ## Commits
@@ -62,8 +62,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c3340e0`](https://github.com/bobs-org/bob-cli/commit/c3340e0440c9f59d93f4f09ddb7b52497025c0a4) | feat(capture): expose inbox facts and rank reference routes | [bob-cli-w6.1](bob-cli-w6.1.md) | 2026-12-09 10:42:50 EST |
-| bob-mac-capture | [`bob-mac-capture@da24d76`](https://github.com/bobs-org/bob-mac-capture/commit/da24d7626effa03bde620ebb92549e4e2a887c21) | feat(mac-capture): File-under parent picker card that never offers inbox | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 14:48:33 EST |
-| bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
+| bob-cli | [`5e5a1b0`](https://github.com/bobs-org/bob-cli/commit/5e5a1b0dbbfaa43742c88079600e67c88da4055d) | feat(capture)!: refuse queued references without a named parent | [bob-cli-w6.3](bob-cli-w6.3.md) | 2026-12-09 18:24:53 EST |
 
 <!-- sase:referenced-by:start -->
 
