@@ -33,3 +33,15 @@ shape: build a pure BookBirthPlan with the project, chapter chain, parent catalo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f757172`](https://github.com/bobs-org/bob-cli/commit/f75717219104cdff2b5040460cb476473c3a17f7) | feat(books): add settled book birth plan and reference catalog | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 2026-12-09 13:42:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.2.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.2/README.md
+
+<!-- sase:referenced-by:end -->

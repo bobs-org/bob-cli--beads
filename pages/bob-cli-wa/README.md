@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.1/README.md) | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.2/README.md) | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.3/README.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.3.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md) | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.land/README.md) | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md) | [bob-cli-wa.3](bob-cli-wa.3.md) | 0 |
@@ -115,3 +115,4 @@ flowchart TD
 | bob-cli | [`fdebac2`](https://github.com/bobs-org/bob-cli/commit/fdebac212e07b1dbb8f6152501dd944ae6816bce) | feat(ref): add book outline model and create dry-run chapter outline | [bob-cli-wa.1](bob-cli-wa.1.md) | 2026-12-09 12:24:35 EST |
 | bob-cli | [`7ff6ccc`](https://github.com/bobs-org/bob-cli/commit/7ff6cccdbeefeb75ec4027901ab2984c5834ebf2) | feat(books): add durable book birth inputs | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 2026-12-09 13:04:17 EST |
 | bob-cli | [`f757172`](https://github.com/bobs-org/bob-cli/commit/f75717219104cdff2b5040460cb476473c3a17f7) | feat(books): add settled book birth plan and reference catalog | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 2026-12-09 13:42:21 EST |
+| bob-cli | [`bd9dd0c`](https://github.com/bobs-org/bob-cli/commit/bd9dd0cd39a40120ab7faeabf2ff34f91b22be0e) | feat(ref): execute shared guarded book project birth | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 2026-12-09 15:55:59 EST |

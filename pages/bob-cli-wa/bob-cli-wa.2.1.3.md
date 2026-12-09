@@ -20,4 +20,10 @@ execute: integrate BookBirthPlan into reading-task planning, sync guards, execut
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.3/README.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.3.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`bd9dd0c`](https://github.com/bobs-org/bob-cli/commit/bd9dd0cd39a40120ab7faeabf2ff34f91b22be0e) | feat(ref): execute shared guarded book project birth | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 2026-12-09 15:55:59 EST |
