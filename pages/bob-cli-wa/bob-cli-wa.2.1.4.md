@@ -32,3 +32,15 @@ cli: add -c/--chapters and -W/--whole-book, wire every books create route and re
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b0a191f`](https://github.com/bobs-org/bob-cli/commit/b0a191f86b84646a41f83ff8a54abadc5bed2838) | feat(ref): add chapters and whole-book birth to ref create | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 2026-12-09 17:54:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.2.1.4][1] | scope | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md
+
+<!-- sase:referenced-by:end -->
