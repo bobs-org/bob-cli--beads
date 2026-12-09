@@ -26,10 +26,16 @@ schema-kind-gating: in bob-plugins, render bounds only on Number fields as two b
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@4690a5e`](https://github.com/bobs-org/bob-plugins/commit/4690a5e15960a1f17deb7090afeeeb90ee190d7f) | feat(ledger-tools): gate Album Schema Card fields by kind | [bob-cli-w4.1](bob-cli-w4.1.md) | 2026-12-09 08:45:07 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-w4.1][1] | Need notes, history, and whether earlier work already landed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md
+
+<!-- sase:referenced-by:end -->

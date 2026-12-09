@@ -15,7 +15,7 @@ coverage-decision: write decisions:card-editors-cover-authored-type-fields citin
 
 - **Depends on:** [bob-cli-w4.1](bob-cli-w4.1.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-w4.2](bob-cli-w4.2.md) ◐ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-w4.3](bob-cli-w4.3.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-w4.3](bob-cli-w4.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

@@ -27,9 +27,9 @@ The Album Schema Card edits `numbered` and shows only settings bob accepts (Mini
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-w4.1](bob-cli-w4.1.md) | Album Schema Card kind gating | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-w4.1](bob-cli-w4.1.md) | Album Schema Card kind gating | ✓ closed | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-w4.2](bob-cli-w4.2.md) | Numbered track sections from the Schema Card | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
-| [bob-cli-w4.3](bob-cli-w4.3.md) | bob-cli editor-coverage parity test | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-w4.3](bob-cli-w4.3.md) | bob-cli editor-coverage parity test | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-w4.4](bob-cli-w4.4.md) | Card-editor coverage decision record | ◐ in_progress | small | 2026-12-09 | 1 | 0 |
 
 ## Lineage
@@ -39,7 +39,7 @@ flowchart TD
     n0["bob-cli-w4: Property-card = editors cover authored type-specific fields [in_progress]"]
     n1["bob-cli-w4.1: Album Schema Card kind gating [closed]"]
     n2["bob-cli-w4.2: Numbered track sections from the Schema Card [in_progress]"]
-    n3["bob-cli-w4.3: bob-cli editor-coverage parity test [in_progress]"]
+    n3["bob-cli-w4.3: bob-cli editor-coverage parity test [closed]"]
     n4["bob-cli-w4.4: Card-editor coverage decision record [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -55,9 +55,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-w4.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md) | [bob-cli-w4.3](bob-cli-w4.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-w4.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md) | [bob-cli-w4.3](bob-cli-w4.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w4.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md) | [bob-cli-w4.4](bob-cli-w4.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.land/README.md) | [bob-cli-w4](README.md) | 0 |
 
@@ -65,4 +65,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@4690a5e`](https://github.com/bobs-org/bob-plugins/commit/4690a5e15960a1f17deb7090afeeeb90ee190d7f) | feat(ledger-tools): gate Album Schema Card fields by kind | [bob-cli-w4.1](bob-cli-w4.1.md) | 2026-12-09 08:45:07 EST |
+| bob-cli | [`965e61c`](https://github.com/bobs-org/bob-cli/commit/965e61c3b64590ad4bee7344128cfd538dbbefee) | feat(props): guard authored editor coverage | [bob-cli-w4.3](bob-cli-w4.3.md) | 2026-12-09 09:05:08 EST |
