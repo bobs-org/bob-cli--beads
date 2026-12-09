@@ -56,7 +56,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vy.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md) | [bob-cli-vy.1](bob-cli-vy.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 5 |
-| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 4 |
 
 ## Commits
 
@@ -72,6 +72,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@feaf453`](https://github.com/bobs-org/bob-mac-capture/commit/feaf45307abed4053bc257bf8cb8251bbcca585d) | test(capture): cover copy intent choice paths | [bob-cli-vy](README.md) | 2026-12-08 18:12:48 EST |
 | bob-mac-capture | [`bob-mac-capture@40b161b`](https://github.com/bobs-org/bob-mac-capture/commit/40b161b374d2d6951ce2e23986a51b9367cd97bb) | test(capture): fix move-choice acceptance typecheck | [bob-cli-vy](README.md) | 2026-12-08 18:33:49 EST |
 | bob-cli | [`0ccea7d`](https://github.com/bobs-org/bob-cli/commit/0ccea7dc15c1ce93f76b3e70899ed211391ee32e) | docs(perf): record controlled capture preview A/B | [bob-cli-vy](README.md) | 2026-12-08 19:35:35 EST |
+| bob-mac-capture | [`bob-mac-capture@44f0129`](https://github.com/bobs-org/bob-mac-capture/commit/44f0129175cf552e08d1aaa10f4fd9ebe41d4167) | test(capture): remove stale move choice assertion | [bob-cli-vy](README.md) | 2026-12-08 19:36:14 EST |
 
 <!-- sase:referenced-by:start -->
 
