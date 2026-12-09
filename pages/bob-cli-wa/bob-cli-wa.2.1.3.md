@@ -13,7 +13,7 @@ execute: integrate BookBirthPlan into reading-task planning, sync guards, execut
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) ◐ · ⧖ 2026-12-09
 
 ## Agents

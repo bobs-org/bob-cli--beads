@@ -17,7 +17,7 @@ inputs: implement shared source selection, validated content-addressed chapters.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -30,3 +30,15 @@ inputs: implement shared source selection, validated content-addressed chapters.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7ff6ccc`](https://github.com/bobs-org/bob-cli/commit/7ff6cccdbeefeb75ec4027901ab2984c5834ebf2) | feat(books): add durable book birth inputs | [bob-cli-wa.2.1.1](bob-cli-wa.2.1.1.md) | 2026-12-09 13:04:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.2.1.1][1] | Need the phase scope, design file, decisions, and prior work notes before proceeding | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.1/README.md
+
+<!-- sase:referenced-by:end -->
