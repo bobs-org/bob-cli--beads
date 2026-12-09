@@ -17,7 +17,7 @@ coverage-parity-test: in bob-cli, classify every authored property-card key fami
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-w4.4](bob-cli-w4.4.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-w4.4](bob-cli-w4.4.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
