@@ -36,7 +36,7 @@ The Mac capture panel shows a gold Keep bulb with a count in exactly the cases, 
 | [bob-cli-vz.1](bob-cli-vz.1.md) | bob computes keep.indicator with conformance vectors | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-vz.2](bob-cli-vz.2.md) | Pin the Obsidian footer's Keep segment to K1-K14 | ✓ closed | small | 2026-12-08 | 1 | 0 |
 | [bob-cli-vz.3](bob-cli-vz.3.md) | Keep status decode, client, policy, tone, and presentation (CaptureCore) | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ◐ in_progress | medium | 2026-12-08 | 1 | 5 |
+| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ◐ in_progress | medium | 2026-12-08 | 1 | 6 |
 
 ## Lineage
 
@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md) | [bob-cli-vz.1](bob-cli-vz.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 5 |
+| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 6 |
 | [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.land/README.md) | [bob-cli-vz](README.md) | 0 |
 
 ## Commits
@@ -77,6 +77,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@412c04b`](https://github.com/bobs-org/bob-mac-capture/commit/412c04b59e329e3a4162fa7c45e0db345a559f4d) | test(mac-capture): fix picker context argument order | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 15:02:29 EST |
 | bob-mac-capture | [`bob-mac-capture@4a40773`](https://github.com/bobs-org/bob-mac-capture/commit/4a407736d3eb59beeafb6590b84adbc04b5a8a4d) | fix(mac-capture): clear stale Keep status after unchanged refresh | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 17:25:55 EST |
 | bob-mac-capture | [`bob-mac-capture@aa85a09`](https://github.com/bobs-org/bob-mac-capture/commit/aa85a096421f09aa289781d0272f7db4d1c530f7) | test(capture): select idless move row in copy intent test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 19:11:35 EST |
+| bob-mac-capture | [`bob-mac-capture@35735dd`](https://github.com/bobs-org/bob-mac-capture/commit/35735dd420486329b87e6512893159affe4dde11) | test(capture): select idless move row after card opens | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 19:54:33 EST |
 
 <!-- sase:referenced-by:start -->
 
