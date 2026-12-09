@@ -23,7 +23,13 @@ footer-vectors: bob-plugins vector test for keepInboxViewModel, plus the singula
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ed12f37`](https://github.com/bobs-org/bob-plugins/commit/ed12f37b020cf90eba9c59276aedf4c4c32420dd) | fix(ledger-tools): pin Keep footer to K1-K14 vectors | [bob-cli-vz.2](bob-cli-vz.2.md) | 2026-12-08 12:38:21 EST |
 
 <!-- sase:referenced-by:start -->
 

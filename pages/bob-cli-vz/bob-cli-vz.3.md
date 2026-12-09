@@ -18,7 +18,7 @@ mac-core: CaptureCore models, the gkeep-status client lane, refresh policy, Keep
 ## Dependencies
 
 - **Depends on:** [bob-cli-vz.1](bob-cli-vz.1.md) ✓ · ⧖ 2026-12-08
-- **Blocks:** [bob-cli-vz.4](bob-cli-vz.4.md) ◐ · ⧖ 2026-12-08
+- **Blocks:** [bob-cli-vz.4](bob-cli-vz.4.md) ✓ · ⧖ 2026-12-08
 
 ## Agents
 

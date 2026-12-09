@@ -29,14 +29,18 @@ The Mac capture panel shows a gold Keep bulb with a count in exactly the cases, 
 
 [2026-12-08T20:01:52Z · bryanbugyi34@gmail.com] The epic lander agent should make sure to fix the issue described by the ^fix-gkeep-cap-icon-style task in the ~/bob/bob.md file before landing.
 
+[2026-12-09T07:19:56Z · bob-cli-vz.land] FOLLOW-UP TRIAGE: bob-cli-vz.4 note #1 proposed repairing the clean-base docs build for missing copy-task-text.md. Declined as completed by intervening work, not a new task: bob-cli 982ae298 linked the page while the deliberately older Mac base de1b6526 lacked it; Mac 06f4d017 added docs/copy-task-text.md, present at current 3ab49ed9. Phase .4 note #2 records current just docs-check passing. Reviewed task searches across all statuses, last-week tasks, and 15 active epics; no separate unresolved issue needs corroboration or creation. This was the only PROPOSED FOLLOW-UP entry among all four phases. decision_record=no was explicitly reviewed, so no memory/decision follow-up is filed.
+
+[2026-12-09T07:22:55Z · bob-cli-vz.land] LANDING AUDIT: Read all epic and .1-.4 notes, accepted plan, five governing decisions, implementation and phase-tagged commits in all three repositories. Rust 880368ed and plugin ed12f37b implement K1-K14; reran the footer vector test successfully and verified all five Swift goldens byte-identical to Rust. Confirmed exact-SHA Mac CI 48238530093 green for 3ab49ed962c684e93a08b705fabbada8cf47dc67. Reviewed bob-cli post-880368ed changes through e26c249b, plugin post-ed12f37b changes through 7209b9eb, and Mac post-de1b6526 changes through 3ab49ed9: Audible/hidden-note changes do not change the indicator; copy-text integration repairs are already present. No pending base-branch diff in the audited primary/Mac checkouts. Reviewer title_row and no-memory decisions honored. epic-symbols is empty and parent_id is null. BLOCKERS: Bryan note #1 remains: inspected bob.md fix-gkeep-cap-icon-style and img/20261208_144323.png via audited gh:bobs-org/bob checkout. Screenshot compares heavy filled Mac bulb/ochre fill to fine footer outline/yellow tint; Mac view still uses lightbulb.fill and ink-derived background. Also found epic-caused contract gaps: KeepStatusSnapshot.localDay derives from checked_at, hiding valid cross-midnight counts and old/absent-observation auth marks; queued followUp starts -r without a visibility guard after hide and loses pending cache-only intent; unchanged reads republish visual state; exit-2 JSON errors are rejected before decoding Bob diagnostics. These remain epic work, not new tasks. A medium tale will fix these bounded issues and perform this epic closeout itself after verification. Epic and original plan remain unfinished.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vz.1](bob-cli-vz.1.md) | bob computes keep.indicator with conformance vectors | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.2](bob-cli-vz.2.md) | Pin the Obsidian footer's Keep segment to K1-K14 | ✓ closed | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-vz.2](bob-cli-vz.2.md) | Pin the Obsidian footer's Keep segment to K1-K14 | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-vz.3](bob-cli-vz.3.md) | Keep status decode, client, policy, tone, and presentation (CaptureCore) | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ◐ in_progress | medium | 2026-12-08 | 1 | 9 |
+| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ✓ closed | medium | 2026-12-08 | 1 | 9 |
 
 ## Lineage
 
@@ -46,7 +50,7 @@ flowchart TD
     n1["bob-cli-vz.1: bob computes keep.indicator with conformance vectors [closed]"]
     n2["bob-cli-vz.2: Pin the Obsidian footer's Keep segment to K1-K14 [closed]"]
     n3["bob-cli-vz.3: Keep status decode, client, policy, tone, and presentation (CaptureCore) [closed]"]
-    n4["bob-cli-vz.4: KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) [in_progress]"]
+    n4["bob-cli-vz.4: KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -61,10 +65,10 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md) | [bob-cli-vz.1](bob-cli-vz.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 9 |
-| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.land/README.md) | [bob-cli-vz](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 1 |
 
 ## Commits
 
@@ -72,6 +76,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`880368e`](https://github.com/bobs-org/bob-cli/commit/880368ed97e37195524fcdffedb7429dd7dd2e28) | feat(gkeep): add keep.indicator to status JSON | [bob-cli-vz.1](bob-cli-vz.1.md) | 2026-12-08 11:54:53 EST |
 | bob-mac-capture | [`bob-mac-capture@de1b652`](https://github.com/bobs-org/bob-mac-capture/commit/de1b652684a429250a94d6cee19b7b5d0ae9c8c5) | feat(mac-capture): Keep status decode, client lane, policy, tone, and presentation | [bob-cli-vz.3](bob-cli-vz.3.md) | 2026-12-08 12:36:45 EST |
+| bob-plugins | [`bob-plugins@ed12f37`](https://github.com/bobs-org/bob-plugins/commit/ed12f37b020cf90eba9c59276aedf4c4c32420dd) | fix(ledger-tools): pin Keep footer to K1-K14 vectors | [bob-cli-vz.2](bob-cli-vz.2.md) | 2026-12-08 12:38:21 EST |
 | bob-mac-capture | [`bob-mac-capture@7418f43`](https://github.com/bobs-org/bob-mac-capture/commit/7418f43ab4fc2cbdc3076ea02fc216e5b3fbf3d1) | feat(mac-capture): add Keep status store and title-row mark | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 13:59:22 EST |
 | bob-mac-capture | [`bob-mac-capture@d40eb22`](https://github.com/bobs-org/bob-mac-capture/commit/d40eb224b8b0425a1338a6ce2247cb62b6d2523e) | fix(capture): handle copy follow-ups in task ID prompt | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 14:19:29 EST |
 | bob-mac-capture | [`bob-mac-capture@412c04b`](https://github.com/bobs-org/bob-mac-capture/commit/412c04b59e329e3a4162fa7c45e0db345a559f4d) | test(mac-capture): fix picker context argument order | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 15:02:29 EST |
@@ -81,6 +86,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@d749495`](https://github.com/bobs-org/bob-mac-capture/commit/d7494956143743d433e1f88001cb05c6896cfb3a) | test(capture): await compatibility probe in pull-in test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 21:43:51 EST |
 | bob-mac-capture | [`bob-mac-capture@5af3e78`](https://github.com/bobs-org/bob-mac-capture/commit/5af3e78d14d30ffce538abf536cf23d35e2291a9) | test(capture): stabilize relation rewrite timeout test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 23:17:19 EST |
 | bob-mac-capture | [`bob-mac-capture@3ab49ed`](https://github.com/bobs-org/bob-mac-capture/commit/3ab49ed962c684e93a08b705fabbada8cf47dc67) | test(capture): make relation label race test deterministic | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-09 00:46:05 EST |
+| bob-mac-capture | [`bob-mac-capture@ab6dc1c`](https://github.com/bobs-org/bob-mac-capture/commit/ab6dc1cb34b5443de60e535a83211ec17edefd3c) | fix(mac-capture): finish Keep mark styling, read-day validity, presence gating, typed errors | [bob-cli-vz](README.md) | 2026-12-09 02:41:21 EST |
 
 <!-- sase:referenced-by:start -->
 
