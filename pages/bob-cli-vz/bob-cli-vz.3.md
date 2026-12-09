@@ -39,6 +39,7 @@ mac-core: CaptureCore models, the gkeep-status client lane, refresh policy, Keep
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vz.land--1][1] | closeout: phase audit | 1 |
+| read-by | [agent:bob-cli-vz.land--2][1] | closeout verification phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
 

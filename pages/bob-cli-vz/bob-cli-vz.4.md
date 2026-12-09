@@ -51,6 +51,7 @@ mac-mark: the presence-gated store, the title-row mark view and design renders, 
 | read-by | [agent:bob-cli-vz.4--4][1] | Verify phase proposals and remaining work before completing its gates | 1 |
 | read-by | [agent:bob-cli-vz.4--6][1] | Review epic scope, current status, and existing verification notes before closing the completed phase | 1 |
 | read-by | [agent:bob-cli-vz.land--1][2] | closeout: phase audit | 1 |
+| read-by | [agent:bob-cli-vz.land--2][2] | closeout verification phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
