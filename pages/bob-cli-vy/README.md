@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_copy_task_text.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md
 
@@ -56,7 +56,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vy.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md) | [bob-cli-vy.1](bob-cli-vy.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 5 |
-| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 3 |
 
 ## Commits
 
@@ -71,6 +71,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@0052e88`](https://github.com/bobs-org/bob-mac-capture/commit/0052e88aeafef13c91a82123aa1b84bb5a1650ca) | test(mac-capture): fix async helper in test closure | [bob-cli-vy.2](bob-cli-vy.2.md) | 2026-12-08 15:09:25 EST |
 | bob-mac-capture | [`bob-mac-capture@feaf453`](https://github.com/bobs-org/bob-mac-capture/commit/feaf45307abed4053bc257bf8cb8251bbcca585d) | test(capture): cover copy intent choice paths | [bob-cli-vy](README.md) | 2026-12-08 18:12:48 EST |
 | bob-mac-capture | [`bob-mac-capture@40b161b`](https://github.com/bobs-org/bob-mac-capture/commit/40b161b374d2d6951ce2e23986a51b9367cd97bb) | test(capture): fix move-choice acceptance typecheck | [bob-cli-vy](README.md) | 2026-12-08 18:33:49 EST |
+| bob-cli | [`0ccea7d`](https://github.com/bobs-org/bob-cli/commit/0ccea7dc15c1ce93f76b3e70899ed211391ee32e) | docs(perf): record controlled capture preview A/B | [bob-cli-vy](README.md) | 2026-12-08 19:35:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -79,7 +80,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vy.2--2][1] | Review parent epic constraints before closing the Mac Capture phase | 1 |
+| read-by | [agent:bob-cli-vy.land--1][2] | Re-read the capture copy landing epic before final acceptance and closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md
 
 <!-- sase:referenced-by:end -->

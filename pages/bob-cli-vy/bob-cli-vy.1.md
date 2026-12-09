@@ -39,7 +39,9 @@ bob-copy-text: add capture.copy_template (Copy card grammar), the -y/--copy-text
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vy.1][1] | Need phase scope, notes, and whether earlier remainder remains | 6 |
+| read-by | [agent:bob-cli-vy.land--1][2] | Re-read the benchmark phase evidence and follow-up state before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md
 
 <!-- sase:referenced-by:end -->
