@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_digit_route_scopes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md
 
 <!-- sase:links:end -->
@@ -23,12 +25,16 @@
 
 With capture.route_scopes configured, typing @<digit> in a capture route slot opens a route menu filtered to one note kind (album, notebook, or prose). With capture.route_scope_expand set to unique, a provably unique word-boundary query expands at once, so @1z, @1sa, and .1z all become @sase_blog_zettel/ with the record menu open. Unconfigured vaults behave exactly as before, an unresolved scope token never creates a note, and prose routes refuse task items.
 
+## Notes
+
+[2026-12-09T22:19:25Z · 1lr--7] DISCOVERED ISSUE: On bob-cli HEAD d549bd37, just docs-check fails its reference word-budget lint: docs/reference/configuration.md is 6031/6000 words and docs/reference/json-outputs.md is 6042/6000. The active route-scope phases own configuration and capture-complete JSON documentation; review the generated/content additions against the cap before landing. Captured output: file:explicit:65271245ce7e369e78b3922c. The json-outputs overage was independently attached post-close to bob-cli-s2.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-we.1](bob-cli-we.1.md) | Refuse task items on prose routes | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 2 |
+| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 3 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -68,7 +74,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-we.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.1/README.md) | [bob-cli-we.1](bob-cli-we.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 2 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 3 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
@@ -83,3 +89,16 @@ flowchart TD
 | bob-cli | [`32c1ddc`](https://github.com/bobs-org/bob-cli/commit/32c1ddc3b73e3b1a5011c2390c08477b5cc11efc) | fix(capture)!: refuse task items on prose routes | [bob-cli-we.1](bob-cli-we.1.md) | 2026-12-09 15:59:46 EST |
 | bob-cli | [`2aec368`](https://github.com/bobs-org/bob-cli/commit/2aec368bf4d038f13f4a280cfe0c62cce0776206) | feat(capture)!: add configured route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:14:57 EST |
 | bob-cli | [`91b45e4`](https://github.com/bobs-org/bob-cli/commit/91b45e46d14790b09147f8c46e822a91761e37c9) | fix(capture): restore route-scope compilation | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:41:20 EST |
+| bob-cli | [`f22e313`](https://github.com/bobs-org/bob-cli/commit/f22e313950e6f7698c89b306026d21bab43852dc) | docs(capture): fit route-scope references within budget | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 18:23:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1lr--7][1] | Verify the discovered docs budget evidence was recorded on the active route-scope epic | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
+
+<!-- sase:referenced-by:end -->
