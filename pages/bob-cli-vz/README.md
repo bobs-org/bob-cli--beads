@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 9 |
-| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 2 |
 
 ## Commits
 
@@ -87,6 +87,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@5af3e78`](https://github.com/bobs-org/bob-mac-capture/commit/5af3e78d14d30ffce538abf536cf23d35e2291a9) | test(capture): stabilize relation rewrite timeout test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 23:17:19 EST |
 | bob-mac-capture | [`bob-mac-capture@3ab49ed`](https://github.com/bobs-org/bob-mac-capture/commit/3ab49ed962c684e93a08b705fabbada8cf47dc67) | test(capture): make relation label race test deterministic | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-09 00:46:05 EST |
 | bob-mac-capture | [`bob-mac-capture@ab6dc1c`](https://github.com/bobs-org/bob-mac-capture/commit/ab6dc1cb34b5443de60e535a83211ec17edefd3c) | fix(mac-capture): finish Keep mark styling, read-day validity, presence gating, typed errors | [bob-cli-vz](README.md) | 2026-12-09 02:41:21 EST |
+| bob-mac-capture | [`bob-mac-capture@e108b42`](https://github.com/bobs-org/bob-mac-capture/commit/e108b4219506d1a5dc2a19afc69366b930ec4137) | fix(mac-capture): close Keep presentation test class brace | [bob-cli-vz](README.md) | 2026-12-09 03:00:18 EST |
 
 <!-- sase:referenced-by:start -->
 
