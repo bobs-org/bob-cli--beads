@@ -58,7 +58,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vy.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md) | [bob-cli-vy.1](bob-cli-vy.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 5 |
-| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 6 |
+| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 7 |
 
 ## Commits
 
@@ -77,6 +77,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@44f0129`](https://github.com/bobs-org/bob-mac-capture/commit/44f0129175cf552e08d1aaa10f4fd9ebe41d4167) | test(capture): remove stale move choice assertion | [bob-cli-vy](README.md) | 2026-12-08 19:36:14 EST |
 | bob-cli | [`8e3b943`](https://github.com/bobs-org/bob-cli/commit/8e3b943a5d0fffc709fe9768cb7b52230a038919) | perf(capture): skip copy-text work for ordinary previews | [bob-cli-vy](README.md) | 2026-12-08 21:13:09 EST |
 | bob-cli | [`e26c249`](https://github.com/bobs-org/bob-cli/commit/e26c249b36cc40999c35a16d48a8cf69ffcd7b96) | docs(capture): record controlled copy-text acceptance | [bob-cli-vy](README.md) | 2026-12-08 22:05:18 EST |
+| bob-cli--plans | [`bob-cli--plans@4e405f7`](https://github.com/bobs-org/bob-cli--plans/commit/4e405f76b68ea461a41a17297e80d75d968b132c) | docs(plan): mark copy-text epic done | [bob-cli-vy](README.md) | 2026-12-08 22:05:49 EST |
 
 <!-- sase:referenced-by:start -->
 
