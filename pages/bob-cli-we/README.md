@@ -28,7 +28,7 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-we.1](bob-cli-we.1.md) | Refuse task items on prose routes | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 2 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -68,7 +68,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-we.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.1/README.md) | [bob-cli-we.1](bob-cli-we.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
@@ -82,3 +82,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`32c1ddc`](https://github.com/bobs-org/bob-cli/commit/32c1ddc3b73e3b1a5011c2390c08477b5cc11efc) | fix(capture)!: refuse task items on prose routes | [bob-cli-we.1](bob-cli-we.1.md) | 2026-12-09 15:59:46 EST |
 | bob-cli | [`2aec368`](https://github.com/bobs-org/bob-cli/commit/2aec368bf4d038f13f4a280cfe0c62cce0776206) | feat(capture)!: add configured route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:14:57 EST |
+| bob-cli | [`91b45e4`](https://github.com/bobs-org/bob-cli/commit/91b45e46d14790b09147f8c46e822a91761e37c9) | fix(capture): restore route-scope compilation | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:41:20 EST |
