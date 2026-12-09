@@ -24,10 +24,11 @@ numbered-toggle: in bob-plugins, add the album_track_numbers_v1 gate, authored-p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e19d7dc`](https://github.com/bobs-org/bob-cli/commit/e19d7dcb228b1b890f2e10e08025c8d2d40c95db) | docs(records): make Schema Card the primary route for numbered track sections | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:15:58 EST |
+| bob-plugins | [`bob-plugins@0d01a73`](https://github.com/bobs-org/bob-plugins/commit/0d01a73872f355928191ef30a54914fb21b6fd09) | feat(ledger-tools): number and unnumber track sections from the Album Schema Card | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:16:32 EST |

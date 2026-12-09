@@ -28,7 +28,7 @@ The Album Schema Card edits `numbered` and shows only settings bob accepts (Mini
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-w4.1](bob-cli-w4.1.md) | Album Schema Card kind gating | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-w4.2](bob-cli-w4.2.md) | Numbered track sections from the Schema Card | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-w4.2](bob-cli-w4.2.md) | Numbered track sections from the Schema Card | ✓ closed | medium | 2026-12-09 | 1 | 2 |
 | [bob-cli-w4.3](bob-cli-w4.3.md) | bob-cli editor-coverage parity test | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-w4.4](bob-cli-w4.4.md) | Card-editor coverage decision record | ◐ in_progress | small | 2026-12-09 | 1 | 0 |
 
@@ -56,7 +56,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-w4.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md) | [bob-cli-w4.3](bob-cli-w4.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w4.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md) | [bob-cli-w4.4](bob-cli-w4.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.land/README.md) | [bob-cli-w4](README.md) | 0 |
@@ -68,3 +68,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@4690a5e`](https://github.com/bobs-org/bob-plugins/commit/4690a5e15960a1f17deb7090afeeeb90ee190d7f) | feat(ledger-tools): gate Album Schema Card fields by kind | [bob-cli-w4.1](bob-cli-w4.1.md) | 2026-12-09 08:45:07 EST |
 | bob-cli | [`965e61c`](https://github.com/bobs-org/bob-cli/commit/965e61c3b64590ad4bee7344128cfd538dbbefee) | feat(props): guard authored editor coverage | [bob-cli-w4.3](bob-cli-w4.3.md) | 2026-12-09 09:05:08 EST |
 | bob-cli | [`e19d7dc`](https://github.com/bobs-org/bob-cli/commit/e19d7dcb228b1b890f2e10e08025c8d2d40c95db) | docs(records): make Schema Card the primary route for numbered track sections | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:15:58 EST |
+| bob-plugins | [`bob-plugins@0d01a73`](https://github.com/bobs-org/bob-plugins/commit/0d01a73872f355928191ef30a54914fb21b6fd09) | feat(ledger-tools): number and unnumber track sections from the Album Schema Card | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:16:32 EST |
