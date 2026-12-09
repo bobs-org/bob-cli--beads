@@ -1,0 +1,22 @@
+# Bead: bob-cli-we.2 — Route-scope config, parse span, and unresolved-scope refusal
+
+[Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.2` · **Size:** medium
+**Created:** 2026-12-09 15:39:00 EST
+**Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
+
+## Description
+
+scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_expand, route_scope parse span with needs route, zero-write refusal, grammar 46, docs and bench.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-we.3](bob-cli-we.3.md) ◐ · ⧖ 2026-12-09
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.2/README.md) | [bob-cli-we.2](bob-cli-we.2.md) | 0 |
