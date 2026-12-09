@@ -21,7 +21,7 @@ record-ref-completion: claim `record_ref` for `+` on record note text before tas
 
 - **Depends on:** [bob-cli-wc.4](bob-cli-wc.4.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wc.6](bob-cli-wc.6.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

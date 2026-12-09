@@ -18,7 +18,7 @@ record-section-bullets: make `- #Section` and `- /` on record items open a recor
 ## Dependencies
 
 - **Depends on:** [bob-cli-wc.5](bob-cli-wc.5.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.7](bob-cli-wc.7.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -31,3 +31,15 @@ record-section-bullets: make `- #Section` and `- /` on record items open a recor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`309b1a0`](https://github.com/bobs-org/bob-cli/commit/309b1a0d1d67242674d6ded7c30f66499578efd8) | feat(capture)!: route record section bullets to record H2s | [bob-cli-wc.6](bob-cli-wc.6.md) | 2026-12-09 17:07:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wc.6][1] | Confirm phase scope and notes before closing after implementation | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.6/README.md
+
+<!-- sase:referenced-by:end -->
