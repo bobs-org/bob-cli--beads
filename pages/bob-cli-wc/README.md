@@ -31,7 +31,7 @@ In capture, `+` plus a few letters on a record note links a sibling record in th
 |---|---|---|---|---|---:|---:|
 | [bob-cli-wc.1](bob-cli-wc.1.md) | Link this epic to the superseded bob-cli-w9 | ✓ closed | xsmall | 2026-12-09 | 1 | 0 |
 | [bob-cli-wc.2](bob-cli-wc.2.md) | Record Link index model (bob-plugins) | ✓ closed | medium | 2026-12-09 | 1 | 3 |
-| [bob-cli-wc.3](bob-cli-wc.3.md) | Links cabinet on record cards, Walk footer rename, and the chezmoi threshold | ✓ closed | large | 2026-12-09 | 1 | 1 |
+| [bob-cli-wc.3](bob-cli-wc.3.md) | Links cabinet on record cards, Walk footer rename, and the chezmoi threshold | ✓ closed | large | 2026-12-09 | 1 | 2 |
 | [bob-cli-wc.4](bob-cli-wc.4.md) | +stem record refs in capture grammar (bob-cli, additive) | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wc.5](bob-cli-wc.5.md) | record\_ref completion, the record\_ref comma alias, and the wrong-menu fixes | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-wc.6](bob-cli-wc.6.md) | Record H2 section bullets (absorbs bob-cli-wb) | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -69,7 +69,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-wc.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.1/README.md) | [bob-cli-wc.1](bob-cli-wc.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.2.md) | [bob-cli-wc.2](bob-cli-wc.2.md) | 3 |
-| [bbugyi200.athena.bob-cli-wc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.3.md) | [bob-cli-wc.3](bob-cli-wc.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-wc.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.3.md) | [bob-cli-wc.3](bob-cli-wc.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-wc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.4/README.md) | [bob-cli-wc.4](bob-cli-wc.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.5/README.md) | [bob-cli-wc.5](bob-cli-wc.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.6/README.md) | [bob-cli-wc.6](bob-cli-wc.6.md) | 0 |
@@ -85,3 +85,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@54bf26b`](https://github.com/bobs-org/bob-plugins/commit/54bf26bf1f48dabb6647aa6536cdff803275cdda) | fix(ledger): preserve grouped rows and snippet underscores | [bob-cli-wc.2](bob-cli-wc.2.md) | 2026-12-09 13:06:14 EST |
 | bob-cli | [`8be8c4b`](https://github.com/bobs-org/bob-cli/commit/8be8c4bdc7943154a58496e2abb31819f1921c59) | feat(capture): admit +stem record refs in record note text | [bob-cli-wc.4](bob-cli-wc.4.md) | 2026-12-09 13:13:45 EST |
 | bob-cli | [`3f72131`](https://github.com/bobs-org/bob-cli/commit/3f72131ee3889acae36ecf7a6314e2f187ede8f3) | feat(record-links): Links cabinet, Walk footer, and record threshold | [bob-cli-wc.3](bob-cli-wc.3.md) | 2026-12-09 14:04:57 EST |
+| bob-plugins | [`bob-plugins@18a3f3d`](https://github.com/bobs-org/bob-plugins/commit/18a3f3df21ccf6fefec17f6fa5f6726f24d9a2c2) | feat(record-links): derived Links cabinet and Walk footer on record cards | [bob-cli-wc.3](bob-cli-wc.3.md) | 2026-12-09 14:05:44 EST |
