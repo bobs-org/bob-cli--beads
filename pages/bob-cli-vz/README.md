@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_panel_keep_mark.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_keep_mark.md
 
@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 9 |
-| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 3 |
 
 ## Commits
 
@@ -88,6 +88,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@3ab49ed`](https://github.com/bobs-org/bob-mac-capture/commit/3ab49ed962c684e93a08b705fabbada8cf47dc67) | test(capture): make relation label race test deterministic | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-09 00:46:05 EST |
 | bob-mac-capture | [`bob-mac-capture@ab6dc1c`](https://github.com/bobs-org/bob-mac-capture/commit/ab6dc1cb34b5443de60e535a83211ec17edefd3c) | fix(mac-capture): finish Keep mark styling, read-day validity, presence gating, typed errors | [bob-cli-vz](README.md) | 2026-12-09 02:41:21 EST |
 | bob-mac-capture | [`bob-mac-capture@e108b42`](https://github.com/bobs-org/bob-mac-capture/commit/e108b4219506d1a5dc2a19afc69366b930ec4137) | fix(mac-capture): close Keep presentation test class brace | [bob-cli-vz](README.md) | 2026-12-09 03:00:18 EST |
+| bob-mac-capture | [`bob-mac-capture@80f97e5`](https://github.com/bobs-org/bob-mac-capture/commit/80f97e5868fc743affc96f00fedd7f56b5a09b81) | fix(mac-capture): drive Keep visibleTimer tests while visible | [bob-cli-vz](README.md) | 2026-12-09 03:35:27 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -96,7 +97,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vz.1][1] | Need parent epic DECISIONS, notes, and whether earlier work landed | 1 |
+| read-by | [agent:bob-cli-vz.land--1][2] | closeout: check parent null and symbols | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
 
 <!-- sase:referenced-by:end -->

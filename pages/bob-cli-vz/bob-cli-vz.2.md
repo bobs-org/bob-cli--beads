@@ -38,7 +38,9 @@ footer-vectors: bob-plugins vector test for keepInboxViewModel, plus the singula
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vz.2][1] | Need remaining notes, children, and full description | 2 |
+| read-by | [agent:bob-cli-vz.land--1][2] | closeout: phase audit | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
 
 <!-- sase:referenced-by:end -->
