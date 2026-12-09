@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-vy
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i5.md) · **Assignee:** `bob-cli-vy.land`
-**Created:** 2026-12-08 11:02:18 EST
+**Created:** 2026-12-08 11:02:18 EST · **Closed:** 2026-12-08 22:03:12 EST
 **Plan:** [202612/capture\_copy\_task\_text.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_copy_task_text.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md
 
@@ -31,6 +31,8 @@ Command-Shift-Return in the capture panel captures the draft like Return, refuse
 
 [2026-12-08T22:36:22Z · bob-cli-vy.land] FOLLOW-UP TRIAGE COMPLETE: Reviewed every note on proposing phases bob-cli-vy.1 and bob-cli-vy.2. Neither contains a PROPOSED FOLLOW-UP entry, so there are no proposals to create, corroborate, attach, or decline through /sase_new_task. No genuinely distinct unrelated defect was established during integration review. The missing acceptance coverage and unresolved copy-feature benchmark evidence are caused by/in scope of this epic and remain epic work in the proposed landing tale; they are not deferred to task beads.
 
+[2026-12-09T03:03:12Z · bob-cli-vy.land--4] Acceptance: n=60 Mac p95 change plain +17.8%, typed -17.1%, routed -0.6% after the lazy-preparation patch; every final lane is below the 20% gate. Portable and Mac scratch checks passed. Mac CI run 48200212440 passed on exact SHA 35735dd420486329b87e6512893159affe4dde11. just docs-check passed all implemented gates; just check exited 0 after formatting, Clippy, and workspace tests. Both phase beads are closed, plan show reports validation ok, and epic-symbols reports no remaining entries.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -42,7 +44,7 @@ Command-Shift-Return in the capture panel captures the draft like Return, refuse
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-vy: Capture panel Command-Shift-Return copies new tasks' text [in_progress]"]
+    n0["bob-cli-vy: Capture panel Command-Shift-Return copies new tasks' text [closed]"]
     n1["bob-cli-vy.1: bob capture -y/--copy-text contract and Bryan's config key [closed]"]
     n2["bob-cli-vy.2: Bob Mac Capture binds Command-Shift-Return to submit and copy [closed]"]
     n0 --> n1
@@ -56,7 +58,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vy.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md) | [bob-cli-vy.1](bob-cli-vy.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-vy.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md) | [bob-cli-vy.2](bob-cli-vy.2.md) | 5 |
-| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 5 |
+| [bbugyi200.apollo.bob-cli-vy.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md) | [bob-cli-vy](README.md) | 6 |
 
 ## Commits
 
@@ -74,6 +76,7 @@ flowchart TD
 | bob-cli | [`0ccea7d`](https://github.com/bobs-org/bob-cli/commit/0ccea7dc15c1ce93f76b3e70899ed211391ee32e) | docs(perf): record controlled capture preview A/B | [bob-cli-vy](README.md) | 2026-12-08 19:35:35 EST |
 | bob-mac-capture | [`bob-mac-capture@44f0129`](https://github.com/bobs-org/bob-mac-capture/commit/44f0129175cf552e08d1aaa10f4fd9ebe41d4167) | test(capture): remove stale move choice assertion | [bob-cli-vy](README.md) | 2026-12-08 19:36:14 EST |
 | bob-cli | [`8e3b943`](https://github.com/bobs-org/bob-cli/commit/8e3b943a5d0fffc709fe9768cb7b52230a038919) | perf(capture): skip copy-text work for ordinary previews | [bob-cli-vy](README.md) | 2026-12-08 21:13:09 EST |
+| bob-cli | [`e26c249`](https://github.com/bobs-org/bob-cli/commit/e26c249b36cc40999c35a16d48a8cf69ffcd7b96) | docs(capture): record controlled copy-text acceptance | [bob-cli-vy](README.md) | 2026-12-08 22:05:18 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -84,6 +87,7 @@ flowchart TD
 | read-by | [agent:bob-cli-vy.2--2][1] | Review parent epic constraints before closing the Mac Capture phase | 1 |
 | read-by | [agent:bob-cli-vy.land--1][2] | Re-read the capture copy landing epic before final acceptance and closeout | 1 |
 | read-by | [agent:bob-cli-vy.land--2][2] | Recheck the landing epic, phase requirements, blockers, and linked plan for acceptance closeout | 1 |
+| read-by | [agent:bob-cli-vy.land--3][2] | Reassess the copy-text epic against the latest acceptance run before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md

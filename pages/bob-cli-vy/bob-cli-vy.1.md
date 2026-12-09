@@ -41,6 +41,7 @@ bob-copy-text: add capture.copy_template (Copy card grammar), the -y/--copy-text
 | read-by | [agent:bob-cli-vy.1][1] | Need phase scope, notes, and whether earlier remainder remains | 6 |
 | read-by | [agent:bob-cli-vy.land--1][2] | Re-read the benchmark phase evidence and follow-up state before closeout | 1 |
 | read-by | [agent:bob-cli-vy.land--2][2] | Recheck the closed CLI phase requirements before epic closeout | 1 |
+| read-by | [agent:bob-cli-vy.land--3][2] | Verify phase 1 evidence and outstanding acceptance items for copy-text closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md

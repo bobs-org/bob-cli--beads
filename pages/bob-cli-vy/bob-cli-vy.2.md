@@ -46,6 +46,7 @@ mac-copy-key: route Command-Shift-Return to a capability-gated submit with copy 
 | read-by | [agent:bob-cli-vy.2--4][1] | Check phase scope and remaining symbols before completing its required gates | 1 |
 | read-by | [agent:bob-cli-vy.land--1][2] | Re-read the Mac acceptance phase evidence and follow-up state before closeout | 1 |
 | read-by | [agent:bob-cli-vy.land--2][2] | Recheck the closed Mac phase requirements and CI obligation before epic closeout | 1 |
+| read-by | [agent:bob-cli-vy.land--3][2] | Verify phase 2 CI and copy-intent acceptance items for copy-text closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md
