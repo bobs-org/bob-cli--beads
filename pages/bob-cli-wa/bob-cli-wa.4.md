@@ -1,0 +1,24 @@
+# Bead: bob-cli-wa.4 — Phase catalog: Chapters projection upkeep, scan backstop, doctor
+
+[Bead Pages](../README.md) / [bob-cli-wa](README.md) / bob-cli-wa.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6c.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6c.plan.md) · **Assignee:** `bob-cli-wa.4` · **Size:** medium
+**Created:** 2026-12-09 11:13:06 EST
+**Plan:** [202612/books\_as\_chaptered\_projects.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/books_as_chaptered_projects.md)
+
+## Description
+
+catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals it, and doctor warns on chapter-chain damage.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.7](bob-cli-wa.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.4/README.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 0 |

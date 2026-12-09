@@ -1,0 +1,23 @@
+# Bead: bob-cli-wa.5 — Phase promotion: overwrite promotion and chapter reconciliation
+
+[Bead Pages](../README.md) / [bob-cli-wa](README.md) / bob-cli-wa.5
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6c.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6c.plan.md) · **Assignee:** `bob-cli-wa.5` · **Size:** large
+**Created:** 2026-12-09 11:13:07 EST
+**Plan:** [202612/books\_as\_chaptered\_projects.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/books_as_chaptered_projects.md)
+
+## Description
+
+promotion: -f overwrite promotes a classic ^ref reading task into the book ^prj with link repair, and reconciles chapters without losing progress.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-wa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5/README.md) | [bob-cli-wa.5](bob-cli-wa.5.md) | 0 |
