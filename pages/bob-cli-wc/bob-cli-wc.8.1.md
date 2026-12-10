@@ -50,6 +50,7 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.2][1] | check dependency landed | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread descendant notes for full nested closeout review | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Re-read parent and sibling bead notes before deciding nested epic readiness | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md

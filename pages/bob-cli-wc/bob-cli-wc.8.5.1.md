@@ -42,7 +42,7 @@ record-comma-rewrite: make bob capture-rewrite load the album record policy for 
 | read-by | [agent:bob-cli-wc.8.5.1--1][1] | Need current phase status and remaining work after failed host completion | 1 |
 | read-by | [agent:bob-cli-wc.8.5.3--2][2] | Need close-note format from sibling phase 8.5.1 | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land--2][3] | Reread child phase notes before landing and ancestor review | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Verify the performance phase outcomes and evidence before closing the epic | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Verify the performance phase outcomes and evidence before closing the epic | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md

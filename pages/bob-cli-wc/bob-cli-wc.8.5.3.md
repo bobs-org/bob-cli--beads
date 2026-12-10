@@ -43,7 +43,7 @@ mac-record-real-replies: in bob-mac-capture, restore the real exact-stem fixture
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.5.3--2][1] | Finish 8.5.3 after green macos-ci-check; need close-note context and existing notes | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread child phase notes before landing and ancestor review | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Verify Mac fixture and focused-test results before closing the epic | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Verify Mac fixture and focused-test results before closing the epic | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md

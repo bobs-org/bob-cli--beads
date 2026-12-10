@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-wc
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6d.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6d.plan.md) · **Assignee:** `bob-cli-wc.land`
-**Created:** 2026-12-09 12:07:36 EST
+**Created:** 2026-12-09 12:07:36 EST · **Closed:** 2026-12-10 14:27:20 EST
 **Plan:** [202612/record\_ref\_plus\_and\_sections.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_ref_plus_and_sections.md)
 
 <!-- sase:links:start -->
@@ -41,6 +41,8 @@ In capture, `+` plus a few letters on a record note links a sibling record in th
 
 [2026-12-10T00:30:58Z · bob-cli-wc.land] LAND VERIFY (bob-cli-wc.land): bob-cli phases verified in source and by dry-run/complete against ~/bob (+stem expansion and literal matrix, - #Draft routing, bob-cli-wb fix, record # -> record_tag); chezmoi cabinets.record.links open_up_to 10 present; integration: dec0b1c8/a7816087 already fixed the epic-caused record directive completion regressions, route-scope (bob-cli-we) and ref-parent (bob-cli-w6) commits do not conflict, bob-plugins 7e0f311c/b9763e35 and Mac da24d76/367fe19/4030655/a063192/5bf57c8 do not conflict. REMAINING EPIC-CAUSED WORK found and proposed as a child epic (parent_bead bob-cli-wc, plan sase_plan_record_links_landing_fixes): plugin Record Link index treats Obsidian list parent line numbers as indexes (wrong #hide subtrees, possible infinite loop), drops all frontmatter links (no position), rescans the vault and repaints every record card on each no-arg resolved event, snippets leak #hide text and keep italic stamps, dates come from created; cabinet misses group-chip/eye-slash/toggle/a11y/broken-title/footer-empty-state spec items; bob record_ref reselects a complete +stem so Mac Return loops, record_ref group is an object that pre-e65a72d Mac apps cannot decode, links copy is not in JSON; Mac comma restore leaks to Parent Task commas, A9 states mostly untested, hand-written fixtures. just check on e14edbf7: 1 failure (planning_each_template_matches_planning_its_expansion, caused by bob-cli-w6.3, noted there). No epic-symbol entries. Epic stays open until the child epic lands.
 
+[2026-12-10T19:27:20Z · bob-cli-wc.8.5.land] NESTED CLOSEOUT (bob-cli-wc.8.5.land rerun). Rechecked: phases wc.1-wc.7 closed; child epic wc.8 (and its child wc.8.5) closed after delivering every remaining epic-caused item from land note #2: Record Link index (list-parent indexing, frontmatter links, no vault rescan or repaint), snippet/date fixes, cabinet spec items, record_ref Return/group shape/links copy, the old-app decoder, comma restore and A9 tests against real bob replies, and the record-note comma rewrite. The grammar-45 regression from wc.5 (21d00ce3) that swallowed record-note [[ and (( completion is fixed in bob 46bcbf76 and proven by Mac fixtures regenerated from that bob. Prior triage outcomes stand and are not duplicated: bob-cli-wg/wh/wi/wj ready; bob-cli-vi and bob-cli-s2 carry their +1s; bob-cli-w6 holds the template-test discovered issue; bob-cli-wb/w7/w8 closed; bob-cli-w9 stays closed as superseded (lineage). Delivery: all 12 plugins synced at bob-plugins 140fe104; bob-cli ubuntu CI test green at b6d4d437 with no Cargo.toml/CHANGELOG edits; Mac macos-ci-check snapshot 6b313e2e run 48620740592 green on every required step. Post-child drift through bob-cli e567457e, bob-plugins 140fe104, and Mac 21a9d9b1 (route scopes, type accelerators, task-home expansion, books) never auto-applies record_ref and leaves record completion and Record Link code intact. No epic-symbol entries; bob-cli has no symvision recipe. Pending, plan-permitted: the live Obsidian cabinet pass and the Mac-measured latency/e2e pass (no grammar-48 bob on the Mac PATH).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -57,7 +59,7 @@ In capture, `+` plus a few letters on a record note links a sibling record in th
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-wc: Record refs as +stem (alias ,), record section bullets, and the Links cabinet [in_progress]"]
+    n0["bob-cli-wc: Record refs as +stem (alias ,), record section bullets, and the Links cabinet [closed]"]
     n1["bob-cli-wc.1: Link this epic to the superseded bob-cli-w9 [closed]"]
     n2["bob-cli-wc.2: Record Link index model (bob-plugins) [closed]"]
     n3["bob-cli-wc.3: Links cabinet on record cards, Walk footer rename, and the chezmoi threshold [closed]"]
@@ -65,12 +67,12 @@ flowchart TD
     n5["bob-cli-wc.5: record_ref completion, the record_ref comma alias, and the wrong-menu fixes [closed]"]
     n6["bob-cli-wc.6: Record H2 section bullets (absorbs bob-cli-wb) [closed]"]
     n7["bob-cli-wc.7: Bob Mac Capture record_ref and record_section rows, spans, tip, and preview [closed]"]
-    n8["bob-cli-wc.8: Finish bob-cli-wc - Record Link index and Links cabinet fixes, record_ref contract fixes, and Mac record capture fixes [in_progress]"]
+    n8["bob-cli-wc.8: Finish bob-cli-wc - Record Link index and Links cabinet fixes, record_ref contract fixes, and Mac record capture fixes [closed]"]
     n9["bob-cli-wc.8.1: Record Link index correctness (bob-plugins) [closed]"]
     n10["bob-cli-wc.8.2: Links cabinet and Walk footer conformance (bob-plugins) [closed]"]
     n11["bob-cli-wc.8.3: record_ref Return, group shape, and links copy contract (bob-cli) [closed]"]
     n12["bob-cli-wc.8.4: Bob Mac Capture record_ref follow-through [closed]"]
-    n13["bob-cli-wc.8.5: Finish bob-cli-wc.8 - record-note comma rewrite, live Record Link dates and cabinet fixes, and real-reply Mac record tests [in_progress]"]
+    n13["bob-cli-wc.8.5: Finish bob-cli-wc.8 - record-note comma rewrite, live Record Link dates and cabinet fixes, and real-reply Mac record tests [closed]"]
     n14["bob-cli-wc.8.5.1: Record-note comma rewrite loads the record policy (bob-cli) [closed]"]
     n15["bob-cli-wc.8.5.2: Live Record Link dates, snippets, jumps, and deploy (bob-plugins) [closed]"]
     n16["bob-cli-wc.8.5.3: Mac record_ref behavior proven against real bob replies (bob-mac-capture) [closed]"]
@@ -118,7 +120,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wc.8.5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.1.md) | [bob-cli-wc.8.5.1](bob-cli-wc.8.5.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.2/README.md) | [bob-cli-wc.8.5.2](bob-cli-wc.8.5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md) | [bob-cli-wc.8.5.3](bob-cli-wc.8.5.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 15 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 16 |
 | [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.land.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.land.md) | [bob-cli-wc](README.md) | 0 |
 
@@ -162,6 +164,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@e44099e`](https://github.com/bobs-org/bob-mac-capture/commit/e44099e29209e3fa7370315255293107b443b2b6) | fix(capture): restore record note wikilinks | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:04:37 EST |
 | bob-mac-capture | [`bob-mac-capture@42776c6`](https://github.com/bobs-org/bob-mac-capture/commit/42776c6483019d4e0cbfd930384a7b4695dee31c) | test(mac-capture): regenerate record wikilink fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:22:08 EST |
 | bob-mac-capture | [`bob-mac-capture@a6bb36a`](https://github.com/bobs-org/bob-mac-capture/commit/a6bb36a23807b57de1471129e756ccd1235eaccd) | test(capture): refresh generated record fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 12:15:54 EST |
+| bob-mac-capture | [`bob-mac-capture@daf566d`](https://github.com/bobs-org/bob-mac-capture/commit/daf566df3bedb66ea618231cb7b50da58a52f1bd) | test(capture): assert the wikilink\_task reply behind record task pickers | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 14:28:01 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -171,7 +174,7 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.6--1][1] | See if this epic already tracks the template test failure | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread root epic notes and scope before nested closeout | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Assess whether the root parent can close after finishing bob-cli-wc.8 | 2 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Review the top ancestor scope and notes before stopping nested closeout at the first blocker | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
