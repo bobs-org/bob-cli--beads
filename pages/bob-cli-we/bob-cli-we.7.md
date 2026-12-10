@@ -11,10 +11,15 @@
 
 chezmoi-config: add route_scopes 1 album, 2 notebook, 3 prose and route_scope_expand unique beside capture.type_leads, deploy, and smoke-check @1z and @1sa.
 
+## Notes
+
+[2026-12-10T14:14:30Z · bob-cli-wm.1] A sibling epic (bob-cli-wm) adds keys 4-7 to the same capture.route_scopes block after you land (bob-cli-wm.5). Please do not pre-add them.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-we.4](bob-cli-we.4.md) ◐ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-we.6](bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wm.5](../bob-cli-wm/bob-cli-wm.5.md) ◐ · ⧖ 2026-12-10
 
 ## Agents
 

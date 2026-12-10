@@ -48,9 +48,11 @@ scope-menus: bob-cli album, notebook, and prose scoped domains from the warm rou
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.3][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:research.8w.grk][2] | Need landed scoped-candidate contract before extending kinds | 1 |
+| read-by | [agent:bob-cli-we.5][2] | Check sibling/dependency status and notes (grammar revision, wire contract) | 1 |
+| read-by | [agent:research.8w.grk][3] | Need landed scoped-candidate contract before extending kinds | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
 
 <!-- sase:referenced-by:end -->

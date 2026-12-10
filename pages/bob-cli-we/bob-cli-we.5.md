@@ -25,18 +25,13 @@ mac-scope-menus: bob-mac-capture cachedRouteCompletion defers on route_scope spa
 
 - **Depends on:** [bob-cli-we.3](bob-cli-we.3.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.6](bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wm.4](../bob-cli-wm/bob-cli-wm.4.md) ◐ · ⧖ 2026-12-10
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@ccf7b47`](https://github.com/bobs-org/bob-mac-capture/commit/ccf7b47d5b089d0dcd8d3691353965c15fdc0955) | feat(capture): defer route scopes to Bob and present scoped menus | [bob-cli-we.5](bob-cli-we.5.md) | 2026-12-10 09:14:29 EST |
+| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,10 +39,12 @@ mac-scope-menus: bob-mac-capture cachedRouteCompletion defers on route_scope spa
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.8w.cdx][1] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
-| read-by | [agent:research.8w.cld][2] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
+| read-by | [agent:bob-cli-we.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.8w.cdx][2] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
+| read-by | [agent:research.8w.cld][3] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
 
 <!-- sase:referenced-by:end -->
