@@ -19,7 +19,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 4 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 5 |
 
 ## Commits
 
@@ -29,6 +29,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | bob-cli | [`91b45e4`](https://github.com/bobs-org/bob-cli/commit/91b45e46d14790b09147f8c46e822a91761e37c9) | fix(capture): restore route-scope compilation | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:41:20 EST |
 | bob-cli | [`f22e313`](https://github.com/bobs-org/bob-cli/commit/f22e313950e6f7698c89b306026d21bab43852dc) | docs(capture): fit route-scope references within budget | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 18:23:39 EST |
 | bob-cli | [`4fa4c4c`](https://github.com/bobs-org/bob-cli/commit/4fa4c4c70ee82f8081cd7e6b924580e398a8daf5) | perf(capture): skip redundant route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:02:54 EST |
+| bob-cli | [`7e1b3b6`](https://github.com/bobs-org/bob-cli/commit/7e1b3b686ee1a730c00561b2e4cee659df932d25) | docs(json): fit outputs reference word cap | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:25:59 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -40,6 +41,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | read-by | [agent:bob-cli-we.2--1][2] | Need the phase scope, design file, decisions, and previous notes to continue assigned work | 2 |
 | read-by | [agent:bob-cli-we.2--3][2] | Confirm assigned epic scope and its completion criteria before marking route-scope work complete | 1 |
 | read-by | [agent:bob-cli-we.2--6][2] | Need the assigned epic phase scope and status before completing its verification | 1 |
+| read-by | [agent:bob-cli-we.2--8][2] | Review phase scope and existing verification requirements | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md
