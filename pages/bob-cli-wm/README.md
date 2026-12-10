@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_home_route_scopes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md
 
@@ -30,8 +30,8 @@ With capture.route_scopes mapping 4 leaf, 5 root, 6 project, and 7 area, typing 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-wm.1](bob-cli-wm.1.md) | Four task-home scope kinds, role classifier, and home row detail in bob | ✓ closed | medium | 2026-12-10 | 1 | 1 |
-| [bob-cli-wm.2](bob-cli-wm.2.md) | Continuation-less overtype and home-scope auto-apply proofs | ◐ in_progress | small | 2026-12-10 | 1 | 0 |
-| [bob-cli-wm.3](bob-cli-wm.3.md) | Root Note and Route Scope glossary consolidation plus root-note docs sweep | ✓ closed | small | 2026-12-10 | 1 | 2 |
+| [bob-cli-wm.2](bob-cli-wm.2.md) | Continuation-less overtype and home-scope auto-apply proofs | ◐ in_progress | small | 2026-12-10 | 1 | 1 |
+| [bob-cli-wm.3](bob-cli-wm.3.md) | Root Note and Route Scope glossary consolidation plus root-note docs sweep | ✓ closed | small | 2026-12-10 | 1 | 1 |
 | [bob-cli-wm.4](bob-cli-wm.4.md) | Mac presents task-home scoped menus with crumbs, summaries, and hints | ◐ in_progress | medium | 2026-12-10 | 1 | 0 |
 | [bob-cli-wm.5](bob-cli-wm.5.md) | Probe every host and enable @4 through @7 in Bryan's bob config | ◐ in_progress | small | 2026-12-10 | 1 | 0 |
 
@@ -61,8 +61,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-wm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md) | [bob-cli-wm.1](bob-cli-wm.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-wm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.2/README.md) | [bob-cli-wm.2](bob-cli-wm.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-wm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.2/README.md) | [bob-cli-wm.2](bob-cli-wm.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-wm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md) | [bob-cli-wm.5](bob-cli-wm.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-wm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.land/README.md) | [bob-cli-wm](README.md) | 0 |
@@ -73,7 +73,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`2459b82`](https://github.com/bobs-org/bob-cli/commit/2459b82755ff0c5bf9250179bc37c9fe15dc17dd) | feat(capture): add leaf, root, project, and area route scopes | [bob-cli-wm.1](bob-cli-wm.1.md) | 2026-12-10 11:31:55 EST |
 | bob-cli | [`b6d4d43`](https://github.com/bobs-org/bob-cli/commit/b6d4d43702f8543ebeea0a5c29658b26d66d96bf) | docs(glossary): add Root Note, widen Route Scope, retire other root-note senses | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:16:41 EST |
-| bob-plugins | [`bob-plugins@140fe10`](https://github.com/bobs-org/bob-plugins/commit/140fe104ba11a9ab6be4eaefcdb5e4b2b30df2bd) | docs(ref-reparent): say vault-root and vault root instead of root note | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:17:19 EST |
+| bob-cli | [`db436aa`](https://github.com/bobs-org/bob-cli/commit/db436aa379a20e59f0d503125bec736423855167) | feat(capture): expand task-home route scopes and overtype segment matches | [bob-cli-wm.2](bob-cli-wm.2.md) | 2026-12-10 13:11:12 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -82,7 +82,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wm.1][1] | Need epic context and notes | 2 |
+| read-by | [agent:bob-cli-wm.3][2] | Check sibling phase status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md
 
 <!-- sase:referenced-by:end -->

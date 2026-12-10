@@ -14,7 +14,7 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 ## Dependencies
 
 - **Depends on:** [bob-cli-we.5](../bob-cli-we/bob-cli-we.5.md) ✓ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-we.6](../bob-cli-we/bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-we.6](../bob-cli-we/bob-cli-we.6.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wm.2](bob-cli-wm.2.md) ◐ · ⧖ 2026-12-10
 - **Blocks:** [bob-cli-wm.5](bob-cli-wm.5.md) ◐ · ⧖ 2026-12-10
 
