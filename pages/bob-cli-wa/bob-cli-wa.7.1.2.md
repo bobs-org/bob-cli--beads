@@ -13,7 +13,7 @@ cabinet: absorb the stored Chapters catalog into the first Ref Card cabinet, wit
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) ◐ · ⧖ 2026-12-09
 
 ## Agents

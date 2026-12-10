@@ -58,11 +58,11 @@ flowchart TD
     n12["bob-cli-wa.5.1.1: Plan classic book promotion and link repair [closed]"]
     n13["bob-cli-wa.5.1.2: Execute book promotion through overwrite recovery [closed]"]
     n14["bob-cli-wa.5.1.3: Reconcile existing book chapters without losing work [closed]"]
-    n15["bob-cli-wa.5.1.4: Enable book overwrite routes and complete acceptance tests [in_progress]"]
+    n15["bob-cli-wa.5.1.4: Enable book overwrite routes and complete acceptance tests [closed]"]
     n16["bob-cli-wa.6: Phase moves: reparent and rename book branches [closed]"]
     n17["bob-cli-wa.7: Phase plugins: Chapters cabinet and queue kickers (bob-plugins) [in_progress]"]
     n18["bob-cli-wa.7.1: Book chapter cabinets, navigation, and queue progress [in_progress]"]
-    n19["bob-cli-wa.7.1.1: Book detail service and Reading Board progress [in_progress]"]
+    n19["bob-cli-wa.7.1.1: Book detail service and Reading Board progress [closed]"]
     n20["bob-cli-wa.7.1.2: Ref Card Chapters cabinet and stored-callout fallback [in_progress]"]
     n21["bob-cli-wa.7.1.3: Chapter mark and source-opening gesture [in_progress]"]
     n22["bob-cli-wa.7.1.4: Bob Refs chapter progress captions [closed]"]
@@ -133,14 +133,14 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md) | [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-wa.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.3/README.md) | [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.4/README.md) | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.4/README.md) | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.land/README.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.md) | [bob-cli-wa.7](bob-cli-wa.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md) | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md) | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md) | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.land/README.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.9/README.md) | [bob-cli-wa.9](bob-cli-wa.9.md) | 0 |
@@ -173,7 +173,7 @@ flowchart TD
 | bob-cli | [`23c4d7f`](https://github.com/bobs-org/bob-cli/commit/23c4d7f3c8e813e428f608f58da49163478b606e) | fix(highlights): align book overwrite verification and recovery | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2026-12-09 22:30:44 EST |
 | bob-cli | [`b3cfd62`](https://github.com/bobs-org/bob-cli/commit/b3cfd62373e756c93ae9460de8538776e5c1d98b) | fix(ref): keep overwrite book promotion retryable | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 23:28:15 EST |
 | bob-cli | [`7b19081`](https://github.com/bobs-org/bob-cli/commit/7b19081e75868e80827a9f27615743e0d71cc876) | feat(highlights-ref): reconcile untouched vs protected book overwrite | [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) | 2026-12-09 23:35:54 EST |
-| bob-mac-capture | [`bob-mac-capture@1dfe499`](https://github.com/bobs-org/bob-mac-capture/commit/1dfe49957f1fb8702d39cd5547b3ef814e0f1283) | feat(refs): add book rollup queue captions with progress kicker | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 2026-12-10 00:42:42 EST |
+| bob-cli | [`4aeec60`](https://github.com/bobs-org/bob-cli/commit/4aeec603d745e766b45366af0453aa7e549194bf) | feat(highlights): complete book overwrite support | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 2026-12-10 01:18:16 EST |
 
 <!-- sase:referenced-by:start -->
 

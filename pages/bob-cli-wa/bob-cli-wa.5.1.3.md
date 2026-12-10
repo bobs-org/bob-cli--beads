@@ -20,7 +20,7 @@ reconciliation: add conservative untouched-chapter replacement and progress-pres
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
