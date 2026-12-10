@@ -13,7 +13,7 @@ verify: promote Four Thousand Weeks, live-create Algorithms to Live By for Bryan
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.8](bob-cli-wa.8.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

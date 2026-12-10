@@ -14,7 +14,7 @@ promotion: -f overwrite promotes a classic ^ref reading task into the book ^prj 
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
