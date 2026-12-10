@@ -19,7 +19,7 @@ home-scopes: bob-cli leaf/root/project/area RouteScopeKind arms and loader slugs
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wm.2](bob-cli-wm.2.md) ◐ · ⧖ 2026-12-10
+- **Blocks:** [bob-cli-wm.2](bob-cli-wm.2.md) ✓ · ⧖ 2026-12-10
 - **Blocks:** [bob-cli-wm.3](bob-cli-wm.3.md) ✓ · ⧖ 2026-12-10
 
 ## Agents
