@@ -30,8 +30,10 @@ promotion: -f overwrite promotes a classic ^ref reading task into the book ^prj 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.5.1.1][1] | Need parent epic DECISIONS and prior phase remainder notes | 1 |
 | read-by | [agent:bob-cli-wa.8][2] | Need shipped behavior and close notes of sibling phases to document books contract accurately | 1 |
+| read-by | [agent:bob-cli-wa.9][3] | Need shipped behavior and close notes of sibling phases to verify live in the vault | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -36,13 +36,14 @@ docs: docs/books.md contract, corrected reference docs, and the Book Project and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c5d3eaf`](https://github.com/bobs-org/bob-cli/commit/c5d3eaf74a1c7edef0c0eb07620c9ac2379f50c1) | docs(books): add the book project contract and chapter glossary | [bob-cli-wa.8](bob-cli-wa.8.md) | 2026-12-10 10:48:08 EST |
+| bob-plugins | [`bob-plugins@a77c000`](https://github.com/bobs-org/bob-plugins/commit/a77c000eb66e94c66d4872e92d554f1c8c8d1d32) | docs(cabinets): document the Ref Card Chapters cabinet | [bob-cli-wa.8](bob-cli-wa.8.md) | 2026-12-10 10:48:55 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,7 +52,9 @@ docs: docs/books.md contract, corrected reference docs, and the Book Project and
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.8][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-wa.9][2] | Need shipped behavior and close notes of sibling phases to verify live in the vault | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.9/README.md
 
 <!-- sase:referenced-by:end -->

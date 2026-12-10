@@ -51,7 +51,18 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 6 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@02bf9dc`](https://github.com/bobs-org/bob-plugins/commit/02bf9dcfd0ff4b850cc264f4860438d48b4000fb) | feat(cabinets): harden book chapter ownership and lifecycle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 02:53:59 EST |
+| bob-plugins | [`bob-plugins@3117155`](https://github.com/bobs-org/bob-plugins/commit/3117155a2670a5b20dd127dc6d0d2f7fd3521f03) | fix(chapters): load mounted books from cached source | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:08:01 EST |
+| bob-plugins | [`bob-plugins@8c0366a`](https://github.com/bobs-org/bob-plugins/commit/8c0366acc4c745e1b54920e0758d49f2eaceaf13) | fix(chapters): ship the cached-source fallback in the generated bundle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:20:47 EST |
+| bob-plugins | [`bob-plugins@2b335af`](https://github.com/bobs-org/bob-plugins/commit/2b335af0ae801044a65ebd9d0928490f94735d1f) | fix(cabinets): keep Electron TMPDIR short enough for Chromium sockets | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:28:55 EST |
+| bob-plugins | [`bob-plugins@32917dd`](https://github.com/bobs-org/bob-plugins/commit/32917ddacee07fe900615d01e9e11a12ae6ed2a3) | fix(cabinets): show ref Properties from collapsed cards and harden acceptance probes | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 07:04:27 EST |
+| bob-plugins | [`bob-plugins@c884fc4`](https://github.com/bobs-org/bob-plugins/commit/c884fc4000f6acea65947c251992a286d92c398e) | fix(ledger-tools): rebuild direct-children index on metadata change | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 07:27:54 EST |
 
 <!-- sase:referenced-by:start -->
 
