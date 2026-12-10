@@ -14,7 +14,7 @@ chapter_actions: paint the chapter task identity and route Cmd+Enter through the
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) ✓ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
