@@ -47,7 +47,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 16 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 17 |
 
 ## Commits
 
@@ -69,6 +69,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 | bob-mac-capture | [`bob-mac-capture@42776c6`](https://github.com/bobs-org/bob-mac-capture/commit/42776c6483019d4e0cbfd930384a7b4695dee31c) | test(mac-capture): regenerate record wikilink fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:22:08 EST |
 | bob-mac-capture | [`bob-mac-capture@a6bb36a`](https://github.com/bobs-org/bob-mac-capture/commit/a6bb36a23807b57de1471129e756ccd1235eaccd) | test(capture): refresh generated record fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 12:15:54 EST |
 | bob-mac-capture | [`bob-mac-capture@daf566d`](https://github.com/bobs-org/bob-mac-capture/commit/daf566df3bedb66ea618231cb7b50da58a52f1bd) | test(capture): assert the wikilink\_task reply behind record task pickers | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 14:28:01 EST |
+| bob-cli--plans | [`bob-cli--plans@b44037e`](https://github.com/bobs-org/bob-cli--plans/commit/b44037e9f026fdbe1d3678d8e71f834914ba21b4) | chore(plans): mark the record links plans done after nested landing | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 14:28:35 EST |
 
 <!-- sase:referenced-by:start -->
 
