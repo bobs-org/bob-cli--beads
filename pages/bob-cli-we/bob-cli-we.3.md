@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.3` · **Size:** medium
-**Created:** 2026-12-09 15:39:00 EST
+**Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-10 07:59:30 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
 ## Description
@@ -21,11 +21,13 @@ scope-menus: bob-cli album, notebook, and prose scoped domains from the warm rou
 
 [2026-12-10T12:58:04Z · bob-cli-we.3] Verified (recovery run): restored the prior run's dropped "we.3 scoped menus" stash onto master 7f47361e; prose pass now runs only for prose scopes. 35 route_scope/capture_targets lib tests pass; just check green except the pre-existing ref_library rename CLI test (reproduced on clean HEAD); docs-check green; live-vault worked examples (@1 8 albums, @1s, @1sa, @2py, @2vim, @3s, @10) match the plan; release A/B complete-at p50 539 vs 531 ms base (noise); scoped @1/@1z/@2py/@3s p50 525-549 ms vs unscoped @ 522-543 ms; epic-symbols empty.
 
+[2026-12-10T12:59:30Z · bob-cli-we.3] Closed by explicit `sase stitch create -B close` after create_commit landed 983b5134 ("feat(capture): offer scoped album, notebook, and prose route menus"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-we.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-we.2](bob-cli-we.2.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.4](bob-cli-we.4.md) ◐ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-we.5](bob-cli-we.5.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-we.5](bob-cli-we.5.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -38,3 +40,17 @@ scope-menus: bob-cli album, notebook, and prose scoped domains from the warm rou
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`983b513`](https://github.com/bobs-org/bob-cli/commit/983b51340c0c3fb1dacaf095f7d7e2dc84780661) | feat(capture): offer scoped album, notebook, and prose route menus | [bob-cli-we.3](bob-cli-we.3.md) | 2026-12-10 07:58:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-we.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.8w.grk][2] | Need landed scoped-candidate contract before extending kinds | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+
+<!-- sase:referenced-by:end -->

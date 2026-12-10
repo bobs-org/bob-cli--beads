@@ -19,7 +19,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-we.3](bob-cli-we.3.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-we.3](bob-cli-we.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

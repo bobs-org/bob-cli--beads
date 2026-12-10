@@ -13,12 +13,31 @@ scope-expand: bob-cli auto_apply scope branch with full-domain word-boundary uni
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-we.3](bob-cli-we.3.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-we.3](bob-cli-we.3.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.6](bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.7](bob-cli-we.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wm.2](../bob-cli-wm/bob-cli-wm.2.md) ◐ · ⧖ 2026-12-10
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-we.3][1] | Check whether sibling phase work depends on or overlaps uncommitted we.3 scoped menus | 1 |
+| read-by | [agent:research.8w.cdx][2] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
+| read-by | [agent:research.8w.cld][3] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
+| read-by | [agent:research.8w.grk][4] | Need auto-apply phase status before recommending a follow-on epic | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+
+<!-- sase:referenced-by:end -->
