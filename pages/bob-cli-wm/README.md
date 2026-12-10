@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/task_home_route_scopes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-wr][2] | Sibling epic adds @4-@7 scoped lanes with the same Mac-measure follow-up |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-wr/README.md
@@ -38,8 +38,8 @@ With capture.route_scopes mapping 4 leaf, 5 root, 6 project, and 7 area, typing 
 | [bob-cli-wm.1](bob-cli-wm.1.md) | Four task-home scope kinds, role classifier, and home row detail in bob | ✓ closed | medium | 2026-12-10 | 1 | 1 |
 | [bob-cli-wm.2](bob-cli-wm.2.md) | Continuation-less overtype and home-scope auto-apply proofs | ✓ closed | small | 2026-12-10 | 1 | 1 |
 | [bob-cli-wm.3](bob-cli-wm.3.md) | Root Note and Route Scope glossary consolidation plus root-note docs sweep | ✓ closed | small | 2026-12-10 | 1 | 1 |
-| [bob-cli-wm.4](bob-cli-wm.4.md) | Mac presents task-home scoped menus with crumbs, summaries, and hints | ✓ closed | medium | 2026-12-10 | 1 | 1 |
-| [bob-cli-wm.5](bob-cli-wm.5.md) | Probe every host and enable @4 through @7 in Bryan's bob config | ◐ in_progress | small | 2026-12-10 | 1 | 0 |
+| [bob-cli-wm.4](bob-cli-wm.4.md) | Mac presents task-home scoped menus with crumbs, summaries, and hints | ✓ closed | medium | 2026-12-10 | 1 | 0 |
+| [bob-cli-wm.5](bob-cli-wm.5.md) | Probe every host and enable @4 through @7 in Bryan's bob config | ✓ closed | small | 2026-12-10 | 1 | 1 |
 
 ## Lineage
 
@@ -50,7 +50,7 @@ flowchart TD
     n2["bob-cli-wm.2: Continuation-less overtype and home-scope auto-apply proofs [closed]"]
     n3["bob-cli-wm.3: Root Note and Route Scope glossary consolidation plus root-note docs sweep [closed]"]
     n4["bob-cli-wm.4: Mac presents task-home scoped menus with crumbs, summaries, and hints [closed]"]
-    n5["bob-cli-wm.5: Probe every host and enable @4 through @7 in Bryan's bob config [in_progress]"]
+    n5["bob-cli-wm.5: Probe every host and enable @4 through @7 in Bryan's bob config [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -69,8 +69,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-wm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md) | [bob-cli-wm.1](bob-cli-wm.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.2/README.md) | [bob-cli-wm.2](bob-cli-wm.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-wm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md) | [bob-cli-wm.5](bob-cli-wm.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-wm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md) | [bob-cli-wm.5](bob-cli-wm.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.land/README.md) | [bob-cli-wm](README.md) | 0 |
 
 ## Commits
@@ -80,7 +80,7 @@ flowchart TD
 | bob-cli | [`2459b82`](https://github.com/bobs-org/bob-cli/commit/2459b82755ff0c5bf9250179bc37c9fe15dc17dd) | feat(capture): add leaf, root, project, and area route scopes | [bob-cli-wm.1](bob-cli-wm.1.md) | 2026-12-10 11:31:55 EST |
 | bob-cli | [`b6d4d43`](https://github.com/bobs-org/bob-cli/commit/b6d4d43702f8543ebeea0a5c29658b26d66d96bf) | docs(glossary): add Root Note, widen Route Scope, retire other root-note senses | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:16:41 EST |
 | bob-cli | [`db436aa`](https://github.com/bobs-org/bob-cli/commit/db436aa379a20e59f0d503125bec736423855167) | feat(capture): expand task-home route scopes and overtype segment matches | [bob-cli-wm.2](bob-cli-wm.2.md) | 2026-12-10 13:11:12 EST |
-| bob-mac-capture | [`bob-mac-capture@18f8b44`](https://github.com/bobs-org/bob-mac-capture/commit/18f8b442c92bda45d6653b20b965cdd05aac6c9a) | feat(capture): present task-home route-scope menus with crumbs, summaries, and hints | [bob-cli-wm.4](bob-cli-wm.4.md) | 2026-12-10 15:36:14 EST |
+| chezmoi | [`chezmoi@cc24028`](https://github.com/bbugyi200/dotfiles/commit/cc24028ad8bc173066eff2652c4f6165a78c72eb) | feat(bob-config): enable @4 leaf, @5 root, @6 project, @7 area route scopes | [bob-cli-wm.5](bob-cli-wm.5.md) | 2026-12-10 15:59:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -91,9 +91,11 @@ flowchart TD
 | read-by | [agent:bob-cli-we.land][1] | Sibling epic building on route scopes; check integration overlap with bob-cli-we | 1 |
 | read-by | [agent:bob-cli-wm.1][2] | Need epic context and notes | 2 |
 | read-by | [agent:bob-cli-wm.3][3] | Check sibling phase status | 1 |
+| read-by | [agent:bob-cli-wm.4][4] | Need epic notes and phase status for mac-home-rows | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md
 
 <!-- sase:referenced-by:end -->

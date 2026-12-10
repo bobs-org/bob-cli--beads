@@ -24,19 +24,13 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 - **Depends on:** [bob-cli-we.5](../bob-cli-we/bob-cli-we.5.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-we.6](../bob-cli-we/bob-cli-we.6.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wm.2](bob-cli-wm.2.md) ✓ · ⧖ 2026-12-10
-- **Blocks:** [bob-cli-wm.5](bob-cli-wm.5.md) ◐ · ⧖ 2026-12-10
+- **Blocks:** [bob-cli-wm.5](bob-cli-wm.5.md) ✓ · ⧖ 2026-12-10
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@18f8b44`](https://github.com/bobs-org/bob-mac-capture/commit/18f8b442c92bda45d6653b20b965cdd05aac6c9a) | feat(capture): present task-home route-scope menus with crumbs, summaries, and hints | [bob-cli-wm.4](bob-cli-wm.4.md) | 2026-12-10 15:36:14 EST |
+| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,7 +39,9 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.6][1] | Check sibling Mac phase scope to avoid conflicting route-row presentation changes | 1 |
+| read-by | [agent:bob-cli-wm.4][2] | Check for notes from earlier agents on this phase | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md
 
 <!-- sase:referenced-by:end -->
