@@ -40,6 +40,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.4--1][1] | Need the phase scope, design file, and current reserved status | 1 |
 | read-by | [agent:bob-cli-wa.4--2][1] | Need current phase scope and evidence before completing catalog projection work | 1 |
+| read-by | [agent:bob-cli-wa.4--3][1] | Need current book catalog phase scope and lifecycle before closing it | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md
 
