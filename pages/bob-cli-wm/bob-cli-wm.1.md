@@ -20,7 +20,7 @@ home-scopes: bob-cli leaf/root/project/area RouteScopeKind arms and loader slugs
 ## Dependencies
 
 - **Blocks:** [bob-cli-wm.2](bob-cli-wm.2.md) ◐ · ⧖ 2026-12-10
-- **Blocks:** [bob-cli-wm.3](bob-cli-wm.3.md) ◐ · ⧖ 2026-12-10
+- **Blocks:** [bob-cli-wm.3](bob-cli-wm.3.md) ✓ · ⧖ 2026-12-10
 
 ## Agents
 
@@ -33,3 +33,15 @@ home-scopes: bob-cli leaf/root/project/area RouteScopeKind arms and loader slugs
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2459b82`](https://github.com/bobs-org/bob-cli/commit/2459b82755ff0c5bf9250179bc37c9fe15dc17dd) | feat(capture): add leaf, root, project, and area route scopes | [bob-cli-wm.1](bob-cli-wm.1.md) | 2026-12-10 11:31:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wm.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md
+
+<!-- sase:referenced-by:end -->
