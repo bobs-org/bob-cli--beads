@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md) | [bob-cli-w6.1](bob-cli-w6.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 2 |
 
 ## Commits
 
@@ -74,6 +74,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
 | bob-cli | [`5e5a1b0`](https://github.com/bobs-org/bob-cli/commit/5e5a1b0dbbfaa43742c88079600e67c88da4055d) | feat(capture)!: refuse queued references without a named parent | [bob-cli-w6.3](bob-cli-w6.3.md) | 2026-12-09 18:24:53 EST |
 | bob-cli | [`06c63b9`](https://github.com/bobs-org/bob-cli/commit/06c63b945801c8b0b2e6b5e99d5f2886d6f80009) | fix(capture): repair ref-parent landing is\_inbox parity and reference predicate | [bob-cli-w6](README.md) | 2026-12-09 19:54:59 EST |
+| bob-mac-capture | [`bob-mac-capture@e48f96d`](https://github.com/bobs-org/bob-mac-capture/commit/e48f96d9f0e1a8766a45a5b1074d161367184e4f) | fix(mac-capture): repair ref-parent landing warm-cache filter and offer lifecycle | [bob-cli-w6](README.md) | 2026-12-09 19:55:49 EST |
 
 <!-- sase:referenced-by:start -->
 
