@@ -35,7 +35,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 3 |
 
 ## Commits
 
@@ -43,6 +43,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 |---|---|---|---|---|
 | bob-cli | [`9b0ae17`](https://github.com/bobs-org/bob-cli/commit/9b0ae17395f6c82fa5b6fdcaa8e8a73d465f0a6e) | perf(capture): skip album presentation reads for rewrite policy | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:57:37 EST |
 | bob-mac-capture | [`bob-mac-capture@916b3f7`](https://github.com/bobs-org/bob-mac-capture/commit/916b3f7b34403033af5f3cd96bb70ef8a9b9f832) | test(mac-capture): verify settled record alias restoration | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:58:24 EST |
+| bob-plugins | [`bob-plugins@60faef8`](https://github.com/bobs-org/bob-plugins/commit/60faef8dfd37222ae8868f1d6daf97c04009c2f6) | fix(ledger-tools): resolve record links across sibling bullets | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:59:06 EST |
 
 <!-- sase:referenced-by:start -->
 
