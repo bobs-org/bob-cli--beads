@@ -21,10 +21,11 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c255a75`](https://github.com/bobs-org/bob-cli/commit/c255a752dd99a6f5912cef0ab455a5966bdf8476) | feat(ref): maintain book chapter catalogs | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 19:26:51 EST |
+| bob-cli | [`4a8c0ca`](https://github.com/bobs-org/bob-cli/commit/4a8c0cad69483286137291ae7ce8775ad263fb4b) | fix(books): repair catalog maintenance call sites | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 19:36:14 EST |
