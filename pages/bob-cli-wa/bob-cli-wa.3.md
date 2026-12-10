@@ -34,3 +34,15 @@ state: chapter-derived book reading state, additive book JSON on list/show/find,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`fc1d5a4`](https://github.com/bobs-org/bob-cli/commit/fc1d5a4c4afa2e399ba9af04907111fa3ce3b545) | feat(ref)!: chapter-derived reading state, book JSON, and today chapter targeting | [bob-cli-wa.3](bob-cli-wa.3.md) | 2026-12-09 21:03:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/book_overwrite_promotion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_overwrite_promotion.md
 
@@ -38,7 +38,9 @@ Complete bob-cli-wa.5 with atomic classic-book promotion, complete task-link rep
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.5.1.1][1] | Need parent epic DECISIONS and prior phase remainder notes | 1 |
+| read-by | [agent:bob-cli-wa.5.1.2--1][2] | Need the epic decisions and phase notes governing the assigned implementation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md
 
 <!-- sase:referenced-by:end -->

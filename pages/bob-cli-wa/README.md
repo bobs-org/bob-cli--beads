@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/books_as_chaptered_projects.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/books_as_chaptered_projects.md
 
 <!-- sase:links:end -->
@@ -29,8 +31,8 @@ Every new `books` reference is born with a book project whose `^prj` is the book
 |---|---|---|---|---|---:|---:|
 | [bob-cli-wa.1](bob-cli-wa.1.md) | Phase outline: book outline model and chapter sources | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wa.2](bob-cli-wa.2.md) | Phase birth: book project birth at the shared layer | ✓ closed | large | 2026-12-09 | 1 | 0 |
-| [bob-cli-wa.3](bob-cli-wa.3.md) | Phase state: reading state, JSON, and \`bob ref today\` | ✓ closed | medium | 2026-12-09 | 1 | 0 |
-| [bob-cli-wa.4](bob-cli-wa.4.md) | Phase catalog: Chapters projection upkeep, scan backstop, doctor | ◐ in_progress | medium | 2026-12-09 | 1 | 4 |
+| [bob-cli-wa.3](bob-cli-wa.3.md) | Phase state: reading state, JSON, and \`bob ref today\` | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-wa.4](bob-cli-wa.4.md) | Phase catalog: Chapters projection upkeep, scan backstop, doctor | ◐ in_progress | medium | 2026-12-09 | 1 | 5 |
 | [bob-cli-wa.5](bob-cli-wa.5.md) | Phase promotion: overwrite promotion and chapter reconciliation | ◐ in_progress | large | 2026-12-09 | 1 | 0 |
 | [bob-cli-wa.6](bob-cli-wa.6.md) | Phase moves: reparent and rename book branches | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wa.7](bob-cli-wa.7.md) | Phase plugins: Chapters cabinet and queue kickers (bob-plugins) | ◐ in_progress | large | 2026-12-09 | 1 | 0 |
@@ -111,9 +113,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.2/README.md) | [bob-cli-wa.2.1.2](bob-cli-wa.2.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.3.md) | [bob-cli-wa.2.1.3](bob-cli-wa.2.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.2.1.4/README.md) | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.land.md) | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 3 |
-| [bbugyi200.athena.bob-cli-wa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md) | [bob-cli-wa.3](bob-cli-wa.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 4 |
+| [bbugyi200.athena.bob-cli-wa.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.1.land.md) | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-wa.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md) | [bob-cli-wa.3](bob-cli-wa.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 5 |
 | [bbugyi200.athena.bob-cli-wa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.md) | [bob-cli-wa.5](bob-cli-wa.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md) | [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 1 |
@@ -137,7 +139,6 @@ flowchart TD
 | bob-cli | [`b0a191f`](https://github.com/bobs-org/bob-cli/commit/b0a191f86b84646a41f83ff8a54abadc5bed2838) | feat(ref): add chapters and whole-book birth to ref create | [bob-cli-wa.2.1.4](bob-cli-wa.2.1.4.md) | 2026-12-09 17:54:41 EST |
 | bob-cli | [`e14edbf`](https://github.com/bobs-org/bob-cli/commit/e14edbf75a185eb59925ad0c6d4cc0e3e48cbd35) | chore(books): drop transitional dead-code allows after book birth landed | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 2026-12-09 18:30:07 EST |
 | bob-cli | [`ee390ec`](https://github.com/bobs-org/bob-cli/commit/ee390ecd1462a4cce3ca4d13c13a1ce8fa436ae6) | fix(books)!: settle book births under authored-confidence honor branch | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 2026-12-09 19:14:53 EST |
-| bob-cli--plans | [`bob-cli--plans@5b13199`](https://github.com/bobs-org/bob-cli--plans/commit/5b13199e7b303ec211b252d89a05bb75a957082b) | docs(plans): record approved book\_project\_birth plan status | [bob-cli-wa.2.1](bob-cli-wa.2.1.md) | 2026-12-09 19:15:42 EST |
 | bob-cli | [`c255a75`](https://github.com/bobs-org/bob-cli/commit/c255a752dd99a6f5912cef0ab455a5966bdf8476) | feat(ref): maintain book chapter catalogs | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 19:26:51 EST |
 | bob-cli | [`4a8c0ca`](https://github.com/bobs-org/bob-cli/commit/4a8c0cad69483286137291ae7ce8775ad263fb4b) | fix(books): repair catalog maintenance call sites | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 19:36:14 EST |
 | bob-cli | [`6be7856`](https://github.com/bobs-org/bob-cli/commit/6be7856cf8a6b4982b4c24e85e565054661ed077) | feat(overwrite): plan classic book promotion overlay | [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) | 2026-12-09 19:58:44 EST |
@@ -145,3 +146,17 @@ flowchart TD
 | bob-cli | [`054ed7c`](https://github.com/bobs-org/bob-cli/commit/054ed7cc127eec7bda3dd27f0cfb0e738e7f2169) | feat(ref): reparent and rename book project branches | [bob-cli-wa.6](bob-cli-wa.6.md) | 2026-12-09 20:12:10 EST |
 | bob-cli | [`51c4623`](https://github.com/bobs-org/bob-cli/commit/51c462377218996b1973315e7d1b786e7a807d9e) | fix(capture): sync grammar 48 fixtures and docs | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 20:36:15 EST |
 | bob-cli | [`67ca1ea`](https://github.com/bobs-org/bob-cli/commit/67ca1eaf6fd3644ff2f367bbd15647460ba90b81) | feat(highlights): implement book promotion transaction | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2026-12-09 20:59:51 EST |
+| bob-cli | [`fc1d5a4`](https://github.com/bobs-org/bob-cli/commit/fc1d5a4c4afa2e399ba9af04907111fa3ce3b545) | feat(ref)!: chapter-derived reading state, book JSON, and today chapter targeting | [bob-cli-wa.3](bob-cli-wa.3.md) | 2026-12-09 21:03:47 EST |
+| bob-cli | [`e425353`](https://github.com/bobs-org/bob-cli/commit/e425353fcce32ecb209be2a49fbfc71271752b27) | fix: preserve renamed book pointers and route template references | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 21:11:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.3][1] | need epic plan context for phase 3 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.3/README.md
+
+<!-- sase:referenced-by:end -->

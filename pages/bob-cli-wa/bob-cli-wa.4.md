@@ -21,7 +21,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 4 |
+| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 5 |
 
 ## Commits
 
@@ -31,6 +31,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 | bob-cli | [`4a8c0ca`](https://github.com/bobs-org/bob-cli/commit/4a8c0cad69483286137291ae7ce8775ad263fb4b) | fix(books): repair catalog maintenance call sites | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 19:36:14 EST |
 | bob-cli | [`28db1ef`](https://github.com/bobs-org/bob-cli/commit/28db1ef7f5688c49d977d5eaaca8abd772f9edb4) | fix(books): preserve chapter catalog scan stability | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 20:11:41 EST |
 | bob-cli | [`51c4623`](https://github.com/bobs-org/bob-cli/commit/51c462377218996b1973315e7d1b786e7a807d9e) | fix(capture): sync grammar 48 fixtures and docs | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 20:36:15 EST |
+| bob-cli | [`e425353`](https://github.com/bobs-org/bob-cli/commit/e425353fcce32ecb209be2a49fbfc71271752b27) | fix: preserve renamed book pointers and route template references | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 21:11:39 EST |
 
 <!-- sase:referenced-by:start -->
 
