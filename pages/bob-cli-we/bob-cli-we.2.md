@@ -19,7 +19,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 6 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 7 |
 
 ## Commits
 
@@ -31,6 +31,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | bob-cli | [`4fa4c4c`](https://github.com/bobs-org/bob-cli/commit/4fa4c4c70ee82f8081cd7e6b924580e398a8daf5) | perf(capture): skip redundant route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:02:54 EST |
 | bob-cli | [`7e1b3b6`](https://github.com/bobs-org/bob-cli/commit/7e1b3b686ee1a730c00561b2e4cee659df932d25) | docs(json): fit outputs reference word cap | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:25:59 EST |
 | bob-cli | [`8fa3a80`](https://github.com/bobs-org/bob-cli/commit/8fa3a8027ac1af391b3d9c6c4bb8eff1b7cd821f) | docs(search): align smoke query with capture example | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:48:28 EST |
+| bob-cli | [`629b409`](https://github.com/bobs-org/bob-cli/commit/629b409e30f732e5dfc746795c45f441a825a22f) | docs(capture): align route token search coverage | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:10:29 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,6 +45,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | read-by | [agent:bob-cli-we.2--6][2] | Need the assigned epic phase scope and status before completing its verification | 1 |
 | read-by | [agent:bob-cli-we.2--8][2] | Review phase scope and existing verification requirements | 1 |
 | read-by | [agent:bob-cli-we.2--9][2] | Need the phase record and verification notes before deciding closure | 2 |
+| read-by | [agent:bob-cli-we.2--a][2] | Review the route-scope phase acceptance criteria and record verified results | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md
