@@ -21,7 +21,7 @@ record-ref-contract-fixes: in bob-cli, stop the record_ref list from reselecting
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wc.8.4](bob-cli-wc.8.4.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.8.4](bob-cli-wc.8.4.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

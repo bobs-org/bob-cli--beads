@@ -23,8 +23,12 @@
 
 Record cards count every same-album link correctly, with #hide children hidden, frontmatter links included, and no Obsidian hang or vault-wide repaint, and the Links cabinet looks and reads the way bob-cli-wc specified. In Bob Mac Capture, Return submits after a +stem ref, a comma restores only where it should, and an older app still decodes new-bob record_ref rows.
 
+## Notes
+
+[2026-12-10T05:50:56Z · bob-cli-wc.8.land] LANDING TRIAGE (bob-cli-wc.8.land): PROPOSED FOLLOW-UP outcomes. (1) bob-cli-wc.8.1 #1 search-smoke '%l @route': DECLINED, no longer reproduces; bob-plugins scripts/docs-check.sh against bob-cli 7b19081e passes search smoke (143 cases) and every other gate. (2) bob-cli-wc.8.1 #2 live newestDate null: EPIC-CAUSED, kept as remaining epic work; recordLinkIndexMentionDateFromCache reads listItems[].original, which real ListItemCache lacks, and recordLinkIndexMentionStamp has no runtime caller, so dates never render and snippet choice falls back. (3) bob-cli-wc.8.3 #1 books/maintenance.rs E0061/E0425: DECLINED, already fixed on origin (4a8c0cad) before landing; HEAD builds. (4) bob-cli-wc.8.4 #1 bob-cli-s2 word budget: DUPLICATE of open bob-cli-s2; just docs-check now passes at 7b19081e, recorded as a note on bob-cli-s2. (5) bob-cli-wc.8.4 #2 comma rewrite returns parent_task: EPIC-CAUSED (bob-cli-wc grammar 45), kept as remaining epic work; reproduced: bob capture-rewrite on '@eat/30_burger\n- note ,' returns alias.id parent_task because capture_rewrite.rs loads no record policy for the comma, while capture-complete at the same caret returns record_ref.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.land/README.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.land.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
