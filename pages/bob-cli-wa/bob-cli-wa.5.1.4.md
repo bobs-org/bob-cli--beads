@@ -13,7 +13,7 @@ routes: resolve replacement outlines across supported book create routes, enable
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

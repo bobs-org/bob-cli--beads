@@ -18,7 +18,7 @@ transaction: consume the promotion overlay inside the existing overwrite transac
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
