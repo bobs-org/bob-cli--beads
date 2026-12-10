@@ -13,7 +13,7 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
 
 ## Agents

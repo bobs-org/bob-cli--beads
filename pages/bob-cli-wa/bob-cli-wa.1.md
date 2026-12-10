@@ -17,7 +17,7 @@ outline: shared BookOutline model and classifier with Audible, PDF /Outlines, an
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wa.2](bob-cli-wa.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.2](bob-cli-wa.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
