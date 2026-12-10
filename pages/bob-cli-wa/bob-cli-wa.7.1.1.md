@@ -46,9 +46,11 @@ book_data: preserve book rollups, load bounded chapter detail outside paint, exp
 | read-by | [agent:bob-cli-wa.7.1.1--2][1] | Need the assigned phase scope and existing verification notes before completing its failed gate | 1 |
 | read-by | [agent:bob-cli-wa.7.1.2][2] | Need book_data close notes, APIs, and parent epic decisions before cabinet work | 1 |
 | read-by | [agent:bob-cli-wa.7.1.3][3] | Need prior phase evidence | 1 |
+| read-by | [agent:bob-cli-wa.7.1.land--1][4] | Review all closed child phases and their implementation/verification notes before integration closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md
 
 <!-- sase:referenced-by:end -->

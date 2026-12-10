@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/book_chapter_surfaces.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_chapter_surfaces.md
 
@@ -43,7 +43,7 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 3 |
 
 ## Commits
 
@@ -51,6 +51,7 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@02bf9dc`](https://github.com/bobs-org/bob-plugins/commit/02bf9dcfd0ff4b850cc264f4860438d48b4000fb) | feat(cabinets): harden book chapter ownership and lifecycle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 02:53:59 EST |
 | bob-plugins | [`bob-plugins@3117155`](https://github.com/bobs-org/bob-plugins/commit/3117155a2670a5b20dd127dc6d0d2f7fd3521f03) | fix(chapters): load mounted books from cached source | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:08:01 EST |
+| bob-plugins | [`bob-plugins@8c0366a`](https://github.com/bobs-org/bob-plugins/commit/8c0366acc4c745e1b54920e0758d49f2eaceaf13) | fix(chapters): ship the cached-source fallback in the generated bundle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:20:47 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -60,8 +61,10 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.7.1.1--1][1] | Need the governing epic decisions for this phase | 1 |
 | read-by | [agent:bob-cli-wa.7.1.2][2] | Need epic DECISIONS that govern the cabinet phase | 3 |
+| read-by | [agent:bob-cli-wa.7.1.land--1][3] | Review the assigned book chapter closeout scope and its descendants | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md
 
 <!-- sase:referenced-by:end -->

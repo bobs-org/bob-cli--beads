@@ -34,7 +34,9 @@ mac_rows: decode optional book rollups into the native reference queue, add one-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.7.1.4--1][1] | Need the phase scope and design file for close verification | 2 |
+| read-by | [agent:bob-cli-wa.7.1.land--1][2] | Review all closed child phases and their implementation/verification notes before integration closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md
 
 <!-- sase:referenced-by:end -->
