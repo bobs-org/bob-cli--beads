@@ -105,7 +105,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.3.md) | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.land/README.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.land.md) | [bob-cli-wc](README.md) | 0 |
 
@@ -121,6 +121,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@e65a72d`](https://github.com/bobs-org/bob-mac-capture/commit/e65a72d0ba6e8ba6f3f310c1ec8544698d6eaeb1) | feat(mac-capture): render record\_ref lists, Links row, and comma restore | [bob-cli-wc.7](bob-cli-wc.7.md) | 2026-12-09 18:11:52 EST |
 | bob-cli | [`ce4d19f`](https://github.com/bobs-org/bob-cli/commit/ce4d19f94bffbdc5b125a6bd68643f7a6585d0dd) | feat(capture): fix record\_ref completion contract | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 2026-12-09 19:53:52 EST |
 | bob-mac-capture | [`bob-mac-capture@300d694`](https://github.com/bobs-org/bob-mac-capture/commit/300d69452d2522cb726268055c5df58f9c2941b2) | feat(capture): finish record\_ref Mac Capture follow-through | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:07:28 EST |
+| bob-mac-capture | [`bob-mac-capture@055f3b2`](https://github.com/bobs-org/bob-mac-capture/commit/055f3b215553ebf5c30021fc5fa1b1dd18a69588) | fix(capture): repair Mac record completion gate failures | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:54:26 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -25,10 +25,11 @@ mac-record-fixes: in bob-mac-capture, decode the new record_ref group shape, sco
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@300d694`](https://github.com/bobs-org/bob-mac-capture/commit/300d69452d2522cb726268055c5df58f9c2941b2) | feat(capture): finish record\_ref Mac Capture follow-through | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:07:28 EST |
+| bob-mac-capture | [`bob-mac-capture@055f3b2`](https://github.com/bobs-org/bob-mac-capture/commit/055f3b215553ebf5c30021fc5fa1b1dd18a69588) | fix(capture): repair Mac record completion gate failures | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:54:26 EST |

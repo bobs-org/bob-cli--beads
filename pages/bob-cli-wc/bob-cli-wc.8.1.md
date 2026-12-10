@@ -21,6 +21,8 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 [2026-12-10T01:35:44Z · bob-cli-wc.8.1--2] RECOVERY: just check failed on 06c63b94 because sibling 8.3 left GRAMMAR_REVISION=48 with tests/docs still pinning 47, and origin later added books scan-stability plus a template URL-home that work.md could not satisfy. Fast-forwarded to 054ed7cc; pinned grammar 48 assertions/CLI reference; made the template oracle URL cases use an area home. Previously failing lib/CLI tests now pass locally.
 
+[2026-12-10T02:42:45Z · bob-cli-wc.8.1--4] RECOVERY: just check failed on -p bob-obsidian --lib planning_each_template_matches_planning_its_expansion. Origin e425353f already preserved renamed book pointers and tried to home template listen rows, but put @work on each quoted body line (a list header). Fast-forwarded both repos onto origin; discarded our overlapping store/sync patch. Homed listen rows on the %t definition route like the bare-URL case. Template oracle, focused ledger-tools suites, npm test, just docs-check, and bob plugins sync passed. Live Obsidian pass unverified.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-wc.8.2](bob-cli-wc.8.2.md) ◐ · ⧖ 2026-12-09
