@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "project_id": "gh_bobs-org__bob-cli",
+  "epic_id": "bob-cli-w6",
+  "close_token": "bob-cli-w6.3:bob-cli-w6:000036:issue_closed:bob-cli-w6.3:16b0df19b8a0472097c75d9180f948a13f987887805b294bbbebab8bcefe3009",
+  "owner_machine": "apollo",
+  "proc_id": "epic-recovery-45d52ce0082dfbd23bd8307d1f6df01503cf182ddab5ea52c931e2c11a50fbbc",
+  "request_fingerprint": "epic-recovery:45d52ce0082dfbd23bd8307d1f6df01503cf182ddab5ea52c931e2c11a50fbbc",
+  "activation_generation": 1,
+  "created_at": "2026-12-10T00:59:04Z"
+}
