@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/record_links_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_finish.md
 
@@ -35,7 +35,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 6 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 7 |
 
 ## Commits
 
@@ -47,6 +47,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 | bob-cli | [`c9d70c0`](https://github.com/bobs-org/bob-cli/commit/c9d70c0567f4f2bf40192bf18237b10a76fa56d4) | perf(capture): buffer album frontmatter reads | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:11:24 EST |
 | bob-mac-capture | [`bob-mac-capture@def4378`](https://github.com/bobs-org/bob-mac-capture/commit/def4378293521c58e17a36ed8c0c9394fd126364) | test(mac-capture): regenerate record link fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:11:59 EST |
 | bob-cli | [`77bd7a4`](https://github.com/bobs-org/bob-cli/commit/77bd7a41b81782abb9b835f99814adb4f8966282) | docs(capture): record comma rewrite gate results | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:43:22 EST |
+| bob-cli | [`7f47361`](https://github.com/bobs-org/bob-cli/commit/7f47361e4678d1d3dcdf2f30b2db342278a81eb8) | docs(capture): scrub home path from performance report | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 06:30:15 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -55,7 +56,9 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.5.2][1] | Need phase notes and final epic decisions for the assigned implementation | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Review the assigned record-links phase, notes, and completion requirements | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->
