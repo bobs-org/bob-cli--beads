@@ -41,7 +41,9 @@ transaction: consume the promotion overlay inside the existing overwrite transac
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.5.1.2--1][1] | Need the phase scope, design file, and recorded notes before fixing the failed promotion tests | 1 |
 | read-by | [agent:bob-cli-wa.5.1.2--2][1] | Need the assigned phase scope and current completion criteria before fixing and closing it | 1 |
+| read-by | [agent:bob-cli-wa.5.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.land.md
 
 <!-- sase:referenced-by:end -->
