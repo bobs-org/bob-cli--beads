@@ -33,7 +33,7 @@ Complete bob-cli-wa.5 with atomic classic-book promotion, complete task-link rep
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.land.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.land/README.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

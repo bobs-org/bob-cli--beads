@@ -18,7 +18,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.7](bob-cli-wa.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.7](bob-cli-wa.7.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
 
 ## Agents
