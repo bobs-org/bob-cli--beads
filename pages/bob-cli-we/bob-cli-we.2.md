@@ -11,6 +11,10 @@
 
 scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_expand, route_scope parse span with needs route, zero-write refusal, grammar 46, docs and bench.
 
+## Notes
+
+[2026-12-10T02:05:51Z · bob-cli-we.2--d] Verification complete. `cargo fmt --all --check`, `cargo test --lib route_scope` (6 passed), `cargo test --test cli route_scope` (2 passed), `just docs-gen`, and `just docs-check` all passed. `docs/reference/json-outputs.md` is now 5,997 words (the prior docs-check found 6,013). Parse-plain comparison command, run with `--runs 5 --warmup 1 --json`: `BOB_DIR=/home/bryan/bob scripts/dev/bench_capture --bob "$PWD/target/route-scope-baseline-target/debug/bob" --bob "/home/bryan/.cache/sase/tmp/cargo-targets/gh_bobs-org__bob-cli-ws16-261209_164751/debug/bob" --only parse-plain --runs 5 --warmup 1 --json`. Five-run baseline/current median_ms: 50.809 / 40.833; stdout_bytes: 178 / 178; row_count: 0 / 0. Final 9-run comparison command: `BOB_DIR=/home/bryan/bob scripts/dev/bench_capture --bob "$PWD/target/route-scope-baseline-target/debug/bob" --bob "/home/bryan/.cache/sase/tmp/cargo-targets/gh_bobs-org__bob-cli-ws16-261209_164751/debug/bob" --only parse-plain --runs 9 --warmup 2 --json`. Nine-run baseline/current median_ms: 42.644 / 48.263 (13.18% regression, within 20%); stdout_bytes: 178 / 178; row_count: 0 / 0. All required checks and latency criteria pass.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-we.3](bob-cli-we.3.md) ◐ · ⧖ 2026-12-09
@@ -19,7 +23,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 8 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 9 |
 
 ## Commits
 
@@ -33,6 +37,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | bob-cli | [`8fa3a80`](https://github.com/bobs-org/bob-cli/commit/8fa3a8027ac1af391b3d9c6c4bb8eff1b7cd821f) | docs(search): align smoke query with capture example | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:48:28 EST |
 | bob-cli | [`629b409`](https://github.com/bobs-org/bob-cli/commit/629b409e30f732e5dfc746795c45f441a825a22f) | docs(capture): align route token search coverage | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:10:29 EST |
 | bob-cli | [`ea5fe82`](https://github.com/bobs-org/bob-cli/commit/ea5fe820783f6f2e176514eee0af98be067193bb) | test(capture): expect current route scope grammar | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:35:09 EST |
+| bob-cli | [`aaaf04e`](https://github.com/bobs-org/bob-cli/commit/aaaf04e8f6067654b5c82ae75e264c895b592a91) | docs(scope): sync route-scope JSON output references | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 21:07:33 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -48,6 +53,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | read-by | [agent:bob-cli-we.2--9][2] | Need the phase record and verification notes before deciding closure | 2 |
 | read-by | [agent:bob-cli-we.2--a][2] | Review the route-scope phase acceptance criteria and record verified results | 1 |
 | read-by | [agent:bob-cli-we.2--b][2] | Need the assigned route-scope phase status and notes before its final verification | 1 |
+| read-by | [agent:bob-cli-we.2--c][2] | Need the assigned phase's scope and completion criteria while rerunning route-scope verification | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md
