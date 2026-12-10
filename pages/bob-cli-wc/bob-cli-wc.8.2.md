@@ -23,10 +23,16 @@ links-cabinet-fixes: bring the record-card Links cabinet and Walk footer up to t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ecb1474`](https://github.com/bobs-org/bob-plugins/commit/ecb1474d72150d55a68e350cf300063357df2fd0) | feat(record-links): Links cabinet and Walk footer conformance | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 2026-12-09 23:34:19 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wc.8.2][1] | check remaining notes and close state | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md
+
+<!-- sase:referenced-by:end -->
