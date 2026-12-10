@@ -11,6 +11,10 @@
 
 moves: reparent moves the book project, rename renames the ref/project pair, and residence vectors plus JS twins learn ^prj reading tasks.
 
+## Notes
+
+[2026-12-10T00:44:56Z · bob-cli-wa.6] Verified book reparent (project parent + catalogs, ref parent stays on book, bob task move refuses ^prj, inbox refused), book rename (ref/project pair + chapter [id::]/[dependsOn::], dest taken), residence RR-22/RR-23 skipped/not_reading_task, JS twins + Ctrl+Shift+M ^prj dispatch, bob plugins sync of bob-navigation-hotkeys. epic-symbols clean. just check staged for host completion.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.2](bob-cli-wa.2.md) ✓ · ⧖ 2026-12-09
@@ -20,4 +24,4 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.6/README.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 0 |
