@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.2` · **Size:** medium
-**Created:** 2026-12-09 15:39:00 EST
+**Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-09 21:08:06 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
 ## Description
@@ -14,6 +14,8 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 ## Notes
 
 [2026-12-10T02:05:51Z · bob-cli-we.2--d] Verification complete. `cargo fmt --all --check`, `cargo test --lib route_scope` (6 passed), `cargo test --test cli route_scope` (2 passed), `just docs-gen`, and `just docs-check` all passed. `docs/reference/json-outputs.md` is now 5,997 words (the prior docs-check found 6,013). Parse-plain comparison command, run with `--runs 5 --warmup 1 --json`: `BOB_DIR=/home/bryan/bob scripts/dev/bench_capture --bob "$PWD/target/route-scope-baseline-target/debug/bob" --bob "/home/bryan/.cache/sase/tmp/cargo-targets/gh_bobs-org__bob-cli-ws16-261209_164751/debug/bob" --only parse-plain --runs 5 --warmup 1 --json`. Five-run baseline/current median_ms: 50.809 / 40.833; stdout_bytes: 178 / 178; row_count: 0 / 0. Final 9-run comparison command: `BOB_DIR=/home/bryan/bob scripts/dev/bench_capture --bob "$PWD/target/route-scope-baseline-target/debug/bob" --bob "/home/bryan/.cache/sase/tmp/cargo-targets/gh_bobs-org__bob-cli-ws16-261209_164751/debug/bob" --only parse-plain --runs 9 --warmup 2 --json`. Nine-run baseline/current median_ms: 42.644 / 48.263 (13.18% regression, within 20%); stdout_bytes: 178 / 178; row_count: 0 / 0. All required checks and latency criteria pass.
+
+[2026-12-10T02:08:06Z · bob-cli-we.2--d] Closed by explicit `sase stitch create -B close` after create_commit landed aaaf04e8 ("docs(scope): sync route-scope JSON output references"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-we.2` if more work remains.
 
 ## Dependencies
 
@@ -54,6 +56,7 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | read-by | [agent:bob-cli-we.2--a][2] | Review the route-scope phase acceptance criteria and record verified results | 1 |
 | read-by | [agent:bob-cli-we.2--b][2] | Need the assigned route-scope phase status and notes before its final verification | 1 |
 | read-by | [agent:bob-cli-we.2--c][2] | Need the assigned phase's scope and completion criteria while rerunning route-scope verification | 1 |
+| read-by | [agent:bob-cli-we.2--d][2] | Need the phase scope and current notes before recording verification evidence | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md

@@ -36,8 +36,8 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-we.1](bob-cli-we.1.md) | Refuse task items on prose routes | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 9 |
-| [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ✓ closed | medium | 2026-12-09 | 1 | 9 |
+| [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ◐ in_progress | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -49,7 +49,7 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 flowchart TD
     n0["bob-cli-we: Digit route scopes for capture completion (@1 albums, @2 notebooks, @3 prose) [in_progress]"]
     n1["bob-cli-we.1: Refuse task items on prose routes [closed]"]
-    n2["bob-cli-we.2: Route-scope config, parse span, and unresolved-scope refusal [in_progress]"]
+    n2["bob-cli-we.2: Route-scope config, parse span, and unresolved-scope refusal [closed]"]
     n3["bob-cli-we.3: Scoped route candidates in capture-complete [in_progress]"]
     n4["bob-cli-we.4: Rule-B unique route-scope auto-apply [in_progress]"]
     n5["bob-cli-we.5: Mac defers scoped routes to bob and presents scoped menus [in_progress]"]
@@ -77,7 +77,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-we.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.1/README.md) | [bob-cli-we.1](bob-cli-we.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 9 |
-| [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 0 |
@@ -98,6 +98,7 @@ flowchart TD
 | bob-cli | [`629b409`](https://github.com/bobs-org/bob-cli/commit/629b409e30f732e5dfc746795c45f441a825a22f) | docs(capture): align route token search coverage | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:10:29 EST |
 | bob-cli | [`ea5fe82`](https://github.com/bobs-org/bob-cli/commit/ea5fe820783f6f2e176514eee0af98be067193bb) | test(capture): expect current route scope grammar | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:35:09 EST |
 | bob-cli | [`aaaf04e`](https://github.com/bobs-org/bob-cli/commit/aaaf04e8f6067654b5c82ae75e264c895b592a91) | docs(scope): sync route-scope JSON output references | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 21:07:33 EST |
+| bob-cli | [`983b513`](https://github.com/bobs-org/bob-cli/commit/983b51340c0c3fb1dacaf095f7d7e2dc84780661) | feat(capture): offer scoped album, notebook, and prose route menus | [bob-cli-we.3](bob-cli-we.3.md) | 2026-12-10 07:58:56 EST |
 
 <!-- sase:referenced-by:start -->
 
