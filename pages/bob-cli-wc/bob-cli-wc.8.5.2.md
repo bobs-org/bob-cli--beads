@@ -19,7 +19,13 @@ record-links-live: in bob-ledger-tools, derive mention stamp dates from note tex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.2/README.md) | [bob-cli-wc.8.5.2](bob-cli-wc.8.5.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.2/README.md) | [bob-cli-wc.8.5.2](bob-cli-wc.8.5.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e50bf94`](https://github.com/bobs-org/bob-plugins/commit/e50bf94f4bf9c97f0a743f6f7c7b1bf25f63d12d) | fix(record-links): use note text for dates and snippets | [bob-cli-wc.8.5.2](bob-cli-wc.8.5.2.md) | 2026-12-10 01:53:15 EST |
 
 <!-- sase:referenced-by:start -->
 

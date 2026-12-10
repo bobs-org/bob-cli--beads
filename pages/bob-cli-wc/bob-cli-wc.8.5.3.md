@@ -34,3 +34,15 @@ mac-record-real-replies: in bob-mac-capture, restore the real exact-stem fixture
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@2d41843`](https://github.com/bobs-org/bob-mac-capture/commit/2d41843ee1290a2c3e69c49f0bc0cc6721ea208b) | test(capture): prove record\_ref Return, comma, and A9 against real bob | [bob-cli-wc.8.5.3](bob-cli-wc.8.5.3.md) | 2026-12-10 03:43:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wc.8.5.3--2][1] | Finish 8.5.3 after green macos-ci-check; need close-note context and existing notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md
+
+<!-- sase:referenced-by:end -->

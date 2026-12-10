@@ -25,11 +25,23 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 On a record note, bob's capture-rewrite answers a typed comma with the record_ref alias, so Bob Mac Capture's comma restore and record_ref tip work against real bob. Record cards show real mention dates, pick the right snippet, scroll jumps in every view mode, and are deployed to the vault. The Mac's Return, comma, and A9 behavior is proven against real bob replies rather than hand-edited fixtures.
 
+## Notes
+
+[2026-12-10T08:50:55Z · bob-cli-wc.8.5.land] LAND REVIEW / TRIAGE: Read this epic and every note on phases bob-cli-wc.8.5.1, .2, and .3; none contains a PROPOSED FOLLOW-UP entry. No unrelated task proposal is being deferred to the tale. The optional Obsidian live pass (.2 note 1), Mac latency/end-to-end pass (.3 notes 1-3), and best-effort scratch compile are recorded limitations explicitly allowed by the plan; the reported macOS precommit run 48501904537 was independently confirmed green through Build/Test/Bundle/Launch/Install. Actual master 2d41843e run 48507414144 was still in progress during review. Three EPIC-CAUSED gaps remain: (1) .1 note 1 and 9f3c0f2c record rewrite-record-comma p95 5.711ms -> 9.406ms (+64.7%), exceeding the governing 20% regression limit with no recorded exception; remeasure comparable release binaries and optimize if confirmed. (2) In the current compiled plugin, recordLinkIndexMentionStamp on a stamped root followed by two sibling children returns the root date for child 1 but null for child 2: recordLinkIndexFirstLevelBulletLine stops at the equal-indent preceding sibling. Fix first-level ownership for nested mention dates/snippets. (3) CaptureModifierAliasTests feeds record-complete-record-ref-empty.json (query zzzz, cursor 22) to the bare-plus draft (cursor 18) and restores after waiting only for rewrite/arm, so it proves the pre-response window, not a settled truthful empty list. Generate an empty-album bare-plus fixture and wait for current completed empty response before Space/Escape. These stay epic work, not new tasks. Integration review: bob-cli 4aeec603 book overwrite has no overlap; plugin 72e83cbe and 8e1970cd/02bf9dcf/3117155a/8c0366ac/2b335af0 add chapter cabinet lifecycle/source behavior without editing Record Link code, and the combined record-walk/Links/chrome/chapters suites pass (84 tests). No later Mac commits than 2d41843e, no unfetched master drift in the three checkouts. No epic-symbol entries. Epic remains open; a medium tale will repair these gaps and own nested closeout.
+
+[2026-12-10T08:53:35Z · bob-cli-wc.8.5.land] LAND REVIEW ADDENDUM: npm run build:check passed on bob-plugins 2b335af0. Explicit bob plugins list --repo <opened bob-plugins checkout> --no-pull reports bob-ledger-tools and bob-navigation-hotkeys drift (10 other plugins synced); the ledger-tools deploy is stamped as a dirty build from e50bf94f, while current committed sources include later chapter work. The repair tale includes guarded integration/deployment and baseline adoption per docs/develop/deployment.md; no force overwrite is authorized. This is deployment integration work, not a separate follow-up task. A medium tale, sase_plan_record_links_final_repairs.md, covers the three epic-caused corrections and explicitly owns wc.8.5 closeout followed by readiness review of plan parents wc.8 and wc.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`9b0ae17`](https://github.com/bobs-org/bob-cli/commit/9b0ae17395f6c82fa5b6fdcaa8e8a73d465f0a6e) | perf(capture): skip album presentation reads for rewrite policy | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:57:37 EST |
 
 <!-- sase:referenced-by:start -->
 
