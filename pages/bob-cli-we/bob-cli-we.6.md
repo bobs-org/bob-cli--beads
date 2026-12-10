@@ -36,7 +36,13 @@ mac-scope-expand: bob-mac-capture extends the expansion allowlist to scoped rout
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@21a9d9b`](https://github.com/bobs-org/bob-mac-capture/commit/21a9d9b161c60ae35ea2883cc14cb38fc00b7427) | feat(capture): apply route-scope expansions | [bob-cli-we.6](bob-cli-we.6.md) | 2026-12-10 12:47:11 EST |
 
 <!-- sase:referenced-by:start -->
 

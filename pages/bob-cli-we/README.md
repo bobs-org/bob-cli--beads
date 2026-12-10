@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-we
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.land`
-**Created:** 2026-12-09 15:39:00 EST
+**Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-10 13:45:28 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
 <!-- sase:links:start -->
@@ -31,6 +31,32 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 
 [2026-12-09T23:26:58Z · bob-cli-wa.2.1.land] DISCOVERED ISSUE: just docs-check fails at lint on bob-cli master b0a191f8: docs/reference/configuration.md 6031/6000 and docs/reference/json-outputs.md 6042/6000 words (reference/ cap). bob_docs.markdown.count_words shows 2aec368b (feat(capture)!: add configured route-scope parsing, SASE_BEAD bob-cli-we.2) moved configuration.md 5981->6031 and json-outputs.md 5997->6042; later commits left both unchanged. Found by the bob-cli-wa.2.1 land agent (its own docs edits touch neither page). json-outputs.md is also tracked by task bob-cli-s2 (+1 recorded); configuration.md has no task bead.
 
+[2026-12-10T18:45:28Z · bob-cli-we.land] LANDED (bob-cli-we.land). I verified all seven phases against source, commits, and live behavior on bob-cli master 2687e202, bob-mac-capture 21a9d9b1, and chezmoi.
+
+VERIFY
+- prose-refusal (32c1ddc3, d549bd37): `prose_holds_no_tasks` refuses task items on prose and legacy article routes in leading and trailing positions, and teaches `@<stem>#section`. capture-parse shows the same diagnostic. Section bullets still write. Decision prose_refusal=yes is honored.
+- scope-grammar (2aec368b plus fixups 91b45e46, d0ebd4c5, 4fa4c4c7, f22e3139, 7e1b3b68, 8fa3a802, 629b409e, ea5fe820, aaaf04e8): `load_route_scopes_config` warns and skips bad entries, accepts digits 1-9 only, and drops duplicate digits. It is threaded through EditorParseOptions. The lexer only looks at an item's first and last tokens and only in ordinary local route slots (`@10`, `@2024`, `@@`, glued, and quoted forms are excluded). The `route_scope` span carries `needs: [route]`. `capture` and `--dry-run` refuse with `route_scope_unresolved` and write nothing, template rows included. The grammar revision went to 46; bob now reports 48 after the later wa bumps, and the Mac gate is `>= 46`.
+- scope-menus (983b5134): album, notebook, and prose domains come from the warm completion scan. Ranking is exact, prefix, segment, then substring, with `match_kind`. Album rows insert `dir/` with no space and continue to the record menu. Prose rows insert `stem#` and continue to the section menu (prose_continuation=section is honored). The additive `route_scope` object and an empty state are present.
+- scope-expand (91f1a2dd): rule B is checked for uniqueness over the full domain before truncation. An A8 destination proof replaces the mode check, with peel, no lead, and per-row accelerators. Overtype was notebook-only (overtype=notebook honored). Sibling bob-cli-wm.2 (db436aa3) has since widened it to the "row has no continuation" check that bob-cli-wm.1 asked for on we.4 and we.6. The memory edits the decisions allowed are in place: decisions:route-scopes-expand-unique-word-boundary-matches is new, capture-expands-unique-type-prefixes is superseded-in-part, glossary:route-scope is new, and glossary:capture-alias has the `.1z` line.
+- mac-scope-menus (bob-mac-capture ccf7b47d) and mac-scope-expand (21a9d9b1): route_scope spans are deferred to bob. The scoped header, empty state, prose badge, grammar gate 46, expansion allowlist (route context plus route_scope), absorbableOvertype for rows with no continuation, and accelerator underline are all there. Exact-SHA CI run 48608382077 on 21a9d9b1: all 56 RouteScope test cases passed. The only failures were 2 pre-existing CaptureRecordPanelTests task-picker tests, which belong to active epic bob-cli-wc.8.5 (noted there).
+- chezmoi-config: `capture.route_scopes {1: album, 2: notebook, 3: prose}` and `route_scope_expand: unique` are in home/dot_config/bob/config.yml and deployed to ~/.config/bob/config.yml. Keys 4-7 were not pre-added, as wm.1 asked.
+- Live smoke with installed bob and the deployed config matches the plan's worked examples: `@1` gives 8 album rows and does not fire; `@1z` and `@1sa` propose `sase_blog_zettel/` (peel `1` and `1s`, overtype null); `@1s` gives a menu; `@10` stays unscoped; `@2py` proposes python with overtype "thon"; `@2vim` gives a menu (vim, vim_plugins, nvim_plugins); `@3s` proposes `sase_blog_contents#`; a pasted `.1z` stays literal; `bob capture --dry-run '@1sa test'` exits 2 with the album-scope message. Unconfigured-vault tests exist (`unset_route_scopes_preserve_the_existing_editor_parse`, `unconfigured_digit_keeps_unscoped_ranking`).
+- just check on 2687e202: exit 0, all 51 test binaries pass, no failures. just docs-check: passed. Epic notes #1 and #2 (configuration.md and json-outputs.md over the word budget after 2aec368b) are resolved: f22e3139 and 7e1b3b68 brought both pages back under the cap, and docs-check is green.
+- `sase bead epic-symbols bob-cli-we`: none. bob-cli has no `just symvision` recipe.
+
+INTEGRATE
+I reviewed every commit since 32c1ddc3 that is not part of this epic. 7c020306 (configured type accelerators) is a separate rule with a separate decision record; both use the row `accelerator` field without conflict. The ca81cbe2 trailing-space fix for item-leading record rows predates the epic, and scoped album rows deliberately keep their own `dir/` continuation (no duplication). The wa grammar bumps to 47 and 48 pass the Mac `>= 46` gate. The wm.1, wm.2, and wm.3 work (2459b827, db436aa3, b6d4d437) builds on this epic's types and proof. The record, books, and highlights commits do not overlap. No code changes were needed. Ready task bob-cli-wd (research.8u's report that capture writes #task lines into prose notes) is exactly the bug we.1 fixed. I re-verified on the live vault that it no longer reproduces and closed it as superseded by bob-cli-we.1.
+
+FOLLOW-UP TRIAGE (every PROPOSED FOLLOW-UP note)
+- we.3 #1, we.4 #3, we.5 #2, we.6 #2 (Mac-measured latency for the scoped lanes; the plan lists this as not in the epic): filed task bob-cli-wr (feature, small), linked related to bob-cli-tq and bob-cli-wm.
+- we.4 #2 (a lone `@notebook` header reports `notebook_holds_no_tasks`; still reproduces): filed bob-cli-ws (bug, medium).
+- we.5 #3 and we.6 #3 (Mac capture-panel.md 5996/6000 and keyboard.md 5997/6000 words): filed bob-cli-wt (feature, small), linked related to bob-cli-jz and bob-cli-rs.
+- we.6 #4 (a fast `.1z` typed before the item-start alias reply stays literal; the existing alias never holds input, so this predates the epic): filed bob-cli-wu (feature, medium).
+- we.7 #2 (apollo chezmoi source is 4 commits behind and `~/.claude/settings.json` shows MM; still true): filed bob-cli-wv (bug, small).
+- we.5 #1 and we.6 #5 (Mac record test CI failures): added a DISCOVERED ISSUE note to active epic bob-cli-wc.8.5, which already records these tests as its own unfinished work. No task filed.
+- we.7 #3 (other hosts need a bob reinstall before rule-B works): added a DISCOVERED ISSUE note to bob-cli-wm for its per-host probe (wm.5). No task filed.
+- Declined, already fixed: we.1 #1 (glossary.md drift in generated docs; docs-check is green on 2687e202) and we.3 #3 (the ref_library book_rename CLI test was fixed by 83c1d05c; just check is green).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -39,15 +65,15 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 | [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ✓ closed | medium | 2026-12-09 | 1 | 9 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 0 |
-| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.7](bob-cli-we.7.md) | Enable route scopes in Bryan's bob config | ✓ closed | small | 2026-12-09 | 1 | 1 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-we: Digit route scopes for capture completion (@1 albums, @2 notebooks, @3 prose) [in_progress]"]
+    n0["bob-cli-we: Digit route scopes for capture completion (@1 albums, @2 notebooks, @3 prose) [closed]"]
     n1["bob-cli-we.1: Refuse task items on prose routes [closed]"]
     n2["bob-cli-we.2: Route-scope config, parse span, and unresolved-scope refusal [closed]"]
     n3["bob-cli-we.3: Scoped route candidates in capture-complete [closed]"]
@@ -79,10 +105,10 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 9 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md) | [bob-cli-we.7](bob-cli-we.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md) | [bob-cli-we](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md) | [bob-cli-we](README.md) | 1 |
 
 ## Commits
 
@@ -99,8 +125,11 @@ flowchart TD
 | bob-cli | [`ea5fe82`](https://github.com/bobs-org/bob-cli/commit/ea5fe820783f6f2e176514eee0af98be067193bb) | test(capture): expect current route scope grammar | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:35:09 EST |
 | bob-cli | [`aaaf04e`](https://github.com/bobs-org/bob-cli/commit/aaaf04e8f6067654b5c82ae75e264c895b592a91) | docs(scope): sync route-scope JSON output references | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 21:07:33 EST |
 | bob-cli | [`983b513`](https://github.com/bobs-org/bob-cli/commit/983b51340c0c3fb1dacaf095f7d7e2dc84780661) | feat(capture): offer scoped album, notebook, and prose route menus | [bob-cli-we.3](bob-cli-we.3.md) | 2026-12-10 07:58:56 EST |
+| bob-mac-capture | [`bob-mac-capture@ccf7b47`](https://github.com/bobs-org/bob-mac-capture/commit/ccf7b47d5b089d0dcd8d3691353965c15fdc0955) | feat(capture): defer route scopes to Bob and present scoped menus | [bob-cli-we.5](bob-cli-we.5.md) | 2026-12-10 09:14:29 EST |
 | bob-cli | [`91f1a2d`](https://github.com/bobs-org/bob-cli/commit/91f1a2dd048881bc5c21be7f12ad443d04e41303) | feat(capture): auto-apply unique route-scope matches | [bob-cli-we.4](bob-cli-we.4.md) | 2026-12-10 09:57:05 EST |
+| bob-mac-capture | [`bob-mac-capture@21a9d9b`](https://github.com/bobs-org/bob-mac-capture/commit/21a9d9b161c60ae35ea2883cc14cb38fc00b7427) | feat(capture): apply route-scope expansions | [bob-cli-we.6](bob-cli-we.6.md) | 2026-12-10 12:47:11 EST |
 | chezmoi | [`chezmoi@9b11eb4`](https://github.com/bbugyi200/dotfiles/commit/9b11eb4c20b9d9ebb45143a562dffaed2f7510d8) | feat(bob-config): enable @1 album, @2 notebook, @3 prose route scopes | [bob-cli-we.7](bob-cli-we.7.md) | 2026-12-10 13:01:09 EST |
+| bob-cli--plans | [`bob-cli--plans@cc373be`](https://github.com/bobs-org/bob-cli--plans/commit/cc373be9b87e2a50ba6bec01b875cb3438003200) | docs(plans): mark capture digit route scopes epic done | [bob-cli-we](README.md) | 2026-12-10 13:46:24 EST |
 
 <!-- sase:referenced-by:start -->
 

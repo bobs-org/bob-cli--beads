@@ -45,8 +45,10 @@ chezmoi-config: add route_scopes 1 album, 2 notebook, 3 prose and route_scope_ex
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.8w.cld][1] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
+| read-by | [agent:bob-cli-we.7][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.8w.cld][2] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
 
 <!-- sase:referenced-by:end -->
