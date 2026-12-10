@@ -15,8 +15,9 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/book_chapter_surfaces.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:1e05eb93bfd40465e117a56f | attached via sase artifact create --bead |
+| related | file:explicit:c5165fdb451b305c162058f8 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_chapter_surfaces.md
 
@@ -42,11 +43,15 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 
 [2026-12-10T12:02:40Z · bob-cli-wa.7.1.land--9] GO: cabinets matrix 338/338 pass, 110 screenshots, no capture failures (file:explicit:1e05eb93bfd40465e117a56f). Fixed bobSpawnJson row drop, chapters eager-detail/test math, reading best-panel probe, root branches settle, ref collapsed-foot un-collapse on Properties open. Deployed via bob plugins sync (2 copied). epic-symbols clean.
 
+[2026-12-10T12:26:59Z · bob-cli-wa.7.1.land--a] GO after staged-monitor NO-GO (336/2 root-card-branches): fixed navGroupsTreeHandleChanged to rebuild direct-children buckets and clear directChildRows memo (296i-plugin-nav-groups-tree-index.js), rebuilt bundle, reran matrix inline 338/338 GO-PENDING-VISUAL-REVIEW, bob plugins sync deployed (1 copied), report retained as file:explicit:c5165fdb451b305c162058f8, epic-symbols clean for wa.7.1 and wa.7.
+
+[2026-12-10T12:27:05Z · bob-cli-wa.7.1.land--a] Already closed; confirming GO 338/338 after direct-children rebuild fix.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 5 |
+| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 6 |
 
 ## Commits
 
@@ -57,6 +62,7 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 | bob-plugins | [`bob-plugins@8c0366a`](https://github.com/bobs-org/bob-plugins/commit/8c0366acc4c745e1b54920e0758d49f2eaceaf13) | fix(chapters): ship the cached-source fallback in the generated bundle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:20:47 EST |
 | bob-plugins | [`bob-plugins@2b335af`](https://github.com/bobs-org/bob-plugins/commit/2b335af0ae801044a65ebd9d0928490f94735d1f) | fix(cabinets): keep Electron TMPDIR short enough for Chromium sockets | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 03:28:55 EST |
 | bob-plugins | [`bob-plugins@32917dd`](https://github.com/bobs-org/bob-plugins/commit/32917ddacee07fe900615d01e9e11a12ae6ed2a3) | fix(cabinets): show ref Properties from collapsed cards and harden acceptance probes | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 07:04:27 EST |
+| bob-plugins | [`bob-plugins@c884fc4`](https://github.com/bobs-org/bob-plugins/commit/c884fc4000f6acea65947c251992a286d92c398e) | fix(ledger-tools): rebuild direct-children index on metadata change | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 07:27:54 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -68,6 +74,7 @@ NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers on
 | read-by | [agent:bob-cli-wa.7.1.2][2] | Need epic DECISIONS that govern the cabinet phase | 3 |
 | read-by | [agent:bob-cli-wa.7.1.land--1][3] | Review the assigned book chapter closeout scope and its descendants | 1 |
 | read-by | [agent:bob-cli-wa.7.1.land--2][3] | Need current closeout bead status and remaining work | 1 |
+| read-by | [agent:bob-cli-wa.7.1.land--9][3] | GO closeout: check wa.7.1 epic status before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
