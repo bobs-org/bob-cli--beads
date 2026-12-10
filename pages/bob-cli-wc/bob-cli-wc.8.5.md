@@ -35,7 +35,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 9 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 10 |
 
 ## Commits
 
@@ -50,6 +50,7 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 | bob-cli | [`7f47361`](https://github.com/bobs-org/bob-cli/commit/7f47361e4678d1d3dcdf2f30b2db342278a81eb8) | docs(capture): scrub home path from performance report | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 06:30:15 EST |
 | bob-mac-capture | [`bob-mac-capture@e900eb0`](https://github.com/bobs-org/bob-mac-capture/commit/e900eb07cdd826107acd49094dff656f3d23be99) | test(capture): align record tests with Bob 0.8.0 replies | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 06:30:51 EST |
 | bob-cli | [`83c1d05`](https://github.com/bobs-org/bob-cli/commit/83c1d05ccc76ccbce5e2312663423819f65b2414) | test(refs): resync book fixture before rename | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 07:56:49 EST |
+| bob-mac-capture | [`bob-mac-capture@ad10249`](https://github.com/bobs-org/bob-mac-capture/commit/ad10249420ecc865bfa90cf5efa87c6c586e71cf) | test(capture): align record fixtures and selection | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 07:57:28 EST |
 
 <!-- sase:referenced-by:start -->
 
