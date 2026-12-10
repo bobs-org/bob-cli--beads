@@ -19,7 +19,13 @@ mac_rows: decode optional book rollups into the native reference queue, add one-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@1dfe499`](https://github.com/bobs-org/bob-mac-capture/commit/1dfe49957f1fb8702d39cd5547b3ef814e0f1283) | feat(refs): add book rollup queue captions with progress kicker | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 2026-12-10 00:42:42 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -25,11 +25,31 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 Complete bob-cli-wa.7 with a truthful Chapters cabinet, chapter source opening, and one-row-per-book progress in Reading Board and Bob Refs.
 
+## Notes
+
+[2026-12-10T07:13:39Z · bob-cli-wa.7.1.land] LANDING AUDIT AND TRIAGE: Reviewed this epic (no prior notes), every note on all four closed child phases bob-cli-wa.7.1.1-.4, plan:202612/book_chapter_surfaces.md, parent phase bob-cli-wa.7 and its fixed DECISIONS, all seven governing decision records, Rust book JSON/current selection, plugin implementation and tests, and Mac models/caption/copy paths. Reviewed plugin commits 5c8cb6e6, 7823f4f7, 62c9da97, 72e83cbe, 8e1970cd and Mac 1dfe4995. Source preserves the read-only/catalog-writer boundary, explicit project finish, one queue row per book, optional JSON compatibility, existing marks and ordinary navigation. Remaining implementation defects mean this epic is NOT complete.
+
+REPRODUCED on bob-plugins 8e1970cd using Node VM probes of actual source fragments: cabinetChaptersJoin enriches book_other#^ch-01 with book_one.md/ch-01 Done state and returns match=valid; cold/loading detail returns match=valid despite no rows. Project lookup returns the first of two owners. Chapter source resolution accepts stale detail with identity-changed error and wrong book.project and returns old.pdf page 42; a cold explicit command returns No book reference owns this project with zero requests. Two concurrent audio opens both execute and never set the launch guard. Additional source-confirmed gaps: cabinet hides before a closed deferred body is validated; stale snapshot fallback bypasses failed fresh proof; per-path detail subscription release has no runtime caller and onStackMounted subscribes every card path; known-length spine clamps percent weights to 2 and distorts 1:999 proportions. These are epic-caused and belong in the remaining-work tale, not standalone tasks.
+
+INTEGRATION: Starting with first child commit 5c8cb6e6 (2026-12-10 05:25Z), later non-child plugin commit e50bf94f changes Record Links and the shared generated ledger bundle; it is present and must be retained. bob-cli drift includes 4aeec603 protected/surviving chapter catalogs and Markdown outline fallback, which must be exercised in consumer identity/unknown-length tests, and unrelated 9f3c0f2c record comma policy. No later Mac changes follow 1dfe4995. Mac exact landed SHA 1dfe49957f1fb8702d39cd5547b3ef814e0f1283 has successful push CI run 48481619082. Earlier gate run 48477455225 has successful Build/Test/Bundle and other required steps; fetched f465622728adda552badfd9798bcd5793740c639 and its full-tree diff to landed HEAD is empty. No Swift rerun or changes needed for this audit.
+
+VERIFICATION: npm ci --ignore-scripts succeeded; npm run build:check and 182 focused tests across ref-library-report, cabinets-chapters, reading-board-data/models/block, task-tag-marks, navigation-hotkeys-ref-pdf-page and navigation-highlights-hints passed. Separate source probes above reproduce coverage gaps despite those passes. No Rust source edits; just check and just check-full were not run. No plugin source was changed/deployed by this audit. epic-symbols bob-cli-wa.7.1 and bob-cli-wa.7 both returned no entries.
+
+FOLLOW-UP OUTCOMES (all proposals): bob-cli-wa.7.1.2 note #2, docs/cabinets.md missing Chapters, is accepted as already assigned parent-epic docs work; /sase_new_task used, searched bug then all-type tasks, swept last-week tasks and reviewed active epics. No same-remediation duplicate; no standalone task created because active parent bob-cli-wa and its docs phase bob-cli-wa.8 own this causally related omission. Recorded explicit DISCOVERED ISSUE and phase note there. bob-cli-wa.7.1.2 note #3, missing real-Obsidian screenshots, is declined as a separate follow-up because it is mandatory acceptance in this child plan; the repair tale must finish and inspect the synthetic visual matrix. No other child PROPOSED FOLLOW-UP entries exist.
+
+NEXT: Validated medium tale sase_plan_book_chapter_surface_closeout.md covers only ownership/lifecycle, source-opening guards, truthful geometry, required real-Obsidian acceptance and final verification/deployment. Its final step closes bob-cli-wa.7.1 normally, rechecks symbols/symvision availability, marks 202612/book_chapter_surfaces.md done, then verifies and closes only parent PHASE bob-cli-wa.7. It must finish landing itself in its completion turn without waiting for its own future commit/push/CI and without force. Leave outer epic bob-cli-wa and its plan open.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.land/README.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@02bf9dc`](https://github.com/bobs-org/bob-plugins/commit/02bf9dcfd0ff4b850cc264f4860438d48b4000fb) | feat(cabinets): harden book chapter ownership and lifecycle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 02:53:59 EST |
 
 <!-- sase:referenced-by:start -->
 

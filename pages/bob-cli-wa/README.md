@@ -30,6 +30,8 @@ Every new `books` reference is born with a book project whose `^prj` is the book
 
 [2026-12-10T06:27:44Z · bob-cli-wa.5.1.land] DISCOVERED ISSUE (bob-cli-wa.5.1.land, birth-phase scope): At 4aeec603, src/native/books/plan.rs::plan_book_birth stamps only [created::] on the first open chapter and no [fresh::] anywhere; SettleContext does not add freshness. Source snapshot: file:explicit:3541d1be3e355fe9b5c4e6bf. Parent plan:202612/books_as_chaptered_projects.md explicitly calls for [fresh::] at birth and the live Four Thousand Weeks acceptance expects a fresh intro; child plan:202612/book_project_birth.md also says first chapter Ready and fresh. Read bob-cli-wa.2 and bob-cli-wa.2.1 notes: no deliberate resolution of this discrepancy. This predates the overwrite epic (renderer originated in f7571721; later ee390ecd preserved the created-only behavior). Please reconcile the approved birth freshness contract before parent landing. The overwrite untouched predicate currently treats any fresh field as progress, so if birth changes, integrate that canonical baseline without erasing authored freshness. /sase_new_task triage found no duplicate via bug/all-type regex search and the 1-week task sweeps; active-epic review identifies this parent as the causal owner, so no separate task was created. Evidence is source inspection, not a newly executed test.
 
+[2026-12-10T07:10:45Z · bob-cli-wa.7.1.land] DISCOVERED ISSUE / FOLLOW-UP TRIAGE from bob-cli-wa.7.1.2 note #2: bob-plugins docs/cabinets.md still has no Chapters row or Ref Card book contract after 8e1970cd. The child epic explicitly reserved docs/memory work for this parent, and active docs phase bob-cli-wa.8 owns it. Include Chapters rank 50, rung 1 above Properties 0, header counts/current/remaining length, proportional-or-equal spine, and fail-open stored-catalog behavior in that phase. /sase_new_task search (bug then all task types), last-week task sweeps, and active-epic review found no same-remediation task. No standalone task created: this is causally related parent-epic documentation already assigned to bob-cli-wa.8.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -145,8 +147,8 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md) | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 3 |
 | [bbugyi200.athena.bob-cli-wa.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md) | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.7.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md) | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.land/README.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.9/README.md) | [bob-cli-wa.9](bob-cli-wa.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.land/README.md) | [bob-cli-wa](README.md) | 0 |
@@ -181,10 +183,12 @@ flowchart TD
 | bob-cli | [`7b19081`](https://github.com/bobs-org/bob-cli/commit/7b19081e75868e80827a9f27615743e0d71cc876) | feat(highlights-ref): reconcile untouched vs protected book overwrite | [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) | 2026-12-09 23:35:54 EST |
 | bob-plugins | [`bob-plugins@5c8cb6e`](https://github.com/bobs-org/bob-plugins/commit/5c8cb6e60d2960fcc827d87c5cb3dd7d59889d2d) | feat(book-progress): add detail cache and board rollups | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:25:20 EST |
 | bob-plugins | [`bob-plugins@7823f4f`](https://github.com/bobs-org/bob-plugins/commit/7823f4f78d9c35b0675d135bbfaebcb753aa4003) | fix(book-progress): settle detail refresh and board tests | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:39:39 EST |
+| bob-mac-capture | [`bob-mac-capture@1dfe499`](https://github.com/bobs-org/bob-mac-capture/commit/1dfe49957f1fb8702d39cd5547b3ef814e0f1283) | feat(refs): add book rollup queue captions with progress kicker | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 2026-12-10 00:42:42 EST |
 | bob-plugins | [`bob-plugins@62c9da9`](https://github.com/bobs-org/bob-plugins/commit/62c9da97edd0c7f0d941aeb754ba5d1f7df302e3) | feat(bob-ledger-tools): add book progress and detail service | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:44:18 EST |
 | bob-cli | [`4aeec60`](https://github.com/bobs-org/bob-cli/commit/4aeec603d745e766b45366af0453aa7e549194bf) | feat(highlights): complete book overwrite support | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 2026-12-10 01:18:16 EST |
 | bob-plugins | [`bob-plugins@72e83cb`](https://github.com/bobs-org/bob-plugins/commit/72e83cbe16ca69d6ec3fc60ce7edcf3e913e402b) | feat(cabinets): absorb stored chapters into the Ref Card | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 2026-12-10 01:34:42 EST |
 | bob-plugins | [`bob-plugins@8e1970c`](https://github.com/bobs-org/bob-plugins/commit/8e1970cd8e7847be9dd0f4a17b432e474a19658e) | feat(chapters): chapter task mark and Cmd+Enter source opening | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 2026-12-10 02:03:38 EST |
+| bob-plugins | [`bob-plugins@02bf9dc`](https://github.com/bobs-org/bob-plugins/commit/02bf9dcfd0ff4b850cc264f4860438d48b4000fb) | feat(cabinets): harden book chapter ownership and lifecycle | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 2026-12-10 02:53:59 EST |
 
 <!-- sase:referenced-by:start -->
 

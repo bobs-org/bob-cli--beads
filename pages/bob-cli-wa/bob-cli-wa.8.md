@@ -11,6 +11,10 @@
 
 docs: docs/books.md contract, corrected reference docs, and the Book Project and Chapter Task glossary strands per the memory decisions.
 
+## Notes
+
+[2026-12-10T07:10:50Z · bob-cli-wa.7.1.land] From bob-cli-wa.7.1.2 note #2, triaged by bob-cli-wa.7.1.land: add Chapters to bob-plugins docs/cabinets.md and align Ref Card wording after child repair tale lands. Rank 50, rung 1 vs Properties 0, chapter counts/current/remaining-length header, proportional-or-equal accessible spine and stored-callout fail-open boundary. Child plan reserves docs/memory for this phase. Review the final child close note for repaired lifecycle and screenshot evidence.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.3](bob-cli-wa.3.md) ✓ · ⧖ 2026-12-09

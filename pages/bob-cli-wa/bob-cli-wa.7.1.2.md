@@ -45,7 +45,9 @@ cabinet: absorb the stored Chapters catalog into the first Ref Card cabinet, wit
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.7.1.2][1] | Need remaining bead description, notes, design file, and DECISIONS | 10 |
+| read-by | [agent:bob-cli-wa.7.1.3][2] | Need prior phase evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md
 
 <!-- sase:referenced-by:end -->
