@@ -17,8 +17,8 @@ chezmoi-config: add route_scopes 1 album, 2 notebook, 3 prose and route_scope_ex
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-we.4](bob-cli-we.4.md) ◐ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-we.6](bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-we.4](bob-cli-we.4.md) ✓ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-we.6](bob-cli-we.6.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wm.5](../bob-cli-wm/bob-cli-wm.5.md) ◐ · ⧖ 2026-12-10
 
 ## Agents

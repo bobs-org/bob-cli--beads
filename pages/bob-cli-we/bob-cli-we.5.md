@@ -24,14 +24,20 @@ mac-scope-menus: bob-mac-capture cachedRouteCompletion defers on route_scope spa
 ## Dependencies
 
 - **Depends on:** [bob-cli-we.3](bob-cli-we.3.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-we.6](bob-cli-we.6.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-we.6](bob-cli-we.6.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wm.4](../bob-cli-wm/bob-cli-wm.4.md) ◐ · ⧖ 2026-12-10
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@ccf7b47`](https://github.com/bobs-org/bob-mac-capture/commit/ccf7b47d5b089d0dcd8d3691353965c15fdc0955) | feat(capture): defer route scopes to Bob and present scoped menus | [bob-cli-we.5](bob-cli-we.5.md) | 2026-12-10 09:14:29 EST |
 
 <!-- sase:referenced-by:start -->
 

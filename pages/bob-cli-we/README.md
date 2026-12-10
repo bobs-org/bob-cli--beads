@@ -38,9 +38,9 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 | [bob-cli-we.1](bob-cli-we.1.md) | Refuse task items on prose routes | ✓ closed | small | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ✓ closed | medium | 2026-12-09 | 1 | 9 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ◐ in_progress | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 0 |
-| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 1 |
+| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.7](bob-cli-we.7.md) | Enable route scopes in Bryan's bob config | ◐ in_progress | small | 2026-12-09 | 1 | 0 |
 
 ## Lineage
@@ -51,9 +51,9 @@ flowchart TD
     n1["bob-cli-we.1: Refuse task items on prose routes [closed]"]
     n2["bob-cli-we.2: Route-scope config, parse span, and unresolved-scope refusal [closed]"]
     n3["bob-cli-we.3: Scoped route candidates in capture-complete [closed]"]
-    n4["bob-cli-we.4: Rule-B unique route-scope auto-apply [in_progress]"]
+    n4["bob-cli-we.4: Rule-B unique route-scope auto-apply [closed]"]
     n5["bob-cli-we.5: Mac defers scoped routes to bob and presents scoped menus [closed]"]
-    n6["bob-cli-we.6: Mac applies route-scope expansions [in_progress]"]
+    n6["bob-cli-we.6: Mac applies route-scope expansions [closed]"]
     n7["bob-cli-we.7: Enable route scopes in Bryan's bob config [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -79,8 +79,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 9 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md) | [bob-cli-we.7](bob-cli-we.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md) | [bob-cli-we](README.md) | 0 |
 
@@ -99,7 +99,9 @@ flowchart TD
 | bob-cli | [`ea5fe82`](https://github.com/bobs-org/bob-cli/commit/ea5fe820783f6f2e176514eee0af98be067193bb) | test(capture): expect current route scope grammar | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:35:09 EST |
 | bob-cli | [`aaaf04e`](https://github.com/bobs-org/bob-cli/commit/aaaf04e8f6067654b5c82ae75e264c895b592a91) | docs(scope): sync route-scope JSON output references | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 21:07:33 EST |
 | bob-cli | [`983b513`](https://github.com/bobs-org/bob-cli/commit/983b51340c0c3fb1dacaf095f7d7e2dc84780661) | feat(capture): offer scoped album, notebook, and prose route menus | [bob-cli-we.3](bob-cli-we.3.md) | 2026-12-10 07:58:56 EST |
+| bob-mac-capture | [`bob-mac-capture@ccf7b47`](https://github.com/bobs-org/bob-mac-capture/commit/ccf7b47d5b089d0dcd8d3691353965c15fdc0955) | feat(capture): defer route scopes to Bob and present scoped menus | [bob-cli-we.5](bob-cli-we.5.md) | 2026-12-10 09:14:29 EST |
 | bob-cli | [`91f1a2d`](https://github.com/bobs-org/bob-cli/commit/91f1a2dd048881bc5c21be7f12ad443d04e41303) | feat(capture): auto-apply unique route-scope matches | [bob-cli-we.4](bob-cli-we.4.md) | 2026-12-10 09:57:05 EST |
+| bob-mac-capture | [`bob-mac-capture@21a9d9b`](https://github.com/bobs-org/bob-mac-capture/commit/21a9d9b161c60ae35ea2883cc14cb38fc00b7427) | feat(capture): apply route-scope expansions | [bob-cli-we.6](bob-cli-we.6.md) | 2026-12-10 12:47:11 EST |
 
 <!-- sase:referenced-by:start -->
 
