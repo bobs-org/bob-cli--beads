@@ -181,7 +181,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 6 |
 | [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 2 |
 | [bbugyi200.athena.bob-cli-wa.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.9/README.md) | [bob-cli-wa.9](bob-cli-wa.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.land.md) | [bob-cli-wa](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.land.md) | [bob-cli-wa](README.md) | 2 |
 
 ## Commits
 
@@ -230,6 +230,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@a77c000`](https://github.com/bobs-org/bob-plugins/commit/a77c000eb66e94c66d4872e92d554f1c8c8d1d32) | docs(cabinets): document the Ref Card Chapters cabinet | [bob-cli-wa.8](bob-cli-wa.8.md) | 2026-12-10 10:48:55 EST |
 | bob-cli | [`126810c`](https://github.com/bobs-org/bob-cli/commit/126810c096a0f05a258cf5614ab08a313fa23198) | fix(books): settle promoted books and recognize their path-linked ^prj | [bob-cli-wa.9](bob-cli-wa.9.md) | 2026-12-10 12:53:45 EST |
 | bob-cli | [`e567457`](https://github.com/bobs-org/bob-cli/commit/e567457eb77ff314c30c16af26ddbbf2ae5c9349) | fix(books): land chaptered-book repairs from wa audit | [bob-cli-wa](README.md) | 2026-12-10 14:11:02 EST |
+| bob-cli--plans | [`bob-cli--plans@4599087`](https://github.com/bobs-org/bob-cli--plans/commit/45990873fcbb607b8d13db188b8b54c80255246b) | chore(plans): mark books\_as\_chaptered\_projects done | [bob-cli-wa](README.md) | 2026-12-10 14:12:01 EST |
 
 <!-- sase:referenced-by:start -->
 
