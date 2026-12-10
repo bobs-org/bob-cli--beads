@@ -1,0 +1,23 @@
+# Bead: bob-cli-wa.5.1.2 — Execute book promotion through overwrite recovery
+
+[Bead Pages](../README.md) / [bob-cli-wa.5.1](bob-cli-wa.5.1.md) / bob-cli-wa.5.1.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-wa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.md) · **Assignee:** `bob-cli-wa.5.1.2` · **Size:** medium
+**Created:** 2026-12-09 19:18:36 EST
+**Plan:** [202612/book\_overwrite\_promotion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_overwrite_promotion.md)
+
+## Description
+
+transaction: consume the promotion overlay inside the existing overwrite transaction, including all preimages, scoped writes, verification, rollback, recovery, and one scoped commit. Test via the existing local transaction seam.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) ◐ · ⧖ 2026-12-09
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.2/README.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 0 |
