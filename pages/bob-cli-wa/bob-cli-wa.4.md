@@ -21,7 +21,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 8 |
+| [bbugyi200.athena.bob-cli-wa.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md) | [bob-cli-wa.4](bob-cli-wa.4.md) | 9 |
 
 ## Commits
 
@@ -35,6 +35,7 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 | bob-cli | [`4962489`](https://github.com/bobs-org/bob-cli/commit/4962489f9f22e9c19f50c50891ed2e75e7054c15) | fix: align overwrite ownership proofs with planned output | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 21:31:43 EST |
 | bob-cli | [`6e4bbc8`](https://github.com/bobs-org/bob-cli/commit/6e4bbc85fe5912dfbc21674a7a988bf08caaa3f1) | fix(ref): link chapter catalog to book project | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 21:58:06 EST |
 | bob-cli | [`58c0a11`](https://github.com/bobs-org/bob-cli/commit/58c0a119816bc9569351d13745ead6737f38abb7) | fix(ref): use extensionless chapter project links | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 22:17:04 EST |
+| bob-cli | [`b3cfd62`](https://github.com/bobs-org/bob-cli/commit/b3cfd62373e756c93ae9460de8538776e5c1d98b) | fix(ref): keep overwrite book promotion retryable | [bob-cli-wa.4](bob-cli-wa.4.md) | 2026-12-09 23:28:15 EST |
 
 <!-- sase:referenced-by:start -->
 

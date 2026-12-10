@@ -17,7 +17,7 @@ promotion_plan: build the read-only promotion overlay, reuse book birth and task
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

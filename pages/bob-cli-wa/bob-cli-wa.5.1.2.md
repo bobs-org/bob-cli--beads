@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-wa.5.1](bob-cli-wa.5.1.md) / bob-cli-wa.5.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-wa.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.md) · **Assignee:** `bob-cli-wa.5.1.2` · **Size:** medium
-**Created:** 2026-12-09 19:18:36 EST
+**Created:** 2026-12-09 19:18:36 EST · **Closed:** 2026-12-09 22:35:42 EST
 **Plan:** [202612/book\_overwrite\_promotion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_overwrite_promotion.md)
 
 ## Description
 
 transaction: consume the promotion overlay inside the existing overwrite transaction, including all preimages, scoped writes, verification, rollback, recovery, and one scoped commit. Test via the existing local transaction seam.
+
+## Notes
+
+[2026-12-10T03:35:42Z · bob-cli-wa.5.1.2--3] Verified cargo test --lib native::highlights_ref::overwrite::execute::tests::book_ passed: 4 passed, 0 failed. cargo fmt --check and git diff --check passed; no temporary verification diagnostics remain, and epic-symbols reported none.
 
 ## Dependencies
 
@@ -36,6 +40,7 @@ transaction: consume the promotion overlay inside the existing overwrite transac
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.5.1.2--1][1] | Need the phase scope, design file, and recorded notes before fixing the failed promotion tests | 1 |
+| read-by | [agent:bob-cli-wa.5.1.2--2][1] | Need the assigned phase scope and current completion criteria before fixing and closing it | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md
 
