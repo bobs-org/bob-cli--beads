@@ -7,6 +7,20 @@
 **Created:** 2026-12-09 19:18:35 EST
 **Plan:** [202612/book\_overwrite\_promotion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_overwrite_promotion.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/book_overwrite_promotion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/book_overwrite_promotion.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Complete bob-cli-wa.5 with atomic classic-book promotion, complete task-link repair, safe chapter reconciliation, and faithful read-only overwrite previews.
