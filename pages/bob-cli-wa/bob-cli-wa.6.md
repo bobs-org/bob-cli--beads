@@ -28,4 +28,10 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`054ed7c`](https://github.com/bobs-org/bob-cli/commit/054ed7cc127eec7bda3dd27f0cfb0e738e7f2169) | feat(ref): reparent and rename book project branches | [bob-cli-wa.6](bob-cli-wa.6.md) | 2026-12-09 20:12:10 EST |
