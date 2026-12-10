@@ -20,13 +20,14 @@ transaction: consume the promotion overlay inside the existing overwrite transac
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`67ca1ea`](https://github.com/bobs-org/bob-cli/commit/67ca1eaf6fd3644ff2f367bbd15647460ba90b81) | feat(highlights): implement book promotion transaction | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2026-12-09 20:59:51 EST |
+| bob-cli | [`23c4d7f`](https://github.com/bobs-org/bob-cli/commit/23c4d7f3c8e813e428f608f58da49163478b606e) | fix(highlights): align book overwrite verification and recovery | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2026-12-09 22:30:44 EST |
 
 <!-- sase:referenced-by:start -->
 
