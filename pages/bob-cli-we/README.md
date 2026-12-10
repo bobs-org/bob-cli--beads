@@ -29,12 +29,14 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 
 [2026-12-09T22:19:25Z · 1lr--7] DISCOVERED ISSUE: On bob-cli HEAD d549bd37, just docs-check fails its reference word-budget lint: docs/reference/configuration.md is 6031/6000 words and docs/reference/json-outputs.md is 6042/6000. The active route-scope phases own configuration and capture-complete JSON documentation; review the generated/content additions against the cap before landing. Captured output: file:explicit:65271245ce7e369e78b3922c. The json-outputs overage was independently attached post-close to bob-cli-s2.
 
+[2026-12-09T23:26:58Z · bob-cli-wa.2.1.land] DISCOVERED ISSUE: just docs-check fails at lint on bob-cli master b0a191f8: docs/reference/configuration.md 6031/6000 and docs/reference/json-outputs.md 6042/6000 words (reference/ cap). bob_docs.markdown.count_words shows 2aec368b (feat(capture)!: add configured route-scope parsing, SASE_BEAD bob-cli-we.2) moved configuration.md 5981->6031 and json-outputs.md 5997->6042; later commits left both unchanged. Found by the bob-cli-wa.2.1 land agent (its own docs edits touch neither page). json-outputs.md is also tracked by task bob-cli-s2 (+1 recorded); configuration.md has no task bead.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-we.1](bob-cli-we.1.md) | Refuse task items on prose routes | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 3 |
+| [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ◐ in_progress | medium | 2026-12-09 | 1 | 4 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
 | [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ◐ in_progress | medium | 2026-12-09 | 1 | 0 |
@@ -74,7 +76,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-we.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.1/README.md) | [bob-cli-we.1](bob-cli-we.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 3 |
+| [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 4 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
@@ -90,6 +92,7 @@ flowchart TD
 | bob-cli | [`2aec368`](https://github.com/bobs-org/bob-cli/commit/2aec368bf4d038f13f4a280cfe0c62cce0776206) | feat(capture)!: add configured route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:14:57 EST |
 | bob-cli | [`91b45e4`](https://github.com/bobs-org/bob-cli/commit/91b45e46d14790b09147f8c46e822a91761e37c9) | fix(capture): restore route-scope compilation | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 16:41:20 EST |
 | bob-cli | [`f22e313`](https://github.com/bobs-org/bob-cli/commit/f22e313950e6f7698c89b306026d21bab43852dc) | docs(capture): fit route-scope references within budget | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 18:23:39 EST |
+| bob-cli | [`4fa4c4c`](https://github.com/bobs-org/bob-cli/commit/4fa4c4c70ee82f8081cd7e6b924580e398a8daf5) | perf(capture): skip redundant route-scope parsing | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 19:02:54 EST |
 
 <!-- sase:referenced-by:start -->
 
