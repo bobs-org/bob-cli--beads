@@ -27,7 +27,7 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-wc.8.2](bob-cli-wc.8.2.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wc.8.2](bob-cli-wc.8.2.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

@@ -67,7 +67,7 @@ flowchart TD
     n7["bob-cli-wc.7: Bob Mac Capture record_ref and record_section rows, spans, tip, and preview [closed]"]
     n8["bob-cli-wc.8: Finish bob-cli-wc - Record Link index and Links cabinet fixes, record_ref contract fixes, and Mac record capture fixes [in_progress]"]
     n9["bob-cli-wc.8.1: Record Link index correctness (bob-plugins) [closed]"]
-    n10["bob-cli-wc.8.2: Links cabinet and Walk footer conformance (bob-plugins) [in_progress]"]
+    n10["bob-cli-wc.8.2: Links cabinet and Walk footer conformance (bob-plugins) [closed]"]
     n11["bob-cli-wc.8.3: record_ref Return, group shape, and links copy contract (bob-cli) [closed]"]
     n12["bob-cli-wc.8.4: Bob Mac Capture record_ref follow-through [in_progress]"]
     n0 --> n1
@@ -103,7 +103,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wc.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.6/README.md) | [bob-cli-wc.6](bob-cli-wc.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.7.md) | [bob-cli-wc.7](bob-cli-wc.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.3.md) | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.land/README.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
@@ -124,6 +124,7 @@ flowchart TD
 | bob-cli | [`ce4d19f`](https://github.com/bobs-org/bob-cli/commit/ce4d19f94bffbdc5b125a6bd68643f7a6585d0dd) | feat(capture): fix record\_ref completion contract | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 2026-12-09 19:53:52 EST |
 | bob-cli | [`3a43f48`](https://github.com/bobs-org/bob-cli/commit/3a43f48ae5eeb8c5a4a26af71fa774470758fd06) | fix(highlights): reuse annotated freeze and heal book catalogs | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:10:58 EST |
 | bob-plugins | [`bob-plugins@92431b3`](https://github.com/bobs-org/bob-plugins/commit/92431b3a1f9264c2ff2e96f97060b685dc2b600b) | fix(record-links): stamp dates, hide snippets, and pin index snapshots | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:13:31 EST |
+| bob-plugins | [`bob-plugins@ecb1474`](https://github.com/bobs-org/bob-plugins/commit/ecb1474d72150d55a68e350cf300063357df2fd0) | feat(record-links): Links cabinet and Walk footer conformance | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 2026-12-09 23:34:19 EST |
 
 <!-- sase:referenced-by:start -->
 
