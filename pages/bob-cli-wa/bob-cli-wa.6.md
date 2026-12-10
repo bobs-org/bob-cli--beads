@@ -28,14 +28,13 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 2 |
+| [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`054ed7c`](https://github.com/bobs-org/bob-cli/commit/054ed7cc127eec7bda3dd27f0cfb0e738e7f2169) | feat(ref): reparent and rename book project branches | [bob-cli-wa.6](bob-cli-wa.6.md) | 2026-12-09 20:12:10 EST |
-| bob-plugins | [`bob-plugins@b3dfc52`](https://github.com/bobs-org/bob-plugins/commit/b3dfc5214b777d24694da7084eca6630b04582f4) | feat(navigation-hotkeys): reparent ^prj book reading tasks | [bob-cli-wa.6](bob-cli-wa.6.md) | 2026-12-09 20:12:53 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,8 +44,10 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 | --- | --- | --- | ---: |
 | read-by | [agent:1lv--code][1] | Check the active phase scope that owns the book rename pre-existing failure | 1 |
 | read-by | [agent:bob-cli-wa.6--1][2] | Need the phase scope, notes, and design after just check failed | 1 |
+| read-by | [agent:bob-cli-wa.8][3] | Need shipped behavior and close notes of sibling phases to document books contract accurately | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1lv.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
 
 <!-- sase:referenced-by:end -->

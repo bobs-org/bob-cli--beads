@@ -38,7 +38,9 @@ outline: shared BookOutline model and classifier with Audible, PDF /Outlines, an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.1--1][1] | Confirm phase status before close | 1 |
+| read-by | [agent:bob-cli-wa.8][2] | Need shipped behavior and close notes of sibling phases to document books contract accurately | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
 
 <!-- sase:referenced-by:end -->

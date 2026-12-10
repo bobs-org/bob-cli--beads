@@ -52,7 +52,9 @@ catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals 
 | read-by | [agent:bob-cli-wa.4--3][1] | Need current book catalog phase scope and lifecycle before closing it | 1 |
 | read-by | [agent:bob-cli-wa.4--5][1] | Need epic scope and current status before resolving its symbols and closing it | 1 |
 | read-by | [agent:bob-cli-wa.4--6][1] | Review assigned phase scope and governing plan references before repairing the failing chapter catalog ownership proof | 1 |
+| read-by | [agent:bob-cli-wa.8][2] | Need shipped behavior and close notes of sibling phases to document books contract accurately | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
 
 <!-- sase:referenced-by:end -->

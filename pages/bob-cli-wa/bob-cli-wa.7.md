@@ -31,7 +31,9 @@ plugins: Ref Card Chapters cabinet with a proportional book spine, chapters call
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.7.1.land--1][1] | Verify parent phase ownership and acceptance for the child epic | 1 |
 | read-by | [agent:bob-cli-wa.7.1.land--a][1] | Check parent phase status for closeout | 1 |
+| read-by | [agent:bob-cli-wa.8][2] | Need shipped behavior and close notes of sibling phases to document books contract accurately | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md
 
 <!-- sase:referenced-by:end -->
