@@ -14,11 +14,11 @@ plugins: Ref Card Chapters cabinet with a proportional book spine, chapters call
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.3](bob-cli-wa.3.md) ✓ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-wa.4](bob-cli-wa.4.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.4](bob-cli-wa.4.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.8](bob-cli-wa.8.md) ◐ · ⧖ 2026-12-09
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7/README.md) | [bob-cli-wa.7](bob-cli-wa.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.md) | [bob-cli-wa.7](bob-cli-wa.7.md) | 0 |

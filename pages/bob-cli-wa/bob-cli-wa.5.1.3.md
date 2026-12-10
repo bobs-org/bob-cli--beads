@@ -33,3 +33,15 @@ reconciliation: add conservative untouched-chapter replacement and progress-pres
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7b19081`](https://github.com/bobs-org/bob-cli/commit/7b19081e75868e80827a9f27615743e0d71cc876) | feat(highlights-ref): reconcile untouched vs protected book overwrite | [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) | 2026-12-09 23:35:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.5.1.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.3/README.md
+
+<!-- sase:referenced-by:end -->

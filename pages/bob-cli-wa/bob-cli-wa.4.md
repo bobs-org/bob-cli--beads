@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-wa](README.md) / bob-cli-wa.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6c.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6c.plan.md) · **Assignee:** `bob-cli-wa.4` · **Size:** medium
-**Created:** 2026-12-09 11:13:06 EST
+**Created:** 2026-12-09 11:13:06 EST · **Closed:** 2026-12-09 23:49:28 EST
 **Plan:** [202612/books\_as\_chaptered\_projects.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/books_as_chaptered_projects.md)
 
 ## Description
 
 catalog: highlights sync keeps the Chapters catalog current, bob ref scan heals it, and doctor warns on chapter-chain damage.
+
+## Notes
+
+[2026-12-10T04:49:28Z · bob-cli-wa.4--a] Completed the Chapters catalog projection, scan repair backstop, and chapter-chain doctor check. Verification: just fmt passed, then monitored just check 45the6jsd3vj completed with exit 0 (triage pass; 0 known and 0 flaky failures). The epic-symbol audit reported no entries on both runs.
 
 ## Dependencies
 
