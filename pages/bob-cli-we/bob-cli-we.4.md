@@ -27,7 +27,7 @@ scope-expand: bob-cli auto_apply scope branch with full-domain word-boundary uni
 
 - **Depends on:** [bob-cli-we.3](bob-cli-we.3.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.6](bob-cli-we.6.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-we.7](bob-cli-we.7.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-we.7](bob-cli-we.7.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wm.2](../bob-cli-wm/bob-cli-wm.2.md) ◐ · ⧖ 2026-12-10
 - **Blocks:** [bob-cli-wm.3](../bob-cli-wm/bob-cli-wm.3.md) ✓ · ⧖ 2026-12-10
 
@@ -51,14 +51,16 @@ scope-expand: bob-cli auto_apply scope branch with full-domain word-boundary uni
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.3][1] | Check whether sibling phase work depends on or overlaps uncommitted we.3 scoped menus | 1 |
 | read-by | [agent:bob-cli-we.4][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:research.8w.cdx][3] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
-| read-by | [agent:research.8w.cld][4] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
-| read-by | [agent:research.8w.grk][5] | Need auto-apply phase status before recommending a follow-on epic | 1 |
+| read-by | [agent:bob-cli-we.6][3] | Read scope-expand wire contract notes | 1 |
+| read-by | [agent:research.8w.cdx][4] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
+| read-by | [agent:research.8w.cld][5] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
+| read-by | [agent:research.8w.grk][6] | Need auto-apply phase status before recommending a follow-on epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
 
 <!-- sase:referenced-by:end -->

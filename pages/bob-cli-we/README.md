@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_digit_route_scopes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md
 
@@ -39,9 +39,9 @@ With capture.route_scopes configured, typing @<digit> in a capture route slot op
 | [bob-cli-we.2](bob-cli-we.2.md) | Route-scope config, parse span, and unresolved-scope refusal | ✓ closed | medium | 2026-12-09 | 1 | 9 |
 | [bob-cli-we.3](bob-cli-we.3.md) | Scoped route candidates in capture-complete | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-we.4](bob-cli-we.4.md) | Rule-B unique route-scope auto-apply | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-we.7](bob-cli-we.7.md) | Enable route scopes in Bryan's bob config | ◐ in_progress | small | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.5](bob-cli-we.5.md) | Mac defers scoped routes to bob and presents scoped menus | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.6](bob-cli-we.6.md) | Mac applies route-scope expansions | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-we.7](bob-cli-we.7.md) | Enable route scopes in Bryan's bob config | ✓ closed | small | 2026-12-09 | 1 | 1 |
 
 ## Lineage
 
@@ -54,7 +54,7 @@ flowchart TD
     n4["bob-cli-we.4: Rule-B unique route-scope auto-apply [closed]"]
     n5["bob-cli-we.5: Mac defers scoped routes to bob and presents scoped menus [closed]"]
     n6["bob-cli-we.6: Mac applies route-scope expansions [closed]"]
-    n7["bob-cli-we.7: Enable route scopes in Bryan's bob config [in_progress]"]
+    n7["bob-cli-we.7: Enable route scopes in Bryan's bob config [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -79,9 +79,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-we.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md) | [bob-cli-we.2](bob-cli-we.2.md) | 9 |
 | [bbugyi200.apollo.bob-cli-we.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md) | [bob-cli-we.3](bob-cli-we.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md) | [bob-cli-we.4](bob-cli-we.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-we.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md) | [bob-cli-we.7](bob-cli-we.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md) | [bob-cli-we.5](bob-cli-we.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-we.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md) | [bob-cli-we.7](bob-cli-we.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-we.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md) | [bob-cli-we](README.md) | 0 |
 
 ## Commits
@@ -99,9 +99,8 @@ flowchart TD
 | bob-cli | [`ea5fe82`](https://github.com/bobs-org/bob-cli/commit/ea5fe820783f6f2e176514eee0af98be067193bb) | test(capture): expect current route scope grammar | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 20:35:09 EST |
 | bob-cli | [`aaaf04e`](https://github.com/bobs-org/bob-cli/commit/aaaf04e8f6067654b5c82ae75e264c895b592a91) | docs(scope): sync route-scope JSON output references | [bob-cli-we.2](bob-cli-we.2.md) | 2026-12-09 21:07:33 EST |
 | bob-cli | [`983b513`](https://github.com/bobs-org/bob-cli/commit/983b51340c0c3fb1dacaf095f7d7e2dc84780661) | feat(capture): offer scoped album, notebook, and prose route menus | [bob-cli-we.3](bob-cli-we.3.md) | 2026-12-10 07:58:56 EST |
-| bob-mac-capture | [`bob-mac-capture@ccf7b47`](https://github.com/bobs-org/bob-mac-capture/commit/ccf7b47d5b089d0dcd8d3691353965c15fdc0955) | feat(capture): defer route scopes to Bob and present scoped menus | [bob-cli-we.5](bob-cli-we.5.md) | 2026-12-10 09:14:29 EST |
 | bob-cli | [`91f1a2d`](https://github.com/bobs-org/bob-cli/commit/91f1a2dd048881bc5c21be7f12ad443d04e41303) | feat(capture): auto-apply unique route-scope matches | [bob-cli-we.4](bob-cli-we.4.md) | 2026-12-10 09:57:05 EST |
-| bob-mac-capture | [`bob-mac-capture@21a9d9b`](https://github.com/bobs-org/bob-mac-capture/commit/21a9d9b161c60ae35ea2883cc14cb38fc00b7427) | feat(capture): apply route-scope expansions | [bob-cli-we.6](bob-cli-we.6.md) | 2026-12-10 12:47:11 EST |
+| chezmoi | [`chezmoi@9b11eb4`](https://github.com/bbugyi200/dotfiles/commit/9b11eb4c20b9d9ebb45143a562dffaed2f7510d8) | feat(bob-config): enable @1 album, @2 notebook, @3 prose route scopes | [bob-cli-we.7](bob-cli-we.7.md) | 2026-12-10 13:01:09 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -110,17 +109,19 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1lr--7][1] | Verify the discovered docs budget evidence was recorded on the active route-scope epic | 2 |
-| read-by | [agent:research.8w.cdx][2] | Research completed capture foundation and parallel annotation-routing epic | 1 |
-| read-by | [agent:research.8w.cld][3] | Understand the capture type filter epic that the new @4-@7 filters build on | 1 |
-| read-by | [agent:research.8w.final][4] | Verify live phase states of the we epic to resolve researcher disagreements on parallelism | 1 |
-| read-by | [agent:research.8w.grk][5] | Need we epic status, phases, and design for extending digit route scopes to @4-@7 | 1 |
-| read-by | [agent:research.8w.mus][6] | Research capture type filters @4-@7 building on we functionality | 1 |
+| read-by | [agent:bob-cli-we.6][2] | Check epic notes for wire contract revisions | 1 |
+| read-by | [agent:research.8w.cdx][3] | Research completed capture foundation and parallel annotation-routing epic | 1 |
+| read-by | [agent:research.8w.cld][4] | Understand the capture type filter epic that the new @4-@7 filters build on | 1 |
+| read-by | [agent:research.8w.final][5] | Verify live phase states of the we epic to resolve researcher disagreements on parallelism | 1 |
+| read-by | [agent:research.8w.grk][6] | Need we epic status, phases, and design for extending digit route scopes to @4-@7 | 1 |
+| read-by | [agent:research.8w.mus][7] | Research capture type filters @4-@7 building on we functionality | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.final/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.mus/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.final/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.mus/README.md
 
 <!-- sase:referenced-by:end -->
