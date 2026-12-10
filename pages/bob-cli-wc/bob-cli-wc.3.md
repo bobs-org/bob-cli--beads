@@ -33,3 +33,15 @@ links-cabinet: add the derived `links` cabinet kind to record cards (new extras 
 |---|---|---|---|---|
 | bob-cli | [`3f72131`](https://github.com/bobs-org/bob-cli/commit/3f72131ee3889acae36ecf7a6314e2f187ede8f3) | feat(record-links): Links cabinet, Walk footer, and record threshold | [bob-cli-wc.3](bob-cli-wc.3.md) | 2026-12-09 14:04:57 EST |
 | bob-plugins | [`bob-plugins@18a3f3d`](https://github.com/bobs-org/bob-plugins/commit/18a3f3df21ccf6fefec17f6fa5f6726f24d9a2c2) | feat(record-links): derived Links cabinet and Walk footer on record cards | [bob-cli-wc.3](bob-cli-wc.3.md) | 2026-12-09 14:05:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wc.8.5.land--2][1] | Reread descendant notes for full nested closeout review | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+
+<!-- sase:referenced-by:end -->

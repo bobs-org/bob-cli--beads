@@ -38,7 +38,9 @@ record-ref-grammar: lex `+stem` in record note text, resolve it exact-or-refuse 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.4][1] | Need the phase scope, design file, and remaining notes before finishing | 3 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread descendant notes for full nested closeout review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

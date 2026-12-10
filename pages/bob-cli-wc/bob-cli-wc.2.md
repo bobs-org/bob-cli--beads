@@ -41,7 +41,9 @@ record-link-index: build the synchronous, read-only, same-album Record Link inde
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.2--1][1] | Need the phase scope, notes, design source, and required decisions before continuing verification | 2 |
 | read-by | [agent:bob-cli-wc.2--2][1] | Verify the completed Record Link implementation and close its assigned phase after checks | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread descendant notes for full nested closeout review | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

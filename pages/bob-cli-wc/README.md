@@ -20,7 +20,7 @@
 | related | [bead:bob-cli-wj][5] | Exposes this epic's Record Link rule outside the plugin |
 | supersedes | [bead:bob-cli-w9][6] | Record refs respelled +stem (alias ,); # keeps record sections; cabinet phases carried over |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_ref_plus_and_sections.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-wg/README.md
@@ -169,6 +169,7 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.6--1][1] | See if this epic already tracks the template test failure | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread root epic notes and scope before nested closeout | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land--3][2] | Assess whether the root parent can close after finishing bob-cli-wc.8 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
