@@ -50,7 +50,7 @@ Follow-up triage: no new task beads. The first-chapter fresh-stamp and the renam
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.land.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.land.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 3 |
 
 ## Commits
 
@@ -58,6 +58,7 @@ Follow-up triage: no new task beads. The first-chapter fresh-stamp and the renam
 |---|---|---|---|---|
 | bob-cli | [`9014326`](https://github.com/bobs-org/bob-cli/commit/9014326a7f5d3020506a6173b1db643613f82d1e) | fix(highlights): harden book overwrite reconciliation and previews | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 2026-12-10 08:14:21 EST |
 | bob-cli | [`ea2924d`](https://github.com/bobs-org/bob-cli/commit/ea2924d440bdc0230c3d9c49f4e2eaaa80c52d8c) | feat(highlights): map classic book promotion anatomy and finish overwrite landing | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 2026-12-10 09:15:51 EST |
+| bob-cli--plans | [`bob-cli--plans@721f321`](https://github.com/bobs-org/bob-cli--plans/commit/721f321c7e613670244f5ac95ea26c902307a7f8) | docs(plans): mark book overwrite landing plans done | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 2026-12-10 09:16:49 EST |
 
 <!-- sase:referenced-by:start -->
 
