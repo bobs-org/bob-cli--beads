@@ -13,7 +13,7 @@ links-cabinet-fixes: bring the record-card Links cabinet and Walk footer up to t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-wc.8.1](bob-cli-wc.8.1.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wc.8.1](bob-cli-wc.8.1.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 

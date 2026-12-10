@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-wc.8](bob-cli-wc.8.md) / bob-cli-wc.8.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-wc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.land.md) · **Assignee:** `bob-cli-wc.8.1` · **Size:** medium
-**Created:** 2026-12-09 19:32:12 EST
+**Created:** 2026-12-09 19:32:12 EST · **Closed:** 2026-12-09 23:11:37 EST
 **Plan:** [202612/record\_links\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_landing_fixes.md)
 
 ## Description
@@ -23,6 +23,8 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 [2026-12-10T02:42:45Z · bob-cli-wc.8.1--4] RECOVERY: just check failed on -p bob-obsidian --lib planning_each_template_matches_planning_its_expansion. Origin e425353f already preserved renamed book pointers and tried to home template listen rows, but put @work on each quoted body line (a list header). Fast-forwarded both repos onto origin; discarded our overlapping store/sync patch. Homed listen rows on the %t definition route like the bare-URL case. Template oracle, focused ledger-tools suites, npm test, just docs-check, and bob plugins sync passed. Live Obsidian pass unverified.
 
+[2026-12-10T04:11:37Z · bob-cli-wc.8.1--6] Closed by explicit `sase stitch create -B close` after create_commit landed 3a43f48a ("fix(highlights): reuse annotated freeze and heal book catalogs"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-wc.8.1` if more work remains.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-wc.8.2](bob-cli-wc.8.2.md) ◐ · ⧖ 2026-12-09
@@ -31,10 +33,11 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3a43f48`](https://github.com/bobs-org/bob-cli/commit/3a43f48ae5eeb8c5a4a26af71fa774470758fd06) | fix(highlights): reuse annotated freeze and heal book catalogs | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:10:58 EST |
+| bob-plugins | [`bob-plugins@92431b3`](https://github.com/bobs-org/bob-plugins/commit/92431b3a1f9264c2ff2e96f97060b685dc2b600b) | fix(record-links): stamp dates, hide snippets, and pin index snapshots | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:13:31 EST |

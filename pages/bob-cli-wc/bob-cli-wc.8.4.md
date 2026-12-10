@@ -35,6 +35,7 @@ mac-record-fixes: in bob-mac-capture, decode the new record_ref group shape, sco
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.4--1][1] | Need the phase scope, design file, and prior notes while recovering the failed macOS gate | 1 |
 | read-by | [agent:bob-cli-wc.8.4--2][1] | Review phase scope and existing follow-up notes while continuing gate repairs | 1 |
+| read-by | [agent:bob-cli-wc.8.4--3][1] | Check current task status before continuing its verification | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md
 
