@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-wa](README.md) / bob-cli-wa.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6c.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6c.plan.md) · **Assignee:** `bob-cli-wa.6` · **Size:** medium
-**Created:** 2026-12-09 11:13:07 EST
+**Created:** 2026-12-09 11:13:07 EST · **Closed:** 2026-12-09 20:11:00 EST
 **Plan:** [202612/books\_as\_chaptered\_projects.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/books_as_chaptered_projects.md)
 
 ## Description
@@ -14,6 +14,10 @@ moves: reparent moves the book project, rename renames the ref/project pair, and
 ## Notes
 
 [2026-12-10T00:44:56Z · bob-cli-wa.6] Verified book reparent (project parent + catalogs, ref parent stays on book, bob task move refuses ^prj, inbox refused), book rename (ref/project pair + chapter [id::]/[dependsOn::], dest taken), residence RR-22/RR-23 skipped/not_reading_task, JS twins + Ctrl+Shift+M ^prj dispatch, bob plugins sync of bob-navigation-hotkeys. epic-symbols clean. just check staged for host completion.
+
+[2026-12-10T01:10:31Z · bob-cli-wa.6--1] PROPOSED FOLLOW-UP: lib test planning_each_template_matches_planning_its_expansion fails on master since 5e5a1b0d (bob-cli-w6.3) — already a DISCOVERED ISSUE on bob-cli-w6; w6.3 updated tests/cli/capture/template.rs but not this lib test
+
+[2026-12-10T01:11:00Z · bob-cli-wa.6--1] Verified book reparent (project parent + catalogs, ref parent stays on book, bob task move refuses ^prj, inbox refused), book rename (ref/project pair + chapter [id::]/[dependsOn::]), residence RR-22/RR-23, JS twins + Ctrl+Shift+M ^prj dispatch, plugin deploy. Help snapshot and generated CLI ref updated; reparent about kept to one Library row. epic-symbols clean. Remaining just check failure is planning_each_template_matches_planning_its_expansion on master since 5e5a1b0d, already a DISCOVERED ISSUE on bob-cli-w6.
 
 ## Dependencies
 

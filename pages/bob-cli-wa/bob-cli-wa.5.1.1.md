@@ -30,3 +30,15 @@ promotion_plan: build the read-only promotion overlay, reuse book birth and task
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6be7856`](https://github.com/bobs-org/bob-cli/commit/6be7856cf8a6b4982b4c24e85e565054661ed077) | feat(overwrite): plan classic book promotion overlay | [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) | 2026-12-09 19:58:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.5.1.1][1] | Need full phase notes, decisions, and remaining work | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

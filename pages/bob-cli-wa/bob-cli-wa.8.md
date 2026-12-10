@@ -16,7 +16,7 @@ docs: docs/books.md contract, corrected reference docs, and the Book Project and
 - **Depends on:** [bob-cli-wa.3](bob-cli-wa.3.md) ◐ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wa.4](bob-cli-wa.4.md) ◐ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wa.5](bob-cli-wa.5.md) ◐ · ⧖ 2026-12-09
-- **Depends on:** [bob-cli-wa.6](bob-cli-wa.6.md) ◐ · ⧖ 2026-12-09
+- **Depends on:** [bob-cli-wa.6](bob-cli-wa.6.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wa.7](bob-cli-wa.7.md) ◐ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.9](bob-cli-wa.9.md) ◐ · ⧖ 2026-12-09
 
