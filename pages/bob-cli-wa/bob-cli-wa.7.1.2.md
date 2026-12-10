@@ -24,7 +24,7 @@ cabinet: absorb the stored Chapters catalog into the first Ref Card cabinet, wit
 ## Dependencies
 
 - **Depends on:** [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -37,3 +37,15 @@ cabinet: absorb the stored Chapters catalog into the first Ref Card cabinet, wit
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@72e83cb`](https://github.com/bobs-org/bob-plugins/commit/72e83cbe16ca69d6ec3fc60ce7edcf3e913e402b) | feat(cabinets): absorb stored chapters into the Ref Card | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 2026-12-10 01:34:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.7.1.2][1] | Need remaining bead description, notes, design file, and DECISIONS | 10 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
+
+<!-- sase:referenced-by:end -->

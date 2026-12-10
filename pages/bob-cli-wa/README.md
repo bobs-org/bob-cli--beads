@@ -69,7 +69,7 @@ flowchart TD
     n18["bob-cli-wa.7.1: Book chapter cabinets, navigation, and queue progress [in_progress]"]
     n19["bob-cli-wa.7.1.1: Book detail service and Reading Board progress [closed]"]
     n20["bob-cli-wa.7.1.2: Ref Card Chapters cabinet and stored-callout fallback [closed]"]
-    n21["bob-cli-wa.7.1.3: Chapter mark and source-opening gesture [in_progress]"]
+    n21["bob-cli-wa.7.1.3: Chapter mark and source-opening gesture [closed]"]
     n22["bob-cli-wa.7.1.4: Bob Refs chapter progress captions [closed]"]
     n23["bob-cli-wa.8: Phase docs: contract docs and glossary [in_progress]"]
     n24["bob-cli-wa.9: Phase verify: live verification in the vault [in_progress]"]
@@ -138,13 +138,13 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wa.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.1/README.md) | [bob-cli-wa.5.1.1](bob-cli-wa.5.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.2.md) | [bob-cli-wa.5.1.2](bob-cli-wa.5.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-wa.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.3/README.md) | [bob-cli-wa.5.1.3](bob-cli-wa.5.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.4/README.md) | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.5.1.4/README.md) | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.5.1.land.md) | [bob-cli-wa.5.1](bob-cli-wa.5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md) | [bob-cli-wa.6](bob-cli-wa.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-wa.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.md) | [bob-cli-wa.7](bob-cli-wa.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md) | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 3 |
 | [bbugyi200.athena.bob-cli-wa.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md) | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-wa.7.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md) | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-wa.7.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.3/README.md) | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.7.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.land/README.md) | [bob-cli-wa.7.1](bob-cli-wa.7.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wa.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.8/README.md) | [bob-cli-wa.8](bob-cli-wa.8.md) | 0 |
@@ -182,7 +182,9 @@ flowchart TD
 | bob-plugins | [`bob-plugins@5c8cb6e`](https://github.com/bobs-org/bob-plugins/commit/5c8cb6e60d2960fcc827d87c5cb3dd7d59889d2d) | feat(book-progress): add detail cache and board rollups | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:25:20 EST |
 | bob-plugins | [`bob-plugins@7823f4f`](https://github.com/bobs-org/bob-plugins/commit/7823f4f78d9c35b0675d135bbfaebcb753aa4003) | fix(book-progress): settle detail refresh and board tests | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:39:39 EST |
 | bob-plugins | [`bob-plugins@62c9da9`](https://github.com/bobs-org/bob-plugins/commit/62c9da97edd0c7f0d941aeb754ba5d1f7df302e3) | feat(bob-ledger-tools): add book progress and detail service | [bob-cli-wa.7.1.1](bob-cli-wa.7.1.1.md) | 2026-12-10 00:44:18 EST |
+| bob-cli | [`4aeec60`](https://github.com/bobs-org/bob-cli/commit/4aeec603d745e766b45366af0453aa7e549194bf) | feat(highlights): complete book overwrite support | [bob-cli-wa.5.1.4](bob-cli-wa.5.1.4.md) | 2026-12-10 01:18:16 EST |
 | bob-plugins | [`bob-plugins@72e83cb`](https://github.com/bobs-org/bob-plugins/commit/72e83cbe16ca69d6ec3fc60ce7edcf3e913e402b) | feat(cabinets): absorb stored chapters into the Ref Card | [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) | 2026-12-10 01:34:42 EST |
+| bob-plugins | [`bob-plugins@8e1970c`](https://github.com/bobs-org/bob-plugins/commit/8e1970cd8e7847be9dd0f4a17b432e474a19658e) | feat(chapters): chapter task mark and Cmd+Enter source opening | [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) | 2026-12-10 02:03:38 EST |
 
 <!-- sase:referenced-by:start -->
 

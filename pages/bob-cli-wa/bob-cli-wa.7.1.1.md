@@ -20,7 +20,7 @@ book_data: preserve book rollups, load bounded chapter detail outside paint, exp
 ## Dependencies
 
 - **Blocks:** [bob-cli-wa.7.1.2](bob-cli-wa.7.1.2.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) ◐ · ⧖ 2026-12-09
+- **Blocks:** [bob-cli-wa.7.1.3](bob-cli-wa.7.1.3.md) ✓ · ⧖ 2026-12-09
 
 ## Agents
 
@@ -44,7 +44,9 @@ book_data: preserve book rollups, load bounded chapter detail outside paint, exp
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wa.7.1.1--1][1] | Need the phase scope, design file, prior notes, and epic decisions before finishing verification | 1 |
 | read-by | [agent:bob-cli-wa.7.1.1--2][1] | Need the assigned phase scope and existing verification notes before completing its failed gate | 1 |
+| read-by | [agent:bob-cli-wa.7.1.2][2] | Need book_data close notes, APIs, and parent epic decisions before cabinet work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wa.7.1.2/README.md
 
 <!-- sase:referenced-by:end -->
