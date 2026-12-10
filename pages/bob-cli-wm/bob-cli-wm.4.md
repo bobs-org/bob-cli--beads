@@ -30,7 +30,13 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@18f8b44`](https://github.com/bobs-org/bob-mac-capture/commit/18f8b442c92bda45d6653b20b965cdd05aac6c9a) | feat(capture): present task-home route-scope menus with crumbs, summaries, and hints | [bob-cli-wm.4](bob-cli-wm.4.md) | 2026-12-10 15:36:14 EST |
 
 <!-- sase:referenced-by:start -->
 

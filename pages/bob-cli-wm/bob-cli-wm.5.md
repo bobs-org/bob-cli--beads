@@ -43,7 +43,9 @@ home-config: after bob-cli-we.7 lands, probe each host's resolved bob for the fo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.7][1] | Sibling phase edits the same route_scopes block; check status to avoid conflicts | 1 |
+| read-by | [agent:bob-cli-wm.5][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md
 
 <!-- sase:referenced-by:end -->
