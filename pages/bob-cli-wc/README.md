@@ -20,6 +20,8 @@
 | related | [bead:bob-cli-wj][5] | Exposes this epic's Record Link rule outside the plugin |
 | supersedes | [bead:bob-cli-w9][6] | Record refs respelled +stem (alias ,); # keeps record sections; cabinet phases carried over |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_ref_plus_and_sections.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-wg/README.md
 [3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-wh/README.md
@@ -49,7 +51,7 @@ In capture, `+` plus a few letters on a record note links a sibling record in th
 | [bob-cli-wc.4](bob-cli-wc.4.md) | +stem record refs in capture grammar (bob-cli, additive) | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wc.5](bob-cli-wc.5.md) | record\_ref completion, the record\_ref comma alias, and the wrong-menu fixes | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-wc.6](bob-cli-wc.6.md) | Record H2 section bullets (absorbs bob-cli-wb) | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-wc.7](bob-cli-wc.7.md) | Bob Mac Capture record\_ref and record\_section rows, spans, tip, and preview | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [bob-cli-wc.7](bob-cli-wc.7.md) | Bob Mac Capture record\_ref and record\_section rows, spans, tip, and preview | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 
 ## Lineage
 
@@ -99,11 +101,11 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-wc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.4/README.md) | [bob-cli-wc.4](bob-cli-wc.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.5/README.md) | [bob-cli-wc.5](bob-cli-wc.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.6/README.md) | [bob-cli-wc.6](bob-cli-wc.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-wc.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.7.md) | [bob-cli-wc.7](bob-cli-wc.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.7.md) | [bob-cli-wc.7](bob-cli-wc.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.3.md) | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.4/README.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.land/README.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-wc.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.land.md) | [bob-cli-wc](README.md) | 0 |
 
@@ -116,4 +118,18 @@ flowchart TD
 | bob-cli | [`3f72131`](https://github.com/bobs-org/bob-cli/commit/3f72131ee3889acae36ecf7a6314e2f187ede8f3) | feat(record-links): Links cabinet, Walk footer, and record threshold | [bob-cli-wc.3](bob-cli-wc.3.md) | 2026-12-09 14:04:57 EST |
 | bob-cli | [`21d00ce`](https://github.com/bobs-org/bob-cli/commit/21d00ce37be8bbcabb8579f1cd4df144a26d7660) | feat(capture): claim record\_ref for + on record note text | [bob-cli-wc.5](bob-cli-wc.5.md) | 2026-12-09 15:08:25 EST |
 | bob-cli | [`309b1a0`](https://github.com/bobs-org/bob-cli/commit/309b1a0d1d67242674d6ded7c30f66499578efd8) | feat(capture)!: route record section bullets to record H2s | [bob-cli-wc.6](bob-cli-wc.6.md) | 2026-12-09 17:07:18 EST |
+| bob-mac-capture | [`bob-mac-capture@e65a72d`](https://github.com/bobs-org/bob-mac-capture/commit/e65a72d0ba6e8ba6f3f310c1ec8544698d6eaeb1) | feat(mac-capture): render record\_ref lists, Links row, and comma restore | [bob-cli-wc.7](bob-cli-wc.7.md) | 2026-12-09 18:11:52 EST |
 | bob-cli | [`ce4d19f`](https://github.com/bobs-org/bob-cli/commit/ce4d19f94bffbdc5b125a6bd68643f7a6585d0dd) | feat(capture): fix record\_ref completion contract | [bob-cli-wc.8.3](bob-cli-wc.8.3.md) | 2026-12-09 19:53:52 EST |
+| bob-mac-capture | [`bob-mac-capture@300d694`](https://github.com/bobs-org/bob-mac-capture/commit/300d69452d2522cb726268055c5df58f9c2941b2) | feat(capture): finish record\_ref Mac Capture follow-through | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:07:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-wa.6--1][1] | See if this epic already tracks the template test failure | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
+
+<!-- sase:referenced-by:end -->

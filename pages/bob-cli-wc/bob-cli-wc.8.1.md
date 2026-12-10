@@ -17,6 +17,10 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 [2026-12-10T00:48:44Z · bob-cli-wc.8.1] PROPOSED FOLLOW-UP: index newestDate is the newest mention stamp from first-level listItems.original when present; production ListItemCache has no original, so live dates stay null unless 8.2 fills them via exported recordLinkIndexMentionStamp on the cachedRead it already does for snippets.
 
+[2026-12-10T01:00:39Z · bob-cli-wc.8.1--1] RECOVERY: just check failed on stale HEAD c255a752 books/maintenance.rs (E0425 parse_dependency_line, E0061 render_book_chapters_region arity). Origin 4a8c0cad already repaired those call sites; workspace fast-forwarded to origin/master. 8.1 plugin/docs work unchanged; cargo check -p bob-obsidian now compiles.
+
+[2026-12-10T01:35:44Z · bob-cli-wc.8.1--2] RECOVERY: just check failed on 06c63b94 because sibling 8.3 left GRAMMAR_REVISION=48 with tests/docs still pinning 47, and origin later added books scan-stability plus a template URL-home that work.md could not satisfy. Fast-forwarded to 054ed7cc; pinned grammar 48 assertions/CLI reference; made the template oracle URL cases use an area home. Previously failing lib/CLI tests now pass locally.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-wc.8.2](bob-cli-wc.8.2.md) ◐ · ⧖ 2026-12-09

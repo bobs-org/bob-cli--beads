@@ -11,6 +11,12 @@
 
 mac-record-fixes: in bob-mac-capture, decode the new record_ref group shape, scope the comma restore to record_ref, render bob's links copy and refusal messages, test the A9 input states against real bob fixtures, fix the #hide row hint and the stateless span color, update the docs, and watch exact-SHA macOS CI.
 
+## Notes
+
+[2026-12-10T02:02:37Z · bob-cli-wc.8.4] PROPOSED FOLLOW-UP: Finish existing bob-cli-s2 JSON-output word-budget task — clean-base and current docs-check fail only because docs/reference/json-outputs.md is 6013/6000 words; Mac Capture reference pages now pass.
+
+[2026-12-10T02:02:38Z · bob-cli-wc.8.4] PROPOSED FOLLOW-UP: Fix grammar-48 comma rewrite policy for record-note text — Mac Bob returns alias.id=parent_task for @eat/nagi\n- note , while rewriting to +. Load record policy for this comma rewrite, return record_ref, and restore real-rewrite coverage for one-step undo, empty-list Space/Escape, and the record_ref completion tip. No open duplicate task found; related original contract is bob-cli-wc.5.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-wc.8.3](bob-cli-wc.8.3.md) ✓ · ⧖ 2026-12-09
@@ -19,4 +25,10 @@ mac-record-fixes: in bob-mac-capture, decode the new record_ref group shape, sco
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.4/README.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-wc.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.4.md) | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@300d694`](https://github.com/bobs-org/bob-mac-capture/commit/300d69452d2522cb726268055c5df58f9c2941b2) | feat(capture): finish record\_ref Mac Capture follow-through | [bob-cli-wc.8.4](bob-cli-wc.8.4.md) | 2026-12-09 21:07:28 EST |

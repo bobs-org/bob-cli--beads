@@ -7,6 +7,18 @@
 **Created:** 2026-12-09 19:32:12 EST
 **Plan:** [202612/record\_links\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_landing_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/record_links_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_landing_fixes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Record cards count every same-album link correctly, with #hide children hidden, frontmatter links included, and no Obsidian hang or vault-wide repaint, and the Links cabinet looks and reads the way bob-cli-wc specified. In Bob Mac Capture, Return submits after a +stem ref, a comma restores only where it should, and an older app still decodes new-bob record_ref rows.
