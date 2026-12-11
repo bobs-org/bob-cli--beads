@@ -42,7 +42,9 @@ cli-engine: add the `agent.name_env` config block, a generic resolver, the toler
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-x2.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-x2.4][2] | Need to see what the cli-engine phase landed and its notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md
 
 <!-- sase:referenced-by:end -->

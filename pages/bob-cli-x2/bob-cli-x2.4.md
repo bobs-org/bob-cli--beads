@@ -26,7 +26,7 @@ cli-capture: resolve the signer once per capture invocation, and only when recor
 ## Dependencies
 
 - **Depends on:** [bob-cli-x2.3](bob-cli-x2.3.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
@@ -39,3 +39,15 @@ cli-capture: resolve the signer once per capture invocation, and only when recor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f969bc3`](https://github.com/bobs-org/bob-cli/commit/f969bc3bacb68f113b571a1608542a125d6f7930) | feat(capture): sign record notes with the configured agent name | [bob-cli-x2.4](bob-cli-x2.4.md) | 2026-12-11 14:38:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x2.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md
+
+<!-- sase:referenced-by:end -->

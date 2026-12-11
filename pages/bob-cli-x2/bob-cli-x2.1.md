@@ -19,7 +19,7 @@ plugins-reader: in bob-plugins, make the record-links stamp regex accept the opt
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 

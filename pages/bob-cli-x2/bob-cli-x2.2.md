@@ -17,7 +17,7 @@ mac-reader: in bob-mac-capture, have RecordNoteStampLead return an optional acto
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
