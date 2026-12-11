@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-x2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md) | [bob-cli-x2.3](bob-cli-x2.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md) | [bob-cli-x2.4](bob-cli-x2.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-x2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.land/README.md) | [bob-cli-x2](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-x2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.land/README.md) | [bob-cli-x2](README.md) | 2 |
 
 ## Commits
 
@@ -102,6 +102,7 @@ flowchart TD
 | bob-cli | [`7317229`](https://github.com/bobs-org/bob-cli/commit/73172297db6167b81e589312c80e26681d9c139e) | docs(config): match the agent name grammar to its 64-character limit | [bob-cli-x2.5](bob-cli-x2.5.md) | 2026-12-11 14:50:52 EST |
 | chezmoi | [`chezmoi@ccac579`](https://github.com/bbugyi200/dotfiles/commit/ccac579c6a93dbb620adc9ad6fc9d1b757dddb6b) | feat(bob-config): sign agent record notes with SASE\_AGENT\_NAME or AI\_AGENT | [bob-cli-x2.5](bob-cli-x2.5.md) | 2026-12-11 14:51:35 EST |
 | bob-cli | [`9ce4b7f`](https://github.com/bobs-org/bob-cli/commit/9ce4b7f35014b8adfdc89e194673a29445d60911) | feat(records): qualify agent-signed record notes with the host label | [bob-cli-x2](README.md) | 2026-12-11 15:36:32 EST |
+| chezmoi | [`chezmoi@9c03f07`](https://github.com/bbugyi200/dotfiles/commit/9c03f07a25129eae34be9fa83f351e06d75bc253) | docs(bob-config): note that agent signatures carry this host's label | [bob-cli-x2](README.md) | 2026-12-11 15:37:15 EST |
 
 <!-- sase:referenced-by:start -->
 
