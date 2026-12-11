@@ -25,7 +25,13 @@ plugins-reader: in bob-plugins, make the record-links stamp regex accept the opt
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@a71680b`](https://github.com/bobs-org/bob-plugins/commit/a71680b5c2704dc81f0a195a1f086c95c7ef3f40) | feat(record-links): read agent-signed italic stamp leads | [bob-cli-x2.1](bob-cli-x2.1.md) | 2026-12-11 12:18:07 EST |
 
 <!-- sase:referenced-by:start -->
 
