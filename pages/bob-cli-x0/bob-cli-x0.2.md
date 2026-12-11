@@ -17,7 +17,7 @@ core: in bob-mac-capture's portable RefsCore, decode and round-trip `parent_chai
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x0.3](bob-cli-x0.3.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x0.3](bob-cli-x0.3.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 

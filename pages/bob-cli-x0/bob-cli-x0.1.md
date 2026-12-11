@@ -23,7 +23,7 @@ chain: add the additive `parent_chain` field (HomeResolver ancestry, area and pr
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x0.3](bob-cli-x0.3.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x0.3](bob-cli-x0.3.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
