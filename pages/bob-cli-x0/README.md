@@ -27,8 +27,8 @@ In Bob Refs, ⌘P opens a searchable picker that scopes the reference list to on
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-x0.1](bob-cli-x0.1.md) | bob ref rows emit parent\_chain (bob-cli) | ◐ in_progress | small | 2026-12-11 | 1 | 1 |
-| [bob-cli-x0.2](bob-cli-x0.2.md) | RefsCore scope filter, ranker seam, and picker state (bob-mac-capture) | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
+| [bob-cli-x0.1](bob-cli-x0.1.md) | bob ref rows emit parent\_chain (bob-cli) | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
+| [bob-cli-x0.2](bob-cli-x0.2.md) | RefsCore scope filter, ranker seam, and picker state (bob-mac-capture) | ◐ in_progress | medium | 2026-12-11 | 1 | 1 |
 | [bob-cli-x0.3](bob-cli-x0.3.md) | ⌘P picker card, scope token, and panel lifecycle (bob-mac-capture) | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 
 ## Lineage
@@ -50,8 +50,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.1/README.md) | [bob-cli-x0.1](bob-cli-x0.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-x0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.2/README.md) | [bob-cli-x0.2](bob-cli-x0.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-x0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.1/README.md) | [bob-cli-x0.1](bob-cli-x0.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-x0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.2.md) | [bob-cli-x0.2](bob-cli-x0.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.3/README.md) | [bob-cli-x0.3](bob-cli-x0.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.land/README.md) | [bob-cli-x0](README.md) | 0 |
 
@@ -59,4 +59,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-cli | [`df172de`](https://github.com/bobs-org/bob-cli/commit/df172ded7bd9fc60deafd7e86c5f83e2e88f5a2f) | feat(ref): emit parent ancestry on library rows | [bob-cli-x0.1](bob-cli-x0.1.md) | 2026-12-11 08:27:48 EST |
+| bob-mac-capture | [`bob-mac-capture@442fb6a`](https://github.com/bobs-org/bob-mac-capture/commit/442fb6a01d733e631a1bbf5c9b6f6a94f0b62438) | feat(refs): add project scoped filtering | [bob-cli-x0.2](bob-cli-x0.2.md) | 2026-12-11 08:45:12 EST |
