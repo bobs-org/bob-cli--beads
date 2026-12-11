@@ -13,7 +13,7 @@ cli-capture: resolve the signer once per capture invocation, and only when recor
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x2.3](bob-cli-x2.3.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [bob-cli-x2.3](bob-cli-x2.3.md) ✓ · ⧖ 2026-12-11
 - **Blocks:** [bob-cli-x2.5](bob-cli-x2.5.md) ◐ · ⧖ 2026-12-11
 
 ## Agents
