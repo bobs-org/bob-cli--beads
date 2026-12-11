@@ -14,7 +14,7 @@ panel: in bob-mac-capture's app target, route ⌘P to a Change-Parent-styled pic
 ## Dependencies
 
 - **Depends on:** [bob-cli-x0.1](bob-cli-x0.1.md) ◐ · ⧖ 2026-12-11
-- **Depends on:** [bob-cli-x0.2](bob-cli-x0.2.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [bob-cli-x0.2](bob-cli-x0.2.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
