@@ -28,10 +28,11 @@ panel: in bob-mac-capture's app target, route ⌘P to a Change-Parent-styled pic
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.3.md) | [bob-cli-x0.3](bob-cli-x0.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-x0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.3.md) | [bob-cli-x0.3](bob-cli-x0.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a680503`](https://github.com/bobs-org/bob-cli/commit/a6805039e7c86279706cbdb2f8096fc9759ed273) | docs(memory): name the ⌘P scope filter in glossary:ref-panel | [bob-cli-x0.3](bob-cli-x0.3.md) | 2026-12-11 11:53:35 EST |
+| bob-mac-capture | [`bob-mac-capture@0638793`](https://github.com/bobs-org/bob-mac-capture/commit/063879300a7ac14e21087dd0c6ba1c87a27b4011) | feat(refs): add the ⌘P scope filter card, token, and panel lifecycle | [bob-cli-x0.3](bob-cli-x0.3.md) | 2026-12-11 11:54:08 EST |
