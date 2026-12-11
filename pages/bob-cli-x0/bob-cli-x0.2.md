@@ -1,0 +1,22 @@
+# Bead: bob-cli-x0.2 — RefsCore scope filter, ranker seam, and picker state (bob-mac-capture)
+
+[Bead Pages](../README.md) / [bob-cli-x0](README.md) / bob-cli-x0.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8y.plan.md) · **Assignee:** `bob-cli-x0.2` · **Size:** medium
+**Created:** 2026-12-11 08:07:57 EST
+**Plan:** [202612/refs\_cmd\_p\_scope\_filter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_cmd_p_scope_filter.md)
+
+## Description
+
+core: in bob-mac-capture's portable RefsCore, decode and round-trip `parent_chain`, add the scope-filter value with its membership predicate, apply it at the kind-scope seam of RefsRanker and RefsTabsRanker, build the pure picker state (rows, groups, counts, A4 selection rules, key-based commit, revalidation), and add `refs-rank --project`, all with RefsCoreTests.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-x0.3](bob-cli-x0.3.md) ◐ · ⧖ 2026-12-11
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-x0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.2/README.md) | [bob-cli-x0.2](bob-cli-x0.2.md) | 0 |
