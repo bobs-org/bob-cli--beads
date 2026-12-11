@@ -29,10 +29,11 @@ rollout: add the `agent.name_env` block to the chezmoi-managed bob config, smoke
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7317229`](https://github.com/bobs-org/bob-cli/commit/73172297db6167b81e589312c80e26681d9c139e) | docs(config): match the agent name grammar to its 64-character limit | [bob-cli-x2.5](bob-cli-x2.5.md) | 2026-12-11 14:50:52 EST |
+| chezmoi | [`chezmoi@ccac579`](https://github.com/bbugyi200/dotfiles/commit/ccac579c6a93dbb620adc9ad6fc9d1b757dddb6b) | feat(bob-config): sign agent record notes with SASE\_AGENT\_NAME or AI\_AGENT | [bob-cli-x2.5](bob-cli-x2.5.md) | 2026-12-11 14:51:35 EST |
