@@ -13,7 +13,7 @@ rollout: add the `agent.name_env` block to the chezmoi-managed bob config, smoke
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x2.1](bob-cli-x2.1.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [bob-cli-x2.1](bob-cli-x2.1.md) ✓ · ⧖ 2026-12-11
 - **Depends on:** [bob-cli-x2.2](bob-cli-x2.2.md) ◐ · ⧖ 2026-12-11
 - **Depends on:** [bob-cli-x2.4](bob-cli-x2.4.md) ◐ · ⧖ 2026-12-11
 

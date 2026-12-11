@@ -15,8 +15,8 @@ When an agent adds a first-level note to a dated album record through bob, the n
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-x2.1](bob-cli-x2.1.md) | Ledger Tools reads signed record-note leads | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
-| [bob-cli-x2.2](bob-cli-x2.2.md) | Mac Capture previews render signed leads | ◐ in_progress | small | 2026-12-11 | 1 | 1 |
+| [bob-cli-x2.1](bob-cli-x2.1.md) | Ledger Tools reads signed record-note leads | ✓ closed | small | 2026-12-11 | 1 | 1 |
+| [bob-cli-x2.2](bob-cli-x2.2.md) | Mac Capture previews render signed leads | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
 | [bob-cli-x2.3](bob-cli-x2.3.md) | bob-cli signer config, resolver, lead grammar, and records CLI | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 | [bob-cli-x2.4](bob-cli-x2.4.md) | bob-cli capture surfaces sign record notes | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 | [bob-cli-x2.5](bob-cli-x2.5.md) | Turn the feature on in Bryan's config | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
@@ -26,7 +26,7 @@ When an agent adds a first-level note to a dated album record through bob, the n
 ```mermaid
 flowchart TD
     n0["bob-cli-x2: Agent-signed record notes [in_progress]"]
-    n1["bob-cli-x2.1: Ledger Tools reads signed record-note leads [in_progress]"]
+    n1["bob-cli-x2.1: Ledger Tools reads signed record-note leads [closed]"]
     n2["bob-cli-x2.2: Mac Capture previews render signed leads [in_progress]"]
     n3["bob-cli-x2.3: bob-cli signer config, resolver, lead grammar, and records CLI [in_progress]"]
     n4["bob-cli-x2.4: bob-cli capture surfaces sign record notes [in_progress]"]
@@ -46,8 +46,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-x2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x2.2.md) | [bob-cli-x2.2](bob-cli-x2.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-x2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x2.2.md) | [bob-cli-x2.2](bob-cli-x2.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md) | [bob-cli-x2.3](bob-cli-x2.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md) | [bob-cli-x2.4](bob-cli-x2.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 0 |
@@ -57,4 +57,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@25def3e`](https://github.com/bobs-org/bob-mac-capture/commit/25def3e797e61eb084f707dcaeb6c2bf6bf7e87c) | feat(capture): render signed record note leads | [bob-cli-x2.2](bob-cli-x2.2.md) | 2026-12-11 12:09:39 EST |
+| bob-plugins | [`bob-plugins@a71680b`](https://github.com/bobs-org/bob-plugins/commit/a71680b5c2704dc81f0a195a1f086c95c7ef3f40) | feat(record-links): read agent-signed italic stamp leads | [bob-cli-x2.1](bob-cli-x2.1.md) | 2026-12-11 12:18:07 EST |
