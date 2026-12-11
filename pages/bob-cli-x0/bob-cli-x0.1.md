@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-x0](README.md) / bob-cli-x0.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8y.plan.md) · **Assignee:** `bob-cli-x0.1` · **Size:** small
-**Created:** 2026-12-11 08:07:56 EST
+**Created:** 2026-12-11 08:07:56 EST · **Closed:** 2026-12-11 09:34:59 EST
 **Plan:** [202612/refs\_cmd\_p\_scope\_filter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_cmd_p_scope_filter.md)
 
 ## Description
@@ -18,6 +18,8 @@ chain: add the additive `parent_chain` field (HomeResolver ancestry, area and pr
 [2026-12-11T14:33:17Z · bob-cli-x0.1] PROPOSED FOLLOW-UP: three book-birth tests fail identically on clean master df172ded — e567457e (bob-cli-wa, fix(books): chaptered-book repairs) switched born ^prj lines to `Read [[ref/books/<id>|<Title>]]!` without updating native::highlights_ref::tests::book_birth::missing_books_note_births_a_project_and_is_byte_stable (expects `#task #prj #ref [[ideas]]`), tests/cli highlights::book_state::progress_moves_state_and_the_current_chapter, and highlights::scan_integration::v2_two_births_share_one_parent_and_settle; `just check` is red until they are updated.
 
 [2026-12-11T14:33:43Z · bob-cli-x0.1] VERIFIED: finished the partial df172ded. The walk now starts at the frontmatter parent (not the residence-projected row.parent), uses ProjectStatus::parse(...).is_terminal() for closed, has a typed lowercase kind enum, and memoizes chains per resolved parent and status per project. The ref note itself is never read. 12 synthetic-vault tests in ref_library/parent_chain_tests.rs cover: sub-project depth, a root:true mid-chain project, a type:ref collection walked through, a parent reaching no home, missing/dangling/ambiguous parents, an inbox area, closed done/canceled projects, a book project, an archived done/ task, [[bob.md|bob]] path links, cycles, JSON order (parent, then parent_chain, then task), and -P staying direct-parent. Fixed the docs/ref.md paragraph the earlier run spliced mid-sentence and added the -P line under bob ref list. cargo fmt, clippy, and just docs-check pass. just check: everything passes except 3 book-birth tests that fail identically on clean master (see the PROPOSED FOLLOW-UP). epic-symbols: none.
+
+[2026-12-11T14:34:59Z · bob-cli-x0.1] Closed by explicit `sase stitch create -B close` after create_commit landed 7c59e5dd ("feat(ref): walk parent_chain from the frontmatter parent"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-x0.1` if more work remains.
 
 ## Dependencies
 
@@ -42,7 +44,7 @@ chain: add the additive `parent_chain` field (HomeResolver ancestry, area and pr
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-x0.1][1] | Need the phase scope, notes, and design file before completing assigned work | 2 |
+| read-by | [agent:bob-cli-x0.1][1] | Need the phase scope, notes, and design file before completing assigned work | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.1/README.md
 
