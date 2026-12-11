@@ -36,7 +36,7 @@ When an agent adds a first-level note to a dated album record through bob, the n
 | [bob-cli-x2.1](bob-cli-x2.1.md) | Ledger Tools reads signed record-note leads | ✓ closed | small | 2026-12-11 | 1 | 0 |
 | [bob-cli-x2.2](bob-cli-x2.2.md) | Mac Capture previews render signed leads | ✓ closed | small | 2026-12-11 | 1 | 0 |
 | [bob-cli-x2.3](bob-cli-x2.3.md) | bob-cli signer config, resolver, lead grammar, and records CLI | ✓ closed | medium | 2026-12-11 | 1 | 1 |
-| [bob-cli-x2.4](bob-cli-x2.4.md) | bob-cli capture surfaces sign record notes | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
+| [bob-cli-x2.4](bob-cli-x2.4.md) | bob-cli capture surfaces sign record notes | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [bob-cli-x2.5](bob-cli-x2.5.md) | Turn the feature on in Bryan's config | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
 
 ## Lineage
@@ -47,7 +47,7 @@ flowchart TD
     n1["bob-cli-x2.1: Ledger Tools reads signed record-note leads [closed]"]
     n2["bob-cli-x2.2: Mac Capture previews render signed leads [closed]"]
     n3["bob-cli-x2.3: bob-cli signer config, resolver, lead grammar, and records CLI [closed]"]
-    n4["bob-cli-x2.4: bob-cli capture surfaces sign record notes [in_progress]"]
+    n4["bob-cli-x2.4: bob-cli capture surfaces sign record notes [closed]"]
     n5["bob-cli-x2.5: Turn the feature on in Bryan's config [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -67,7 +67,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x2.2.md) | [bob-cli-x2.2](bob-cli-x2.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md) | [bob-cli-x2.3](bob-cli-x2.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-x2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md) | [bob-cli-x2.4](bob-cli-x2.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-x2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md) | [bob-cli-x2.4](bob-cli-x2.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-x2.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.land/README.md) | [bob-cli-x2](README.md) | 0 |
 
@@ -76,6 +76,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f3b20fd`](https://github.com/bobs-org/bob-cli/commit/f3b20fdc17bba32f9db1f877436fd04d64a1a960) | feat(records): sign dated record notes with the configured agent name | [bob-cli-x2.3](bob-cli-x2.3.md) | 2026-12-11 13:32:50 EST |
+| bob-cli | [`f969bc3`](https://github.com/bobs-org/bob-cli/commit/f969bc3bacb68f113b571a1608542a125d6f7930) | feat(capture): sign record notes with the configured agent name | [bob-cli-x2.4](bob-cli-x2.4.md) | 2026-12-11 14:38:46 EST |
 
 <!-- sase:referenced-by:start -->
 

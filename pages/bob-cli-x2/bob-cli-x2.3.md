@@ -21,7 +21,7 @@ cli-engine: add the `agent.name_env` config block, a generic resolver, the toler
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x2.4](bob-cli-x2.4.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [bob-cli-x2.4](bob-cli-x2.4.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
@@ -34,3 +34,15 @@ cli-engine: add the `agent.name_env` config block, a generic resolver, the toler
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f3b20fd`](https://github.com/bobs-org/bob-cli/commit/f3b20fdc17bba32f9db1f877436fd04d64a1a960) | feat(records): sign dated record notes with the configured agent name | [bob-cli-x2.3](bob-cli-x2.3.md) | 2026-12-11 13:32:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x2.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md
+
+<!-- sase:referenced-by:end -->
