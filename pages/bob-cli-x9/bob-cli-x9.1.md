@@ -21,7 +21,7 @@ master-green: update three book-birth tests to the titled born `^prj` line so CI
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x9.2](bob-cli-x9.2.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.2](bob-cli-x9.2.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -34,3 +34,15 @@ master-green: update three book-birth tests to the titled born `^prj` line so CI
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e0f8ce`](https://github.com/bobs-org/bob-cli/commit/2e0f8cef3e3d1cb1b4b3f5c9236ca752a13d66f1) | test(books): expect the titled born ^prj line | [bob-cli-x9.1](bob-cli-x9.1.md) | 2026-12-12 10:49:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.1/README.md
+
+<!-- sase:referenced-by:end -->

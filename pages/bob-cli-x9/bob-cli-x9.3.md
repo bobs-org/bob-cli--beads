@@ -13,7 +13,7 @@ rotten-log-bounds: bound the two Rotten Log readers in `bob periods brief` and r
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.2](bob-cli-x9.2.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.2](bob-cli-x9.2.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [bob-cli-x9.4](bob-cli-x9.4.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
