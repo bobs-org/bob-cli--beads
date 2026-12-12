@@ -32,7 +32,7 @@ Ten confirmed bug beads are fixed in order by one agent at a time. Each fix star
 | [bob-cli-x9.2](bob-cli-x9.2.md) | Reconcile keeps authored notes under a cancelled task's link | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.3](bob-cli-x9.3.md) | Period briefs read only the Rotten Log, newest entry first | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.4](bob-cli-x9.4.md) | A lone notebook route asks for its note instead of erroring | ✓ closed | medium | 2026-12-12 | 1 | 2 |
-| [bob-cli-x9.5](bob-cli-x9.5.md) | Pickers open on child lines under task-list items | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.5](bob-cli-x9.5.md) | Pickers open on child lines under task-list items | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.6](bob-cli-x9.6.md) | One unreadable thread no longer blanks the Gmail list | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
 | [bob-cli-x9.7](bob-cli-x9.7.md) | Log Recall follows Bob's clock and cache rules | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [bob-cli-x9.8](bob-cli-x9.8.md) | Overwrite preserves the Markdown it rendered | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
@@ -48,7 +48,7 @@ flowchart TD
     n3["bob-cli-x9.2: Reconcile keeps authored notes under a cancelled task's link [closed]"]
     n4["bob-cli-x9.3: Period briefs read only the Rotten Log, newest entry first [closed]"]
     n5["bob-cli-x9.4: A lone notebook route asks for its note instead of erroring [closed]"]
-    n6["bob-cli-x9.5: Pickers open on child lines under task-list items [in_progress]"]
+    n6["bob-cli-x9.5: Pickers open on child lines under task-list items [closed]"]
     n7["bob-cli-x9.6: One unreadable thread no longer blanks the Gmail list [in_progress]"]
     n8["bob-cli-x9.7: Log Recall follows Bob's clock and cache rules [in_progress]"]
     n9["bob-cli-x9.8: Overwrite preserves the Markdown it rendered [in_progress]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-x9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.2/README.md) | [bob-cli-x9.2](bob-cli-x9.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md) | [bob-cli-x9.3](bob-cli-x9.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.4.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 2 |
-| [bbugyi200.athena.bob-cli-x9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md) | [bob-cli-x9.5](bob-cli-x9.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md) | [bob-cli-x9.5](bob-cli-x9.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.6/README.md) | [bob-cli-x9.6](bob-cli-x9.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.7/README.md) | [bob-cli-x9.7](bob-cli-x9.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md) | [bob-cli-x9.8](bob-cli-x9.8.md) | 0 |
@@ -99,3 +99,4 @@ flowchart TD
 | bob-cli | [`9a68035`](https://github.com/bobs-org/bob-cli/commit/9a68035d77861c19a384e2d39f55e204a61598a8) | fix(periods): read only the Rotten Log for kept tasks in briefs | [bob-cli-x9.3](bob-cli-x9.3.md) | 2026-12-12 12:02:53 EST |
 | bob-cli | [`a3a3be0`](https://github.com/bobs-org/bob-cli/commit/a3a3be0911f282e64a5516cc58451cb1e6e9a296) | fix(capture): ask for the note on a lone notebook header | [bob-cli-x9.4](bob-cli-x9.4.md) | 2026-12-12 13:26:25 EST |
 | bob-mac-capture | [`bob-mac-capture@f1ccc01`](https://github.com/bobs-org/bob-mac-capture/commit/f1ccc01ae7d5a2906ed287dea40cd5ed3f8a4b15) | fix(capture): keep the panel calm while a notebook waits for its note | [bob-cli-x9.4](bob-cli-x9.4.md) | 2026-12-12 13:27:02 EST |
+| bob-cli | [`46e6f9b`](https://github.com/bobs-org/bob-cli/commit/46e6f9bfb300fc7c08281a51eee4b026d92c82f5) | fix(capture): open pickers on child lines under task-list items | [bob-cli-x9.5](bob-cli-x9.5.md) | 2026-12-12 15:06:34 EST |

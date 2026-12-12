@@ -21,10 +21,12 @@ notebook-header-need: make `capture-parse` report a pending note for a lone `@no
 
 [2026-12-12T18:25:32Z · bob-cli-x9.4] A lone @notebook header now parses as notebook_note with needs ["notebook_note"], the notebook route span, unchanged list metadata, and no diagnostic (also with a trailing newline or an empty "- " bullet). The awaits_first_notebook_note workaround is gone and the route_scope tests pass without it. bob capture still refuses the header and writes nothing. Compared against a base 9a68035d build over 27 drafts: only the lone-header drafts changed. Mac Swift did need a change: the red text came from the panel dry run, so notebook_note is now a calm need that skips it. Verified: just check, docs-check in both repos, portable-check, scratch type-check on the Mac, and Scripts/macos-ci-check on the exact Mac tree (run 49006406328). A monitor watches the post-push Mac run. bob-cli-ws is closed. Three PROPOSED FOLLOW-UP notes are recorded.
 
+[2026-12-12T19:01:57Z · bob-cli-x9.4--1] Post-push macOS CI passed on the landed bob-mac-capture commit f1ccc01ae7d5a2906ed287dea40cd5ed3f8a4b15 (run 49010001337).
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.3](bob-cli-x9.3.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.5](bob-cli-x9.5.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.5](bob-cli-x9.5.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
