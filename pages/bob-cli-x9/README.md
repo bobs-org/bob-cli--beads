@@ -1,0 +1,97 @@
+# Bead: bob-cli-x9 — Fix ten verified bug beads, one phase at a time
+
+[Bead Pages](../README.md) / bob-cli-x9
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6i.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6i.plan.md) · **Assignee:** `bob-cli-x9.land`
+**Created:** 2026-12-12 10:11:58 EST
+**Plan:** [202612/ten\_bug\_beads.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ten_bug_beads.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/ten_bug_beads.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ten_bug_beads.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Ten confirmed bug beads are fixed in order by one agent at a time. Each fix starts from a failing regression test, master CI and the daily release train are green again, and every bead is closed with evidence from the fix that resolved it.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-x9.1](bob-cli-x9.1.md) | Turn master CI green again | ✓ closed | small | 2026-12-12 | 1 | 1 |
+| [bob-cli-x9.10](bob-cli-x9.10.md) | Today tomatoes appear in Reading view | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.2](bob-cli-x9.2.md) | Reconcile keeps authored notes under a cancelled task's link | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.3](bob-cli-x9.3.md) | Period briefs read only the Rotten Log, newest entry first | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.4](bob-cli-x9.4.md) | A lone notebook route asks for its note instead of erroring | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.5](bob-cli-x9.5.md) | Pickers open on child lines under task-list items | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.6](bob-cli-x9.6.md) | One unreadable thread no longer blanks the Gmail list | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.7](bob-cli-x9.7.md) | Log Recall follows Bob's clock and cache rules | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.8](bob-cli-x9.8.md) | Overwrite preserves the Markdown it rendered | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.9](bob-cli-x9.9.md) | Subscription suggestions match every payment | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-x9: Fix ten verified bug beads, one phase at a time [in_progress]"]
+    n1["bob-cli-x9.1: Turn master CI green again [closed]"]
+    n2["bob-cli-x9.10: Today tomatoes appear in Reading view [in_progress]"]
+    n3["bob-cli-x9.2: Reconcile keeps authored notes under a cancelled task's link [in_progress]"]
+    n4["bob-cli-x9.3: Period briefs read only the Rotten Log, newest entry first [in_progress]"]
+    n5["bob-cli-x9.4: A lone notebook route asks for its note instead of erroring [in_progress]"]
+    n6["bob-cli-x9.5: Pickers open on child lines under task-list items [in_progress]"]
+    n7["bob-cli-x9.6: One unreadable thread no longer blanks the Gmail list [in_progress]"]
+    n8["bob-cli-x9.7: Log Recall follows Bob's clock and cache rules [in_progress]"]
+    n9["bob-cli-x9.8: Overwrite preserves the Markdown it rendered [in_progress]"]
+    n10["bob-cli-x9.9: Subscription suggestions match every payment [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
+    n9 -.-> n10
+    n10 -.-> n2
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-x9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.1/README.md) | [bob-cli-x9.1](bob-cli-x9.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.2/README.md) | [bob-cli-x9.2](bob-cli-x9.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md) | [bob-cli-x9.3](bob-cli-x9.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.4/README.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md) | [bob-cli-x9.5](bob-cli-x9.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.6/README.md) | [bob-cli-x9.6](bob-cli-x9.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.7/README.md) | [bob-cli-x9.7](bob-cli-x9.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md) | [bob-cli-x9.8](bob-cli-x9.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.9/README.md) | [bob-cli-x9.9](bob-cli-x9.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.land/README.md) | [bob-cli-x9](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`2e0f8ce`](https://github.com/bobs-org/bob-cli/commit/2e0f8cef3e3d1cb1b4b3f5c9236ca752a13d66f1) | test(books): expect the titled born ^prj line | [bob-cli-x9.1](bob-cli-x9.1.md) | 2026-12-12 10:49:20 EST |
