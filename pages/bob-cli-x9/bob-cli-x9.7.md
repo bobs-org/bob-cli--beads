@@ -13,7 +13,7 @@ log-recall-clock: cache date-free log facts in the shared vault cache and apply 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.6](bob-cli-x9.6.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.6](bob-cli-x9.6.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [bob-cli-x9.8](bob-cli-x9.8.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

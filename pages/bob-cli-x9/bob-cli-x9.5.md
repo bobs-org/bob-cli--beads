@@ -20,7 +20,7 @@ list-child-pickers: give admitted task-list child lines the same completion and 
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.4](bob-cli-x9.4.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.6](bob-cli-x9.6.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.6](bob-cli-x9.6.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -33,3 +33,15 @@ list-child-pickers: give admitted task-list child lines the same completion and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`46e6f9b`](https://github.com/bobs-org/bob-cli/commit/46e6f9bfb300fc7c08281a51eee4b026d92c82f5) | fix(capture): open pickers on child lines under task-list items | [bob-cli-x9.5](bob-cli-x9.5.md) | 2026-12-12 15:06:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.5][1] | Confirm the phase bead closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md
+
+<!-- sase:referenced-by:end -->
