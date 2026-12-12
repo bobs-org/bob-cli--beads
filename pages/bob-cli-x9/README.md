@@ -30,7 +30,7 @@ Ten confirmed bug beads are fixed in order by one agent at a time. Each fix star
 | [bob-cli-x9.1](bob-cli-x9.1.md) | Turn master CI green again | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.10](bob-cli-x9.10.md) | Today tomatoes appear in Reading view | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [bob-cli-x9.2](bob-cli-x9.2.md) | Reconcile keeps authored notes under a cancelled task's link | ✓ closed | medium | 2026-12-12 | 1 | 1 |
-| [bob-cli-x9.3](bob-cli-x9.3.md) | Period briefs read only the Rotten Log, newest entry first | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.3](bob-cli-x9.3.md) | Period briefs read only the Rotten Log, newest entry first | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.4](bob-cli-x9.4.md) | A lone notebook route asks for its note instead of erroring | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [bob-cli-x9.5](bob-cli-x9.5.md) | Pickers open on child lines under task-list items | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [bob-cli-x9.6](bob-cli-x9.6.md) | One unreadable thread no longer blanks the Gmail list | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
@@ -46,7 +46,7 @@ flowchart TD
     n1["bob-cli-x9.1: Turn master CI green again [closed]"]
     n2["bob-cli-x9.10: Today tomatoes appear in Reading view [in_progress]"]
     n3["bob-cli-x9.2: Reconcile keeps authored notes under a cancelled task's link [closed]"]
-    n4["bob-cli-x9.3: Period briefs read only the Rotten Log, newest entry first [in_progress]"]
+    n4["bob-cli-x9.3: Period briefs read only the Rotten Log, newest entry first [closed]"]
     n5["bob-cli-x9.4: A lone notebook route asks for its note instead of erroring [in_progress]"]
     n6["bob-cli-x9.5: Pickers open on child lines under task-list items [in_progress]"]
     n7["bob-cli-x9.6: One unreadable thread no longer blanks the Gmail list [in_progress]"]
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-x9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.1/README.md) | [bob-cli-x9.1](bob-cli-x9.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.2/README.md) | [bob-cli-x9.2](bob-cli-x9.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-x9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md) | [bob-cli-x9.3](bob-cli-x9.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md) | [bob-cli-x9.3](bob-cli-x9.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.4/README.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md) | [bob-cli-x9.5](bob-cli-x9.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.6/README.md) | [bob-cli-x9.6](bob-cli-x9.6.md) | 0 |
@@ -96,3 +96,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`2e0f8ce`](https://github.com/bobs-org/bob-cli/commit/2e0f8cef3e3d1cb1b4b3f5c9236ca752a13d66f1) | test(books): expect the titled born ^prj line | [bob-cli-x9.1](bob-cli-x9.1.md) | 2026-12-12 10:49:20 EST |
 | bob-cli | [`c137627`](https://github.com/bobs-org/bob-cli/commit/c137627bdd496ca0d8363116491c50d1fa3f9a65) | fix(reconcile): keep notes under a canceled task's Pomodoro link | [bob-cli-x9.2](bob-cli-x9.2.md) | 2026-12-12 11:26:13 EST |
+| bob-cli | [`9a68035`](https://github.com/bobs-org/bob-cli/commit/9a68035d77861c19a384e2d39f55e204a61598a8) | fix(periods): read only the Rotten Log for kept tasks in briefs | [bob-cli-x9.3](bob-cli-x9.3.md) | 2026-12-12 12:02:53 EST |

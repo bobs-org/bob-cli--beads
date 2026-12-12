@@ -13,7 +13,7 @@ notebook-header-need: make `capture-parse` report a pending note for a lone `@no
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.3](bob-cli-x9.3.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.3](bob-cli-x9.3.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [bob-cli-x9.5](bob-cli-x9.5.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

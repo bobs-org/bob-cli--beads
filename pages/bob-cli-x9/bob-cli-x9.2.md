@@ -26,7 +26,7 @@ reconcile-keeps-notes: stop `bob task reconcile` from deleting authored notes an
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.1](bob-cli-x9.1.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.3](bob-cli-x9.3.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.3](bob-cli-x9.3.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -39,3 +39,15 @@ reconcile-keeps-notes: stop `bob task reconcile` from deleting authored notes an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c137627`](https://github.com/bobs-org/bob-cli/commit/c137627bdd496ca0d8363116491c50d1fa3f9a65) | fix(reconcile): keep notes under a canceled task's Pomodoro link | [bob-cli-x9.2](bob-cli-x9.2.md) | 2026-12-12 11:26:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.2/README.md
+
+<!-- sase:referenced-by:end -->
