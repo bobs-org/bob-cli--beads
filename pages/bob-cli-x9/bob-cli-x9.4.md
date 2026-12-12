@@ -30,10 +30,11 @@ notebook-header-need: make `capture-parse` report a pending note for a lone `@no
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.4.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.4.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a3a3be0`](https://github.com/bobs-org/bob-cli/commit/a3a3be0911f282e64a5516cc58451cb1e6e9a296) | fix(capture): ask for the note on a lone notebook header | [bob-cli-x9.4](bob-cli-x9.4.md) | 2026-12-12 13:26:25 EST |
+| bob-mac-capture | [`bob-mac-capture@f1ccc01`](https://github.com/bobs-org/bob-mac-capture/commit/f1ccc01ae7d5a2906ed287dea40cd5ed3f8a4b15) | fix(capture): keep the panel calm while a notebook waits for its note | [bob-cli-x9.4](bob-cli-x9.4.md) | 2026-12-12 13:27:02 EST |
