@@ -22,7 +22,7 @@ rotten-log-bounds: bound the two Rotten Log readers in `bob periods brief` and r
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.2](bob-cli-x9.2.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.4](bob-cli-x9.4.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.4](bob-cli-x9.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -35,3 +35,15 @@ rotten-log-bounds: bound the two Rotten Log readers in `bob periods brief` and r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9a68035`](https://github.com/bobs-org/bob-cli/commit/9a68035d77861c19a384e2d39f55e204a61598a8) | fix(periods): read only the Rotten Log for kept tasks in briefs | [bob-cli-x9.3](bob-cli-x9.3.md) | 2026-12-12 12:02:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md
+
+<!-- sase:referenced-by:end -->

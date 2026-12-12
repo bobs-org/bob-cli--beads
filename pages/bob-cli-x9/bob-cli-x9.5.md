@@ -13,7 +13,7 @@ list-child-pickers: give admitted task-list child lines the same completion and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.4](bob-cli-x9.4.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.4](bob-cli-x9.4.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [bob-cli-x9.6](bob-cli-x9.6.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
