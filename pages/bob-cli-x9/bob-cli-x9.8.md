@@ -13,7 +13,7 @@ overwrite-source-bytes: prepare assets before the overwrite path plans and store
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.7](bob-cli-x9.7.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.7](bob-cli-x9.7.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [bob-cli-x9.9](bob-cli-x9.9.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

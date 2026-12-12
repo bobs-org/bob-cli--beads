@@ -22,7 +22,7 @@ gmail-partial-list: keep healthy rows in `bob gmail list -r` and mark the failed
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.5](bob-cli-x9.5.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.7](bob-cli-x9.7.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.7](bob-cli-x9.7.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -35,3 +35,15 @@ gmail-partial-list: keep healthy rows in `bob gmail list -r` and mark the failed
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bb2cbef`](https://github.com/bobs-org/bob-cli/commit/bb2cbef65c6fb271e33b242e5720b4b16b2d0284) | fix(gmail): keep healthy rows when one thread cannot be read | [bob-cli-x9.6](bob-cli-x9.6.md) | 2026-12-12 15:35:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.6/README.md
+
+<!-- sase:referenced-by:end -->
