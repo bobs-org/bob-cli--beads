@@ -22,7 +22,7 @@ log-recall-clock: cache date-free log facts in the shared vault cache and apply 
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.6](bob-cli-x9.6.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.8](bob-cli-x9.8.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.8](bob-cli-x9.8.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -35,3 +35,15 @@ log-recall-clock: cache date-free log facts in the shared vault cache and apply 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8633a80`](https://github.com/bobs-org/bob-cli/commit/8633a80566052ba8cdb51679332d36e1008455b4) | fix(logs): follow Bob's clock and cache rules in Log Recall | [bob-cli-x9.7](bob-cli-x9.7.md) | 2026-12-12 17:38:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.7][1] | Confirm the phase closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.7/README.md
+
+<!-- sase:referenced-by:end -->

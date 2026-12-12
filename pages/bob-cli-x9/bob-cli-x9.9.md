@@ -14,7 +14,7 @@ stable-needles: group charges that differ only by a payment code and prove each 
 ## Dependencies
 
 - **Blocks:** [bob-cli-x9.10](bob-cli-x9.10.md) ◐ · ⧖ 2026-12-12
-- **Depends on:** [bob-cli-x9.8](bob-cli-x9.8.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.8](bob-cli-x9.8.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

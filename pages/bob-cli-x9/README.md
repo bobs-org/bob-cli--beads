@@ -35,7 +35,7 @@ Ten confirmed bug beads are fixed in order by one agent at a time. Each fix star
 | [bob-cli-x9.5](bob-cli-x9.5.md) | Pickers open on child lines under task-list items | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.6](bob-cli-x9.6.md) | One unreadable thread no longer blanks the Gmail list | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.7](bob-cli-x9.7.md) | Log Recall follows Bob's clock and cache rules | ✓ closed | medium | 2026-12-12 | 1 | 1 |
-| [bob-cli-x9.8](bob-cli-x9.8.md) | Overwrite preserves the Markdown it rendered | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [bob-cli-x9.8](bob-cli-x9.8.md) | Overwrite preserves the Markdown it rendered | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.9](bob-cli-x9.9.md) | Subscription suggestions match every payment | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 
 ## Lineage
@@ -51,7 +51,7 @@ flowchart TD
     n6["bob-cli-x9.5: Pickers open on child lines under task-list items [closed]"]
     n7["bob-cli-x9.6: One unreadable thread no longer blanks the Gmail list [closed]"]
     n8["bob-cli-x9.7: Log Recall follows Bob's clock and cache rules [closed]"]
-    n9["bob-cli-x9.8: Overwrite preserves the Markdown it rendered [in_progress]"]
+    n9["bob-cli-x9.8: Overwrite preserves the Markdown it rendered [closed]"]
     n10["bob-cli-x9.9: Subscription suggestions match every payment [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-x9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.5/README.md) | [bob-cli-x9.5](bob-cli-x9.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.6/README.md) | [bob-cli-x9.6](bob-cli-x9.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.7/README.md) | [bob-cli-x9.7](bob-cli-x9.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-x9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md) | [bob-cli-x9.8](bob-cli-x9.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md) | [bob-cli-x9.8](bob-cli-x9.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.9/README.md) | [bob-cli-x9.9](bob-cli-x9.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-x9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.land/README.md) | [bob-cli-x9](README.md) | 0 |
 
@@ -101,3 +101,4 @@ flowchart TD
 | bob-cli | [`46e6f9b`](https://github.com/bobs-org/bob-cli/commit/46e6f9bfb300fc7c08281a51eee4b026d92c82f5) | fix(capture): open pickers on child lines under task-list items | [bob-cli-x9.5](bob-cli-x9.5.md) | 2026-12-12 15:06:34 EST |
 | bob-cli | [`bb2cbef`](https://github.com/bobs-org/bob-cli/commit/bb2cbef65c6fb271e33b242e5720b4b16b2d0284) | fix(gmail): keep healthy rows when one thread cannot be read | [bob-cli-x9.6](bob-cli-x9.6.md) | 2026-12-12 15:35:31 EST |
 | bob-cli | [`8633a80`](https://github.com/bobs-org/bob-cli/commit/8633a80566052ba8cdb51679332d36e1008455b4) | fix(logs): follow Bob's clock and cache rules in Log Recall | [bob-cli-x9.7](bob-cli-x9.7.md) | 2026-12-12 17:38:13 EST |
+| bob-cli | [`b2439dd`](https://github.com/bobs-org/bob-cli/commit/b2439dd3ec98349f671b8834b0eac973b94d550f) | fix(ref): save the Markdown a snapshot overwrite rendered | [bob-cli-x9.8](bob-cli-x9.8.md) | 2026-12-12 18:05:58 EST |
