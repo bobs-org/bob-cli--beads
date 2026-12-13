@@ -19,7 +19,7 @@ host-currency: parse stamped versions, answer --commit by ancestry, and add the 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xr.2](bob-cli-xr.2.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xr.2](bob-cli-xr.2.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
