@@ -20,7 +20,7 @@ overwrite-source-bytes: prepare assets before the overwrite path plans and store
 ## Dependencies
 
 - **Depends on:** [bob-cli-x9.7](bob-cli-x9.7.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [bob-cli-x9.9](bob-cli-x9.9.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.9](bob-cli-x9.9.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -33,3 +33,15 @@ overwrite-source-bytes: prepare assets before the overwrite path plans and store
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b2439dd`](https://github.com/bobs-org/bob-cli/commit/b2439dd3ec98349f671b8834b0eac973b94d550f) | fix(ref): save the Markdown a snapshot overwrite rendered | [bob-cli-x9.8](bob-cli-x9.8.md) | 2026-12-12 18:05:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.8][1] | Confirm the phase closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md
+
+<!-- sase:referenced-by:end -->

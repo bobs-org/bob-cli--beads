@@ -13,7 +13,7 @@ reading-today-marks: repaint Today marks after the Tasks plugin replaces rendere
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-x9.9](bob-cli-x9.9.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [bob-cli-x9.9](bob-cli-x9.9.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
