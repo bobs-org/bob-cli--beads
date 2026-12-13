@@ -13,7 +13,7 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xr.3](bob-cli-xr.3.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xr.3](bob-cli-xr.3.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xr.5](bob-cli-xr.5.md) ◐ · ⧖ 2026-12-13
 
 ## Agents
