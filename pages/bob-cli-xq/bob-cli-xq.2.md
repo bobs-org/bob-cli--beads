@@ -13,7 +13,7 @@ capture-stamps: stamp every top-level note that `bob capture` files under an exi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xq.1](bob-cli-xq.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xq.1](bob-cli-xq.1.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
