@@ -127,7 +127,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-x9.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.7/README.md) | [bob-cli-x9.7](bob-cli-x9.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.8/README.md) | [bob-cli-x9.8](bob-cli-x9.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.9/README.md) | [bob-cli-x9.9](bob-cli-x9.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-x9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.land.md) | [bob-cli-x9](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-x9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.land.md) | [bob-cli-x9](README.md) | 2 |
 
 ## Commits
 
@@ -146,3 +146,4 @@ flowchart TD
 | bob-cli | [`e697024`](https://github.com/bobs-org/bob-cli/commit/e697024aa65ba8f33c4d0900a2e058eb8508bf9e) | docs(today-marks): document Reading-view Tasks replacement refresh | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:04 EST |
 | bob-plugins | [`bob-plugins@2366b3b`](https://github.com/bobs-org/bob-plugins/commit/2366b3bb518279063a28dec8ff5476f704d8591d) | fix(today-marks): repaint Reading tomatoes after Tasks replaces rows | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:38 EST |
 | bob-cli | [`9b60a31`](https://github.com/bobs-org/bob-cli/commit/9b60a310a9fc0c93eb467f6ff7313730db795627) | fix(gmail): stop list after consecutive timeouts | [bob-cli-x9](README.md) | 2026-12-12 21:11:49 EST |
+| bob-cli--plans | [`bob-cli--plans@80cb812`](https://github.com/bobs-org/bob-cli--plans/commit/80cb8125677fa9e5d8f58371ea919fd8cc254a6e) | chore(plans): mark gmail timeout epic done | [bob-cli-x9](README.md) | 2026-12-12 21:12:35 EST |
