@@ -28,7 +28,7 @@ Ten confirmed bug beads are fixed in order by one agent at a time. Each fix star
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-x9.1](bob-cli-x9.1.md) | Turn master CI green again | ✓ closed | small | 2026-12-12 | 1 | 1 |
-| [bob-cli-x9.10](bob-cli-x9.10.md) | Today tomatoes appear in Reading view | ✓ closed | medium | 2026-12-12 | 1 | 1 |
+| [bob-cli-x9.10](bob-cli-x9.10.md) | Today tomatoes appear in Reading view | ✓ closed | medium | 2026-12-12 | 1 | 2 |
 | [bob-cli-x9.2](bob-cli-x9.2.md) | Reconcile keeps authored notes under a cancelled task's link | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.3](bob-cli-x9.3.md) | Period briefs read only the Rotten Log, newest entry first | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [bob-cli-x9.4](bob-cli-x9.4.md) | A lone notebook route asks for its note instead of erroring | ✓ closed | medium | 2026-12-12 | 1 | 1 |
@@ -79,7 +79,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-x9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.1/README.md) | [bob-cli-x9.1](bob-cli-x9.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-x9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.2/README.md) | [bob-cli-x9.2](bob-cli-x9.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.3/README.md) | [bob-cli-x9.3](bob-cli-x9.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-x9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-x9.4.md) | [bob-cli-x9.4](bob-cli-x9.4.md) | 1 |
@@ -104,3 +104,4 @@ flowchart TD
 | bob-cli | [`b2439dd`](https://github.com/bobs-org/bob-cli/commit/b2439dd3ec98349f671b8834b0eac973b94d550f) | fix(ref): save the Markdown a snapshot overwrite rendered | [bob-cli-x9.8](bob-cli-x9.8.md) | 2026-12-12 18:05:58 EST |
 | bob-cli | [`7b47613`](https://github.com/bobs-org/bob-cli/commit/7b4761352ea29558e88d76e9bdd33989b522acc7) | fix(bank): suggest match text that survives payment codes | [bob-cli-x9.9](bob-cli-x9.9.md) | 2026-12-12 19:38:34 EST |
 | bob-cli | [`e697024`](https://github.com/bobs-org/bob-cli/commit/e697024aa65ba8f33c4d0900a2e058eb8508bf9e) | docs(today-marks): document Reading-view Tasks replacement refresh | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:04 EST |
+| bob-plugins | [`bob-plugins@2366b3b`](https://github.com/bobs-org/bob-plugins/commit/2366b3bb518279063a28dec8ff5476f704d8591d) | fix(today-marks): repaint Reading tomatoes after Tasks replaces rows | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:38 EST |
