@@ -23,7 +23,7 @@ stable-needles: group charges that differ only by a payment code and prove each 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-x9.10](bob-cli-x9.10.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [bob-cli-x9.10](bob-cli-x9.10.md) ✓ · ⧖ 2026-12-12
 - **Depends on:** [bob-cli-x9.8](bob-cli-x9.8.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
@@ -37,3 +37,15 @@ stable-needles: group charges that differ only by a payment code and prove each 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7b47613`](https://github.com/bobs-org/bob-cli/commit/7b4761352ea29558e88d76e9bdd33989b522acc7) | fix(bank): suggest match text that survives payment codes | [bob-cli-x9.9](bob-cli-x9.9.md) | 2026-12-12 19:38:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x9.9][1] | Confirm the close landed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.9/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-x9](README.md) / bob-cli-x9.10
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6i.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6i.plan.md) · **Assignee:** `bob-cli-x9.10` · **Size:** medium
-**Created:** 2026-12-12 10:11:59 EST
+**Created:** 2026-12-12 10:11:59 EST · **Closed:** 2026-12-12 19:56:04 EST
 **Plan:** [202612/ten\_bug\_beads.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ten_bug_beads.md)
 
 ## Description
 
 reading-today-marks: repaint Today marks after the Tasks plugin replaces rendered rows, proven in real Obsidian (bob-cli-qs).
+
+## Notes
+
+[2026-12-13T00:56:04Z · bob-cli-x9.10] Verified reading-tomato-regression fails on 27ad994a (stamped=7, tomatoes=0) and passes after the Tasks-replacement frame pass (tomatoes=3). npm test, npm run docs:check, xvfb e2e, and bob plugins sync succeeded. Closed bob-cli-qs. No leftover --epic-symbol entries.
 
 ## Dependencies
 
@@ -19,4 +23,10 @@ reading-today-marks: repaint Today marks after the Tasks plugin replaces rendere
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e697024`](https://github.com/bobs-org/bob-cli/commit/e697024aa65ba8f33c4d0900a2e058eb8508bf9e) | docs(today-marks): document Reading-view Tasks replacement refresh | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:04 EST |
