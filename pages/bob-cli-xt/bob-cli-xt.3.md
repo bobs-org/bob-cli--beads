@@ -17,7 +17,7 @@ prose_props: Add the props_prose_contract_v1 settings contract (title, summary, 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xt.7](bob-cli-xt.7.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.7](bob-cli-xt.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

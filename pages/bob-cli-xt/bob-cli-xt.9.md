@@ -15,7 +15,7 @@ snapshot_sheet: Build the sheet with its two labelled outcomes, the toasts and r
 
 - **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ◐ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.5](bob-cli-xt.5.md) ◐ · ⧖ 2026-12-13
-- **Depends on:** [bob-cli-xt.7](bob-cli-xt.7.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xt.7](bob-cli-xt.7.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.8](bob-cli-xt.8.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

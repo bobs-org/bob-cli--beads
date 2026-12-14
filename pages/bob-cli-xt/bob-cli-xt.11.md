@@ -13,7 +13,7 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xt.1](bob-cli-xt.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xt.1](bob-cli-xt.1.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.10](bob-cli-xt.10.md) ◐ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.9](bob-cli-xt.9.md) ◐ · ⧖ 2026-12-13
 

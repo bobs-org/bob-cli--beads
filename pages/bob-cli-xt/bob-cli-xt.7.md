@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-xt](README.md) / bob-cli-xt.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6m.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6m.plan.md) · **Assignee:** `bob-cli-xt.7` · **Size:** medium
-**Created:** 2026-12-13 20:24:15 EST
+**Created:** 2026-12-13 20:24:15 EST · **Closed:** 2026-12-13 22:31:58 EST
 **Plan:** [202612/prose\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md)
 
 ## Description
 
 prose_editor: Make `=` on a prose note open a real Prose editor (Title, Summary, Lives under, Section numbers) behind props_prose_contract_v1, and fix the trap that types into a missing title.
+
+## Notes
+
+[2026-12-14T03:31:58Z · bob-cli-xt.7] Implemented the Prose = editor route with exact props_prose_contract_v1 gating, four Prose settings, missing-title-safe old-Bob fallback, guarded section-number formatting, and prose-aware parent validation. Verified 75 focused tests, build/build:check, docs:check, docs inventory, diff check, and synced bob-ledger-tools plus bob-navigation-hotkeys to the vault; epic-symbol check found no entries.
 
 ## Dependencies
 
@@ -20,4 +24,10 @@ prose_editor: Make `=` on a prose note open a real Prose editor (Title, Summary,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@a8e1ae0`](https://github.com/bobs-org/bob-plugins/commit/a8e1ae05fba7c393a2385924e3c74a2ef39918c3) | feat(prose): add typed Prose property editor | [bob-cli-xt.7](bob-cli-xt.7.md) | 2026-12-13 22:33:14 EST |
