@@ -49,8 +49,10 @@ Verified: 149 targeted tests pass (beats-sheet, command-mode-beats-surface, cabi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.10][1] | Need remaining description, notes, and design file path | 5 |
 | read-by | [agent:bob-cli-xs.9][2] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
+| read-by | [agent:bob-cli-xt.9][3] | find where gb mapping lives for gs neighbour | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md
 
 <!-- sase:referenced-by:end -->

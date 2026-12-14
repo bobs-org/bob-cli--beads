@@ -18,7 +18,7 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 ## Dependencies
 
 - **Depends on:** [bob-cli-xs.10](bob-cli-xs.10.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -37,3 +37,15 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 | bob-plugins | [`bob-plugins@ec99f8c`](https://github.com/bobs-org/bob-plugins/commit/ec99f8c7ec507e97afcdd698dc7cbcd46115b256) | test(bob-plugins): expand Beats sheet click diagnostics | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:01:55 EST |
 | bob-plugins | [`bob-plugins@6003871`](https://github.com/bobs-org/bob-plugins/commit/600387105e218aa8890c8e6fa752f3d7eba8220f) | test(beats): query controls from mounted sheet root | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:14:35 EST |
 | bob-plugins | [`bob-plugins@3221d6c`](https://github.com/bobs-org/bob-plugins/commit/3221d6c206d6f8369f1f29dd85313023a36d2a42) | test(beats): target modal-owned controls in live proof | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 04:10:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.11--b][1] | Confirm verified phase closure and coverage note | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md
+
+<!-- sase:referenced-by:end -->

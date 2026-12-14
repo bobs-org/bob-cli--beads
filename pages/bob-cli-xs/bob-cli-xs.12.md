@@ -2,10 +2,23 @@
 
 [Bead Pages](../README.md) / [bob-cli-xs](README.md) / bob-cli-xs.12
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6k.plan.md) · **Assignee:** `bob-cli-xs.12` · **Size:** medium
-**Created:** 2026-12-13 18:15:11 EST
+**Created:** 2026-12-13 18:15:11 EST · **Closed:** 2026-12-14 07:00:20 EST
 **Plan:** [202612/prose\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:44be39d3629ebbccb732ca50 | attached via sase artifact create --bead |
+| related | file:explicit:649198a972e5e39dab0a451e | attached via sase artifact create --bead |
+| related | file:explicit:b0723d06eb3c236e029fda8b | attached via sase artifact create --bead |
+| related | file:explicit:e4645949b6d04fcb8d763d26 | attached via sase artifact create --bead |
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -64,9 +77,17 @@ Read-only snapshot, re-read before the baseline:
   the new Software Engineers choice. §1–§4 remain TODO, so their beats
   stay to_write.
 
+[2026-12-14T12:00:20Z · bob-cli-xs.12--1] migrate_pilot done on live vault ~/bob (SHA 95a85e5bf). Bound sase_blog_zettel to [[sase_blog_contents]] (intro:preamble); added section whats_left_for_software_engineers before close; index_facets status, role, claim.
+
+expect_records: 71 beats (322 ops). Statuses: 66 to_write, 5 placed, 3 cut, 1 seed. split_and_place: swes_only_build_factories_now, monorepo_tools_are_trending, recursive_sase_improvement moved onto the new section as placed; tree_shaker_not_a_jelly_maker and out_of_tokens kept in close as placed. Unused status choices anchor and fold removed. Second bob albums sync is a no-op.
+
+Verified: every record ## Notes byte-identical to baseline; sase_blog_contents.md sha256 321d1b86acdcc0d265171770be7c64211297e1229ca09a7cecd0dc7b7f9963da unchanged; bob prose cues stems equal the 71 arrow lines in order; albums check ok with 0 errors/warnings, only expected info album_prose_placement_missing (14 empty cues); bob ref create -d 75 zettels · 15/15 sections · 0 unresolved, -S "What's left for Software Engineers?" showing 3 of 75; no authored note links to tracks/status/anchor or fold.
+
+Inverses: file:explicit:b0723d06eb3c236e029fda8b (schema1), file:explicit:44be39d3629ebbccb732ca50 (records), file:explicit:649198a972e5e39dab0a451e (schema2). Arrow-line retirement and memory edits left to bob-cli-xs.13. No --epic-symbol leftovers.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.5](bob-cli-xs.5.md) ✓ · ⧖ 2026-12-13

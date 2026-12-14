@@ -40,7 +40,7 @@ Known limits
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
@@ -62,7 +62,9 @@ Known limits
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.9][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:ir--code][2] | Check child notes for the same bob-plugins test failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->
