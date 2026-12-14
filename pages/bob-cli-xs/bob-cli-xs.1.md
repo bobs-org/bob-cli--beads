@@ -63,7 +63,8 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 | read-by | [agent:bob-cli-xs.6][6] | Check what the foundation phase landed and its notes | 2 |
 | read-by | [agent:bob-cli-xs.7][7] | What phase 1 landed for the prose binding | 1 |
 | read-by | [agent:bob-cli-xs.9][8] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
-| read-by | [agent:ir--code][9] | Check child notes for the same bob-plugins test failures | 1 |
+| read-by | [agent:bob-cli-xs.land][9] | Need the child scope and notes | 1 |
+| read-by | [agent:ir--code][10] | Check child notes for the same bob-plugins test failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
@@ -73,6 +74,7 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
 [7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
 [8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->

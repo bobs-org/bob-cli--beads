@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-xs
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6k.plan.md) · **Assignee:** `bob-cli-xs.land`
-**Created:** 2026-12-13 18:15:10 EST
+**Created:** 2026-12-13 18:15:10 EST · **Closed:** 2026-12-14 11:09:11 EST
 **Plan:** [202612/prose\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/prose_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md
 
@@ -64,6 +64,10 @@ FOLLOW-UP TRIAGE
 - Declined: trimming the list JSON (xs.1 #1). The live `prose` object is 44 KB against a 40 KB budget. `bob albums list` got no slower, and every row field is used by the plugin, so the overage is accepted.
 - Deploying the two xs.13 fixes (xs.13 #4): athena and the Mac now have them; apollo doesn't yet.
 
+[2026-12-14T15:31:06Z · 1mm--code] Follow-up to the 48ca45ad generated-docs drift note above: resolved on master by 56689422 and 2b25178d; `just docs-check` passes there.
+
+[2026-12-14T16:09:11Z · bob-cli-xs.land] Finished by plan:202612/finish_beats_sheet.md (bob-plugins, bob-ledger-tools 1.187.32). Every gap in landing note #4 is fixed: the sheet adopts the plan bob returns and queues every gesture, so fast place/undo/place and JJJ are never refused or dropped; J is down and K is up; h makes an anchor a fold and brings its folds, and No host is offered where a section has no other anchor; triaging a seed opens its cue box, where q is text; the stranded-folds sheet has one same-for-them button; Enter opens the post from a record or the album; the Record Card in the note shows Carries and host chips; the text controls have their bob-text roles. Also fixed on the way: Esc on the stranded-folds sheet closed the Beats sheet too, each repaint scrolled the list to the top, the notice and Undo sat out of sight under a long list, and the cabinet's batch undo left a second undo and a stale row. VERIFIED: npm test 0 failures (12151 + 48 pass), npm run docs:check passes, scripts/obsidian-beats-e2e.cjs passes 51 checks in real Obsidian with the post's bytes unchanged, light and dark screenshots reviewed. LIVE: on sase_blog_contents, one beat moved with J and undone with u; the post, the album, and all 75 records were byte-identical afterwards. No --epic-symbol entries. ACCEPTED: the live prose JSON is 44 KB against a 40 KB budget (see note #4).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -86,7 +90,7 @@ FOLLOW-UP TRIAGE
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [in_progress]"]
+    n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [closed]"]
     n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [closed]"]
     n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [closed]"]
     n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [closed]"]
@@ -150,7 +154,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.land/README.md) | [bob-cli-xs](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md) | [bob-cli-xs](README.md) | 2 |
 
 ## Commits
 
@@ -177,6 +181,7 @@ flowchart TD
 | bob-cli | [`48ca45a`](https://github.com/bobs-org/bob-cli/commit/48ca45adc0a3dfbbd243da49d4ec2b666054bb4a) | docs(memory): record prose albums and where placement facts live | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:27:34 EST |
 | bob-plugins | [`bob-plugins@e0fd2b8`](https://github.com/bobs-org/bob-plugins/commit/e0fd2b8e90ad5e11e6f999b038df1256b6a9e811) | fix(ledger-tools): keep Beats undo and the caret right after placing | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:28:12 EST |
 | bob-cli | [`5668942`](https://github.com/bobs-org/bob-cli/commit/56689422cf26755370e2c066c0b3255884f8930b) | fix(prose): name the prose.set op when a note has no album | [bob-cli-xs](README.md) | 2026-12-14 10:00:53 EST |
+| bob-plugins | [`bob-plugins@0e7a99d`](https://github.com/bobs-org/bob-plugins/commit/0e7a99dfb98fc9856f6bae7de0f532e90ba2c06d) | feat(beats): finish the Beats sheet and show beat chips on the Record Card | [bob-cli-xs](README.md) | 2026-12-14 11:10:09 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -184,28 +189,32 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.1][1] | Epic overview and sibling phases | 1 |
-| read-by | [agent:bob-cli-xs.13][2] | Confirm the parent epic is still open | 2 |
-| read-by | [agent:bob-cli-xs.2][3] | Parent epic context for the phase | 1 |
-| read-by | [agent:bob-cli-xs.3][4] | Resolving the rebase conflict for this phase's stitch | 1 |
-| read-by | [agent:bob-cli-xs.5][5] | Find the epic's pilot conversion rules for the scratch proof | 2 |
-| read-by | [agent:bob-cli-xs.6][6] | Check which sibling phases are running, to avoid conflicts | 1 |
-| read-by | [agent:bob-cli-xs.9][7] | epic progress and notes | 2 |
-| read-by | [agent:ir--code][8] | Check the prose albums epic status and notes before appending a discovered issue | 1 |
-| read-by | [agent:research.6m.cld][9] | Check the parallel epic the snapshots task names | 1 |
-| read-by | [agent:research.6m.final][10] | Confirm the prose-albums epic ID and phase overlap for prose-note-snapshots parallelism guidance | 1 |
-| read-by | [agent:research.6m.gem][11] | Understand Prose Albums epic (bob-cli-xs, misread as x5 in task notes) to ensure parallel compatibility with prose card, cabinets, and prose editor | 1 |
+| read-by | [agent:1mm--code][1] | Check whether the 48ca45ad generated-docs drift is already recorded on its epic | 1 |
+| read-by | [agent:bob-cli-xs.1][2] | Epic overview and sibling phases | 1 |
+| read-by | [agent:bob-cli-xs.13][3] | Confirm the parent epic is still open | 2 |
+| read-by | [agent:bob-cli-xs.2][4] | Parent epic context for the phase | 1 |
+| read-by | [agent:bob-cli-xs.3][5] | Resolving the rebase conflict for this phase's stitch | 1 |
+| read-by | [agent:bob-cli-xs.5][6] | Find the epic's pilot conversion rules for the scratch proof | 2 |
+| read-by | [agent:bob-cli-xs.6][7] | Check which sibling phases are running, to avoid conflicts | 1 |
+| read-by | [agent:bob-cli-xs.9][8] | epic progress and notes | 2 |
+| read-by | [agent:bob-cli-xs.land][9] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:ir--code][10] | Check the prose albums epic status and notes before appending a discovered issue | 1 |
+| read-by | [agent:research.6m.cld][11] | Check the parallel epic the snapshots task names | 1 |
+| read-by | [agent:research.6m.final][12] | Confirm the prose-albums epic ID and phase overlap for prose-note-snapshots parallelism guidance | 1 |
+| read-by | [agent:research.6m.gem][13] | Understand Prose Albums epic (bob-cli-xs, misread as x5 in task notes) to ensure parallel compatibility with prose card, cabinets, and prose editor | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.final/README.md
-[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1mm.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.final/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.gem/README.md
 
 <!-- sase:referenced-by:end -->

@@ -18,7 +18,7 @@
 | related | file:explicit:b0723d06eb3c236e029fda8b | attached via sase artifact create --bead |
 | related | file:explicit:e4645949b6d04fcb8d763d26 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -108,7 +108,9 @@ Inverses: file:explicit:b0723d06eb3c236e029fda8b (schema1), file:explicit:44be39
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.13][1] | Prior phase closing notes for finish | 1 |
+| read-by | [agent:bob-cli-xs.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
 
 <!-- sase:referenced-by:end -->

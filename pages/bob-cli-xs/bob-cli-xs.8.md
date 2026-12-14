@@ -41,11 +41,13 @@ record_beats: show derived Carries and host chips on the Record Card, pick hosts
 | read-by | [agent:bob-cli-xs.13][1] | Collect measured budgets and follow-ups for the hand-off | 1 |
 | read-by | [agent:bob-cli-xs.8][2] | Confirm the phase scope, previous work notes, and design before final verification and close | 3 |
 | read-by | [agent:bob-cli-xs.9][3] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
-| read-by | [agent:ir--code][4] | Check child notes for the same bob-plugins test failures | 1 |
+| read-by | [agent:bob-cli-xs.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:ir--code][5] | Check child notes for the same bob-plugins test failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->
