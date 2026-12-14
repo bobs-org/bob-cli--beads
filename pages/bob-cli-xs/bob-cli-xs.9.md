@@ -14,7 +14,7 @@ schema_prose_row: make every authored key of the `prose:` block editable from th
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
-- **Depends on:** [bob-cli-xs.4](bob-cli-xs.4.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

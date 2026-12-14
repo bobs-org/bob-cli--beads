@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/prose_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md
 
@@ -24,6 +24,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 An ordinary album can name the one prose note it feeds. Its records then carry an explicit role, host, cue and order that survive being placed, every generated list follows the story, and Bryan can see, place, park, re-host and reorder beats from inside the post without bob ever writing a byte of it. `sase_blog_zettel` drives `sase_blog_contents` this way, migrated with every existing note intact.
+
+## Notes
+
+[2026-12-14T00:47:43Z · research.98.plan--code] The blog album's Future Work section merged into How I use SASE in ~/bob commit 8818d8a28, before the migration phase started (plan:202612/merge_future_into_how_i_use.md). The new section count, heading numbers and placement source are in the notes on bob-cli-xs.12 and bob-cli-xs.13.
 
 ## Phases
 
@@ -36,7 +40,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 | [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
-| [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.5](bob-cli-xs.5.md) | Story order in the index, tracks and PDF editions | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.6](bob-cli-xs.6.md) | \`bob prose cues\`, the terminal view of the plan | ◐ in_progress | small | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.7](bob-cli-xs.7.md) | The album pill and the Beats cabinet on the Prose Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -55,7 +59,7 @@ flowchart TD
     n5["bob-cli-xs.13: Retire the arrow lines, settle memory, accept on the live vault [in_progress]"]
     n6["bob-cli-xs.2: One guarded envelope that updates several records [closed]"]
     n7["bob-cli-xs.3: Structural rules on typed writes, and `bob records reorder` [in_progress]"]
-    n8["bob-cli-xs.4: The `prose.set` album op, scaffolding and contract locks [in_progress]"]
+    n8["bob-cli-xs.4: The `prose.set` album op, scaffolding and contract locks [closed]"]
     n9["bob-cli-xs.5: Story order in the index, tracks and PDF editions [in_progress]"]
     n10["bob-cli-xs.6: `bob prose cues`, the terminal view of the plan [in_progress]"]
     n11["bob-cli-xs.7: The album pill and the Beats cabinet on the Prose Card [in_progress]"]
@@ -105,7 +109,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md) | [bob-cli-xs.5](bob-cli-xs.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md) | [bob-cli-xs.6](bob-cli-xs.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 0 |
@@ -119,6 +123,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`cbb309e`](https://github.com/bobs-org/bob-cli/commit/cbb309e5ebd2b60753b3da38d350635709c97111) | feat(records): update several records in one guarded envelope | [bob-cli-xs.2](bob-cli-xs.2.md) | 2026-12-13 19:11:30 EST |
 | bob-cli | [`27a9925`](https://github.com/bobs-org/bob-cli/commit/27a9925cfd2eccccb698ba11c23ae4732389c4df) | feat(albums): bind an album to the post it feeds | [bob-cli-xs.1](bob-cli-xs.1.md) | 2026-12-13 19:49:20 EST |
+| bob-cli | [`f36036e`](https://github.com/bobs-org/bob-cli/commit/f36036e4e226ca9882b4b8f55eb06af7c01cf2f7) | feat(albums): bind a prose album with prose.set | [bob-cli-xs.4](bob-cli-xs.4.md) | 2026-12-13 20:45:59 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -126,8 +131,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.2][1] | Parent epic context for the phase | 1 |
+| read-by | [agent:bob-cli-xs.1][1] | Epic overview and sibling phases | 1 |
+| read-by | [agent:bob-cli-xs.2][2] | Parent epic context for the phase | 1 |
+| read-by | [agent:research.6m.cld][3] | Check the parallel epic the snapshots task names | 1 |
+| read-by | [agent:research.6m.final][4] | Confirm the prose-albums epic ID and phase overlap for prose-note-snapshots parallelism guidance | 1 |
+| read-by | [agent:research.6m.gem][5] | Understand Prose Albums epic (bob-cli-xs, misread as x5 in task notes) to ensure parallel compatibility with prose card, cabinets, and prose editor | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.final/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.gem/README.md
 
 <!-- sase:referenced-by:end -->

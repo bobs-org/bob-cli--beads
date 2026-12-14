@@ -32,7 +32,7 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.3](bob-cli-xs.3.md) ◐ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xs.4](bob-cli-xs.4.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.5](bob-cli-xs.5.md) ◐ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.6](bob-cli-xs.6.md) ◐ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.7](bob-cli-xs.7.md) ◐ · ⧖ 2026-12-13
@@ -48,3 +48,15 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`27a9925`](https://github.com/bobs-org/bob-cli/commit/27a9925cfd2eccccb698ba11c23ae4732389c4df) | feat(albums): bind an album to the post it feeds | [bob-cli-xs.1](bob-cli-xs.1.md) | 2026-12-13 19:49:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.1][1] | Find the note ordinal to correct | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
+
+<!-- sase:referenced-by:end -->
