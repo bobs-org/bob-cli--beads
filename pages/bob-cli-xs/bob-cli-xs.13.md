@@ -21,7 +21,7 @@
 | related | file:explicit:ba8122bc57cf26a3df50bfb2 | attached via sase artifact create --bead |
 | related | file:explicit:dd07f89efcc0cead21ad38bc | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -78,8 +78,10 @@ Budgets: `bob albums list -f json` is 115,748 bytes, of which prose is 44,246: a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.4][1] | Check whether it is still open, per the xt.4 plan's snapshot suggestion | 1 |
+| read-by | [agent:bob-cli-xs.13][1] | Confirm hand-off notes were stored | 4 |
+| read-by | [agent:bob-cli-xt.4][2] | Check whether it is still open, per the xt.4 plan's snapshot suggestion | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
 
 <!-- sase:referenced-by:end -->

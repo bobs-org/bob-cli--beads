@@ -45,7 +45,9 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.11--b][1] | Confirm verified phase closure and coverage note | 2 |
+| read-by | [agent:bob-cli-xs.13][2] | Prior phase closing notes for finish | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
 
 <!-- sase:referenced-by:end -->

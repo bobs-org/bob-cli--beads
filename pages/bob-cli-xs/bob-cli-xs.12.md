@@ -18,6 +18,8 @@
 | related | file:explicit:b0723d06eb3c236e029fda8b | attached via sase artifact create --bead |
 | related | file:explicit:e4645949b6d04fcb8d763d26 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -98,3 +100,15 @@ Inverses: file:explicit:b0723d06eb3c236e029fda8b (schema1), file:explicit:44be39
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.13][1] | Prior phase closing notes for finish | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+
+<!-- sase:referenced-by:end -->

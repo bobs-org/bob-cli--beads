@@ -51,16 +51,18 @@ NOT HERE: Open sheet (bob-cli-xs.10) and the stranded-folds sheet (bob-cli-xs.8)
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.7][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-xs.9][2] | What beats_cabinet landed | 2 |
-| read-by | [agent:bob-cli-xt.8][3] | Need to know whether the Prose Albums cabinet registry prerequisite has landed | 1 |
-| read-by | [agent:ir--code][4] | Check child notes for the same bob-plugins test failures | 1 |
-| read-by | [agent:research.6m.cld][5] | Check the parallel epic the snapshots task names | 1 |
+| read-by | [agent:bob-cli-xs.13][1] | Collect measured budgets and follow-ups for the hand-off | 1 |
+| read-by | [agent:bob-cli-xs.7][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-xs.9][3] | What beats_cabinet landed | 2 |
+| read-by | [agent:bob-cli-xt.8][4] | Need to know whether the Prose Albums cabinet registry prerequisite has landed | 1 |
+| read-by | [agent:ir--code][5] | Check child notes for the same bob-plugins test failures | 1 |
+| read-by | [agent:research.6m.cld][6] | Check the parallel epic the snapshots task names | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
 
 <!-- sase:referenced-by:end -->
