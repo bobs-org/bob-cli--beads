@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b6f38804cf29cbdfedb1a12c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -33,6 +33,8 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 
 [2026-12-14T01:23:29Z · bob-cli-xr.4] Final reviewed renders (real CapturePanelTitleView, Retina backing, off screen): file:explicit:b6f38804cf29cbdfedb1a12c (760 light), file:explicit:1f1e3dd19e81fa78fc8680b3 (760 dark), file:explicit:f31ba77d81f34cf393629e1e (620 light), file:explicit:756d6e9203b29984652232cd (620 dark).
 
+[2026-12-14T02:42:20Z · bob-cli-xr.4--2] PROGRESS: the follow-up edits landed as bob-mac-capture 7e832b39, but its exact-SHA CI run 49196170444 went red on one test, BobVersionStoreTests.testFailureShowsUnknownAndRetriesOnNextShow (4 assertions, 6412 tests run). Cause is a race in the test, present since ba705327: it waited for the launch to be recorded plus a settings label that reads Unknown from init, so on a slow runner it asserted while the title was still correctly pending. No app code is wrong. Fix (uncommitted, test only): wait for presentation.cli.state == .unknown, then assert one launch. Bundle and typecheck-tests pass on a mac scratch copy; the macos-ci-check gate is next.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-xr.3](bob-cli-xr.3.md) ✓ · ⧖ 2026-12-13
@@ -42,7 +44,7 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 5 |
+| [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 6 |
 
 ## Commits
 
@@ -53,6 +55,7 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 | bob-mac-capture | [`bob-mac-capture@407f6af`](https://github.com/bobs-org/bob-mac-capture/commit/407f6af27f4a48afda5b0dc142270b2464a12bdb) | fix(capture): wait for the CLI read in the app-highlight test | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 18:14:17 EST |
 | bob-mac-capture | [`bob-mac-capture@11002d8`](https://github.com/bobs-org/bob-mac-capture/commit/11002d8273cedf5cdf3ab61b1115b9cc03fd9665) | fix(capture): hide the title anchor in design renders | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 19:00:20 EST |
 | bob-mac-capture | [`bob-mac-capture@7e832b3`](https://github.com/bobs-org/bob-mac-capture/commit/7e832b39398d639266e8e4bbe89c05fe3139f439) | fix(capture): show a newly found bob as pending in the title | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 21:06:44 EST |
+| bob-mac-capture | [`bob-mac-capture@e74193d`](https://github.com/bobs-org/bob-mac-capture/commit/e74193d197669eb300d6a880758f3e645cc20faf) | test(capture): wait for the failed version read before asserting | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 22:17:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -61,6 +64,7 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xr.4][1] | check phase notes and remaining work | 2 |
+| read-by | [agent:bob-cli-xr.4--1][1] | Continue the phase after the passing macOS gate | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md
 
