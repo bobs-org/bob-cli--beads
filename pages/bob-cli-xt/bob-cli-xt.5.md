@@ -31,3 +31,15 @@ reading_copy: Make the default mode print the PDF from the archived bytes and fi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f3f35b3`](https://github.com/bobs-org/bob-cli/commit/f3f35b3ebe7fadf3484a7a3473f0e5fe2ae9f5a8) | feat(prose): print reading copies from kept snapshots | [bob-cli-xt.5](bob-cli-xt.5.md) | 2026-12-14 04:29:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xt.5][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.5/README.md
+
+<!-- sase:referenced-by:end -->

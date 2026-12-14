@@ -24,7 +24,13 @@ prose_editor: Make `=` on a prose note open a real Prose editor (Title, Summary,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@a8e1ae0`](https://github.com/bobs-org/bob-plugins/commit/a8e1ae05fba7c393a2385924e3c74a2ef39918c3) | feat(prose): add typed Prose property editor | [bob-cli-xt.7](bob-cli-xt.7.md) | 2026-12-13 22:33:14 EST |
 
 <!-- sase:referenced-by:start -->
 

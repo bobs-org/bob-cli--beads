@@ -17,7 +17,7 @@ version_tools: Add `bob prose diff`, a word-level comparison grouped by section,
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xt.10](bob-cli-xt.10.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.10](bob-cli-xt.10.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.4](bob-cli-xt.4.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
