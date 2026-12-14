@@ -31,7 +31,7 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.3](bob-cli-xs.3.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.5](bob-cli-xs.5.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.6](bob-cli-xs.6.md) ✓ · ⧖ 2026-12-13

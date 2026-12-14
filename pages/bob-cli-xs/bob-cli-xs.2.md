@@ -21,7 +21,7 @@ record_batch: let `bob records update -i` change several records of one album in
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.3](bob-cli-xs.3.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

@@ -14,7 +14,7 @@ record_beats: show derived Carries and host chips on the Record Card, pick hosts
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ◐ · ⧖ 2026-12-13
-- **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

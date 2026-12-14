@@ -25,7 +25,7 @@ migrate_pilot: wait for every host to be current, then bind and migrate the live
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
-- **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.5](bob-cli-xs.5.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.6](bob-cli-xs.6.md) ✓ · ⧖ 2026-12-13
