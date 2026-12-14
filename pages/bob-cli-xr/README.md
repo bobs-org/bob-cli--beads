@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-xr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.3.md) | [bob-cli-xr.3](bob-cli-xr.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 6 |
 | [bbugyi200.apollo.bob-cli-xr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md) | [bob-cli-xr.5](bob-cli-xr.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-xr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.land/README.md) | [bob-cli-xr](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-xr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.land/README.md) | [bob-cli-xr](README.md) | 2 |
 
 ## Commits
 
@@ -112,3 +112,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@e74193d`](https://github.com/bobs-org/bob-mac-capture/commit/e74193d197669eb300d6a880758f3e645cc20faf) | test(capture): wait for the failed version read before asserting | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 22:17:24 EST |
 | bob-mac-capture | [`bob-mac-capture@41d71db`](https://github.com/bobs-org/bob-mac-capture/commit/41d71db89dcaab7cad7ff61723b2049334d77d85) | feat(settings): show and copy both build versions | [bob-cli-xr.5](bob-cli-xr.5.md) | 2026-12-14 00:24:48 EST |
 | bob-cli | [`5ce4289`](https://github.com/bobs-org/bob-cli/commit/5ce4289e3389a623264509b1beee48e3c5d9122b) | docs(install): show the stamped bob --version after just install | [bob-cli-xr](README.md) | 2026-12-14 01:35:35 EST |
+| bob-cli--plans | [`bob-cli--plans@48bbb45`](https://github.com/bobs-org/bob-cli--plans/commit/48bbb45bd8960dc826cc9c9c001d0a648c608b9b) | chore(plans): mark version\_identity done | [bob-cli-xr](README.md) | 2026-12-14 01:36:09 EST |
