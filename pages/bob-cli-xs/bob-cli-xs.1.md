@@ -35,7 +35,7 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 - **Blocks:** [bob-cli-xs.4](bob-cli-xs.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.5](bob-cli-xs.5.md) ◐ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.6](bob-cli-xs.6.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xs.7](bob-cli-xs.7.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.7](bob-cli-xs.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -56,7 +56,11 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.1][1] | Find the note ordinal to correct | 3 |
+| read-by | [agent:bob-cli-xs.4][2] | See what the predecessor phase landed | 4 |
+| read-by | [agent:bob-cli-xs.6][3] | Check what the foundation phase landed and its notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
 
 <!-- sase:referenced-by:end -->

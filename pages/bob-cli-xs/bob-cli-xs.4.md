@@ -39,10 +39,16 @@ No memory notes were edited. One pre-existing defect is recorded as a PROPOSED F
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`f36036e`](https://github.com/bobs-org/bob-cli/commit/f36036e4e226ca9882b4b8f55eb06af7c01cf2f7) | feat(albums): bind a prose album with prose.set | [bob-cli-xs.4](bob-cli-xs.4.md) | 2026-12-13 20:45:59 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.4][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md
+
+<!-- sase:referenced-by:end -->
