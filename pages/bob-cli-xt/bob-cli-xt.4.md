@@ -21,7 +21,7 @@ snapshot_write: Add `bob prose snapshot NOTE` with preview, `-w`, label, the Mar
 
 - **Depends on:** [bob-cli-xt.2](bob-cli-xt.2.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xt.5](bob-cli-xt.5.md) ◐ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xt.6](bob-cli-xt.6.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.6](bob-cli-xt.6.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -34,3 +34,15 @@ snapshot_write: Add `bob prose snapshot NOTE` with preview, `-w`, label, the Mar
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2d8f27e`](https://github.com/bobs-org/bob-cli/commit/2d8f27eb1241b0492172412ba844b635a8921f6b) | feat(prose): keep a prose note's text with \`bob prose snapshot\` | [bob-cli-xt.4](bob-cli-xt.4.md) | 2026-12-14 01:57:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xt.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
+
+<!-- sase:referenced-by:end -->
