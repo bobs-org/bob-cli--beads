@@ -17,7 +17,7 @@ stamp-core: share the record-note stamp grammar across bob-cli, add a strip help
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xq.2](bob-cli-xq.2.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xq.2](bob-cli-xq.2.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xq.3](bob-cli-xq.3.md) ✓ · ⧖ 2026-12-13
 
 ## Agents

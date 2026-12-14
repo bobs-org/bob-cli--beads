@@ -25,10 +25,16 @@ obsidian-stamps: port the strip rule to the plugins' split, promote, and block-I
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.3/README.md) | [bob-cli-xq.3](bob-cli-xq.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-xq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.3/README.md) | [bob-cli-xq.3](bob-cli-xq.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@323972a`](https://github.com/bobs-org/bob-plugins/commit/323972abd912f78f5a3a992256f8f0a29a8c4565) | feat(task-notes): stamp notes added to existing tasks | [bob-cli-xq.3](bob-cli-xq.3.md) | 2026-12-13 16:21:48 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xq.3][1] | Confirm close status after finalizer keep on linked repo | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.3/README.md
+
+<!-- sase:referenced-by:end -->
