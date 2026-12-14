@@ -35,7 +35,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 2 |
+| [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 3 |
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
@@ -104,7 +104,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 2 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 3 |
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
@@ -134,6 +134,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@e601306`](https://github.com/bobs-org/bob-plugins/commit/e6013060148f7636fc7134758baff140f3c1f3e8) | feat(beats): add the keyboard-first Beats sheet | [bob-cli-xs.10](bob-cli-xs.10.md) | 2026-12-14 00:55:21 EST |
 | bob-plugins | [`bob-plugins@e955fcb`](https://github.com/bobs-org/bob-plugins/commit/e955fcb4e70a78914daf362bdd5dbdeaf683aa16) | feat(beats): add guarded sheet arrangement workflows | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 01:39:06 EST |
 | bob-plugins | [`bob-plugins@adcb6f0`](https://github.com/bobs-org/bob-plugins/commit/adcb6f0f4dbdd27103a549ee9154c41b6d121396) | test(plugins): assert Beats sheet caret section expansion | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:08:11 EST |
+| bob-plugins | [`bob-plugins@4f08726`](https://github.com/bobs-org/bob-plugins/commit/4f087262214bd98dd0dd45949baa0aaea9e64d07) | fix(beats): report sheet opening failures | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:25:32 EST |
 
 <!-- sase:referenced-by:start -->
 
