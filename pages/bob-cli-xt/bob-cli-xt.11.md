@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-xt](README.md) / bob-cli-xt.11
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6m.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6m.plan.md) · **Assignee:** `bob-cli-xt.11` · **Size:** medium
-**Created:** 2026-12-13 20:24:16 EST
+**Created:** 2026-12-13 20:24:16 EST · **Closed:** 2026-12-14 11:08:24 EST
 **Plan:** [202612/prose\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md)
 
 ## Description
@@ -19,6 +19,8 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 
 [2026-12-14T15:01:12Z · bob-cli-xt.11] PROPOSED FOLLOW-UP: keep both PDFs when two versions of a note are printed while the first is still queued — the second print reuses the same queued path (xlib/notes/<stem>_<YYMMDD>.pdf), so the first version loses its waiting reading copy. Its text is safe and Retry prints it again. This is how bob ref create already names queued files.
 
+[2026-12-14T16:08:24Z · bob-cli-xt.11--1] Verified on athena, apollo and the Mac: bob 2b25178d6 installed and all four plugin markers present (bob-host-currency rc=0). Real post history v1-v3 recovered from git with matching bytes on all hosts; v4 came from bob-cli-xs.13. Mac acceptance on a scratch vault: both outcomes, forced failure then Retry, note unchanged, live vault untouched. CI on 2b25178d6 was red: two prose_snapshot tests assumed a New York clock (red since f3f35b3eb), and a macOS-only failure exposed a real bug, bob ref create not archiving prose when the vault path goes through a symlink. Both fixed in this turn's commit; just check passes on a UTC clock (52 targets). CI on the new commit has not run yet. Athena's bob-ledger-tools is agent 1mm--code's uncommitted 1.187.31 build on top of this phase's landed 1.187.30; not overwritten. Two PROPOSED FOLLOW-UP notes recorded.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-xt.1](bob-cli-xt.1.md) ✓ · ⧖ 2026-12-13
@@ -29,7 +31,7 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 2 |
+| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 3 |
 
 ## Commits
 
@@ -37,6 +39,7 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 |---|---|---|---|---|
 | bob-cli | [`2b25178`](https://github.com/bobs-org/bob-cli/commit/2b25178d641f14505ac3ea4076e31665032b63cd) | fix(prose): settle prose snapshots and record them in memory | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:21:02 EST |
 | bob-plugins | [`bob-plugins@4281005`](https://github.com/bobs-org/bob-plugins/commit/428100515076fa7cd1388f918fac3c5edd0bf711) | fix(snapshots): make the Snapshot sheet work end to end | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:23:04 EST |
+| bob-cli | [`725e292`](https://github.com/bobs-org/bob-cli/commit/725e2926c9fd7dd53f0c87547e9bbd4a4b9e162c) | fix(prose): archive before \`bob ref create\` prints in a symlinked vault | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 11:09:30 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,10 +47,12 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.13][1] | See whether its uncommitted plugin build is about to land | 2 |
-| read-by | [agent:bob-cli-xs.land][2] | Is the sibling finish phase already fixing the shared test failures and redeploying ledger-tools | 1 |
+| read-by | [agent:1mm--code][1] | Its uncommitted bob-ledger-tools 1.187.28 build blocks my plugin deploy; need its scope and whether it is close to landing | 2 |
+| read-by | [agent:bob-cli-xs.13][2] | See whether its uncommitted plugin build is about to land | 2 |
+| read-by | [agent:bob-cli-xs.land][3] | Is the sibling finish phase already fixing the shared test failures and redeploying ledger-tools | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1mm.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
 
 <!-- sase:referenced-by:end -->

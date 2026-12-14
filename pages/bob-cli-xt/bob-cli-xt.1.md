@@ -32,7 +32,7 @@ print_profile: Give prose notes their own PDF treatment in the note snapshot ren
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

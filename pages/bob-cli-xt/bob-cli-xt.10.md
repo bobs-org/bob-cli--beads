@@ -19,7 +19,7 @@ version_changes: Add the Changes since and Changes in views to the version sheet
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.6](bob-cli-xt.6.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.8](bob-cli-xt.8.md) ✓ · ⧖ 2026-12-13
 
