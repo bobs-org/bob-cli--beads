@@ -20,10 +20,11 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e955fcb`](https://github.com/bobs-org/bob-plugins/commit/e955fcb4e70a78914daf362bdd5dbdeaf683aa16) | feat(beats): add guarded sheet arrangement workflows | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 01:39:06 EST |
+| bob-plugins | [`bob-plugins@adcb6f0`](https://github.com/bobs-org/bob-plugins/commit/adcb6f0f4dbdd27103a549ee9154c41b6d121396) | test(plugins): assert Beats sheet caret section expansion | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:08:11 EST |
