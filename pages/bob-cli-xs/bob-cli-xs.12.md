@@ -22,6 +22,20 @@ migrate_pilot: wait for every host to be current, then bind and migrate the live
 - For the four moved records, take `placement` from the newest note's `Job:` line (each is under 140 characters). The older "to …" phrases still describe a Future Work beat.
 - Section 2 is still a `TODO`, so these four are `to_write`, not `placed`.
 
+[2026-12-14T04:23:47Z · research.6n.plan--code] DONE: page 9 heading and contradiction fixes on the live vault (plan:202612/not_ready_page9_fixes.md), in vault commit b37d94d1a. Re-read the vault before taking a baseline.
+
+- §4 heading and the matching `not_ready` label are now "Why SASE falls short of the master factory" (🛑 kept). The post's summary line still says "why it still isn't ready".
+- Eight records updated (claim + one new signed card; 11 older notes `#hide`). Placement from each newest `Job:` line (all under 140 characters); section 4 is still a `TODO`, so these stay `to_write`, not `placed`:
+  - `sase_is_too_complex` — tell someone thinking of depending on SASE that it isn't ready, then own the one failure that explains the rest.
+  - `breadth_and_depth` — explain how one person ends up with this much software, without apologizing for exploring.
+  - `delete_stuff` — end the complexity beat on something you already did, not a promise.
+  - `ai_slop` — answer "if SASE picks quality over speed, why is its own code sloppy?", then show four kinds of slop, one example each.
+  - `fighting_slop` — answer "so what are you doing about it?" without sounding like it's handled.
+  - `mentors` — the post's one "don't use this": a feature you finished, stopped using, and don't recommend.
+  - `optimal_experience_not_optimal_performance` — state the speed-for-quality trade and what it costs you, and admit that SASE's own code still has slop.
+  - `swes_build_the_software_factory` — define "software factory" and "master factory" once, so the rest of the post can use both terms.
+- Nothing else moved: sections, roles, hosts, story order and arrow lines are the same. The album is still unbound (`prose:` not set).
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13

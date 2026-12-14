@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b4e40990a9b02bc10bcaa8c8 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -74,8 +74,10 @@ No memory notes were edited. The live vault was not written. One PROPOSED FOLLOW
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.9][1] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
+| read-by | [agent:bob-cli-xs.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-xs.9][2] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
 
 <!-- sase:referenced-by:end -->

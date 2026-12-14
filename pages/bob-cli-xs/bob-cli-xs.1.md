@@ -56,15 +56,19 @@ Not settled here: the parity row is Deferred until bob-cli-xs.4 adds prose.set, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.1][1] | Find the note ordinal to correct | 3 |
-| read-by | [agent:bob-cli-xs.4][2] | See what the predecessor phase landed | 4 |
-| read-by | [agent:bob-cli-xs.6][3] | Check what the foundation phase landed and its notes | 2 |
-| read-by | [agent:bob-cli-xs.7][4] | What phase 1 landed for the prose binding | 1 |
-| read-by | [agent:bob-cli-xs.9][5] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
+| read-by | [agent:bob-cli-xs.3][2] | See what landed in phase 1 | 2 |
+| read-by | [agent:bob-cli-xs.4][3] | See what the predecessor phase landed | 4 |
+| read-by | [agent:bob-cli-xs.5][4] | What phase 1 handed off | 1 |
+| read-by | [agent:bob-cli-xs.6][5] | Check what the foundation phase landed and its notes | 2 |
+| read-by | [agent:bob-cli-xs.7][6] | What phase 1 landed for the prose binding | 1 |
+| read-by | [agent:bob-cli-xs.9][7] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
 
 <!-- sase:referenced-by:end -->

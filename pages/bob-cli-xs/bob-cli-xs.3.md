@@ -30,13 +30,14 @@ prose_rules: refuse typed writes that would strand a fold or break a host, add t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`788b4d6`](https://github.com/bobs-org/bob-cli/commit/788b4d6994c15885d6f0666bb2e6e017ad1dd5c9) | feat(records): keep a prose album's draft whole on typed writes | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:18:52 EST |
+| bob-cli | [`4a2d594`](https://github.com/bobs-org/bob-cli/commit/4a2d59447f982bb3189158cce44f4e572239cc94) | docs(reference): trim the JSON outputs page under its word cap | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:35:50 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,7 +46,9 @@ prose_rules: refuse typed writes that would strand a fold or break a host, add t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.2][1] | See what the dependent phase needs from this one | 1 |
+| read-by | [agent:bob-cli-xs.3][2] | Confirm the close landed | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/prose_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md
 
@@ -39,7 +39,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ✓ closed | medium | 2026-12-13 | 1 | 1 |
+| [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ✓ closed | medium | 2026-12-13 | 1 | 2 |
 | [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.5](bob-cli-xs.5.md) | Story order in the index, tracks and PDF editions | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.6](bob-cli-xs.6.md) | \`bob prose cues\`, the terminal view of the plan | ✓ closed | small | 2026-12-13 | 1 | 1 |
@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.12/README.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md) | [bob-cli-xs.5](bob-cli-xs.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md) | [bob-cli-xs.6](bob-cli-xs.6.md) | 1 |
@@ -127,6 +127,7 @@ flowchart TD
 | bob-cli | [`0547d1e`](https://github.com/bobs-org/bob-cli/commit/0547d1ea18587f6a03b63a885b25203e14c5d744) | feat(prose): show the beats an album feeds a note | [bob-cli-xs.6](bob-cli-xs.6.md) | 2026-12-13 20:48:35 EST |
 | bob-cli | [`54552f2`](https://github.com/bobs-org/bob-cli/commit/54552f2d2b63f3a8a2a6f86350ccccaa068a140e) | feat(albums): put a prose album's pages in story order | [bob-cli-xs.5](bob-cli-xs.5.md) | 2026-12-13 22:53:05 EST |
 | bob-cli | [`788b4d6`](https://github.com/bobs-org/bob-cli/commit/788b4d6994c15885d6f0666bb2e6e017ad1dd5c9) | feat(records): keep a prose album's draft whole on typed writes | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:18:52 EST |
+| bob-cli | [`4a2d594`](https://github.com/bobs-org/bob-cli/commit/4a2d59447f982bb3189158cce44f4e572239cc94) | docs(reference): trim the JSON outputs page under its word cap | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:35:50 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -136,18 +137,22 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.1][1] | Epic overview and sibling phases | 1 |
 | read-by | [agent:bob-cli-xs.2][2] | Parent epic context for the phase | 1 |
-| read-by | [agent:bob-cli-xs.6][3] | Check which sibling phases are running, to avoid conflicts | 1 |
-| read-by | [agent:bob-cli-xs.9][4] | epic progress and notes | 2 |
-| read-by | [agent:research.6m.cld][5] | Check the parallel epic the snapshots task names | 1 |
-| read-by | [agent:research.6m.final][6] | Confirm the prose-albums epic ID and phase overlap for prose-note-snapshots parallelism guidance | 1 |
-| read-by | [agent:research.6m.gem][7] | Understand Prose Albums epic (bob-cli-xs, misread as x5 in task notes) to ensure parallel compatibility with prose card, cabinets, and prose editor | 1 |
+| read-by | [agent:bob-cli-xs.3][3] | Resolving the rebase conflict for this phase's stitch | 1 |
+| read-by | [agent:bob-cli-xs.5][4] | Find the epic's pilot conversion rules for the scratch proof | 2 |
+| read-by | [agent:bob-cli-xs.6][5] | Check which sibling phases are running, to avoid conflicts | 1 |
+| read-by | [agent:bob-cli-xs.9][6] | epic progress and notes | 2 |
+| read-by | [agent:research.6m.cld][7] | Check the parallel epic the snapshots task names | 1 |
+| read-by | [agent:research.6m.final][8] | Confirm the prose-albums epic ID and phase overlap for prose-note-snapshots parallelism guidance | 1 |
+| read-by | [agent:research.6m.gem][9] | Understand Prose Albums epic (bob-cli-xs, misread as x5 in task notes) to ensure parallel compatibility with prose card, cabinets, and prose editor | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.final/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.final/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.gem/README.md
 
 <!-- sase:referenced-by:end -->

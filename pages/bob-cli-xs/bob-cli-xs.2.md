@@ -42,7 +42,9 @@ record_batch: let `bob records update -i` change several records of one album in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-xs.3][2] | See what landed in phase 2 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md
 
 <!-- sase:referenced-by:end -->
