@@ -154,7 +154,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md) | [bob-cli-xs](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-xs.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md) | [bob-cli-xs](README.md) | 3 |
 
 ## Commits
 
@@ -182,6 +182,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@e0fd2b8`](https://github.com/bobs-org/bob-plugins/commit/e0fd2b8e90ad5e11e6f999b038df1256b6a9e811) | fix(ledger-tools): keep Beats undo and the caret right after placing | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:28:12 EST |
 | bob-cli | [`5668942`](https://github.com/bobs-org/bob-cli/commit/56689422cf26755370e2c066c0b3255884f8930b) | fix(prose): name the prose.set op when a note has no album | [bob-cli-xs](README.md) | 2026-12-14 10:00:53 EST |
 | bob-plugins | [`bob-plugins@0e7a99d`](https://github.com/bobs-org/bob-plugins/commit/0e7a99dfb98fc9856f6bae7de0f532e90ba2c06d) | feat(beats): finish the Beats sheet and show beat chips on the Record Card | [bob-cli-xs](README.md) | 2026-12-14 11:10:09 EST |
+| bob-cli--plans | [`bob-cli--plans@d77ddc8`](https://github.com/bobs-org/bob-cli--plans/commit/d77ddc8e753f1a0c0b06d604cf0e5b83095f8903) | docs(plans): mark the prose albums epic done | [bob-cli-xs](README.md) | 2026-12-14 11:10:54 EST |
 
 <!-- sase:referenced-by:start -->
 
