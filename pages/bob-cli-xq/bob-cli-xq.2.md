@@ -58,3 +58,15 @@ Close event: bob-cli-xq:000027:issue_closed:bob-cli-xq.2:c10661b5427244415c0cd03
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6b4b905`](https://github.com/bobs-org/bob-cli/commit/6b4b9054f77488bf0f49097a70d54920d7938e0b) | feat(capture): stamp notes added to existing tasks | [bob-cli-xq.2](bob-cli-xq.2.md) | 2026-12-13 19:33:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xq.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.2/README.md
+
+<!-- sase:referenced-by:end -->
