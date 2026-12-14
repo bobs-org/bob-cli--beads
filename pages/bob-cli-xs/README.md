@@ -1,0 +1,118 @@
+# Bead: bob-cli-xs — Prose Albums: bind an album to the post it feeds, and work its beats in story order
+
+[Bead Pages](../README.md) / bob-cli-xs
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6k.plan.md) · **Assignee:** `bob-cli-xs.land`
+**Created:** 2026-12-13 18:15:10 EST
+**Plan:** [202612/prose\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/prose_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md
+
+<!-- sase:links:end -->
+
+## Description
+
+An ordinary album can name the one prose note it feeds. Its records then carry an explicit role, host, cue and order that survive being placed, every generated list follows the story, and Bryan can see, place, park, re-host and reorder beats from inside the post without bob ever writing a byte of it. `sase_blog_zettel` drives `sase_blog_contents` this way, migrated with every existing note intact.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
+| [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.5](bob-cli-xs.5.md) | Story order in the index, tracks and PDF editions | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.6](bob-cli-xs.6.md) | \`bob prose cues\`, the terminal view of the plan | ◐ in_progress | small | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.7](bob-cli-xs.7.md) | The album pill and the Beats cabinet on the Prose Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.8](bob-cli-xs.8.md) | Carries, host chips and the anchor picker on the Record Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.9](bob-cli-xs.9.md) | The Prose row and lock badges on the Schema Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [in_progress]"]
+    n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [in_progress]"]
+    n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [in_progress]"]
+    n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [in_progress]"]
+    n4["bob-cli-xs.12: Migrate sase_blog_zettel on the live vault [in_progress]"]
+    n5["bob-cli-xs.13: Retire the arrow lines, settle memory, accept on the live vault [in_progress]"]
+    n6["bob-cli-xs.2: One guarded envelope that updates several records [closed]"]
+    n7["bob-cli-xs.3: Structural rules on typed writes, and `bob records reorder` [in_progress]"]
+    n8["bob-cli-xs.4: The `prose.set` album op, scaffolding and contract locks [in_progress]"]
+    n9["bob-cli-xs.5: Story order in the index, tracks and PDF editions [in_progress]"]
+    n10["bob-cli-xs.6: `bob prose cues`, the terminal view of the plan [in_progress]"]
+    n11["bob-cli-xs.7: The album pill and the Beats cabinet on the Prose Card [in_progress]"]
+    n12["bob-cli-xs.8: Carries, host chips and the anchor picker on the Record Card [in_progress]"]
+    n13["bob-cli-xs.9: The Prose row and lock badges on the Schema Card [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n1 -.-> n7
+    n1 -.-> n8
+    n1 -.-> n9
+    n1 -.-> n10
+    n1 -.-> n11
+    n2 -.-> n3
+    n3 -.-> n5
+    n4 -.-> n5
+    n6 -.-> n7
+    n7 -.-> n4
+    n7 -.-> n12
+    n8 -.-> n4
+    n8 -.-> n13
+    n9 -.-> n4
+    n10 -.-> n4
+    n11 -.-> n2
+    n12 -.-> n2
+    n13 -.-> n5
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.11/README.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.12/README.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md) | [bob-cli-xs.5](bob-cli-xs.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md) | [bob-cli-xs.6](bob-cli-xs.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.land/README.md) | [bob-cli-xs](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`cbb309e`](https://github.com/bobs-org/bob-cli/commit/cbb309e5ebd2b60753b3da38d350635709c97111) | feat(records): update several records in one guarded envelope | [bob-cli-xs.2](bob-cli-xs.2.md) | 2026-12-13 19:11:30 EST |
