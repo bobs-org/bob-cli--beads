@@ -28,9 +28,9 @@ The capture panel shows the bullet-b glyph plus the exact bob-cli and bob-mac-ca
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xr.1](bob-cli-xr.1.md) | Teach bob-host-currency to read commit-stamped versions | ✓ closed | small | 2026-12-13 | 1 | 1 |
-| [bob-cli-xr.2](bob-cli-xr.2.md) | Stamp bob --version with the built commit | ✓ closed | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xr.2](bob-cli-xr.2.md) | Stamp bob --version with the built commit | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xr.3](bob-cli-xr.3.md) | Stamp the Mac app bundle with its commit | ✓ closed | small | 2026-12-13 | 1 | 1 |
-| [bob-cli-xr.4](bob-cli-xr.4.md) | Redesign the capture-panel title | ◐ in_progress | medium | 2026-12-13 | 1 | 4 |
+| [bob-cli-xr.4](bob-cli-xr.4.md) | Redesign the capture-panel title | ◐ in_progress | medium | 2026-12-13 | 1 | 5 |
 | [bob-cli-xr.5](bob-cli-xr.5.md) | Show and copy both versions in Settings | ◐ in_progress | small | 2026-12-13 | 1 | 0 |
 
 ## Lineage
@@ -58,9 +58,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-xr.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.1/README.md) | [bob-cli-xr.1](bob-cli-xr.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-xr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.2.md) | [bob-cli-xr.2](bob-cli-xr.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-xr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.2.md) | [bob-cli-xr.2](bob-cli-xr.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-xr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.3.md) | [bob-cli-xr.3](bob-cli-xr.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.4/README.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 4 |
+| [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 5 |
 | [bbugyi200.apollo.bob-cli-xr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md) | [bob-cli-xr.5](bob-cli-xr.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-xr.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.land/README.md) | [bob-cli-xr](README.md) | 0 |
 
@@ -70,7 +70,9 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`290939f`](https://github.com/bobs-org/bob-cli/commit/290939f0f71f1a2cfdbb53dd3c73e86a6881962d) | feat(dev): add bob-host-currency with commit-ancestry version checks | [bob-cli-xr.1](bob-cli-xr.1.md) | 2026-12-13 16:10:31 EST |
 | bob-mac-capture | [`bob-mac-capture@f4145d4`](https://github.com/bobs-org/bob-mac-capture/commit/f4145d4c2bbbbb3a4f2d5faf3db63e3e77274a49) | feat(mac): stamp the app bundle with its commit | [bob-cli-xr.3](bob-cli-xr.3.md) | 2026-12-13 16:22:36 EST |
+| bob-cli | [`8252092`](https://github.com/bobs-org/bob-cli/commit/82520925f3a2f3b582f840575833a8adc3063a9f) | feat(cli): name the built commit in bob --version | [bob-cli-xr.2](bob-cli-xr.2.md) | 2026-12-13 17:32:36 EST |
 | bob-mac-capture | [`bob-mac-capture@ba70532`](https://github.com/bobs-org/bob-mac-capture/commit/ba705327185c6ef2f3851cc1a754ac01826ed3a0) | feat(capture): show both build versions in the panel title | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 17:33:41 EST |
 | bob-mac-capture | [`bob-mac-capture@7ff32d6`](https://github.com/bobs-org/bob-mac-capture/commit/7ff32d6feaf743a3560498bab2a64ac0ef11023a) | fix(capture): qualify the title-half factories in the version store | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 17:42:12 EST |
 | bob-mac-capture | [`bob-mac-capture@407f6af`](https://github.com/bobs-org/bob-mac-capture/commit/407f6af27f4a48afda5b0dc142270b2464a12bdb) | fix(capture): wait for the CLI read in the app-highlight test | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 18:14:17 EST |
 | bob-mac-capture | [`bob-mac-capture@11002d8`](https://github.com/bobs-org/bob-mac-capture/commit/11002d8273cedf5cdf3ab61b1115b9cc03fd9665) | fix(capture): hide the title anchor in design renders | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 19:00:20 EST |
+| bob-mac-capture | [`bob-mac-capture@7e832b3`](https://github.com/bobs-org/bob-mac-capture/commit/7e832b39398d639266e8e4bbe89c05fe3139f439) | fix(capture): show a newly found bob as pending in the title | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 21:06:44 EST |
