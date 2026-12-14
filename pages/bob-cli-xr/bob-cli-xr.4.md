@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-xr](README.md) / bob-cli-xr.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.97.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.97.plan.md) · **Assignee:** `bob-cli-xr.4` · **Size:** medium
-**Created:** 2026-12-13 15:54:42 EST
+**Created:** 2026-12-13 15:54:42 EST · **Closed:** 2026-12-13 22:54:19 EST
 **Plan:** [202612/version\_identity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/version_identity.md)
 
 <!-- sase:links:start -->
@@ -35,10 +35,12 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 
 [2026-12-14T02:42:20Z · bob-cli-xr.4--2] PROGRESS: the follow-up edits landed as bob-mac-capture 7e832b39, but its exact-SHA CI run 49196170444 went red on one test, BobVersionStoreTests.testFailureShowsUnknownAndRetriesOnNextShow (4 assertions, 6412 tests run). Cause is a race in the test, present since ba705327: it waited for the launch to be recorded plus a settings label that reads Unknown from init, so on a slow runner it asserted while the title was still correctly pending. No app code is wrong. Fix (uncommitted, test only): wait for presentation.cli.state == .unknown, then assert one launch. Bundle and typecheck-tests pass on a mac scratch copy; the macos-ci-check gate is next.
 
+[2026-12-14T03:54:19Z · bob-cli-xr.4--4] VERIFIED: the capture-panel title redesign is on bob-mac-capture master at e74193d197669eb300d6a880758f3e645cc20faf. Its exact-SHA push CI run 49204295051 is green, and the pre-landing gate (Scripts/macos-ci-check, run 49200301127) passed lint, build, test, bundle, signature, launch smoke test, install and reinstall on the identical tree. Render review: the four final Retina renders in note 4 (760 and 620, light and dark); the app code is unchanged since that review's gate run 49191476104. Follow-up fixes landed after the first green run 49182137283: in 7e832b39, the title shows pending when bob is found again, count compaction that could never clear the traffic lights is removed, and AppVersion tests are added; in e74193d1 (test only), BobVersionStoreTests.testFailureShowsUnknownAndRetriesOnNextShow waits for the title half itself, fixing the race that failed CI run 49196170444 on 7e832b39. No epic symbols remain. Notes 1 and 3 hold PROPOSED FOLLOW-UPs for the land agent.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-xr.3](bob-cli-xr.3.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xr.5](bob-cli-xr.5.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xr.5](bob-cli-xr.5.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

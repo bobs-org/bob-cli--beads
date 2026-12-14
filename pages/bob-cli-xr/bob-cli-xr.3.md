@@ -17,7 +17,7 @@ mac-stamp: add Scripts/build-version, write the identity into the copied Info.pl
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xr.4](bob-cli-xr.4.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xr.4](bob-cli-xr.4.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
