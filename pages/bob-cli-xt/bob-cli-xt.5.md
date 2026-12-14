@@ -13,7 +13,7 @@ reading_copy: Make the default mode print the PDF from the archived bytes and fi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xt.4](bob-cli-xt.4.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xt.4](bob-cli-xt.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xt.9](bob-cli-xt.9.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

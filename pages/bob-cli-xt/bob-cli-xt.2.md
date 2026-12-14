@@ -17,7 +17,7 @@ snapshot_store: Build the .bob/prose-snapshots store (publish, verify, read), th
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xt.4](bob-cli-xt.4.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.4](bob-cli-xt.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xt.8](bob-cli-xt.8.md) ◐ · ⧖ 2026-12-13
 
 ## Agents
