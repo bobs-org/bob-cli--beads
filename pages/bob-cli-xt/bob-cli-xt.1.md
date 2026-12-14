@@ -1,0 +1,37 @@
+# Bead: bob-cli-xt.1 — Print prose notes as prose, footnotes included
+
+[Bead Pages](../README.md) / [bob-cli-xt](README.md) / bob-cli-xt.1
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6m.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6m.plan.md) · **Assignee:** `bob-cli-xt.1` · **Size:** medium
+**Created:** 2026-12-13 20:24:13 EST
+**Plan:** [202612/prose\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | file:explicit:638e5d3aeafa4dc8aa743f45 | attached via sase artifact create --bead |
+| related | file:explicit:c2043d902920995191ad2725 | attached via sase artifact create --bead |
+
+<!-- sase:links:end -->
+
+## Description
+
+print_profile: Give prose notes their own PDF treatment in the note snapshot renderer (PROSE kicker, summary as the dek, no synthetic Content heading) and print Markdown footnotes as real footnotes, closing note 17 on bob-cli-87.
+
+## Notes
+
+[2026-12-14T02:39:51Z · bob-cli-xt.1] print_profile done: NoteKind::Prose ([[prose]]/[[article]]), PROSE kicker + summary dek, Content heading peeled to preamble, real Markdown footnotes (named/repeat/missing/inline/code). Existing goldens byte-identical except new footnote syntax. sase_blog_contents rendered -o outside vault from scratch copy: PROSE masthead, dek, superscripts + page footnotes; artifacts file:explicit:c2043d902920995191ad2725 (p1) and file:explicit:638e5d3aeafa4dc8aa743f45 (p3). bob-cli-87 note 17 recorded. just docs-gen/docs-check passed; just lint passed. epic-symbols: none. Live vault untouched. just check staged as prepared host completion.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-xt.11](bob-cli-xt.11.md) ◐ · ⧖ 2026-12-13
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-xt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md) | [bob-cli-xt.1](bob-cli-xt.1.md) | 0 |
