@@ -20,7 +20,7 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 5 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 6 |
 
 ## Commits
 
@@ -31,3 +31,4 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 | bob-plugins | [`bob-plugins@4f08726`](https://github.com/bobs-org/bob-plugins/commit/4f087262214bd98dd0dd45949baa0aaea9e64d07) | fix(beats): report sheet opening failures | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:25:32 EST |
 | bob-plugins | [`bob-plugins@c0f2059`](https://github.com/bobs-org/bob-plugins/commit/c0f20595cd2a82a99bf9082171124b984c302e44) | fix(ledger-tools): diagnose Beats sheet open and click failures | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:36:11 EST |
 | bob-plugins | [`bob-plugins@ec99f8c`](https://github.com/bobs-org/bob-plugins/commit/ec99f8c7ec507e97afcdd698dc7cbcd46115b256) | test(bob-plugins): expand Beats sheet click diagnostics | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:01:55 EST |
+| bob-plugins | [`bob-plugins@6003871`](https://github.com/bobs-org/bob-plugins/commit/600387105e218aa8890c8e6fa752f3d7eba8220f) | test(beats): query controls from mounted sheet root | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:14:35 EST |
