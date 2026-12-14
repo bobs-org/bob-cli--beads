@@ -13,7 +13,7 @@ narrative_order: render a prose album's index, tracks and editions from the beat
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.12](bob-cli-xs.12.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

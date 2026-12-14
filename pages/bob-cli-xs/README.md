@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/prose_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md
 
 <!-- sase:links:end -->
@@ -27,7 +29,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -46,7 +48,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 ```mermaid
 flowchart TD
     n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [in_progress]"]
-    n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [in_progress]"]
+    n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [closed]"]
     n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [in_progress]"]
     n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [in_progress]"]
     n4["bob-cli-xs.12: Migrate sase_blog_zettel on the live vault [in_progress]"]
@@ -96,7 +98,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.11/README.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.12/README.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
@@ -116,3 +118,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cbb309e`](https://github.com/bobs-org/bob-cli/commit/cbb309e5ebd2b60753b3da38d350635709c97111) | feat(records): update several records in one guarded envelope | [bob-cli-xs.2](bob-cli-xs.2.md) | 2026-12-13 19:11:30 EST |
+| bob-cli | [`27a9925`](https://github.com/bobs-org/bob-cli/commit/27a9925cfd2eccccb698ba11c23ae4732389c4df) | feat(albums): bind an album to the post it feeds | [bob-cli-xs.1](bob-cli-xs.1.md) | 2026-12-13 19:49:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.2][1] | Parent epic context for the phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+
+<!-- sase:referenced-by:end -->

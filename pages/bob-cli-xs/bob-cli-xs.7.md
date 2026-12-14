@@ -13,7 +13,7 @@ beats_cabinet: paint the placed-count pill and a passive Beats cabinet on a boun
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

@@ -13,7 +13,7 @@ prose_cues: add the read-only `bob prose cues NOTE` report, in color for people 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.12](bob-cli-xs.12.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

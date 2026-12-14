@@ -13,7 +13,7 @@ prose_rules: refuse typed writes that would strand a fold or break a host, add t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.12](bob-cli-xs.12.md) ◐ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.2](bob-cli-xs.2.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.8](bob-cli-xs.8.md) ◐ · ⧖ 2026-12-13
@@ -23,3 +23,15 @@ prose_rules: refuse typed writes that would strand a fold or break a host, add t
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xs.2][1] | See what the dependent phase needs from this one | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md
+
+<!-- sase:referenced-by:end -->
