@@ -13,7 +13,7 @@ snapshot_write: Add `bob prose snapshot NOTE` with preview, `-w`, label, the Mar
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xt.2](bob-cli-xt.2.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xt.2](bob-cli-xt.2.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xt.5](bob-cli-xt.5.md) ◐ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xt.6](bob-cli-xt.6.md) ◐ · ⧖ 2026-12-13
 

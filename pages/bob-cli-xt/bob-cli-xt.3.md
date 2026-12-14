@@ -30,3 +30,15 @@ prose_props: Add the props_prose_contract_v1 settings contract (title, summary, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5d6469e`](https://github.com/bobs-org/bob-cli/commit/5d6469ee6d14275fe2018d8ab0710c0a8c9a211f) | feat(props): add prose settings contract with prose-aware parents | [bob-cli-xt.3](bob-cli-xt.3.md) | 2026-12-13 21:46:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xt.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.3/README.md
+
+<!-- sase:referenced-by:end -->

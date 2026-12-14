@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-xt](README.md) / bob-cli-xt.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6m.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6m.plan.md) · **Assignee:** `bob-cli-xt.2` · **Size:** medium
-**Created:** 2026-12-13 20:24:14 EST
+**Created:** 2026-12-13 20:24:14 EST · **Closed:** 2026-12-13 22:15:30 EST
 **Plan:** [202612/prose\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md)
 
 ## Description
 
 snapshot_store: Build the .bob/prose-snapshots store (publish, verify, read), the history that joins it with existing reading copies, the read-only `bob prose snapshots` command, the additive `snapshots` data on the prose plan, and doctor rows.
+
+## Notes
+
+[2026-12-14T03:15:30Z · bob-cli-xt.2] Implemented the prose snapshot v1 store and readback verification, history/read-copy joining, read-only list and exact-byte print CLI, outline data/capability, completion/catalog/doctor integration, and docs. Verified cargo check, both snapshot CLI tests, just docs-gen, just docs-check (449 passed, 1 skipped), just check (Clippy; 9,634 library and 4,945 CLI tests passed; all workspace targets green), live read-only history listing against ~/bob, and git diff --check.
 
 ## Dependencies
 

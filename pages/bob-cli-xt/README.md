@@ -27,10 +27,10 @@ One gesture on a prose note keeps its exact text as a version that can never cha
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-xt.1](bob-cli-xt.1.md) | Print prose notes as prose, footnotes included | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.1](bob-cli-xt.1.md) | Print prose notes as prose, footnotes included | ◐ in_progress | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.10](bob-cli-xt.10.md) | What changed, inside the version sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xt.11](bob-cli-xt.11.md) | Accept it on the real post, then settle memory | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
-| [bob-cli-xt.2](bob-cli-xt.2.md) | The write-once store, one history, and the card's data | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.2](bob-cli-xt.2.md) | The write-once store, one history, and the card's data | ✓ closed | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xt.3](bob-cli-xt.3.md) | Typed settings for prose notes | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.4](bob-cli-xt.4.md) | \`bob prose snapshot\`, keeping the text | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xt.5](bob-cli-xt.5.md) | Reading copies printed from the kept text | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -47,7 +47,7 @@ flowchart TD
     n1["bob-cli-xt.1: Print prose notes as prose, footnotes included [in_progress]"]
     n2["bob-cli-xt.10: What changed, inside the version sheet [in_progress]"]
     n3["bob-cli-xt.11: Accept it on the real post, then settle memory [in_progress]"]
-    n4["bob-cli-xt.2: The write-once store, one history, and the card's data [in_progress]"]
+    n4["bob-cli-xt.2: The write-once store, one history, and the card's data [closed]"]
     n5["bob-cli-xt.3: Typed settings for prose notes [closed]"]
     n6["bob-cli-xt.4: `bob prose snapshot`, keeping the text [in_progress]"]
     n7["bob-cli-xt.5: Reading copies printed from the kept text [in_progress]"]
@@ -85,7 +85,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md) | [bob-cli-xt.1](bob-cli-xt.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md) | [bob-cli-xt.1](bob-cli-xt.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md) | [bob-cli-xt.10](bob-cli-xt.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.11/README.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-xt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.2/README.md) | [bob-cli-xt.2](bob-cli-xt.2.md) | 0 |
@@ -103,3 +103,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5d6469e`](https://github.com/bobs-org/bob-cli/commit/5d6469ee6d14275fe2018d8ab0710c0a8c9a211f) | feat(props): add prose settings contract with prose-aware parents | [bob-cli-xt.3](bob-cli-xt.3.md) | 2026-12-13 21:46:44 EST |
+| bob-cli | [`8c4c8e0`](https://github.com/bobs-org/bob-cli/commit/8c4c8e0b41b652d90aa5927c6800006b052f4c53) | feat(highlights): print prose notes with PROSE masthead and real footnotes | [bob-cli-xt.1](bob-cli-xt.1.md) | 2026-12-13 22:30:05 EST |
