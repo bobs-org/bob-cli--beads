@@ -16,7 +16,7 @@
 | related | file:explicit:638e5d3aeafa4dc8aa743f45 | attached via sase artifact create --bead |
 | related | file:explicit:c2043d902920995191ad2725 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -53,7 +53,9 @@ print_profile: Give prose notes their own PDF treatment in the note snapshot ren
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xt.1--1][1] | Need the phase scope, notes, and current status after verification | 1 |
+| read-by | [agent:ir--code][2] | Check child notes for the same bob-plugins test failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->

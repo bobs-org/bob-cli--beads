@@ -42,7 +42,9 @@ snapshot_write: Add `bob prose snapshot NOTE` with preview, `-w`, label, the Mar
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xt.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:ir--code][2] | Check child notes for the same bob-plugins test failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->

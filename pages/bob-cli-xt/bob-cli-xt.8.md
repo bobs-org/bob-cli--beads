@@ -39,10 +39,16 @@ snapshots_cabinet: Add the derived Snapshots cabinet above Outline and a read-on
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.10][1] | Need snapshots_cabinet phase close note so version sheet shell is not reimplemented | 1 |
-| read-by | [agent:bob-cli-xt.8][2] | Need the complete phase notes and attachments before implementing | 2 |
+| read-by | [agent:bob-cli-xs.land][1] | Check follow-ups touching shared Prose Card surfaces | 1 |
+| read-by | [agent:bob-cli-xt.10][2] | Need snapshots_cabinet phase close note so version sheet shell is not reimplemented | 1 |
+| read-by | [agent:bob-cli-xt.8][3] | Need the complete phase notes and attachments before implementing | 2 |
+| read-by | [agent:bob-cli-xt.9][4] | check dependency state for snapshot_sheet | 1 |
+| read-by | [agent:ir--code][5] | Check child notes for the same bob-plugins test failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.ir.md
 
 <!-- sase:referenced-by:end -->

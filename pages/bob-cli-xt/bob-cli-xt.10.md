@@ -41,8 +41,10 @@ version_changes: Add the Changes since and Changes in views to the version sheet
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.10][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-xs.land][1] | Check follow-ups touching shared Prose Card surfaces | 1 |
+| read-by | [agent:bob-cli-xt.10][2] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
 
 <!-- sase:referenced-by:end -->
