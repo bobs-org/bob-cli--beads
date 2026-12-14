@@ -170,7 +170,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.land.md) | [bob-cli-xt](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.land.md) | [bob-cli-xt](README.md) | 3 |
 
 ## Commits
 
@@ -191,6 +191,7 @@ flowchart TD
 | bob-cli | [`725e292`](https://github.com/bobs-org/bob-cli/commit/725e2926c9fd7dd53f0c87547e9bbd4a4b9e162c) | fix(prose): archive before \`bob ref create\` prints in a symlinked vault | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 11:09:30 EST |
 | bob-cli | [`2f5437d`](https://github.com/bobs-org/bob-cli/commit/2f5437d2fa51433c25cc7135e6a34cecea8f7f19) | fix(prose): file one reading task per version and speed up the preview | [bob-cli-xt](README.md) | 2026-12-14 13:22:16 EST |
 | bob-plugins | [`bob-plugins@22e43ec`](https://github.com/bobs-org/bob-plugins/commit/22e43ec87696003f3328d43f1856f16899df8beb) | test(snapshots): time the Snapshot sheet against a full-size library | [bob-cli-xt](README.md) | 2026-12-14 13:23:04 EST |
+| bob-cli--plans | [`bob-cli--plans@5c78bee`](https://github.com/bobs-org/bob-cli--plans/commit/5c78beef0cd68d5544989430a6df38a05fd11d52) | docs(plans): mark the prose snapshots epic plan done | [bob-cli-xt](README.md) | 2026-12-14 13:23:40 EST |
 
 <!-- sase:referenced-by:start -->
 
