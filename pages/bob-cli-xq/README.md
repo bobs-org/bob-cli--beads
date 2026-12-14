@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xq.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xq.1.md) | [bob-cli-xq.1](bob-cli-xq.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.2/README.md) | [bob-cli-xq.2](bob-cli-xq.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-xq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xq.3/README.md) | [bob-cli-xq.3](bob-cli-xq.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-xq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xq.land.md) | [bob-cli-xq](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-xq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xq.land.md) | [bob-cli-xq](README.md) | 3 |
 
 ## Commits
 
@@ -93,6 +93,7 @@ flowchart TD
 | bob-cli | [`6b4b905`](https://github.com/bobs-org/bob-cli/commit/6b4b9054f77488bf0f49097a70d54920d7938e0b) | feat(capture): stamp notes added to existing tasks | [bob-cli-xq.2](bob-cli-xq.2.md) | 2026-12-13 19:33:48 EST |
 | bob-cli | [`90bca34`](https://github.com/bobs-org/bob-cli/commit/90bca341e13530f034499ec1241e42b5772b19a7) | fix(books): drop the note stamp when a requirement becomes a task | [bob-cli-xq](README.md) | 2026-12-13 20:41:54 EST |
 | bob-plugins | [`bob-plugins@ed43477`](https://github.com/bobs-org/bob-plugins/commit/ed434777157b18cedb9accf3fd76ced18fa6d43d) | fix(task-notes): stamp only the note and keep its undo step | [bob-cli-xq](README.md) | 2026-12-13 20:42:47 EST |
+| bob-cli--plans | [`bob-cli--plans@551ee62`](https://github.com/bobs-org/bob-cli--plans/commit/551ee6219fbb31ca63f0ac74bb7b439020a45e4a) | chore(plans): mark the note-stamp epic done | [bob-cli-xq](README.md) | 2026-12-13 20:43:19 EST |
 
 <!-- sase:referenced-by:start -->
 
