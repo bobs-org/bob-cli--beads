@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b6f38804cf29cbdfedb1a12c | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -67,7 +67,9 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xr.4][1] | check phase notes and remaining work | 2 |
 | read-by | [agent:bob-cli-xr.4--1][1] | Continue the phase after the passing macOS gate | 1 |
+| read-by | [agent:bob-cli-xr.5][2] | Check predecessor mac-title landed so settings can reuse store | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md
 
 <!-- sase:referenced-by:end -->
