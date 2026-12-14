@@ -17,7 +17,7 @@ record_beats: show derived Carries and host chips on the Record Card, pick hosts
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.3](bob-cli-xs.3.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
@@ -38,8 +38,10 @@ record_beats: show derived Carries and host chips on the Record Card, pick hosts
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xs.9][1] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
+| read-by | [agent:bob-cli-xs.8][1] | Confirm the phase scope, previous work notes, and design before final verification and close | 3 |
+| read-by | [agent:bob-cli-xs.9][2] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
 
 <!-- sase:referenced-by:end -->

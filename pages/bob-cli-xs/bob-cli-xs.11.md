@@ -13,7 +13,7 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.10](bob-cli-xs.10.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.10](bob-cli-xs.10.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

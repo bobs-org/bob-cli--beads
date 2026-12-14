@@ -34,7 +34,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -53,7 +53,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 flowchart TD
     n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [in_progress]"]
     n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [closed]"]
-    n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [in_progress]"]
+    n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [closed]"]
     n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [in_progress]"]
     n4["bob-cli-xs.12: Migrate sase_blog_zettel on the live vault [in_progress]"]
     n5["bob-cli-xs.13: Retire the arrow lines, settle memory, accept on the live vault [in_progress]"]
@@ -103,7 +103,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.11/README.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
@@ -131,6 +131,7 @@ flowchart TD
 | bob-cli | [`788b4d6`](https://github.com/bobs-org/bob-cli/commit/788b4d6994c15885d6f0666bb2e6e017ad1dd5c9) | feat(records): keep a prose album's draft whole on typed writes | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:18:52 EST |
 | bob-cli | [`4a2d594`](https://github.com/bobs-org/bob-cli/commit/4a2d59447f982bb3189158cce44f4e572239cc94) | docs(reference): trim the JSON outputs page under its word cap | [bob-cli-xs.3](bob-cli-xs.3.md) | 2026-12-13 23:35:50 EST |
 | bob-plugins | [`bob-plugins@55bb30e`](https://github.com/bobs-org/bob-plugins/commit/55bb30e16647465e6ec22a21e3d4c865d2a2d9d5) | feat(record-card): add prose beat hosts and stranded-fold resolution | [bob-cli-xs.8](bob-cli-xs.8.md) | 2026-12-14 00:21:07 EST |
+| bob-plugins | [`bob-plugins@e601306`](https://github.com/bobs-org/bob-plugins/commit/e6013060148f7636fc7134758baff140f3c1f3e8) | feat(beats): add the keyboard-first Beats sheet | [bob-cli-xs.10](bob-cli-xs.10.md) | 2026-12-14 00:55:21 EST |
 
 <!-- sase:referenced-by:start -->
 

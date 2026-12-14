@@ -31,7 +31,7 @@ NOT HERE: Open sheet (bob-cli-xs.10) and the stranded-folds sheet (bob-cli-xs.8)
 ## Dependencies
 
 - **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.10](bob-cli-xs.10.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
