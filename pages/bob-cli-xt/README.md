@@ -35,7 +35,7 @@ One gesture on a prose note keeps its exact text as a version that can never cha
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xt.1](bob-cli-xt.1.md) | Print prose notes as prose, footnotes included | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.10](bob-cli-xt.10.md) | What changed, inside the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.11](bob-cli-xt.11.md) | Accept it on the real post, then settle memory | ◐ in_progress | medium | 2026-12-13 | 1 | 1 |
+| [bob-cli-xt.11](bob-cli-xt.11.md) | Accept it on the real post, then settle memory | ◐ in_progress | medium | 2026-12-13 | 1 | 2 |
 | [bob-cli-xt.2](bob-cli-xt.2.md) | The write-once store, one history, and the card's data | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.3](bob-cli-xt.3.md) | Typed settings for prose notes | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.4](bob-cli-xt.4.md) | \`bob prose snapshot\`, keeping the text | ✓ closed | medium | 2026-12-13 | 1 | 1 |
@@ -93,7 +93,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md) | [bob-cli-xt.1](bob-cli-xt.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md) | [bob-cli-xt.10](bob-cli-xt.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 1 |
+| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 2 |
 | [bbugyi200.athena.bob-cli-xt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.2/README.md) | [bob-cli-xt.2](bob-cli-xt.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.3/README.md) | [bob-cli-xt.3](bob-cli-xt.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md) | [bob-cli-xt.4](bob-cli-xt.4.md) | 1 |
@@ -119,6 +119,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@00fe1dd`](https://github.com/bobs-org/bob-plugins/commit/00fe1dd7f48ee2df6c309ed2f096600de59edf57) | feat(snapshots): add Changes since and Changes in to the version sheet | [bob-cli-xt.10](bob-cli-xt.10.md) | 2026-12-14 06:36:08 EST |
 | bob-plugins | [`bob-plugins@d61306d`](https://github.com/bobs-org/bob-plugins/commit/d61306de7716f61788863816bdfecc5ed4991b0c) | feat(snapshots): add Snapshot sheet with five entry doors and prose reroute | [bob-cli-xt.9](bob-cli-xt.9.md) | 2026-12-14 06:50:38 EST |
 | bob-cli | [`2b25178`](https://github.com/bobs-org/bob-cli/commit/2b25178d641f14505ac3ea4076e31665032b63cd) | fix(prose): settle prose snapshots and record them in memory | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:21:02 EST |
+| bob-plugins | [`bob-plugins@4281005`](https://github.com/bobs-org/bob-plugins/commit/428100515076fa7cd1388f918fac3c5edd0bf711) | fix(snapshots): make the Snapshot sheet work end to end | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:23:04 EST |
 
 <!-- sase:referenced-by:start -->
 
