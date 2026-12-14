@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-xt
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6m.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6m.plan.md) · **Assignee:** `bob-cli-xt.land`
-**Created:** 2026-12-13 20:24:13 EST
+**Created:** 2026-12-13 20:24:13 EST · **Closed:** 2026-12-14 13:21:02 EST
 **Plan:** [202612/prose\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md)
 
 <!-- sase:links:start -->
@@ -29,6 +29,74 @@ One gesture on a prose note keeps its exact text as a version that can never cha
 
 [2026-12-14T13:44:23Z · ir--code] DISCOVERED ISSUE: bob-plugins `npm test` fails on master d61306de (reproduced on an untouched worktree, then walked over the last 45 commits; every file below passes at 7f879b37). Three tests fail from a8e1ae05 (xt.7, typed Prose property editor): test-ledger-tools-ref-reparent.cjs 'one lifecycle catalog probe confirms reparent beside both contracts' and 'a pre-reparent binary re-probes only to the bound...' now get 'probing' where they expect 'confirmed', and test-navigation-notebook-gestures.cjs 'parentRuleKindOf mirrors bob's note classification' gets 'prose' where it expects 'other'. One fails from 00fe1dd7 (Changes since / Changes in): test-plugin-bundle-budgets.cjs reports bob-articles 134465 bytes over its 118172 ceiling and bob-project-tasks 9760 over 9074. test-prose-field-roles.cjs also fails at d61306de on bob-ledger-tools/src/241ts-plugin-snapshot-sheet.js:149, a text control with no bob-text role. Impact: the test gate is red for every bob-plugins change. Found while implementing plan:202612/successor_cancel_reason_layout.md; not caused by it.
 
+[2026-12-14T16:27:15Z · bob-cli-xt.land] LANDING MISTAKE by bob-cli-xt.land, 2026-12-14 11:24-11:26 EST. While timing previews I ran
+`bob ref create sase_blog_contents -f -n` seven times on the LIVE vault, taking `-n` for dry run.
+It is `--no-audio`; dry run is `-d`. Every run wrote. Exactly what it made, all pushed and synced
+to every host (15 commits, vault ae895f50a..62c7b0d23; parent 0e9e07e9e):
+- prose version v5 `2026-12-14_1124--c2e5f9a402d0` of sase_blog_contents (mode reading). The plan
+  left the first new version of the post for Bryan to make.
+- seven reading copies of that same text: ref/notes/sase_blog_contents_261214.md and __v2..__v7.md,
+  their lib/notes PDFs, and their .bob/ref-sources/notes entries (all end in --06a482ce6baa).
+- seven open reading tasks in sase_blog.md, ^ref-sase-blog-contents-261214 and -v2..-v7.
+The post's own bytes did not change, and the diff from the parent commit holds nothing else.
+Nothing is cleaned up yet: removing synced vault files is Bryan's call, and the lander's tale asks.
+
+[2026-12-14T16:33:18Z · bob-cli-xt.land] LANDING REVIEW (bob-cli-xt.land, 2026-12-14). Not complete yet. Two parts of the approved plan don't
+hold and one required test is missing, so a lander tale finishes them and closes this epic.
+
+REMAINING
+- Two processes can file two reading tasks for one version without -a. finish_reading_copy checks
+  for an existing copy before it takes the per-version lock and never after. Reproduced on a scratch
+  vault: post_261214 and post_261214__v2 were both filed. The plan promises at most one, and the
+  only two-process test covers -m.
+- The Snapshot sheet's numbers miss their 300 ms budget on a real library. With changed text, the
+  default preview takes a median of 1291 ms on a clone of the live vault (1383 ms on the live vault
+  itself). One full library index, about 550 ms, only finds the sticky parent. A second, about
+  500 ms, only names a copy the preview never reports. The e2e's 73 ms comes from a near-empty vault.
+- No test covers a store read-back that doesn't match.
+- The live vault needs Bryan's answer on my mistake, described in the previous note.
+
+VERIFIED
+- All 11 phases and their notes, the 8 bob-cli commits and the bob-plugins commits, read against the
+  plan. The two authorized glossary edits and two new memory records are in, with generated docs.
+- Note #1 is fixed: bob-plugins `npm test` passes on 0e7a99df, 12,151 unit and 48 perf tests.
+- scripts/obsidian-prose-snapshots-e2e.cjs passes 33/33 on that head, after the later Beats and
+  freshness work. bob-cli `just docs-check` passes.
+- Later commits in both repos need no change for snapshots.
+- v1 to v4 of the post are on athena, apollo and the Mac, and v1 to v3 name the planned git commits.
+- A default snapshot is about 75 ms slower than `bob ref create` in a small scratch vault. That is
+  not yet shown on a vault-sized library.
+- No --epic-symbol entries.
+
+FOLLOW-UP TRIAGE
+- xt.4 #1, json-outputs.md at its word cap: duplicate of bob-cli-s2. Added a +1; it is at 5994/6000.
+- xt.10 #1, cover Tab through the version views in the e2e: declined, already done by 42810051.
+- xt.11 #2, settled reads for other single-note commands: filed as bob-cli-y4.
+- xt.11 #3, a second same-day print replaces a queued PDF: filed as bob-cli-y5. The plan pins naming
+  to `bob ref create -f`, so a change is a new design choice.
+
+[2026-12-14T18:21:02Z · bob-cli-xt.land] FINISHED by plan:202612/finish_prose_snapshots.md, 2026-12-14.
+
+TESTS
+- bob-cli `just check` passes (9,699 lib and 5,004 CLI tests) and `just docs-check` passes.
+- bob-plugins `npm test` passes (12,151 unit and 48 perf) and `npm run docs:check` passes.
+- scripts/obsidian-prose-snapshots-e2e.cjs passes 33/33 live against the new bob, now in a vault seeded with 1,500 references: numbers in 80 ms. The old bob fails that same check at 396 ms.
+
+FIXED
+- One reading task per version. `bob prose snapshot -w` reads the history again once it holds the per-version lock. Two new CLI tests cover it, and the race test fails without the fix. Six real processes at once on a vault clone filed one copy, three rounds out of three.
+- The preview builds no reference index and a write builds at most one, held by a debug-only counter. A same-day copy is now named from the note's own reading copies, because filing a `__vN` copy already builds one index of its own.
+- A saved version that doesn't read back correctly is never published. That now has a test.
+- Found on the way: a missing image or an uncovered glyph made the preview print a line before its JSON, so the Snapshot sheet couldn't read it. Those lines are now in the report's `warnings`.
+
+MEASURED on an isolated clone of the live vault at 0e9e07e9e, with the post edited
+- Preview as the sheet runs it: median 217 ms, p95 230 ms (n=60). It was 1,294 ms. With -m: 24 ms.
+- Default -w: median 6,544 ms, against 7,451 ms for `bob ref create -f` (n=10 each), so it is faster, not slower.
+- At 0e9e07e9e the preview still names sase_blog_v1_draft.md, and its JSON is identical to the old one.
+
+CLEANUP = leave. Nothing in the live vault was changed. Version v5, the seven reading copies and their seven open tasks in sase_blog.md are still there, unedited since 62c7b0d23. Bryan can still ask to undo them.
+
+FOLLOW-UPS already on this bead: bob-cli-s2 got a +1, bob-cli-y4 and bob-cli-y5 were filed, and the xt.10 proposal was declined as already done.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -49,7 +117,7 @@ One gesture on a prose note keeps its exact text as a version that can never cha
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-xt: Prose Snapshots: keep the text first, then print a reading copy [in_progress]"]
+    n0["bob-cli-xt: Prose Snapshots: keep the text first, then print a reading copy [closed]"]
     n1["bob-cli-xt.1: Print prose notes as prose, footnotes included [closed]"]
     n2["bob-cli-xt.10: What changed, inside the version sheet [closed]"]
     n3["bob-cli-xt.11: Accept it on the real post, then settle memory [closed]"]
@@ -102,7 +170,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.land/README.md) | [bob-cli-xt](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.land.md) | [bob-cli-xt](README.md) | 1 |
 
 ## Commits
 
@@ -121,6 +189,7 @@ flowchart TD
 | bob-cli | [`2b25178`](https://github.com/bobs-org/bob-cli/commit/2b25178d641f14505ac3ea4076e31665032b63cd) | fix(prose): settle prose snapshots and record them in memory | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:21:02 EST |
 | bob-plugins | [`bob-plugins@4281005`](https://github.com/bobs-org/bob-plugins/commit/428100515076fa7cd1388f918fac3c5edd0bf711) | fix(snapshots): make the Snapshot sheet work end to end | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:23:04 EST |
 | bob-cli | [`725e292`](https://github.com/bobs-org/bob-cli/commit/725e2926c9fd7dd53f0c87547e9bbd4a4b9e162c) | fix(prose): archive before \`bob ref create\` prints in a symlinked vault | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 11:09:30 EST |
+| bob-cli | [`2f5437d`](https://github.com/bobs-org/bob-cli/commit/2f5437d2fa51433c25cc7135e6a34cecea8f7f19) | fix(prose): file one reading task per version and speed up the preview | [bob-cli-xt](README.md) | 2026-12-14 13:22:16 EST |
 
 <!-- sase:referenced-by:start -->
 

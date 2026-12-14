@@ -50,9 +50,11 @@ finish: Confirm every host is current, recover the old versions, run the end-to-
 | read-by | [agent:1mm--code][1] | Its uncommitted bob-ledger-tools 1.187.28 build blocks my plugin deploy; need its scope and whether it is close to landing | 2 |
 | read-by | [agent:bob-cli-xs.13][2] | See whether its uncommitted plugin build is about to land | 2 |
 | read-by | [agent:bob-cli-xs.land][3] | Is the sibling finish phase already fixing the shared test failures and redeploying ledger-tools | 1 |
+| read-by | [agent:bob-cli-xt.11--1][4] | Resume the finish phase: confirm notes and status | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1mm.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md
 
 <!-- sase:referenced-by:end -->
