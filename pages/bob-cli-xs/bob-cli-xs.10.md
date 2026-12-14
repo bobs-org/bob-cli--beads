@@ -25,7 +25,7 @@ Verified: 149 targeted tests pass (beats-sheet, command-mode-beats-surface, cabi
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-xs.11](bob-cli-xs.11.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.11](bob-cli-xs.11.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.7](bob-cli-xs.7.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.8](bob-cli-xs.8.md) ✓ · ⧖ 2026-12-13
 

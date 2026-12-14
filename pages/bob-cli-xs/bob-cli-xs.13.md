@@ -19,7 +19,7 @@ finish: prove the deployed workbench on the live post, retire the arrow lines as
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-xs.11](bob-cli-xs.11.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [bob-cli-xs.11](bob-cli-xs.11.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.12](bob-cli-xs.12.md) ◐ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.9](bob-cli-xs.9.md) ✓ · ⧖ 2026-12-13
 

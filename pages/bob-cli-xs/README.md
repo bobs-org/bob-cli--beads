@@ -35,7 +35,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xs.1](bob-cli-xs.1.md) | The \`prose:\` binding, the pure beat plan, checks and JSON | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ◐ in_progress | medium | 2026-12-13 | 1 | 6 |
+| [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ✓ closed | medium | 2026-12-13 | 1 | 7 |
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
@@ -54,7 +54,7 @@ flowchart TD
     n0["bob-cli-xs: Prose Albums: bind an album to the post it feeds, and work its beats in story order [in_progress]"]
     n1["bob-cli-xs.1: The `prose:` binding, the pure beat plan, checks and JSON [closed]"]
     n2["bob-cli-xs.10: The Beats sheet, opened on the section you are writing [closed]"]
-    n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [in_progress]"]
+    n3["bob-cli-xs.11: Reorder, re-host, move and triage from the Beats sheet [closed]"]
     n4["bob-cli-xs.12: Migrate sase_blog_zettel on the live vault [in_progress]"]
     n5["bob-cli-xs.13: Retire the arrow lines, settle memory, accept on the live vault [in_progress]"]
     n6["bob-cli-xs.2: One guarded envelope that updates several records [closed]"]
@@ -104,7 +104,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xs.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.1/README.md) | [bob-cli-xs.1](bob-cli-xs.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 6 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 7 |
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
@@ -138,6 +138,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c0f2059`](https://github.com/bobs-org/bob-plugins/commit/c0f20595cd2a82a99bf9082171124b984c302e44) | fix(ledger-tools): diagnose Beats sheet open and click failures | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:36:11 EST |
 | bob-plugins | [`bob-plugins@ec99f8c`](https://github.com/bobs-org/bob-plugins/commit/ec99f8c7ec507e97afcdd698dc7cbcd46115b256) | test(bob-plugins): expand Beats sheet click diagnostics | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:01:55 EST |
 | bob-plugins | [`bob-plugins@6003871`](https://github.com/bobs-org/bob-plugins/commit/600387105e218aa8890c8e6fa752f3d7eba8220f) | test(beats): query controls from mounted sheet root | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:14:35 EST |
+| bob-plugins | [`bob-plugins@3221d6c`](https://github.com/bobs-org/bob-plugins/commit/3221d6c206d6f8369f1f29dd85313023a36d2a42) | test(beats): target modal-owned controls in live proof | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 04:10:18 EST |
 
 <!-- sase:referenced-by:start -->
 

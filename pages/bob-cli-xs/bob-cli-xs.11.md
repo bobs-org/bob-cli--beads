@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-xs](README.md) / bob-cli-xs.11
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6k.plan.md) · **Assignee:** `bob-cli-xs.11` · **Size:** medium
-**Created:** 2026-12-13 18:15:11 EST
+**Created:** 2026-12-13 18:15:11 EST · **Closed:** 2026-12-14 04:08:13 EST
 **Plan:** [202612/prose\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_albums.md)
 
 ## Description
 
 beats_arrange: add sibling reordering, re-hosting, section moves, seed triage and cue editing to the Beats sheet, plus the live-app end-to-end proof.
+
+## Notes
+
+[2026-12-14T09:08:13Z · bob-cli-xs.11--b] Verified pinned clean-master Beats sheet sequence: build and generated outputs current, 18 unit tests passed, 27 live Obsidian assertions passed against bob source 2fc8f182c32d68ad01eaa45f70df2a59f891eec8. Coverage includes modal-owned keyboard actions, Arrange and host pickers, placement with folds and undo, sibling reorder, re-hosting, seed triage, cue save/decode, section moves, stranded-fold resolution, cut undo byte restoration, and unchanged prose bytes. Reviewed both success screenshots and synced bob-ledger-tools from the verified linked checkout.
 
 ## Dependencies
 
@@ -20,7 +24,7 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 6 |
+| [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 7 |
 
 ## Commits
 
@@ -32,3 +36,4 @@ beats_arrange: add sibling reordering, re-hosting, section moves, seed triage an
 | bob-plugins | [`bob-plugins@c0f2059`](https://github.com/bobs-org/bob-plugins/commit/c0f20595cd2a82a99bf9082171124b984c302e44) | fix(ledger-tools): diagnose Beats sheet open and click failures | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 02:36:11 EST |
 | bob-plugins | [`bob-plugins@ec99f8c`](https://github.com/bobs-org/bob-plugins/commit/ec99f8c7ec507e97afcdd698dc7cbcd46115b256) | test(bob-plugins): expand Beats sheet click diagnostics | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:01:55 EST |
 | bob-plugins | [`bob-plugins@6003871`](https://github.com/bobs-org/bob-plugins/commit/600387105e218aa8890c8e6fa752f3d7eba8220f) | test(beats): query controls from mounted sheet root | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:14:35 EST |
+| bob-plugins | [`bob-plugins@3221d6c`](https://github.com/bobs-org/bob-plugins/commit/3221d6c206d6f8369f1f29dd85313023a36d2a42) | test(beats): target modal-owned controls in live proof | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 04:10:18 EST |
