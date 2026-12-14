@@ -18,7 +18,7 @@ prose_editor: Make `=` on a prose note open a real Prose editor (Title, Summary,
 ## Dependencies
 
 - **Depends on:** [bob-cli-xt.3](bob-cli-xt.3.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xt.9](bob-cli-xt.9.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.9](bob-cli-xt.9.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

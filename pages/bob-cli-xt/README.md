@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/prose_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prose_snapshots.md
 
@@ -39,7 +39,7 @@ One gesture on a prose note keeps its exact text as a version that can never cha
 | [bob-cli-xt.6](bob-cli-xt.6.md) | Compare versions, and recover old ones from git | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.7](bob-cli-xt.7.md) | The \`=\` editor on prose notes | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.8](bob-cli-xt.8.md) | The Snapshots cabinet and the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.9](bob-cli-xt.9.md) | The Snapshot sheet and every door to it | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.9](bob-cli-xt.9.md) | The Snapshot sheet and every door to it | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 
 ## Lineage
 
@@ -56,7 +56,7 @@ flowchart TD
     n8["bob-cli-xt.6: Compare versions, and recover old ones from git [closed]"]
     n9["bob-cli-xt.7: The `=` editor on prose notes [closed]"]
     n10["bob-cli-xt.8: The Snapshots cabinet and the version sheet [closed]"]
-    n11["bob-cli-xt.9: The Snapshot sheet and every door to it [in_progress]"]
+    n11["bob-cli-xt.9: The Snapshot sheet and every door to it [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -97,7 +97,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xt.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.6/README.md) | [bob-cli-xt.6](bob-cli-xt.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.land/README.md) | [bob-cli-xt](README.md) | 0 |
 
 ## Commits
@@ -113,6 +113,7 @@ flowchart TD
 | bob-cli | [`2fc8f18`](https://github.com/bobs-org/bob-cli/commit/2fc8f182c32d68ad01eaa45f70df2a59f891eec8) | feat(prose): compare versions and recover unread copies from git | [bob-cli-xt.6](bob-cli-xt.6.md) | 2026-12-14 02:47:04 EST |
 | bob-cli | [`f3f35b3`](https://github.com/bobs-org/bob-cli/commit/f3f35b3ebe7fadf3484a7a3473f0e5fe2ae9f5a8) | feat(prose): print reading copies from kept snapshots | [bob-cli-xt.5](bob-cli-xt.5.md) | 2026-12-14 04:29:27 EST |
 | bob-plugins | [`bob-plugins@00fe1dd`](https://github.com/bobs-org/bob-plugins/commit/00fe1dd7f48ee2df6c309ed2f096600de59edf57) | feat(snapshots): add Changes since and Changes in to the version sheet | [bob-cli-xt.10](bob-cli-xt.10.md) | 2026-12-14 06:36:08 EST |
+| bob-plugins | [`bob-plugins@d61306d`](https://github.com/bobs-org/bob-plugins/commit/d61306de7716f61788863816bdfecc5ed4991b0c) | feat(snapshots): add Snapshot sheet with five entry doors and prose reroute | [bob-cli-xt.9](bob-cli-xt.9.md) | 2026-12-14 06:50:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -120,8 +121,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.4][1] | Need epic-level context, notes, and sibling phase status | 1 |
+| read-by | [agent:bob-cli-xt.10][1] | Need parent epic scope and which phases already landed | 1 |
+| read-by | [agent:bob-cli-xt.4][2] | Need epic-level context, notes, and sibling phase status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md
 
 <!-- sase:referenced-by:end -->

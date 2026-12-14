@@ -19,7 +19,7 @@ snapshots_cabinet: Add the derived Snapshots cabinet above Outline and a read-on
 
 - **Blocks:** [bob-cli-xt.10](bob-cli-xt.10.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xt.2](bob-cli-xt.2.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xt.9](bob-cli-xt.9.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xt.9](bob-cli-xt.9.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -39,8 +39,10 @@ snapshots_cabinet: Add the derived Snapshots cabinet above Outline and a read-on
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.8][1] | Need the complete phase notes and attachments before implementing | 2 |
+| read-by | [agent:bob-cli-xt.10][1] | Need snapshots_cabinet phase close note so version sheet shell is not reimplemented | 1 |
+| read-by | [agent:bob-cli-xt.8][2] | Need the complete phase notes and attachments before implementing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md
 
 <!-- sase:referenced-by:end -->

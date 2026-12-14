@@ -38,8 +38,10 @@ version_tools: Add `bob prose diff`, a word-level comparison grouped by section,
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-xt.6][1] | Need the phase scope, design file, notes, and epic decisions | 2 |
+| read-by | [agent:bob-cli-xt.10][1] | Need version_tools close note for bob prose diff JSON contract | 1 |
+| read-by | [agent:bob-cli-xt.6][2] | Need the phase scope, design file, notes, and epic decisions | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.6/README.md
 
 <!-- sase:referenced-by:end -->
