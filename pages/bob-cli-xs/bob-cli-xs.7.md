@@ -51,8 +51,10 @@ NOT HERE: Open sheet (bob-cli-xs.10) and the stranded-folds sheet (bob-cli-xs.8)
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.6m.cld][1] | Check the parallel epic the snapshots task names | 1 |
+| read-by | [agent:bob-cli-xs.7][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.6m.cld][2] | Check the parallel epic the snapshots task names | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6m.cld/README.md
 
 <!-- sase:referenced-by:end -->
