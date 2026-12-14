@@ -54,7 +54,9 @@ No memory notes were edited. One pre-existing defect is recorded as a PROPOSED F
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xs.4][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-xs.9][2] | Prerequisite/sibling phase progress for schema_prose_row | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md
 
 <!-- sase:referenced-by:end -->
