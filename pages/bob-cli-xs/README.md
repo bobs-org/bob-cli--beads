@@ -42,7 +42,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 | [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.5](bob-cli-xs.5.md) | Story order in the index, tracks and PDF editions | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
-| [bob-cli-xs.6](bob-cli-xs.6.md) | \`bob prose cues\`, the terminal view of the plan | ◐ in_progress | small | 2026-12-13 | 1 | 0 |
+| [bob-cli-xs.6](bob-cli-xs.6.md) | \`bob prose cues\`, the terminal view of the plan | ✓ closed | small | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.7](bob-cli-xs.7.md) | The album pill and the Beats cabinet on the Prose Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.8](bob-cli-xs.8.md) | Carries, host chips and the anchor picker on the Record Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [bob-cli-xs.9](bob-cli-xs.9.md) | The Prose row and lock badges on the Schema Card | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -61,7 +61,7 @@ flowchart TD
     n7["bob-cli-xs.3: Structural rules on typed writes, and `bob records reorder` [in_progress]"]
     n8["bob-cli-xs.4: The `prose.set` album op, scaffolding and contract locks [closed]"]
     n9["bob-cli-xs.5: Story order in the index, tracks and PDF editions [in_progress]"]
-    n10["bob-cli-xs.6: `bob prose cues`, the terminal view of the plan [in_progress]"]
+    n10["bob-cli-xs.6: `bob prose cues`, the terminal view of the plan [closed]"]
     n11["bob-cli-xs.7: The album pill and the Beats cabinet on the Prose Card [in_progress]"]
     n12["bob-cli-xs.8: Carries, host chips and the anchor picker on the Record Card [in_progress]"]
     n13["bob-cli-xs.9: The Prose row and lock badges on the Schema Card [in_progress]"]
@@ -111,7 +111,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.5/README.md) | [bob-cli-xs.5](bob-cli-xs.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-xs.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md) | [bob-cli-xs.6](bob-cli-xs.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.6/README.md) | [bob-cli-xs.6](bob-cli-xs.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 0 |
@@ -124,6 +124,7 @@ flowchart TD
 | bob-cli | [`cbb309e`](https://github.com/bobs-org/bob-cli/commit/cbb309e5ebd2b60753b3da38d350635709c97111) | feat(records): update several records in one guarded envelope | [bob-cli-xs.2](bob-cli-xs.2.md) | 2026-12-13 19:11:30 EST |
 | bob-cli | [`27a9925`](https://github.com/bobs-org/bob-cli/commit/27a9925cfd2eccccb698ba11c23ae4732389c4df) | feat(albums): bind an album to the post it feeds | [bob-cli-xs.1](bob-cli-xs.1.md) | 2026-12-13 19:49:20 EST |
 | bob-cli | [`f36036e`](https://github.com/bobs-org/bob-cli/commit/f36036e4e226ca9882b4b8f55eb06af7c01cf2f7) | feat(albums): bind a prose album with prose.set | [bob-cli-xs.4](bob-cli-xs.4.md) | 2026-12-13 20:45:59 EST |
+| bob-cli | [`0547d1e`](https://github.com/bobs-org/bob-cli/commit/0547d1ea18587f6a03b63a885b25203e14c5d744) | feat(prose): show the beats an album feeds a note | [bob-cli-xs.6](bob-cli-xs.6.md) | 2026-12-13 20:48:35 EST |
 
 <!-- sase:referenced-by:start -->
 
