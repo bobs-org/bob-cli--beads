@@ -24,7 +24,7 @@ prose_rules: refuse typed writes that would strand a fold or break a host, add t
 - **Depends on:** [bob-cli-xs.1](bob-cli-xs.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xs.12](bob-cli-xs.12.md) ◐ · ⧖ 2026-12-13
 - **Depends on:** [bob-cli-xs.2](bob-cli-xs.2.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [bob-cli-xs.8](bob-cli-xs.8.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [bob-cli-xs.8](bob-cli-xs.8.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

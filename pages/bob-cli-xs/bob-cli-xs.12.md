@@ -36,6 +36,34 @@ migrate_pilot: wait for every host to be current, then bind and migrate the live
   - `swes_build_the_software_factory` — define "software factory" and "master factory" once, so the rest of the post can use both terms.
 - Nothing else moved: sections, roles, hosts, story order and arrow lines are the same. The album is still unbound (`prose:` not set).
 
+[2026-12-14T04:42:14Z · bob-cli-xs.12] WAITING: host currency. Did not write the live vault.
+
+scripts/dev/bob-host-currency against the landed SHAs of xs.3/4/5/6
+(788b4d69, f36036e4, 54552f2d, 0547d1ea) plus plugin marker
+bob-ledger-tools=bob-areas-vault-root-v1:
+
+- athena 0.9.0+8.g5d6469e missing 788b4d69 (xs.3) and 54552f2d (xs.5)
+- apollo 0.9.0+8.g5d6469e missing the same two
+- mac 0.9.0+11.g6f7fe21 missing 788b4d69 (has xs.5)
+
+Required release is none yet (commits not in a tag). An older bob would
+re-sort pages on the next albums sync, so migration waits on a monitor
+until every host contains those SHAs.
+
+Read-only snapshot, re-read before the baseline:
+- album still unbound (no prose:); index_facets are status, claim
+- 75 records: 20 anchor, 51 fold, 3 cut, 1 seed
+- 71 unique arrow lines (22 top-level, 49 indented)
+- 49 latest 📎 Fold → verdicts, 0 conflicts with arrow indent
+- 2 hostless folds with no verdict: inspired_by_the_sase_paper,
+  swes_build_the_software_factory (top-level arrows)
+- bob albums sync -d: 0 changes over 8 albums
+- §5 What's left for Software Engineers? and §6 Conclusion are finished
+  prose (not TODO), so split_and_place marks those five beats placed.
+  The three factory beats are still section: close and must move onto
+  the new Software Engineers choice. §1–§4 remain TODO, so their beats
+  stay to_write.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-xs.13](bob-cli-xs.13.md) ◐ · ⧖ 2026-12-13
@@ -48,4 +76,4 @@ migrate_pilot: wait for every host to be current, then bind and migrate the live
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.12/README.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
