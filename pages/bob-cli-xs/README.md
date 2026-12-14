@@ -39,7 +39,7 @@ An ordinary album can name the one prose note it feeds. Its records then carry a
 | [bob-cli-xs.10](bob-cli-xs.10.md) | The Beats sheet, opened on the section you are writing | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.11](bob-cli-xs.11.md) | Reorder, re-host, move and triage from the Beats sheet | ✓ closed | medium | 2026-12-13 | 1 | 7 |
 | [bob-cli-xs.12](bob-cli-xs.12.md) | Migrate sase\_blog\_zettel on the live vault | ✓ closed | medium | 2026-12-13 | 1 | 0 |
-| [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ✓ closed | medium | 2026-12-13 | 1 | 1 |
+| [bob-cli-xs.13](bob-cli-xs.13.md) | Retire the arrow lines, settle memory, accept on the live vault | ✓ closed | medium | 2026-12-13 | 1 | 2 |
 | [bob-cli-xs.2](bob-cli-xs.2.md) | One guarded envelope that updates several records | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xs.3](bob-cli-xs.3.md) | Structural rules on typed writes, and \`bob records reorder\` | ✓ closed | medium | 2026-12-13 | 1 | 2 |
 | [bob-cli-xs.4](bob-cli-xs.4.md) | The \`prose.set\` album op, scaffolding and contract locks | ✓ closed | medium | 2026-12-13 | 1 | 1 |
@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.11.md) | [bob-cli-xs.11](bob-cli-xs.11.md) | 7 |
 | [bbugyi200.athena.bob-cli-xs.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xs.12.md) | [bob-cli-xs.12](bob-cli-xs.12.md) | 0 |
-| [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 2 |
 | [bbugyi200.athena.bob-cli-xs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.2/README.md) | [bob-cli-xs.2](bob-cli-xs.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-xs.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.3/README.md) | [bob-cli-xs.3](bob-cli-xs.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-xs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.4/README.md) | [bob-cli-xs.4](bob-cli-xs.4.md) | 1 |
@@ -142,6 +142,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@6003871`](https://github.com/bobs-org/bob-plugins/commit/600387105e218aa8890c8e6fa752f3d7eba8220f) | test(beats): query controls from mounted sheet root | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 03:14:35 EST |
 | bob-plugins | [`bob-plugins@3221d6c`](https://github.com/bobs-org/bob-plugins/commit/3221d6c206d6f8369f1f29dd85313023a36d2a42) | test(beats): target modal-owned controls in live proof | [bob-cli-xs.11](bob-cli-xs.11.md) | 2026-12-14 04:10:18 EST |
 | bob-cli | [`48ca45a`](https://github.com/bobs-org/bob-cli/commit/48ca45adc0a3dfbbd243da49d4ec2b666054bb4a) | docs(memory): record prose albums and where placement facts live | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:27:34 EST |
+| bob-plugins | [`bob-plugins@e0fd2b8`](https://github.com/bobs-org/bob-plugins/commit/e0fd2b8e90ad5e11e6f999b038df1256b6a9e811) | fix(ledger-tools): keep Beats undo and the caret right after placing | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:28:12 EST |
 
 <!-- sase:referenced-by:start -->
 

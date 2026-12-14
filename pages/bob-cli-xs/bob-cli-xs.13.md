@@ -63,13 +63,14 @@ Budgets: `bob albums list -f json` is 115,748 bytes, of which prose is 44,246: a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 1 |
+| [bbugyi200.athena.bob-cli-xs.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.13/README.md) | [bob-cli-xs.13](bob-cli-xs.13.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`48ca45a`](https://github.com/bobs-org/bob-cli/commit/48ca45adc0a3dfbbd243da49d4ec2b666054bb4a) | docs(memory): record prose albums and where placement facts live | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:27:34 EST |
+| bob-plugins | [`bob-plugins@e0fd2b8`](https://github.com/bobs-org/bob-plugins/commit/e0fd2b8e90ad5e11e6f999b038df1256b6a9e811) | fix(ledger-tools): keep Beats undo and the caret right after placing | [bob-cli-xs.13](bob-cli-xs.13.md) | 2026-12-14 09:28:12 EST |
 
 <!-- sase:referenced-by:start -->
 
