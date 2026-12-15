@@ -59,9 +59,11 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 | read-by | [agent:bob-cli-yz.2.1.2][1] | Sibling is in_progress though it depends on my phase; check whether it did anything | 1 |
 | read-by | [agent:bob-cli-yz.2.1.3][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-yz.2.1.4][3] | Check whether the mixed-order guard landed and any notes | 1 |
+| read-by | [agent:bob-cli-yz.2.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

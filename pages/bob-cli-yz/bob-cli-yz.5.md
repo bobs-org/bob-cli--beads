@@ -14,7 +14,7 @@ tag-expansion: feat(capture). An additive auto_apply on the task_tag context, pr
 ## Dependencies
 
 - **Depends on:** [bob-cli-yz.3](bob-cli-yz.3.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-yz.4](bob-cli-yz.4.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-yz.4](bob-cli-yz.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.7](bob-cli-yz.7.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

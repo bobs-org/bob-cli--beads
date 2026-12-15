@@ -48,8 +48,10 @@ grammar-break: feat(capture)!, GRAMMAR_REVISION 50, one atomic commit. The %o fa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.1][1] | Check sibling's state since it's in progress | 1 |
 | read-by | [agent:bob-cli-yz.2.1.2][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-yz.2.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

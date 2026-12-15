@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/percent_o_grammar_50.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/percent_o_grammar_50.md
 
@@ -62,7 +62,9 @@ Land phase tag-directive-grammar of epic bob-cli-yz as four single-agent phases 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.1][1] | Need epic DECISIONS and context | 1 |
+| read-by | [agent:bob-cli-yz.2.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->
