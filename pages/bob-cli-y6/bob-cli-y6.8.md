@@ -26,3 +26,15 @@ date-mark-display: fold each companion into its date's mark so today reads `+ 19
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-y6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.8.md) | [bob-cli-y6.8](bob-cli-y6.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.8.1.land][1] | Need the parent phase scope and notes to close it after the child epic lands | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md
+
+<!-- sase:referenced-by:end -->

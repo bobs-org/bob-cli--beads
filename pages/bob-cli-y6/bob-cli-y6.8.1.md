@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/date_mark_minutes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/date_mark_minutes.md
 
@@ -48,7 +48,9 @@ Fold each valid created_at / closed_at companion into its date's mark so today r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.8.1.2][1] | Need epic decisions and notes | 1 |
+| read-by | [agent:bob-cli-y6.8.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md
 
 <!-- sase:referenced-by:end -->
