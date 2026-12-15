@@ -43,7 +43,9 @@ minute-live-preview: add the minute-aware date-mark model (label, tooltip, lead 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.8.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y6.8.1.2][2] | Check sibling phase status and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md
 
 <!-- sase:referenced-by:end -->

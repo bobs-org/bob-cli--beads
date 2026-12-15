@@ -43,7 +43,9 @@ minute-rendered-views: fold valid companions in reading view (exact source line)
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.8.1.1][1] | Check sibling phase status and notes | 1 |
+| read-by | [agent:bob-cli-y6.8.1.2][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -39,7 +39,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 | [bob-cli-y6.5](bob-cli-y6.5.md) | Instant contract, shared vectors, and Rust readers | ✓ closed | large | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.6](bob-cli-y6.6.md) | Rust lints, tidy repair, and additive JSON | ✓ closed | medium | 2026-12-14 | 1 | 2 |
 | [bob-cli-y6.7](bob-cli-y6.7.md) | JS instant resolver and placement twin | ✓ closed | medium | 2026-12-14 | 1 | 2 |
-| [bob-cli-y6.8](bob-cli-y6.8.md) | Date marks show today's minute | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
+| [bob-cli-y6.8](bob-cli-y6.8.md) | Date marks show today's minute | ✓ closed | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.9](bob-cli-y6.9.md) | Rust writers stamp witnessed births | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 
 ## Lineage
@@ -57,8 +57,8 @@ flowchart TD
     n8["bob-cli-y6.5: Instant contract, shared vectors, and Rust readers [closed]"]
     n9["bob-cli-y6.6: Rust lints, tidy repair, and additive JSON [closed]"]
     n10["bob-cli-y6.7: JS instant resolver and placement twin [closed]"]
-    n11["bob-cli-y6.8: Date marks show today's minute [in_progress]"]
-    n12["bob-cli-y6.8.1: Date marks show today's minute [in_progress]"]
+    n11["bob-cli-y6.8: Date marks show today's minute [closed]"]
+    n12["bob-cli-y6.8.1: Date marks show today's minute [closed]"]
     n13["bob-cli-y6.8.1.1: Minute model, api option, and Live Preview folding [closed]"]
     n14["bob-cli-y6.8.1.2: Reading view, Tasks results, rollover, and accessibility [closed]"]
     n15["bob-cli-y6.9: Rust writers stamp witnessed births [in_progress]"]
@@ -110,7 +110,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.8.md) | [bob-cli-y6.8](bob-cli-y6.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md) | [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-y6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md) | [bob-cli-y6.8.1](bob-cli-y6.8.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md) | [bob-cli-y6.8.1](bob-cli-y6.8.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9/README.md) | [bob-cli-y6.9](bob-cli-y6.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 0 |
 
@@ -133,6 +133,7 @@ flowchart TD
 | bob-cli | [`ac58066`](https://github.com/bobs-org/bob-cli/commit/ac58066d92c037d840259c9c927a9511f845d5e8) | docs(glossary): regenerate the reference glossary from memory | [bob-cli-y6.6](bob-cli-y6.6.md) | 2026-12-14 23:49:14 EST |
 | bob-cli | [`1b83084`](https://github.com/bobs-org/bob-cli/commit/1b83084ed42ca345b01116794f508c7a4caa5c6c) | docs(date-marks): pin minute carriers in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:22:51 EST |
 | bob-plugins | [`bob-plugins@c6915da`](https://github.com/bobs-org/bob-plugins/commit/c6915da76057a3dd9aff9729f1fcbaf9bdb902cf) | feat(ledger-tools): show minute companions in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:23:41 EST |
+| bob-cli--plans | [`bob-cli--plans@527e215`](https://github.com/bobs-org/bob-cli--plans/commit/527e215a05404df84c329131ac5854b43bca7dac) | chore(plans): mark the date-mark minutes epic done | [bob-cli-y6.8.1](bob-cli-y6.8.1.md) | 2026-12-15 00:37:13 EST |
 
 <!-- sase:referenced-by:start -->
 
