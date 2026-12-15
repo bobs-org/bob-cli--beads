@@ -26,13 +26,14 @@ split-leak: fix READY bug bob-cli-xy in the Rust and JS Task Split twins and the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.1/README.md) | [bob-cli-y6.1](bob-cli-y6.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.1/README.md) | [bob-cli-y6.1](bob-cli-y6.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1e287d8`](https://github.com/bobs-org/bob-cli/commit/1e287d8fc9514125b787b85603621ed9ace500de) | fix(split): keep inline fields out of a split task's title, ID, and alias | [bob-cli-y6.1](bob-cli-y6.1.md) | 2026-12-14 21:14:48 EST |
+| bob-plugins | [`bob-plugins@ce97dbf`](https://github.com/bobs-org/bob-plugins/commit/ce97dbf9cb11e96001da2c751dd6f6fe70c79053) | fix(split): keep inline fields out of split tasks and normalize promoted datetimes | [bob-cli-y6.1](bob-cli-y6.1.md) | 2026-12-14 21:15:24 EST |
 
 <!-- sase:referenced-by:start -->
 

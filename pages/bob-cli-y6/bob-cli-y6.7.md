@@ -28,13 +28,14 @@ js-instant-readers: add the bob-plugins `taskInstants` twin and companion-aware 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ff09d64`](https://github.com/bobs-org/bob-cli/commit/ff09d64db79d17f6fa4e4eaf32f9b4229a6b0f37) | docs(tasks): list the bob-plugins task-instant readers in the rollout | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:49:28 EST |
+| bob-plugins | [`bob-plugins@35af585`](https://github.com/bobs-org/bob-plugins/commit/35af58589b819428e0609e6178a5f20f343a255c) | feat(ledger-tools): add the taskInstants twin and companion-aware placement | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:50:11 EST |
 
 <!-- sase:referenced-by:start -->
 

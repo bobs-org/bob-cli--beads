@@ -37,3 +37,15 @@ rust-instant-surfaces: add the companion lints, let `bob task tidy` repair compa
 |---|---|---|---|---|
 | bob-cli | [`644e50e`](https://github.com/bobs-org/bob-cli/commit/644e50ec877c549142ac31e923b4f51e6a2d980a) | feat(tasks): lint, tidy, and report task birth and close minutes | [bob-cli-y6.6](bob-cli-y6.6.md) | 2026-12-14 23:46:01 EST |
 | bob-cli | [`ac58066`](https://github.com/bobs-org/bob-cli/commit/ac58066d92c037d840259c9c927a9511f845d5e8) | docs(glossary): regenerate the reference glossary from memory | [bob-cli-y6.6](bob-cli-y6.6.md) | 2026-12-14 23:49:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md
+
+<!-- sase:referenced-by:end -->
