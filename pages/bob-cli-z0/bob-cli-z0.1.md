@@ -19,7 +19,7 @@ git_root_guard: implement and close bead bob-cli-yx. Require the canonical vault
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.11](bob-cli-z0.11.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.11](bob-cli-z0.11.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.3](bob-cli-z0.3.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
 

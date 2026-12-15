@@ -31,7 +31,7 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 |---|---|---|---|---|---:|---:|
 | [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -42,7 +42,7 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.5](bob-cli-z0.5.md) | Kept-universe album loader and album-family subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
@@ -53,7 +53,7 @@ flowchart TD
     n0["bob-cli-z0: Universal note snapshots: one archive-first engine for every note Bob prints [in_progress]"]
     n1["bob-cli-z0.1: Vault Git writes never escape to an enclosing repository [closed]"]
     n2["bob-cli-z0.10: Kind-aware bob snapshots diff [closed]"]
-    n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [in_progress]"]
+    n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [closed]"]
     n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [in_progress]"]
     n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
     n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [in_progress]"]
@@ -64,7 +64,7 @@ flowchart TD
     n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [closed]"]
     n12["bob-cli-z0.5: Kept-universe album loader and album-family subjects [closed]"]
     n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [closed]"]
-    n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [in_progress]"]
+    n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [closed]"]
     n15["bob-cli-z0.8: bob snapshots keep [in_progress]"]
     n16["bob-cli-z0.9: bob ref create keeps a version first for every eligible kind [in_progress]"]
     n0 --> n1
@@ -123,7 +123,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md) | [bob-cli-z0.5](bob-cli-z0.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 0 |
@@ -139,6 +139,7 @@ flowchart TD
 | bob-cli | [`36c7ed8`](https://github.com/bobs-org/bob-cli/commit/36c7ed81cd36eeb8462034ef77cf8a0835a4c780) | feat(snapshots): keep an album as one subject and print it from kept files only | [bob-cli-z0.5](bob-cli-z0.5.md) | 2026-12-15 13:28:12 EST |
 | bob-cli | [`6a4dbb6`](https://github.com/bobs-org/bob-cli/commit/6a4dbb6764055ba8fd9a5375ae19737d487da157) | feat(snapshots): add eligibility, derived history, live drift, and read-only bob snapshots list/show/check | [bob-cli-z0.6](bob-cli-z0.6.md) | 2026-12-15 15:50:32 EST |
 | bob-cli | [`4e446ee`](https://github.com/bobs-org/bob-cli/commit/4e446ee20764b9967a9afac32b604f9e6c3bf610) | feat(snapshots): add kind-aware bob snapshots diff with snapshot\_diff\_v1 JSON | [bob-cli-z0.10](bob-cli-z0.10.md) | 2026-12-15 17:26:48 EST |
+| bob-cli | [`9afe5a6`](https://github.com/bobs-org/bob-cli/commit/9afe5a6ba499f93f5c58d16e288f4c5d646e2cba) | feat(snapshots): print reading copies from any kept version, one per (version, target, options) | [bob-cli-z0.7](bob-cli-z0.7.md) | 2026-12-15 18:16:24 EST |
 
 <!-- sase:referenced-by:start -->
 
