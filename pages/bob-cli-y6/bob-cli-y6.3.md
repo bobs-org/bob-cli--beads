@@ -21,7 +21,7 @@ js-close-helper: do the same consolidation in bob-plugins for the status-cycler 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y6.11](bob-cli-y6.11.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.11](bob-cli-y6.11.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

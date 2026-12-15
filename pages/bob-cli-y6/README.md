@@ -25,13 +25,21 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 Every task Bob witnesses being born or closed records that minute in an optional, Bob-owned companion field beside Tasks' unchanged date fields; date marks show the minute for today (`+ 19:15`, `✓ 19:42`, `⊘ 08:03`); a note written in its task's recorded birth minute is no longer stamped; and no history is invented or rewritten.
 
+## Notes
+
+[2026-12-15T07:46:55Z · bob-cli-y6.11.1.land] DISCOVERED ISSUE: Rust/JS closed_at parity on re-close (proposed by bob-cli-y6.11.1.2 note #1, triaged by the bob-cli-y6.11.1 land agent). The bob-plugins close-field twin (task-status-cycler/src/022, nav 016; bob-plugins ef888b18) strips every stale [closed_at::] on every taskCloseSet AND taskCloseClear, then places a witnessed minute, so a re-close never keeps a stale minute. Phase bob-cli-y6.10's scope says Rust strips closed_at 'on every reopen'; the Rust set_close in src/native/task_close_fields.rs should also strip on every set (Done over Cancelled, re-close on a new day) to match. No bob-cli-owned shared vector pins closed_at bytes for close writes yet: the JS-only minute_cases/minute_clears live in bob-plugins plugins/task-status-cycler/scripts/fixtures/task_close_fields/vectors.json; once y6.10 lands, consider promoting them to a bob-cli shared fixture that both sides run.
+
+[2026-12-15T07:47:00Z · bob-cli-y6.11.1.land] DISCOVERED ISSUE: Promote stays date-only on a bullet that already carries a Tasks field after its text (proposed by bob-cli-y6.11.1.1 note #2, triaged by the bob-cli-y6.11.1 land agent). E.g. '- Pay rent [due:: 2026-12-20]' + Ctrl+Shift+]: per plan:202612/plugin_instant_writers.md the companion rides the single end-of-line '[created_at:: M] [created::D]' edit (task-status-cycler/src/030-task-toggles.js promoteCreatedBirth), which lands inside the Tasks suffix, so the taskInstants resolver refuses and promote falls back to date-only. Valid and documented (docs/task-instants.md Rollout: 'where the resolver refuses, the line is written date-only'), so not a defect, but the acceptance 'promote writes a valid created_at beside the created it adds' misses this subcase. Fix sketch: when the single-edit check fails, place created_at through api.taskInstants.place on the date-only line and emit it as a second insertion edit at the Tasks-run start in original-line coordinates (with cursor mapping), plus a test.
+
+[2026-12-15T07:47:05Z · bob-cli-y6.11.1.land] DISCOVERED ISSUE: Counted-range closes sample the witness clock per row (proposed by bob-cli-y6.11.1.2 note #2, triaged by the bob-cli-y6.11.1 land agent). task-status-cycler setActiveCheckboxStatusLocalWithTaskMetadata (src/180-plugin-editor-edits.js:480) and sampleTasksCommandInstant (src/199f) each sample getWitnessClock once per row, as getCompletionDateString already sampled the date per row before this epic, so an N-row counted close that straddles a minute boundary can stamp rows a minute apart. Each row's minute is still its own true write minute on its own close date, so impact is negligible; thread one clock from the counted loop (src/150-plugin-commands.js) if strict one-sample-per-gesture (decisions:task-log-entries-are-stamped-at-write, extended to companions by the y6 plan) should cover multi-row gestures. The Rust multi-row writers (y6.9/y6.10) face the same choice.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-y6.1](bob-cli-y6.1.md) | Stop Task Split and promote leaking inline fields | ✓ closed | small | 2026-12-14 | 1 | 2 |
 | [bob-cli-y6.10](bob-cli-y6.10.md) | Rust writers stamp witnessed closes | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
-| [bob-cli-y6.11](bob-cli-y6.11.md) | Plugin writers stamp witnessed births and closes | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
+| [bob-cli-y6.11](bob-cli-y6.11.md) | Plugin writers stamp witnessed births and closes | ✓ closed | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.12](bob-cli-y6.12.md) | Notes in the birth minute stay unstamped | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.2](bob-cli-y6.2.md) | One Rust close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.3](bob-cli-y6.3.md) | One JS close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 2 |
@@ -49,8 +57,8 @@ flowchart TD
     n0["bob-cli-y6: Task birth and close minutes [in_progress]"]
     n1["bob-cli-y6.1: Stop Task Split and promote leaking inline fields [closed]"]
     n2["bob-cli-y6.10: Rust writers stamp witnessed closes [in_progress]"]
-    n3["bob-cli-y6.11: Plugin writers stamp witnessed births and closes [in_progress]"]
-    n4["bob-cli-y6.11.1: Plugin writers stamp witnessed births and closes [in_progress]"]
+    n3["bob-cli-y6.11: Plugin writers stamp witnessed births and closes [closed]"]
+    n4["bob-cli-y6.11.1: Plugin writers stamp witnessed births and closes [closed]"]
     n5["bob-cli-y6.11.1.1: Plugin births write created_at [closed]"]
     n6["bob-cli-y6.11.1.2: Local close writers write and strip closed_at [closed]"]
     n7["bob-cli-y6.11.1.3: Tasks-command closes gain closed_at [closed]"]
@@ -123,7 +131,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md) | [bob-cli-y6.11.1.1](bob-cli-y6.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md) | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md) | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.2/README.md) | [bob-cli-y6.2](bob-cli-y6.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 2 |
@@ -168,6 +176,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@ef888b1`](https://github.com/bobs-org/bob-plugins/commit/ef888b18da387851e207cfa608fe908b485dbc8e) | feat(tasks): stamp witnessed close minutes from plugin local close writers | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2026-12-15 02:02:06 EST |
 | bob-cli | [`d1f1583`](https://github.com/bobs-org/bob-cli/commit/d1f1583a62820e6ef263d58e2066f86b51ac16f1) | docs(task-instants): list the Tasks-command closes that stamp closed\_at | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:31:31 EST |
 | bob-plugins | [`bob-plugins@be30386`](https://github.com/bobs-org/bob-plugins/commit/be3038677ce38ee83370befc01a887f89fab4452) | feat(tasks): stamp witnessed close minutes after Tasks set-status commands | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:32:18 EST |
+| bob-cli--plans | [`bob-cli--plans@3fca9a5`](https://github.com/bobs-org/bob-cli--plans/commit/3fca9a5edf8560428c8a017d34bfb84ae2f2db4d) | chore(plans): mark plugin\_instant\_writers done after landing bob-cli-y6.11.1 | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 2026-12-15 02:48:37 EST |
 
 <!-- sase:referenced-by:start -->
 
