@@ -51,8 +51,10 @@ merged-outline: capability-gated Outline that paints headings, coverage states, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y7.3][1] | Check whether the merged-outline phase is concurrently editing the same plugin fragments | 1 |
 | read-by | [agent:bob-cli-y7.5][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y7.6][3] | Need sibling phases' close notes to learn what landed and what align-sheet builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
 
 <!-- sase:referenced-by:end -->

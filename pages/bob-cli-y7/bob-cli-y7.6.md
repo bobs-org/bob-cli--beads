@@ -45,7 +45,9 @@ align-sheet: keyboard-first Align sheet driving bob prose align, the gB mapping,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y7.5][1] | Check whether align-sheet phase landed gB/Align before describing them in glossary | 2 |
+| read-by | [agent:bob-cli-y7.6][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -47,9 +47,11 @@ align-model: add heading levels to PostOutline, a pure align planner beside matc
 | read-by | [agent:bob-cli-y7.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y7.2][2] | Check what align-model landed for align-cli to build on | 1 |
 | read-by | [agent:bob-cli-y7.5][3] | Read handoff notes from prerequisite phases for merged outline | 1 |
+| read-by | [agent:bob-cli-y7.6][4] | Need align-cli/align-model close notes for the bob prose align JSON contract | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
 
 <!-- sase:referenced-by:end -->
