@@ -27,11 +27,22 @@ js-close-helper: do the same consolidation in bob-plugins for the status-cycler 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e805ab2`](https://github.com/bobs-org/bob-cli/commit/e805ab23cb1e9ef141a4b79dddfc424f8a2224ff) | docs(relations): name the plugins' close-field twin as the Done writer | [bob-cli-y6.3](bob-cli-y6.3.md) | 2026-12-14 20:45:53 EST |
-| bob-plugins | [`bob-plugins@2c8f088`](https://github.com/bobs-org/bob-plugins/commit/2c8f088331c1421847a8ff77b49e736247374ba8) | refactor(plugins): route task close dates through one shared twin | [bob-cli-y6.3](bob-cli-y6.3.md) | 2026-12-14 20:46:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md
+
+<!-- sase:referenced-by:end -->
