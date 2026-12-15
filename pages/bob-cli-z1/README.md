@@ -27,7 +27,7 @@ A requirement added to a task after the task's own creation session stores one t
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-z1.1](bob-cli-z1.1.md) | One semantic key text for req rows | ✓ closed | small | 2026-12-15 | 1 | 1 |
+| [bob-cli-z1.1](bob-cli-z1.1.md) | One semantic key text for req rows | ✓ closed | small | 2026-12-15 | 1 | 2 |
 | [bob-cli-z1.2](bob-cli-z1.2.md) | Req-mode resolver, gate, vectors, and docs | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z1.3](bob-cli-z1.3.md) | Clean every Rust reader and add additive JSON | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z1.4](bob-cli-z1.4.md) | The Obsidian renderer | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -68,7 +68,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-z1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md) | [bob-cli-z1.1](bob-cli-z1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md) | [bob-cli-z1.1](bob-cli-z1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-z1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.2/README.md) | [bob-cli-z1.2](bob-cli-z1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-z1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md) | [bob-cli-z1.3](bob-cli-z1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 0 |
@@ -82,3 +82,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`93f8d2b`](https://github.com/bobs-org/bob-cli/commit/93f8d2b090915265e12a23bcaba46f40ec5507a8) | fix(reqs): key req rows by one semantic text so close card and carry agree | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:23 EST |
+| bob-plugins | [`bob-plugins@dc823b0`](https://github.com/bobs-org/bob-plugins/commit/dc823b072ebb0170c3c1b9732815d6659f263f82) | fix(reqs): key req rows by one semantic text in every twin | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:59 EST |
