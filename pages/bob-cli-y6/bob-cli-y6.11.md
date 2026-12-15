@@ -18,7 +18,7 @@ js-instant-writers: apply the same witness rule to every bob-plugins birth and c
 ## Dependencies
 
 - **Depends on:** [bob-cli-y6.1](bob-cli-y6.1.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y6.12](bob-cli-y6.12.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.12](bob-cli-y6.12.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.3](bob-cli-y6.3.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.8](bob-cli-y6.8.md) ✓ · ⧖ 2026-12-14
 

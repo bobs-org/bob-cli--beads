@@ -14,13 +14,13 @@ rust-close-writers: write `closed_at` through the pair helper for every witnesse
 ## Dependencies
 
 - **Depends on:** [bob-cli-y6.2](bob-cli-y6.2.md) ✓ · ⧖ 2026-12-14
-- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ○ · ⧖ 2026-12-14
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10/README.md) | [bob-cli-y6.10](bob-cli-y6.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.10.md) | [bob-cli-y6.10](bob-cli-y6.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

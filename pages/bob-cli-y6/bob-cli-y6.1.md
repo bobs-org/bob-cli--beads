@@ -20,7 +20,7 @@ split-leak: fix READY bug bob-cli-xy in the Rust and JS Task Split twins and the
 ## Dependencies
 
 - **Blocks:** [bob-cli-y6.11](bob-cli-y6.11.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ○ · ⧖ 2026-12-14
 
 ## Agents
 
