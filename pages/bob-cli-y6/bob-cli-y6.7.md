@@ -13,7 +13,7 @@ js-instant-readers: add the bob-plugins `taskInstants` twin and companion-aware 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.8](bob-cli-y6.8.md) ◐ · ⧖ 2026-12-14
 
 ## Agents

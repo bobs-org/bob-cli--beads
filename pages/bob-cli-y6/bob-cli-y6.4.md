@@ -34,3 +34,15 @@ dql-datetime: make `bob query` treat `YYYY-MM-DDTHH:MM` values as real DateTimes
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8b37b71`](https://github.com/bobs-org/bob-cli/commit/8b37b7140fb70022ed87992d8b9200effc926981) | feat(query): type minute datetimes like Dataview in native DQL | [bob-cli-y6.4](bob-cli-y6.4.md) | 2026-12-14 21:42:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.4/README.md
+
+<!-- sase:referenced-by:end -->

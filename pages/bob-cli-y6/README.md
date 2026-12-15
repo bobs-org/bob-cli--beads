@@ -22,7 +22,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 | [bob-cli-y6.2](bob-cli-y6.2.md) | One Rust close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.3](bob-cli-y6.3.md) | One JS close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.4](bob-cli-y6.4.md) | Native DQL datetime typing parity | ✓ closed | medium | 2026-12-14 | 1 | 1 |
-| [bob-cli-y6.5](bob-cli-y6.5.md) | Instant contract, shared vectors, and Rust readers | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
+| [bob-cli-y6.5](bob-cli-y6.5.md) | Instant contract, shared vectors, and Rust readers | ✓ closed | large | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.6](bob-cli-y6.6.md) | Rust lints, tidy repair, and additive JSON | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.7](bob-cli-y6.7.md) | JS instant resolver and placement twin | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.8](bob-cli-y6.8.md) | Date marks show today's minute | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
@@ -40,7 +40,7 @@ flowchart TD
     n5["bob-cli-y6.2: One Rust close-field pair helper [closed]"]
     n6["bob-cli-y6.3: One JS close-field pair helper [closed]"]
     n7["bob-cli-y6.4: Native DQL datetime typing parity [closed]"]
-    n8["bob-cli-y6.5: Instant contract, shared vectors, and Rust readers [in_progress]"]
+    n8["bob-cli-y6.5: Instant contract, shared vectors, and Rust readers [closed]"]
     n9["bob-cli-y6.6: Rust lints, tidy repair, and additive JSON [in_progress]"]
     n10["bob-cli-y6.7: JS instant resolver and placement twin [in_progress]"]
     n11["bob-cli-y6.8: Date marks show today's minute [in_progress]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.2/README.md) | [bob-cli-y6.2](bob-cli-y6.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.4/README.md) | [bob-cli-y6.4](bob-cli-y6.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.5.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.5.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8/README.md) | [bob-cli-y6.8](bob-cli-y6.8.md) | 0 |
@@ -98,6 +98,7 @@ flowchart TD
 | bob-cli | [`32b6a89`](https://github.com/bobs-org/bob-cli/commit/32b6a8922c1b2569a66001f584acdf9ce8169240) | refactor(tasks): route every close-date write through one pair helper | [bob-cli-y6.2](bob-cli-y6.2.md) | 2026-12-14 20:55:43 EST |
 | bob-cli | [`1e287d8`](https://github.com/bobs-org/bob-cli/commit/1e287d8fc9514125b787b85603621ed9ace500de) | fix(split): keep inline fields out of a split task's title, ID, and alias | [bob-cli-y6.1](bob-cli-y6.1.md) | 2026-12-14 21:14:48 EST |
 | bob-cli | [`8b37b71`](https://github.com/bobs-org/bob-cli/commit/8b37b7140fb70022ed87992d8b9200effc926981) | feat(query): type minute datetimes like Dataview in native DQL | [bob-cli-y6.4](bob-cli-y6.4.md) | 2026-12-14 21:42:56 EST |
+| bob-cli | [`129c423`](https://github.com/bobs-org/bob-cli/commit/129c42320fd45d5e3bbf42dfc75348a02aed1008) | feat(tasks): add the task-instants contract, shared vectors, and Rust readers | [bob-cli-y6.5](bob-cli-y6.5.md) | 2026-12-14 22:14:54 EST |
 
 <!-- sase:referenced-by:start -->
 

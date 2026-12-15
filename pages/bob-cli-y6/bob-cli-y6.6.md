@@ -13,7 +13,7 @@ rust-instant-surfaces: add the companion lints, let `bob task tidy` repair compa
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
