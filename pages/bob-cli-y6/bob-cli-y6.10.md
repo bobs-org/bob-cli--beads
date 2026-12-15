@@ -14,7 +14,7 @@ rust-close-writers: write `closed_at` through the pair helper for every witnesse
 ## Dependencies
 
 - **Depends on:** [bob-cli-y6.2](bob-cli-y6.2.md) ✓ · ⧖ 2026-12-14
-- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ○ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

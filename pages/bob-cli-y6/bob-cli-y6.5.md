@@ -25,7 +25,7 @@ instant-contract: write the companion storage/validity/display contract and shar
 
 - **Blocks:** [bob-cli-y6.6](bob-cli-y6.6.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.7](bob-cli-y6.7.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ○ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

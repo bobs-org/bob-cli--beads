@@ -30,3 +30,15 @@ close-pair-minute: make the task_close_fields pair helper strip every closed_at 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5d567bb`](https://github.com/bobs-org/bob-cli/commit/5d567bb966e1803fadfd4cdeefd3bda123d1d985) | feat(tasks): place witnessed closed\_at minutes in the close-field pair | [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) | 2026-12-15 06:06:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.10.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.1/README.md
+
+<!-- sase:referenced-by:end -->

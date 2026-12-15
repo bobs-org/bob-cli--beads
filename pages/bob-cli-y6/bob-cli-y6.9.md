@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-y6](README.md) / bob-cli-y6.9
 
-**Status:** ○ open · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6r.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6r.plan.md) · **Assignee:** `bob-cli-y6.9` · **Size:** large
-**Created:** 2026-12-14 20:23:42 EST
+**Created:** 2026-12-14 20:23:42 EST · **Closed:** 2026-12-15 06:53:31 EST
 **Plan:** [202612/task\_birth\_close\_minutes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_birth_close_minutes.md)
 
 ## Previously Closed
@@ -36,6 +36,8 @@ Failure evidence: Commit finalizer failed: dirty work vanished without an attrib
 Evidence locations: /home/bryan/.sase/projects/gh_bobs-org__bob-cli/artifacts/ace-run/202612/15/20261215005213.
 Bead: bob-cli-y6.9
 Close event: bob-cli-y6:000106:issue_closed:bob-cli-y6.9:2223600aa91d76d7ff14e72eb4c8e70b91c1bedf56296887e6e9a42e9ceb9d0d
+
+[2026-12-15T11:53:44Z · bob-cli-y6.9.1.land] Re-verified by the bob-cli-y6.9.1 re-land: the child epic's close auto-closed this phase again. rust-birth-writers scope is still met at HEAD 2a10fd6b. Later landings consume this phase's companions without conflict: y6.12's note gate reads the birth minute through task_instants, and y6.10.1.1's close pair uses the same place_instant. just check exit 0 (15892 passed, 0 failed). Fresh-build smoke test confirmed capture/%f births stamp and recurring lines stay date-only. Plan plan:202612/rust_birth_writers.md is now status: done.
 
 ## Dependencies
 

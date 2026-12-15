@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-y6.9](bob-cli-y6.9.md) / bob-cli-y6.9.1
 
-**Status:** ○ open · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.9.md) · **Assignee:** `bob-cli-y6.9.1.land`
-**Created:** 2026-12-15 00:50:20 EST
+**Created:** 2026-12-15 00:50:20 EST · **Closed:** 2026-12-15 06:53:31 EST
 **Plan:** [202612/rust\_birth\_writers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md)
 
 ## Previously Closed
@@ -51,17 +51,20 @@ Evidence locations: /home/bryan/.sase/projects/gh_bobs-org__bob-cli/artifacts/ac
 Bead: bob-cli-y6.9.1
 Close event: bob-cli-y6.9.1:000035:issue_closed:bob-cli-y6.9.1:82aaf4782d479f06082dbeeccd3d1b5688685902aabd5723003e049e7fbf5cad
 
+[2026-12-15T11:53:31Z · bob-cli-y6.9.1.land] Re-land after the first landing's stitch failed (main commit 749f0383 landed; only the plans-repo status: done edit vanished). Step 1 re-verified: all three phases closed (y6.9.1.1 b779151f, y6.9.1.2 7751698e, y6.9.1.3 840f9e6a) with every note addressed per land note #1; source still matches plan:202612/rust_birth_writers.md (task_instants::stamp_birth is the one placement path; capture/project-note/Task Split/req carry/ref create/book births take one gesture clock; Keep uses Keep's instant; gmail, recurring lines, scans, drains, reopens, promotions stay date-only). Step 2 integration since the first landing: c4aed87a (y6.12 note-stamp gate) reads the owner's birth via task_instants(...).created.minute, consuming this epic's companions with no duplicate parser; 5d567bb9 (y6.10.1.1 close pair) places closed_at through the same place_instant and its golden tests cover born lines carrying created_at plus a close minute; 8f8f0dfc and 2a10fd6b docs replayed capture bytes against the current binary (companions shown). No conflicts or duplication found, so no further edits were needed. Gates at HEAD 2a10fd6b: just check exit 0 (15892 passed, 0 failed). Smoke test on a fresh build (BOB_NOW=2026-12-15 06:30:12, TZ=America/New_York): plain capture got [created_at:: 2026-12-15T06:30] [created::2026-12-15], %f put it between [fresh::] and [created::], [repeat:: every day] stayed date-only, and bob task tidy found 0 repairs. (A first smoke run used a stale Dec 7 target/debug/bob outside CARGO_TARGET_DIR; that was ignored.) Follow-up triage is unchanged from note #1: bob-cli-yf (bench_capture A/B noise) filed; the duplicate #[test] and the capture-syntax doc gap fixed in 749f0383; DISCOVERED ISSUE notes on bob-cli-y6 for the bob-plugins task_split SP70-SP74 input.now copy and for the capture ref-job/Keep-link reading-task minute decision; a docs bob-task fence minute renderer was declined (cards are not byte claims). epic-symbols: none.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`749f038`](https://github.com/bobs-org/bob-cli/commit/749f0383383c99e8d24eb2de752adff0e69f1eb5) | test(agents): pin a capture-born birth minute through bob agents bind | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 05:07:03 EST |
+| bob-cli--plans | [`bob-cli--plans@c01e1ce`](https://github.com/bobs-org/bob-cli--plans/commit/c01e1ce04f3f4201d8ab0b8a645244254031f5ea) | chore(plans): mark rust\_birth\_writers done after bob-cli-y6.9.1 lands | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 06:54:23 EST |
 
 <!-- sase:referenced-by:start -->
 

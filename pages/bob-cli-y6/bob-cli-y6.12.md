@@ -18,7 +18,7 @@ note-stamp-gate: add one shared gate (Rust + JS twins, shared vectors) so captur
 ## Dependencies
 
 - **Depends on:** [bob-cli-y6.11](bob-cli-y6.11.md) ✓ · ⧖ 2026-12-14
-- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ○ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
