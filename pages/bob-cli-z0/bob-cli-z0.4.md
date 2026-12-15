@@ -23,7 +23,7 @@ source_sets: tag SourceStore reads as content or lookup. Capture a note's source
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.5](bob-cli-z0.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.5](bob-cli-z0.5.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

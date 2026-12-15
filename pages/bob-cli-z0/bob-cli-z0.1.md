@@ -43,8 +43,10 @@ git_root_guard: implement and close bead bob-cli-yx. Require the canonical vault
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.3][3] | Precedent: how z0.1 closed and handled bob-cli-yx | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
 
 <!-- sase:referenced-by:end -->
