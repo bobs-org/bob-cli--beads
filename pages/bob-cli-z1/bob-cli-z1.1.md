@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-z1](README.md) / bob-cli-z1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.9f.plan` · **Assignee:** `bob-cli-z1.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9f.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9f.plan.md) · **Assignee:** `bob-cli-z1.1` · **Size:** small
 **Created:** 2026-12-15 13:16:31 EST · **Closed:** 2026-12-15 14:23:13 EST
 **Plan:** [202612/req\_birth\_minutes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/req_birth_minutes.md)
 
@@ -19,7 +19,20 @@ req-row-identity: fix the pre-existing close-card vs carry row-key mismatch with
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z1.2](bob-cli-z1.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z1.2](bob-cli-z1.2.md) ✓ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-z1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md) | [bob-cli-z1.1](bob-cli-z1.1.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`93f8d2b`](https://github.com/bobs-org/bob-cli/commit/93f8d2b090915265e12a23bcaba46f40ec5507a8) | fix(reqs): key req rows by one semantic text so close card and carry agree | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:23 EST |
+| bob-plugins | [`bob-plugins@dc823b0`](https://github.com/bobs-org/bob-plugins/commit/dc823b072ebb0170c3c1b9732815d6659f263f82) | fix(reqs): key req rows by one semantic text in every twin | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:59 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -29,6 +42,6 @@ req-row-identity: fix the pre-existing close-card vs carry row-key mismatch with
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md
 
 <!-- sase:referenced-by:end -->
