@@ -36,3 +36,15 @@ source_sets: tag SourceStore reads as content or lookup. Capture a note's source
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3ff7cf4`](https://github.com/bobs-org/bob-cli/commit/3ff7cf468d2d9430b2c7f1fc26499dc594927bcf) | feat(snapshots): capture note source sets and verify prints from kept bytes | [bob-cli-z0.4](bob-cli-z0.4.md) | 2026-12-15 11:43:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z0.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
+
+<!-- sase:referenced-by:end -->

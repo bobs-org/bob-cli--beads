@@ -15,7 +15,7 @@ snapshot_history: add eligibility with teaching refusals and derived per-subject
 
 - **Blocks:** [bob-cli-z0.10](bob-cli-z0.10.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.11](bob-cli-z0.11.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-z0.2](bob-cli-z0.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.2](bob-cli-z0.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.5](bob-cli-z0.5.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.7](bob-cli-z0.7.md) ◐ · ⧖ 2026-12-15
 
