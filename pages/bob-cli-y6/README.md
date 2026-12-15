@@ -122,7 +122,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.11.md) | [bob-cli-y6.11](bob-cli-y6.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md) | [bob-cli-y6.11.1.1](bob-cli-y6.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md) | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-y6.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md) | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md) | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.2/README.md) | [bob-cli-y6.2](bob-cli-y6.2.md) | 1 |
@@ -167,6 +167,7 @@ flowchart TD
 | bob-cli | [`62d3659`](https://github.com/bobs-org/bob-cli/commit/62d36598726aff2f16029ba242f7c71f8a90758f) | docs(task-instants): list the plugin local close writers that stamp closed\_at | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2026-12-15 02:01:15 EST |
 | bob-plugins | [`bob-plugins@ef888b1`](https://github.com/bobs-org/bob-plugins/commit/ef888b18da387851e207cfa608fe908b485dbc8e) | feat(tasks): stamp witnessed close minutes from plugin local close writers | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2026-12-15 02:02:06 EST |
 | bob-cli | [`d1f1583`](https://github.com/bobs-org/bob-cli/commit/d1f1583a62820e6ef263d58e2066f86b51ac16f1) | docs(task-instants): list the Tasks-command closes that stamp closed\_at | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:31:31 EST |
+| bob-plugins | [`bob-plugins@be30386`](https://github.com/bobs-org/bob-plugins/commit/be3038677ce38ee83370befc01a887f89fab4452) | feat(tasks): stamp witnessed close minutes after Tasks set-status commands | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:32:18 EST |
 
 <!-- sase:referenced-by:start -->
 
