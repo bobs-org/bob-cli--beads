@@ -41,7 +41,7 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.3](bob-cli-z0.3.md) | A second same-day print never silently replaces a queued PDF | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.5](bob-cli-z0.5.md) | Kept-universe album loader and album-family subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
@@ -63,7 +63,7 @@ flowchart TD
     n10["bob-cli-z0.3: A second same-day print never silently replaces a queued PDF [closed]"]
     n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [closed]"]
     n12["bob-cli-z0.5: Kept-universe album loader and album-family subjects [closed]"]
-    n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [in_progress]"]
+    n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [closed]"]
     n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [in_progress]"]
     n15["bob-cli-z0.8: bob snapshots keep [in_progress]"]
     n16["bob-cli-z0.9: bob ref create keeps a version first for every eligible kind [in_progress]"]
@@ -122,7 +122,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md) | [bob-cli-z0.3](bob-cli-z0.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md) | [bob-cli-z0.5](bob-cli-z0.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
@@ -137,6 +137,7 @@ flowchart TD
 | bob-cli | [`855d292`](https://github.com/bobs-org/bob-cli/commit/855d292bd5d4a07bd71e5f29772b91eec0896637) | feat(snapshots): extract a shared write-once version store with a legacy prose union reader | [bob-cli-z0.2](bob-cli-z0.2.md) | 2026-12-15 11:51:56 EST |
 | bob-cli | [`5b33adc`](https://github.com/bobs-org/bob-cli/commit/5b33adc464dcc2d62359a79ef85913ef9989b674) | fix(ref): never silently replace a queued same-day snapshot PDF | [bob-cli-z0.3](bob-cli-z0.3.md) | 2026-12-15 12:03:06 EST |
 | bob-cli | [`36c7ed8`](https://github.com/bobs-org/bob-cli/commit/36c7ed81cd36eeb8462034ef77cf8a0835a4c780) | feat(snapshots): keep an album as one subject and print it from kept files only | [bob-cli-z0.5](bob-cli-z0.5.md) | 2026-12-15 13:28:12 EST |
+| bob-cli | [`6a4dbb6`](https://github.com/bobs-org/bob-cli/commit/6a4dbb6764055ba8fd9a5375ae19737d487da157) | feat(snapshots): add eligibility, derived history, live drift, and read-only bob snapshots list/show/check | [bob-cli-z0.6](bob-cli-z0.6.md) | 2026-12-15 15:50:32 EST |
 
 <!-- sase:referenced-by:start -->
 

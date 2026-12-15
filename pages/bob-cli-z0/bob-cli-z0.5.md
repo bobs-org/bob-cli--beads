@@ -24,7 +24,7 @@ album_bundle: split load_album_edition into live discovery and pure assembly fro
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.4](bob-cli-z0.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.6](bob-cli-z0.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.6](bob-cli-z0.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

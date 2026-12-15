@@ -19,7 +19,7 @@ snapshot_store: extract publish, lock, verify, damage, doctor, and Git-rule code
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.6](bob-cli-z0.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.6](bob-cli-z0.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

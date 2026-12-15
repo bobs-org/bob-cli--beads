@@ -13,7 +13,7 @@ reading_copy: generalize create_prose_reading_copy to print any (version, target
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z0.6](bob-cli-z0.6.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.6](bob-cli-z0.6.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

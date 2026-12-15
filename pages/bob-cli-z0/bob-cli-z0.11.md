@@ -15,7 +15,7 @@ snapshot_recover: add `bob snapshots recover NOTE [-w]`, which keeps the text of
 
 - **Depends on:** [bob-cli-z0.1](bob-cli-z0.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-z0.6](bob-cli-z0.6.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.6](bob-cli-z0.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
