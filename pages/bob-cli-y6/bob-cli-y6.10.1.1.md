@@ -17,7 +17,7 @@ close-pair-minute: make the task_close_fields pair helper strip every closed_at 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

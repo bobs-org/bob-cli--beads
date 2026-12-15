@@ -13,7 +13,7 @@ project-merge-close-minutes: give `bob projects cancel` and every project-cancel
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

@@ -40,7 +40,7 @@ split-keep-births: stamp Task Split and Close Card req-carry births from the ges
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.9.1.2][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-y6.9.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-y6.9.1.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md
