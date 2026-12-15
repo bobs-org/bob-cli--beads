@@ -1,0 +1,133 @@
+# Bead: bob-cli-z0 — Universal note snapshots: one archive-first engine for every note Bob prints
+
+[Bead Pages](../README.md) / bob-cli-z0
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6v.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6v.plan.md) · **Assignee:** `bob-cli-z0.land`
+**Created:** 2026-12-15 10:32:48 EST
+**Plan:** [202612/universal\_note\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
+
+<!-- sase:links:end -->
+
+## Description
+
+`gs` (or `bob snapshots keep`) on any eligible note (prose, album, track, record, project, area, notebook, or ordinary note) keeps the exact bytes of everything its print reads before printing a reading copy from those bytes. Every eligible card shows that history in one Snapshots cabinet, and an album keeps one history for its album, track, and record prints.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
+| [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.15](bob-cli-z0.15.md) | Contents-first version sheet and the Ref Card Printed-from strip | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.2](bob-cli-z0.2.md) | Shared write-once version store with a legacy prose union reader | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.3](bob-cli-z0.3.md) | A second same-day print never silently replaces a queued PDF | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.5](bob-cli-z0.5.md) | Kept-universe album loader and album-family subjects | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-z0: Universal note snapshots: one archive-first engine for every note Bob prints [in_progress]"]
+    n1["bob-cli-z0.1: Vault Git writes never escape to an enclosing repository [closed]"]
+    n2["bob-cli-z0.10: Kind-aware bob snapshots diff [in_progress]"]
+    n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [in_progress]"]
+    n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [in_progress]"]
+    n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
+    n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [in_progress]"]
+    n7["bob-cli-z0.15: Contents-first version sheet and the Ref Card Printed-from strip [in_progress]"]
+    n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [in_progress]"]
+    n9["bob-cli-z0.2: Shared write-once version store with a legacy prose union reader [in_progress]"]
+    n10["bob-cli-z0.3: A second same-day print never silently replaces a queued PDF [in_progress]"]
+    n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [in_progress]"]
+    n12["bob-cli-z0.5: Kept-universe album loader and album-family subjects [in_progress]"]
+    n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [in_progress]"]
+    n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [in_progress]"]
+    n15["bob-cli-z0.8: bob snapshots keep [in_progress]"]
+    n16["bob-cli-z0.9: bob ref create keeps a version first for every eligible kind [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n0 --> n14
+    n0 --> n15
+    n0 --> n16
+    n1 -.-> n3
+    n1 -.-> n10
+    n1 -.-> n15
+    n2 -.-> n7
+    n3 -.-> n8
+    n4 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n8
+    n6 -.-> n7
+    n7 -.-> n8
+    n9 -.-> n13
+    n10 -.-> n15
+    n11 -.-> n12
+    n12 -.-> n13
+    n13 -.-> n2
+    n13 -.-> n3
+    n13 -.-> n14
+    n14 -.-> n15
+    n15 -.-> n4
+    n15 -.-> n16
+    n16 -.-> n8
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-z0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md) | [bob-cli-z0.1](bob-cli-z0.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md) | [bob-cli-z0.15](bob-cli-z0.15.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md) | [bob-cli-z0.2](bob-cli-z0.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md) | [bob-cli-z0.3](bob-cli-z0.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md) | [bob-cli-z0.5](bob-cli-z0.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`72ba354`](https://github.com/bobs-org/bob-cli/commit/72ba35417effcde9eac8816cd1f4ef6a4f2ae9c9) | fix(vault-git): never commit, sync, or intake into a repository that encloses the vault | [bob-cli-z0.1](bob-cli-z0.1.md) | 2026-12-15 11:11:03 EST |
