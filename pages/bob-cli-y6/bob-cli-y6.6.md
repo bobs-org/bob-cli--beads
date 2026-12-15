@@ -29,4 +29,10 @@ rust-instant-surfaces: add the companion lints, let `bob task tidy` repair compa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`644e50e`](https://github.com/bobs-org/bob-cli/commit/644e50ec877c549142ac31e923b4f51e6a2d980a) | feat(tasks): lint, tidy, and report task birth and close minutes | [bob-cli-y6.6](bob-cli-y6.6.md) | 2026-12-14 23:46:01 EST |
