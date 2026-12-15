@@ -46,13 +46,14 @@ Land phase tag-directive-grammar of epic bob-cli-yz as four single-agent phases 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-yz.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md) | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-yz.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md) | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a3bef54`](https://github.com/bobs-org/bob-cli/commit/a3bef545ddf50bfd07f14d2bf203ab97950fc049) | fix(capture): name the typed off spelling in %o:on clock conflicts | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 2026-12-15 15:54:41 EST |
+| bob-cli--plans | [`bob-cli--plans@211f71e`](https://github.com/bobs-org/bob-cli--plans/commit/211f71e32e7657dbd5f2f5ebff97240d8eb35f7d) | chore(plans): mark percent\_o\_grammar\_50 done after bob-cli-yz.2.1 landed | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 2026-12-15 15:55:21 EST |
 
 <!-- sase:referenced-by:start -->
 
