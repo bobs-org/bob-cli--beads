@@ -20,7 +20,7 @@ align-cli: preview-by-default command with per-item action overrides, a guarded 
 ## Dependencies
 
 - **Depends on:** [bob-cli-y7.1](bob-cli-y7.1.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y7.5](bob-cli-y7.5.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y7.5](bob-cli-y7.5.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
@@ -33,3 +33,15 @@ align-cli: preview-by-default command with per-item action overrides, a guarded 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d68a131`](https://github.com/bobs-org/bob-cli/commit/d68a131d785de0475917a75cd49b0ca0e6f8fcc6) | feat(prose): align an album's sections with its note's headings | [bob-cli-y7.2](bob-cli-y7.2.md) | 2026-12-14 22:49:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y7.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.2/README.md
+
+<!-- sase:referenced-by:end -->

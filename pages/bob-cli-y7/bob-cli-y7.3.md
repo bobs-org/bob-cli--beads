@@ -22,13 +22,19 @@ heading-parity: make beatsHeadingWords byte-identical to Rust heading_words, tes
 ## Dependencies
 
 - **Depends on:** [bob-cli-y7.1](bob-cli-y7.1.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y7.5](bob-cli-y7.5.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y7.5](bob-cli-y7.5.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@da008a7`](https://github.com/bobs-org/bob-plugins/commit/da008a70a5caf3b3b77184e28e745425fcd7243f) | fix(beats): read heading words exactly as bob does | [bob-cli-y7.3](bob-cli-y7.3.md) | 2026-12-14 21:49:45 EST |
 
 <!-- sase:referenced-by:start -->
 

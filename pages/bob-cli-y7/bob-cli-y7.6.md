@@ -13,7 +13,7 @@ align-sheet: keyboard-first Align sheet driving bob prose align, the gB mapping,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y7.5](bob-cli-y7.5.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y7.5](bob-cli-y7.5.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
