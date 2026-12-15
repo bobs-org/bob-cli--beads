@@ -175,7 +175,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md) | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md) | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 2 |
 
 ## Commits
 
@@ -217,6 +217,7 @@ flowchart TD
 | bob-cli | [`c1cbd7b`](https://github.com/bobs-org/bob-cli/commit/c1cbd7b8253f146214cc38053e71597d2f95468e) | docs: show closed\_at in capture-syntax close examples and drop a phantom witness-table writer | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:03 EST |
 | bob-cli--plans | [`bob-cli--plans@9d5a016`](https://github.com/bobs-org/bob-cli--plans/commit/9d5a0162a32bce55d22868e23edb5fe35da59565) | chore(plans): mark rust\_close\_writers done after the bob-cli-y6.10.1 landing | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:55 EST |
 | bob-plugins | [`bob-plugins@3644128`](https://github.com/bobs-org/bob-plugins/commit/3644128e6e0d7087e977e349a5bfb23aff5592d3) | fix(tasks): pin split birth minutes and keep companions out of Pomodoro clock labels | [bob-cli-y6](README.md) | 2026-12-15 09:17:38 EST |
+| bob-cli--plans | [`bob-cli--plans@9d40fba`](https://github.com/bobs-org/bob-cli--plans/commit/9d40fba7eeb4f7861b30034ad085a36d2410daf4) | chore(plans): mark task\_birth\_close\_minutes done after bob-cli-y6 landed | [bob-cli-y6](README.md) | 2026-12-15 09:18:28 EST |
 
 <!-- sase:referenced-by:start -->
 
