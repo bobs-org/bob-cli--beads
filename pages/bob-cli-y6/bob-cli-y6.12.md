@@ -24,13 +24,14 @@ note-stamp-gate: add one shared gate (Rust + JS twins, shared vectors) so captur
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c4aed87`](https://github.com/bobs-org/bob-cli/commit/c4aed87ad94afc80f7508ef21754067236db23bc) | feat(capture)!: leave notes filed in their task's birth minute unstamped | [bob-cli-y6.12](bob-cli-y6.12.md) | 2026-12-15 05:41:23 EST |
+| bob-plugins | [`bob-plugins@1b03da7`](https://github.com/bobs-org/bob-plugins/commit/1b03da71532d1de351ce5cd170e7b725a97a647b) | feat(tasks): leave notes finished in their task's birth minute unstamped | [bob-cli-y6.12](bob-cli-y6.12.md) | 2026-12-15 05:42:17 EST |
 
 <!-- sase:referenced-by:start -->
 
