@@ -34,7 +34,7 @@ A requirement added to a task after the task's own creation session stores one t
 | [bob-cli-z1.3](bob-cli-z1.3.md) | Clean every Rust reader and add additive JSON | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z1.4](bob-cli-z1.4.md) | The Obsidian renderer | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z1.5](bob-cli-z1.5.md) | Rust writers for capture and merge | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-z1.6](bob-cli-z1.6.md) | o/O scaffold and dash-bracket assist | ✓ closed | medium | 2026-12-15 | 1 | 1 |
+| [bob-cli-z1.6](bob-cli-z1.6.md) | o/O scaffold and dash-bracket assist | ✓ closed | medium | 2026-12-15 | 1 | 2 |
 | [bob-cli-z1.7](bob-cli-z1.7.md) | Ctrl+\] translation and promotion strip | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
 ## Lineage
@@ -75,7 +75,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-z1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md) | [bob-cli-z1.3](bob-cli-z1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md) | [bob-cli-z1.5](bob-cli-z1.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.land/README.md) | [bob-cli-z1](README.md) | 0 |
 
@@ -89,6 +89,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@0e453ee`](https://github.com/bobs-org/bob-plugins/commit/0e453ee738465bc9f1f90f42bcca62388ad4c616) | feat(reqs): render the req birth-minute date mark and twin its resolver in every plugin | [bob-cli-z1.4](bob-cli-z1.4.md) | 2026-12-15 16:14:27 EST |
 | bob-cli | [`1ca8a2f`](https://github.com/bobs-org/bob-cli/commit/1ca8a2f5e8c9495086bd1caad1642f6ad18508e1) | feat(reqs): show req birth minutes as additive JSON, clean every req text, and repair them in tidy | [bob-cli-z1.3](bob-cli-z1.3.md) | 2026-12-15 17:09:47 EST |
 | bob-cli | [`2e0f627`](https://github.com/bobs-org/bob-cli/commit/2e0f62770bcaa18c2c2a4abb32c035798b1a38a5) | docs(reqs): document the Obsidian o/O and - \[ req birth-minute writers | [bob-cli-z1.6](bob-cli-z1.6.md) | 2026-12-15 18:07:27 EST |
+| bob-plugins | [`bob-plugins@4d3394b`](https://github.com/bobs-org/bob-plugins/commit/4d3394bd6a862b1e9f7e76b4aa37be14b531debc) | feat(reqs): stamp req birth minutes from o/O scaffolds and the - \[ assist | [bob-cli-z1.6](bob-cli-z1.6.md) | 2026-12-15 18:08:17 EST |
 
 <!-- sase:referenced-by:start -->
 

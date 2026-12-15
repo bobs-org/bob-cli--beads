@@ -33,10 +33,11 @@ req-birth-obsidian-writers: gate o/O req scaffolds on flush with the O-chain cre
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e0f627`](https://github.com/bobs-org/bob-cli/commit/2e0f62770bcaa18c2c2a4abb32c035798b1a38a5) | docs(reqs): document the Obsidian o/O and - \[ req birth-minute writers | [bob-cli-z1.6](bob-cli-z1.6.md) | 2026-12-15 18:07:27 EST |
+| bob-plugins | [`bob-plugins@4d3394b`](https://github.com/bobs-org/bob-plugins/commit/4d3394bd6a862b1e9f7e76b4aa37be14b531debc) | feat(reqs): stamp req birth minutes from o/O scaffolds and the - \[ assist | [bob-cli-z1.6](bob-cli-z1.6.md) | 2026-12-15 18:08:17 EST |
