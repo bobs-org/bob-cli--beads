@@ -13,7 +13,7 @@ capture-close-minutes: pass the capture draft clock as the close minute for `!` 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
