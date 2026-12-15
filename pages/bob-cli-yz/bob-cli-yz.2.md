@@ -45,7 +45,7 @@ tag-directive-grammar: feat(capture)! grammar 50. Add the %o: lexer family, a Ta
 ## Dependencies
 
 - **Depends on:** [bob-cli-yz.1](bob-cli-yz.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.3](bob-cli-yz.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.3](bob-cli-yz.3.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.4](bob-cli-yz.4.md) ✓ · ⧖ 2026-12-15
 
 ## Agents

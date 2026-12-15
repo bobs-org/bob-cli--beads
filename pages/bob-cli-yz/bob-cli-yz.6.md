@@ -13,7 +13,7 @@ tag-chezmoi-catalog: open the chezmoi linked repo with /sase_repo, add the comme
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-yz.3](bob-cli-yz.3.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-yz.3](bob-cli-yz.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

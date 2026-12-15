@@ -39,3 +39,15 @@ tag-menu: feat(capture). A task_tag completion context (opened by %o, %o:, %o;) 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6b7906e`](https://github.com/bobs-org/bob-cli/commit/6b7906e937666ebe1823ded082e2a4ee468cfafa) | feat(capture): open a TAGS completion menu on %o and alias %o; to %o: | [bob-cli-yz.4](bob-cli-yz.4.md) | 2026-12-15 17:59:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-yz.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md
+
+<!-- sase:referenced-by:end -->
