@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-yz.2.1](bob-cli-yz.2.1.md) / bob-cli-yz.2.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-yz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-yz.2.md) · **Assignee:** `bob-cli-yz.2.1.2` · **Size:** medium
-**Created:** 2026-12-15 11:05:37 EST
+**Created:** 2026-12-15 11:05:37 EST · **Closed:** 2026-12-15 13:06:32 EST
 **Plan:** [202612/percent\_o\_grammar\_50.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/percent_o_grammar_50.md)
 
 ## Description
@@ -20,6 +20,8 @@ grammar-break: feat(capture)!, GRAMMAR_REVISION 50, one atomic commit. The %o fa
 [2026-12-15T18:04:15Z · bob-cli-yz.2.1.2] PROPOSED FOLLOW-UP: docs/reference/json-outputs.md sits at its 6000-word reference cap (5999 after grammar 50) — the grammar-50 task-tag contract went mostly into fenced examples plus compatibility.md; docs-and-records or a later docs pass may want to split capture JSON contracts into their own reference page before the next addition
 
 [2026-12-15T18:04:51Z · bob-cli-yz.2.1.2] Verified: just check exit 0 (fmt, clippy gate, every test binary incl. 9942 lib + 5098 cli), just docs-check passes, just docs-gen refreshed docs/reference/cli/capture*.md (grammar 50). Acceptance: capture-parse "Fix it %o:agent" -> grammar 50, task_tag_sigil + task_tag (hue violet, tag #agent), needs []; capture --dry-run "Fix it %o" refuses incomplete_task_tag naming %o:off; capture-parse "Fix it %o" -> needs ["task_tag"] + one info incomplete_task_tag with %o:off rewrite. Byte parity %o:off/%o:agent vs grammar-49 %o/%a pinned in tests/cli/capture/task_tags.rs. bench_capture A/B (release, 15 runs, p50 base->change): parse-plain 7.4->7.4, parse-typed 9.8->10.0, complete-hash 12.3->12.0, complete-colon 168.0->171.7, dry-run-plain 12.0->12.3, dry-run-typed 22.2->22.5 ms. No epic-symbol entries.
+
+[2026-12-15T18:06:32Z · bob-cli-yz.2.1.2] Closed by explicit `sase stitch create -B close` after create_commit landed 485f2589f ("feat(capture)!: replace %o and %a with one %o:<tag> task-tag directive (grammar 50)"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-yz.2.1.2` if more work remains.
 
 ## Dependencies
 
@@ -45,7 +47,9 @@ grammar-break: feat(capture)!, GRAMMAR_REVISION 50, one atomic commit. The %o fa
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.1][1] | Check sibling's state since it's in progress | 1 |
+| read-by | [agent:bob-cli-yz.2.1.2][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md
 
 <!-- sase:referenced-by:end -->
