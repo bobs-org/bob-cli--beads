@@ -14,7 +14,7 @@ merged-outline: capability-gated Outline that paints headings, coverage states, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-y7.2](bob-cli-y7.2.md) ◐ · ⧖ 2026-12-14
-- **Depends on:** [bob-cli-y7.3](bob-cli-y7.3.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y7.3](bob-cli-y7.3.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y7.4](bob-cli-y7.4.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y7.6](bob-cli-y7.6.md) ◐ · ⧖ 2026-12-14
 

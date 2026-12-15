@@ -24,7 +24,7 @@ align-model: add heading levels to PostOutline, a pure align planner beside matc
 ## Dependencies
 
 - **Blocks:** [bob-cli-y7.2](bob-cli-y7.2.md) ◐ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y7.3](bob-cli-y7.3.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y7.3](bob-cli-y7.3.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
@@ -37,3 +37,15 @@ align-model: add heading levels to PostOutline, a pure align planner beside matc
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6cb7d2f`](https://github.com/bobs-org/bob-cli/commit/6cb7d2fbaefaa934adc18a23e4d6b03e14dd8caf) | feat(prose): plan album alignment against the post's headings | [bob-cli-y7.1](bob-cli-y7.1.md) | 2026-12-14 21:31:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y7.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.1/README.md
+
+<!-- sase:referenced-by:end -->
