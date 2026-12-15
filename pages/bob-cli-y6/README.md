@@ -38,7 +38,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 | [bob-cli-y6.4](bob-cli-y6.4.md) | Native DQL datetime typing parity | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.5](bob-cli-y6.5.md) | Instant contract, shared vectors, and Rust readers | ✓ closed | large | 2026-12-14 | 1 | 1 |
 | [bob-cli-y6.6](bob-cli-y6.6.md) | Rust lints, tidy repair, and additive JSON | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
-| [bob-cli-y6.7](bob-cli-y6.7.md) | JS instant resolver and placement twin | ✓ closed | medium | 2026-12-14 | 1 | 1 |
+| [bob-cli-y6.7](bob-cli-y6.7.md) | JS instant resolver and placement twin | ✓ closed | medium | 2026-12-14 | 1 | 2 |
 | [bob-cli-y6.8](bob-cli-y6.8.md) | Date marks show today's minute | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.9](bob-cli-y6.9.md) | Rust writers stamp witnessed births | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 
@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.4/README.md) | [bob-cli-y6.4](bob-cli-y6.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.5.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8/README.md) | [bob-cli-y6.8](bob-cli-y6.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9/README.md) | [bob-cli-y6.9](bob-cli-y6.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 0 |
@@ -116,6 +116,7 @@ flowchart TD
 | bob-cli | [`8b37b71`](https://github.com/bobs-org/bob-cli/commit/8b37b7140fb70022ed87992d8b9200effc926981) | feat(query): type minute datetimes like Dataview in native DQL | [bob-cli-y6.4](bob-cli-y6.4.md) | 2026-12-14 21:42:56 EST |
 | bob-cli | [`129c423`](https://github.com/bobs-org/bob-cli/commit/129c42320fd45d5e3bbf42dfc75348a02aed1008) | feat(tasks): add the task-instants contract, shared vectors, and Rust readers | [bob-cli-y6.5](bob-cli-y6.5.md) | 2026-12-14 22:14:54 EST |
 | bob-cli | [`ff09d64`](https://github.com/bobs-org/bob-cli/commit/ff09d64db79d17f6fa4e4eaf32f9b4229a6b0f37) | docs(tasks): list the bob-plugins task-instant readers in the rollout | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:49:28 EST |
+| bob-plugins | [`bob-plugins@35af585`](https://github.com/bobs-org/bob-plugins/commit/35af58589b819428e0609e6178a5f20f343a255c) | feat(ledger-tools): add the taskInstants twin and companion-aware placement | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:50:11 EST |
 
 <!-- sase:referenced-by:start -->
 
