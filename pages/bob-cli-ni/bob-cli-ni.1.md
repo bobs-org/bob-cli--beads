@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ni](README.md) / bob-cli-ni.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5g.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5g.linker.w0.md) · **Assignee:** `bob-cli-ni.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5g.linker.w0` · **Assignee:** `bob-cli-ni.1` · **Size:** medium
 **Created:** 2026-11-19 10:05:33 EST · **Closed:** 2026-11-19 10:38:47 EST
 **Plan:** [202611/copy\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/copy_chips.md)
 
@@ -25,13 +25,14 @@ grammar: create and register the bob-copy-chips plugin, then build the pure pars
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-ni.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.1/README.md) | [bob-cli-ni.1](bob-cli-ni.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-ni.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.1/README.md) | [bob-cli-ni.1](bob-cli-ni.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@0b38f84`](https://github.com/bobs-org/bob-plugins/commit/0b38f84abee32d5c8b99de85de53b7fac4683ed7) | feat(bob-copy-chips): add plugin scaffold, grammar, and conformance vectors | [bob-cli-ni.1](bob-cli-ni.1.md) | 2026-11-19 11:02:38 EST |
+| chezmoi | [`chezmoi@86597de`](https://github.com/bbugyi200/dotfiles/commit/86597deb9a2b3f3799507ff82e367a035c4683e2) | feat(bob): add bob-copy-chips to the managed plugin list | [bob-cli-ni.1](bob-cli-ni.1.md) | 2026-11-19 11:07:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,6 +42,6 @@ grammar: create and register the bob-copy-chips plugin, then build the pure pars
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ni.1][1] | Check notes for earlier remaining work | 5 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ni.1/README.md
 
 <!-- sase:referenced-by:end -->

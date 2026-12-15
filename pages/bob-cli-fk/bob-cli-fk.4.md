@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fk](README.md) / bob-cli-fk.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c5.md) · **Assignee:** `bob-cli-fk.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c5` · **Assignee:** `bob-cli-fk.4` · **Size:** medium
 **Created:** 2026-11-01 21:42:32 EST · **Closed:** 2026-11-01 23:43:31 EST
 **Plan:** [202611/gcal\_event\_buffers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_event_buffers.md)
 
@@ -44,6 +44,6 @@ agenda-buffers: per-row and chip buffer objects, buffer-aware gap/conflict/start
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fk.4--2][1] | Final scope and note review immediately before phase close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fk.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fk.4.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8f](README.md) / bob-cli-8f.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7y.md) · **Assignee:** `bob-cli-8f.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7y` · **Assignee:** `bob-cli-8f.3` · **Size:** medium
 **Created:** 2026-10-16 10:04:17 EDT · **Closed:** 2026-10-16 12:58:25 EDT
 **Plan:** [202610/refs\_link\_to\_today.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/refs_link_to_today.md)
 
@@ -42,7 +42,7 @@ mac_ui: wire ⌘N through RefsKeyRouter, RefsPanelModel, and RefsPanelController
 | read-by | [agent:bob-cli-8f.3--2][1] | Need the phase scope, design file, notes, and current status after prior monitor failures | 1 |
 | read-by | [agent:bob-cli-8f.land--2][2] | Need refreshed child status and prior follow-up outcomes before normal epic closure | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8f.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8f.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8f.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8f.land.md
 
 <!-- sase:referenced-by:end -->

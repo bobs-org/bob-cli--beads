@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.2.1](bob-cli-a0.2.1.md) / bob-cli-a0.2.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.2.md) · **Assignee:** `bob-cli-a0.2.1.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.2` · **Assignee:** `bob-cli-a0.2.1.5` · **Size:** small
 **Created:** 2026-10-19 19:05:38 EDT · **Closed:** 2026-10-19 20:20:34 EDT
 **Plan:** [202610/docs\_toolchain.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/docs_toolchain.md)
 
@@ -40,6 +40,6 @@ authoring: finish Writing docs and Build each repo, port five authoring template
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.2.1.5][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.2.1.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.2.1.5/README.md
 
 <!-- sase:referenced-by:end -->

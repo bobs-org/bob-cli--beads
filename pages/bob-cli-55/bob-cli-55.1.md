@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-55](README.md) / bob-cli-55.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5i.md) · **Assignee:** `bob-cli-55.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5i` · **Assignee:** `bob-cli-55.1` · **Size:** medium
 **Created:** 2026-10-07 09:55:36 EDT · **Closed:** 2026-10-07 10:07:40 EDT
 **Plan:** [202610/review\_footer\_short\_labels\_tickler.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/review_footer_short_labels_tickler.md)
 
@@ -36,3 +36,17 @@ cli-tickler: rename the Rust returned walk tier to tickler (TICKLER in human out
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e5d12ca`](https://github.com/bobs-org/bob-cli/commit/e5d12ca4407baca64a859f89402d2d245dea5582) | feat(freshness): rename Returned walk tier to Tickler, schema 10 | [bob-cli-55.1](bob-cli-55.1.md) | 2026-10-07 10:08:58 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-55.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-55.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-55.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-55.land/README.md
+
+<!-- sase:referenced-by:end -->

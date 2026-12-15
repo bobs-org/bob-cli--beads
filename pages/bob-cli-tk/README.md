@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/slash_goto_dot_hash_alias.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/slash_goto_dot_hash_alias.md
 
@@ -77,7 +77,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1jf--code][1] | Confirm the active slash picker epic owns the capture token coverage failure | 1 |
+| read-by | [agent:bob-cli-tk.land][2] | Need the parent link | 3 |
+| read-by | [agent:research.68.cld][3] | Research: history and status of capture item-start alias epics | 1 |
+| read-by | [agent:research.68.gem][4] | Understand why item-start . was moved to # and Go To returned to / | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1jf.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.gem/README.md
 
 <!-- sase:referenced-by:end -->

@@ -22,7 +22,7 @@
 | related | file:explicit:7d02c29f42bb8c4ca258de97 | attached via sase artifact create --bead |
 | related | file:explicit:a8c8984598169d92da8e1a46 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_reqs_criterion_diamond.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ps/README.md
@@ -150,9 +150,21 @@ flowchart TD
 | read-by | [agent:1fk][1] | Research whether pq.3/pq.5 truly depend on bob-cli-ph | 1 |
 | read-by | [agent:bob-cli-pq.1][2] | Need epic scope decisions plan | 1 |
 | read-by | [agent:bob-cli-pq.3][3] | Check whether parent notes revise the rendering prerequisite | 1 |
+| read-by | [agent:bob-cli-pq.land][4] | Need the epic scope, children, and linked plan file | 3 |
+| read-by | [agent:research.66.cdx][5] | Independent research into better-o and all-ops-reconcile-tasks; inspect referenced scope and completion | 1 |
+| read-by | [agent:research.66.cld][6] | Context for better-o / all-ops-reconcile research | 1 |
+| read-by | [agent:research.66.gem][7] | Referenced in ^better-o for context | 1 |
+| read-by | [agent:research.66.grk][8] | Need the criterion-diamond epic status since better-o cites it as wip | 1 |
+| read-by | [agent:research.66.mus][9] | Research better-o and all-ops-reconcile-tasks context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.1fk/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pq.3.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.66.cdx/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.66.cld/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.66.gem/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.66.grk/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.66.mus/README.md
 
 <!-- sase:referenced-by:end -->

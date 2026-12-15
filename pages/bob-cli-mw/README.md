@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/daily_headline.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/daily_headline.md
 
@@ -54,9 +54,9 @@ Plan plan:202611/daily_headline.md is now status: done. All four child phases ar
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-mw.1](bob-cli-mw.1.md) | bob-cli reads the Daily Headline and serves it | ✓ closed | medium | 2026-11-17 | 1 | 1 |
-| [bob-cli-mw.2](bob-cli-mw.2.md) | Week note Days table and strip show each day's headline | ✓ closed | small | 2026-11-17 | 1 | 0 |
+| [bob-cli-mw.2](bob-cli-mw.2.md) | Week note Days table and strip show each day's headline | ✓ closed | small | 2026-11-17 | 0 | 0 |
 | [bob-cli-mw.3](bob-cli-mw.3.md) | Headline row at the top of the Mac idle agenda | ✓ closed | medium | 2026-11-17 | 1 | 1 |
-| [bob-cli-mw.4](bob-cli-mw.4.md) | Template slot, morning checklist row, and POST stage | ✓ closed | small | 2026-11-17 | 1 | 0 |
+| [bob-cli-mw.4](bob-cli-mw.4.md) | Template slot, morning checklist row, and POST stage | ✓ closed | small | 2026-11-17 | 0 | 0 |
 
 ## Lineage
 
@@ -81,9 +81,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-mw.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.1/README.md) | [bob-cli-mw.1](bob-cli-mw.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-mw.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.2.md) | [bob-cli-mw.2](bob-cli-mw.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-mw.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.3/README.md) | [bob-cli-mw.3](bob-cli-mw.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-mw.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.4/README.md) | [bob-cli-mw.4](bob-cli-mw.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-mw.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md) | [bob-cli-mw](README.md) | 3 |
 
 ## Commits
@@ -103,7 +101,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mw.3][1] | need epic scope and decisions for mac phase | 1 |
+| read-by | [agent:bob-cli-mw.land--m][2] | Verify the completed close and confirm whether the epic has a parent link. | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
 
 <!-- sase:referenced-by:end -->

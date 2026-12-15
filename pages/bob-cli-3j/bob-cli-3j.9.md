@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [bob-cli-3j](README.md) / bob-cli-3j.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-3j.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-3j.land.md) · **Assignee:** `bob-cli-3j.9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-3j.land` · **Assignee:** `bob-cli-3j.9.land`
 **Created:** 2026-10-02 14:29:06 EDT · **Closed:** 2026-10-02 15:39:38 EDT
 **Plan:** [202610/shell\_completion\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/shell_completion_landing_fixes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/shell_completion_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/shell_completion_landing_fixes.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,3 +52,17 @@ Follow-ups:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--plans | [`bob-cli--plans@2517d71`](https://github.com/bobs-org/bob-cli--plans/commit/2517d712c79cacc372160cb3b8537d0606910c27) | docs(plan): mark shell completion landing fixes done | [bob-cli-3j.9](bob-cli-3j.9.md) | 2026-10-02 15:40:59 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0vx][1] | Need the existing completion test follow-up context and ownership | 1 |
+| read-by | [agent:bob-cli-3j.9.land][2] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.0vx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3j.9.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey](README.md) / bob-cli-ey.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2x.linker.w0.md) · **Assignee:** `bob-cli-ey.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2x.linker.w0` · **Assignee:** `bob-cli-ey.1` · **Size:** large
 **Created:** 2026-10-31 12:52:03 EDT · **Closed:** 2026-10-31 23:25:39 EDT
 **Plan:** [202610/capture\_drawers\_and\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_drawers_and_directives.md)
 
@@ -22,8 +22,14 @@ cli-directives: add the `%c`/`%c<N>`/`%n`/`%t`/`%l` directive lexer and the `dir
 - **Blocks:** [bob-cli-ey.2](bob-cli-ey.2.md) ✓ · ⧖ 2026-10-31
 - **Blocks:** [bob-cli-ey.3](bob-cli-ey.3.md) ✓ · ⧖ 2026-10-31
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-ey.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.md) | [bob-cli-ey.1](bob-cli-ey.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ey.7.land--1][1] | Parent closeout recheck per capture_retype_closeout section 5 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.7.land.md
+
+<!-- sase:referenced-by:end -->

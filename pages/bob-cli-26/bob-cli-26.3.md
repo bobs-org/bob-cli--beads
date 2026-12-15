@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-26](README.md) / bob-cli-26.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.20](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.20/README.md) · **Assignee:** `bob-cli-26.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.20` · **Assignee:** `bob-cli-26.3` · **Size:** medium
 **Created:** 2026-09-26 16:50:55 EDT · **Closed:** 2026-09-26 17:38:10 EDT
 **Plan:** [202609/capture\_start\_pomodoro.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_start_pomodoro.md)
 
@@ -25,4 +25,24 @@ mac-capture: decode Bob's additive start contract and present a polished, access
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-26.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.3/README.md) | [bob-cli-26.3](bob-cli-26.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-26.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.3/README.md) | [bob-cli-26.3](bob-cli-26.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@7fae3fd`](https://github.com/bobs-org/bob-mac-capture/commit/7fae3fda97232e030029eafb9baf1a15dbfba747) | feat(mac-capture): decode additive start contract and preview session | [bob-cli-26.3](bob-cli-26.3.md) | 2026-09-26 17:39:23 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-26.3][1] | Need full description including mac-capture phase detail for implementation | 2 |
+| read-by | [agent:bob-cli-26.4.3.land][2] | Need descendant scope and notes before ancestor landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.4.3.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-uj](README.md) / bob-cli-uj.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7r.final.w0` · **Assignee:** `bob-cli-uj.8` · **Size:** medium
 **Created:** 2026-12-05 07:53:58 EST · **Closed:** 2026-12-05 11:18:19 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
@@ -41,7 +41,7 @@ card_paths: in bob-plugins, generalize the 4-segment track path parsers to any d
 | read-by | [agent:bob-cli-uj.8][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
 
 <!-- sase:referenced-by:end -->

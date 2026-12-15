@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.8.1](bob-cli-pw.8.1.md) / bob-cli-pw.8.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.md) · **Assignee:** `bob-cli-pw.8.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.8` · **Assignee:** `bob-cli-pw.8.1.3` · **Size:** medium
 **Created:** 2026-11-24 23:55:02 EST · **Closed:** 2026-11-25 04:20:57 EST
 **Plan:** [202611/mac\_meeting\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_meeting_notes.md)
 
@@ -52,8 +52,10 @@ meet-panel: integrate the portable session into a native Meeting Notes mode, Com
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-pw.8.1.3--1][1] | Need phase scope after mac CI test failure | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--2][1] | Confirm existing documentation budget tracker before recording clean-base reproduction | 1 |
+| read-by | [agent:bob-cli-pw.8.1.3--1][2] | Need phase scope after mac CI test failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.1.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pl.6.1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.8.1.3.md
 
 <!-- sase:referenced-by:end -->

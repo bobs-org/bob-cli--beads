@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-48](README.md) / bob-cli-48.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.07.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.07.linker.w1.md) · **Assignee:** `bob-cli-48.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.07.linker.w1` · **Assignee:** `bob-cli-48.4` · **Size:** medium
 **Created:** 2026-10-04 09:05:23 EDT · **Closed:** 2026-10-04 10:30:24 EDT
 **Plan:** [202610/gtd\_pre\_post\_review\_tiers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_pre_post_review_tiers.md)
 
@@ -34,3 +34,17 @@ ledger: mirror the checklist contract in the ledger-tools fragments (evaluate, r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d5584a0`](https://github.com/bobs-org/bob-plugins/commit/d5584a088cc6ae45228649cf185fab2b08822136) | feat(bob-ledger-tools): add PRE/POST checklist tiers | [bob-cli-48.4](bob-cli-48.4.md) | 2026-10-04 10:32:53 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-48.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-48.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.land/README.md
+
+<!-- sase:referenced-by:end -->

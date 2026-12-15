@@ -34,9 +34,3 @@ verify: run the acceptance exercise and the counts, performance, alias, and dry-
 - **Depends on:** [bob-cli-4w.10](bob-cli-4w.10.md) ✓ · ⧖ 2026-10-06
 - **Depends on:** [bob-cli-4w.7](bob-cli-4w.7.md) ✓ · ⧖ 2026-10-06
 - **Depends on:** [bob-cli-4w.8](bob-cli-4w.8.md) ✓ · ⧖ 2026-10-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-4w.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.11/README.md) | [bob-cli-4w.11](bob-cli-4w.11.md) | 0 |

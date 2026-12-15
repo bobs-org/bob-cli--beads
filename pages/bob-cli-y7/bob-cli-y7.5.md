@@ -34,14 +34,13 @@ merged-outline: capability-gated Outline that paints headings, coverage states, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md) | [bob-cli-y7.5](bob-cli-y7.5.md) | 2 |
+| [bbugyi200.athena.bob-cli-y7.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md) | [bob-cli-y7.5](bob-cli-y7.5.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`72aec4e`](https://github.com/bobs-org/bob-cli/commit/72aec4ea313646c425d97520987e47c844d96d54) | docs(memory): describe the merged Outline in the prose glossary | [bob-cli-y7.5](bob-cli-y7.5.md) | 2026-12-14 23:24:13 EST |
-| bob-plugins | [`bob-plugins@2aa7b16`](https://github.com/bobs-org/bob-plugins/commit/2aa7b16c670319555e3b811ce6ab15745be7f594) | feat(ledger-tools): merge the album's beats into the Prose Card Outline | [bob-cli-y7.5](bob-cli-y7.5.md) | 2026-12-14 23:24:46 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -52,9 +51,11 @@ merged-outline: capability-gated Outline that paints headings, coverage states, 
 | read-by | [agent:bob-cli-y7.3][1] | Check whether the merged-outline phase is concurrently editing the same plugin fragments | 1 |
 | read-by | [agent:bob-cli-y7.5][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y7.6][3] | Need sibling phases' close notes to learn what landed and what align-sheet builds on | 1 |
+| read-by | [agent:bob-cli-y7.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.land/README.md
 
 <!-- sase:referenced-by:end -->

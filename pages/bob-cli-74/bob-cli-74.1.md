@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-74](README.md) / bob-cli-74.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.73](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.73.md) · **Assignee:** `bob-cli-74.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.73` · **Assignee:** `bob-cli-74.1` · **Size:** small
 **Created:** 2026-10-12 23:40:11 EDT · **Closed:** 2026-10-12 23:48:25 EDT
 **Plan:** [202610/project\_pull\_in\_line\_model.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/project_pull_in_line_model.md)
 
@@ -44,7 +44,7 @@ contract: make §12.10 EMPTY exactly bob projects sync's surface predicate (date
 | read-by | [agent:bob-cli-74.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-74.2][2] | Check prior phase completion state | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-74.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-74.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-74.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-74.2/README.md
 
 <!-- sase:referenced-by:end -->

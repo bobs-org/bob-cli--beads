@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ep](README.md) / bob-cli-ep.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.be](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.be.md) · **Assignee:** `bob-cli-ep.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.be` · **Assignee:** `bob-cli-ep.1` · **Size:** large
 **Created:** 2026-10-30 15:04:29 EDT · **Closed:** 2026-10-31 09:13:08 EDT
 **Plan:** [202610/capture\_hash\_type\_marker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_hash_type_marker.md)
 
@@ -42,7 +42,9 @@ cli: switch the shared type-marker lexer to `#`, add the attached `@route^id#` a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ep.1--3][1] | Need the approved phase bead's final decisions and close eligibility before updating its status | 1 |
 | read-by | [agent:bob-cli-ep.1--i][1] | Need current phase status before deciding close vs keep after latency miss | 1 |
+| read-by | [agent:research.2x.mus][2] | research capture syntax cleanup: prior phase scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ep.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ep.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.mus/README.md
 
 <!-- sase:referenced-by:end -->

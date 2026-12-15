@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl.6.1](bob-cli-fl.6.1.md) / bob-cli-fl.6.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-fl.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.6.md) · **Assignee:** `bob-cli-fl.6.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-fl.6` · **Assignee:** `bob-cli-fl.6.1.4` · **Size:** medium
 **Created:** 2026-11-02 05:03:38 EST · **Closed:** 2026-11-02 08:04:33 EST
 **Plan:** [202611/stats\_clock\_ui.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/stats_clock_ui.md)
 
@@ -42,6 +42,6 @@ clock-breakdowns: preserve clock shares through root, project, and type models; 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fl.6.1.4][1] | Confirm phase notes and prior-work status before implementation | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fl.6.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fl.6.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go.4](bob-cli-go.4.md) / bob-cli-go.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-go.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.md) · **Assignee:** `bob-cli-go.4.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-go.4` · **Assignee:** `bob-cli-go.4.1.land`
 **Created:** 2026-11-03 18:14:56 EST · **Closed:** 2026-11-04 00:14:33 EST
 **Plan:** [202611/task\_merge\_engine.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_merge_engine.md)
 
@@ -59,10 +59,11 @@ Complete and verify the pure task/drawer/section merge engine, including depende
 | read-by | [agent:bob-cli-go.4.1.2][1] | Need epic DECISIONS and plan context | 1 |
 | read-by | [agent:bob-cli-go.4.1.3--4][2] | Need epic decisions and phase design context before closing the merge integration phase | 1 |
 | read-by | [agent:bob-cli-go.4.1.land][3] | Need the epic scope, children, and linked plan file | 1 |
-| read-by | [agent:bob-cli-go.4.1.land--1][3] | Verify child close resolution and recorded evidence after the normal close operation | 4 |
+| read-by | [agent:bob-cli-go.4.1.land--1][4] | Verify child close resolution and recorded evidence after the normal close operation | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.4.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.4.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.4.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.land.md
 
 <!-- sase:referenced-by:end -->

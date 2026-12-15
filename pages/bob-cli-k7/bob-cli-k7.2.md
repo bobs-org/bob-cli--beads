@@ -41,7 +41,9 @@ umbrella-cycler: in the bob-plugins task-status-cycler, apply the umbrella rule 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k7.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-k7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.land/README.md
 
 <!-- sase:referenced-by:end -->

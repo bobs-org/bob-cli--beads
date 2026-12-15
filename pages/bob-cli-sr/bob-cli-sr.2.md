@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sr](README.md) / bob-cli-sr.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.72.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.72.linker.w0.md) · **Assignee:** `bob-cli-sr.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.72.linker.w0` · **Assignee:** `bob-cli-sr.2` · **Size:** small
 **Created:** 2026-12-01 12:12:52 EST · **Closed:** 2026-12-01 12:46:36 EST
 **Plan:** [202612/capture\_clip\_line\_owned.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md)
 
@@ -39,6 +39,6 @@ clip-bug-fixes: make `@route+id [ ] text %c` write its clip nested under the new
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.2/README.md
 
 <!-- sase:referenced-by:end -->

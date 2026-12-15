@@ -38,7 +38,9 @@ mac: decode the snapshot `headline`, add a fixed headline row under the Today ti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mw.3][1] | check full bead details | 3 |
+| read-by | [agent:bob-cli-mw.land--m][2] | Need audited scope, completion state, stale-symbol references, child status, parent links, and causal-epic evidence for the requested closeout. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
 
 <!-- sase:referenced-by:end -->

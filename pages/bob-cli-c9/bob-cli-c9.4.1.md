@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/unannotated_reference_overwrite.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/unannotated_reference_overwrite.md
 
@@ -35,12 +35,6 @@ Complete bob-cli-c9.4 with task-preserving overwrite on every capture route, ine
 
 [2026-10-26T11:25:24Z · bob-cli-c9.4.1.9.land] Nested landing complete: all 8 phases (.1-.8) plus repair epic .9 verified closed. Repaired findings from 94abe3d9 review (selection, refusals, alias, audio, docs, transaction, failpoints) plus tale gaps (file-stem identity, post-listen preservation, live selector coverage, actual-write rollback proof). Decisions unchanged: legacy_force=no, keep_created=yes. Drift: only 17f3881c root-true grouping (no overwrite integration) plus epic commits through 66f9d67f and repair working tree. Gates: fmt/clippy clean, docs-gen/check pass, lib 3547 pass with only bob-cli-ca timing flake (passes isolated), cli 2194 pass. Follow-ups stay tracked by bob-cli-ca; bob-cli-bo stays closed. Epic-symbols empty, symvision absent.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-c9.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.4.1.land.md) | [bob-cli-c9.4.1](bob-cli-c9.4.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -52,11 +46,13 @@ Complete bob-cli-c9.4 with task-preserving overwrite on every capture route, ine
 | read-by | [agent:bob-cli-c9.4.1.5][3] | Need DECISIONS and prior phase status for local overwrite | 1 |
 | read-by | [agent:bob-cli-c9.4.1.6][4] | parent epic scope for web phase | 1 |
 | read-by | [agent:bob-cli-c9.4.1.8][5] | Need the parent epic DECISIONS and phase graph | 1 |
+| read-by | [agent:bob-cli-c9.land][6] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.6/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.8/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 
 <!-- sase:referenced-by:end -->

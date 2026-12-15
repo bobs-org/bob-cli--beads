@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg.6](bob-cli-vg.6.md) / bob-cli-vg.6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) · **Assignee:** `bob-cli-vg.6.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-vg.6` · **Assignee:** `bob-cli-vg.6.1.land`
 **Created:** 2026-12-07 03:40:43 EST · **Closed:** 2026-12-07 20:34:17 EST
 **Plan:** [202612/ref\_reparent\_obsidian\_gestures.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md)
 
@@ -18,7 +18,7 @@
 | related | file:explicit:6dde190b64c1b611429c3b41 | attached via sase artifact create --bead |
 | related | file:explicit:ffdc27c991ced35e6a9bdee9 | attached via sase artifact create --bead |
 
-_Plus 17 automatic references — see [Referenced By](#referenced-by)._
+_Plus 18 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md
 
@@ -52,33 +52,12 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 22 |
+| [bbugyi200.apollo.bob-cli-vg.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md) | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@e1cd8c2`](https://github.com/bobs-org/bob-plugins/commit/e1cd8c297ae61a2f693f70ff4e687692804f8a53) | feat(ref): finish safe reparent gesture guards and acceptance harness | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 09:31:29 EST |
-| bob-plugins | [`bob-plugins@2293a17`](https://github.com/bobs-org/bob-plugins/commit/2293a177e1f1f738e3b70b8df3af2c8af80b00ff) | refactor(ledger-tools): split reparent picker path helpers under the fragment limit | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:10:53 EST |
-| bob-plugins | [`bob-plugins@48c26af`](https://github.com/bobs-org/bob-plugins/commit/48c26af1b5347927c5f3d677d0c96852e398f8bf) | feat(ref-reparent): repair refresh and acceptance coverage | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:42:57 EST |
-| bob-plugins | [`bob-plugins@d48e1db`](https://github.com/bobs-org/bob-plugins/commit/d48e1db1e29c6de2b4687fe926d6939370671f41) | fix(ref-reparent): repair refresh hook and acceptance checks | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 10:53:04 EST |
-| bob-plugins | [`bob-plugins@968ebec`](https://github.com/bobs-org/bob-plugins/commit/968ebec250c0898209de2bebd7c4046b17f79e9b) | test(property-editor): await async stale excursion cleanup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 11:19:14 EST |
-| bob-plugins | [`bob-plugins@65f79be`](https://github.com/bobs-org/bob-plugins/commit/65f79beeed01248a24760a30c19d1e0cd78acd05) | fix(ref-reparent): align preview checks and use current Obsidian API | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 12:32:04 EST |
-| bob-plugins | [`bob-plugins@01cdd10`](https://github.com/bobs-org/bob-plugins/commit/01cdd10fe4d7da91cac0a86a6c6d49af39e5d29a) | fix(ref-reparent): initialize offer lifecycle and repair acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 13:50:40 EST |
-| bob-plugins | [`bob-plugins@042e068`](https://github.com/bobs-org/bob-plugins/commit/042e06898f10f968a553474eb09d47580519a49e) | fix(refs): refresh open panes after reparent | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 14:30:44 EST |
-| bob-plugins | [`bob-plugins@995a53a`](https://github.com/bobs-org/bob-plugins/commit/995a53aa95a2c10dde029d9b3838cc98ea9fe680) | test(acceptance): repair reparent harness setup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:00:40 EST |
-| bob-plugins | [`bob-plugins@265ca30`](https://github.com/bobs-org/bob-plugins/commit/265ca30e48071fa17fd2420e86ef25696d2fe651) | test(acceptance): repair reparent harness observations | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:30:45 EST |
-| bob-plugins | [`bob-plugins@4a3f84c`](https://github.com/bobs-org/bob-plugins/commit/4a3f84c42cb866994cb4e81dd2453f744c157370) | test(acceptance): place managed ref embed in designated slot | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 15:55:25 EST |
-| bob-plugins | [`bob-plugins@9ee6bf6`](https://github.com/bobs-org/bob-plugins/commit/9ee6bf6cb3b5d6b3b3710d24e03dc932bdc17670) | test(acceptance): activate property rows before routing | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:15:02 EST |
-| bob-plugins | [`bob-plugins@35988fa`](https://github.com/bobs-org/bob-plugins/commit/35988fa2adec55c98ab988a61ca81d9064ae4d4e) | test(acceptance): choose an eligible residence in picker flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:31:05 EST |
-| bob-plugins | [`bob-plugins@c2929de`](https://github.com/bobs-org/bob-plugins/commit/c2929de78aa7ea0ab5c3220639683f3b8e1e0820) | test(refs): align reparent acceptance with rename handoff | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 16:53:44 EST |
-| bob-plugins | [`bob-plugins@78fd4a0`](https://github.com/bobs-org/bob-plugins/commit/78fd4a065ca9aef3da18fd8b4910623c2813c5f9) | test(refs): correct reparent acceptance assertions | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:19:22 EST |
-| bob-plugins | [`bob-plugins@468c5b5`](https://github.com/bobs-org/bob-plugins/commit/468c5b5248acca0295e09d18514c05aa7d0e7f3d) | test(refs): isolate YAML acceptance flow lifecycle | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 17:42:54 EST |
-| bob-plugins | [`bob-plugins@edaa546`](https://github.com/bobs-org/bob-plugins/commit/edaa54652ce89dab6c1c93a32f0164c4e8ced146) | test(refs): return scalar modal state in acceptance flow | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 18:01:53 EST |
-| bob-plugins | [`bob-plugins@09c48c7`](https://github.com/bobs-org/bob-plugins/commit/09c48c7698ba6026970d3268595fde18e923e15e) | fix(refs): refuse reparent with conflicting open panes | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 18:54:38 EST |
-| bob-plugins | [`bob-plugins@01a9174`](https://github.com/bobs-org/bob-plugins/commit/01a917470c7107a23800f82fa4a1c0266d6caf28) | test(refs): verify open pane conflicts through picker creation | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 19:17:07 EST |
-| bob-plugins | [`bob-plugins@0b59353`](https://github.com/bobs-org/bob-plugins/commit/0b59353662e908dd9dab8dca58b5daebda9dc388) | fix(refs): scope q dismissal to reparent panels | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 19:41:10 EST |
-| bob-plugins | [`bob-plugins@4c8c38a`](https://github.com/bobs-org/bob-plugins/commit/4c8c38a50fe038d9dc2531e9843cacf9b6de0f4f) | test(refs): preserve divergent pane acceptance setup | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 20:06:20 EST |
 | bob-cli | [`0b6c3ad`](https://github.com/bobs-org/bob-cli/commit/0b6c3ade22e92f9a3b93cb2671d6211b999a26df) | test(refs): retain Athena reference reparent acceptance evidence | [bob-cli-vg.6.1](bob-cli-vg.6.1.md) | 2026-12-07 20:37:10 EST |
 
 <!-- sase:referenced-by:start -->
@@ -89,23 +68,26 @@ Complete bob-cli-vg.6 with capability-gated reference reparent gestures, one sha
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.6.1.2][1] | Need parent epic decisions and symbols | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--1][2] | Need landing findings and dispositions | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--3][2] | Check landing epic requirements and closeout conditions | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--4][2] | Need approved child epic scope and acceptance checklist before finalizing | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--6][2] | Review the active Ref Card epic scope and notes before diagnosing its failed acceptance | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--a][2] | Record final integrated validation, acceptance artifacts, deployment evidence, and completion status | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--c][2] | Need the active epic state and linked plan before recording failed acceptance evidence | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--d][2] | Need the child epic ownership, symbols, notes, and linked plan status for final acceptance closeout | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--e][2] | Review epic acceptance and closeout obligations after the monitored validation failure | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--f][2] | Inspect phase ownership, linked plan, and current evidence while the gate runs. | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--i][2] | Inspect epic status, linked plan, and existing integrated-validation notes before final closure | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--k][2] | Inspect the assigned epic status and linked plan before closeout | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--l][2] | Need assigned epic requirements and existing validation notes before completing closeout | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--m][2] | Review assigned epic progress and referenced completion evidence | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--n][2] | Verify remaining integrated acceptance ownership, plan link, and closeout prerequisites | 1 |
-| read-by | [agent:bob-cli-vg.6.1.land--o][2] | Confirm phase scope, status, linked plan, and descendants before closeout | 2 |
+| read-by | [agent:bob-cli-vg.6.1.land--1][3] | Need landing findings and dispositions | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--3][3] | Check landing epic requirements and closeout conditions | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--4][3] | Need approved child epic scope and acceptance checklist before finalizing | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--6][3] | Review the active Ref Card epic scope and notes before diagnosing its failed acceptance | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--a][3] | Record final integrated validation, acceptance artifacts, deployment evidence, and completion status | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--c][3] | Need the active epic state and linked plan before recording failed acceptance evidence | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--d][3] | Need the child epic ownership, symbols, notes, and linked plan status for final acceptance closeout | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--e][3] | Review epic acceptance and closeout obligations after the monitored validation failure | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--f][3] | Inspect phase ownership, linked plan, and current evidence while the gate runs. | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--i][3] | Inspect epic status, linked plan, and existing integrated-validation notes before final closure | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--k][3] | Inspect the assigned epic status and linked plan before closeout | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--l][3] | Need assigned epic requirements and existing validation notes before completing closeout | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--m][3] | Review assigned epic progress and referenced completion evidence | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--n][3] | Verify remaining integrated acceptance ownership, plan link, and closeout prerequisites | 1 |
+| read-by | [agent:bob-cli-vg.6.1.land--o][3] | Confirm phase scope, status, linked plan, and descendants before closeout | 2 |
+| read-by | [agent:bob-cli-vg.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vg.6.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

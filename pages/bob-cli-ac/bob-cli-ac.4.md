@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ac](README.md) / bob-cli-ac.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.w1.md) · **Assignee:** `bob-cli-ac.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95.w1` · **Assignee:** `bob-cli-ac.4` · **Size:** medium
 **Created:** 2026-10-20 18:36:53 EDT · **Closed:** 2026-10-20 22:53:57 EDT
 **Plan:** [202610/crates\_io\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/crates_io_release_train.md)
 
@@ -43,8 +43,8 @@ train: add release-plz.toml, the tested daily guard, release.yml (plan, CI, rele
 | read-by | [agent:bob-cli-ac.5][2] | Need train phase notes and observed results before GitHub setup | 1 |
 | read-by | [agent:bob-cli-ac.6][3] | Document the landed release train behavior and rehearsal evidence | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.6/README.md
 
 <!-- sase:referenced-by:end -->

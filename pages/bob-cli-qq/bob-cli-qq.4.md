@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq](README.md) / bob-cli-qq.4
 
 **Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6m.linker.w0.md) · **Assignee:** `bob-cli-qq.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6m.linker.w0` · **Assignee:** `bob-cli-qq.4` · **Size:** medium
 **Created:** 2026-11-26 16:09:02 EST
 **Plan:** [202611/property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md)
 
@@ -40,10 +40,12 @@ chrome: build the shared cabinet header and drawer. Delegate fold rows (Schema, 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-qq.4--2][1] | Confirm the epic scope and current status before closing after verification | 2 |
-| read-by | [agent:bob-cli-qq.7][2] | list epic children statuses | 1 |
+| read-by | [agent:bob-cli-qq.10.land][1] | Parent qq landing: review phase notes and PROPOSED FOLLOW-UPs | 1 |
+| read-by | [agent:bob-cli-qq.4--2][2] | Confirm the epic scope and current status before closing after verification | 2 |
+| read-by | [agent:bob-cli-qq.7][3] | list epic children statuses | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qq.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qq.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.7/README.md
 
 <!-- sase:referenced-by:end -->

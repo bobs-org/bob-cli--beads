@@ -38,7 +38,9 @@ contract: write and register bob-cli docs/frees-marks.md (rule, look, placement,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-g1.1][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-g1.land--3][2] | Need all three phase notes, follow-ups, and close evidence before epic close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-g1.land.md
 
 <!-- sase:referenced-by:end -->

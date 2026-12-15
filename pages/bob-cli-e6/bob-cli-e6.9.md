@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e6](README.md) / bob-cli-e6.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2t.linker.w0.md) · **Assignee:** `bob-cli-e6.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2t.linker.w0` · **Assignee:** `bob-cli-e6.9` · **Size:** medium
 **Created:** 2026-10-29 16:16:34 EDT · **Closed:** 2026-10-29 22:57:57 EDT
 **Plan:** [202610/task\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_types.md)
 
@@ -42,6 +42,6 @@ type-tag-rendering: render explicit types as a colored #TYPE in the #task slot, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e6.9][1] | Need the phase scope, notes, and design file before finishing remaining docs/close work | 9 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.9/README.md
 
 <!-- sase:referenced-by:end -->

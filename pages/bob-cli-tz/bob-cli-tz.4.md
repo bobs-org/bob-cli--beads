@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-tz](README.md) / bob-cli-tz.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7g.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7g.final.w0.md) · **Assignee:** `bob-cli-tz.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7g.final.w0` · **Assignee:** `bob-cli-tz.4` · **Size:** medium
 **Created:** 2026-12-03 16:29:58 EST · **Closed:** 2026-12-03 19:00:24 EST
 **Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
 
@@ -41,7 +41,7 @@ track_render: render one track's exact bytes (frontmatter, walk ring line, `[!tr
 | read-by | [agent:bob-cli-tz.4][1] | Need the phase scope, notes, and design file before continuing prior work | 2 |
 | read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tz.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tz.land/README.md
 
 <!-- sase:referenced-by:end -->

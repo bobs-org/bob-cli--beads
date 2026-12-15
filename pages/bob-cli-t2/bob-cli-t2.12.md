@@ -44,7 +44,9 @@ mac_card: keep the capture panel open after a write that carries an offer and sh
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t2.12--7][1] | Check assigned epic state and remaining work after exact-SHA CI investigation | 1 |
+| read-by | [agent:bob-cli-t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.12.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md
 
 <!-- sase:referenced-by:end -->

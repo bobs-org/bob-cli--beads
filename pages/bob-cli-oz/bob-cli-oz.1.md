@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oz](README.md) / bob-cli-oz.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ff](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ff.md) · **Assignee:** `bob-cli-oz.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ff` · **Assignee:** `bob-cli-oz.1` · **Size:** small
 **Created:** 2026-11-21 17:39:51 EST · **Closed:** 2026-11-21 23:24:56 EST
 **Plan:** [202611/prompt\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prompt_task_links.md)
 
@@ -42,6 +42,6 @@ cli-task-links: add a prose (( detector without capture-grammar checks, the -T/-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oz.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oz.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.1/README.md
 
 <!-- sase:referenced-by:end -->

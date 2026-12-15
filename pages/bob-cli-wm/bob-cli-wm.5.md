@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-wm](README.md) / bob-cli-wm.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8w.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8w.plan.md) · **Assignee:** `bob-cli-wm.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8w.plan` · **Assignee:** `bob-cli-wm.5` · **Size:** small
 **Created:** 2026-12-10 09:09:12 EST · **Closed:** 2026-12-10 15:58:46 EST
 **Plan:** [202612/task\_home\_route\_scopes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md)
 
@@ -44,8 +44,10 @@ home-config: after bob-cli-we.7 lands, probe each host's resolved bob for the fo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.7][1] | Sibling phase edits the same route_scopes block; check status to avoid conflicts | 1 |
 | read-by | [agent:bob-cli-wm.5][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-wm.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/pomodoro_names_follow_task_types.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/pomodoro_names_follow_task_types.md
 
@@ -121,16 +121,24 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-hd.2][1] | need epic overview for agree-rule context | 1 |
-| read-by | [agent:bob-cli-hd.3][2] | epic context | 1 |
-| read-by | [agent:bob-cli-hd.5][3] | Need epic DECISIONS and plan context | 1 |
-| read-by | [agent:bob-cli-hd.6][4] | Check epic status and remaining phases for close phase | 1 |
-| read-by | [agent:bob-cli-hd.9][5] | Need parent epic scope and plan | 1 |
+| read-by | [agent:bob-cli-h8.land][1] | Check owner epic of theme vector drift | 1 |
+| read-by | [agent:bob-cli-hc.land][2] | Check whether the parallel type-agreement epic is still active and what it covers, for integration with offclock_types | 1 |
+| read-by | [agent:bob-cli-hd.2][3] | need epic overview for agree-rule context | 1 |
+| read-by | [agent:bob-cli-hd.3][4] | epic context | 1 |
+| read-by | [agent:bob-cli-hd.5][5] | Need epic DECISIONS and plan context | 1 |
+| read-by | [agent:bob-cli-hd.6][6] | Check epic status and remaining phases for close phase | 1 |
+| read-by | [agent:bob-cli-hd.9][7] | Need parent epic scope and plan | 1 |
+| read-by | [agent:bob-cli-hd.land][8] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-hl.4][9] | Check whether docs-check glossary drift is already tracked | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.3/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.5/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.6/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.9/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.4/README.md
 
 <!-- sase:referenced-by:end -->

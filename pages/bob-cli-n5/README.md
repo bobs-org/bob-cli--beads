@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_triage_t3.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backlog_triage_t3.md
 
@@ -35,7 +35,7 @@ Resolve five existing defects without changing capture grammar or writing to liv
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-n5.1](bob-cli-n5.1.md) | Refresh the generated Capture Alias glossary | ✓ closed | small | 2026-11-17 | 1 | 0 |
+| [bob-cli-n5.1](bob-cli-n5.1.md) | Refresh the generated Capture Alias glossary | ✓ closed | small | 2026-11-17 | 0 | 0 |
 | [bob-cli-n5.2](bob-cli-n5.2.md) | Refuse unknown short options before capture text | ✓ closed | medium | 2026-11-17 | 1 | 1 |
 | [bob-cli-n5.3](bob-cli-n5.3.md) | Keep record field punctuation literal during rewrite | ✓ closed | medium | 2026-11-17 | 1 | 1 |
 | [bob-cli-n5.4](bob-cli-n5.4.md) | Honor Reply-To when drafting plain Gmail replies | ✓ closed | medium | 2026-11-17 | 1 | 1 |
@@ -66,7 +66,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-n5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.1/README.md) | [bob-cli-n5.1](bob-cli-n5.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-n5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n5.2.md) | [bob-cli-n5.2](bob-cli-n5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-n5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.3/README.md) | [bob-cli-n5.3](bob-cli-n5.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-n5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.4/README.md) | [bob-cli-n5.4](bob-cli-n5.4.md) | 1 |
@@ -91,8 +90,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-n5.3][1] | need epic decisions and context | 1 |
 | read-by | [agent:bob-cli-n5.4][2] | Need phase attachments and parent epic decisions for implementation | 1 |
+| read-by | [agent:bob-cli-n5.land][3] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n5.land.md
 
 <!-- sase:referenced-by:end -->

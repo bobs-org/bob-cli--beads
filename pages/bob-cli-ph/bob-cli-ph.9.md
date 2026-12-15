@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph](README.md) / bob-cli-ph.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5x.linker.w0.md) · **Assignee:** `bob-cli-ph.9` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5x.linker.w0` · **Assignee:** `bob-cli-ph.9` · **Size:** small
 **Created:** 2026-11-22 17:36:49 EST · **Closed:** 2026-11-25 20:51:37 EST
 **Plan:** [202611/true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/true_case_drawers.md)
 
@@ -36,12 +36,6 @@ vault-migration: confirm every host writes bold, inventory the legacy drawers, a
 - **Depends on:** [bob-cli-ph.6](bob-cli-ph.6.md) ✓ · ⧖ 2026-11-22
 - **Depends on:** [bob-cli-ph.7](bob-cli-ph.7.md) ✓ · ⧖ 2026-11-22
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-ph.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.9.md) | [bob-cli-ph.9](bob-cli-ph.9.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -52,8 +46,8 @@ vault-migration: confirm every host writes bold, inventory the legacy drawers, a
 | read-by | [agent:bob-cli-ph.land][2] | Need the child scope and notes | 1 |
 | read-by | [agent:g1][3] | Check whether phase is blocked on the release gate | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.10.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.g1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.g1/README.md
 
 <!-- sase:referenced-by:end -->

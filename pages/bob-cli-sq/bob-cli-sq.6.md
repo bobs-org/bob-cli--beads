@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sq](README.md) / bob-cli-sq.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.71.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.71.linker.w0.md) · **Assignee:** `bob-cli-sq.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.71.linker.w0` · **Assignee:** `bob-cli-sq.6` · **Size:** medium
 **Created:** 2026-12-01 11:51:31 EST · **Closed:** 2026-12-01 16:53:44 EST
 **Plan:** [202612/task\_anatomy\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md)
 
@@ -62,6 +62,6 @@ link-marks: draw per-kind link and wire glyphs and drop the chip widgets' label 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sq.6][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sq.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sq.6/README.md
 
 <!-- sase:referenced-by:end -->

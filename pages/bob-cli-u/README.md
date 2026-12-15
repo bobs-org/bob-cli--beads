@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / bob-cli-u
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02a](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.02a.md) · **Assignee:** `bob-cli-u.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.02a.md) · **Assignee:** `bob-cli-u.land`
 **Created:** 2026-08-15 10:10:31 EDT · **Closed:** 2026-08-15 12:16:30 EDT
 **Plan:** [202608/file\_plus\_any\_task.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/file_plus_any_task.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/file_plus_any_task.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202608/file_plus_any_task.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -40,7 +52,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-u.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-u.1/README.md) | [bob-cli-u.1](bob-cli-u.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-u.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-u.2/README.md) | [bob-cli-u.2](bob-cli-u.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-u.land.md) | [bob-cli-u](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-u.land--1--code](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-u.land--1--code/README.md) | [bob-cli-u](README.md) | 1 |
 
 ## Commits

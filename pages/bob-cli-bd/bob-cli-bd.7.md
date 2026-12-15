@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bd](README.md) / bob-cli-bd.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2d.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2d.linker.w0.md) · **Assignee:** `bob-cli-bd.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2d.linker.w0` · **Assignee:** `bob-cli-bd.7` · **Size:** medium
 **Created:** 2026-10-24 07:59:21 EDT · **Closed:** 2026-10-24 12:34:44 EDT
 **Plan:** [202610/ref\_note\_annotation\_sections.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_note_annotation_sections.md)
 
@@ -47,7 +47,7 @@ docs: write the user-facing Sections guide in docs/highlights-ref-sync.md, add t
 | read-by | [agent:bob-cli-an.6.6.6.5.6.5.2][1] | Identify the existing owner and task evidence for clean-base just check failures | 1 |
 | read-by | [agent:bob-cli-bd.7--3][2] | Confirm no remaining epic-symbol entries and the recorded skipped-memory follow-up before closing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-an.6.6.6.5.6.5.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bd.7.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-bd.7.md
 
 <!-- sase:referenced-by:end -->

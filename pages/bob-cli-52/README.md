@@ -7,6 +7,22 @@
 **Created:** 2026-10-07 08:11:16 EDT · **Closed:** 2026-10-07 13:05:39 EDT
 **Plan:** [202610/url\_capture\_ref\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/url_capture_ref_routing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/url_capture_ref_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-5i][2] | bob-cli-52 owns the separate ingest_characterizes_url_failure_modes CLI failure |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/url_capture_ref_routing.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-5i/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A bare public link lands in Bob's reading queue instead of becoming an inbox task. This covers a link captured with `bob capture` or Bob Mac Capture, whether alone, in a pasted list, or mixed with ordinary tasks, and a link shared to Google Keep and pulled with `bob gkeep pull`. Every path uses the same ingest engine as `bob ref create`. Capture stays instant, works offline, and never loses a link. The preview says honestly, without touching the network, whether the link is new or already in the library. Submit queues a durable ref job, and a detached background worker clips it. If a clip fails, the link falls back to exactly today's inbox task, plus a ⚠️ reason and a retry command. Keep pull clips inline and archives a note only after a terminal outcome. Bob Mac Capture presents the new reference item beautifully and parses nothing itself. Every path has an opt-out.
@@ -29,7 +45,7 @@ A bare public link lands in Bob's reading queue instead of becoming an inbox tas
 | [bob-cli-52.6](bob-cli-52.6.md) | bob gkeep pull clips URL-only Keep notes | ✓ closed | medium | 2026-10-07 | 1 | 1 |
 | [bob-cli-52.7](bob-cli-52.7.md) | bob capture queues bare links for the reading queue | ✓ closed | medium | 2026-10-07 | 1 | 1 |
 | [bob-cli-52.8](bob-cli-52.8.md) | Bob Mac Capture presents reference items | ✓ closed | medium | 2026-10-07 | 1 | 2 |
-| [bob-cli-52.9](bob-cli-52.9.md) | Live verification, install, and follow-ups | ✓ closed | small | 2026-10-07 | 1 | 0 |
+| [bob-cli-52.9](bob-cli-52.9.md) | Live verification, install, and follow-ups | ✓ closed | small | 2026-10-07 | 0 | 0 |
 
 ## Lineage
 
@@ -81,7 +97,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-52.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.6/README.md) | [bob-cli-52.6](bob-cli-52.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-52.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.7/README.md) | [bob-cli-52.7](bob-cli-52.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-52.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.8/README.md) | [bob-cli-52.8](bob-cli-52.8.md) | 2 |
-| [bbugyi200.athena.bob-cli-52.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.9/README.md) | [bob-cli-52.9](bob-cli-52.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-52.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-52.land.md) | [bob-cli-52](README.md) | 1 |
 
 ## Commits
@@ -98,3 +113,19 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@bf43ab2`](https://github.com/bobs-org/bob-mac-capture/commit/bf43ab24f3aeb47beb63cf7a64eb874e86013e78) | feat(capture): present reading-queue reference items | [bob-cli-52.8](bob-cli-52.8.md) | 2026-10-07 11:05:41 EDT |
 | bob-mac-capture | [`bob-mac-capture@b19c913`](https://github.com/bobs-org/bob-mac-capture/commit/b19c91306bb84ebf12a6c63c4ac70d4de4f55a5c) | fix(capture): restore ViewBuilder on the completion card | [bob-cli-52.8](bob-cli-52.8.md) | 2026-10-07 11:09:21 EDT |
 | bob-cli | [`6244ddd`](https://github.com/bobs-org/bob-cli/commit/6244dddd931982a598920cdc0fdc69a752c462c8) | feat(landing): implement bob-cli-52 landing per 202610/bob\_cli\_52\_landing.md | [bob-cli-52](README.md) | 2026-10-07 13:08:30 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-52.6][1] | check parent epic status for gkeep phase | 1 |
+| read-by | [agent:bob-cli-52.8][2] | need epic context for mac phase | 1 |
+| read-by | [agent:research.0e.mus][3] | final audit of top-10 impact candidates | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+
+<!-- sase:referenced-by:end -->

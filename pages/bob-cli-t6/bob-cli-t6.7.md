@@ -53,7 +53,9 @@ finish: sweep the docs in both repos, write the accepted memory changes, drop th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.7][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-t6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

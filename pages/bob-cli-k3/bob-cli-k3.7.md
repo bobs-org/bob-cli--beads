@@ -20,12 +20,6 @@ plugins-albums: in bob-ledger-tools, style the `[!albums]` and `[!records]` call
 - **Blocks:** [bob-cli-k3.11](bob-cli-k3.11.md) ✓ · ⧖ 2026-11-11
 - **Depends on:** [bob-cli-k3.6](bob-cli-k3.6.md) ✓ · ⧖ 2026-11-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-k3.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-k3.7.md) | [bob-cli-k3.7](bob-cli-k3.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

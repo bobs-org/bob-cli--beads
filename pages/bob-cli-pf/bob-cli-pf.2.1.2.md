@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.2.1](bob-cli-pf.2.1.md) / bob-cli-pf.2.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.2.md) · **Assignee:** `bob-cli-pf.2.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.2` · **Assignee:** `bob-cli-pf.2.1.2` · **Size:** medium
 **Created:** 2026-11-22 14:47:18 EST · **Closed:** 2026-11-22 19:12:43 EST
 **Plan:** [202611/props\_cli.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/props_cli.md)
 
@@ -44,8 +44,10 @@ span-operations: implement the strict six-operation protocol and pure span plann
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.2.1.2--2][1] | Need phase scope, notes, and proposed follow-up before closing after green just check | 1 |
 | read-by | [agent:bob-cli-pf.2.1.3][2] | Check prior phase evidence to avoid redo | 1 |
+| read-by | [agent:bob-cli-pf.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.2.1.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.2.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pf.2.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.2.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
 
 <!-- sase:referenced-by:end -->

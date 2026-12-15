@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ep](README.md) / bob-cli-ep.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.be](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.be.md) · **Assignee:** `bob-cli-ep.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.be` · **Assignee:** `bob-cli-ep.2` · **Size:** medium
 **Created:** 2026-10-30 15:04:29 EDT · **Closed:** 2026-10-31 09:47:38 EDT
 **Plan:** [202610/capture\_hash\_type\_marker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_hash_type_marker.md)
 
@@ -39,6 +39,6 @@ mac: confirm the Swift sources stay sigil-agnostic, regenerate the task-type fix
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ep.2][1] | check notes and remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ep.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ep.2/README.md
 
 <!-- sase:referenced-by:end -->

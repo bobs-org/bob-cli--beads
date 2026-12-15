@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/keep_moving_link_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-ke][2] | Keep-moving marks epic whose real-vault audit (k7.6) observed the stalled close; its ⏭ mark promises the picker this bead must make open |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/keep_moving_link_marks.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ke/README.md
@@ -123,7 +123,15 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k7.6][1] | Need epic DECISIONS, design, and sibling phase status | 1 |
+| read-by | [agent:bob-cli-k7.land][2] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-pw.7][3] | Need to check whether existing docs word-budget work tracks the clean-base docs-check failures | 1 |
+| read-by | [agent:bob-cli-t2.13][4] | Check whether this docs-check word-budget failure is already tracked before recording a phase follow-up | 1 |
+| read-by | [agent:bob-cli-t2.4--1][5] | Find the existing task bead that tracks clean-base docs word-budget failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.13/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
 
 <!-- sase:referenced-by:end -->

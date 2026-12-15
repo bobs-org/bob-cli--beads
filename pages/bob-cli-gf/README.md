@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-gf
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c9.md) · **Assignee:** `bob-cli-gf.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c9` · **Assignee:** `bob-cli-gf.land`
 **Created:** 2026-11-03 09:51:50 EST · **Closed:** 2026-11-03 12:14:12 EST
 **Plan:** [202611/off\_clock\_link\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_link_chips.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/off_clock_link_chips.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_link_chips.md
 
@@ -102,8 +102,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gf.2--3][1] | Need the parent epic's cross-epic coordination instructions before plugin sync and final closeout | 1 |
 | read-by | [agent:bob-cli-gf.3][2] | Need CROSS-EPIC COORDINATION and parent epic notes for live_verify | 3 |
+| read-by | [agent:bob-cli-gf.land--1][3] | Verify epic and descendants before landing closeout | 6 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gf.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gf.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gf.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gf.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gf.land.md
 
 <!-- sase:referenced-by:end -->

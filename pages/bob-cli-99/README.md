@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-99
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8z.md) · **Assignee:** `bob-cli-99.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8z` · **Assignee:** `bob-cli-99.land`
 **Created:** 2026-10-18 13:02:21 EDT · **Closed:** 2026-10-18 16:53:06 EDT
 **Plan:** [202610/reading\_board.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/reading_board.md)
 
@@ -123,7 +123,7 @@ flowchart TD
 | read-by | [agent:bob-cli-99.3][1] | Check epic notes | 1 |
 | read-by | [agent:bob-cli-99.land--2][2] | Inspect the epic parent link before closeout, as required by the approved landing tale | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-99.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-99.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-99.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-99.land.md
 
 <!-- sase:referenced-by:end -->

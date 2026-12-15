@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-54
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5h](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.5h/README.md) · **Assignee:** `bob-cli-54.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5h` · **Assignee:** `bob-cli-54.land`
 **Created:** 2026-10-07 09:22:15 EDT · **Closed:** 2026-10-07 10:34:12 EDT
 **Plan:** [202610/ctrl\_shift\_enter\_pomodoro\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_shift_enter_pomodoro_picker.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/ctrl_shift_enter_pomodoro_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_shift_enter_pomodoro_picker.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -64,3 +78,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d0680d1`](https://github.com/bobs-org/bob-plugins/commit/d0680d179a4cff1c1485f314c12dff82b42f108a) | feat(block-id-prompt): wire Link to today picker into Ctrl+Shift+Enter | [bob-cli-54.3](bob-cli-54.3.md) | 2026-10-07 10:05:17 EDT |
 | bob-plugins | [`bob-plugins@361996b`](https://github.com/bobs-org/bob-plugins/commit/361996b005815eeab4e2645bfac3cd16d368adb6) | fix(block-id-prompt): keep per-cap meter flags independent, match exact canonical names, bound #N positions | [bob-cli-54](README.md) | 2026-10-07 10:38:08 EDT |
 | bob-cli--plans | [`bob-cli--plans@1b09a2f`](https://github.com/bobs-org/bob-cli--plans/commit/1b09a2fa8c2bee72c39a4c6024a18df460e16eef) | docs(plans): mark pomodoro picker epic plan done | [bob-cli-54](README.md) | 2026-10-07 10:38:48 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-54.3][1] | check parent epic symbols | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-54.3/README.md
+
+<!-- sase:referenced-by:end -->

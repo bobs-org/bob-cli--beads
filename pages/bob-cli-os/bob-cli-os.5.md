@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-os](README.md) / bob-cli-os.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5r.linker.w0.md) · **Assignee:** `bob-cli-os.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5r.linker.w0` · **Assignee:** `bob-cli-os.5` · **Size:** medium
 **Created:** 2026-11-21 14:59:41 EST · **Closed:** 2026-11-21 23:05:58 EST
 **Plan:** [202611/spotify\_episode\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/spotify_episode_refs.md)
 
@@ -47,10 +47,12 @@ episode_route: wire Spotify episodes into create (new, dry run, reread, overwrit
 | read-by | [agent:bob-cli-os.3][2] | check whether dependent phases are concurrently touching podcast module | 1 |
 | read-by | [agent:bob-cli-os.4][3] | Check sibling phase status since it is in progress | 1 |
 | read-by | [agent:bob-cli-os.5][4] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-os.land][5] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.land/README.md
 
 <!-- sase:referenced-by:end -->

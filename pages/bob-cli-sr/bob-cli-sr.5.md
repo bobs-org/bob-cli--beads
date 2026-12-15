@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sr](README.md) / bob-cli-sr.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.72.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.72.linker.w0.md) · **Assignee:** `bob-cli-sr.5` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.72.linker.w0` · **Assignee:** `bob-cli-sr.5` · **Size:** large
 **Created:** 2026-12-01 12:12:52 EST · **Closed:** 2026-12-02 02:32:54 EST
 **Plan:** [202612/capture\_clip\_line\_owned.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md)
 
@@ -26,9 +26,3 @@ clip-line-owned: the one `feat(capture)!` break. `%c` gets content scope; each p
 - **Blocks:** [bob-cli-sr.7](bob-cli-sr.7.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.8](bob-cli-sr.8.md) ✓ · ⧖ 2026-12-01
 - **Blocks:** [bob-cli-sr.9](bob-cli-sr.9.md) ✓ · ⧖ 2026-12-01
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-sr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.md) | [bob-cli-sr.5](bob-cli-sr.5.md) | 0 |

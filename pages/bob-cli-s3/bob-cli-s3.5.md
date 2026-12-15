@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s3](README.md) / bob-cli-s3.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6t.linker.w0.md) · **Assignee:** `bob-cli-s3.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6t.linker.w0` · **Assignee:** `bob-cli-s3.5` · **Size:** medium
 **Created:** 2026-11-29 14:26:42 EST · **Closed:** 2026-11-29 23:51:55 EST
 **Plan:** [202611/capture\_percent\_task\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_percent_task_directives.md)
 
@@ -41,6 +41,6 @@ docs: rewrite every bob-cli doc page that teaches `s:`, `z:`, or `$` for the `%`
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s3.5][1] | Need full bead with notes | 6 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s3.5/README.md
 
 <!-- sase:referenced-by:end -->

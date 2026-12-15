@@ -37,12 +37,6 @@ obsidian-close-card: mirror the requirement split in nav with api.taskSplit, bin
 - **Blocks:** [bob-cli-on.12](bob-cli-on.12.md) ✓ · ⧖ 2026-11-21
 - **Depends on:** [bob-cli-on.8](bob-cli-on.8.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-on.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-on.11.md) | [bob-cli-on.11](bob-cli-on.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

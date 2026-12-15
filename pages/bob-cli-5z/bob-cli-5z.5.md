@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5z](README.md) / bob-cli-5z.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.61.w1.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.61.w1.w0.md) · **Assignee:** `bob-cli-5z.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.61.w1.w0` · **Assignee:** `bob-cli-5z.5` · **Size:** medium
 **Created:** 2026-10-09 13:24:48 EDT · **Closed:** 2026-10-09 14:57:19 EDT
 **Plan:** [202610/pomodoro\_override.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/pomodoro_override.md)
 
@@ -26,7 +26,13 @@ mac-override-card: decode the parse flag and `pomodoro_start.override`, extend t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-5z.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5z.5/README.md) | [bob-cli-5z.5](bob-cli-5z.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-5z.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5z.5/README.md) | [bob-cli-5z.5](bob-cli-5z.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6fc7b00`](https://github.com/bobs-org/bob-mac-capture/commit/6fc7b008ac842486e33096f9297372032922ca3e) | feat(capture): preview pomodoro override restart and swap as thin client | [bob-cli-5z.5](bob-cli-5z.5.md) | 2026-10-09 14:58:56 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -36,8 +42,10 @@ mac-override-card: decode the parse flag and `pomodoro_start.override`, extend t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-5z.5][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-5z.6][2] | Need prior mac phase evidence for 5z.6 | 1 |
+| read-by | [agent:bob-cli-5z.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5z.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5z.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5z.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5z.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5z.land/README.md
 
 <!-- sase:referenced-by:end -->

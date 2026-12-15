@@ -27,12 +27,6 @@ Live Mac paint timings remain bob-cli-t1.14. Containing epic bob-cli-t1 and plan
 - **Blocks:** [bob-cli-t1.13](bob-cli-t1.13.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [bob-cli-t1.14](bob-cli-t1.14.md) ✓ · ⧖ 2026-12-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

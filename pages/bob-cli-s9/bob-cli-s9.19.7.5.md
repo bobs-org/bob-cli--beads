@@ -46,18 +46,6 @@ editor-gate: in bob-plugins, carry out bob-cli-s9.19.5: recalibrate the expanded
 
 - **Depends on:** [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) ✓ · ⧖ 2026-12-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.5/README.md) | [bob-cli-s9.19.7.5](bob-cli-s9.19.7.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@cb36bb3`](https://github.com/bobs-org/bob-plugins/commit/cb36bb3439ed7f1bac5aceb33cc522279b12689c) | perf(ledger-tools): memoize the Gaps-section painter and recalibrate the editor CPU gate | [bob-cli-s9.19.7.5](bob-cli-s9.19.7.5.md) | 2026-12-07 10:40:28 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

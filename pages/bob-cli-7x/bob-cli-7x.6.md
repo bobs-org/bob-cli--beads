@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7x](README.md) / bob-cli-7x.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1k.linker.w0.md) · **Assignee:** `bob-cli-7x.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1k.linker.w0` · **Assignee:** `bob-cli-7x.6` · **Size:** small
 **Created:** 2026-10-15 15:25:59 EDT · **Closed:** 2026-10-15 17:32:35 EDT
 **Plan:** [202610/bob\_ref\_rename.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_rename.md)
 

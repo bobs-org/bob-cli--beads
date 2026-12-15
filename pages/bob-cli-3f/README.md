@@ -7,6 +7,20 @@
 **Created:** 2026-10-01 17:55:47 EDT · **Closed:** 2026-10-01 20:01:37 EDT
 **Plan:** [202610/per\_note\_ready\_cap.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/per_note_ready_cap.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/per_note_ready_cap.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/per_note_ready_cap.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every area/project note has a soft cap on its Ready lane (plan.max_ready_per_note, default 5, per-note ready_cap override). Crowded notes are named, counted, and easy to act on: in a new `bob ready` CLI view, a dash CROWDED chip that opens crowded.md, and a live chip on each note's `## Tasks` heading. All surfaces share one read-time contract, implemented in Rust and in bob-ledger-tools and pinned by shared vectors. The keymap-notice work is fully specified and filed to start after the freshness trial.
@@ -101,3 +115,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@91b8e40`](https://github.com/bobs-org/bob-plugins/commit/91b8e405adb9bb1a2b76475d90e80748c17963c2) | feat(ledger-tools): CROWDED chip, bob-ready-notes block, and Tasks heading chip (1.16.0) | [bob-cli-3f.4](bob-cli-3f.4.md) | 2026-10-01 19:19:48 EDT |
 | bob-cli | [`447e97d`](https://github.com/bobs-org/bob-cli/commit/447e97da716eb06ed29147bb2a606ddcdd445e44) | docs: per-note Ready cap rollout surfaces, ritual, and trial log | [bob-cli-3f.5](bob-cli-3f.5.md) | 2026-10-01 19:37:33 EDT |
 | bob-cli | [`f83b250`](https://github.com/bobs-org/bob-cli/commit/f83b25084cc618bc5ec1517689b8b382f4d86d65) | chore(note-ready): land epic bob-cli-3f — reuse snapshot lane rows, drop unused re-export | [bob-cli-3f](README.md) | 2026-10-01 20:03:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3f.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3f.land/README.md
+
+<!-- sase:referenced-by:end -->

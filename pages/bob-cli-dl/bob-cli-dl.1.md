@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dl](README.md) / bob-cli-dl.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2r.linker.w0.md) · **Assignee:** `bob-cli-dl.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2r.linker.w0` · **Assignee:** `bob-cli-dl.1` · **Size:** medium
 **Created:** 2026-10-28 08:15:26 EDT · **Closed:** 2026-10-28 08:35:31 EDT
 **Plan:** [202610/relation\_cancel\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_cancel_labels.md)
 
@@ -41,7 +41,7 @@ cancel-contract: write docs/task-relations.md §17 Cancel labels (rule, config, 
 | read-by | [agent:bob-cli-dl.1--1][1] | Need the phase scope, design file, notes, and DECISIONS | 1 |
 | read-by | [agent:bob-cli-dl.4][2] | Need sibling phase status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dl.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dl.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.4/README.md
 
 <!-- sase:referenced-by:end -->

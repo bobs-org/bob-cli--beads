@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.8.1](bob-cli-pw.8.1.md) / bob-cli-pw.8.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.md) · **Assignee:** `bob-cli-pw.8.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.8` · **Assignee:** `bob-cli-pw.8.1.1` · **Size:** medium
 **Created:** 2026-11-24 23:55:02 EST · **Closed:** 2026-11-25 02:23:33 EST
 **Plan:** [202611/mac\_meeting\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_meeting_notes.md)
 
@@ -48,6 +48,6 @@ meet-protocol: add the ref meet response models, guarded clipboard preview/file 
 | read-by | [agent:bob-cli-pw.8.1.1--2][1] | Need assigned phase scope and closure rules before repairing and updating evidence | 1 |
 | read-by | [agent:bob-cli-pw.8.1.1--3][1] | Need assigned phase instructions before deciding scope or closure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.1.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.8.1.1.md
 
 <!-- sase:referenced-by:end -->

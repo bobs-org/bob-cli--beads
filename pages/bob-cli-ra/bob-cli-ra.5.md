@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ra](README.md) / bob-cli-ra.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6o.linker.w0.md) · **Assignee:** `bob-cli-ra.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6o.linker.w0` · **Assignee:** `bob-cli-ra.5` · **Size:** medium
 **Created:** 2026-11-27 15:01:37 EST · **Closed:** 2026-11-28 06:46:55 EST
 **Plan:** [202611/tree\_note\_link\_walks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/tree_note_link_walks.md)
 
@@ -20,7 +20,7 @@
 | related | file:explicit:a1ed81b79efe17d52d0bc55e | attached via sase artifact create --bead |
 | related | file:explicit:ced624aef339f4a3cd0c942c | attached via sase artifact create --bead |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -74,13 +74,16 @@ PROPOSED FOLLOW-UP: Run the acceptance gates against the phase's intended source
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ra.5][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-ra.5--2][1] | Need current assigned epic scope, status, and notes before recording acceptance evidence | 1 |
-| read-by | [agent:bob-cli-ra.5--5][1] | Inspect requested acceptance-phase status and record evidence | 1 |
-| read-by | [agent:bob-cli-ra.6][2] | Need acceptance GO evidence: plugin versions, perf numbers, commit | 1 |
-| read-by | [agent:g7.f1--code][3] | Check whether ra.5 closed and landed the tree-walk runner we just fetched | 1 |
+| read-by | [agent:bob-cli-ra.5--2][2] | Need current assigned epic scope, status, and notes before recording acceptance evidence | 1 |
+| read-by | [agent:bob-cli-ra.5--5][2] | Inspect requested acceptance-phase status and record evidence | 1 |
+| read-by | [agent:bob-cli-ra.6][3] | Need acceptance GO evidence: plugin versions, perf numbers, commit | 1 |
+| read-by | [agent:bob-cli-ra.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:g7.f1--code][5] | Check whether ra.5 closed and landed the tree-walk runner we just fetched | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ra.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ra.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.g7.f1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ra.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.g7.f1.md
 
 <!-- sase:referenced-by:end -->

@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.s8/README.md) · **Assignee:** `bob-cli-e.2` · **Size:** medium
 **Created:** 2026-08-03 04:08:24 EDT · **Closed:** 2026-08-03 04:27:00 EDT
-**Plan:** [202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
+**Plan:** [plans:202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
 
 ## Description
 
@@ -19,12 +19,6 @@ picker: render the P2/P3/P4 value stage, roll a random date from the chosen leve
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-e.1](bob-cli-e.1.md) ✓
-- **Blocks:** [bob-cli-e.3](bob-cli-e.3.md) ✓
-- **Blocks:** [bob-cli-e.4](bob-cli-e.4.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-e.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.2/README.md) | [bob-cli-e.2](bob-cli-e.2.md) | 0 |
+- **Depends on:** [bob-cli-e.1](bob-cli-e.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [bob-cli-e.3](bob-cli-e.3.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [bob-cli-e.4](bob-cli-e.4.md) ✓ · ⧖ 2026-08-03

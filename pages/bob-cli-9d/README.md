@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/refs_newest_mode.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-9m][2] | Closed Refs Newest epic whose 5a0bff5 added the clashing static and the cross-target helper use |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/refs_newest_mode.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-9m/README.md
 
 <!-- sase:links:end -->
 

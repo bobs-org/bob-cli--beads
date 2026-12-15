@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-wm](README.md) / bob-cli-wm.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8w.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8w.plan.md) · **Assignee:** `bob-cli-wm.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8w.plan` · **Assignee:** `bob-cli-wm.2` · **Size:** small
 **Created:** 2026-12-10 09:09:12 EST · **Closed:** 2026-12-10 13:11:43 EST
 **Plan:** [202612/task\_home\_route\_scopes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md)
 
@@ -46,7 +46,9 @@ home-expand: after bob-cli-we.4 lands, widen auto-apply overtype to every contin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wm.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-wm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.land/README.md
 
 <!-- sase:referenced-by:end -->

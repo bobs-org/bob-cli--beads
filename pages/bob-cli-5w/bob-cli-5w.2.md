@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5w](README.md) / bob-cli-5w.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0p.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0p.linker.w0.md) · **Assignee:** `bob-cli-5w.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0p.linker.w0` · **Assignee:** `bob-cli-5w.2` · **Size:** medium
 **Created:** 2026-10-09 11:54:15 EDT · **Closed:** 2026-10-09 12:19:00 EDT
 **Plan:** [202610/successor\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_links.md)
 
@@ -49,7 +49,7 @@ contract: in bob-cli docs, add task-dependencies §12 (rule, anchors, placement,
 | read-by | [agent:bob-cli-5w.2][1] | check notes and remaining work | 2 |
 | read-by | [agent:bob-cli-5w.6][2] | Need contract spec for nav api.notice | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.6/README.md
 
 <!-- sase:referenced-by:end -->

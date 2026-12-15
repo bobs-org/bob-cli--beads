@@ -16,14 +16,16 @@
 | implemented-by | [plan:202610/task_relations.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-a5][2] | follow-up to the a2.8 relation index: coalesce its per-event publishes |
 | related | [bead:bob-cli-a6][3] | startup smoke check would have caught the a2.8 relation-index OOM before rollout |
+| related | [bead:bob-cli-al][4] | Stale suggestion behavior originates in a85b1f86 from the closed relation-card epic |
 | related | file:explicit:decdc28e609c23a140df59b5 | attached via sase artifact create --bead |
 | related | file:explicit:ec5a23c2ae683a0b47c1c3dc | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_relations.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-a5/README.md
 [3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-a6/README.md
+[4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-al/README.md
 
 <!-- sase:links:end -->
 
@@ -53,10 +55,10 @@ Triage outcomes from the epic LAND TRIAGE note: Material docs-test issue recorde
 |---|---|---|---|---|---:|---:|
 | [bob-cli-a2.1](bob-cli-a2.1.md) | Task-relation contract, capture grammar, wire names, and vectors | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-a2.10](bob-cli-a2.10.md) | bob-ledger-tools LINKS and LINKED FROM chips | ✓ closed | medium | 2026-10-20 | 1 | 1 |
-| [bob-cli-a2.11](bob-cli-a2.11.md) | Task Card \`l\` Links to… and the Links stage with the relation field | ✓ closed | medium | 2026-10-20 | 1 | 0 |
+| [bob-cli-a2.11](bob-cli-a2.11.md) | Task Card \`l\` Links to… and the Links stage with the relation field | ✓ closed | medium | 2026-10-20 | 0 | 0 |
 | [bob-cli-a2.12](bob-cli-a2.12.md) | Task Card \`⇧L\` Linked from…, counted gestures, hand-edit mirror, and Ctrl+D | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-a2.13](bob-cli-a2.13.md) | Bob Mac Capture \`~\` / \`~~\` pickers, live flip, and spans | ✓ closed | medium | 2026-10-20 | 1 | 1 |
-| [bob-cli-a2.14](bob-cli-a2.14.md) | Bob Mac Capture relation card, preview rows, and capability warning | ✓ closed | medium | 2026-10-20 | 1 | 0 |
+| [bob-cli-a2.14](bob-cli-a2.14.md) | Bob Mac Capture relation card, preview rows, and capability warning | ✓ closed | medium | 2026-10-20 | 0 | 0 |
 | [bob-cli-a2.15](bob-cli-a2.15.md) | Install, pilot on a vault copy, reach the MacBook, guide, and memory | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-a2.2](bob-cli-a2.2.md) | Rust relation grammar, planners, label rules, registry guards, and config | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-a2.3](bob-cli-a2.3.md) | Plugin recognisers and gesture guards for relation lines | ✓ closed | medium | 2026-10-20 | 1 | 2 |
@@ -132,10 +134,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-a2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.1/README.md) | [bob-cli-a2.1](bob-cli-a2.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-a2.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.10/README.md) | [bob-cli-a2.10](bob-cli-a2.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-a2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.11/README.md) | [bob-cli-a2.11](bob-cli-a2.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-a2.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.12/README.md) | [bob-cli-a2.12](bob-cli-a2.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-a2.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.13/README.md) | [bob-cli-a2.13](bob-cli-a2.13.md) | 1 |
-| [bbugyi200.athena.bob-cli-a2.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.14/README.md) | [bob-cli-a2.14](bob-cli-a2.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-a2.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.15/README.md) | [bob-cli-a2.15](bob-cli-a2.15.md) | 1 |
 | [bbugyi200.athena.bob-cli-a2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.2/README.md) | [bob-cli-a2.2](bob-cli-a2.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-a2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-a2.3.md) | [bob-cli-a2.3](bob-cli-a2.3.md) | 2 |
@@ -178,9 +178,11 @@ flowchart TD
 | read-by | [agent:12j][1] | User asked how to create a task relation with description text; epic bead is the context | 1 |
 | read-by | [agent:bob-cli-a2.10][2] | Need epic context and sibling phase status | 1 |
 | read-by | [agent:bob-cli-a2.5][3] | parent epic scope and decisions | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.5][4] | Need prior relation-index OOM fix context for coalescing follow-up | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.12j/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.10/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.5/README.md
 
 <!-- sase:referenced-by:end -->

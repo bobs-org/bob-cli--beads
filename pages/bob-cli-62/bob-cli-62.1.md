@@ -43,8 +43,10 @@ v2-planning: add pure v1/v2/birth/reopen planning, parent-free sync snapshots, s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-62.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-62.2][2] | prior phase interfaces for executor | 1 |
+| read-by | [agent:bob-cli-62.land--1][3] | landing re-read child status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-62.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-62.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-62.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e8](README.md) / bob-cli-e8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2v.linker.w0.md) · **Assignee:** `bob-cli-e8.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2v.linker.w0` · **Assignee:** `bob-cli-e8.1` · **Size:** medium
 **Created:** 2026-10-29 17:20:21 EDT · **Closed:** 2026-10-29 18:07:50 EDT
 **Plan:** [202610/inline\_task\_mentions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inline_task_mentions.md)
 
@@ -40,8 +40,10 @@ contract: write task-relations §19 plus the amended sections, the shared MN vec
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e8.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-e8.5][2] | Check contract phase outputs | 1 |
+| read-by | [agent:bob-cli-e8.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.land/README.md
 
 <!-- sase:referenced-by:end -->

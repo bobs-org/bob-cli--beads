@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-om](README.md) / bob-cli-om.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5o.linker.w0.md) · **Assignee:** `bob-cli-om.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5o.linker.w0` · **Assignee:** `bob-cli-om.4` · **Size:** medium
 **Created:** 2026-11-21 10:32:18 EST · **Closed:** 2026-11-21 13:44:58 EST
 **Plan:** [202611/prose\_wikilink\_completion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_wikilink_completion.md)
 
@@ -46,10 +46,12 @@ modal-prompts: opt surfaces S2-S6, S12, and S13 into links with a correct source
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-om.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-om.7][2] | see sibling phase status and notes | 1 |
-| read-by | [agent:bob-cli-oo.1][3] | Need to know if om.4 still owns workspace 10 ledger-tools deploy | 1 |
+| read-by | [agent:bob-cli-om.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-oo.1][4] | Need to know if om.4 still owns workspace 10 ledger-tools deploy | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oo.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.1/README.md
 
 <!-- sase:referenced-by:end -->

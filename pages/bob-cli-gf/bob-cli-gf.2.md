@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gf](README.md) / bob-cli-gf.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c9.md) · **Assignee:** `bob-cli-gf.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c9` · **Assignee:** `bob-cli-gf.2` · **Size:** medium
 **Created:** 2026-11-03 09:51:50 EST · **Closed:** 2026-11-03 10:48:33 EST
 **Plan:** [202611/off\_clock\_link\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_link_chips.md)
 
@@ -44,6 +44,6 @@ chip: implement the contract in bob-ledger-tools — pure core, Live Preview wid
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gf.2--3][1] | Confirm the recorded baseline test follow-up before phase close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gf.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gf.2.md
 
 <!-- sase:referenced-by:end -->

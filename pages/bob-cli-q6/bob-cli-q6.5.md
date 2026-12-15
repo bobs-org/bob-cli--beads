@@ -20,7 +20,7 @@ fold-family: register record, area, and project folds with the kit (look per fam
 ## Dependencies
 
 - **Depends on:** [bob-cli-q6.1](bob-cli-q6.1.md) ✓ · ⧖ 2026-11-25
-- **Blocks:** [bob-cli-q6.6](bob-cli-q6.6.md) ◐ · ⧖ 2026-11-25
+- **Blocks:** [bob-cli-q6.6](bob-cli-q6.6.md) ✓ · ⧖ 2026-11-25
 
 ## Agents
 
@@ -41,7 +41,13 @@ fold-family: register record, area, and project folds with the kit (look per fam
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q6.5][1] | Need notes and remaining work JSON | 7 |
+| read-by | [agent:research.6h.cld][2] | Determine which phases landed before epic cancel | 1 |
+| read-by | [agent:research.6h.gem][3] | Audit landed vs unfinished work for canceled epics pl and q6 | 1 |
+| read-by | [agent:research.6h.grk][4] | Check whether family fold key work is independent of bank-as-area | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
 
 <!-- sase:referenced-by:end -->

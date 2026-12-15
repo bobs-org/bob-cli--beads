@@ -37,7 +37,7 @@ go-live: after bob-cli-qi.6 and bob-cli-qj.4 close, delete the preview gate, ext
 
 - **Depends on:** [bob-cli-qj.4](../bob-cli-qj/bob-cli-qj.4.md) ✓ · ⧖ 2026-11-26
 - **Depends on:** [bob-cli-qm.6](bob-cli-qm.6.md) ✓ · ⧖ 2026-11-26
-- **Blocks:** [bob-cli-qq.9](../bob-cli-qq/bob-cli-qq.9.md) ◐ · ⧖ 2026-11-26
+- **Blocks:** [bob-cli-qq.9](../bob-cli-qq/bob-cli-qq.9.md) ✓ · ⧖ 2026-11-26
 
 ## Agents
 
@@ -64,15 +64,17 @@ go-live: after bob-cli-qi.6 and bob-cli-qj.4 close, delete the preview gate, ext
 | read-by | [agent:bob-cli-qp.2][3] | Need coordination targets for ref-kit handoff | 1 |
 | read-by | [agent:bob-cli-qp.8][4] | Assess qm.7 remaining work to judge ref go-live gate | 4 |
 | read-by | [agent:bob-cli-qp.8--1][5] | Confirm qm.7 closed done | 2 |
-| read-by | [agent:research.6l.cdx][6] | Verify current ownership and acceptance gates for independent ref card parallelization recommendation | 1 |
-| read-by | [agent:research.6l.gem][7] | Inspect bob-cli-qi and bob-cli-qm phase details for parallel coordination and card architecture | 1 |
+| read-by | [agent:bob-cli-qq.10.5][6] | switch-on gate: confirm qq.8 closed on GO and qm.7/qp.8 closed | 1 |
+| read-by | [agent:research.6l.cdx][7] | Verify current ownership and acceptance gates for independent ref card parallelization recommendation | 1 |
+| read-by | [agent:research.6l.gem][8] | Inspect bob-cli-qi and bob-cli-qm phase details for parallel coordination and card architecture | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qm.7.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.2/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.8/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qp.8.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6l.cdx/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6l.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.5/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6l.cdx/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6l.gem/README.md
 
 <!-- sase:referenced-by:end -->

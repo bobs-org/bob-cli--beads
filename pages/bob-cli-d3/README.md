@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-d3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ao](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ao.md) · **Assignee:** `bob-cli-d3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ao` · **Assignee:** `bob-cli-d3.land`
 **Created:** 2026-10-27 11:21:28 EDT · **Closed:** 2026-10-27 14:32:06 EDT
 **Plan:** [202610/web\_ref\_saved\_sources.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/web_ref_saved_sources.md)
 
@@ -94,7 +94,7 @@ flowchart TD
 | read-by | [agent:bob-cli-d3.3][1] | parent epic scope | 1 |
 | read-by | [agent:bob-cli-d3.land][2] | Need the parent link | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-d3.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-d3.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d3.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d3.land/README.md
 
 <!-- sase:referenced-by:end -->

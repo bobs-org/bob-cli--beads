@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w4](README.md) / bob-cli-w4.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8q.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8q.plan.md) · **Assignee:** `bob-cli-w4.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8q.plan` · **Assignee:** `bob-cli-w4.3` · **Size:** medium
 **Created:** 2026-12-09 08:12:27 EST · **Closed:** 2026-12-09 09:03:25 EST
 **Plan:** [202612/property\_card\_editor\_completeness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/property_card_editor_completeness.md)
 
@@ -40,7 +40,7 @@ coverage-parity-test: in bob-cli, classify every authored property-card key fami
 | read-by | [agent:bob-cli-w4.3][1] | Need the phase scope, prior notes, and design file before completing assigned work | 1 |
 | read-by | [agent:bob-cli-w4.4][2] | Need close notes and phase-commit evidence for the coverage decision | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w4.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w4.4/README.md
 
 <!-- sase:referenced-by:end -->

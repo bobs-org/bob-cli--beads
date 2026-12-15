@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nj](README.md) / bob-cli-nj.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.f3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.f3.md) · **Assignee:** `bob-cli-nj.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.f3` · **Assignee:** `bob-cli-nj.4` · **Size:** medium
 **Created:** 2026-11-19 12:14:03 EST · **Closed:** 2026-11-19 20:07:47 EST
 **Plan:** [202611/log\_reason\_recall.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/log_reason_recall.md)
 
@@ -40,6 +40,6 @@ rotten-and-successor: attach Rotten recall to RottenKeepReasonStage (single keep
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nj.4--1][1] | Need current phase scope, notes, and design before finishing the phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-nj.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-nj.4.md
 
 <!-- sase:referenced-by:end -->

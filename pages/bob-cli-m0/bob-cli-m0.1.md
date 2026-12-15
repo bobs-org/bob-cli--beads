@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-m0](README.md) / bob-cli-m0.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e9.md) · **Assignee:** `bob-cli-m0.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e9` · **Assignee:** `bob-cli-m0.1` · **Size:** medium
 **Created:** 2026-11-15 20:01:48 EST · **Closed:** 2026-11-15 21:02:57 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_window\_prefix.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md)
 
@@ -45,14 +45,16 @@ spike: build the window-prefix CDP e2e harness and prove lossless cross-group ta
 | read-by | [agent:bob-cli-m0.3][2] | Need determine whether the same clean-base npm test failures were already recorded by the earlier phase before adding a follow-up note | 1 |
 | read-by | [agent:bob-cli-m0.5][3] | Need spike verdict and prior-phase notes before implementing prefix | 1 |
 | read-by | [agent:bob-cli-m0.6][4] | Need SPIKE VERDICT for mod-active finding and move call sequences | 1 |
-| read-by | [agent:research.4y.cld][5] | Need the SPIKE VERDICT facts (deferred leaves, focus, tab DOM) to design Ctrl+W N tab jumps | 1 |
-| read-by | [agent:research.4y.gem][6] | Read spike verdict on real Obsidian 1.15.1 tab DOM, WorkspaceTabs, and keyboard precedence | 1 |
+| read-by | [agent:bob-cli-mc.1][5] | Need the earlier Ctrl+W phase's relevant contract and selected-leaf findings | 1 |
+| read-by | [agent:research.4y.cld][6] | Need the SPIKE VERDICT facts (deferred leaves, focus, tab DOM) to design Ctrl+W N tab jumps | 1 |
+| read-by | [agent:research.4y.gem][7] | Read spike verdict on real Obsidian 1.15.1 tab DOM, WorkspaceTabs, and keyboard precedence | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.cld/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.1/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.cld/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.gem/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8b.plan` · **Assignee:** `bob-cli-vg.3` · **Size:** medium
 **Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 02:53:22 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
@@ -40,7 +40,9 @@ cli-surfaces: make the scan report every parent revert with the honoring command
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.3--1][1] | Confirm closed phase still complete before host-completion resubmit | 1 |
+| read-by | [agent:bob-cli-vg.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vg.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

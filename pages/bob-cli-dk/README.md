@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/configured_pomodoro_themes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/configured_pomodoro_themes.md
 
@@ -96,9 +96,11 @@ flowchart TD
 | read-by | [agent:bob-cli-dk.1][1] | Need epic DECISIONS and scope for phase work | 1 |
 | read-by | [agent:bob-cli-dk.3][2] | Need epic decisions and the phase plan before implementing bob-cli-dk.3 | 1 |
 | read-by | [agent:bob-cli-dk.4][3] | Need epic decisions and sibling phase status | 1 |
+| read-by | [agent:bob-cli-dk.land][4] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.land/README.md
 
 <!-- sase:referenced-by:end -->

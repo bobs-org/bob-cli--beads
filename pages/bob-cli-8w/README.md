@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-8w
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8q.md) · **Assignee:** `bob-cli-8w.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8q` · **Assignee:** `bob-cli-8w.land`
 **Created:** 2026-10-17 15:54:14 EDT · **Closed:** 2026-10-17 18:45:08 EDT
 **Plan:** [202610/ctrl\_enter\_capture\_and\_open.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_enter_capture_and_open.md)
 
@@ -118,6 +118,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8w.1][1] | Need parent epic DECISIONS and full plan context | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8w.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8w.1/README.md
 
 <!-- sase:referenced-by:end -->

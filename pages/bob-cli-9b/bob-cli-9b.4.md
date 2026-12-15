@@ -38,7 +38,9 @@ mac: update Bob Mac Capture's hint text, teaching strings, fake-bob drafts, rege
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-9b.4][1] | Need the phase scope and design file | 5 |
+| read-by | [agent:bob-cli-9j.4][2] | Precondition: mac-warning requires bob-cli-9b.4 closed before editing Mac files | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9b.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9j.4/README.md
 
 <!-- sase:referenced-by:end -->

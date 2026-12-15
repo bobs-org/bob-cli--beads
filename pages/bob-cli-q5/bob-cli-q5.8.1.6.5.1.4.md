@@ -22,9 +22,3 @@ records-a11y: on the harness, run check 5: beacon and record clearing, notificat
 ## Dependencies
 
 - **Depends on:** [bob-cli-q5.8.1.6.5.1.3](bob-cli-q5.8.1.6.5.1.3.md) ✓ · ⧖ 2026-11-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8.1.6.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.8.1.6.5.1.4/README.md) | [bob-cli-q5.8.1.6.5.1.4](bob-cli-q5.8.1.6.5.1.4.md) | 0 |

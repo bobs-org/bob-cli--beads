@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8.3](bob-cli-s8.3.md) / bob-cli-s8.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) · **Assignee:** `bob-cli-s8.3.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-s8.3` · **Assignee:** `bob-cli-s8.3.1.land`
 **Created:** 2026-11-30 06:42:08 EST · **Closed:** 2026-11-30 16:19:02 EST
 **Plan:** [202611/clock\_pin\_fills.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/clock_pin_fills.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/clock_pin_fills.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/clock_pin_fills.md
 
@@ -64,8 +64,10 @@ The linked plan is ready to mark done after this close. Parent phase bob-cli-s8.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.3.1.1][1] | Need parent epic DECISIONS, design, and phase breakdown for clock-pin-placement | 1 |
 | read-by | [agent:bob-cli-s8.3.1.4][2] | Need the epic notes and sibling state | 1 |
+| read-by | [agent:bob-cli-s8.land][3] | Need the nested child epic scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-up](README.md) / bob-cli-up.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.hu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.hu.md) · **Assignee:** `bob-cli-up.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.hu` · **Assignee:** `bob-cli-up.4` · **Size:** medium
 **Created:** 2026-12-05 18:29:40 EST · **Closed:** 2026-12-06 01:37:43 EST
 **Plan:** [202612/printed\_outlines.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/printed_outlines.md)
 
@@ -46,6 +46,6 @@ track_editions: route album track pages to a new Track edition kind built by the
 | read-by | [agent:bob-cli-up.4--1][1] | Need phase scope, design, governing epic decisions, and prior notes | 1 |
 | read-by | [agent:bob-cli-up.4--3][1] | Verify phase closure and the final verification note before ending this turn | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-up.4.md
 
 <!-- sase:referenced-by:end -->

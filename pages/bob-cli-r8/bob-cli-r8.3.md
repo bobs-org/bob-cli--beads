@@ -41,7 +41,9 @@ e2e-scratch: stop the bob-plugins real-Obsidian e2e runners from leaking failure
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-r8.4][1] | Need sibling phase close-note style for bob-cli-r8.4 | 1 |
+| read-by | [agent:bob-cli-r8.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-r8.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r8.land.md
 
 <!-- sase:referenced-by:end -->

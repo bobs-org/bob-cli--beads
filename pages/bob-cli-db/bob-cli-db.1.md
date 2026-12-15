@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-db](README.md) / bob-cli-db.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ar.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ar.w0.md) · **Assignee:** `bob-cli-db.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ar.w0` · **Assignee:** `bob-cli-db.1` · **Size:** medium
 **Created:** 2026-10-27 17:11:11 EDT · **Closed:** 2026-10-27 17:47:14 EDT
 **Plan:** [202610/write\_theme\_and\_job\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/write_theme_and_job_split.md)
 
@@ -40,7 +40,9 @@ split_cmd: add the template and map-driven per-entry theme split on the shared v
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-db.1][1] | Need remaining notes and DECISIONS before finishing phase | 2 |
+| read-by | [agent:bob-cli-db.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-db.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-db.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-db.land/README.md
 
 <!-- sase:referenced-by:end -->

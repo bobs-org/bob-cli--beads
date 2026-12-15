@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-j9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3y.linker.w0.md) · **Assignee:** `bob-cli-j9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3y.linker.w0` · **Assignee:** `bob-cli-j9.land`
 **Created:** 2026-11-09 12:18:38 EST · **Closed:** 2026-11-09 18:39:19 EST
 **Plan:** [202611/capture\_alias\_typing\_tips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_alias_typing_tips.md)
 
@@ -14,10 +14,16 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/capture_alias_typing_tips.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-jk][2] | Closed epic that introduced Capture alias typing tips and CaptureAliasTipPanelTests |
+| related | [bead:bob-cli-jx][3] | Closed epic that introduced alias tips and CaptureAliasTipPanelTests |
+| related | [bead:bob-cli-jy][4] | Closed epic whose 542a37d added the ledgerSuites tearDown |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_alias_typing_tips.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-jk/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-jx/README.md
+[4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-jy/README.md
 
 <!-- sase:links:end -->
 
@@ -108,7 +114,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j9.1][1] | Epic context | 1 |
+| read-by | [agent:bob-cli-j9.land--2][2] | Confirm the closed epic has no parent after the approved closeout | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j9.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j9.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j9.land.md
 
 <!-- sase:referenced-by:end -->

@@ -42,7 +42,9 @@ mac: decode `note_pull` results and render them. Covers the preview card with th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gj.3--4][1] | Confirm final phase status and recorded clean-base docs-check follow-up before close | 2 |
+| read-by | [agent:bob-cli-gj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gj.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.land/README.md
 
 <!-- sase:referenced-by:end -->

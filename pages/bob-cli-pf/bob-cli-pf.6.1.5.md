@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.6.1](bob-cli-pf.6.1.md) / bob-cli-pf.6.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.6.md) · **Assignee:** `bob-cli-pf.6.1.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.6` · **Assignee:** `bob-cli-pf.6.1.5` · **Size:** small
 **Created:** 2026-11-23 20:38:15 EST · **Closed:** 2026-11-24 08:58:21 EST
 **Plan:** [202611/frontmatter\_takeover.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/frontmatter_takeover.md)
 
@@ -44,10 +44,12 @@ docs-memory: update plugin behavior and validation references and the inherited-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.6.1.5][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-pf.6.1.land][2] | Need the child scope and notes | 1 |
-| read-by | [agent:fx][3] | Timeline of pf phase closures for pl gate research | 1 |
+| read-by | [agent:bob-cli-pf.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:fx][4] | Timeline of pf phase closures for pl gate research | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.6.1.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.6.1.land/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.6.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.6.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
 
 <!-- sase:referenced-by:end -->

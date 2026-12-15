@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fe](README.md) / bob-cli-fe.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c4.md) · **Assignee:** `bob-cli-fe.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c4` · **Assignee:** `bob-cli-fe.9` · **Size:** medium
 **Created:** 2026-11-01 16:00:44 EST · **Closed:** 2026-11-01 23:01:25 EST
 **Plan:** [202611/merged\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/merged_pomodoros.md)
 
@@ -40,7 +40,9 @@ mac-capture: decode and present the new span kinds, modes, needs, split/merge pr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fe.9][1] | Check prior phase notes and remaining work | 2 |
+| read-by | [agent:bob-cli-fe.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fe.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.land/README.md
 
 <!-- sase:referenced-by:end -->

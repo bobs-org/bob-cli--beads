@@ -34,7 +34,7 @@ No leftover --epic-symbol entries. Did not close parent bob-cli-ud.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ud.2](bob-cli-ud.2.md) ◐ · ⧖ 2026-12-04
+- **Blocks:** [bob-cli-ud.2](bob-cli-ud.2.md) ✓ · ⧖ 2026-12-04
 
 ## Agents
 
@@ -47,3 +47,23 @@ No leftover --epic-symbol entries. Did not close parent bob-cli-ud.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`76cb351`](https://github.com/bobs-org/bob-cli/commit/76cb351580c394290dad9087b3ccdd70151816bc) | feat(capture): type @ from an item-start backslash | [bob-cli-ud.1](bob-cli-ud.1.md) | 2026-12-04 11:17:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.68.cdx][1] | Check completed versus outstanding work before recommending supersession | 1 |
+| read-by | [agent:research.68.cld][2] | Research: history and status of capture item-start alias epics | 1 |
+| read-by | [agent:research.68.gem][3] | Inspect bob-cli-ud.1 phase details | 1 |
+| read-by | [agent:research.68.grk][4] | Need epic scope, landed alias behavior, and open Mac phase before critiquing start-of-capture aliases | 1 |
+| read-by | [agent:research.68.mus][5] | Research capture alias backslash/dot history; need phase context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.grk/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.68.mus/README.md
+
+<!-- sase:referenced-by:end -->

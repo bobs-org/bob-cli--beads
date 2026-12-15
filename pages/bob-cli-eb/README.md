@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-eb
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2u.linker.w0.md) · **Assignee:** `bob-cli-eb.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2u.linker.w0` · **Assignee:** `bob-cli-eb.land`
 **Created:** 2026-10-29 20:03:06 EDT · **Closed:** 2026-10-30 03:41:52 EDT
 **Plan:** [202610/ref\_table\_layout\_for\_highlights.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md)
 
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/ref_table_layout_for_highlights.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-ed][2] | Epic whose prose-table records layout this decisions strand records; all six phases proposed it |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ed/README.md
@@ -98,5 +100,17 @@ flowchart TD
 | bob-cli | [`a3735b9`](https://github.com/bobs-org/bob-cli/commit/a3735b914939d208f038dd96573c4359b00eff53) | fix(ref): reduce record spacing for table PDFs | [bob-cli-eb.6](bob-cli-eb.6.md) | 2026-10-30 01:59:39 EDT |
 | bob-cli--research | [`bob-cli--research@bae76a1`](https://github.com/bobs-org/bob-cli--research/commit/bae76a1bbd9b3e55140ad7db88954a741ef913e0) | docs(research): document table layout acceptance evidence | [bob-cli-eb.6](bob-cli-eb.6.md) | 2026-10-30 02:01:28 EDT |
 | bob-cli--research | [`bob-cli--research@ec17041`](https://github.com/bobs-org/bob-cli--research/commit/ec17041cde18f30bbf37686a4ed612e19b7b2bd9) | docs(research): record pack-branch page-budget acceptance for table layout | [bob-cli-eb](README.md) | 2026-10-30 03:41:28 EDT |
-| bob-cli--plans | [`bob-cli--plans@2ffd227`](https://github.com/bobs-org/bob-cli--plans/commit/2ffd2275eb9fea1bff8ab23284a532d16ba9c9c9) | docs(plans): mark ref\_table\_layout\_for\_highlights done (bob-cli-eb closed) | [bob-cli-eb](README.md) | 2026-10-30 03:42:27 EDT |
 | bob-cli | [`8e7fa97`](https://github.com/bobs-org/bob-cli/commit/8e7fa97c182c2d2706e991a460a06596fa1b9321) | feat(highlights): pack short record fields to meet the page budget | [bob-cli-eb](README.md) | 2026-10-30 03:43:57 EDT |
+| bob-cli--plans | [`bob-cli--plans@d31a336`](https://github.com/bobs-org/bob-cli--plans/commit/d31a336d00b0574bc257b0d67281bf3f29453937) | docs(plans): mark ref\_table\_layout\_for\_highlights done (bob-cli-eb closed) | [bob-cli-eb](README.md) | 2026-10-30 03:52:36 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-eb.land--1][1] | continue landing tale ref_table_records_page_budget pack branch | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.land.md
+
+<!-- sase:referenced-by:end -->

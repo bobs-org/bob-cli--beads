@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/ship_bob_cli_release_train.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-v1][2] | Proposed by bob-cli-us.4; the epic shipped the merge-back integration this task's conflict-odds argument builds on |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ship_bob_cli_release_train.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-v1/README.md
@@ -50,7 +50,7 @@ No epic-symbol entries. just check was not run: only Python under tools/release 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-us.1](bob-cli-us.1.md) | Make an exact master SHA pass the train's full gate | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-us.2](bob-cli-us.2.md) | Stop a moving master from dropping a green release | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-us.3](bob-cli-us.3.md) | Dispatch, shepherd, and verify the release | ✓ closed | medium | 2026-12-06 | 1 | 0 |
+| [bob-cli-us.3](bob-cli-us.3.md) | Dispatch, shepherd, and verify the release | ✓ closed | medium | 2026-12-06 | 0 | 0 |
 | [bob-cli-us.4](bob-cli-us.4.md) | Research report with figures | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
@@ -77,7 +77,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-us.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md) | [bob-cli-us.1](bob-cli-us.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-us.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md) | [bob-cli-us.2](bob-cli-us.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-us.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.3.md) | [bob-cli-us.3](bob-cli-us.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-us.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md) | [bob-cli-us.4](bob-cli-us.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-us.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md) | [bob-cli-us](README.md) | 2 |
 
@@ -101,9 +100,11 @@ flowchart TD
 | read-by | [agent:bob-cli-us.1--2][1] | Need parent epic scope and decision context before continuing phase work | 1 |
 | read-by | [agent:bob-cli-us.2][2] | need epic scope for phase us.2 | 1 |
 | read-by | [agent:bob-cli-us.4][3] | Need epic context and sibling phase notes for the report phase | 1 |
+| read-by | [agent:bob-cli-us.land][4] | Need the parent link | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
 
 <!-- sase:referenced-by:end -->

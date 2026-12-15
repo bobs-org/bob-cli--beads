@@ -7,6 +7,20 @@
 **Created:** 2026-09-30 21:31:27 EDT · **Closed:** 2026-09-30 23:40:59 EDT
 **Plan:** [202609/close\_work\_log\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/close_work_log_bullets.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/close_work_log_bullets.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/close_work_log_bullets.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Work Log entries become child bullets of the `=x` close instead of an inline tail:
@@ -33,8 +47,8 @@ Follow-ups: bob-cli-32.1, bob-cli-32.2, and bob-cli-32.4 each proposed the same 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-32.1](bob-cli-32.1.md) | Close planner writes Work Log details under typed entries and reports them | ✓ closed | small | 2026-09-30 | 1 | 1 |
 | [bob-cli-32.2](bob-cli-32.2.md) | Parse Work Log bullets under =x, retire the inline tail, and document it | ✓ closed | medium | 2026-09-30 | 1 | 1 |
-| [bob-cli-32.3](bob-cli-32.3.md) | Bob Mac Capture previews Work Log bullets and their details | ✓ closed | medium | 2026-09-30 | 1 | 2 |
-| [bob-cli-32.4](bob-cli-32.4.md) | Install bob, verify bullet drafts with dry runs, and hand Bryan the Mac steps | ✓ closed | small | 2026-09-30 | 1 | 0 |
+| [bob-cli-32.3](bob-cli-32.3.md) | Bob Mac Capture previews Work Log bullets and their details | ✓ closed | medium | 2026-09-30 | 0 | 2 |
+| [bob-cli-32.4](bob-cli-32.4.md) | Install bob, verify bullet drafts with dry runs, and hand Bryan the Mac steps | ✓ closed | small | 2026-09-30 | 0 | 0 |
 
 ## Lineage
 
@@ -62,8 +76,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-32.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.1/README.md) | [bob-cli-32.1](bob-cli-32.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-32.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.2/README.md) | [bob-cli-32.2](bob-cli-32.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-32.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.3/README.md) | [bob-cli-32.3](bob-cli-32.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-32.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.4/README.md) | [bob-cli-32.4](bob-cli-32.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-32.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md) | [bob-cli-32](README.md) | 2 |
 
 ## Commits
@@ -76,3 +88,15 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@0ff0de9`](https://github.com/bobs-org/bob-mac-capture/commit/0ff0de999056040ab09297445b92a1faad25335b) | fix(capture): serve the trimmed bullet placeholder as a plain close in fake-bob | [bob-cli-32.3](bob-cli-32.3.md) | 2026-09-30 23:05:27 EDT |
 | bob-cli | [`f9eef4c`](https://github.com/bobs-org/bob-cli/commit/f9eef4c98d6f777b836b2389cbd95c426927dde9) | docs(capture): name bullet-line completion and use the close error | [bob-cli-32](README.md) | 2026-09-30 23:47:59 EDT |
 | bob-cli--plans | [`bob-cli--plans@9ba9406`](https://github.com/bobs-org/bob-cli--plans/commit/9ba9406859a687a0f0024bc638054a9d3b92df83) | docs(plan): mark close\_work\_log\_bullets done | [bob-cli-32](README.md) | 2026-09-30 23:48:31 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-32.land][1] | Need the epic scope, children, and linked plan file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ex.2.1](bob-cli-ex.2.1.md) / bob-cli-ex.2.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ex.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ex.2.md) · **Assignee:** `bob-cli-ex.2.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ex.2` · **Assignee:** `bob-cli-ex.2.1.1` · **Size:** medium
 **Created:** 2026-10-31 13:56:45 EDT · **Closed:** 2026-10-31 14:50:57 EDT
 **Plan:** [202610/project\_note\_offer\_form.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/project_note_offer_form.md)
 
@@ -40,7 +40,7 @@ offer_engine: extend rendered project tasks, shared placement, project-note outp
 | read-by | [agent:bob-cli-ex.2.1.1][1] | Need remaining notes, decisions, and whether earlier work finished | 4 |
 | read-by | [agent:bob-cli-ex.2.1.3][2] | Check earlier phase notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.2.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.2.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.2.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

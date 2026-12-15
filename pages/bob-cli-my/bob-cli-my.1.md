@@ -40,7 +40,9 @@ notebook-safety: reject ambiguous bullet-led @@notebook items before writes and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-my.1--1][1] | Confirm the phase state after the close command's shell quoting error | 3 |
+| read-by | [agent:bob-cli-my.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-my.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-my.land.md
 
 <!-- sase:referenced-by:end -->

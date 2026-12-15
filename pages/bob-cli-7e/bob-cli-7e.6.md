@@ -40,7 +40,9 @@ cli-capture: stage each added prerequisite's BLOCKS entry (and the dependent's m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7e.6][1] | Need full JSON including notes history | 3 |
+| read-by | [agent:bob-cli-7e.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
 
 <!-- sase:referenced-by:end -->

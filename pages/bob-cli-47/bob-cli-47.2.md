@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-47](README.md) / bob-cli-47.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4z.md) · **Assignee:** `bob-cli-47.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4z` · **Assignee:** `bob-cli-47.2` · **Size:** large
 **Created:** 2026-10-04 07:13:46 EDT · **Closed:** 2026-10-04 08:12:06 EDT
 **Plan:** [202610/split\_largest\_bob\_plugins\_js\_files.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files.md)
 
@@ -37,3 +37,15 @@ split-ledger-tools: apply the established build contract to plugins/bob-ledger-t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5680659`](https://github.com/bobs-org/bob-plugins/commit/56806594c212627956e06a5a7981c66ada7de4be) | feat(bob-ledger-tools): split main.js onto the fragment source build | [bob-cli-47.2](bob-cli-47.2.md) | 2026-10-04 08:13:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-47.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-47.land/README.md
+
+<!-- sase:referenced-by:end -->

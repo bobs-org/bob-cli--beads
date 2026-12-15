@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-3l
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.47](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.47.md) · **Assignee:** `bob-cli-3l.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.47` · **Assignee:** `bob-cli-3l.land`
 **Created:** 2026-10-02 15:17:48 EDT · **Closed:** 2026-10-02 16:17:36 EDT
 **Plan:** [202610/unnumbered\_close\_log\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/unnumbered_close_log_bullets.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/unnumbered_close_log_bullets.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/unnumbered_close_log_bullets.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -26,7 +40,7 @@ Work Log bullets under a whole-item `=x` close need a leading task number only w
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-3l.1](bob-cli-3l.1.md) | Positional Work Log bullets in bob-cli | ✓ closed | medium | 2026-10-02 | 1 | 1 |
-| [bob-cli-3l.2](bob-cli-3l.2.md) | Bob Mac Capture decoding, fixtures, and docs | ✓ closed | small | 2026-10-02 | 1 | 0 |
+| [bob-cli-3l.2](bob-cli-3l.2.md) | Bob Mac Capture decoding, fixtures, and docs | ✓ closed | small | 2026-10-02 | 1 | 1 |
 
 ## Lineage
 
@@ -45,7 +59,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-3l.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3l.1/README.md) | [bob-cli-3l.1](bob-cli-3l.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-3l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3l.2/README.md) | [bob-cli-3l.2](bob-cli-3l.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-3l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3l.2/README.md) | [bob-cli-3l.2](bob-cli-3l.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-3l.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-3l.land.md) | [bob-cli-3l](README.md) | 2 |
 
 ## Commits
@@ -53,5 +67,18 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`923adb8`](https://github.com/bobs-org/bob-cli/commit/923adb8a7e70a233d2910ef9658405fe5db064d9) | feat(capture): accept unnumbered =x Work Log bullets resolved positionally | [bob-cli-3l.1](bob-cli-3l.1.md) | 2026-10-02 15:46:58 EDT |
+| bob-mac-capture | [`bob-mac-capture@68ed00d`](https://github.com/bobs-org/bob-mac-capture/commit/68ed00db214eeac5b75716887f982d00cad397fa) | feat(mac): decode absent log index as nil with unnumbered-bullet fixtures and docs | [bob-cli-3l.2](bob-cli-3l.2.md) | 2026-10-02 15:56:33 EDT |
 | bob-cli | [`a5224a3`](https://github.com/bobs-org/bob-cli/commit/a5224a3a54ad7f491c7b49530d91355ca2117bbd) | fix(capture): preserve positional Work Log origins for selection-mode unnumbered bullets | [bob-cli-3l](README.md) | 2026-10-02 16:19:01 EDT |
 | bob-cli--plans | [`bob-cli--plans@da1e123`](https://github.com/bobs-org/bob-cli--plans/commit/da1e1231df2df6f311eb304a1e8a9367bafc9187) | docs(plans): mark unnumbered close log bullets plan done | [bob-cli-3l](README.md) | 2026-10-02 16:19:27 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3j.9.land][1] | Need whether this in-progress epic changes completion or =x grammar this landing must integrate | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3j.9.land/README.md
+
+<!-- sase:referenced-by:end -->

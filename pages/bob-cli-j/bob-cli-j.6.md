@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j](README.md) / bob-cli-j.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.6` · **Size:** medium
 **Created:** 2026-08-13 20:32:35 EDT · **Closed:** 2026-08-13 22:58:43 EDT
 **Plan:** [202608/bob\_mac\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/bob_mac_capture.md)
 
@@ -29,4 +29,10 @@ hardening: complete app accessibility, appearance, privacy, error, packaging, in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-j.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.6/README.md) | [bob-cli-j.6](bob-cli-j.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-j.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.6/README.md) | [bob-cli-j.6](bob-cli-j.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@88cc781`](https://github.com/bobs-org/bob-mac-capture/commit/88cc7812b7615a958ae9e9cd3f6955d3c84bb5fe) | feat(capture): harden process timeout handling, accessibility, and install script | [bob-cli-j.6](bob-cli-j.6.md) | 2026-08-13 22:59:38 EDT |

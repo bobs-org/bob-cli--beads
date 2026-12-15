@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gf](README.md) / bob-cli-gf.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c9.md) · **Assignee:** `bob-cli-gf.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c9` · **Assignee:** `bob-cli-gf.1` · **Size:** small
 **Created:** 2026-11-03 09:51:50 EST · **Closed:** 2026-11-03 10:09:08 EST
 **Plan:** [202611/off\_clock\_link\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_link_chips.md)
 
@@ -39,6 +39,6 @@ contract: write docs/off-clock-link-chips.md with the which-links, resolution, l
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gf.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gf.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gf.1/README.md
 
 <!-- sase:referenced-by:end -->

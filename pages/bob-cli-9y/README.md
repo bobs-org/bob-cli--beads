@@ -17,6 +17,8 @@
 | related | file:explicit:83bb12c52d1fa66d04dad56f | attached via sase artifact create --bead |
 | related | file:explicit:910e89f700855fe1c71b0870 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/sase_hub_split.md
 
 <!-- sase:links:end -->
@@ -57,9 +59,9 @@ Follow-up triage: zero PROPOSED FOLLOW-UP entries across all descendants and no 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-9y.1](bob-cli-9y.1.md) | Build bob task move | ✓ closed | large | 2026-10-19 | 1 | 0 |
-| [bob-cli-9y.2](bob-cli-9y.2.md) | Clean up duplicates and stale ideas in place | ✓ closed | medium | 2026-10-19 | 1 | 0 |
-| [bob-cli-9y.3](bob-cli-9y.3.md) | Create child notes and move tasks | ✓ closed | medium | 2026-10-19 | 1 | 0 |
+| [bob-cli-9y.1](bob-cli-9y.1.md) | Build bob task move | ✓ closed | large | 2026-10-19 | 0 | 0 |
+| [bob-cli-9y.2](bob-cli-9y.2.md) | Clean up duplicates and stale ideas in place | ✓ closed | medium | 2026-10-19 | 0 | 0 |
+| [bob-cli-9y.3](bob-cli-9y.3.md) | Create child notes and move tasks | ✓ closed | medium | 2026-10-19 | 0 | 0 |
 
 ## Lineage
 
@@ -87,12 +89,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-9y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9y.1.md) | [bob-cli-9y.1](bob-cli-9y.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-9y.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.1.1.1/README.md) | [bob-cli-9y.1.1.1](bob-cli-9y.1.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-9y.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9y.1.1.2.md) | [bob-cli-9y.1.1.2](bob-cli-9y.1.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-9y.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9y.1.1.land.md) | [bob-cli-9y.1.1](bob-cli-9y.1.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-9y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.2/README.md) | [bob-cli-9y.2](bob-cli-9y.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-9y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.3/README.md) | [bob-cli-9y.3](bob-cli-9y.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-9y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md) | [bob-cli-9y](README.md) | 1 |
 
 ## Commits
@@ -104,3 +103,15 @@ flowchart TD
 | bob-cli | [`24f4395`](https://github.com/bobs-org/bob-cli/commit/24f43958e8b9ba5d05b5210298a8ac8ad2bf26f5) | fix(task-move): repair landing gaps for selectors, identities, and sync | [bob-cli-9y.1.1](bob-cli-9y.1.1.md) | 2026-10-19 19:26:33 EDT |
 | bob-cli--plans | [`bob-cli--plans@c6e71a5`](https://github.com/bobs-org/bob-cli--plans/commit/c6e71a525e55759f4f54892698942e91c76d8ce4) | docs(task-move): mark guarded task-move epic plan done | [bob-cli-9y.1.1](bob-cli-9y.1.1.md) | 2026-10-19 19:27:42 EDT |
 | bob-cli--plans | [`bob-cli--plans@77a7764`](https://github.com/bobs-org/bob-cli--plans/commit/77a7764501d24fa39b5a1c592b5835a91054a0cc) | docs(plans): mark verified hub-split epic bob-cli-9y done | [bob-cli-9y](README.md) | 2026-10-19 19:59:46 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-9y.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md
+
+<!-- sase:referenced-by:end -->

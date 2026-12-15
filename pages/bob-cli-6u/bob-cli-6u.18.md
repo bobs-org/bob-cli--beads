@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u](README.md) / bob-cli-6u.18
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.land.md) · **Assignee:** `bob-cli-6u.18.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6u.land` · **Assignee:** `bob-cli-6u.18.land`
 **Created:** 2026-10-12 18:07:06 EDT · **Closed:** 2026-10-12 23:22:00 EDT
 **Plan:** [202610/prj\_line\_blocking\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_blocking_landing_fixes.md)
 
@@ -35,12 +35,6 @@ Every defect that bob-cli-6u (project blocking from the ^prj line, #prj_is_block
 
 [2026-10-13T03:22:00Z · bob-cli-6u.18.7.6.land] LAND CLOSE (2026-10-13): Rechecked after child `bob-cli-6u.18.7` closed. All six named phases (`cli-reconcile-close`, `cli-projects-sync`, `cli-capture`, `nav-fixes`, `cycler-blockid`, `rollout`) plus child epic `.7` (and its `.6` grandchild) are closed. The prior land audit's remaining defects were finished in `.7`/`.7.6`. Named fixture correction and mutation proof landed in `.7.6`. `just check` ToolRun `dba32cc705a15d2ea4eafe67e4e4a728` still only fails the bob-cli-6m pair. Follow-ups stay as recorded: 6m/6v/6w/3w duplicates. `sase bead epic-symbols bob-cli-6u.18` empty; no `just symvision` recipe. Integration: no unrelated commits. Honoured `direct_prj_link = raise`. Mac remainder remains best-effort as recorded on later rollout beads.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-6u.18.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.18.land.md) | [bob-cli-6u.18](bob-cli-6u.18.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -49,6 +43,6 @@ Every defect that bob-cli-6u (project blocking from the ^prj line, #prj_is_block
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6u.18.4][1] | need parent epic notes and remaining work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.18.4/README.md
 
 <!-- sase:referenced-by:end -->

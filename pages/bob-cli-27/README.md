@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-27
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.21](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.21.md) · **Assignee:** `bob-cli-27.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.21` · **Assignee:** `bob-cli-27.land`
 **Created:** 2026-09-26 19:06:51 EDT · **Closed:** 2026-09-26 20:23:27 EDT
 **Plan:** [202609/adjust\_pomodoro\_duration.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/adjust_pomodoro_duration.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/adjust_pomodoro_duration.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/adjust_pomodoro_duration.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,7 +37,7 @@ Whole-item +N and -N captures adjust the current Pomodoro reliably in Bob CLI an
 |---|---|---|---|---|---:|---:|
 | [bob-cli-27.1](bob-cli-27.1.md) | Parse and atomically apply Pomodoro duration adjustments | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 | [bob-cli-27.2](bob-cli-27.2.md) | Expose and document the adjustment contract | ✓ closed | medium | 2026-09-26 | 1 | 1 |
-| [bob-cli-27.3](bob-cli-27.3.md) | Show Pomodoro adjustments in Bob Mac Capture | ✓ closed | medium | 2026-09-26 | 1 | 0 |
+| [bob-cli-27.3](bob-cli-27.3.md) | Show Pomodoro adjustments in Bob Mac Capture | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 
 ## Lineage
 
@@ -50,10 +64,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-27.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.1/README.md) | [bob-cli-27.1](bob-cli-27.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-27.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.2/README.md) | [bob-cli-27.2](bob-cli-27.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-27.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.3/README.md) | [bob-cli-27.3](bob-cli-27.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-27.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.4.1/README.md) | [bob-cli-27.4.1](bob-cli-27.4.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-27.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.3/README.md) | [bob-cli-27.3](bob-cli-27.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-27.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.4.1/README.md) | [bob-cli-27.4.1](bob-cli-27.4.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-27.4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.4.land/README.md) | [bob-cli-27.4](bob-cli-27.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-27.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-27.land.md) | [bob-cli-27](README.md) | 0 |
 
 ## Commits
 
@@ -61,4 +74,21 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`5ce5039`](https://github.com/bobs-org/bob-cli/commit/5ce5039aa68199b3a2da8f3bbcee7ac035c0d376) | feat(capture): parse and atomically apply Pomodoro duration adjustments | [bob-cli-27.1](bob-cli-27.1.md) | 2026-09-26 19:22:51 EDT |
 | bob-cli | [`13a212a`](https://github.com/bobs-org/bob-cli/commit/13a212a1a9faa4a550baa1cd90c1c62a863c4013) | feat(capture): expose and document Pomodoro adjustment contract | [bob-cli-27.2](bob-cli-27.2.md) | 2026-09-26 19:36:47 EDT |
+| bob-mac-capture | [`bob-mac-capture@3c9fe83`](https://github.com/bobs-org/bob-mac-capture/commit/3c9fe83c91a36a2a50f37871bafa1db60770da28) | feat(mac-capture): decode Pomodoro adjustment contract and preview before/after timing | [bob-cli-27.3](bob-cli-27.3.md) | 2026-09-26 19:48:43 EDT |
+| bob-mac-capture | [`bob-mac-capture@07cf3cb`](https://github.com/bobs-org/bob-mac-capture/commit/07cf3cbeeb6da848cefe1bac04f229d7a6666d11) | fix(tests): pass relativeTarget last in pomodoro-adjust capture calls | [bob-cli-27.4.1](bob-cli-27.4.1.md) | 2026-09-26 20:04:42 EDT |
+| bob-mac-capture | [`bob-mac-capture@1856699`](https://github.com/bobs-org/bob-mac-capture/commit/18566990c6368841c67eecfef393dafe1c0fa589) | fix(tests): assert mixed adjust preview against previewResults | [bob-cli-27.4.1](bob-cli-27.4.1.md) | 2026-09-26 20:11:55 EDT |
 | bob-cli--plans | [`bob-cli--plans@c5ba4c0`](https://github.com/bobs-org/bob-cli--plans/commit/c5ba4c0e98ef1d1b04ef7061035b3b6d81fc0bbd) | docs(plans): mark Pomodoro adjustment epics done | [bob-cli-27.4](bob-cli-27.4.md) | 2026-09-26 20:24:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-27.1][1] | Need epic scope | 1 |
+| read-by | [agent:bob-cli-27.4.land][2] | Need parent link and previous landing notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-27.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-27.4.land/README.md
+
+<!-- sase:referenced-by:end -->

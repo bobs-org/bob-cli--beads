@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-wm
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8w.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8w.plan.md) · **Assignee:** `bob-cli-wm.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8w.plan` · **Assignee:** `bob-cli-wm.land`
 **Created:** 2026-12-10 09:09:11 EST · **Closed:** 2026-12-10 16:20:46 EST
 **Plan:** [202612/task\_home\_route\_scopes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md)
 
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/task_home_route_scopes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-wr][2] | Sibling epic adds @4-@7 scoped lanes with the same Mac-measure follow-up |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-wr/README.md
@@ -60,8 +60,8 @@ None of these was caused by the epic. epic-symbols: none.
 |---|---|---|---|---|---:|---:|
 | [bob-cli-wm.1](bob-cli-wm.1.md) | Four task-home scope kinds, role classifier, and home row detail in bob | ✓ closed | medium | 2026-12-10 | 1 | 1 |
 | [bob-cli-wm.2](bob-cli-wm.2.md) | Continuation-less overtype and home-scope auto-apply proofs | ✓ closed | small | 2026-12-10 | 1 | 1 |
-| [bob-cli-wm.3](bob-cli-wm.3.md) | Root Note and Route Scope glossary consolidation plus root-note docs sweep | ✓ closed | small | 2026-12-10 | 1 | 2 |
-| [bob-cli-wm.4](bob-cli-wm.4.md) | Mac presents task-home scoped menus with crumbs, summaries, and hints | ✓ closed | medium | 2026-12-10 | 1 | 1 |
+| [bob-cli-wm.3](bob-cli-wm.3.md) | Root Note and Route Scope glossary consolidation plus root-note docs sweep | ✓ closed | small | 2026-12-10 | 1 | 1 |
+| [bob-cli-wm.4](bob-cli-wm.4.md) | Mac presents task-home scoped menus with crumbs, summaries, and hints | ✓ closed | medium | 2026-12-10 | 0 | 0 |
 | [bob-cli-wm.5](bob-cli-wm.5.md) | Probe every host and enable @4 through @7 in Bryan's bob config | ✓ closed | small | 2026-12-10 | 1 | 1 |
 
 ## Lineage
@@ -91,8 +91,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-wm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md) | [bob-cli-wm.1](bob-cli-wm.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.2/README.md) | [bob-cli-wm.2](bob-cli-wm.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md) | [bob-cli-wm.5](bob-cli-wm.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-wm.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.land/README.md) | [bob-cli-wm](README.md) | 1 |
 
@@ -102,9 +101,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`2459b82`](https://github.com/bobs-org/bob-cli/commit/2459b82755ff0c5bf9250179bc37c9fe15dc17dd) | feat(capture): add leaf, root, project, and area route scopes | [bob-cli-wm.1](bob-cli-wm.1.md) | 2026-12-10 11:31:55 EST |
 | bob-cli | [`b6d4d43`](https://github.com/bobs-org/bob-cli/commit/b6d4d43702f8543ebeea0a5c29658b26d66d96bf) | docs(glossary): add Root Note, widen Route Scope, retire other root-note senses | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:16:41 EST |
-| bob-plugins | [`bob-plugins@140fe10`](https://github.com/bobs-org/bob-plugins/commit/140fe104ba11a9ab6be4eaefcdb5e4b2b30df2bd) | docs(ref-reparent): say vault-root and vault root instead of root note | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:17:19 EST |
 | bob-cli | [`db436aa`](https://github.com/bobs-org/bob-cli/commit/db436aa379a20e59f0d503125bec736423855167) | feat(capture): expand task-home route scopes and overtype segment matches | [bob-cli-wm.2](bob-cli-wm.2.md) | 2026-12-10 13:11:12 EST |
-| bob-mac-capture | [`bob-mac-capture@18f8b44`](https://github.com/bobs-org/bob-mac-capture/commit/18f8b442c92bda45d6653b20b965cdd05aac6c9a) | feat(capture): present task-home route-scope menus with crumbs, summaries, and hints | [bob-cli-wm.4](bob-cli-wm.4.md) | 2026-12-10 15:36:14 EST |
 | chezmoi | [`chezmoi@cc24028`](https://github.com/bbugyi200/dotfiles/commit/cc24028ad8bc173066eff2652c4f6165a78c72eb) | feat(bob-config): enable @4 leaf, @5 root, @6 project, @7 area route scopes | [bob-cli-wm.5](bob-cli-wm.5.md) | 2026-12-10 15:59:38 EST |
 | bob-cli--plans | [`bob-cli--plans@d157dec`](https://github.com/bobs-org/bob-cli--plans/commit/d157decfebdf531f56820f44c55ebeb9a7497ee4) | chore(plans): mark task\_home\_route\_scopes\_1 done after bob-cli-wm landed | [bob-cli-wm](README.md) | 2026-12-10 16:21:39 EST |
 
@@ -119,11 +116,13 @@ flowchart TD
 | read-by | [agent:bob-cli-wm.3][3] | Check sibling phase status | 1 |
 | read-by | [agent:bob-cli-wm.4][4] | Need epic notes and phase status for mac-home-rows | 1 |
 | read-by | [agent:bob-cli-wm.5][5] | Check epic phase statuses for home-config gating | 1 |
+| read-by | [agent:bob-cli-wm.land][6] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.5/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.land/README.md
 
 <!-- sase:referenced-by:end -->

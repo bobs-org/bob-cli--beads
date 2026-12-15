@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lm](README.md) / bob-cli-lm.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4n.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4n.linker.w0.md) · **Assignee:** `bob-cli-lm.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4n.linker.w0` · **Assignee:** `bob-cli-lm.5` · **Size:** medium
 **Created:** 2026-11-14 12:51:54 EST · **Closed:** 2026-11-14 15:09:13 EST
 **Plan:** [202611/bank\_walk\_family\_b.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_walk_family_b.md)
 
@@ -44,6 +44,6 @@ ship: document the walk in both repos, teach `]b` in the bob bank import Next li
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lm.5][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lm.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lm.5/README.md
 
 <!-- sase:referenced-by:end -->

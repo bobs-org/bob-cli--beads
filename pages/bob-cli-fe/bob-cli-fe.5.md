@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fe](README.md) / bob-cli-fe.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c4.md) · **Assignee:** `bob-cli-fe.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c4` · **Assignee:** `bob-cli-fe.5` · **Size:** medium
 **Created:** 2026-11-01 16:00:43 EST · **Closed:** 2026-11-01 19:14:35 EST
 **Plan:** [202611/merged\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/merged_pomodoros.md)
 
@@ -44,8 +44,10 @@ capture-close-names: apply R6 in the shared close planner using pre-close task t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fb.2.1.land--1][1] | Need fe.5 follow-up for 5 named-link failures | 1 |
 | read-by | [agent:bob-cli-fe.5][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-fe.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fe.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fb.2.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.land/README.md
 
 <!-- sase:referenced-by:end -->

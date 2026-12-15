@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-h0](README.md) / bob-cli-h0.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.37.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.37.linker.w0.md) · **Assignee:** `bob-cli-h0.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.37.linker.w0` · **Assignee:** `bob-cli-h0.2` · **Size:** medium
 **Created:** 2026-11-04 08:50:23 EST · **Closed:** 2026-11-04 10:19:11 EST
 **Plan:** [202611/move\_choice.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/move_choice.md)
 
@@ -44,7 +44,7 @@ cli-grammar: claim `- ^^` in the shared move lexer with its teaching errors, rep
 | read-by | [agent:bob-cli-h0.2][1] | verify notes before close | 3 |
 | read-by | [agent:bob-cli-h0.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h0.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h0.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h0.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ra](README.md) / bob-cli-ra.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6o.linker.w0.md) · **Assignee:** `bob-cli-ra.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6o.linker.w0` · **Assignee:** `bob-cli-ra.1` · **Size:** medium
 **Created:** 2026-11-27 15:01:37 EST · **Closed:** 2026-11-27 16:10:39 EST
 **Plan:** [202611/tree\_note\_link\_walks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/tree_note_link_walks.md)
 
@@ -41,7 +41,9 @@ engine: add the cross-epic gate edges, then build the lazy, generation-stamped t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ra.1][1] | Need phase scope | 2 |
+| read-by | [agent:bob-cli-ra.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ra.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.land/README.md
 
 <!-- sase:referenced-by:end -->

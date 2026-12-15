@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-7b
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7c.w0.md) · **Assignee:** `bob-cli-7b.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.w0` · **Assignee:** `bob-cli-7b.land`
 **Created:** 2026-10-13 08:12:08 EDT · **Closed:** 2026-10-13 11:06:42 EDT
 **Plan:** [202610/capture\_link\_drops\_blocking\_deps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_link_drops_blocking_deps.md)
 
@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/capture_link_drops_blocking_deps.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-7f][2] | 7b introduced the illegal raw strings in 7b87f79 while fixing the guard identifier, then closed with CI still red |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_link_drops_blocking_deps.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-7f/README.md
 
 <!-- sase:links:end -->
 
@@ -91,3 +95,17 @@ flowchart TD
 | bob-cli | [`c80cbde`](https://github.com/bobs-org/bob-cli/commit/c80cbdeaf4c2bdf53d74b903e6a108c8d7a1a72f) | docs(memory): record capture dropping own blocking deps | [bob-cli-7b.4](bob-cli-7b.4.md) | 2026-10-13 10:37:23 EDT |
 | bob-mac-capture | [`bob-mac-capture@7b87f79`](https://github.com/bobs-org/bob-mac-capture/commit/7b87f7926cd739ad738d7c4f2b88197811cd9b9e) | fix(capture): compile link-guard presentation on Swift | [bob-cli-7b](README.md) | 2026-10-13 11:05:19 EDT |
 | bob-cli--plans | [`bob-cli--plans@e6a1b40`](https://github.com/bobs-org/bob-cli--plans/commit/e6a1b40071b390412a4fa80bc51abb747e9d7d8b) | chore(plan): mark capture\_link\_drops\_blocking\_deps done | [bob-cli-7b](README.md) | 2026-10-13 11:09:36 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-7c.land][1] | Check status of concurrently-landed epics for integration with bob-cli-7c | 1 |
+| read-by | [agent:bob-cli-7d.land][2] | Need whether the Mac Swift compile repair epic already owns the still-red CI | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7c.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.land/README.md
+
+<!-- sase:referenced-by:end -->

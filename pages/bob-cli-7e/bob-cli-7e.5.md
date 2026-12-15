@@ -44,7 +44,9 @@ cli-reconcile: export the accepted explicit edges from R1–R10, add the BLOCKS 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7e.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-7e.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
 
 <!-- sase:referenced-by:end -->

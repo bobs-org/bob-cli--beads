@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ha
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cf](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cf.md)
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cf`
 **Created:** 2026-11-05 05:23:37 EST · **Closed:** 2026-11-06 13:07:50 EST
 **Plan:** [202611/glued\_start\_timing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/glued_start_timing.md)
 
@@ -25,7 +25,7 @@
 | related | file:explicit:158794c224e27f034e87d84c | attached via sase artifact create --bead |
 | related | file:explicit:eaf3c3a97cb043b51c41c712 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/glued_start_timing.md
 
@@ -112,7 +112,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.land][1] | Check owner epic of theme vector drift | 1 |
+| read-by | [agent:bob-cli-ha.land--2][2] | Need the parent link after close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h8.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ha.land.md
 
 <!-- sase:referenced-by:end -->

@@ -17,8 +17,14 @@ vault-commit-guard: rewrite ~/bob/AGENTS.md so agents let bob vault-sync commit,
 
 [2026-11-04T21:48:27Z · bob-cli-h8.4] AGENTS.md rewritten and committed by vault-sync as a5a8d6561, pushed, local==remote 43687b000, status clean; .gitignore ends with anchored /sdd/ at line 136, check-ignore shows it for sdd/plans and sdd/beads paths, ls-files sdd empty; shims and sdd/beads untouched; 8n closed; gy follow-up noted
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-h8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.4/README.md) | [bob-cli-h8.4](bob-cli-h8.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-h8.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -42,12 +42,6 @@ FOLLOW-UP OUTCOMES:
 - **Depends on:** [bob-cli-oj.4](bob-cli-oj.4.md) ✓ · ⧖ 2026-11-21
 - **Blocks:** [bob-cli-oj.7](bob-cli-oj.7.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-oj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.5.md) | [bob-cli-oj.5](bob-cli-oj.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -58,10 +52,12 @@ FOLLOW-UP OUTCOMES:
 | read-by | [agent:bob-cli-oj.5.1.3][2] | Need outer DECISIONS | 1 |
 | read-by | [agent:bob-cli-oj.6][3] | Need sibling phase statuses so I do not redo landed work or collide with group-rail | 2 |
 | read-by | [agent:bob-cli-oj.7][4] | Need landed phase notes, versions, and follow-ups before adoption and e2e proof | 2 |
+| read-by | [agent:bob-cli-oj.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.5.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.5.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.6/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.land.md
 
 <!-- sase:referenced-by:end -->

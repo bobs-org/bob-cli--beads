@@ -38,7 +38,9 @@ spaced-order-code: extend the conservative bank-name cleaner and close bob-cli-q
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-re.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-re.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-re.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-re.land/README.md
 
 <!-- sase:referenced-by:end -->

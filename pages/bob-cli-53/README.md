@@ -7,6 +7,20 @@
 **Created:** 2026-10-07 08:19:06 EDT · **Closed:** 2026-10-07 09:35:10 EDT
 **Plan:** [202610/task\_date\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_date_marks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/task_date_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_date_marks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 In Obsidian, every canonical `created`, `scheduled`, `completion`, and `cancelled` task date renders as a small monochrome icon plus a calendar label (`today`, `tomorrow`, `Fri`, `Oct 22`) instead of a `KEY | YYYY-MM-DD` Dataview pill. This works in Live Preview, reading view, embeds, hover previews, Dataview task views, and Tasks query results. The stored Markdown never changes, the cursor still reveals the raw field for editing, and malformed date fields get a visible repair flag.
@@ -59,3 +73,15 @@ flowchart TD
 | bob-cli | [`bed1e5d`](https://github.com/bobs-org/bob-cli/commit/bed1e5d681897016405155098cfab7373468e1b3) | docs(date-marks): describe Tasks-result shutdown guarantee | [bob-cli-53](README.md) | 2026-10-07 09:37:31 EDT |
 | bob-plugins | [`bob-plugins@344bfca`](https://github.com/bobs-org/bob-plugins/commit/344bfcaea975f95c0d1bd073573990bdb6460ff2) | fix(ledger-tools): repair Tasks date-mark traversal and queued-frame shutdown | [bob-cli-53](README.md) | 2026-10-07 09:38:12 EDT |
 | bob-cli--plans | [`bob-cli--plans@01431e8`](https://github.com/bobs-org/bob-cli--plans/commit/01431e8c66867ee7f85aaa479f6fff1380ef9566) | docs(plans): mark task date marks plan done | [bob-cli-53](README.md) | 2026-10-07 09:38:47 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-53.1][1] | parent epic context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-53.1/README.md
+
+<!-- sase:referenced-by:end -->

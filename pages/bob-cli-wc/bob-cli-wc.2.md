@@ -23,15 +23,13 @@ record-link-index: build the synchronous, read-only, same-album Record Link inde
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.2.md) | [bob-cli-wc.2](bob-cli-wc.2.md) | 3 |
+| [bbugyi200.athena.bob-cli-wc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.2.md) | [bob-cli-wc.2](bob-cli-wc.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c2b6b5e`](https://github.com/bobs-org/bob-cli/commit/c2b6b5eb0f8e615d47cf1dfb189793ad881fab0a) | docs(records): document Record Link behavior | [bob-cli-wc.2](bob-cli-wc.2.md) | 2026-12-09 12:54:55 EST |
-| bob-plugins | [`bob-plugins@dfd242e`](https://github.com/bobs-org/bob-plugins/commit/dfd242ebc8cd99e747b457a0442723c9e1e3e4b6) | feat(ledger-tools): add same-album Record Link index | [bob-cli-wc.2](bob-cli-wc.2.md) | 2026-12-09 12:55:24 EST |
-| bob-plugins | [`bob-plugins@54bf26b`](https://github.com/bobs-org/bob-plugins/commit/54bf26bf1f48dabb6647aa6536cdff803275cdda) | fix(ledger): preserve grouped rows and snippet underscores | [bob-cli-wc.2](bob-cli-wc.2.md) | 2026-12-09 13:06:14 EST |
 
 <!-- sase:referenced-by:start -->
 

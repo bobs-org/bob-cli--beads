@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-31](README.md) / bob-cli-31.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.v.linker.w0.md) · **Assignee:** `bob-cli-31.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.v.linker.w0` · **Assignee:** `bob-cli-31.1` · **Size:** medium
 **Created:** 2026-09-30 19:32:05 EDT · **Closed:** 2026-09-30 19:54:34 EDT
 **Plan:** [202609/task\_freshness\_review.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_freshness_review.md)
 
@@ -34,3 +34,21 @@ fresh-core: docs/freshness.md (definition, placement and state rules, conformanc
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`32d7007`](https://github.com/bobs-org/bob-cli/commit/32d700717c65ef691d6cb8cb457f948d56445686) | feat(freshness): implement fresh-core contract, placement, evaluator and config | [bob-cli-31.1](bob-cli-31.1.md) | 2026-09-30 19:56:49 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0uk][1] | Summarizing each phase of the bob-cli-31 epic for a research report | 1 |
+| read-by | [agent:bob-cli-31.1][2] | Need phase scope and design file | 2 |
+| read-by | [agent:bob-cli-32.land][3] | Need freshness epic children and whether stamp test drift is already tracked | 1 |
+| read-by | [agent:bob-cli-48.1][4] | Confirm prior tracking for the clean-base Clippy failure before recording this verification follow-up | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.0uk/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-31.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.1/README.md
+
+<!-- sase:referenced-by:end -->

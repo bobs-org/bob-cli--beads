@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qp](README.md) / bob-cli-qp.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6l.linker.w0.md) · **Assignee:** `bob-cli-qp.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6l.linker.w0` · **Assignee:** `bob-cli-qp.7` · **Size:** medium
 **Created:** 2026-11-26 14:22:09 EST · **Closed:** 2026-11-27 00:11:28 EST
 **Plan:** [202611/ref\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_cards.md)
 
@@ -17,7 +17,7 @@
 | related | file:explicit:65cd84a81d3610f4285ddd5c | attached via sase artifact create --bead |
 | related | file:explicit:71e7c7a55117ffd98b5fec4b | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -72,11 +72,15 @@ ref-acceptance: after bob-cli-qm.6 closes, extend the takeover harness as a sibl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qp.7][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-qp.7--1][1] | Need exact remaining-work notes before rerunning acceptance | 4 |
-| read-by | [agent:bob-cli-qp.8][2] | Review acceptance evidence and close notes for go-live handoff | 2 |
-| read-by | [agent:bob-cli-qp.8--1][2] | Collect ref acceptance evidence refs for the go-live provenance note | 1 |
+| read-by | [agent:bob-cli-qp.7--1][2] | Need exact remaining-work notes before rerunning acceptance | 4 |
+| read-by | [agent:bob-cli-qp.8][3] | Review acceptance evidence and close notes for go-live handoff | 2 |
+| read-by | [agent:bob-cli-qp.8--1][4] | Collect ref acceptance evidence refs for the go-live provenance note | 1 |
+| read-by | [agent:bob-cli-qp.land][5] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qp.7.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qp.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qp.7.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.8/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qp.8.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
 
 <!-- sase:referenced-by:end -->

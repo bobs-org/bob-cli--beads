@@ -19,18 +19,6 @@ choice_tree_core: add a pure bob-ledger-tools module that models a Choices field
 
 - **Blocks:** [bob-cli-v5.3](bob-cli-v5.3.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@cf7e183`](https://github.com/bobs-org/bob-plugins/commit/cf7e183e662b28588e961851f6e964681c4f119b) | feat(ledger-tools): add DOM-free choice tree compiler | [bob-cli-v5.2](bob-cli-v5.2.md) | 2026-12-06 15:12:39 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

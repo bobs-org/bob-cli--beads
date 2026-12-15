@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w1](README.md) / bob-cli-w1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8n.plan.md) · **Assignee:** `bob-cli-w1.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8n.plan` · **Assignee:** `bob-cli-w1.5` · **Size:** small
 **Created:** 2026-12-08 14:29:06 EST · **Closed:** 2026-12-08 18:56:47 EST
 **Plan:** [202612/hide\_tag\_note\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md)
 
@@ -43,8 +43,10 @@ ref-note-count: stamp a hidden_notes marker extra when hiding removed notes, reg
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w1.5--1][1] | Need phase scope, notes, and whether earlier work landed | 1 |
 | read-by | [agent:bob-cli-w1.6][2] | check ref-note-count status for ordering | 1 |
+| read-by | [agent:bob-cli-w1.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w1.land/README.md
 
 <!-- sase:referenced-by:end -->

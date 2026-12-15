@@ -21,12 +21,6 @@ replaced_hold: bob-cli. When every row Bob wrote for the day and the Events stam
 
 - **Depends on:** [bob-cli-iz.4](bob-cli-iz.4.md) ✓ · ⧖ 2026-11-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-iz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-iz.5/README.md) | [bob-cli-iz.5](bob-cli-iz.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

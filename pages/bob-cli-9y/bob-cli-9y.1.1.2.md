@@ -38,7 +38,9 @@ move-command: expose the planner as bob task move with human/JSON output, dry ru
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-9y.1.1.2--3][1] | Confirm phase scope and recorded work before closure | 1 |
+| read-by | [agent:bob-cli-9y.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9y.1.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md
 
 <!-- sase:referenced-by:end -->

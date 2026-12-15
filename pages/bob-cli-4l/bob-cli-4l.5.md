@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-4l](README.md) / bob-cli-4l.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0d.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0d.linker.w0.md) · **Assignee:** `bob-cli-4l.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0d.linker.w0` · **Assignee:** `bob-cli-4l.5` · **Size:** small
 **Created:** 2026-10-06 07:01:41 EDT · **Closed:** 2026-10-06 07:50:21 EDT
 **Plan:** [202610/review\_walk\_answer\_auto\_advance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/review_walk_answer_auto_advance.md)
 
@@ -35,3 +35,15 @@ copy-docs-record: fix the PRE/POST/lane action hints in ledger-tools and the nav
 |---|---|---|---|---|
 | bob-cli | [`756c4fc`](https://github.com/bobs-org/bob-cli/commit/756c4fc74959a644d8b90edab8502aea342320fc) | docs(walk): publish answering-advances-the-walk decision and update review docs | [bob-cli-4l.5](bob-cli-4l.5.md) | 2026-10-06 07:52:22 EDT |
 | bob-plugins | [`bob-plugins@5d0a200`](https://github.com/bobs-org/bob-plugins/commit/5d0a200c1561aa3f8154ff78599f54dc976179b5) | fix(plugins): correct PRE/POST/lane action hints and nav fallback | [bob-cli-4l.5](bob-cli-4l.5.md) | 2026-10-06 07:53:03 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4l.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4l.5/README.md
+
+<!-- sase:referenced-by:end -->

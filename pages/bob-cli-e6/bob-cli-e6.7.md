@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e6](README.md) / bob-cli-e6.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2t.linker.w0.md) · **Assignee:** `bob-cli-e6.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2t.linker.w0` · **Assignee:** `bob-cli-e6.7` · **Size:** medium
 **Created:** 2026-10-29 16:16:34 EDT · **Closed:** 2026-10-29 23:27:39 EDT
 **Plan:** [202610/task\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_types.md)
 
@@ -48,8 +48,8 @@ capture-placement: route every bare link-creating capture form to the Pomodoro c
 | read-by | [agent:bob-cli-e6.7][2] | Verify follow-up notes landed before final verification | 3 |
 | read-by | [agent:bob-cli-eb.3--1][3] | Check whether the clean-base CLI failure is already tracked before recording the phase follow-up | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.14/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-eb.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.14/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.3.md
 
 <!-- sase:referenced-by:end -->

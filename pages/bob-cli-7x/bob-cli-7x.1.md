@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7x](README.md) / bob-cli-7x.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1k.linker.w0.md) · **Assignee:** `bob-cli-7x.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1k.linker.w0` · **Assignee:** `bob-cli-7x.1` · **Size:** small
 **Created:** 2026-10-15 15:25:59 EDT · **Closed:** 2026-10-15 15:31:15 EDT
 **Plan:** [202610/bob\_ref\_rename.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_rename.md)
 
@@ -35,6 +35,6 @@ namer: in bob-cli, make stem_from_url return None when the last non-skipped segm
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7x.1][1] | Check existing phase notes and implementation context before coding | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7x.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7x.1/README.md
 
 <!-- sase:referenced-by:end -->

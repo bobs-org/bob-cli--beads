@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5w](README.md) / bob-cli-5w.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0p.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0p.linker.w0.md) · **Assignee:** `bob-cli-5w.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0p.linker.w0` · **Assignee:** `bob-cli-5w.5` · **Size:** medium
 **Created:** 2026-10-09 11:54:15 EDT · **Closed:** 2026-10-09 14:52:52 EDT
 **Plan:** [202610/successor\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_links.md)
 
@@ -30,7 +30,13 @@ mac: in bob-mac-capture, decode the additive successor JSON defensively. Render 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-5w.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-5w.5.md) | [bob-cli-5w.5](bob-cli-5w.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-5w.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.5/README.md) | [bob-cli-5w.5](bob-cli-5w.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@f4a36e3`](https://github.com/bobs-org/bob-mac-capture/commit/f4a36e3900f060c6eef2b7c97bdc8522ba6cf4da) | feat(capture): preview and announce successor links | [bob-cli-5w.5](bob-cli-5w.5.md) | 2026-10-09 14:46:23 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -40,6 +46,6 @@ mac: in bob-mac-capture, decode the additive successor JSON defensively. Render 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-5w.5][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-5w.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.5/README.md
 
 <!-- sase:referenced-by:end -->

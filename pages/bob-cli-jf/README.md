@@ -16,13 +16,15 @@
 | related | [bead:bob-cli-iz][2] | Incident surfaced while landing this epic; phase bob-cli-iz.5's commit only reached bob-mac-capture and was re-landed by the lander |
 | related | [bead:bob-cli-jk][3] | Observed during the bob-mac-capture history restore verification (phase bob-cli-jf.1.1) |
 | related | [bead:bob-cli-jl][4] | Same root-cause class (Git discovery climbing into the host checkout); the jf.1.2 guard fixed linked/sidecar paths and added the is_worktree_root probe to reuse here |
+| related | [bead:bob-cli-yx][5] | Related incident with a Git parent worktree in SASE checkout opening. Bob vault Git operations need an independent boundary. |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-it/README.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-iz/README.md
 [3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-jk/README.md
 [4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-jl/README.md
+[5]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-yx/README.md
 
 <!-- sase:links:end -->
 
@@ -118,7 +120,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-jf](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-jf.md) | [bob-cli-jf](README.md) | 0 |
-| [bbugyi200.athena.bob-cli-jf.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-jf.1.1.md) | [bob-cli-jf.1.1](bob-cli-jf.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-jf.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-jf.1.2/README.md) | [bob-cli-jf.1.2](bob-cli-jf.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-jf.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-jf.1.land/README.md) | [bob-cli-jf.1](bob-cli-jf.1.md) | 1 |
 
@@ -136,8 +137,14 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:1aq][1] | User asked for impact/lost-work research report on this bead | 1 |
 | read-by | [agent:bob-cli-iz.land][2] | Confirm links and status after a timed-out link command | 1 |
+| read-by | [agent:bob-cli-jf.1.land][3] | Need the parent link | 1 |
+| read-by | [agent:research.6v.cdx][4] | Check whether the earlier accidental push involved vault sync or SASE repository opening | 1 |
+| read-by | [agent:research.9d.cld][5] | See how a task bead with a child epic was closed, to design bob-sase completion detection | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.1aq/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-iz.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-jf.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6v.cdx/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.9d.cld/README.md
 
 <!-- sase:referenced-by:end -->

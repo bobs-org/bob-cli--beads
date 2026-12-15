@@ -39,7 +39,7 @@ Under Worked, Reviewed, Done, and Created, every Day strip shows one quiet line 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-cn.1](bob-cli-cn.1.md) | bob stats — additive \`typical\` object on day-grouped count and minutes points | ✓ closed | medium | 2026-10-26 | 1 | 1 |
 | [bob-cli-cn.2](bob-cli-cn.2.md) | Day strip — paint bob's typical line under the four numeric facts | ✓ closed | medium | 2026-10-26 | 1 | 2 |
-| [bob-cli-cn.3](bob-cli-cn.3.md) | Decision record, Day Strip glossary strand, bead bob-cli-bs, three-week check | ✓ closed | small | 2026-10-26 | 1 | 0 |
+| [bob-cli-cn.3](bob-cli-cn.3.md) | Decision record, Day Strip glossary strand, bead bob-cli-bs, three-week check | ✓ closed | small | 2026-10-26 | 0 | 0 |
 
 ## Lineage
 
@@ -62,7 +62,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-cn.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-cn.1/README.md) | [bob-cli-cn.1](bob-cli-cn.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-cn.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-cn.2/README.md) | [bob-cli-cn.2](bob-cli-cn.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-cn.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-cn.3/README.md) | [bob-cli-cn.3](bob-cli-cn.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-cn.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-cn.land.md) | [bob-cli-cn](README.md) | 2 |
 
 ## Commits

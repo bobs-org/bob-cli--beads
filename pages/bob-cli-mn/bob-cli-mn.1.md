@@ -38,7 +38,9 @@ bob_rewrite: teach capture-rewrite's / → # alias (and its typing-tip proof) to
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mn.1--1][1] | Check whether phase is still closed after host completion failed | 1 |
+| read-by | [agent:bob-cli-mn.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mn.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mn.land/README.md
 
 <!-- sase:referenced-by:end -->

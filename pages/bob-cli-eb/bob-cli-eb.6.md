@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-eb](README.md) / bob-cli-eb.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2u.linker.w0.md) · **Assignee:** `bob-cli-eb.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2u.linker.w0` · **Assignee:** `bob-cli-eb.6` · **Size:** medium
 **Created:** 2026-10-29 20:03:07 EDT · **Closed:** 2026-10-30 01:58:27 EDT
 **Plan:** [202610/ref\_table\_layout\_for\_highlights.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md)
 
@@ -44,7 +44,9 @@ acceptance: compare baseline and new renders of fixtures and real chat reports f
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-eb.6--3][1] | Need the phase scope, design file, prior notes, and epic decisions before completing the remaining acceptance work | 2 |
+| read-by | [agent:bob-cli-eb.land--1][2] | landing tale: check phase 6 acceptance state | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-eb.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.land.md
 
 <!-- sase:referenced-by:end -->

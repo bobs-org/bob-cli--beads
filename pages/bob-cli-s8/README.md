@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-s8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.land`
 **Created:** 2026-11-30 04:07:06 EST · **Closed:** 2026-12-01 04:06:17 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/gap_time.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md
 
@@ -61,7 +61,7 @@ epic-symbols: none. The justfile has no symvision recipe.
 | [bob-cli-s8.11](bob-cli-s8.11.md) | chezmoi: Hammerspoon Gap Time lines and a truthful phi anchor | ✓ closed | medium | 2026-11-30 | 1 | 2 |
 | [bob-cli-s8.12](bob-cli-s8.12.md) | memory: Gap Time glossary strand, strand corrections, and decision records | ✓ closed | small | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.2](bob-cli-s8.2.md) | bob-cli: settled off-clock events occupy their buffered span | ✓ closed | small | 2026-11-30 | 1 | 1 |
-| [bob-cli-s8.3](bob-cli-s8.3.md) | bob-cli: x= clock pins (~HHMM), whole-gap picker rows, fill tokens, and off-clock fills | ✓ closed | large | 2026-11-30 | 1 | 0 |
+| [bob-cli-s8.3](bob-cli-s8.3.md) | bob-cli: x= clock pins (~HHMM), whole-gap picker rows, fill tokens, and off-clock fills | ✓ closed | large | 2026-11-30 | 0 | 0 |
 | [bob-cli-s8.4](bob-cli-s8.4.md) | bob-cli: span metric kind (gaps, coverage), day\_spans JSON, and the open-past-row lint | ✓ closed | large | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.5](bob-cli-s8.5.md) | bob-cli: day\_span on capture-pomodoros --tasks and bob pomodoro --gaps | ✓ closed | medium | 2026-11-30 | 1 | 1 |
 | [bob-cli-s8.6](bob-cli-s8.6.md) | bob-cli: Gaps period fact, pooled coverage, When chart data, briefs, and cross-surface parity | ✓ closed | large | 2026-11-30 | 1 | 6 |
@@ -137,7 +137,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s8.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | [bob-cli-s8.11](bob-cli-s8.11.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s8.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | [bob-cli-s8.12](bob-cli-s8.12.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | [bob-cli-s8.2](bob-cli-s8.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) | [bob-cli-s8.3](bob-cli-s8.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | [bob-cli-s8.3.1.1](bob-cli-s8.3.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | [bob-cli-s8.3.1.2](bob-cli-s8.3.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s8.3.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | [bob-cli-s8.3.1.3](bob-cli-s8.3.1.3.md) | 1 |
@@ -197,8 +196,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sg.land][1] | Need causal owner of docs-check regression introduced by s8.6 commit 8f6d648e | 1 |
+| read-by | [agent:bob-cli-s8.land][1] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-sg.land][2] | Need causal owner of docs-check regression introduced by s8.6 commit 8f6d648e | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sg.land/README.md
 
 <!-- sase:referenced-by:end -->

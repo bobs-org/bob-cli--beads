@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e6](README.md) / bob-cli-e6.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2t.linker.w0.md) · **Assignee:** `bob-cli-e6.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2t.linker.w0` · **Assignee:** `bob-cli-e6.8` · **Size:** medium
 **Created:** 2026-10-29 16:16:34 EDT · **Closed:** 2026-10-29 21:49:34 EDT
 **Plan:** [202610/task\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_types.md)
 
@@ -46,7 +46,7 @@ js-mirror: mirror storage, config, the cascade, and the four routing planners in
 | read-by | [agent:bob-cli-e6.11][1] | Need js-mirror landing so link-picker-retype can reuse the routing API | 1 |
 | read-by | [agent:bob-cli-e6.8][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.11/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.8/README.md
 
 <!-- sase:referenced-by:end -->

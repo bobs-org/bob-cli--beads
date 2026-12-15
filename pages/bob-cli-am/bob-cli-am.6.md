@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-am](README.md) / bob-cli-am.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.29.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.29.linker.w0.md) · **Assignee:** `bob-cli-am.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.29.linker.w0` · **Assignee:** `bob-cli-am.6` · **Size:** medium
 **Created:** 2026-10-21 10:08:37 EDT · **Closed:** 2026-10-21 11:25:23 EDT
 **Plan:** [202610/undirected\_task\_relations.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/undirected_task_relations.md)
 
@@ -20,13 +20,19 @@ ledger-chips: add the additive `related()` per-task view to `api.relationIndex` 
 ## Dependencies
 
 - **Depends on:** [bob-cli-am.1](bob-cli-am.1.md) ✓ · ⧖ 2026-10-21
-- **Blocks:** [bob-cli-am.7](bob-cli-am.7.md) ◐ · ⧖ 2026-10-21
+- **Blocks:** [bob-cli-am.7](bob-cli-am.7.md) ✓ · ⧖ 2026-10-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-am.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-am.6/README.md) | [bob-cli-am.6](bob-cli-am.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-am.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-am.6/README.md) | [bob-cli-am.6](bob-cli-am.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@0bfae66`](https://github.com/bobs-org/bob-plugins/commit/0bfae664b9d3eebaf4ea6013cc71386ae2590dc6) | feat(ledger-tools): one aggregated links block per task | [bob-cli-am.6](bob-cli-am.6.md) | 2026-10-21 11:26:50 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -34,8 +40,10 @@ ledger-chips: add the additive `related()` per-task view to `api.relationIndex` 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-am.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:9x][1] | Check phase progress and notes for a critique of the bob-cli-am epic | 1 |
+| read-by | [agent:bob-cli-am.6][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-am.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.9x/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-am.6/README.md
 
 <!-- sase:referenced-by:end -->

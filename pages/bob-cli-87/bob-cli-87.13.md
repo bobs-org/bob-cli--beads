@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/note_snapshot_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/note_snapshot_landing_repairs.md
 
 <!-- sase:links:end -->
@@ -57,3 +59,17 @@ epic-symbols bob-cli-87.13: none. Parent bob-cli-87 left open: acceptance #4 liv
 |---|---|---|---|---|
 | bob-cli | [`724333f`](https://github.com/bobs-org/bob-cli/commit/724333f86981290f705c19a29ac723ed96e064d4) | fix(note-snapshot): resolve snapshot files and repair the corpus gate | [bob-cli-87.13](bob-cli-87.13.md) | 2026-10-17 21:46:18 EDT |
 | bob-cli--plans | [`bob-cli--plans@6ca727a`](https://github.com/bobs-org/bob-cli--plans/commit/6ca727a5f5953c14e5620925f99b30fc17efb34c) | docs(plans): mark note-snapshot landing repairs done | [bob-cli-87.13](bob-cli-87.13.md) | 2026-10-17 21:47:28 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-87.13.land--1][1] | Need the parent link after close | 2 |
+| read-by | [agent:bob-cli-99.2--1][2] | Match current clean-base Rust test failures to existing task notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-87.13.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-99.2.md
+
+<!-- sase:referenced-by:end -->

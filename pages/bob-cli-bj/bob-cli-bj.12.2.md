@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bj.12](bob-cli-bj.12.md) / bob-cli-bj.12.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-bj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bj.land.md) · **Assignee:** `bob-cli-bj.12.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-bj.land` · **Assignee:** `bob-cli-bj.12.2` · **Size:** medium
 **Created:** 2026-10-24 20:05:46 EDT · **Closed:** 2026-10-24 20:15:04 EDT
 **Plan:** [202610/relation\_label\_vocabulary\_landing\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary_landing_repairs.md)
 
@@ -41,6 +41,6 @@ mac-relation-repair: fix the five bj.9 compile errors in CapturePanelModel.swift
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-bj.12.2][1] | Need phase notes and remaining work check | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.12.2/README.md
 
 <!-- sase:referenced-by:end -->

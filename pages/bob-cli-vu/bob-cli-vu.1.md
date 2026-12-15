@@ -19,18 +19,6 @@ mint-confirm-seam: planners accept dependent/source ID overrides and report the 
 
 - **Blocks:** [bob-cli-vu.2](bob-cli-vu.2.md) ✓ · ⧖ 2026-12-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@cac0be2`](https://github.com/bobs-org/bob-plugins/commit/cac0be2057938abaf1a204901a0bd6eed6714fc4) | feat(navigation-hotkeys): add mint-confirm seam with planner overrides and commit callback | [bob-cli-vu.1](bob-cli-vu.1.md) | 2026-12-08 07:43:45 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,6 +29,7 @@ mint-confirm-seam: planners accept dependent/source ID overrides and report the 
 | read-by | [agent:bob-cli-vu.2][2] | Need phase 1 close notes to see what landed | 1 |
 | read-by | [agent:bob-cli-vu.land--1][3] | Re-read every phase and notes before final epic closeout. | 1 |
 | read-by | [agent:bob-cli-vu.land--3][3] | Review every child phase before finishing the mint-confirm epic closeout | 1 |
+| read-by | [agent:bob-cli-vu.land--6][3] | Review each completed phase and its recorded verification and follow-up outcomes before final epic closeout | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md

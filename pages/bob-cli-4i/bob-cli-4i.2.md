@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-4i](README.md) / bob-cli-4i.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5a.md) · **Assignee:** `bob-cli-4i.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5a` · **Assignee:** `bob-cli-4i.2` · **Size:** medium
 **Created:** 2026-10-05 15:13:24 EDT · **Closed:** 2026-10-05 15:36:49 EDT
 **Plan:** [202610/bang\_task\_complete.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bang_task_complete.md)
 
@@ -35,3 +35,19 @@ grammar: in bob-cli, generalize the `&` note-locator lexer and `replacement_for`
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1b6f8bc`](https://github.com/bobs-org/bob-cli/commit/1b6f8bc4396c283e0bf66d95fc504e871bc52d3f) | feat(capture): implement whole-item !note:block-id grammar | [bob-cli-4i.2](bob-cli-4i.2.md) | 2026-10-05 15:38:40 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4i.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-4i.3][2] | checking pre-existing failures recorded by prior phase | 1 |
+| read-by | [agent:bob-cli-4i.4][3] | need prior phase context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4i.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4i.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4i.4/README.md
+
+<!-- sase:referenced-by:end -->

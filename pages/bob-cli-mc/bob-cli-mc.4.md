@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mc](README.md) / bob-cli-mc.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4y.linker.w0.md) · **Assignee:** `bob-cli-mc.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4y.linker.w0` · **Assignee:** `bob-cli-mc.4` · **Size:** medium
 **Created:** 2026-11-16 11:01:02 EST · **Closed:** 2026-11-16 13:03:34 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_numbered\_tab\_jump.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_numbered_tab_jump.md)
 
@@ -18,7 +18,7 @@
 | related | file:explicit:2b653daca9b7a99760fa4c25 | attached via sase artifact create --bead |
 | related | file:explicit:53c812ebb3141af90edcb666 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -57,7 +57,9 @@ prefix: wire digits into the Ctrl+W state machine with an armed-catalog freeze, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mc.4][1] | Need full description, notes, design file, and DECISIONS | 8 |
+| read-by | [agent:bob-cli-mc.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mc.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.land/README.md
 
 <!-- sase:referenced-by:end -->

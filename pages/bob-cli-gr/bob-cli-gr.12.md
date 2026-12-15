@@ -29,3 +29,17 @@ w32: draft, save, and commit the Review of 2026-W32 (Mon Aug 3 – Sun Aug 9, pa
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-gr.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gr.12.md) | [bob-cli-gr.12](bob-cli-gr.12.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-gr.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:research.3u.cld][2] | Collect drafting agents' follow-up notes about period-review friction | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gr.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3u.cld/README.md
+
+<!-- sase:referenced-by:end -->

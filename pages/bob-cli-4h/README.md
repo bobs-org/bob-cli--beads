@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-4h
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.57](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.57.md) · **Assignee:** `bob-cli-4h.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.57` · **Assignee:** `bob-cli-4h.land`
 **Created:** 2026-10-05 11:59:42 EDT · **Closed:** 2026-10-05 12:33:23 EDT
 **Plan:** [202610/mac\_menu\_bar\_ping\_indicator.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_menu_bar_ping_indicator.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/mac_menu_bar_ping_indicator.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_menu_bar_ping_indicator.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -68,3 +82,15 @@ flowchart TD
 | chezmoi | [`chezmoi@331f072`](https://github.com/bbugyi200/dotfiles/commit/331f0729f6701e9a341bf5023a1951d0ecbb2522) | feat(tmux): tmux\_ping reads shared ping state with fallback pinger | [bob-cli-4h.1](bob-cli-4h.1.md) | 2026-10-05 12:11:53 EDT |
 | chezmoi | [`chezmoi@e48f04f`](https://github.com/bbugyi200/dotfiles/commit/e48f04f6f588f96741232e5a556efedf057d37ee) | feat(ping): Hammerspoon ping menu bar runtime, init wiring, and README | [bob-cli-4h.3](bob-cli-4h.3.md) | 2026-10-05 12:23:00 EDT |
 | bob-cli--plans | [`bob-cli--plans@5352e9e`](https://github.com/bobs-org/bob-cli--plans/commit/5352e9edb81d4c6b3101f3a3761a1f999698920e) | docs(plans): mark bob-cli-4h complete | [bob-cli-4h](README.md) | 2026-10-05 12:34:38 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4h.land][1] | Need the parent link after close | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4h.land/README.md
+
+<!-- sase:referenced-by:end -->

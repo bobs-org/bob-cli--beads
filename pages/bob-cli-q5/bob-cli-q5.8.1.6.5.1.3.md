@@ -23,9 +23,3 @@ meetings-actions: on the harness, run checks 3 and 4: running and overlapping me
 
 - **Depends on:** [bob-cli-q5.8.1.6.5.1.2](bob-cli-q5.8.1.6.5.1.2.md) ✓ · ⧖ 2026-11-27
 - **Blocks:** [bob-cli-q5.8.1.6.5.1.4](bob-cli-q5.8.1.6.5.1.4.md) ✓ · ⧖ 2026-11-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8.1.6.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.8.1.6.5.1.3/README.md) | [bob-cli-q5.8.1.6.5.1.3](bob-cli-q5.8.1.6.5.1.3.md) | 0 |

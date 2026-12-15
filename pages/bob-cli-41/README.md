@@ -7,6 +7,20 @@
 **Created:** 2026-10-03 16:24:17 EDT · **Closed:** 2026-10-03 18:46:38 EDT
 **Plan:** [202610/plus\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/plus_task_picker.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/plus_task_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/plus_task_picker.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Scoped @file+ and leading or prose-terminal + gestures open the shared native fuzzy task picker, insert the correct @file+id marker, and preserve existing capture semantics, Pomodoro operators, and stale-safe task identity.
@@ -61,3 +75,19 @@ flowchart TD
 | bob-cli | [`a960232`](https://github.com/bobs-org/bob-cli/commit/a960232b2a757046319949f0ad17947af5ac0eec) | test(capture): cover plus-picker catalog and operator walks | [bob-cli-41.3](bob-cli-41.3.md) | 2026-10-03 18:29:50 EDT |
 | bob-mac-capture | [`bob-mac-capture@098e67e`](https://github.com/bobs-org/bob-mac-capture/commit/098e67e9861cd52a981d1f89a73a623b74d3bdd5) | test(capture): align plus-picker fixtures with backend refetch | [bob-cli-41.3](bob-cli-41.3.md) | 2026-10-03 18:30:29 EDT |
 | bob-cli--plans | [`bob-cli--plans@7c4dd95`](https://github.com/bobs-org/bob-cli--plans/commit/7c4dd95785152078935c375e74ccfff442c67b35) | docs(plan): mark the plus task picker epic done | [bob-cli-41](README.md) | 2026-10-03 18:48:26 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-41.2][1] | Need parent epic scope and phase context | 1 |
+| read-by | [agent:bob-cli-41.3][2] | Need parent epic scope for phase 41.3 | 1 |
+| read-by | [agent:bob-cli-41.land][3] | Need the parent link after close | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-41.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-41.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-41.land/README.md
+
+<!-- sase:referenced-by:end -->

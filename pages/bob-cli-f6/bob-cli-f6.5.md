@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-f6](README.md) / bob-cli-f6.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bv.md) · **Assignee:** `bob-cli-f6.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bv` · **Assignee:** `bob-cli-f6.5` · **Size:** medium
 **Created:** 2026-11-01 11:24:14 EST · **Closed:** 2026-11-01 14:29:52 EST
 **Plan:** [202611/untracked\_calendar\_events.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/untracked_calendar_events.md)
 
@@ -40,6 +40,6 @@ agenda-events: add the additive events block, item event chips, and tracked flag
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-f6.5][1] | Check whether earlier phase work or remaining-work notes were recorded | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-f6.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f6.5/README.md
 
 <!-- sase:referenced-by:end -->

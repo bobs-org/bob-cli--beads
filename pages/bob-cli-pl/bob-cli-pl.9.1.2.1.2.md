@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl.9.1.2.1](bob-cli-pl.9.1.2.1.md) / bob-cli-pl.9.1.2.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.9.1.2.md) · **Assignee:** `bob-cli-pl.9.1.2.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.9.1.2` · **Assignee:** `bob-cli-pl.9.1.2.1.2` · **Size:** medium
 **Created:** 2026-11-26 03:28:46 EST · **Closed:** 2026-11-26 05:54:39 EST
 **Plan:** [202611/bank\_area\_arbitration\_repair.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_area_arbitration_repair.md)
 
@@ -20,7 +20,7 @@ bank-mount-lifecycle: fix the duplicate-foot and second-pane Area-loss failures 
 ## Dependencies
 
 - **Depends on:** [bob-cli-pl.9.1.2.1.1](bob-cli-pl.9.1.2.1.1.md) ✓ · ⧖ 2026-11-26
-- **Blocks:** [bob-cli-pl.9.1.2.1.3](bob-cli-pl.9.1.2.1.3.md) ◐ · ⧖ 2026-11-26
+- **Blocks:** [bob-cli-pl.9.1.2.1.3](bob-cli-pl.9.1.2.1.3.md) ✓ · ⧖ 2026-11-26
 
 ## Agents
 
@@ -41,7 +41,11 @@ bank-mount-lifecycle: fix the duplicate-foot and second-pane Area-loss failures 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.9.1.2.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.6h.cld][2] | Determine which bank/area arbitration fixes landed | 1 |
+| read-by | [agent:research.6h.gem][3] | Audit exact done vs canceled status of every phase in canceled epics pl and q6 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.9.1.2.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.9.1.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
 
 <!-- sase:referenced-by:end -->

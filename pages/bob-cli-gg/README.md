@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-gg
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ca](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ca.md) · **Assignee:** `bob-cli-gg.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ca` · **Assignee:** `bob-cli-gg.land`
 **Created:** 2026-11-03 10:19:37 EST · **Closed:** 2026-11-03 12:53:50 EST
 **Plan:** [202611/event\_link\_times.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/event_link_times.md)
 
@@ -114,7 +114,7 @@ flowchart TD
 | read-by | [agent:bob-cli-gg.2][1] | coordination note | 1 |
 | read-by | [agent:bob-cli-gg.3][2] | Need cross-epic coordination and live verification context | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gg.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gg.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gg.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gg.3/README.md
 
 <!-- sase:referenced-by:end -->

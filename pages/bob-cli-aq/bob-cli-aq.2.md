@@ -42,7 +42,9 @@ review-preview: extract one shared recommendation planner, format the concise ro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-aq.2][1] | Need full bead including notes for phase work | 2 |
+| read-by | [agent:bob-cli-aq.land--1][2] | Verify closed child notes before epic closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-aq.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-aq.land.md
 
 <!-- sase:referenced-by:end -->

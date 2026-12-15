@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-9j
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.91](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.91.md) · **Assignee:** `bob-cli-9j.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.91` · **Assignee:** `bob-cli-9j.land`
 **Created:** 2026-10-18 16:26:20 EDT · **Closed:** 2026-10-18 20:20:02 EDT
 **Plan:** [202610/eq\_overrides\_running\_pomodoro.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/eq_overrides_running_pomodoro.md)
 
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/eq_overrides_running_pomodoro.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-9n][2] | Its = override surfaces and capture-complete override context get homes in bob-cli-9k's remaining work; avoid colliding with 9j's landing tale |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/eq_overrides_running_pomodoro.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-9n/README.md
@@ -96,8 +96,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-9j.5][1] | Need epic scope and remaining phases | 1 |
 | read-by | [agent:bob-cli-9j.land--1][2] | Need task history, linked epic plan, and prior verification context before closure. | 2 |
+| read-by | [agent:bob-cli-9k.8.2][3] | check override landing state before rebasing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-9j.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-9j.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9j.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9j.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.8.2/README.md
 
 <!-- sase:referenced-by:end -->

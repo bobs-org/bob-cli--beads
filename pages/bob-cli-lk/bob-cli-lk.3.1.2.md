@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk.3.1](bob-cli-lk.3.1.md) / bob-cli-lk.3.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-lk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.md) · **Assignee:** `bob-cli-lk.3.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-lk.3` · **Assignee:** `bob-cli-lk.3.1.2` · **Size:** medium
 **Created:** 2026-11-14 14:00:56 EST · **Closed:** 2026-11-14 15:59:33 EST
 **Plan:** [202611/gmail\_closed\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_closed_reply_reopen.md)
 
@@ -40,6 +40,6 @@ reopen-plan: implement the pure local reopen planner over staged vault snapshots
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lk.3.1.2][1] | Need notes, remaining work, and whether earlier agents left remainder | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lk.3.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lk.3.1.2/README.md
 
 <!-- sase:referenced-by:end -->

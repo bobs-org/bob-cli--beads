@@ -39,3 +39,17 @@ bullet lines, then update help, docs/capture.md, and tests.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0ce41b9`](https://github.com/bobs-org/bob-cli/commit/0ce41b9df8470a93f6001fe4776b7b31d46e07c3) | feat(capture): use child bullets for =x Work Log entries | [bob-cli-32.2](bob-cli-32.2.md) | 2026-09-30 22:36:06 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-32.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-32.land][2] | Need the epic scope, children, notes, and parent link | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+
+<!-- sase:referenced-by:end -->

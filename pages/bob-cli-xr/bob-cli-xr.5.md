@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-xr](README.md) / bob-cli-xr.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.97.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.97.plan.md) · **Assignee:** `bob-cli-xr.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.97.plan` · **Assignee:** `bob-cli-xr.5` · **Size:** small
 **Created:** 2026-12-13 15:54:42 EST · **Closed:** 2026-12-14 00:23:53 EST
 **Plan:** [202612/version\_identity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/version_identity.md)
 
@@ -29,18 +29,6 @@ mac-settings: add two selectable version rows and a Copy Versions button, then u
 
 - **Depends on:** [bob-cli-xr.4](bob-cli-xr.4.md) ✓ · ⧖ 2026-12-13
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-xr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md) | [bob-cli-xr.5](bob-cli-xr.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@41d71db`](https://github.com/bobs-org/bob-mac-capture/commit/41d71db89dcaab7cad7ff61723b2049334d77d85) | feat(settings): show and copy both build versions | [bob-cli-xr.5](bob-cli-xr.5.md) | 2026-12-14 00:24:48 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -48,7 +36,9 @@ mac-settings: add two selectable version rows and a Copy Versions button, then u
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xr.5][1] | Need full notes, remaining work, and design file path | 4 |
+| read-by | [agent:bob-cli-xr.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.land/README.md
 
 <!-- sase:referenced-by:end -->

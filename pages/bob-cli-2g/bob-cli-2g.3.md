@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2g](README.md) / bob-cli-2g.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-2f.3.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2f.3.w1.md) · **Assignee:** `bob-cli-2g.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-2f.3.w1` · **Assignee:** `bob-cli-2g.3` · **Size:** medium
 **Created:** 2026-09-28 18:28:11 EDT · **Closed:** 2026-09-28 19:09:34 EDT
 **Plan:** [202609/mac\_active\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_active_task_picker.md)
 
@@ -26,4 +26,24 @@ picker-design: replace the functional view with the final design, including the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2g.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.3/README.md) | [bob-cli-2g.3](bob-cli-2g.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2g.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.3/README.md) | [bob-cli-2g.3](bob-cli-2g.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@0a6cd0e`](https://github.com/bobs-org/bob-mac-capture/commit/0a6cd0e14066f533dae6c8377921d0dee95c997e) | feat(capture): add final Active Task Picker card, sizing, a11y, docs, and design tests | [bob-cli-2g.3](bob-cli-2g.3.md) | 2026-09-28 19:10:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2g.3][1] | Need full description and design scope | 2 |
+| read-by | [agent:bob-cli-2g.land--2][2] | triage phase follow-ups for epic close | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2g.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-2g.land.md
+
+<!-- sase:referenced-by:end -->

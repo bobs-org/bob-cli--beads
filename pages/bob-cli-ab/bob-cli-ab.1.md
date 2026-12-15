@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ab](README.md) / bob-cli-ab.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.27.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.27.linker.w0.md) · **Assignee:** `bob-cli-ab.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.27.linker.w0` · **Assignee:** `bob-cli-ab.1` · **Size:** medium
 **Created:** 2026-10-20 17:44:13 EDT · **Closed:** 2026-10-20 18:50:59 EDT
 **Plan:** [202610/capture\_similar\_tasks\_band.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_similar_tasks_band.md)
 
@@ -40,7 +40,7 @@ engine: add bob capture-related with the Bob-aware tokenizer, the per-call TF-ID
 | read-by | [agent:bob-cli-ab.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-ab.8][2] | Need phase commits and measurements for decisions record | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ab.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ab.8/README.md
 
 <!-- sase:referenced-by:end -->

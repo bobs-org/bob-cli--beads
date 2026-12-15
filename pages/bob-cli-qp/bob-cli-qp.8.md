@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qp](README.md) / bob-cli-qp.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6l.linker.w0.md) · **Assignee:** `bob-cli-qp.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6l.linker.w0` · **Assignee:** `bob-cli-qp.8` · **Size:** medium
 **Created:** 2026-11-26 14:22:09 EST · **Closed:** 2026-11-27 07:59:15 EST
 **Plan:** [202611/ref\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_cards.md)
 
@@ -52,13 +52,13 @@ ref-go-live: after bob-cli-qm.7 closes, delete the ref preview gate, extend the 
 ## Dependencies
 
 - **Depends on:** [bob-cli-qp.7](bob-cli-qp.7.md) ✓ · ⧖ 2026-11-26
-- **Blocks:** [bob-cli-qq.9](../bob-cli-qq/bob-cli-qq.9.md) ◐ · ⧖ 2026-11-26
+- **Blocks:** [bob-cli-qq.9](../bob-cli-qq/bob-cli-qq.9.md) ✓ · ⧖ 2026-11-26
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-qp.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qp.8.md) | [bob-cli-qp.8](bob-cli-qp.8.md) | 4 |
+| [bbugyi200.apollo.bob-cli-qp.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.8/README.md) | [bob-cli-qp.8](bob-cli-qp.8.md) | 4 |
 
 ## Commits
 
@@ -77,9 +77,14 @@ ref-go-live: after bob-cli-qm.7 closes, delete the ref preview gate, extend the 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qp.7][1] | See whether go-live already started and what it expects from acceptance | 1 |
 | read-by | [agent:bob-cli-qp.8][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-qp.8--1][2] | Need the phase scope, design file, notes, and epic decisions to finish ref go-live | 1 |
+| read-by | [agent:bob-cli-qp.8--1][3] | Need the phase scope, design file, notes, and epic decisions to finish ref go-live | 1 |
+| read-by | [agent:bob-cli-qp.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-qq.10.5][5] | switch-on gate: confirm qq.8 closed on GO and qm.7/qp.8 closed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qp.7.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qp.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qp.8.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.5/README.md
 
 <!-- sase:referenced-by:end -->

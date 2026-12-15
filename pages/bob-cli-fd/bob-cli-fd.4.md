@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fd](README.md) / bob-cli-fd.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c3.md) · **Assignee:** `bob-cli-fd.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c3` · **Assignee:** `bob-cli-fd.4` · **Size:** medium
 **Created:** 2026-11-01 15:12:25 EST · **Closed:** 2026-11-01 16:46:48 EST
 **Plan:** [202611/work\_log\_timestamps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/work_log_timestamps.md)
 
@@ -42,7 +42,9 @@ cycler-stamp: stamp block-id-prompt's unlink Work Log and task-status-cycler's P
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fd.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-g9.3][2] | Check whether it already tracks the pre-existing ledger-tools test failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fd.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fd.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g9.3/README.md
 
 <!-- sase:referenced-by:end -->

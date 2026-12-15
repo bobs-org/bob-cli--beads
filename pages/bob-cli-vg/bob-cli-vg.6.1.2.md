@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg.6.1](bob-cli-vg.6.1.md) / bob-cli-vg.6.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) · **Assignee:** `bob-cli-vg.6.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-vg.6` · **Assignee:** `bob-cli-vg.6.1.2` · **Size:** medium
 **Created:** 2026-12-07 03:40:44 EST · **Closed:** 2026-12-07 07:24:40 EST
 **Plan:** [202612/ref\_reparent\_obsidian\_gestures.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md)
 
@@ -24,18 +24,6 @@ reparent-surfaces: reuse the Lives under presentation for one reference home pic
 - **Depends on:** [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) ✓ · ⧖ 2026-12-07
 - **Blocks:** [bob-cli-vg.6.1.3](bob-cli-vg.6.1.3.md) ✓ · ⧖ 2026-12-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@630aa88`](https://github.com/bobs-org/bob-plugins/commit/630aa882514ae23b900d5f0d21a530c9efe71ce1) | feat(reference): shared home picker for reference reparent gestures (reparent-surfaces) | [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) | 2026-12-07 07:26:14 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -45,9 +33,11 @@ reparent-surfaces: reuse the Lives under presentation for one reference home pic
 | read-by | [agent:bob-cli-vg.6.1.1][1] | Check sibling phase state since it shows in_progress while blocked by mine | 1 |
 | read-by | [agent:bob-cli-vg.6.1.2][2] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-vg.6.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-vg.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

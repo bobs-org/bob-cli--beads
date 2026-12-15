@@ -22,9 +22,3 @@ acceptance: prove the delivered system on the real vault, keep the vault candida
 - **Depends on:** [bob-cli-ls.3](bob-cli-ls.3.md) ✓ · ⧖ 2026-11-15
 - **Depends on:** [bob-cli-ls.4](bob-cli-ls.4.md) ✓ · ⧖ 2026-11-15
 - **Depends on:** [bob-cli-ls.9](bob-cli-ls.9.md) ✓ · ⧖ 2026-11-15
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ls.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ls.10/README.md) | [bob-cli-ls.10](bob-cli-ls.10.md) | 0 |

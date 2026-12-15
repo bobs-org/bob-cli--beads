@@ -33,3 +33,15 @@ nav-writer-bugs: reject blockquoted Depends-On lines in nav (DP29), fix the kept
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e09b424`](https://github.com/bobs-org/bob-plugins/commit/e09b42470b07c22dbf1cf20af272827d08f99671) | fix(nav): dependency writer bugs — DP29 blockquote refusal, kept-link id lookup, one-transaction counted writes, gated snapshots, hand-edit vault-snapshot recovery (nav 1.60.0) | [bob-cli-3n.12.9.2](bob-cli-3n.12.9.2.md) | 2026-10-03 01:50:03 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3n.12.9.2--1][1] | Need phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.9.2.md
+
+<!-- sase:referenced-by:end -->

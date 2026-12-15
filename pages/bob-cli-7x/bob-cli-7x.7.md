@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7x](README.md) / bob-cli-7x.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1k.linker.w0.md) · **Assignee:** `bob-cli-7x.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1k.linker.w0` · **Assignee:** `bob-cli-7x.7` · **Size:** medium
 **Created:** 2026-10-15 15:25:59 EDT · **Closed:** 2026-10-15 17:33:44 EDT
 **Plan:** [202610/bob\_ref\_rename.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_rename.md)
 
@@ -41,6 +41,6 @@ mac-rename-core: in bob-mac-capture RefsCore, decode the ref rename report, add 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7x.7--5][1] | Resume assigned phase closure and confirm its scope and recorded notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7x.7.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7x.7.md
 
 <!-- sase:referenced-by:end -->

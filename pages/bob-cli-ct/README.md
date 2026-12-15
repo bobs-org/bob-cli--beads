@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-cw][2] | epic that added the L row inheriting the C row's preview rendering |
 | related | [bead:bob-cli-cx][3] | epic whose Mac acceptance this completes |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_link_copy.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-cw/README.md
@@ -114,10 +114,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ct.1][1] | Need epic DECISIONS and plan context | 1 |
-| read-by | [agent:bob-cli-ct.5][2] | Need epic DECISIONS and parent scope for phase ct.5 | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.6.land][1] | Check whether active link-catalog epic owns the bob-mac-capture 906a7df build break | 1 |
+| read-by | [agent:bob-cli-ct.1][2] | Need epic DECISIONS and plan context | 1 |
+| read-by | [agent:bob-cli-ct.5][3] | Need epic DECISIONS and parent scope for phase ct.5 | 1 |
+| read-by | [agent:bob-cli-ct.land][4] | Need the parent link | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.land/README.md
 
 <!-- sase:referenced-by:end -->

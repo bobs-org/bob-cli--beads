@@ -38,7 +38,9 @@ cancel-reconcile-docs: resolve bob-cli-dj in bob-cli docs/task-status-hooks.md C
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dw.5--1][1] | Need the phase scope, design file, notes, and epic DECISIONS | 1 |
+| read-by | [agent:bob-cli-dw.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dw.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.land/README.md
 
 <!-- sase:referenced-by:end -->

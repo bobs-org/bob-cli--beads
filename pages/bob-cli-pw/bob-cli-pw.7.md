@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw](README.md) / bob-cli-pw.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.65.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.65.linker.w0.md) · **Assignee:** `bob-cli-pw.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.65.linker.w0` · **Assignee:** `bob-cli-pw.7` · **Size:** medium
 **Created:** 2026-11-24 10:38:47 EST · **Closed:** 2026-11-25 00:12:13 EST
 **Plan:** [202611/meeting\_notes\_event\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/meeting_notes_event_refs.md)
 
@@ -41,6 +41,6 @@ obsidian-surfaces: bob-plugins adds a Command Mode FOR THIS NOTE row for the Eve
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.7][1] | Need the phase scope, design file, and prior agent notes before continuing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.7/README.md
 
 <!-- sase:referenced-by:end -->

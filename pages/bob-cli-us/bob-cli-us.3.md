@@ -29,12 +29,6 @@ ship: dry-run then dispatch release.yml, fix or rerun by failure class until it 
 - **Depends on:** [bob-cli-us.2](bob-cli-us.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-us.4](bob-cli-us.4.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-us.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-us.3.md) | [bob-cli-us.3](bob-cli-us.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,7 +36,9 @@ ship: dry-run then dispatch release.yml, fix or rerun by failure class until it 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-us.4][1] | Need prior phase evidence for the report | 1 |
+| read-by | [agent:bob-cli-us.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-us.land/README.md
 
 <!-- sase:referenced-by:end -->

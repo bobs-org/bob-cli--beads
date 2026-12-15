@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5w](README.md) / bob-cli-5w.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0p.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0p.linker.w0.md) · **Assignee:** `bob-cli-5w.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0p.linker.w0` · **Assignee:** `bob-cli-5w.7` · **Size:** medium
 **Created:** 2026-10-09 11:54:15 EDT · **Closed:** 2026-10-09 12:42:20 EDT
 **Plan:** [202610/successor\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_links.md)
 
@@ -45,7 +45,7 @@ cycler_engine: in task-status-cycler, add pure helpers that mirror the Rust plan
 | read-by | [agent:bob-cli-5w.7][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-5w.8][2] | Need pure helper API from cycler_engine to wire in 5w.8 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.8/README.md
 
 <!-- sase:referenced-by:end -->

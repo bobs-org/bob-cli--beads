@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mf](README.md) / bob-cli-mf.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.51.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.51.linker.w0.md) · **Assignee:** `bob-cli-mf.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.51.linker.w0` · **Assignee:** `bob-cli-mf.10` · **Size:** medium
 **Created:** 2026-11-16 15:38:39 EST · **Closed:** 2026-11-17 04:25:33 EST
 **Plan:** [202611/schema\_editor\_arrange\_and\_emoji.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_editor_arrange_and_emoji.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:320a6276021490979e5d934b | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -67,8 +67,11 @@ acceptance: run real-Obsidian walkthroughs that count commits for both cards, pl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mf.10][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-mf.10--b][1] | Verify the appended acceptance rerun note and leave the phase open | 2 |
+| read-by | [agent:bob-cli-mf.10--b][2] | Verify the appended acceptance rerun note and leave the phase open | 2 |
+| read-by | [agent:bob-cli-mf.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mf.10.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mf.10.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.land/README.md
 
 <!-- sase:referenced-by:end -->

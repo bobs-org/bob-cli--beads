@@ -38,7 +38,9 @@ adopt: let `bob ref attach-source` point a reference at its own unreferenced ren
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-d2.2--2][1] | Need the phase scope, design file, and earlier work notes before completion | 1 |
+| read-by | [agent:bob-cli-d2.land--1][2] | Final acceptance re-read after recording verification artifacts and blockers | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-d2.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-d2.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-h2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.38.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.38.linker.w0.md) · **Assignee:** `bob-cli-h2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.38.linker.w0` · **Assignee:** `bob-cli-h2.land`
 **Created:** 2026-11-04 11:11:57 EST · **Closed:** 2026-11-04 19:16:46 EST
 **Plan:** [202611/past\_pomodoro\_recording.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/past_pomodoro_recording.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/past_pomodoro_recording.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/past_pomodoro_recording.md
 
@@ -99,7 +99,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-h8.12](../bob-cli-h8/bob-cli-h8.12.md) ◐ · ⧖ 2026-11-04
+- **Blocks:** [bob-cli-h8.12](../bob-cli-h8/bob-cli-h8.12.md) ✓ · ⧖ 2026-11-04
 
 ## Agents
 
@@ -133,21 +133,25 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h0.land][1] | Check whether h2 already records the editor_pomodoro.rs/past.rs clippy deny failures (h0.5 follow-up) | 1 |
-| read-by | [agent:bob-cli-h3.land--1][2] | Need to determine whether the current cargo fmt failure belongs to this active epic’s introduced parser and tests | 1 |
-| read-by | [agent:bob-cli-h8.11][3] | Identify which active bead owns the clean-base past-Pomodoro Clippy diagnostics | 1 |
-| read-by | [agent:bob-cli-h8.6][4] | Confirm the existing owner for clean-base Clippy failures | 1 |
-| read-by | [agent:research.3b.cdx][5] | Compare active epic scope with high-impact correctness and CI task candidates | 1 |
-| read-by | [agent:research.3b.cld][6] | Check active epic scope and discovered issues for conflicts with candidate task beads | 1 |
-| read-by | [agent:research.3b.gem][7] | Check running epic h2 to avoid conflicts | 1 |
-| read-by | [agent:research.3b.mus][8] | research top beads needs active epic scope to avoid conflicts | 1 |
+| read-by | [agent:bob-cli-h2.land][2] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-h3.land--1][3] | Need to determine whether the current cargo fmt failure belongs to this active epic’s introduced parser and tests | 1 |
+| read-by | [agent:bob-cli-h8.11][4] | Identify which active bead owns the clean-base past-Pomodoro Clippy diagnostics | 1 |
+| read-by | [agent:bob-cli-h8.6][5] | Confirm the existing owner for clean-base Clippy failures | 1 |
+| read-by | [agent:bob-cli-h8.land][6] | Check status of task beads the epic was meant to close | 1 |
+| read-by | [agent:research.3b.cdx][7] | Compare active epic scope with high-impact correctness and CI task candidates | 1 |
+| read-by | [agent:research.3b.cld][8] | Check active epic scope and discovered issues for conflicts with candidate task beads | 1 |
+| read-by | [agent:research.3b.gem][9] | Check running epic h2 to avoid conflicts | 1 |
+| read-by | [agent:research.3b.mus][10] | research top beads needs active epic scope to avoid conflicts | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h0.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h3.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h8.11/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h8.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.3b.cdx/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.3b.cld/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.3b.gem/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.3b.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h0.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h3.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.11/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cdx/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.gem/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.mus/README.md
 
 <!-- sase:referenced-by:end -->

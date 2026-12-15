@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8g](README.md) / bob-cli-8g.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1o.linker.w0.md) · **Assignee:** `bob-cli-8g.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1o.linker.w0` · **Assignee:** `bob-cli-8g.5` · **Size:** small
 **Created:** 2026-10-16 10:53:04 EDT · **Closed:** 2026-10-16 14:12:23 EDT
 **Plan:** [202610/article\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/article_notes.md)
 
@@ -44,6 +44,6 @@ adopt: `bob articles adopt NOTE` inserts `type: "[[article]]"` plus the first fo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8g.5--1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8g.5.md
 
 <!-- sase:referenced-by:end -->

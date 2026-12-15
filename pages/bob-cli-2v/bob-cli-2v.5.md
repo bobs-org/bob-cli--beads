@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2v](README.md) / bob-cli-2v.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3j](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3j.md) · **Assignee:** `bob-cli-2v.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3j` · **Assignee:** `bob-cli-2v.5` · **Size:** medium
 **Created:** 2026-09-30 13:00:14 EDT · **Closed:** 2026-09-30 14:25:52 EDT
 **Plan:** [202609/task\_link\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_link_picker.md)
 
@@ -28,4 +28,22 @@ mac_panel: route the `task_link` context into the picker card. Accept inserts `@
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2v.5/README.md) | [bob-cli-2v.5](bob-cli-2v.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2v.5/README.md) | [bob-cli-2v.5](bob-cli-2v.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@e9865e6`](https://github.com/bobs-org/bob-mac-capture/commit/e9865e69018583d46a84f951d7b212b7a9d499f3) | feat(capture): task-link picker panel, ID prompt, and keys | [bob-cli-2v.5](bob-cli-2v.5.md) | 2026-09-30 14:27:22 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2v.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2v.5/README.md
+
+<!-- sase:referenced-by:end -->

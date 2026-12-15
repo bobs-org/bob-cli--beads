@@ -21,12 +21,6 @@ album-index: render the bob-owned `[!records]` index (tally title, groups in dec
 - **Depends on:** [bob-cli-k3.4](bob-cli-k3.4.md) ✓ · ⧖ 2026-11-11
 - **Blocks:** [bob-cli-k3.6](bob-cli-k3.6.md) ✓ · ⧖ 2026-11-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-k3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-k3.5.md) | [bob-cli-k3.5](bob-cli-k3.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

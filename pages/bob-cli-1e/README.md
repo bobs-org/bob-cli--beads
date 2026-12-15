@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-1e
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0en](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0en.md) · **Assignee:** `bob-cli-1e.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0en](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0en.md) · **Assignee:** `bob-cli-1e.land`
 **Created:** 2026-08-27 08:13:35 EDT · **Closed:** 2026-08-27 09:29:31 EDT
 **Plan:** [202608/unsync\_old\_lib.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/unsync_old_lib.md)
 
@@ -44,8 +44,8 @@ KNOWN OPEN. ob-sync-bob.service still reports 'Vault limit exceeded' because ~85
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-1e.1](bob-cli-1e.1.md) | Close the backup gap and gate the destructive window | ✓ closed | small | 2026-08-27 | 1 | 0 |
-| [bob-cli-1e.2](bob-cli-1e.2.md) | Evacuate old\_lib and push the deletions to the remote vault | ✓ closed | medium | 2026-08-27 | 1 | 0 |
-| [bob-cli-1e.3](bob-cli-1e.3.md) | Set the device-local exclusion and restore old\_lib in place | ✓ closed | small | 2026-08-27 | 1 | 0 |
+| [bob-cli-1e.2](bob-cli-1e.2.md) | Evacuate old\_lib and push the deletions to the remote vault | ✓ closed | medium | 2026-08-27 | 0 | 0 |
+| [bob-cli-1e.3](bob-cli-1e.3.md) | Set the device-local exclusion and restore old\_lib in place | ✓ closed | small | 2026-08-27 | 0 | 0 |
 | [bob-cli-1e.4](bob-cli-1e.4.md) | Verify quota recovery and run the fallback if version history holds | ✓ closed | medium | 2026-08-27 | 1 | 0 |
 | [bob-cli-1e.5](bob-cli-1e.5.md) | Document the exclusion and file the discovered follow-ups | ✓ closed | small | 2026-08-27 | 1 | 1 |
 
@@ -74,12 +74,10 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1e.1](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-1e.1.md) | [bob-cli-1e.1](bob-cli-1e.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-1e.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1e.2/README.md) | [bob-cli-1e.2](bob-cli-1e.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-1e.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1e.3/README.md) | [bob-cli-1e.3](bob-cli-1e.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-1e.4](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-1e.4.md) | [bob-cli-1e.4](bob-cli-1e.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-1e.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1e.1.md) | [bob-cli-1e.1](bob-cli-1e.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-1e.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1e.4.md) | [bob-cli-1e.4](bob-cli-1e.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-1e.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1e.5/README.md) | [bob-cli-1e.5](bob-cli-1e.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-1e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-1e.land.md) | [bob-cli-1e](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-1e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1e.land.md) | [bob-cli-1e](README.md) | 1 |
 
 ## Commits
 

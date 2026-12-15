@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-sa
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6x.linker.w0.md) · **Assignee:** `bob-cli-sa.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6x.linker.w0` · **Assignee:** `bob-cli-sa.land`
 **Created:** 2026-11-30 12:36:38 EST · **Closed:** 2026-11-30 20:32:02 EST
 **Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/cabinet_minus_zero_dash_ladder.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-ty][2] | Adjacent acceptance or grammar context; distinct failing node recorded in task description |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ty/README.md
 
 <!-- sase:links:end -->
 
@@ -92,8 +94,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sa.1][1] | need epic scope and plan | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][1] | Verify cabinet keymap change is closed and owns minus grammar | 1 |
+| read-by | [agent:bob-cli-sa.1][2] | need epic scope and plan | 1 |
+| read-by | [agent:bob-cli-sa.land][3] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sa.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
 
 <!-- sase:referenced-by:end -->

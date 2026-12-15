@@ -33,3 +33,15 @@ grammar: add one shared tail lexer for `bob capture` and `capture-parse` (index 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c7ce096`](https://github.com/bobs-org/bob-cli/commit/c7ce0964fadfd6a06b27d1d8210f58ee1f010f32) | feat(capture): implement =x Work Log tail grammar | [bob-cli-2z.2](bob-cli-2z.2.md) | 2026-09-30 19:52:44 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2z.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.2/README.md
+
+<!-- sase:referenced-by:end -->

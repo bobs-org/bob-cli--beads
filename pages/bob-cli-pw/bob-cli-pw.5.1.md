@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.5](bob-cli-pw.5.md) / bob-cli-pw.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.5.md) · **Assignee:** `bob-cli-pw.5.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.5` · **Assignee:** `bob-cli-pw.5.1.land`
 **Created:** 2026-11-24 15:14:21 EST · **Closed:** 2026-11-24 23:44:58 EST
 **Plan:** [202611/ref\_meet\_cli.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_meet_cli.md)
 
@@ -57,7 +57,7 @@ Lander dispositions: (1) bob-cli-pw.5.1.3 note #1 `useless_format` already fixed
 | read-by | [agent:bob-cli-pw.5.1.2][1] | Need parent epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-pw.5.1.3][2] | Need parent epic DECISIONS and phase notes for replacement work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.5.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.5.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.5.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->

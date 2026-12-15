@@ -19,8 +19,14 @@ vault-restamp: run the new tidy against ~/bob for the date-colon bullets, conver
 
 - **Depends on:** [bob-cli-tu.2](bob-cli-tu.2.md) ✓ · ⧖ 2026-12-03
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-tu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.3/README.md) | [bob-cli-tu.3](bob-cli-tu.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tu.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+
+<!-- sase:referenced-by:end -->

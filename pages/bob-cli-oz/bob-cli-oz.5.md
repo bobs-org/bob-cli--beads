@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oz](README.md) / bob-cli-oz.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ff](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ff.md) · **Assignee:** `bob-cli-oz.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ff` · **Assignee:** `bob-cli-oz.5` · **Size:** medium
 **Created:** 2026-11-21 17:39:51 EST · **Closed:** 2026-11-22 06:16:13 EST
 **Plan:** [202611/prompt\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prompt_task_links.md)
 
@@ -26,7 +26,7 @@ card-surfaces: make (( and NAME survive the Intention Card repaints and key ladd
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-oz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oz.5.md) | [bob-cli-oz.5](bob-cli-oz.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-oz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oz.5/README.md) | [bob-cli-oz.5](bob-cli-oz.5.md) | 1 |
 
 ## Commits
 
@@ -42,6 +42,6 @@ card-surfaces: make (( and NAME survive the Intention Card repaints and key ladd
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oz.5][1] | Need full notes, design link, and phase state before implementation | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oz.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.5/README.md
 
 <!-- sase:referenced-by:end -->

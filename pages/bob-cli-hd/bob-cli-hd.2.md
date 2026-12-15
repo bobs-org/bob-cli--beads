@@ -42,7 +42,9 @@ agree-rule: add the pure `agree_entry` and `settle_closed` planners, the MEET gu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hd.2][1] | check notes and full phase detail | 3 |
+| read-by | [agent:bob-cli-hd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fk](README.md) / bob-cli-fk.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c5.md) · **Assignee:** `bob-cli-fk.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c5` · **Assignee:** `bob-cli-fk.5` · **Size:** medium
 **Created:** 2026-11-01 21:42:32 EST · **Closed:** 2026-11-02 00:10:40 EST
 **Plan:** [202611/gcal\_event\_buffers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_event_buffers.md)
 
@@ -48,6 +48,6 @@ plugins-buffers: copy and pin the vectors, make 035-meet-event-run.js buffer-awa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fk.5][1] | Need notes field and remaining work from earlier agents | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fk.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fk.5/README.md
 
 <!-- sase:referenced-by:end -->

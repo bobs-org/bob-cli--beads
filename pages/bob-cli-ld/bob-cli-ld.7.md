@@ -24,7 +24,7 @@ catalog-sync-writer: compose lifecycle and catalog edits per file, install them 
 - **Depends on:** [bob-cli-ld.3](bob-cli-ld.3.md) ✓ · ⧖ 2026-11-13
 - **Depends on:** [bob-cli-ld.4](bob-cli-ld.4.md) ✓ · ⧖ 2026-11-13
 - **Blocks:** [bob-cli-ld.8](bob-cli-ld.8.md) ✓ · ⧖ 2026-11-13
-- **Blocks:** [bob-cli-ld.9](bob-cli-ld.9.md) ◐ · ⧖ 2026-11-13
+- **Blocks:** [bob-cli-ld.9](bob-cli-ld.9.md) ✓ · ⧖ 2026-11-13
 
 ## Agents
 
@@ -44,8 +44,10 @@ catalog-sync-writer: compose lifecycle and catalog edits per file, install them 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.7--1][1] | repair failed just check gate before host completion | 1 |
+| read-by | [agent:1cd--code][1] | Triage catalog epic follow-ups and record verified implementation evidence | 2 |
+| read-by | [agent:bob-cli-ld.7--1][2] | repair failed just check gate before host completion | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.7.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.7.md
 
 <!-- sase:referenced-by:end -->

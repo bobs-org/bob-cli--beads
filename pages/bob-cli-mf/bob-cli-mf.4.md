@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mf](README.md) / bob-cli-mf.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.51.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.51.linker.w0.md) · **Assignee:** `bob-cli-mf.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.51.linker.w0` · **Assignee:** `bob-cli-mf.4` · **Size:** medium
 **Created:** 2026-11-16 15:38:38 EST · **Closed:** 2026-11-16 17:18:53 EST
 **Plan:** [202611/schema\_editor\_arrange\_and\_emoji.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_editor_arrange_and_emoji.md)
 
@@ -45,11 +45,13 @@ album-card-shell: give the album card one title line, the details row as the hea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mf.4][1] | Need notes, remaining work, and design file from earlier agents before close-out | 6 |
-| read-by | [agent:bob-cli-mj.4][2] | Check whether the clean-base bank setup failures already have a follow-up bead. | 1 |
-| read-by | [agent:bob-cli-mj.land][3] | Need the bank-setup follow-up note to route the reproduction | 1 |
+| read-by | [agent:bob-cli-mf.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-mj.4][3] | Check whether the clean-base bank setup failures already have a follow-up bead. | 1 |
+| read-by | [agent:bob-cli-mj.land][4] | Need the bank-setup follow-up note to route the reproduction | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mj.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mj.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.land/README.md
 
 <!-- sase:referenced-by:end -->

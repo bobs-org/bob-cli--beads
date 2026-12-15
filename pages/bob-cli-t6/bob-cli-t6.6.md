@@ -19,7 +19,7 @@
 | related | file:explicit:bab3fc791c65848cbcc9d165 | attached via sase artifact create --bead |
 | related | file:explicit:ee2669a51491b8f1f324f80c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -59,7 +59,9 @@ card-proof: test the Root Card and root navigation in an isolated Obsidian with 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.6][1] | Need phase notes, epic-symbol leftovers, and close constraints before retaining evidence | 2 |
+| read-by | [agent:bob-cli-t6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

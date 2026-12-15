@@ -43,8 +43,10 @@ catalog-planner: compute hosts, membership, row states, cleaned criteria, orderi
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:1cd--code][1] | Triage catalog epic follow-ups and record verified implementation evidence | 2 |
+| read-by | [agent:bob-cli-ld.4][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.4/README.md
 
 <!-- sase:referenced-by:end -->

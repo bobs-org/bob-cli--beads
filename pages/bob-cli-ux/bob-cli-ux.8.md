@@ -23,18 +23,6 @@ cycler: In task-status-cycler, Alt+[ into Cancelled and Alt+] out of it on a ^pr
 - **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ux.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md) | [bob-cli-ux.8](bob-cli-ux.8.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@11195e7`](https://github.com/bobs-org/bob-plugins/commit/11195e7a3796cfc271a21a614eba76553a2ef5db) | feat(task-status-cycler): route ^prj cancel/reopen through bob's project lifecycle | [bob-cli-ux.8](bob-cli-ux.8.md) | 2026-12-06 13:41:47 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,7 +30,9 @@ cycler: In task-status-cycler, Alt+[ into Cancelled and Alt+] out of it on a ^pr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ux.8][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-ux.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md
 
 <!-- sase:referenced-by:end -->

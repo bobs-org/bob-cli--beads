@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl](README.md) / bob-cli-fl.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2z.linker.w0.md) · **Assignee:** `bob-cli-fl.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2z.linker.w0` · **Assignee:** `bob-cli-fl.2` · **Size:** medium
 **Created:** 2026-11-01 21:46:35 EST · **Closed:** 2026-11-02 02:49:31 EST
 **Plan:** [202611/off\_clock\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_pomodoros.md)
 
@@ -54,7 +54,7 @@ off-clock-rule: stamp the clock key at every capture start, close, and running-l
 | read-by | [agent:bob-cli-fe.land][1] | Check whether fl.2 scoped =/ and =* running-lineup restamp | 1 |
 | read-by | [agent:bob-cli-fl.2--2][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fe.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fl.2.md
 
 <!-- sase:referenced-by:end -->

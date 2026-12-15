@@ -19,12 +19,6 @@ core-clippy-cleanup: resolve bob-cli-dh in gh:sase-org/sase-core by reproducing 
 
 [2026-10-28T16:02:59Z · bob-cli-dp.2] Recovery turn: Clippy env-guard edits are still dirty in the opened sase-core checkout (21 paths, including untracked crates/sase_core/src/native). Prior ToolRun a1a04aa7d44e17653dcb9387a8718271 passed on this dirty tree (exit 0, 8m39s). Landing the core commit; bead already closed.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-dp.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dp.2.md) | [bob-cli-dp.2](bob-cli-dp.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

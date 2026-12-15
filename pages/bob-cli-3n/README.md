@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / bob-cli-3n
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0vl](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0vl.md) · **Assignee:** `bob-cli-3n.land`
-**Created:** 2026-10-02 16:54:34 EDT
+**Created:** 2026-10-02 16:54:34 EDT · **Closed:** 2026-10-03 05:04:44 EDT
 **Plan:** [202610/task\_dep\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_dep_links.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/task_dep_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_dep_links.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -18,6 +30,8 @@ A task's prerequisites live as plain task dependency links on one managed `⛓�
 [2026-10-03T03:18:51Z · bob-cli-3n.land] LAND VERIFICATION (bob-cli-3n.land): epic NOT complete. just all green (1556 lib + 851 cli) and bob-plugins npm test 1291/1291 + validate 6/6, but the tests miss real epic-caused defects. Reproduced by lander in a scratch vault with the f21e856 build: (a) reconcile.rs ReconcileWorker::apply sorts edits (line, kind) then reverses, so an Insert and a Replace at the same index apply Insert-then-Replace: field-only A followed by task B needing an [id::] stamp -> A's adopted Depends-On line is lost and task ^b is DUPLICATED in one run; (b) set_task_fields stops at trailing tags: '[dependsOn:: other__x] #hide ^d' gains a second [dependsOn::] after #hide and D is never Blocked. Source-confirmed: nav applyDependencyEditTransaction is synchronous but prepareDependencyTargetNote is async, so every cross-note add needing target preparation fails 'target-preparation-failed' while the prep still writes in the background; chips send api ref.line 1-based (lineNumber+1) while nav reads 0-based, so chip x/+ act on the task below. Verifier agents also found: reconcile drops current-daily edits, can write the previous daily, target-stamp/own-field overwrite; nav planner fails on links to unloaded notes, basename uniqueness checked only against loaded notes, same-note +id batch, partial ADJ-8 recovery, counted vault top-down line shift; hand-edit mirror wired to editor-change (no change ranges -> edited line always 0, can clear the wrong task), no IME/modal guard, no status effects, stamps freshness; field-only Ctrl+D no recovery; Reading-view chips decorate the parent task li; leftover legacy writers/identity migration script; stage layout/ranker deviations; decision record missing a rejected alternative and wrong decided date; docs/projects.md, docs/freshness.md, docs/capture.md stale. Drift since epic start (bob-cli 664e01c, 21ebf8e; bob-plugins 67cc029, 6f67cd2): no conflict with the dependency model (scheduled-first row runs before the dep pill; scheduling Work Log prompt never fires from dependency writes and appends after the Depends-On line); only stale docs/projects.md dependency examples need updating. Remaining work planned as a child epic.
 
 [2026-10-03T03:18:54Z · bob-cli-3n.land] WARNING FOR BRYAN: do NOT yet run the 3n.9/3n.10 'LEFT FOR BRYAN' MacBook update (cargo install from master). The Mac cron is the only live hooks runner; installing bob at 043d9c5/f21e856 there would start the R1-R10 reconcile with the reproduced note-corrupting edit-ordering bug (duplicated task lines) every 15 minutes. Wait for the remaining-work child epic's hooks fix and rollout phase. Deployed plugins (nav 1.55.0, ledger-tools 1.18.0) carry the chip x/+ off-by-one and the broken hand-edit mirror until the child epic's plugin phases deploy fixes.
+
+[2026-10-03T09:04:44Z · bob-cli-3n.12.9.6.land--2] ANCESTOR RECHECK (closeout plan Step 7, final). All descendants closed: 11 phases plus child epic bob-cli-3n.12 (closed this turn; its own children 3n.12.9 and 3n.12.9.6 closed this turn). Land-triage note #1 rechecked: research cross-check resolved; flakes dup of bob-cli-2e; same-note +id target-not-found regression fixed in the child chain; fleet rollout recorded; R8-retirement/reverse-Blocks/mini-badge/v2-codec live on deferred beads 3o/3p/3q/3r (never block); migrate-task-dependency-identities.mjs is gone -- only the sanctioned, tested migrate-dependency-lines.mjs (3n.10 tooling, README + test refs) remains; MacBook still unreachable so its steps stay with Bryan, and the note #3 WARNING is moot (fixed builds 6192017/nav 1.64.0 deployed on athena+apollo, 0 drift, verified live). Land-verification note #2 defects all went into the 3n.12 child epic and are done. Plan goal delivered: one managed DEPENDS ON line as source of truth, vault-wide picker, live chips, no transcluded bullets, contract/glossary/decision/docs current (7.4 rewritten for DP30). Suites green on HEAD per the epic record; tree clean, no drift; epic-symbols none; no symvision recipe.
 
 ## Phases
 
@@ -33,17 +47,17 @@ A task's prerequisites live as plain task dependency links on one managed `⛓�
 | [bob-cli-3n.6](bob-cli-3n.6.md) | Navigation-hotkeys dependency model, single-transaction writer, and api v1 | ✓ closed | medium | 2026-10-02 | 1 | 1 |
 | [bob-cli-3n.7](bob-cli-3n.7.md) | Vault-wide Ctrl+Shift+P Depends on stage | ✓ closed | medium | 2026-10-02 | 1 | 1 |
 | [bob-cli-3n.8](bob-cli-3n.8.md) | Gesture cleanup, hand-edit mirror, and legacy writer removal | ✓ closed | medium | 2026-10-02 | 1 | 1 |
-| [bob-cli-3n.9](bob-cli-3n.9.md) | Install bob and sync plugins on every machine | ✓ closed | small | 2026-10-02 | 1 | 0 |
+| [bob-cli-3n.9](bob-cli-3n.9.md) | Install bob and sync plugins on every machine | ✓ closed | small | 2026-10-02 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-3n: Task dependency links: one Depends-On line, a vault-wide Ctrl+Shift+P picker, and live chips [in_progress]"]
+    n0["bob-cli-3n: Task dependency links: one Depends-On line, a vault-wide Ctrl+Shift+P picker, and live chips [closed]"]
     n1["bob-cli-3n.1: Dependency-line contract doc and conformance vectors [closed]"]
     n2["bob-cli-3n.10: Migrate the vault to Depends-On lines [closed]"]
     n3["bob-cli-3n.11: Publish glossary, decision record, and final docs [closed]"]
-    n4["bob-cli-3n.12: Finish task dependency links: fix the hooks reconcile, chips, nav writer, mirror, and stage defects found at landing [in_progress]"]
+    n4["bob-cli-3n.12: Finish task dependency links: fix the hooks reconcile, chips, nav writer, mirror, and stage defects found at landing [closed]"]
     n5["bob-cli-3n.12.1: Fix R1-R10 reconcile correctness bugs in bob task-status-hooks [closed]"]
     n6["bob-cli-3n.12.2: Hooks dependency docs, Summary line, helper dedupe, and reconcile split [closed]"]
     n7["bob-cli-3n.12.3: Fix dependency chips and align the Depends-On recognisers [closed]"]
@@ -52,13 +66,13 @@ flowchart TD
     n10["bob-cli-3n.12.6: Bring the Depends on stage to its design [closed]"]
     n11["bob-cli-3n.12.7: Correct the decision record and sweep stale dependency docs [closed]"]
     n12["bob-cli-3n.12.8: Reinstall bob and resync plugins across the fleet with the fixes [closed]"]
-    n13["bob-cli-3n.12.9: Land task dependency link fixes: nav writer and mirror bugs, Reading-view chips, DP29, hooks test gaps, rollout [in_progress]"]
+    n13["bob-cli-3n.12.9: Land task dependency link fixes: nav writer and mirror bugs, Reading-view chips, DP29, hooks test gaps, rollout [closed]"]
     n14["bob-cli-3n.12.9.1: Reading-view chips, recogniser alignment, and the DP29/DP30 contract [closed]"]
     n15["bob-cli-3n.12.9.2: Fix the nav dependency writer bugs the landing audit confirmed [closed]"]
     n16["bob-cli-3n.12.9.3: Finish the hand-edit mirror baseline and the Depends on stage [closed]"]
     n17["bob-cli-3n.12.9.4: Close the hooks DW, DP, Summary, docs, and per-run copy gaps [closed]"]
     n18["bob-cli-3n.12.9.5: Reinstall bob and resync plugins across the fleet with the landing fixes [closed]"]
-    n19["bob-cli-3n.12.9.6: Finish the task dependency landing fixes: nav regressions, mirror owner, stage badge, DP30 chips, Reading-view line, R9 hooks, rollout [in_progress]"]
+    n19["bob-cli-3n.12.9.6: Finish the task dependency landing fixes: nav regressions, mirror owner, stage badge, DP30 chips, Reading-view line, R9 hooks, rollout [closed]"]
     n20["bob-cli-3n.12.9.6.1: Fix the nav writer regressions and finish its missing tests [closed]"]
     n21["bob-cli-3n.12.9.6.2: Fix the mirror owner lookup, the waits-on badge, and the remaining stale refusals [closed]"]
     n22["bob-cli-3n.12.9.6.3: Render chips on DP30, pick the right Reading-view row, and finish the DP tables [closed]"]
@@ -155,20 +169,15 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-3n.12.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.5/README.md) | [bob-cli-3n.12.5](bob-cli-3n.12.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.12.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.6/README.md) | [bob-cli-3n.12.6](bob-cli-3n.12.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.12.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.7/README.md) | [bob-cli-3n.12.7](bob-cli-3n.12.7.md) | 2 |
-| [bbugyi200.athena.bob-cli-3n.12.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.8/README.md) | [bob-cli-3n.12.8](bob-cli-3n.12.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-3n.12.9.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.1/README.md) | [bob-cli-3n.12.9.1](bob-cli-3n.12.9.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-3n.12.9.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.9.2.md) | [bob-cli-3n.12.9.2](bob-cli-3n.12.9.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.12.9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.3/README.md) | [bob-cli-3n.12.9.3](bob-cli-3n.12.9.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.12.9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.4/README.md) | [bob-cli-3n.12.9.4](bob-cli-3n.12.9.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-3n.12.9.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.9.5.md) | [bob-cli-3n.12.9.5](bob-cli-3n.12.9.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-3n.12.9.6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.1/README.md) | [bob-cli-3n.12.9.6.1](bob-cli-3n.12.9.6.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.12.9.6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.2/README.md) | [bob-cli-3n.12.9.6.2](bob-cli-3n.12.9.6.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-3n.12.9.6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.3/README.md) | [bob-cli-3n.12.9.6.3](bob-cli-3n.12.9.6.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-3n.12.9.6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.4/README.md) | [bob-cli-3n.12.9.6.4](bob-cli-3n.12.9.6.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-3n.12.9.6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.5/README.md) | [bob-cli-3n.12.9.6.5](bob-cli-3n.12.9.6.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-3n.12.9.6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.9.6.land.md) | [bob-cli-3n.12.9.6](bob-cli-3n.12.9.6.md) | 2 |
-| [bbugyi200.athena.bob-cli-3n.12.9.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.9.land.md) | [bob-cli-3n.12.9](bob-cli-3n.12.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-3n.12.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.12.land.md) | [bob-cli-3n.12](bob-cli-3n.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-3n.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.2/README.md) | [bob-cli-3n.2](bob-cli-3n.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.3/README.md) | [bob-cli-3n.3](bob-cli-3n.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.4/README.md) | [bob-cli-3n.4](bob-cli-3n.4.md) | 1 |
@@ -176,8 +185,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-3n.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.6/README.md) | [bob-cli-3n.6](bob-cli-3n.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.7/README.md) | [bob-cli-3n.7](bob-cli-3n.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-3n.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.8/README.md) | [bob-cli-3n.8](bob-cli-3n.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-3n.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.9/README.md) | [bob-cli-3n.9](bob-cli-3n.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-3n.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-3n.land.md) | [bob-cli-3n](README.md) | 0 |
 
 ## Commits
 

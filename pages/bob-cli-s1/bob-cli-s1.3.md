@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s1](README.md) / bob-cli-s1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ge](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ge.md) · **Assignee:** `bob-cli-s1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ge` · **Assignee:** `bob-cli-s1.3` · **Size:** medium
 **Created:** 2026-11-29 11:53:05 EST · **Closed:** 2026-11-29 14:26:47 EST
 **Plan:** [202611/prose\_summaries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md)
 
@@ -40,7 +40,9 @@ prose-plugin: in bob-articles, add the required Summary field to the extract mod
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s1.3][1] | Need the phase scope, design file, and prior work notes before completing this reserved phase | 2 |
+| read-by | [agent:bob-cli-s1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oo](README.md) / bob-cli-oo.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5q.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5q.linker.w0.md) · **Assignee:** `bob-cli-oo.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5q.linker.w0` · **Assignee:** `bob-cli-oo.2` · **Size:** small
 **Created:** 2026-11-21 12:07:07 EST · **Closed:** 2026-11-21 14:13:40 EST
 **Plan:** [202611/bank\_row\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_row_notes.md)
 
@@ -45,7 +45,9 @@ note-caption: render notes as a muted italic dash-led caption in Live Preview, R
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oo.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-oo.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oo.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.land/README.md
 
 <!-- sase:referenced-by:end -->

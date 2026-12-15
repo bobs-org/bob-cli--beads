@@ -25,7 +25,7 @@ docs-trims: trim the four bob-mac-capture pages and one bob-plugins page that fa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-kj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kj.2.md) | [bob-cli-kj.2](bob-cli-kj.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-kj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kj.2/README.md) | [bob-cli-kj.2](bob-cli-kj.2.md) | 2 |
 
 ## Commits
 

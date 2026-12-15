@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph.7.1](bob-cli-ph.7.1.md) / bob-cli-ph.7.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ph.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.7.md) · **Assignee:** `bob-cli-ph.7.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ph.7` · **Assignee:** `bob-cli-ph.7.1.4` · **Size:** medium
 **Created:** 2026-11-25 08:48:55 EST · **Closed:** 2026-11-25 12:49:33 EST
 **Plan:** [202611/obsidian\_true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_true_case_drawers.md)
 
@@ -75,7 +75,7 @@ obsidian-acceptance: exercise the integrated feature in an isolated Obsidian vau
 | read-by | [agent:bob-cli-ph.7.1.4][1] | Need notes, design, and remaining work from earlier agents | 8 |
 | read-by | [agent:bob-cli-ph.7.1.land--1][2] | Re-read every child phase and its completion notes for final landing verification | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ph.7.1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.7.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.7.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.7.1.land.md
 
 <!-- sase:referenced-by:end -->

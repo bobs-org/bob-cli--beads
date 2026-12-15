@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qj](README.md) / bob-cli-qj.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6i.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6i.linker.w0.md) · **Assignee:** `bob-cli-qj.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6i.linker.w0` · **Assignee:** `bob-cli-qj.2` · **Size:** medium
 **Created:** 2026-11-26 10:56:27 EST · **Closed:** 2026-11-26 13:49:38 EST
 **Plan:** [202611/prose\_note\_type.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_note_type.md)
 
@@ -45,8 +45,8 @@ prose-cli: one predicate reads both type spellings, writers emit [[prose]], bob 
 | read-by | [agent:bob-cli-qj.4][2] | Need prose-cli commit SHA and prose-plugins marker/commit for the prose-vault phase | 1 |
 | read-by | [agent:research.6k.gem][3] | Inspect in-progress phase details and progress notes of qi and qj epics | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qj.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qj.4.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6k.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6k.gem/README.md
 
 <!-- sase:referenced-by:end -->

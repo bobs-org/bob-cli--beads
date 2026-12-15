@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j0](README.md) / bob-cli-j0.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.d4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.d4.md) · **Assignee:** `bob-cli-j0.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.d4` · **Assignee:** `bob-cli-j0.3` · **Size:** small
 **Created:** 2026-11-09 07:43:10 EST · **Closed:** 2026-11-09 07:51:27 EST
 **Plan:** [202611/lost\_task\_guards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/lost_task_guards.md)
 
@@ -35,6 +35,6 @@ keep_ids: find the writer that mints ^https-keep-google-com IDs for Keep-linked 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j0.3][1] | Need the phase scope, design file, decisions, and prior work before implementation | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j0.3/README.md
 
 <!-- sase:referenced-by:end -->

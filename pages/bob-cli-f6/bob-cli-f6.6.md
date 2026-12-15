@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-f6](README.md) / bob-cli-f6.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bv.md) · **Assignee:** `bob-cli-f6.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bv` · **Assignee:** `bob-cli-f6.6` · **Size:** medium
 **Created:** 2026-11-01 11:24:14 EST · **Closed:** 2026-11-01 17:40:30 EST
 **Plan:** [202611/untracked\_calendar\_events.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/untracked_calendar_events.md)
 
@@ -45,7 +45,7 @@ plugins-untracked: paint #untracked on Event rows, keep \p and home chips untrac
 | read-by | [agent:bob-cli-f6.6][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:research.2z.cld][2] | Check in-flight untracked phases before recommending a representation change | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-f6.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f6.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.cld/README.md
 
 <!-- sase:referenced-by:end -->

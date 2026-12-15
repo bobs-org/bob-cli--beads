@@ -22,18 +22,6 @@ mac-record-capture: render bob's `record_ref`, `record_tag`, and `record_section
 - **Depends on:** [bob-cli-wc.5](bob-cli-wc.5.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-wc.6](bob-cli-wc.6.md) ✓ · ⧖ 2026-12-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.7.md) | [bob-cli-wc.7](bob-cli-wc.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@e65a72d`](https://github.com/bobs-org/bob-mac-capture/commit/e65a72d0ba6e8ba6f3f310c1ec8544698d6eaeb1) | feat(mac-capture): render record\_ref lists, Links row, and comma restore | [bob-cli-wc.7](bob-cli-wc.7.md) | 2026-12-09 18:11:52 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

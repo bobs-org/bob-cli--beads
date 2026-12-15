@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hg](README.md) / bob-cli-hg.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cn](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cn.md) · **Assignee:** `bob-cli-hg.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cn` · **Assignee:** `bob-cli-hg.6` · **Size:** large
 **Created:** 2026-11-05 12:37:49 EST · **Closed:** 2026-11-06 06:58:56 EST
 **Plan:** [202611/bob\_gmail.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_gmail.md)
 
@@ -29,12 +29,6 @@ gmail-save: resolve URL/ID/note inputs to a confirmed thread, fetch it, write or
 - **Blocks:** [bob-cli-hg.7](bob-cli-hg.7.md) ✓ · ⧖ 2026-11-05
 - **Blocks:** [bob-cli-hg.9](bob-cli-hg.9.md) ✓ · ⧖ 2026-11-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-hg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.md) | [bob-cli-hg.6](bob-cli-hg.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,9 +36,11 @@ gmail-save: resolve URL/ID/note inputs to a confirmed thread, fetch it, write or
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hg.6.1.land--1][1] | Verify the child and parent closure records and confirm the outer Gmail epic remains open | 3 |
-| read-by | [agent:research.5s.mus][2] | gmail user guide research | 1 |
+| read-by | [agent:bob-cli-hg.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:research.5s.mus][3] | gmail user guide research | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.5s.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hg.6.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5s.mus/README.md
 
 <!-- sase:referenced-by:end -->

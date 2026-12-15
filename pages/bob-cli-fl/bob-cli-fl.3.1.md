@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl.3](bob-cli-fl.3.md) / bob-cli-fl.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-fl.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.3.md) · **Assignee:** `bob-cli-fl.3.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-fl.3` · **Assignee:** `bob-cli-fl.3.1.land`
 **Created:** 2026-11-02 01:23:56 EST · **Closed:** 2026-11-02 04:52:10 EST
 **Plan:** [202611/stats\_clock.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/stats_clock.md)
 
@@ -59,7 +59,7 @@ Verified: focused homes/compute/CLI Stats tests (including writer-to-Stats captu
 | read-by | [agent:bob-cli-fl.3.1.1][1] | Need parent epic DECISIONS and notes before implementing clock_evaluation | 1 |
 | read-by | [agent:bob-cli-fl.3.1.2][2] | Need epic DECISIONS and child scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fl.3.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fl.3.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fl.3.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fl.3.1.2/README.md
 
 <!-- sase:referenced-by:end -->

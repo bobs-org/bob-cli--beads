@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ix](README.md) / bob-cli-ix.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3s.linker.w0.md) · **Assignee:** `bob-cli-ix.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3s.linker.w0` · **Assignee:** `bob-cli-ix.4` · **Size:** medium
 **Created:** 2026-11-09 05:24:37 EST · **Closed:** 2026-11-09 08:50:08 EST
 **Plan:** [202611/sized\_pomodoro\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/sized_pomodoro_close.md)
 
@@ -39,6 +39,6 @@ mac: decode `size`, draw both-direction arrows and the `Nx · as of HH:MM` chip,
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ix.4--1][1] | Verify the assigned phase closed after green checks | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ix.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ix.4.md
 
 <!-- sase:referenced-by:end -->

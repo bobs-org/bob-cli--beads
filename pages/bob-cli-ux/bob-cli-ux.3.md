@@ -39,7 +39,9 @@ guards: Reconcile holds the residents of a project whose cascade is still pendin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ux.3][1] | Need the phase scope, design file, notes, and epic DECISIONS | 2 |
+| read-by | [agent:bob-cli-ux.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md
 
 <!-- sase:referenced-by:end -->

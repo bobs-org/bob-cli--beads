@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl.4.1](bob-cli-pl.4.1.md) / bob-cli-pl.4.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.4--1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.4.md) · **Assignee:** `bob-cli-pl.4.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.4--1` · **Assignee:** `bob-cli-pl.4.1.1` · **Size:** medium
 **Created:** 2026-11-24 09:51:08 EST · **Closed:** 2026-11-24 10:23:25 EST
 **Plan:** [202611/local\_home\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/local_home_cards.md)
 
@@ -69,6 +69,6 @@ No production host, mixin, or == registration in this phase.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.4.1.1][1] | Confirm close status after finalizer keep on linked repo | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.4.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.4.1.1/README.md
 
 <!-- sase:referenced-by:end -->

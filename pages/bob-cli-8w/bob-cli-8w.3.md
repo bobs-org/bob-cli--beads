@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8w](README.md) / bob-cli-8w.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8q.md) · **Assignee:** `bob-cli-8w.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8q` · **Assignee:** `bob-cli-8w.3` · **Size:** small
 **Created:** 2026-10-17 15:54:14 EDT · **Closed:** 2026-10-17 16:44:26 EDT
 **Plan:** [202610/ctrl\_enter\_capture\_and\_open.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_enter_capture_and_open.md)
 
@@ -41,6 +41,6 @@ mac-open-core: in bob-mac-capture's CaptureCore, decode `open_notes` and add `Ca
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8w.3][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8w.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8w.3/README.md
 
 <!-- sase:referenced-by:end -->

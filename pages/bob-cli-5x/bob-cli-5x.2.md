@@ -29,7 +29,7 @@ refs-scan-core: decode the scan envelope, build a RefsScanOutcome and its exact 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-5x.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-5x.2.md) | [bob-cli-5x.2](bob-cli-5x.2.md) | 3 |
+| [bbugyi200.athena.bob-cli-5x.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5x.2/README.md) | [bob-cli-5x.2](bob-cli-5x.2.md) | 3 |
 
 ## Commits
 

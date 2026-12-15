@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2g
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-2f.3.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2f.3.w1.md) · **Assignee:** `bob-cli-2g.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-2f.3.w1` · **Assignee:** `bob-cli-2g.land`
 **Created:** 2026-09-28 18:28:11 EDT · **Closed:** 2026-09-28 19:29:49 EDT
 **Plan:** [202609/mac\_active\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_active_task_picker.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/mac_active_task_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_active_task_picker.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,9 +37,9 @@ Typing `^` as a capture item in Bob Mac Capture opens a large, keyboard-first Ac
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-2g.1](bob-cli-2g.1.md) | Fuzzy matcher and picker presentation engine (CaptureCore) | ✓ closed | medium | 2026-09-28 | 1 | 0 |
-| [bob-cli-2g.2](bob-cli-2g.2.md) | Picker state machine, keyboard routing, focus, and a functional picker view | ✓ closed | medium | 2026-09-28 | 1 | 0 |
-| [bob-cli-2g.3](bob-cli-2g.3.md) | Beautiful picker card, sizing, accessibility, docs, and macOS verification | ✓ closed | medium | 2026-09-28 | 1 | 0 |
+| [bob-cli-2g.1](bob-cli-2g.1.md) | Fuzzy matcher and picker presentation engine (CaptureCore) | ✓ closed | medium | 2026-09-28 | 1 | 1 |
+| [bob-cli-2g.2](bob-cli-2g.2.md) | Picker state machine, keyboard routing, focus, and a functional picker view | ✓ closed | medium | 2026-09-28 | 1 | 1 |
+| [bob-cli-2g.3](bob-cli-2g.3.md) | Beautiful picker card, sizing, accessibility, docs, and macOS verification | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 
 ## Lineage
 
@@ -47,13 +61,30 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2g.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.1/README.md) | [bob-cli-2g.1](bob-cli-2g.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2g.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.2/README.md) | [bob-cli-2g.2](bob-cli-2g.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2g.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.3/README.md) | [bob-cli-2g.3](bob-cli-2g.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2g.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.1/README.md) | [bob-cli-2g.1](bob-cli-2g.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-2g.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.2/README.md) | [bob-cli-2g.2](bob-cli-2g.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-2g.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.3/README.md) | [bob-cli-2g.3](bob-cli-2g.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2g.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2g.land.md) | [bob-cli-2g](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@309431b`](https://github.com/bobs-org/bob-mac-capture/commit/309431b5315925e9281399178533ff208f4bf6f1) | feat(capture): add active-task fuzzy matcher and picker presentation engine | [bob-cli-2g.1](bob-cli-2g.1.md) | 2026-09-28 18:45:30 EDT |
+| bob-mac-capture | [`bob-mac-capture@039a322`](https://github.com/bobs-org/bob-mac-capture/commit/039a3228979e64a8c7dc314bd316dab039a8e322) | feat(capture): add active-task picker state machine, routing, and functional view | [bob-cli-2g.2](bob-cli-2g.2.md) | 2026-09-28 18:59:53 EDT |
+| bob-mac-capture | [`bob-mac-capture@0a6cd0e`](https://github.com/bobs-org/bob-mac-capture/commit/0a6cd0e14066f533dae6c8377921d0dee95c997e) | feat(capture): add final Active Task Picker card, sizing, a11y, docs, and design tests | [bob-cli-2g.3](bob-cli-2g.3.md) | 2026-09-28 19:10:54 EDT |
 | bob-cli--plans | [`bob-cli--plans@7175145`](https://github.com/bobs-org/bob-cli--plans/commit/7175145b44fbcd2a18b9958117bbc99e62f1190b) | docs(plans): mark mac\_active\_task\_picker done after green CI 36497722940 | [bob-cli-2g](README.md) | 2026-09-28 19:31:10 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2g.3][1] | Need parent epic status | 1 |
+| read-by | [agent:bob-cli-2g.land--2][2] | finish land plan after green CI 36497722940 | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2g.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-2g.land.md
+
+<!-- sase:referenced-by:end -->

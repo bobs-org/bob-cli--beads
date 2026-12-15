@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mu](README.md) / bob-cli-mu.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.57.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.57.linker.w0.md) · **Assignee:** `bob-cli-mu.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.57.linker.w0` · **Assignee:** `bob-cli-mu.2` · **Size:** medium
 **Created:** 2026-11-17 15:36:25 EST · **Closed:** 2026-11-17 16:25:34 EST
 **Plan:** [202611/schema\_card\_field\_jumps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_card_field_jumps.md)
 
@@ -45,6 +45,6 @@ field-visuals: paint keycaps for fields 1–9 with current-group emphasis, make 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mu.2][1] | Verify bead status and close note after compaction before finalizer | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mu.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mu.2/README.md
 
 <!-- sase:referenced-by:end -->

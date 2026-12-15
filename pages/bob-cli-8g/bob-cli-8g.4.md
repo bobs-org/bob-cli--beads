@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8g](README.md) / bob-cli-8g.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1o.linker.w0.md) · **Assignee:** `bob-cli-8g.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1o.linker.w0` · **Assignee:** `bob-cli-8g.4` · **Size:** medium
 **Created:** 2026-10-16 10:53:03 EDT · **Closed:** 2026-10-16 13:27:30 EDT
 **Plan:** [202610/article\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/article_notes.md)
 
@@ -43,7 +43,7 @@ cli: register the `bob articles` Vault group (bare = list) with format (check, d
 | read-by | [agent:bob-cli-8g.4--2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-8g.5--1][2] | Need the titlesec follow-up wording from the previous phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8g.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8g.5.md
 
 <!-- sase:referenced-by:end -->

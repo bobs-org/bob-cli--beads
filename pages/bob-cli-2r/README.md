@@ -3,9 +3,27 @@
 [Bead Pages](../README.md) / bob-cli-2r
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3c.md) · **Assignee:** `bob-cli-2r.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3c` · **Assignee:** `bob-cli-2r.land`
 **Created:** 2026-09-30 07:52:28 EDT · **Closed:** 2026-09-30 10:55:07 EDT
 **Plan:** [202609/pomodoro\_full\_block\_preview.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_full_block_preview.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/pomodoro_full_block_preview.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-2t][2] | close-summary entry_line defect found by bob-cli-2r and left outside that epic |
+| related | [bead:bob-cli-2u][3] | equal-indent Task Link move found by bob-cli-2r and left outside that epic |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_full_block_preview.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-2t/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-2u/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -33,8 +51,8 @@ Related links from bob-cli-2t and bob-cli-2u back to this epic could not be writ
 |---|---|---|---|---|---:|---:|
 | [bob-cli-2r.1](bob-cli-2r.1.md) | Emit batch-level pomodoro\_blocks from bob capture | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2r.2](bob-cli-2r.2.md) | Report every remaining Pomodoro-touching capture | ✓ closed | medium | 2026-09-30 | 1 | 1 |
-| [bob-cli-2r.3](bob-cli-2r.3.md) | Decode and present Pomodoro blocks in CaptureCore | ✓ closed | medium | 2026-09-30 | 1 | 0 |
-| [bob-cli-2r.4](bob-cli-2r.4.md) | Render the Pomodoro block view in the preview pane | ✓ closed | medium | 2026-09-30 | 1 | 0 |
+| [bob-cli-2r.3](bob-cli-2r.3.md) | Decode and present Pomodoro blocks in CaptureCore | ✓ closed | medium | 2026-09-30 | 1 | 1 |
+| [bob-cli-2r.4](bob-cli-2r.4.md) | Render the Pomodoro block view in the preview pane | ✓ closed | medium | 2026-09-30 | 1 | 2 |
 
 ## Lineage
 
@@ -61,8 +79,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-2r.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.1/README.md) | [bob-cli-2r.1](bob-cli-2r.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2r.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.2/README.md) | [bob-cli-2r.2](bob-cli-2r.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-2r.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2r.3.md) | [bob-cli-2r.3](bob-cli-2r.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2r.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.4/README.md) | [bob-cli-2r.4](bob-cli-2r.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2r.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.3/README.md) | [bob-cli-2r.3](bob-cli-2r.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-2r.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.4/README.md) | [bob-cli-2r.4](bob-cli-2r.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-2r.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2r.land.md) | [bob-cli-2r](README.md) | 2 |
 
 ## Commits
@@ -70,6 +88,23 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f32359f`](https://github.com/bobs-org/bob-cli/commit/f32359ff6a2cd7798a4fcf197240ef9781ad9e76) | feat(capture): add pomodoro blocks tracker with batch-level JSON | [bob-cli-2r.1](bob-cli-2r.1.md) | 2026-09-30 08:46:17 EDT |
+| bob-mac-capture | [`bob-mac-capture@642313f`](https://github.com/bobs-org/bob-mac-capture/commit/642313f5e3cade199aff0da50106ba34eea8b36d) | feat(capture): decode and present Pomodoro blocks | [bob-cli-2r.3](bob-cli-2r.3.md) | 2026-09-30 09:04:35 EDT |
 | bob-cli | [`a297a48`](https://github.com/bobs-org/bob-cli/commit/a297a48c4646f07a9f519bfcaad77d22045938a1) | feat(capture): report every remaining Pomodoro-touching capture in pomodoro\_blocks | [bob-cli-2r.2](bob-cli-2r.2.md) | 2026-09-30 09:39:18 EDT |
+| bob-mac-capture | [`bob-mac-capture@ecd428a`](https://github.com/bobs-org/bob-mac-capture/commit/ecd428a9f18e8b347d8486a43f0494ae7fa27277) | feat(capture): show full Pomodoro blocks in the preview | [bob-cli-2r.4](bob-cli-2r.4.md) | 2026-09-30 10:00:12 EDT |
+| bob-mac-capture | [`bob-mac-capture@5497775`](https://github.com/bobs-org/bob-mac-capture/commit/549777559801e649fced5e734c354b7dcec15a9a) | fix(capture): build block view against ShapeStyle-only hierarchy colors | [bob-cli-2r.4](bob-cli-2r.4.md) | 2026-09-30 10:09:54 EDT |
 | bob-cli | [`490e452`](https://github.com/bobs-org/bob-cli/commit/490e452eaf94a70b981a8a114758ae324e0ae0e2) | feat(capture): reinstate pomodoro block debug asserts and lock start-drop coverage | [bob-cli-2r](README.md) | 2026-09-30 10:58:20 EDT |
 | bob-cli--plans | [`bob-cli--plans@14521bf`](https://github.com/bobs-org/bob-cli--plans/commit/14521bfe5fed757146466be66b80e1d6dcea8c67) | chore(plans): mark pomodoro\_full\_block\_preview status done | [bob-cli-2r](README.md) | 2026-09-30 10:58:49 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2r.1][1] | parent epic context | 1 |
+| read-by | [agent:bob-cli-2s.land][2] | Need status of cross-epic Pomodoro block integration | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2r.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2s.land/README.md
+
+<!-- sase:referenced-by:end -->

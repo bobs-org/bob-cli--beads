@@ -19,7 +19,7 @@ highlights-snapshot: render [!projects] in Highlights PDFs with state chips, omi
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ld.10](bob-cli-ld.10.md) ◐ · ⧖ 2026-11-13
+- **Blocks:** [bob-cli-ld.10](bob-cli-ld.10.md) ✓ · ⧖ 2026-11-13
 - **Depends on:** [bob-cli-ld.2](bob-cli-ld.2.md) ✓ · ⧖ 2026-11-13
 
 ## Agents
@@ -40,8 +40,10 @@ highlights-snapshot: render [!projects] in Highlights PDFs with state chips, omi
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:1cd--code][1] | Triage all phase follow-up notes in the approved finish plan | 2 |
+| read-by | [agent:bob-cli-ld.5][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.5/README.md
 
 <!-- sase:referenced-by:end -->

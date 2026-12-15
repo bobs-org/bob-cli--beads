@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.5.1](bob-cli-pw.5.1.md) / bob-cli-pw.5.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.5.md) · **Assignee:** `bob-cli-pw.5.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.5` · **Assignee:** `bob-cli-pw.5.1.3` · **Size:** medium
 **Created:** 2026-11-24 15:14:21 EST · **Closed:** 2026-11-24 20:11:04 EST
 **Plan:** [202611/ref\_meet\_cli.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_meet_cli.md)
 
@@ -42,6 +42,6 @@ replacement: wire meeting overwrite into the existing recapture/overwrite transa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.5.1.3][1] | Need the phase scope, design file, notes, and current status before continuing | 6 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.5.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->

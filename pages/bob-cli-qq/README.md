@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-qq
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6m.linker.w0.md) · **Assignee:** `bob-cli-qq.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6m.linker.w0` · **Assignee:** `bob-cli-qq.land`
 **Created:** 2026-11-26 16:09:02 EST
 **Plan:** [202611/property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md)
 
@@ -15,11 +15,16 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/property_card_cabinets.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-r5][2] | Cabinets go-live (bob-cli-qq.9) still edits kit hunks near 240m/240q; land this after qq closes to avoid colliding |
+| related | [bead:bob-cli-rq][3] | Cabinets epic that owns the cabinets-chrome suite; its land run will hit this failing test |
+| related | file:explicit:415c27411b93bc22877d0ac9 | attached via sase artifact create --bead |
+| related | file:explicit:ba9d720edea669b9c2079a0e | attached via sase artifact create --bead |
+| related | file:explicit:e9a1f8d6435f5e75760635ef | attached via sase artifact create --bead |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 21 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-r5/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-rq/README.md
 
 <!-- sase:links:end -->
 
@@ -46,6 +51,32 @@ BLOCKER: the plan's own Design "Reveal and navigation" contract (line 499) and t
 
 TO CLOSE: wire records into the heading-navigation reveal (link and Outline pane) and add unit cases for `#Records` and Outline-pane reveal. Add runner checks to scripts/obsidian-cabinets-e2e.cjs for Find strict-inside reveal, Outline-pane reveal, and `#Records` reveal. Bump/build/test/sync per bob-plugins AGENTS.md, run the runner once on athena, and retain the evidence. Then close bob-cli-qq and mark plan:202611/property_card_cabinets.md done. Related lander task bob-cli-rp (Ctrl+J/K onto absorbed H2s) is the same class of navigation gap, but it is separate work.
 
+[2026-11-28T01:24:39Z · g7.f1--3] LANDING BLOCKER (g7.f1 GO-2, allowed in-scope rerun). bob-cli-qq stays OPEN and plan:202611/property_card_cabinets.md stays wip. No third product GO.
+
+GO-2 monitor 1t3wdd3ph0rr on athena (xvfb-run, scratch vault /tmp/bob-cabinets-e2e-JtKlcK, Obsidian 1.15.1). Tree: 0a1b1170 overlay of bob-ledger-tools 1.174.2 (committed 2333aa72b55d70c53e6b152a1fc9f84e0a933096 `fix(ledger-tools): reveal cabinets from Outline, Find, and Records links`). Verdict NO-GO. assertionCounts pass 103 fail 3. 0 console errors, 0 runtime exceptions, 0 passive writes/spawns, scratch markdown unchanged. 70/70 screenshots captured. Album paint median 98 ms / Projects 88 ms, no long tasks.
+
+Mandatory failures (same three as GO-1; the two GO-1 fail-open album-records checks now pass):
+1. find-strict-inside-reveals-stored-source — Find opened on `Project catalog sentinel` (1/1) but strictlyInside=false, rawVisible=false, cursor at 37 outside range 112–188. Shot: Albums expanded, Projects cabinet not revealed.
+2. outline-pane-reveals-cabinet — Outline items were Cash headings even on eat.md Records probes. Clicking Projects did not expand (head.found=false). Records click=null. Shot: eat.md native Records callout with Cash outline, Notes selected.
+3. records-link-reveals-cabinet — recordsTarget=null, recordsClick=null after resetPanels. Records cabinet collapsed in viewport. Probe still shows the native Records callout visible/not absorbed. Jump to Records lives under ## Notes in the album matrix shots and was not found in the Reading preview root for this check.
+
+This is product, not infra (no xvfb/CDP/undici/SSH failure). fail-open-heading-navigation-reveals-cabinet still passes for [[cash#Projects]]. 1.174.2 recovered the two album fail-open hides and moved Jump to Records under ## Notes; live Find/Outline/#Records reveal still do not open the cabinet.
+
+Evidence:
+- report file:explicit:415c27411b93bc22877d0ac9
+- review file:explicit:e9a1f8d6435f5e75760635ef (every PNG verdicted; 3 fail, 67 matrix pass)
+- shots tar file:explicit:ba9d720edea669b9c2079a0e
+- monitor file:monitor-diagnostic-manifest:1t3wdd3ph0rr file:monitor-retained-log:1t3wdd3ph0rr
+- local copy /tmp/cabinets-e2e-11742/; GO-1 remains /tmp/cabinets-e2e-0a1b1170/
+
+origin/master is now 145b4a3d (ra.6 stale-rail evidence after 2333aa72). Next landing: take upstream, fix Find/Outline/Records reveal in 240wg/241al/241tb or the runner, one new athena scratch-vault GO, then retain/sync/close. Do not refile bob-cli-ri through rp. Do not fix bob-cli-q5. qq.4 remains unresolved. Did not run bob plugins sync. Did not close bob-cli-qq. Parent-plan follow-up ideas were not filed.
+
+[2026-11-28T15:54:16Z · research.6r.cld] DISCOVERED ISSUE: The Projects cabinet header counts closed projects as nested (cause: qq.6 host catalog providers, bob-plugins a4bd99f2). propertyCardCabinetHostSourceCounts (plugins/bob-ledger-tools/src/241al-plugin-cabinet-host-catalogs.js:38) counts every indented [[...]] bullet as nested, so the children of a Projects callout's '- **Closed**' group become 'nested'. propertyCardCabinetHostApply (241al:177) prefers these stored counts, giving a summary of '${total} projects · ${nested} nested'. Reproduced by running the function on live vault callouts on 2026-11-28: bob.md parses {direct:4,nested:4}, header '8 projects · 4 nested' when it should be '4 open · 4 closed'; sase.md parses {23,38}, header '61 projects · 38 nested'; sase_clean.md parses {0,1}, header '1 project · 1 nested'. Impact: a misleading header on 23 project/area hosts. It also blocks cardinality-based cabinet defaults, which need the open-project count (research:202611/cabinet_cardinality_defaults__cld.md §3.2, R2). Fix: treat bullets under '- **Closed**' as closed and lead the Projects summary with the open count.
+
+[2026-11-28T16:12:58Z · research.6r.final] DISCOVERED ISSUE: (research.6r lead, verified in bob-plugins master source) Two defects in the cabinet kit this epic created. (1) The semantic toggle router cannot toggle Outline: 240we-plugin-cabinet-toggle.js gates the delegated-fold branch on spec.role === 'config' (line 15), but outline is role 'content' with no regi
+
+… and 2715 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -58,7 +89,7 @@ TO CLOSE: wire records into the heading-navigation reveal (link and Outline pane
 | [bob-cli-qq.6](bob-cli-qq.6.md) | Areas, Projects, Notebooks, and Albums cabinets on area and project cards | ✓ closed | medium | 2026-11-26 | 1 | 1 |
 | [bob-cli-qq.7](bob-cli-qq.7.md) | The album Records cabinet | ✓ closed | medium | 2026-11-26 | 1 | 1 |
 | [bob-cli-qq.8](bob-cli-qq.8.md) | Real-Obsidian acceptance and screenshot review with the gate open | ✓ closed | medium | 2026-11-26 | 1 | 8 |
-| [bob-cli-qq.9](bob-cli-qq.9.md) | Switch cabinets on, docs, approved memory, and clean deploy | ✓ closed | medium | 2026-11-26 | 1 | 0 |
+| [bob-cli-qq.9](bob-cli-qq.9.md) | Switch cabinets on, docs, approved memory, and clean deploy | ✓ closed | medium | 2026-11-26 | 0 | 0 |
 
 ## Lineage
 
@@ -127,15 +158,13 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-qq.10.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.5/README.md) | [bob-cli-qq.10.5](bob-cli-qq.10.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.10.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.6/README.md) | [bob-cli-qq.10.6](bob-cli-qq.10.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-qq.10.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.land/README.md) | [bob-cli-qq.10](bob-cli-qq.10.md) | 1 |
-| [bbugyi200.apollo.bob-cli-qq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qq.2.md) | [bob-cli-qq.2](bob-cli-qq.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-qq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.2/README.md) | [bob-cli-qq.2](bob-cli-qq.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.3/README.md) | [bob-cli-qq.3](bob-cli-qq.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qq.4.md) | [bob-cli-qq.4](bob-cli-qq.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.5/README.md) | [bob-cli-qq.5](bob-cli-qq.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.6/README.md) | [bob-cli-qq.6](bob-cli-qq.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md) | [bob-cli-qq.7](bob-cli-qq.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-qq.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.8/README.md) | [bob-cli-qq.8](bob-cli-qq.8.md) | 8 |
-| [bbugyi200.apollo.bob-cli-qq.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.9/README.md) | [bob-cli-qq.9](bob-cli-qq.9.md) | 0 |
-| [bbugyi200.apollo.bob-cli-qq.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.land/README.md) | [bob-cli-qq](README.md) | 0 |
 
 ## Commits
 
@@ -172,28 +201,48 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-qp.land][1] | Check whether cabinets already knows about the atomicRanges console-error gap and stale ref gate keys in its runner | 2 |
-| read-by | [agent:bob-cli-qq.10.2][2] | Need parent plan path and design contract for reading-miss | 1 |
-| read-by | [agent:bob-cli-qq.10.6][3] | need parent plan path for memory drafts | 1 |
-| read-by | [agent:bob-cli-qq.5][4] | Need epic scope for phase qq.5 | 1 |
-| read-by | [agent:bob-cli-qq.7][5] | need epic scope and sibling repo info | 2 |
-| read-by | [agent:bob-cli-qq.8--3][6] | Confirm the parent bead scope and preserve its status as requested | 1 |
-| read-by | [agent:research.6o.cdx][7] | Inspect the active epic for independent link-walk research | 1 |
-| read-by | [agent:research.6o.cld][8] | Need to know the in-progress epic to plan parallel link-walk work | 1 |
-| read-by | [agent:research.6o.gem][9] | Understand bob-cli-qq epic scope and phases for parallel planning | 1 |
-| read-by | [agent:research.6o.grk][10] | Need the in-progress cabinets epic scope for parallel-work coordination | 1 |
-| read-by | [agent:research.6o.mus][11] | Research link-walk extension: understand in-progress cabinets epic scope for parallel-work assessment | 1 |
+| read-by | [agent:1hp--code][1] | Check whether the cabinets-chrome album Schema fold failure belongs on the Property Card Cabinets epic | 1 |
+| read-by | [agent:bob-cli-qp.land][2] | Check whether cabinets already knows about the atomicRanges console-error gap and stale ref gate keys in its runner | 2 |
+| read-by | [agent:bob-cli-qq.10.2][3] | Need parent plan path and design contract for reading-miss | 1 |
+| read-by | [agent:bob-cli-qq.10.6][4] | need parent plan path for memory drafts | 1 |
+| read-by | [agent:bob-cli-qq.10.land][5] | Need the parent link and its notes for landing | 1 |
+| read-by | [agent:bob-cli-qq.5][6] | Need epic scope for phase qq.5 | 1 |
+| read-by | [agent:bob-cli-qq.7][7] | need epic scope and sibling repo info | 2 |
+| read-by | [agent:bob-cli-qq.8--3][8] | Confirm the parent bead scope and preserve its status as requested | 1 |
+| read-by | [agent:bob-cli-ra.land][9] | Check whether the album Schema cabinets-chrome failure is causally linked to the cabinets epic | 2 |
+| read-by | [agent:bob-cli-rz.4][10] | Check whether the pre-existing Records/Outline/Find cabinet e2e failures are tracked | 2 |
+| read-by | [agent:bob-cli-rz.land][11] | Check whether the cabinets epic causally owns the navigation regression | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][12] | Check whether card recovery and drawer failures belong to active cabinet epic | 1 |
+| read-by | [agent:bob-cli-sa.land][13] | Check whether the in-progress Property Card Cabinets epic has open phases that still assume the old _ key grammar replaced by bob-cli-sa | 1 |
+| read-by | [agent:g7.f1--code][14] | Need epic status, notes, and parent landing blocker before implementing close | 2 |
+| read-by | [agent:research.6o.cdx][15] | Inspect the active epic for independent link-walk research | 1 |
+| read-by | [agent:research.6o.cld][16] | Need to know the in-progress epic to plan parallel link-walk work | 1 |
+| read-by | [agent:research.6o.gem][17] | Understand bob-cli-qq epic scope and phases for parallel planning | 1 |
+| read-by | [agent:research.6o.grk][18] | Need the in-progress cabinets epic scope for parallel-work coordination | 1 |
+| read-by | [agent:research.6o.mus][19] | Research link-walk extension: understand in-progress cabinets epic scope for parallel-work assessment | 1 |
+| read-by | [agent:research.6r.cld][20] | Check whether the Projects cabinet summary mislabel belongs to the cabinets epic | 1 |
+| read-by | [agent:research.6r.final][21] | Check whether the cabinets epic causally owns the newly verified cabinet bugs | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.5/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qq.8.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.cdx/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.cld/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.gem/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.grk/README.md
-[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1hp.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.5/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.7/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qq.8.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.land/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.land.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.g7.f1.md
+[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.cdx/README.md
+[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.cld/README.md
+[17]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.gem/README.md
+[18]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.grk/README.md
+[19]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.mus/README.md
+[20]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6r.cld/README.md
+[21]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6r.final/README.md
 
 <!-- sase:referenced-by:end -->

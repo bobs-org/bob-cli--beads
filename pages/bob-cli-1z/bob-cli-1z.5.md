@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [bob-cli-1z](README.md) / bob-cli-1z.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ir](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0ir.md) · **Assignee:** `bob-cli-1z.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ir](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0ir.md) · **Assignee:** `bob-cli-1z.5` · **Size:** medium
 **Created:** 2026-09-10 13:19:09 EDT · **Closed:** 2026-09-10 15:30:54 EDT
 **Plan:** [202609/capture\_task\_toggle.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_task_toggle.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-20][1] | proposing phase; its note records the judgment-call capture copy |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-20/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

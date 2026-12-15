@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j](README.md) / bob-cli-j.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.4` · **Size:** medium
 **Created:** 2026-08-13 20:32:35 EDT · **Closed:** 2026-08-13 22:12:25 EDT
 **Plan:** [202608/bob\_mac\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/bob_mac_capture.md)
 
@@ -32,4 +32,10 @@ feedback: wire submit and explicit clipboard-resolving preview through bob captu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-j.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.4/README.md) | [bob-cli-j.4](bob-cli-j.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-j.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.4/README.md) | [bob-cli-j.4](bob-cli-j.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@fba0ffe`](https://github.com/bobs-org/bob-mac-capture/commit/fba0ffeacf8e4603494dec2d842256581cfc424f) | feat(capture): wire capture submission through bob process with retry and notifications | [bob-cli-j.4](bob-cli-j.4.md) | 2026-08-13 22:25:49 EDT |

@@ -41,8 +41,10 @@ core: implement sections 3 and 4, including the lone-header grammar and editor m
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gj.2.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-gj.2.1.2][2] | Need core phase implementation details to build batch on top | 1 |
+| read-by | [agent:bob-cli-gj.land][3] | Recheck nested note-pull child notes and follow-ups before closing bob-cli-gj | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.2.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.2.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.land/README.md
 
 <!-- sase:referenced-by:end -->

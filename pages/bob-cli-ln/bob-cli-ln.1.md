@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ln](README.md) / bob-cli-ln.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e2.md) · **Assignee:** `bob-cli-ln.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e2` · **Assignee:** `bob-cli-ln.1` · **Size:** medium
 **Created:** 2026-11-14 16:33:03 EST · **Closed:** 2026-11-14 17:12:36 EST
 **Plan:** [202611/areas\_catalog.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/areas_catalog.md)
 
@@ -38,7 +38,9 @@ catalog-engine: add the AREAS region spec and the AfterSectionThenFirstH2 placem
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ln.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-ln.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ln.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
 
 <!-- sase:referenced-by:end -->

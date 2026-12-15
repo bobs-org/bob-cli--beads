@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.11` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.11` · **Size:** medium
 **Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 17:22:30 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -42,7 +42,9 @@ menu-bar-gaps: request and parse the [GAPS] token with fallbacks, add Gap Time t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.11][1] | Need the phase scope, notes, design file, and DECISIONS | 2 |
+| read-by | [agent:bob-cli-s8.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.11/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
 
 <!-- sase:referenced-by:end -->

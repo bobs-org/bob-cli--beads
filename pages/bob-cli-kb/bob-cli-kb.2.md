@@ -40,7 +40,11 @@ obsidian-e2e: add a CDP real-Obsidian e2e and its offline self-test, run it unde
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kb.2][1] | Checking whether this phase has prior notes or remaining work | 2 |
+| read-by | [agent:bob-cli-kb.land--2][2] | Need child notes for disposition | 1 |
+| read-by | [agent:bob-cli-ln.land][3] | Need the earlier transient Relation Chips click failure evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kb.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kb.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
 
 <!-- sase:referenced-by:end -->

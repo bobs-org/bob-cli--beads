@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-7x
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1k.linker.w0.md) · **Assignee:** `bob-cli-7x.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1k.linker.w0` · **Assignee:** `bob-cli-7x.land`
 **Created:** 2026-10-15 15:25:59 EDT · **Closed:** 2026-10-15 19:39:14 EDT
 **Plan:** [202610/bob\_ref\_rename.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_rename.md)
 
@@ -117,6 +117,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7x.4--3][1] | Confirm the parent epic remains open; the phase worker must not close ancestors | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7x.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7x.4.md
 
 <!-- sase:referenced-by:end -->

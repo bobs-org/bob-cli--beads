@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gb.4.1](bob-cli-gb.4.1.md) / bob-cli-gb.4.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-gb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gb.4.md) · **Assignee:** `bob-cli-gb.4.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-gb.4` · **Assignee:** `bob-cli-gb.4.1.2` · **Size:** medium
 **Created:** 2026-11-02 18:52:59 EST · **Closed:** 2026-11-02 22:16:59 EST
 **Plan:** [202611/gcal\_clock\_tags.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_clock_tags.md)
 
@@ -40,8 +40,10 @@ effective-clock-planning: reuse one HomeResolver for the command's clock work, r
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gb.4.1.2][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-gb.4.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-gb.land][3] | Check gcal child-epic descendants for follow-up notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.4.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.4.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.4.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.4.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -14,6 +14,7 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/command_mode_sequences.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-f1][2] | Epic that added the Chromium-only sequence DOM test in bf90ba0 |
 | related | file:explicit:a0f49d2561ee189f6902ef4a | attached via sase artifact create --bead |
 | related | file:explicit:c74e72c69664b05e05280be8 | attached via sase artifact create --bead |
 | related | file:explicit:e36d5e43c260c84cd22570ce | attached via sase artifact create --bead |
@@ -21,6 +22,7 @@
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/command_mode_sequences.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-f1/README.md
 
 <!-- sase:links:end -->
 

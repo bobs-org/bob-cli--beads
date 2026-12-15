@@ -19,12 +19,6 @@ editable-reinstall-overrides: resolve bob-cli-di in sase Justfile _install-venv/
 
 [2026-10-28T15:49:51Z · bob-cli-dp.3] Forwarded --set venv_dir and --set sase_core_dir through every nested just _core-overrides-arg in _setup/_install-venv/_setup-visual/_setup-demos/_setup-terminal-smoke. Isolated helper: --set sase_core_dir emits overrides, bare nested call is empty (published pin), SASE_CORE_WHEEL writes overrides into --set venv_dir. tests/test_justfile_sase_core_dir.py 31 passed in sase .venv (sase-core-rs 0.42.7 published, matches pyproject pin, no source stamp). Live repro: bare=[], forwarded and wheel emit --overrides. sase tool run check d6a84ef0ab38f1b655e7569a22f79be8: fmt/ruff/mypy passed; lint(symvision) failed on pre-existing _RecoveryAssessment private import, reproduced on clean HEAD. epic-symbols: none. Did not close parent bob-cli-dp or task bob-cli-di.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-dp.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dp.3/README.md) | [bob-cli-dp.3](bob-cli-dp.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

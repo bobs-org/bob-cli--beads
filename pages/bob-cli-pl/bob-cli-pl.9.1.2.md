@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-pl.9.1](bob-cli-pl.9.1.md) / bob-cli-pl.9.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.9.md) · **Assignee:** `bob-cli-pl.9.1.2` · **Size:** medium
-**Created:** 2026-11-25 19:49:46 EST
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.9` · **Assignee:** `bob-cli-pl.9.1.2` · **Size:** medium
+**Created:** 2026-11-25 19:49:46 EST · **Closed:** 2026-11-26 08:34:46 EST
 **Plan:** [202611/area\_project\_takeover.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_takeover.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:e85d653a52d90836c21d7b53 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -32,7 +32,7 @@ bank-arbitration: prove the bank anchor in real Obsidian, implement scope-local 
 ## Dependencies
 
 - **Depends on:** [bob-cli-pl.9.1.1](bob-cli-pl.9.1.1.md) ✓ · ⧖ 2026-11-25
-- **Blocks:** [bob-cli-pl.9.1.3](bob-cli-pl.9.1.3.md) ◐ · ⧖ 2026-11-25
+- **Blocks:** [bob-cli-pl.9.1.3](bob-cli-pl.9.1.3.md) ✓ · ⧖ 2026-11-25
 
 ## Agents
 
@@ -60,7 +60,15 @@ bank-arbitration: prove the bank anchor in real Obsidian, implement scope-local 
 | read-by | [agent:bob-cli-pl.9.1.2--9][1] | Need assigned phase requirements before deciding whether Athena failures are source defects | 1 |
 | read-by | [agent:bob-cli-pl.9.1.2--c][1] | Verify the assigned phase scope, previous notes, and recorded follow-ups before completing acceptance and closure | 1 |
 | read-by | [agent:bob-cli-pl.9.1.2--e][1] | Verify assigned scope, required acceptance and deployment gates, phase status, and phase-only leftovers before closure decision | 1 |
+| read-by | [agent:research.6h.cdx][2] | Check whether recent arbitration changes are completed or canceled | 1 |
+| read-by | [agent:research.6h.cld][3] | Determine which takeover sub-phases landed | 1 |
+| read-by | [agent:research.6h.gem][4] | Audit landed vs unfinished work for canceled epics pl and q6 | 1 |
+| read-by | [agent:research.6h.grk][5] | Check bank-arbitration child epic resolution and what code it landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.9.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pl.9.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
 
 <!-- sase:referenced-by:end -->

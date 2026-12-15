@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph.8.1](bob-cli-ph.8.1.md) / bob-cli-ph.8.1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ph.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.8.md) · **Assignee:** `bob-cli-ph.8.1.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ph.8` · **Assignee:** `bob-cli-ph.8.1.6` · **Size:** small
 **Created:** 2026-11-25 20:56:01 EST · **Closed:** 2026-11-26 03:20:54 EST
 **Plan:** [202611/finish\_mac\_true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_mac_true_case_drawers.md)
 
@@ -71,6 +71,6 @@ mac-acceptance: verify the integrated feature on exact-SHA macOS CI, publish the
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ph.8.1.land--4][1] | Land tale: need drawer test bead for screenshot refs | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.8.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.8.1.land.md
 
 <!-- sase:referenced-by:end -->

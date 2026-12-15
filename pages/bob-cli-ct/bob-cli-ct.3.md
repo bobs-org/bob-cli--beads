@@ -25,7 +25,7 @@
 | related | file:explicit:68a06d5d2a81c40e1cc9c3e1 | attached via sase artifact create --bead |
 | related | file:explicit:f5d0dfc8eb958481428715dc | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-cv/README.md
 
@@ -121,7 +121,9 @@ Prior close: 2026-10-27T00:28:07Z · done.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ct.3--2][1] | Confirm recovered phase scope and existing evidence before closing after final verification | 1 |
+| read-by | [agent:bob-cli-ct.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ct.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.land/README.md
 
 <!-- sase:referenced-by:end -->

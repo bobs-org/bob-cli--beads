@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-16](README.md) / bob-cli-16.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eb](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0eb.md) · **Assignee:** `bob-cli-16.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eb](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0eb.md) · **Assignee:** `bob-cli-16.3` · **Size:** small
 **Created:** 2026-08-26 10:04:14 EDT · **Closed:** 2026-08-26 11:17:57 EDT
 **Plan:** [202608/pomodoro\_bullet\_move.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/pomodoro_bullet_move.md)
 

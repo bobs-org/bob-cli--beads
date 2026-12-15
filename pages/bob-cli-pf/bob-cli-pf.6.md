@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf](README.md) / bob-cli-pf.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5v.linker.w0.md) · **Assignee:** `bob-cli-pf.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5v.linker.w0` · **Assignee:** `bob-cli-pf.6` · **Size:** large
 **Created:** 2026-11-22 14:35:12 EST · **Closed:** 2026-11-24 09:11:50 EST
 **Plan:** [202611/card\_owned\_frontmatter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/card_owned_frontmatter.md)
 
@@ -21,12 +21,6 @@ takeover: wires whole-container ownership into album, record, and intention card
 - **Depends on:** [bob-cli-pf.3](bob-cli-pf.3.md) ✓ · ⧖ 2026-11-22
 - **Depends on:** [bob-cli-pf.5](bob-cli-pf.5.md) ✓ · ⧖ 2026-11-22
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-pf.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.6.md) | [bob-cli-pf.6](bob-cli-pf.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,10 +29,12 @@ takeover: wires whole-container ownership into album, record, and intention card
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.6.1.1][1] | Need ancestor epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-pf.6.1.land][2] | Confirm the parent phase closed via delegated completion | 2 |
-| read-by | [agent:fx][3] | Assess pf.6 takeover progress and what pl depends on | 1 |
+| read-by | [agent:bob-cli-pf.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:fx][4] | Assess pf.6 takeover progress and what pl depends on | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.6.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.6.1.land/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.6.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.6.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
 
 <!-- sase:referenced-by:end -->

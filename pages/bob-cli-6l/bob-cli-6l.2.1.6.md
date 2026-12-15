@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l.2.1](bob-cli-6l.2.1.md) / bob-cli-6l.2.1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6l.2.md) · **Assignee:** `bob-cli-6l.2.1.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6l.2` · **Assignee:** `bob-cli-6l.2.1.6` · **Size:** medium
 **Created:** 2026-10-11 07:36:42 EDT · **Closed:** 2026-10-11 11:01:39 EDT
 **Plan:** [202610/daily\_stats\_engine.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats_engine.md)
 
@@ -42,6 +42,6 @@ integration: wire the completed components into compute(&StatsRequest), add the 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6l.2.1.6][1] | Need phase notes and remaining work before implementing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.2.1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.2.1.6/README.md
 
 <!-- sase:referenced-by:end -->

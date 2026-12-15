@@ -44,6 +44,7 @@ macos-symlink: Resolve bob-cli-n6 (note_catalog xlib tier and note_goto vault_ro
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-n7.land][1] | Need the child scope and notes | 1 |
 | read-by | [agent:bob-cli-n7.land--a][1] | Read all T4 phase notes and dispositions before closing the parent epic | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.land.md

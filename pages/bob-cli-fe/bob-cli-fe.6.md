@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fe](README.md) / bob-cli-fe.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c4.md) · **Assignee:** `bob-cli-fe.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c4` · **Assignee:** `bob-cli-fe.6` · **Size:** medium
 **Created:** 2026-11-01 16:00:43 EST · **Closed:** 2026-11-02 05:53:10 EST
 **Plan:** [202611/merged\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/merged_pomodoros.md)
 
@@ -22,12 +22,6 @@ obsidian-link-merge: copy the vectors, add the planLanding/mergeNames/shed mirro
 - **Depends on:** [bob-cli-fe.1](bob-cli-fe.1.md) ✓ · ⧖ 2026-11-01
 - **Blocks:** [bob-cli-fe.7](bob-cli-fe.7.md) ✓ · ⧖ 2026-11-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-fe.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fe.6.md) | [bob-cli-fe.6](bob-cli-fe.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,7 +29,9 @@ obsidian-link-merge: copy the vectors, add the planLanding/mergeNames/shed mirro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fe.6--8][1] | Need the phase scope, notes, decisions, and linked design before completing the assigned plugin phase | 3 |
+| read-by | [agent:bob-cli-fe.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fe.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fe.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fe.land/README.md
 
 <!-- sase:referenced-by:end -->

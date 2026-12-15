@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-w1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8n.plan.md) · **Assignee:** `bob-cli-w1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8n.plan` · **Assignee:** `bob-cli-w1.land`
 **Created:** 2026-12-08 14:29:05 EST · **Closed:** 2026-12-08 20:01:07 EST
 **Plan:** [202612/hide\_tag\_note\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md)
 
@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-w2][2] | Epic that built the shared #hide predicate and record-body hiding this extends |
 | related | [bead:bob-cli-w3][3] | Epic that writes the track tally segment and hidden_notes property these surfaces render |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/hide_tag_note_bullets.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-w2/README.md
@@ -119,8 +119,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.10--1][1] | Need hide-epic scope to attach pre-existing record #hide test failure | 1 |
 | read-by | [agent:bob-cli-w1.5--1][2] | Need epic phases to see who owns capture-language hide tests | 1 |
+| read-by | [agent:bob-cli-w1.land][3] | Need the parent link | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.10.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w1.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w0.10.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w1.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w1.land/README.md
 
 <!-- sase:referenced-by:end -->

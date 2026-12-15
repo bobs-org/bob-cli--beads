@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe.8](bob-cli-oe.8.md) / bob-cli-oe.8.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-oe.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.land.md) · **Assignee:** `bob-cli-oe.8.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-oe.land` · **Assignee:** `bob-cli-oe.8.2` · **Size:** medium
 **Created:** 2026-11-20 21:39:29 EST · **Closed:** 2026-11-21 07:56:31 EST
 **Plan:** [202611/successor\_jump\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_repairs.md)
 
@@ -46,6 +46,6 @@ nav-jump-repairs: in bob-navigation-hotkeys, fix the capsule icon and its traili
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.8.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.8.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oe.8.2/README.md
 
 <!-- sase:referenced-by:end -->

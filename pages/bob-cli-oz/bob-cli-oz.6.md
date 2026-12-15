@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oz](README.md) / bob-cli-oz.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ff](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ff.md) · **Assignee:** `bob-cli-oz.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ff` · **Assignee:** `bob-cli-oz.6` · **Size:** medium
 **Created:** 2026-11-21 17:39:52 EST · **Closed:** 2026-11-22 00:19:10 EST
 **Plan:** [202611/prompt\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prompt_task_links.md)
 
@@ -41,6 +41,6 @@ mac-pull-in-tasks: request -T in the Pull-In LINK band and render wikilink_task 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oz.6][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oz.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.6/README.md
 
 <!-- sase:referenced-by:end -->

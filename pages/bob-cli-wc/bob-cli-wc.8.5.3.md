@@ -23,18 +23,6 @@ mac-record-real-replies: in bob-mac-capture, restore the real exact-stem fixture
 
 - **Depends on:** [bob-cli-wc.8.5.1](bob-cli-wc.8.5.1.md) ✓ · ⧖ 2026-12-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md) | [bob-cli-wc.8.5.3](bob-cli-wc.8.5.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@2d41843`](https://github.com/bobs-org/bob-mac-capture/commit/2d41843ee1290a2c3e69c49f0bc0cc6721ea208b) | test(capture): prove record\_ref Return, comma, and A9 against real bob | [bob-cli-wc.8.5.3](bob-cli-wc.8.5.3.md) | 2026-12-10 03:43:57 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,10 +30,12 @@ mac-record-real-replies: in bob-mac-capture, restore the real exact-stem fixture
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.5.3--2][1] | Finish 8.5.3 after green macos-ci-check; need close-note context and existing notes | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread child phase notes before landing and ancestor review | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Verify Mac fixture and focused-test results before closing the epic | 2 |
+| read-by | [agent:bob-cli-wc.8.5.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][3] | Reread child phase notes before landing and ancestor review | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Verify Mac fixture and focused-test results before closing the epic | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

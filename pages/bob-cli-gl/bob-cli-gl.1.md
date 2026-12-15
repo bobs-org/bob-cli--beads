@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gl](README.md) / bob-cli-gl.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.35.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.35.linker.w0.md) · **Assignee:** `bob-cli-gl.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.35.linker.w0` · **Assignee:** `bob-cli-gl.1` · **Size:** medium
 **Created:** 2026-11-03 13:39:31 EST · **Closed:** 2026-11-03 13:56:07 EST
 **Plan:** [202611/capture\_move\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_move_bullets.md)
 
@@ -39,7 +39,9 @@ contract: Write the docs-first contract for move bullets in bob-cli `docs/`. Cov
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gl.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-gl.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gl.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gl.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gl.land/README.md
 
 <!-- sase:referenced-by:end -->

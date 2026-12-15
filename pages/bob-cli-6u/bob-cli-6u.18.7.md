@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u.18](bob-cli-6u.18.md) / bob-cli-6u.18.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6u.18.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.18.land.md) · **Assignee:** `bob-cli-6u.18.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6u.18.land` · **Assignee:** `bob-cli-6u.18.7.land`
 **Created:** 2026-10-12 20:32:25 EDT · **Closed:** 2026-10-12 23:21:23 EDT
 **Plan:** [202610/prj\_line\_blocking\_land\_audit\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_blocking_land_audit_fixes.md)
 
@@ -33,12 +33,6 @@ Every defect the bob-cli-6u.18 land audit found in the ^prj project-blocking fix
 
 [2026-10-13T03:21:23Z · bob-cli-6u.18.7.6.land] LAND CLOSE (2026-10-13): Rechecked after child `bob-cli-6u.18.7.6` closed. All five named phases of this plan (`cli-reconcile-projects`, `cli-capture`, `nav-fixes`, `cycler-blockid`, `rollout`) and child epic `.6` are closed. The previous land audit's remaining source gaps were finished in `.6` (PDR7 line-link warning, exact `^prj` close matching, capture JSON/human, configured-open `+`, PDB4/PDB6/CRLF, nav walk-through/reversal/wiring tests, cycler cross-note/Cancelled/transcluded recovery, host rollout). The last named fixture `resident_after_prj_before_fence_is_not_hidden_by_stale_fence_range` now inserts Depends-On after `^prj`; mutation using stale `context.is_resident` failed (`residents=[]`); restored production passed. `just check` ToolRun `dba32cc705a15d2ea4eafe67e4e4a728`: 2454 lib + 1414 CLI pass, only bob-cli-6m pair. Integration: no unrelated commits since `37c100f` / `f47be84`. Follow-ups stay as recorded: percent-listen = bob-cli-6m; declined reversal mint and path-keyed resident-edge filter. `sase bead epic-symbols bob-cli-6u.18.7` empty; no `just symvision` recipe. Mac remainder remains best-effort on `.6.4`. Honoured `direct_prj_link = raise`.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-6u.18.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.18.7.land.md) | [bob-cli-6u.18.7](bob-cli-6u.18.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -47,6 +41,6 @@ Every defect the bob-cli-6u.18 land audit found in the ^prj project-blocking fix
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6u.18.7.3][1] | Need epic DECISIONS and sibling phase status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.7.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.18.7.3/README.md
 
 <!-- sase:referenced-by:end -->

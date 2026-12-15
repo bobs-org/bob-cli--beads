@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [bob-cli-29](README.md) / bob-cli-29.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-29.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-29.land.md) · **Assignee:** `bob-cli-29.6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-29.land` · **Assignee:** `bob-cli-29.6.land`
 **Created:** 2026-09-28 09:06:29 EDT · **Closed:** 2026-09-28 10:18:51 EDT
 **Plan:** [202609/pomodoro\_close\_closeout.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_close_closeout.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/pomodoro_close_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_close_closeout.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -26,3 +40,15 @@ Close the gaps the bob-cli-29 land audit found. In bob-cli, `bob capture =x` and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--plans | [`bob-cli--plans@d5f9dd0`](https://github.com/bobs-org/bob-cli--plans/commit/d5f9dd094181919e279f40589d147d1c36163b52) | docs(plan): mark Pomodoro close epics done | [bob-cli-29.6](bob-cli-29.6.md) | 2026-09-28 10:20:42 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-29.6.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-29.6.land/README.md
+
+<!-- sase:referenced-by:end -->

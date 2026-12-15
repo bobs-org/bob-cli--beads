@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sr.5](bob-cli-sr.5.md) / bob-cli-sr.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-sr.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sr.5.md) · **Assignee:** `bob-cli-sr.5.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-sr.5` · **Assignee:** `bob-cli-sr.5.1.land`
 **Created:** 2026-12-01 14:36:27 EST · **Closed:** 2026-12-02 02:32:54 EST
 **Plan:** [202612/capture\_clip\_grammar\_41.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_grammar_41.md)
 
@@ -69,7 +69,7 @@ docs-check: FAILED (generated drift, exit 1) lint passes but generated drift fai
 | read-by | [agent:bob-cli-sr.5.1.2][1] | Need human-readable DECISIONS section from epic | 2 |
 | read-by | [agent:bob-cli-sr.5.1.5][2] | Need child epic scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.5.1.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.5.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.5.1.5/README.md
 
 <!-- sase:referenced-by:end -->

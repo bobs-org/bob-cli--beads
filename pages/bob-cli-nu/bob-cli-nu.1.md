@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nu](README.md) / bob-cli-nu.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5k.linker.w0.md) · **Assignee:** `bob-cli-nu.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5k.linker.w0` · **Assignee:** `bob-cli-nu.1` · **Size:** medium
 **Created:** 2026-11-20 05:59:33 EST · **Closed:** 2026-11-20 06:44:16 EST
 **Plan:** [202611/command\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/command_chips.md)
 
@@ -64,7 +64,7 @@ rename: move the copy-chip plugin to the id bob-chips. The phase includes a dual
 | read-by | [agent:bob-cli-nh.7.1.4][1] | Check whether the bob-chips rename phase handled plugins.sync config | 1 |
 | read-by | [agent:bob-cli-nu.1][2] | Need the assigned phase scope, recorded progress, parent decisions, and design file before continuing the work | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nh.7.1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nu.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nh.7.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nu.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -31,3 +31,15 @@ picker-links: read each linked task's streak from its own note and reuse the com
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@427f79c`](https://github.com/bobs-org/bob-plugins/commit/427f79c2566ccea68c6a9e0feda4c8e7cbd6c1bb) | feat(picker-links): add recommended roll for task-link picker sessions | [bob-cli-34.4](bob-cli-34.4.md) | 2026-10-01 01:25:11 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-34.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-34.4/README.md
+
+<!-- sase:referenced-by:end -->

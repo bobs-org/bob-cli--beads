@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ni](README.md) / bob-cli-ni.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5g.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5g.linker.w0.md) · **Assignee:** `bob-cli-ni.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5g.linker.w0` · **Assignee:** `bob-cli-ni.2` · **Size:** large
 **Created:** 2026-11-19 10:05:33 EST · **Closed:** 2026-11-19 12:07:06 EST
 **Plan:** [202611/copy\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/copy_chips.md)
 

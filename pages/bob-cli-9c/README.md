@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/ref_ingest_at_birth.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_ingest_at_birth.md
 
@@ -110,10 +110,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-9c.3][1] | Need parent epic scope and phase list | 1 |
-| read-by | [agent:bob-cli-9c.4][2] | epic context | 1 |
+| read-by | [agent:1da--code][1] | Need 9c rationale that scan holds lock so vault-sync cannot push a PDF without its ref note | 1 |
+| read-by | [agent:bob-cli-9c.3][2] | Need parent epic scope and phase list | 1 |
+| read-by | [agent:bob-cli-9c.4][3] | epic context | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9c.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9c.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1da.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9c.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9c.4/README.md
 
 <!-- sase:referenced-by:end -->

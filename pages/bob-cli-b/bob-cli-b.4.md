@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-b.4` · **Size:** medium
 **Created:** 2026-07-31 07:55:38 EDT · **Closed:** 2026-07-31 08:31:27 EDT
-**Plan:** [202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
+**Plan:** [plans:202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
 
 ## Description
 
@@ -17,4 +17,4 @@ ui: extend the chezmoi Hammerspoon capture panel with the @<route>^<id> marker f
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-b.3](bob-cli-b.3.md) ✓
+- **Depends on:** [bob-cli-b.3](bob-cli-b.3.md) ✓ · ⧖ 2026-07-31

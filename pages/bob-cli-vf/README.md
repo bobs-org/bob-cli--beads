@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-vf
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8a.plan.md) · **Assignee:** `bob-cli-vf.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8a.plan` · **Assignee:** `bob-cli-vf.land`
 **Created:** 2026-12-06 21:42:35 EST · **Closed:** 2026-12-07 12:01:56 EST
 **Plan:** [202612/highlights\_cmd\_s\_scoped\_ref\_scan.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/highlights_cmd_s_scoped_ref_scan.md)
 
@@ -62,7 +62,7 @@ No --epic-symbol entries. No parent_bead. No just symvision recipe. No --force.
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vf.1](bob-cli-vf.1.md) | Resolve reading-task parents lazily, once per scan | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-vf.2](bob-cli-vf.2.md) | Add a repeatable PDF selector to bob ref scan | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-vf.3](bob-cli-vf.3.md) | Scope the Highlights ⌘S scan to the saved PDF in Bob Mac Capture | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-vf.3](bob-cli-vf.3.md) | Scope the Highlights ⌘S scan to the saved PDF in Bob Mac Capture | ✓ closed | medium | 2026-12-06 | 0 | 0 |
 
 ## Lineage
 
@@ -84,8 +84,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md) | [bob-cli-vf.1](bob-cli-vf.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-vf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.2/README.md) | [bob-cli-vf.2](bob-cli-vf.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vf.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.3.md) | [bob-cli-vf.3](bob-cli-vf.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.land.md) | [bob-cli-vf](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-vf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vf.land.md) | [bob-cli-vf](README.md) | 2 |
 
 ## Commits
 
@@ -93,9 +92,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`e275350`](https://github.com/bobs-org/bob-cli/commit/e2753506169f2cede530e19dc1c2b1a4c6aaaad1) | feat(ref): add repeatable -p/--pdf selector to bob ref scan | [bob-cli-vf.2](bob-cli-vf.2.md) | 2026-12-07 06:09:25 EST |
 | bob-cli | [`95e6968`](https://github.com/bobs-org/bob-cli/commit/95e6968999f639b7490f39cea00f998339ab31b6) | perf(ref): resolve reading-task parents lazily, once per scan | [bob-cli-vf.1](bob-cli-vf.1.md) | 2026-12-07 06:49:45 EST |
-| bob-mac-capture | [`bob-mac-capture@5cdf149`](https://github.com/bobs-org/bob-mac-capture/commit/5cdf14906decf583bc3c9837dd0c1b52bc069ce8) | feat(mac-capture): scope Highlights Cmd-S scan to the saved PDF | [bob-cli-vf.3](bob-cli-vf.3.md) | 2026-12-07 07:01:00 EST |
 | bob-cli | [`011c2dc`](https://github.com/bobs-org/bob-cli/commit/011c2dc5443533dc11c9a64b524d1218553094fb) | fix(ref): isolate selected-PDF scans from xlib membership walks | [bob-cli-vf](README.md) | 2026-12-07 12:06:51 EST |
-| bob-mac-capture | [`bob-mac-capture@936179e`](https://github.com/bobs-org/bob-mac-capture/commit/936179e7d174c558a577b895f348fbb08dbd401c) | fix(mac-capture): settle held-save retries across deactivate races | [bob-cli-vf](README.md) | 2026-12-07 12:07:52 EST |
 | bob-cli--plans | [`bob-cli--plans@c9bbea6`](https://github.com/bobs-org/bob-cli--plans/commit/c9bbea6e7c814cd23944fe8119aaac5501049d08) | chore(plans): mark Highlights scoped-scan epic and landing done | [bob-cli-vf](README.md) | 2026-12-07 12:08:42 EST |
 
 <!-- sase:referenced-by:start -->
@@ -107,7 +104,7 @@ flowchart TD
 | read-by | [agent:bob-cli-s9.19.7.3.1.land][1] | Need the epic scope; its phases .1/.2 produced a compile break on master | 1 |
 | read-by | [agent:bob-cli-vf.1][2] | Check sibling phase status and epic notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s9.19.7.3.1.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vf.1/README.md
 
 <!-- sase:referenced-by:end -->

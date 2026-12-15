@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-t.4](bob-cli-t.4.md) / bob-cli-t.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-t.land.md) · **Assignee:** `bob-cli-t.4.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t.land.md) · **Assignee:** `bob-cli-t.4.1` · **Size:** small
 **Created:** 2026-08-15 11:31:15 EDT · **Closed:** 2026-08-15 11:35:58 EDT
 **Plan:** [202608/land\_multi\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/land_multi_capture.md)
 
@@ -19,7 +19,7 @@ restore_macos_test_compilation: resolve bob-cli-x by making pure indentation hel
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-t.4.3](bob-cli-t.4.3.md) ◐ · ⧖ 2026-08-15
+- **Blocks:** [bob-cli-t.4.3](bob-cli-t.4.3.md) ✓ · ⧖ 2026-08-15
 
 ## Agents
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e7](README.md) / bob-cli-e7.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b3.md) · **Assignee:** `bob-cli-e7.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b3` · **Assignee:** `bob-cli-e7.4` · **Size:** small
 **Created:** 2026-10-29 17:02:45 EDT · **Closed:** 2026-10-29 19:41:41 EDT
 **Plan:** [202610/wikilink\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/wikilink_task_picker.md)
 
@@ -30,3 +30,17 @@ mac-design-docs: in bob-mac-capture, render light/dark design fixtures of the ca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@8f303e2`](https://github.com/bobs-org/bob-mac-capture/commit/8f303e256852449df00ad06e4aab91c5cf8b6ea2) | feat(mac-capture): review Task Wikilink picker design and document it | [bob-cli-e7.4](bob-cli-e7.4.md) | 2026-10-29 19:43:28 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:163.f0--4][1] | closeout: verify phases closed | 1 |
+| read-by | [agent:bob-cli-e7.4][2] | check full details and child plan | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.163.f0.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e7.4/README.md
+
+<!-- sase:referenced-by:end -->

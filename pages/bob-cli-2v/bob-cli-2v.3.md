@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2v](README.md) / bob-cli-2v.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3j](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3j.md) · **Assignee:** `bob-cli-2v.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3j` · **Assignee:** `bob-cli-2v.3` · **Size:** medium
 **Created:** 2026-09-30 13:00:14 EDT · **Closed:** 2026-09-30 13:32:46 EDT
 **Plan:** [202609/task\_link\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_link_picker.md)
 
@@ -23,8 +23,14 @@ mac_core: in bob-mac-capture's CaptureCore, decode the new candidate fields and 
 
 - **Blocks:** [bob-cli-2v.5](bob-cli-2v.5.md) ✓ · ⧖ 2026-09-30
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-2v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2v.3.md) | [bob-cli-2v.3](bob-cli-2v.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2v.5][1] | Check mac_core completion evidence | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2v.5/README.md
+
+<!-- sase:referenced-by:end -->

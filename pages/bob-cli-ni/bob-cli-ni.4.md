@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ni](README.md) / bob-cli-ni.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5g.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5g.linker.w0.md) · **Assignee:** `bob-cli-ni.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5g.linker.w0` · **Assignee:** `bob-cli-ni.4` · **Size:** medium
 **Created:** 2026-11-19 10:05:34 EST · **Closed:** 2026-11-19 12:33:04 EST
 **Plan:** [202611/copy\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/copy_chips.md)
 
@@ -40,6 +40,6 @@ copycard: add a C row to the Mod+Y Copy card in Bob Navigation Hotkeys that copi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ni.4][1] | Need the phase scope, recorded notes, epic decisions, and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ni.4/README.md
 
 <!-- sase:referenced-by:end -->

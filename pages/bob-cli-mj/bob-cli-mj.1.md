@@ -40,7 +40,9 @@ cli-video: add AttachmentKind::Video (mp4 mov webm mkv) copied to vid/ and embed
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mj.1][1] | Confirm phase closed after final submit | 2 |
+| read-by | [agent:bob-cli-mj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -16,12 +16,6 @@ bob-layer: add the masthead from frontmatter and the ^prj line, status rows and 
 - **Depends on:** [bob-cli-87.2](bob-cli-87.2.md) ✓ · ⧖ 2026-10-16
 - **Blocks:** [bob-cli-87.5](bob-cli-87.5.md) ✓ · ⧖ 2026-10-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-87.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-87.3.md) | [bob-cli-87.3](bob-cli-87.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

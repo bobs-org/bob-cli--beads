@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j9](README.md) / bob-cli-j9.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3y.linker.w0.md) · **Assignee:** `bob-cli-j9.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3y.linker.w0` · **Assignee:** `bob-cli-j9.4` · **Size:** medium
 **Created:** 2026-11-09 12:18:38 EST · **Closed:** 2026-11-09 16:11:16 EST
 **Plan:** [202611/capture\_alias\_typing\_tips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_alias_typing_tips.md)
 
@@ -45,7 +45,9 @@ mac-picker-tips: widen the trigger to ^ : + ~ & *, admit tips in the picker's fi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j9.4][1] | Need the phase scope, prior notes, DECISIONS, and design file before implementing this assigned bead | 1 |
+| read-by | [agent:bob-cli-j9.land--2][2] | Confirm phase/task status, descendants, and notes for bob-cli-j9 closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j9.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j9.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j9.land.md
 
 <!-- sase:referenced-by:end -->

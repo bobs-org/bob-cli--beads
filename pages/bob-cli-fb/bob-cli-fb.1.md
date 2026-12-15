@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fb](README.md) / bob-cli-fb.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bz.md) · **Assignee:** `bob-cli-fb.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bz` · **Assignee:** `bob-cli-fb.1` · **Size:** medium
 **Created:** 2026-11-01 12:29:36 EST · **Closed:** 2026-11-01 12:48:29 EST
 **Plan:** [202611/leaf\_project\_keep\_moving\_offers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/leaf_project_keep_moving_offers.md)
 
@@ -41,6 +41,6 @@ contract: pin the leaf-project definition, the keep_moving trigger, rule, report
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fb.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fb.1/README.md
 
 <!-- sase:referenced-by:end -->

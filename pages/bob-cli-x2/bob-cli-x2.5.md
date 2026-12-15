@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-x2](README.md) / bob-cli-x2.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.91.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.91.plan.md) · **Assignee:** `bob-cli-x2.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.91.plan` · **Assignee:** `bob-cli-x2.5` · **Size:** small
 **Created:** 2026-12-11 11:58:27 EST · **Closed:** 2026-12-11 14:49:47 EST
 **Plan:** [202612/agent\_signed\_record\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_signed_record_notes.md)
 
@@ -45,7 +45,9 @@ rollout: add the `agent.name_env` block to the chezmoi-managed bob config, smoke
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-x2.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-x2.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x2.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x2.land/README.md
 
 <!-- sase:referenced-by:end -->

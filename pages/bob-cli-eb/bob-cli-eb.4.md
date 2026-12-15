@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-eb](README.md) / bob-cli-eb.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2u.linker.w0.md) · **Assignee:** `bob-cli-eb.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2u.linker.w0` · **Assignee:** `bob-cli-eb.4` · **Size:** medium
 **Created:** 2026-10-29 20:03:07 EDT · **Closed:** 2026-10-30 00:53:01 EDT
 **Plan:** [202610/ref\_table\_layout\_for\_highlights.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md)
 
@@ -44,6 +44,6 @@ web-clip: carry the table settings in the adapter request, rewrite prose tables 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-eb.4--4][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-eb.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.4.md
 
 <!-- sase:referenced-by:end -->

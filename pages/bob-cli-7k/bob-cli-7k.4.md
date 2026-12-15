@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7k](README.md) / bob-cli-7k.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.19.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.19.linker.w0.md) · **Assignee:** `bob-cli-7k.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.19.linker.w0` · **Assignee:** `bob-cli-7k.4` · **Size:** medium
 **Created:** 2026-10-14 09:32:31 EDT · **Closed:** 2026-10-14 11:01:27 EDT
 **Plan:** [202610/refs\_ctrl\_y\_copy\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/refs_ctrl_y_copy_card.md)
 
@@ -43,6 +43,6 @@ refs-copy-integration: route ⌃Y and every card key, own the card lifecycle in 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7k.4--6][1] | Review phase scope, design, prior notes, and current follow-up before closing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7k.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7k.4.md
 
 <!-- sase:referenced-by:end -->

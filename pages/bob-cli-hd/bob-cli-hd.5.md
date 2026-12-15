@@ -38,8 +38,12 @@ bob-writers: run the applier over every entry that a capture batch, `bob task ca
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-hd.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-hc.land][1] | Check whether the parallel epic's agents saw the plan/task_move test failures found while landing bob-cli-hc | 1 |
+| read-by | [agent:bob-cli-hd.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-hd.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
 
 <!-- sase:referenced-by:end -->

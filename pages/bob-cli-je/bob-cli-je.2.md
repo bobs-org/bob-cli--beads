@@ -40,7 +40,9 @@ nav-copy: change the Links-stage consequence strip to copies N notes, update tes
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-je.2][1] | Need the phase scope, design file, and prior work notes | 1 |
+| read-by | [agent:bob-cli-kc.1][2] | Need stylesheet contract follow-up citation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-je.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kc.1/README.md
 
 <!-- sase:referenced-by:end -->

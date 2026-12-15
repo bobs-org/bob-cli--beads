@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/relation_pipe_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-al][2] | Found during aj landing; same relation-card file, separate pre-existing suggestion race |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_pipe_card.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-al/README.md
@@ -80,8 +80,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.29.final][1] | Check whether the relation-card truncation bug falls in this epic's scope | 1 |
+| read-by | [agent:9x][1] | Context on the prior relation epic for the bob-cli-am critique | 1 |
+| read-by | [agent:research.29.final][2] | Check whether the relation-card truncation bug falls in this epic's scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.29.final/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.9x/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.29.final/README.md
 
 <!-- sase:referenced-by:end -->

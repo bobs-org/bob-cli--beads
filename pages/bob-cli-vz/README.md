@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-vz
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i4.md) · **Assignee:** `bob-cli-vz.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.i4` · **Assignee:** `bob-cli-vz.land`
 **Created:** 2026-12-08 11:09:01 EST · **Closed:** 2026-12-09 04:17:13 EST
 **Plan:** [202612/capture\_panel\_keep\_mark.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_keep_mark.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_panel_keep_mark.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_keep_mark.md
 
@@ -40,9 +40,9 @@ The Mac capture panel shows a gold Keep bulb with a count in exactly the cases, 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-vz.1](bob-cli-vz.1.md) | bob computes keep.indicator with conformance vectors | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.2](bob-cli-vz.2.md) | Pin the Obsidian footer's Keep segment to K1-K14 | ✓ closed | small | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.3](bob-cli-vz.3.md) | Keep status decode, client, policy, tone, and presentation (CaptureCore) | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ✓ closed | medium | 2026-12-08 | 1 | 9 |
+| [bob-cli-vz.2](bob-cli-vz.2.md) | Pin the Obsidian footer's Keep segment to K1-K14 | ✓ closed | small | 2026-12-08 | 0 | 0 |
+| [bob-cli-vz.3](bob-cli-vz.3.md) | Keep status decode, client, policy, tone, and presentation (CaptureCore) | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [bob-cli-vz.4](bob-cli-vz.4.md) | KeepStatusStore, the Keep mark view, Settings, and docs (BobMacCapture) | ✓ closed | medium | 2026-12-08 | 0 | 0 |
 
 ## Lineage
 
@@ -67,30 +67,13 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-vz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md) | [bob-cli-vz.1](bob-cli-vz.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.2/README.md) | [bob-cli-vz.2](bob-cli-vz.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.3.md) | [bob-cli-vz.3](bob-cli-vz.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-vz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.4.md) | [bob-cli-vz.4](bob-cli-vz.4.md) | 9 |
-| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 4 |
+| [bbugyi200.apollo.bob-cli-vz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md) | [bob-cli-vz](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`880368e`](https://github.com/bobs-org/bob-cli/commit/880368ed97e37195524fcdffedb7429dd7dd2e28) | feat(gkeep): add keep.indicator to status JSON | [bob-cli-vz.1](bob-cli-vz.1.md) | 2026-12-08 11:54:53 EST |
-| bob-mac-capture | [`bob-mac-capture@de1b652`](https://github.com/bobs-org/bob-mac-capture/commit/de1b652684a429250a94d6cee19b7b5d0ae9c8c5) | feat(mac-capture): Keep status decode, client lane, policy, tone, and presentation | [bob-cli-vz.3](bob-cli-vz.3.md) | 2026-12-08 12:36:45 EST |
-| bob-plugins | [`bob-plugins@ed12f37`](https://github.com/bobs-org/bob-plugins/commit/ed12f37b020cf90eba9c59276aedf4c4c32420dd) | fix(ledger-tools): pin Keep footer to K1-K14 vectors | [bob-cli-vz.2](bob-cli-vz.2.md) | 2026-12-08 12:38:21 EST |
-| bob-mac-capture | [`bob-mac-capture@7418f43`](https://github.com/bobs-org/bob-mac-capture/commit/7418f43ab4fc2cbdc3076ea02fc216e5b3fbf3d1) | feat(mac-capture): add Keep status store and title-row mark | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 13:59:22 EST |
-| bob-mac-capture | [`bob-mac-capture@d40eb22`](https://github.com/bobs-org/bob-mac-capture/commit/d40eb224b8b0425a1338a6ce2247cb62b6d2523e) | fix(capture): handle copy follow-ups in task ID prompt | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 14:19:29 EST |
-| bob-mac-capture | [`bob-mac-capture@412c04b`](https://github.com/bobs-org/bob-mac-capture/commit/412c04b59e329e3a4162fa7c45e0db345a559f4d) | test(mac-capture): fix picker context argument order | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 15:02:29 EST |
-| bob-mac-capture | [`bob-mac-capture@4a40773`](https://github.com/bobs-org/bob-mac-capture/commit/4a407736d3eb59beeafb6590b84adbc04b5a8a4d) | fix(mac-capture): clear stale Keep status after unchanged refresh | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 17:25:55 EST |
-| bob-mac-capture | [`bob-mac-capture@aa85a09`](https://github.com/bobs-org/bob-mac-capture/commit/aa85a096421f09aa289781d0272f7db4d1c530f7) | test(capture): select idless move row in copy intent test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 19:11:35 EST |
-| bob-mac-capture | [`bob-mac-capture@35735dd`](https://github.com/bobs-org/bob-mac-capture/commit/35735dd420486329b87e6512893159affe4dde11) | test(capture): select idless move row after card opens | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 19:54:33 EST |
-| bob-mac-capture | [`bob-mac-capture@d749495`](https://github.com/bobs-org/bob-mac-capture/commit/d7494956143743d433e1f88001cb05c6896cfb3a) | test(capture): await compatibility probe in pull-in test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 21:43:51 EST |
-| bob-mac-capture | [`bob-mac-capture@5af3e78`](https://github.com/bobs-org/bob-mac-capture/commit/5af3e78d14d30ffce538abf536cf23d35e2291a9) | test(capture): stabilize relation rewrite timeout test | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-08 23:17:19 EST |
-| bob-mac-capture | [`bob-mac-capture@3ab49ed`](https://github.com/bobs-org/bob-mac-capture/commit/3ab49ed962c684e93a08b705fabbada8cf47dc67) | test(capture): make relation label race test deterministic | [bob-cli-vz.4](bob-cli-vz.4.md) | 2026-12-09 00:46:05 EST |
-| bob-mac-capture | [`bob-mac-capture@ab6dc1c`](https://github.com/bobs-org/bob-mac-capture/commit/ab6dc1cb34b5443de60e535a83211ec17edefd3c) | fix(mac-capture): finish Keep mark styling, read-day validity, presence gating, typed errors | [bob-cli-vz](README.md) | 2026-12-09 02:41:21 EST |
-| bob-mac-capture | [`bob-mac-capture@e108b42`](https://github.com/bobs-org/bob-mac-capture/commit/e108b4219506d1a5dc2a19afc69366b930ec4137) | fix(mac-capture): close Keep presentation test class brace | [bob-cli-vz](README.md) | 2026-12-09 03:00:18 EST |
-| bob-mac-capture | [`bob-mac-capture@80f97e5`](https://github.com/bobs-org/bob-mac-capture/commit/80f97e5868fc743affc96f00fedd7f56b5a09b81) | fix(mac-capture): drive Keep visibleTimer tests while visible | [bob-cli-vz](README.md) | 2026-12-09 03:35:27 EST |
 | bob-cli--plans | [`bob-cli--plans@d2bc10f`](https://github.com/bobs-org/bob-cli--plans/commit/d2bc10f5e3e4879a50d5e89927af63e860c83795) | docs(plans): mark capture\_panel\_keep\_mark done after green Keep CI | [bob-cli-vz](README.md) | 2026-12-09 04:18:24 EST |
 
 <!-- sase:referenced-by:start -->
@@ -102,8 +85,9 @@ flowchart TD
 | read-by | [agent:bob-cli-vz.1][1] | Need parent epic DECISIONS, notes, and whether earlier work landed | 1 |
 | read-by | [agent:bob-cli-vz.land--1][2] | closeout: check parent null and symbols | 3 |
 | read-by | [agent:bob-cli-vz.land--2][2] | closeout verification: check phases descendants parent | 2 |
+| read-by | [agent:bob-cli-vz.land--3][2] | confirm parent null after close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vz.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vz.land.md
 
 <!-- sase:referenced-by:end -->

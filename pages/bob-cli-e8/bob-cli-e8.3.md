@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e8](README.md) / bob-cli-e8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2v.linker.w0.md) · **Assignee:** `bob-cli-e8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2v.linker.w0` · **Assignee:** `bob-cli-e8.3` · **Size:** medium
 **Created:** 2026-10-29 17:20:21 EDT · **Closed:** 2026-10-29 21:42:36 EDT
 **Plan:** [202610/inline\_task\_mentions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inline_task_mentions.md)
 
@@ -42,7 +42,9 @@ cli-reconcile: fold mention pairs into reconcile_relation_lines with precedence,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e8.3][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-e8.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.4.1](bob-cli-pf.4.1.md) / bob-cli-pf.4.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.4.md) · **Assignee:** `bob-cli-pf.4.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.4` · **Assignee:** `bob-cli-pf.4.1.1` · **Size:** medium
 **Created:** 2026-11-22 23:01:42 EST · **Closed:** 2026-11-22 23:25:15 EST
 **Plan:** [202611/property\_editor\_core.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_editor_core.md)
 
@@ -41,8 +41,10 @@ props-runtime: implement the props v1 client, guarded session, bounded per-path 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.4.1.1][1] | Need the phase scope, design file, and DECISIONS before closing | 5 |
 | read-by | [agent:bob-cli-pf.4.1.2][2] | Need prior phase evidence to avoid redoing landed work | 1 |
+| read-by | [agent:bob-cli-pf.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.4.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.4.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.4.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.4.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
 
 <!-- sase:referenced-by:end -->

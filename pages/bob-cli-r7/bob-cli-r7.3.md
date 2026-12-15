@@ -40,8 +40,14 @@ frees-marks-budget: replace the single cold CPU sample in the bob-plugins frees-
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-r7.3][1] | Confirm phase close landed | 2 |
+| read-by | [agent:bob-cli-qj.5.1.7--1][1] | Check whether an existing bead already tracks the clean-base snooze model vector failure | 1 |
+| read-by | [agent:bob-cli-qj.5.1.land][2] | Need the candidate report for snooze-add-resnooze postimage mismatch | 2 |
+| read-by | [agent:bob-cli-r7.3][3] | Confirm phase close landed | 2 |
+| read-by | [agent:bob-cli-r7.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-r7.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qj.5.1.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.5.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-r7.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r7.land.md
 
 <!-- sase:referenced-by:end -->

@@ -21,9 +21,3 @@ vault-backfill: add [root:: gtd_daily] to the daily template and, per the backfi
 
 - **Depends on:** [bob-cli-e2.1](bob-cli-e2.1.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [bob-cli-e2.4](bob-cli-e2.4.md) ✓ · ⧖ 2026-10-28
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-e2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e2.3/README.md) | [bob-cli-e2.3](bob-cli-e2.3.md) | 0 |

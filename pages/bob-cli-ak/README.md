@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ak
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.28.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.28.linker.w0.md) · **Assignee:** `bob-cli-ak.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.28.linker.w0` · **Assignee:** `bob-cli-ak.land`
 **Created:** 2026-10-21 08:49:59 EDT · **Closed:** 2026-10-21 10:53:26 EDT
 **Plan:** [202610/gtd\_checklist\_glyphs\_and\_recurrence\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_checklist_glyphs_and_recurrence_marks.md)
 
@@ -95,7 +95,7 @@ flowchart TD
 | read-by | [agent:bob-cli-ak.1--1][1] | Need epic decisions and prior phase notes before closing | 1 |
 | read-by | [agent:bob-cli-ak.2][2] | parent epic scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ak.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ak.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ak.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ak.2/README.md
 
 <!-- sase:referenced-by:end -->

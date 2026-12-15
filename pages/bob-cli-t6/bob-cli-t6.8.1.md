@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/areas_reroot.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/areas_reroot.md
 
@@ -82,9 +82,11 @@ All required phase triage is recorded here alongside the prior landing review: .
 | read-by | [agent:bob-cli-t6.8.1.1][1] | need parent epic scope | 1 |
 | read-by | [agent:bob-cli-t6.8.1.2][2] | Need parent epic status and sibling phase progress | 1 |
 | read-by | [agent:bob-cli-t6.8.1.land--1][3] | Verify child epic closure and its detailed final verification note | 2 |
+| read-by | [agent:bob-cli-t6.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

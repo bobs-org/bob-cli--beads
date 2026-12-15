@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bj](README.md) / bob-cli-bj.12
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-bj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bj.land.md) · **Assignee:** `bob-cli-bj.12.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-bj.land` · **Assignee:** `bob-cli-bj.12.land`
 **Created:** 2026-10-24 20:05:46 EDT · **Closed:** 2026-10-24 20:55:13 EDT
 **Plan:** [202610/relation\_label\_vocabulary\_landing\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary_landing_repairs.md)
 
@@ -67,7 +67,7 @@ epic-symbols clean for bob-cli-bj.12 and bob-cli-bj; bob-cli justfile has no sym
 | read-by | [agent:bob-cli-bj.12.1][1] | Need epic decisions and plan context | 1 |
 | read-by | [agent:bob-cli-bj.12.2][2] | Need epic DECISIONS and scope for phase 12.2 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.12.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.12.2/README.md
 
 <!-- sase:referenced-by:end -->

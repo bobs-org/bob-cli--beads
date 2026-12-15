@@ -23,12 +23,6 @@ birth: every books reference is born with a settled book_<id> project, chained #
 - **Blocks:** [bob-cli-wa.5](bob-cli-wa.5.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-wa.6](bob-cli-wa.6.md) ✓ · ⧖ 2026-12-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.2.md) | [bob-cli-wa.2](bob-cli-wa.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

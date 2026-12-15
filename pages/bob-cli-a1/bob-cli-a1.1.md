@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a1](README.md) / bob-cli-a1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.26.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.26.linker.w0.md) · **Assignee:** `bob-cli-a1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.26.linker.w0` · **Assignee:** `bob-cli-a1.1` · **Size:** medium
 **Created:** 2026-10-20 09:07:41 EDT · **Closed:** 2026-10-20 09:19:48 EDT
 **Plan:** [202610/z\_image\_zoom.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/z_image_zoom.md)
 
@@ -44,7 +44,7 @@ target: add the bob-navigation-hotkeys image-zoom mixin fragment that finds embe
 | read-by | [agent:bob-cli-a1.1][1] | Need the phase scope and design file | 4 |
 | read-by | [agent:bob-cli-a1.2][2] | See how target phase recorded the skipped memory follow-up | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a1.2/README.md
 
 <!-- sase:referenced-by:end -->

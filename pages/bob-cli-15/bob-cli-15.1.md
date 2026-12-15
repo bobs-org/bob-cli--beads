@@ -18,9 +18,3 @@ triage: reclaim immediate headroom on the 100%-full RAID array by clearing inter
 ## Dependencies
 
 - **Blocks:** [bob-cli-15.5](bob-cli-15.5.md) ✓ · ⧖ 2026-08-26
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-15.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15.1/README.md) | [bob-cli-15.1](bob-cli-15.1.md) | 0 |

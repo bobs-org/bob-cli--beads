@@ -42,7 +42,9 @@ bob: add the -C/--closed-tasks flag and append newest-first closed rows from the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h3.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-h3.land--1][2] | Need reviewed epic scope, phase proposals, and final closeout evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h3.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h3.land.md
 
 <!-- sase:referenced-by:end -->

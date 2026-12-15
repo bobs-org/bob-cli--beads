@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-48
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.07.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.07.linker.w1.md) · **Assignee:** `bob-cli-48.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.07.linker.w1` · **Assignee:** `bob-cli-48.land`
 **Created:** 2026-10-04 09:05:22 EDT · **Closed:** 2026-10-04 11:43:50 EDT
 **Plan:** [202610/gtd\_pre\_post\_review\_tiers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_pre_post_review_tiers.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/gtd_pre_post_review_tiers.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_pre_post_review_tiers.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -78,3 +92,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@252ec0e`](https://github.com/bobs-org/bob-plugins/commit/252ec0ecbd59fd604cbfa0f76b88e60219d9cc91) | feat(navigation): teach PRE/POST review walk complete-and-advance | [bob-cli-48.5](bob-cli-48.5.md) | 2026-10-04 11:08:45 EDT |
 | bob-cli | [`b1e8d30`](https://github.com/bobs-org/bob-cli/commit/b1e8d30e92270986672b8e7e89055f56e1382eeb) | docs(freshness): rewrite morning ritual for PRE/POST closeout | [bob-cli-48.6](bob-cli-48.6.md) | 2026-10-04 11:30:38 EDT |
 | bob-cli--plans | [`bob-cli--plans@23d1b79`](https://github.com/bobs-org/bob-cli--plans/commit/23d1b790081ec34c04aaa573673fbeea63a235cd) | chore(plans): mark gtd\_pre\_post\_review\_tiers done after bob-cli-48 lands | [bob-cli-48](README.md) | 2026-10-04 11:44:37 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-48.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.land/README.md
+
+<!-- sase:referenced-by:end -->

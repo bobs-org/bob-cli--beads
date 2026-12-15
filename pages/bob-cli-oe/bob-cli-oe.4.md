@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe](README.md) / bob-cli-oe.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5m.linker.w0.md) · **Assignee:** `bob-cli-oe.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5m.linker.w0` · **Assignee:** `bob-cli-oe.4` · **Size:** medium
 **Created:** 2026-11-20 17:03:14 EST · **Closed:** 2026-11-20 18:51:31 EST
 **Plan:** [202611/successor\_jump\_pin.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_pin.md)
 
@@ -44,6 +44,6 @@ cycler-jump-close: offer the pin only when the caller can honor it; keep `jump` 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.4--2][1] | Inspect oe.4 phase scope to judge perf failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oe.4.md
 
 <!-- sase:referenced-by:end -->

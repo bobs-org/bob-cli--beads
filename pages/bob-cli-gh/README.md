@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-gp][2] | Proposed by bob-cli-gh.9 rollout; uses bob periods brief/draft and the v1 agent callouts |
 | related | [bead:bob-cli-gq][3] | Proposed by bob-cli-gh.9 rollout; extends bob periods migrate beyond the ISO-2026 tree |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/period_notes_and_stats_strips.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-gp/README.md
@@ -151,9 +151,11 @@ flowchart TD
 | read-by | [agent:bob-cli-gh.2][1] | Need epic scope and plan linkage | 1 |
 | read-by | [agent:bob-cli-gh.9][2] | epic context for phase 9 | 1 |
 | read-by | [agent:bob-cli-gh.land][3] | Need the parent link after close | 2 |
+| read-by | [agent:bob-cli-gr.land][4] | Check periods epic status: brief defects trace to its brief.rs | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gh.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gh.9/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gh.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gr.land/README.md
 
 <!-- sase:referenced-by:end -->

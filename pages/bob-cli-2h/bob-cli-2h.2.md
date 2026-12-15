@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2h](README.md) / bob-cli-2h.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.31](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.31.md) · **Assignee:** `bob-cli-2h.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.31` · **Assignee:** `bob-cli-2h.2` · **Size:** medium
 **Created:** 2026-09-29 09:43:07 EDT · **Closed:** 2026-09-29 10:00:55 EDT
 **Plan:** [202609/mac\_block\_id\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_block_id_picker.md)
 
@@ -25,4 +25,22 @@ picker-generalize: refactor the `^` picker's presentation types, model state mac
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2h.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2h.2/README.md) | [bob-cli-2h.2](bob-cli-2h.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2h.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2h.2/README.md) | [bob-cli-2h.2](bob-cli-2h.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8203872`](https://github.com/bobs-org/bob-mac-capture/commit/8203872514ec9e0e33b5b8b7a31becdf6c4291d6) | refactor(capture): make active task picker source-agnostic CapturePicker building blocks | [bob-cli-2h.2](bob-cli-2h.2.md) | 2026-09-29 10:03:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2h.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2h.2/README.md
+
+<!-- sase:referenced-by:end -->

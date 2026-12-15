@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ln](README.md) / bob-cli-ln.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e2.md) · **Assignee:** `bob-cli-ln.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e2` · **Assignee:** `bob-cli-ln.5` · **Size:** medium
 **Created:** 2026-11-14 16:33:04 EST · **Closed:** 2026-11-15 06:07:07 EST
 **Plan:** [202611/areas\_catalog.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/areas_catalog.md)
 
@@ -51,8 +51,11 @@ areas-card: in bob-plugins, add the display-only `[!areas]` card - report servic
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ln.5][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-ln.5--2][1] | Need the phase scope, epic decisions, design file, and prior notes before closing | 1 |
+| read-by | [agent:bob-cli-ln.5--2][2] | Need the phase scope, epic decisions, design file, and prior notes before closing | 1 |
+| read-by | [agent:bob-cli-ln.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ln.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ln.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
 
 <!-- sase:referenced-by:end -->

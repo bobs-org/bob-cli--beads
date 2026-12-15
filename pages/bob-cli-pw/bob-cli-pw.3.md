@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw](README.md) / bob-cli-pw.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.65.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.65.linker.w0.md) · **Assignee:** `bob-cli-pw.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.65.linker.w0` · **Assignee:** `bob-cli-pw.3` · **Size:** medium
 **Created:** 2026-11-24 10:38:46 EST · **Closed:** 2026-11-24 14:44:10 EST
 **Plan:** [202611/meeting\_notes\_event\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/meeting_notes_event_refs.md)
 
@@ -17,7 +17,7 @@
 | related | file:explicit:e2f35a8b6d3bd8b7f9d9a737 | attached via sase artifact create --bead |
 | related | file:explicit:f2d39d019595790f65456db8 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -55,7 +55,9 @@ dossier-print: a meeting print profile beside the note-snapshot profile (shared 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.3][1] | Need the phase scope, design file, notes, and DECISIONS | 2 |
+| read-by | [agent:bob-cli-q4.3--1][2] | Check whether this bead already tracks the clean-base xelatex failure from just check | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q4.3.md
 
 <!-- sase:referenced-by:end -->

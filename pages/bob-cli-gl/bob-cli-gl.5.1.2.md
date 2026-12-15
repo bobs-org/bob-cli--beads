@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gl.5.1](bob-cli-gl.5.1.md) / bob-cli-gl.5.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-gl.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gl.5.md) · **Assignee:** `bob-cli-gl.5.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-gl.5` · **Assignee:** `bob-cli-gl.5.1.2` · **Size:** medium
 **Created:** 2026-11-03 16:14:53 EST · **Closed:** 2026-11-03 19:12:29 EST
 **Plan:** [202611/capture\_move\_execution.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_move_execution.md)
 
@@ -43,9 +43,11 @@ move_links_offers: Execute colon moves and selected moved offers through existin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gl.5.1.2--1][1] | Confirm closed bead needs no reopen after known base failure | 2 |
-| read-by | [agent:bob-cli-go.4.1.1--2][2] | Check whether the catalog shape count mismatch is already tracked | 1 |
+| read-by | [agent:bob-cli-gl.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-go.4.1.1--2][3] | Check whether the catalog shape count mismatch is already tracked | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gl.5.1.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gl.5.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gl.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.1.md
 
 <!-- sase:referenced-by:end -->

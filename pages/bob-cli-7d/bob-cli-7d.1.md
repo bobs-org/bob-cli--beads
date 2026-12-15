@@ -40,7 +40,9 @@ cli-goto: add the whole-draft `/query` claim (parse need `task_goto`, capture re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7d.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-7d.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.land/README.md
 
 <!-- sase:referenced-by:end -->

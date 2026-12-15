@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qp](README.md) / bob-cli-qp.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6l.linker.w0.md) · **Assignee:** `bob-cli-qp.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6l.linker.w0` · **Assignee:** `bob-cli-qp.2` · **Size:** medium
 **Created:** 2026-11-26 14:22:07 EST · **Closed:** 2026-11-26 14:50:50 EST
 **Plan:** [202611/ref\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_cards.md)
 
@@ -43,8 +43,10 @@ ref-kit: owns every shared-kit edit. Adds the ref species with the ribbon tile, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qi.land][1] | Decide whether syncing bob-ledger-tools would deploy an in-flight Ref Card phase | 1 |
 | read-by | [agent:bob-cli-qp.2][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-qp.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qi.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qi.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,7 +43,9 @@ config: parse and validate the `themes:` block, put config colors first in the h
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dk.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-dk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.land/README.md
 
 <!-- sase:referenced-by:end -->

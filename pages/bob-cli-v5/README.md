@@ -89,15 +89,15 @@ Out of scope left standing: bob-cli-vh, bob-cli-3w.
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-v5.1](bob-cli-v5.1.md) | Truthful tracks consequence and outline-aware walk replans in bob | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ✓ closed | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ✓ closed | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-v5.7](bob-cli-v5.7.md) | Nest, lift, and remove-and-lift as pending structure edits | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.8](bob-cli-v5.8.md) | Depth-aware pointer drag with an honest drop caret | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v5.9](bob-cli-v5.9.md) | Track Card entry, post-apply track sync, and the Tracks cabinet ghost | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-v5.10](bob-cli-v5.10.md) | Real-Obsidian acceptance, docs coherence, and the usability check | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.2](bob-cli-v5.2.md) | DOM-free choice tree, bob-semantics replay, and declared-order compiler | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.3](bob-cli-v5.3.md) | Sibling-scoped arrangement and declared-order writes in the Schema Card | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.4](bob-cli-v5.4.md) | Quiet outline painting for nested Choices fields | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.5](bob-cli-v5.5.md) | One rebuilt, keyboard-first Parent picker widget | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.6](bob-cli-v5.6.md) | Add subtrack and the Parent row in add and edit stages | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-v5.7](bob-cli-v5.7.md) | Nest, lift, and remove-and-lift as pending structure edits | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.8](bob-cli-v5.8.md) | Depth-aware pointer drag with an honest drop caret | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v5.9](bob-cli-v5.9.md) | Track Card entry, post-apply track sync, and the Tracks cabinet ghost | ✓ closed | medium | 2026-12-06 | 0 | 0 |
 
 ## Lineage
 
@@ -140,35 +140,16 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-v5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.1/README.md) | [bob-cli-v5.1](bob-cli-v5.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.2/README.md) | [bob-cli-v5.2](bob-cli-v5.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.3.md) | [bob-cli-v5.3](bob-cli-v5.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-v5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.4/README.md) | [bob-cli-v5.4](bob-cli-v5.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.5/README.md) | [bob-cli-v5.5](bob-cli-v5.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 2 |
-| [bbugyi200.athena.bob-cli-v5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.7/README.md) | [bob-cli-v5.7](bob-cli-v5.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.8/README.md) | [bob-cli-v5.8](bob-cli-v5.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.9/README.md) | [bob-cli-v5.9](bob-cli-v5.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-v5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.land.md) | [bob-cli-v5](README.md) | 3 |
+| [bbugyi200.athena.bob-cli-v5.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.6/README.md) | [bob-cli-v5.6](bob-cli-v5.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-v5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v5.land.md) | [bob-cli-v5](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@cf7e183`](https://github.com/bobs-org/bob-plugins/commit/cf7e183e662b28588e961851f6e964681c4f119b) | feat(ledger-tools): add DOM-free choice tree compiler | [bob-cli-v5.2](bob-cli-v5.2.md) | 2026-12-06 15:12:39 EST |
-| bob-plugins | [`bob-plugins@55df8bf`](https://github.com/bobs-org/bob-plugins/commit/55df8bf8cf272476d86984aeb30229eb16da2cc0) | feat(albums): add sibling-aware schema arrangement | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 15:50:09 EST |
 | bob-cli | [`034c348`](https://github.com/bobs-org/bob-cli/commit/034c348cf7f2d590ba4bf608dd4ac58229172d0d) | feat(albums): truthful track consequence pages and pre-order walk replans | [bob-cli-v5.1](bob-cli-v5.1.md) | 2026-12-06 15:50:21 EST |
-| bob-plugins | [`bob-plugins@7416cbf`](https://github.com/bobs-org/bob-plugins/commit/7416cbfd5d0e99103fd268d84341a2add144ebc4) | fix(bob-ledger-tools): verify album track moves before undo | [bob-cli-v5.3](bob-cli-v5.3.md) | 2026-12-06 16:22:08 EST |
-| bob-plugins | [`bob-plugins@792706e`](https://github.com/bobs-org/bob-plugins/commit/792706e2ec38b505bdcbd9e9532a0f79d8741565) | feat(albums): paint nested Schema Card choices as a quiet outline | [bob-cli-v5.4](bob-cli-v5.4.md) | 2026-12-06 17:06:58 EST |
-| bob-plugins | [`bob-plugins@faf4b1a`](https://github.com/bobs-org/bob-plugins/commit/faf4b1a68ee3ef3b9f67b6bc10f8f126cb56a2e5) | feat(albums): rebuild Parent picker as keyboard-first Move combobox | [bob-cli-v5.5](bob-cli-v5.5.md) | 2026-12-06 17:40:41 EST |
 | bob-cli | [`33e1add`](https://github.com/bobs-org/bob-cli/commit/33e1add3904a4122f3d91887cdc2f21ecc3bd123) | docs(memory): record subtrack card and parent decisions | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:10 EST |
-| bob-plugins | [`bob-plugins@164ed2b`](https://github.com/bobs-org/bob-plugins/commit/164ed2b19892f52bbf0ca2104987b8d097d2015d) | feat(album-schema): add inline subtrack stages and parent editing | [bob-cli-v5.6](bob-cli-v5.6.md) | 2026-12-06 18:47:42 EST |
-| bob-plugins | [`bob-plugins@88a99c7`](https://github.com/bobs-org/bob-plugins/commit/88a99c7ad4432419a0118bdd2d69c4370cdc99a5) | feat(album-schema): nest, lift, and remove-and-lift as pending structure edits | [bob-cli-v5.7](bob-cli-v5.7.md) | 2026-12-06 19:21:03 EST |
-| bob-plugins | [`bob-plugins@5ba2c58`](https://github.com/bobs-org/bob-plugins/commit/5ba2c580e31e519158744f002e61651221c3bb53) | feat(album-schema): depth-aware pointer drag with an honest drop caret | [bob-cli-v5.8](bob-cli-v5.8.md) | 2026-12-06 19:55:18 EST |
-| bob-plugins | [`bob-plugins@2570b7e`](https://github.com/bobs-org/bob-plugins/commit/2570b7ecf189835a2ba9e160e5ad6afa12a9ca86) | feat(album): complete Track Card schema follow-through | [bob-cli-v5.9](bob-cli-v5.9.md) | 2026-12-06 20:31:23 EST |
-| bob-plugins | [`bob-plugins@ee433e9`](https://github.com/bobs-org/bob-plugins/commit/ee433e984e972be3a2131045cc561b845f905ec1) | test(albums): walk subtrack authoring in the Schema Card e2e | [bob-cli-v5.10](bob-cli-v5.10.md) | 2026-12-06 21:40:35 EST |
 | bob-cli | [`2d96ff3`](https://github.com/bobs-org/bob-cli/commit/2d96ff35e1de5d22802b858791f2a3319ddc30f6) | fix(albums): include numbered flag in track page signatures | [bob-cli-v5](README.md) | 2026-12-06 23:31:49 EST |
-| bob-plugins | [`bob-plugins@f52c7f3`](https://github.com/bobs-org/bob-plugins/commit/f52c7f329fd1804f6a426fb8edaf4b9ffedc2a65) | feat(album-schema): land subtrack save, undo, and post-apply sync | [bob-cli-v5](README.md) | 2026-12-06 23:32:35 EST |
 | bob-cli--plans | [`bob-cli--plans@e153272`](https://github.com/bobs-org/bob-cli--plans/commit/e153272ec3ca2dde894294ff0668a7a549950383) | chore(plans): mark subtrack Schema Card epic done | [bob-cli-v5](README.md) | 2026-12-06 23:33:11 EST |
 
 <!-- sase:referenced-by:start -->

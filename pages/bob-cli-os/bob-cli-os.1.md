@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-os](README.md) / bob-cli-os.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5r.linker.w0.md) · **Assignee:** `bob-cli-os.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5r.linker.w0` · **Assignee:** `bob-cli-os.1` · **Size:** medium
 **Created:** 2026-11-21 14:59:41 EST · **Closed:** 2026-11-21 16:23:21 EST
 **Plan:** [202611/spotify\_episode\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/spotify_episode_refs.md)
 
@@ -41,8 +41,10 @@ clean_capture: reject base62 ids as URL stems, persist the write-once source sto
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-os.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-os.10][2] | Check sibling phase status and any follow-up notes relevant to rollout | 1 |
+| read-by | [agent:bob-cli-os.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.10/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.10/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.land/README.md
 
 <!-- sase:referenced-by:end -->

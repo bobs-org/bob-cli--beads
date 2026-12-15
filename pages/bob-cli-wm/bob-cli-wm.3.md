@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-wm](README.md) / bob-cli-wm.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8w.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8w.plan.md) · **Assignee:** `bob-cli-wm.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8w.plan` · **Assignee:** `bob-cli-wm.3` · **Size:** small
 **Created:** 2026-12-10 09:09:12 EST · **Closed:** 2026-12-10 12:15:08 EST
 **Plan:** [202612/task\_home\_route\_scopes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md)
 
@@ -26,14 +26,13 @@ root-glossary: after bob-cli-we.4's Route Scope strand lands, add the Root Note 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-wm.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md) | [bob-cli-wm.3](bob-cli-wm.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b6d4d43`](https://github.com/bobs-org/bob-cli/commit/b6d4d43702f8543ebeea0a5c29658b26d66d96bf) | docs(glossary): add Root Note, widen Route Scope, retire other root-note senses | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:16:41 EST |
-| bob-plugins | [`bob-plugins@140fe10`](https://github.com/bobs-org/bob-plugins/commit/140fe104ba11a9ab6be4eaefcdb5e4b2b30df2bd) | docs(ref-reparent): say vault-root and vault root instead of root note | [bob-cli-wm.3](bob-cli-wm.3.md) | 2026-12-10 12:17:19 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +41,9 @@ root-glossary: after bob-cli-we.4's Route Scope strand lands, add the Root Note 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wm.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-wm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.land/README.md
 
 <!-- sase:referenced-by:end -->

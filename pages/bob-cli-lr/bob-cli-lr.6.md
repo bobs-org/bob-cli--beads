@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lr](README.md) / bob-cli-lr.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4q.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4q.linker.w1.md) · **Assignee:** `bob-cli-lr.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4q.linker.w1` · **Assignee:** `bob-cli-lr.6` · **Size:** small
 **Created:** 2026-11-15 12:24:27 EST · **Closed:** 2026-11-15 15:26:08 EST
 **Plan:** [202611/gcal\_calendar\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_calendar_marks.md)
 
@@ -19,8 +19,14 @@ live-acceptance: install the new bob and apply the chezmoi config on the hosts t
 
 - **Depends on:** [bob-cli-lr.5](bob-cli-lr.5.md) ✓ · ⧖ 2026-11-15
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-lr.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lr.6.md) | [bob-cli-lr.6](bob-cli-lr.6.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-lr.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lr.land/README.md
+
+<!-- sase:referenced-by:end -->

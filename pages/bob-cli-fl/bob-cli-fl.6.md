@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl](README.md) / bob-cli-fl.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2z.linker.w0.md) · **Assignee:** `bob-cli-fl.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2z.linker.w0` · **Assignee:** `bob-cli-fl.6` · **Size:** large
 **Created:** 2026-11-01 21:46:35 EST · **Closed:** 2026-11-02 12:45:09 EST
 **Plan:** [202611/off\_clock\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_pomodoros.md)
 
@@ -20,12 +20,6 @@ plugins-stats-clock: segmented clock control with per-view totals, off-clock and
 - **Depends on:** [bob-cli-fl.3](bob-cli-fl.3.md) ✓ · ⧖ 2026-11-01
 - **Depends on:** [bob-cli-fl.5](bob-cli-fl.5.md) ✓ · ⧖ 2026-11-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-fl.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.6.md) | [bob-cli-fl.6](bob-cli-fl.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,7 +29,7 @@ plugins-stats-clock: segmented clock control with per-view totals, off-clock and
 | read-by | [agent:bob-cli-fl.6.1.2][1] | Need the parent phase decisions governing Stats clocks | 1 |
 | read-by | [agent:bob-cli-fl.6.1.4][2] | Need ancestor epic decisions governing this assigned phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fl.6.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fl.6.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fl.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fl.6.1.4/README.md
 
 <!-- sase:referenced-by:end -->

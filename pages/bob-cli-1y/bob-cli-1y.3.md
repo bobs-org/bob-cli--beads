@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-1y](README.md) / bob-cli-1y.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0if](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0if.md) · **Assignee:** `bob-cli-1y.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0if](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0if.md) · **Assignee:** `bob-cli-1y.3` · **Size:** medium
 **Created:** 2026-09-10 11:32:32 EDT · **Closed:** 2026-09-10 12:40:04 EDT
 **Plan:** [202609/task\_status\_groups.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_status_groups.md)
 

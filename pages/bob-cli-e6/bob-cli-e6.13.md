@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e6](README.md) / bob-cli-e6.13
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2t.linker.w0.md) · **Assignee:** `bob-cli-e6.13` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2t.linker.w0` · **Assignee:** `bob-cli-e6.13` · **Size:** medium
 **Created:** 2026-10-29 16:16:34 EDT · **Closed:** 2026-10-29 23:42:17 EDT
 **Plan:** [202610/task\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_types.md)
 
@@ -47,7 +47,7 @@ task-card-relocate: rename the Task Card stage to Type, allow every type includi
 | read-by | [agent:bob-cli-e6.13][1] | Need full bead including notes for implementation | 3 |
 | read-by | [agent:bob-cli-e6.14][2] | check prior phase scope for pattern | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.13/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.14/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.14/README.md
 
 <!-- sase:referenced-by:end -->

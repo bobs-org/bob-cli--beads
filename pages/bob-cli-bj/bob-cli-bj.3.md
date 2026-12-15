@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bj](README.md) / bob-cli-bj.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2e.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2e.linker.w0.md) · **Assignee:** `bob-cli-bj.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2e.linker.w0` · **Assignee:** `bob-cli-bj.3` · **Size:** small
 **Created:** 2026-10-24 13:34:45 EDT · **Closed:** 2026-10-24 16:07:19 EDT
 **Plan:** [202610/relation\_label\_vocabulary.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary.md)
 
@@ -49,7 +49,7 @@ label-complete: switch relation_label suggestions to the fast catalog, add key/i
 | read-by | [agent:bob-cli-bj.11][1] | Need label-complete latency baseline numbers | 2 |
 | read-by | [agent:bob-cli-bj.3][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.11/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.3/README.md
 
 <!-- sase:referenced-by:end -->

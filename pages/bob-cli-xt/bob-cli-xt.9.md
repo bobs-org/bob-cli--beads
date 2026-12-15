@@ -26,13 +26,7 @@ snapshot_sheet: Build the sheet with its two labelled outcomes, the toasts and r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@d61306d`](https://github.com/bobs-org/bob-plugins/commit/d61306de7716f61788863816bdfecc5ed4991b0c) | feat(snapshots): add Snapshot sheet with five entry doors and prose reroute | [bob-cli-xt.9](bob-cli-xt.9.md) | 2026-12-14 06:50:38 EST |
+| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

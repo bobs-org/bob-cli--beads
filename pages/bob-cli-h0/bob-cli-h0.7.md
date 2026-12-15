@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-h0](README.md) / bob-cli-h0.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.37.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.37.linker.w0.md) · **Assignee:** `bob-cli-h0.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.37.linker.w0` · **Assignee:** `bob-cli-h0.7` · **Size:** medium
 **Created:** 2026-11-04 08:50:24 EST · **Closed:** 2026-11-04 13:31:03 EST
 **Plan:** [202611/move\_choice.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/move_choice.md)
 
@@ -41,7 +41,7 @@ mac-card: decode `move_choice`, build the portable three-state card state machin
 | read-by | [agent:bob-cli-h0.7--1][1] | Verify the requested phase is closed after its checks | 4 |
 | read-by | [agent:bob-cli-h0.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h0.7.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h0.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h0.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h0.land/README.md
 
 <!-- sase:referenced-by:end -->

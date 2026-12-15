@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7w](README.md) / bob-cli-7w.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1j.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1j.linker.w0.md) · **Assignee:** `bob-cli-7w.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1j.linker.w0` · **Assignee:** `bob-cli-7w.2` · **Size:** medium
 **Created:** 2026-10-15 14:04:18 EDT · **Closed:** 2026-10-15 15:26:02 EDT
 **Plan:** [202610/bulk\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bulk_capture_templates.md)
 
@@ -43,6 +43,6 @@ execution: run template drafts through the unchanged planner as N instances, wit
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7w.2--2][1] | Need the phase scope, design file, and current notes before closing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7w.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7w.2.md
 
 <!-- sase:referenced-by:end -->

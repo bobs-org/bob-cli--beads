@@ -21,12 +21,6 @@ cycler: compute close descriptors that match the shared vectors, attach them whe
 - **Depends on:** [bob-cli-hn.5](bob-cli-hn.5.md) ✓ · ⧖ 2026-11-05
 - **Blocks:** [bob-cli-hn.7](bob-cli-hn.7.md) ✓ · ⧖ 2026-11-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-hn.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hn.6.md) | [bob-cli-hn.6](bob-cli-hn.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,6 +33,7 @@ cycler: compute close descriptors that match the shared vectors, attach them whe
 | read-by | [agent:bob-cli-hn.6.1.3][4] | need parent phase decisions and scope | 1 |
 | read-by | [agent:bob-cli-hn.6.1.land--1][5] | Verify the parent phase and its authorized close scope before final closeout | 2 |
 | read-by | [agent:bob-cli-hn.land][6] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hn.land--4][6] | Review phase note for approved bob-cli-hn landing closeout | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.195.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.land/README.md

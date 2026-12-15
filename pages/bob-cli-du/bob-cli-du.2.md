@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du](README.md) / bob-cli-du.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.aw.md) · **Assignee:** `bob-cli-du.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.aw` · **Assignee:** `bob-cli-du.2` · **Size:** large
 **Created:** 2026-10-28 14:49:53 EDT · **Closed:** 2026-10-28 19:32:45 EDT
 **Plan:** [202610/relation\_complete\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_complete_labels.md)
 
@@ -20,12 +20,6 @@ complete-capture: parse complete_labels with the both-lists rule, add the comple
 - **Depends on:** [bob-cli-du.1](bob-cli-du.1.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [bob-cli-du.3](bob-cli-du.3.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-du.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-du.2.md) | [bob-cli-du.2](bob-cli-du.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,7 +29,7 @@ complete-capture: parse complete_labels with the both-lists rule, add the comple
 | read-by | [agent:bob-cli-du.2.1.2][1] | Need epic DECISIONS | 1 |
 | read-by | [agent:bob-cli-du.2.1.4][2] | Need epic DECISIONS for acceptance phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.4/README.md
 
 <!-- sase:referenced-by:end -->

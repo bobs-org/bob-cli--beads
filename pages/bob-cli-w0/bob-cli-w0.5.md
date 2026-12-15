@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w0](README.md) / bob-cli-w0.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8k.plan` · **Assignee:** `bob-cli-w0.5` · **Size:** medium
 **Created:** 2026-12-08 11:49:59 EST · **Closed:** 2026-12-08 16:42:30 EST
 **Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
 
@@ -42,7 +42,7 @@ audiobook_route: build and render the dossier, plan books/<title_stem>, and stam
 | read-by | [agent:bob-cli-w0.4][1] | Coordinate the renderer payload contract with the dependent audiobook route phase | 1 |
 | read-by | [agent:bob-cli-w0.5][2] | Confirm the completed phase scope and notes before closing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w0.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w0.5/README.md
 
 <!-- sase:referenced-by:end -->

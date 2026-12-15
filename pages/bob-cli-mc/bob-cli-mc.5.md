@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mc](README.md) / bob-cli-mc.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4y.linker.w0.md) · **Assignee:** `bob-cli-mc.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4y.linker.w0` · **Assignee:** `bob-cli-mc.5` · **Size:** medium
 **Created:** 2026-11-16 11:01:02 EST · **Closed:** 2026-11-16 14:04:48 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_numbered\_tab\_jump.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_numbered_tab_jump.md)
 
@@ -51,7 +51,11 @@ Sync: bob plugins sync exited 0; all plugins up to date, 0 copied, 0 skipped, 31
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mc.5--2][1] | Verify appended acceptance evidence before closing this completed phase | 4 |
+| read-by | [agent:bob-cli-mc.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-mf.2][3] | Check the established clean-base failure notes from the prior navigation epic landing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mc.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mc.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.2/README.md
 
 <!-- sase:referenced-by:end -->

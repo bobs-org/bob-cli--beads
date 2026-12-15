@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-3u
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4m](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4m.md) · **Assignee:** `bob-cli-3u.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4m` · **Assignee:** `bob-cli-3u.land`
 **Created:** 2026-10-03 09:11:57 EDT · **Closed:** 2026-10-03 13:03:57 EDT
 **Plan:** [202610/capture\_task\_dependencies.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_task_dependencies.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/capture_task_dependencies.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_task_dependencies.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -64,8 +78,8 @@ Follow-ups:
 | [bob-cli-3u.1](bob-cli-3u.1.md) | Define dependency capture grammar and the additive JSON contract | ✓ closed | medium | 2026-10-03 | 1 | 1 |
 | [bob-cli-3u.2](bob-cli-3u.2.md) | Discover prerequisite tasks throughout the vault | ✓ closed | medium | 2026-10-03 | 1 | 1 |
 | [bob-cli-3u.3](bob-cli-3u.3.md) | Apply dependency captures with staged multi-note writes | ✓ closed | medium | 2026-10-03 | 1 | 1 |
-| [bob-cli-3u.4](bob-cli-3u.4.md) | Present the dependency picker and preview in Bob Mac Capture | ✓ closed | medium | 2026-10-03 | 1 | 0 |
-| [bob-cli-3u.5](bob-cli-3u.5.md) | Verify the integrated contract and finish the visual review | ✓ closed | small | 2026-10-03 | 1 | 0 |
+| [bob-cli-3u.4](bob-cli-3u.4.md) | Present the dependency picker and preview in Bob Mac Capture | ✓ closed | medium | 2026-10-03 | 0 | 0 |
+| [bob-cli-3u.5](bob-cli-3u.5.md) | Verify the integrated contract and finish the visual review | ✓ closed | small | 2026-10-03 | 0 | 0 |
 
 ## Lineage
 
@@ -101,9 +115,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-3u.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.1/README.md) | [bob-cli-3u.1](bob-cli-3u.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-3u.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.2/README.md) | [bob-cli-3u.2](bob-cli-3u.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-3u.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.3/README.md) | [bob-cli-3u.3](bob-cli-3u.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-3u.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.4/README.md) | [bob-cli-3u.4](bob-cli-3u.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-3u.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.5/README.md) | [bob-cli-3u.5](bob-cli-3u.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-3u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.land/README.md) | [bob-cli-3u](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-3u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.land/README.md) | [bob-cli-3u](README.md) | 3 |
 
 ## Commits
 
@@ -113,4 +125,17 @@ flowchart TD
 | bob-cli | [`cfe88fc`](https://github.com/bobs-org/bob-cli/commit/cfe88fcb26c11f332db06337cfa68e80df8ac747) | feat(capture): add vault-wide task dependency discovery for bob-cli-3u.2 | [bob-cli-3u.2](bob-cli-3u.2.md) | 2026-10-03 10:30:54 EDT |
 | bob-cli | [`6718111`](https://github.com/bobs-org/bob-cli/commit/67181114af85467c1e4d3ecaa3ee98484d5d39c4) | feat(capture): implement staged capture writer with dependency parsing | [bob-cli-3u.3](bob-cli-3u.3.md) | 2026-10-03 11:22:40 EDT |
 | bob-cli | [`e5a049c`](https://github.com/bobs-org/bob-cli/commit/e5a049c43b02e37d5ebd93c91b1c297d88711fed) | docs(capture): record the & dependency capture in freshness and dependency contracts | [bob-cli-3u](README.md) | 2026-10-03 13:05:00 EDT |
+| bob-mac-capture | [`bob-mac-capture@ebee52d`](https://github.com/bobs-org/bob-mac-capture/commit/ebee52d52260b7b95cf1a515c869621e034b1eeb) | fix(capture): compile the dependency picker and never re-add an already-added prerequisite | [bob-cli-3u](README.md) | 2026-10-03 13:05:33 EDT |
 | bob-cli--plans | [`bob-cli--plans@e2efa90`](https://github.com/bobs-org/bob-cli--plans/commit/e2efa902c8abd808b8f993db1dadbee087c93090) | chore(plans): mark capture\_task\_dependencies done after bob-cli-3u landing | [bob-cli-3u](README.md) | 2026-10-03 13:06:01 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3u.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3u.land/README.md
+
+<!-- sase:referenced-by:end -->

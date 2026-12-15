@@ -28,9 +28,3 @@ ref-locator: build the read-only locator, derive status/parent/dates from the lo
 - **Depends on:** [bob-cli-5y.2](bob-cli-5y.2.md) ✓ · ⧖ 2026-10-09
 - **Blocks:** [bob-cli-5y.7](bob-cli-5y.7.md) ✓ · ⧖ 2026-10-09
 - **Blocks:** [bob-cli-5y.8](bob-cli-5y.8.md) ✓ · ⧖ 2026-10-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-5y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5y.5/README.md) | [bob-cli-5y.5](bob-cli-5y.5.md) | 0 |

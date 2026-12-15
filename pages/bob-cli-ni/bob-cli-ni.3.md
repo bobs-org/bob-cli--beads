@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ni](README.md) / bob-cli-ni.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5g.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5g.linker.w0.md) · **Assignee:** `bob-cli-ni.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5g.linker.w0` · **Assignee:** `bob-cli-ni.3` · **Size:** medium
 **Created:** 2026-11-19 10:05:33 EST · **Closed:** 2026-11-19 12:41:56 EST
 **Plan:** [202611/copy\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/copy_chips.md)
 
@@ -19,9 +19,3 @@ fence: render bob-copy fences as titled cards with a header Copy button and byte
 
 - **Depends on:** [bob-cli-ni.2](bob-cli-ni.2.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [bob-cli-ni.5](bob-cli-ni.5.md) ✓ · ⧖ 2026-11-19
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-ni.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.3/README.md) | [bob-cli-ni.3](bob-cli-ni.3.md) | 0 |

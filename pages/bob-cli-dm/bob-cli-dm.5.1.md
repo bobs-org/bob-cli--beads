@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.5](bob-cli-dm.5.md) / bob-cli-dm.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.5.md) · **Assignee:** `bob-cli-dm.5.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.5` · **Assignee:** `bob-cli-dm.5.1.land`
 **Created:** 2026-10-28 17:46:54 EDT · **Closed:** 2026-10-28 19:57:55 EDT
 **Plan:** [202610/ledger\_task\_theme\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ledger_task_theme_mirror.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/ledger_task_theme_mirror.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ledger_task_theme_mirror.md
 
@@ -66,9 +66,11 @@ Verified: npm run build; npm run docs:gen; npm run build:check; npm test 4075/40
 | read-by | [agent:bob-cli-dm.5.1.1][1] | Need the parent epic's final decisions and phase coordination rules | 1 |
 | read-by | [agent:bob-cli-dm.5.1.2][2] | Need parent epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-dm.5.1.3][3] | Need DECISIONS, notes, and whether earlier work landed | 2 |
+| read-by | [agent:bob-cli-dm.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.5.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.5.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.5.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.5.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.5.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.5.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -33,3 +33,17 @@ rollout: add the dash CROWDED chip and the new crowded.md page. Set ready_cap: o
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`447e97d`](https://github.com/bobs-org/bob-cli/commit/447e97da716eb06ed29147bb2a606ddcdd445e44) | docs: per-note Ready cap rollout surfaces, ritual, and trial log | [bob-cli-3f.5](bob-cli-3f.5.md) | 2026-10-01 19:37:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3f.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-3f.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3f.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3f.land/README.md
+
+<!-- sase:referenced-by:end -->

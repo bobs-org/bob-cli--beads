@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.7](bob-cli-ji.7.md) / bob-cli-ji.7.1
 
 **Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.md) · **Assignee:** `bob-cli-ji.7.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.7` · **Assignee:** `bob-cli-ji.7.1.land`
 **Created:** 2026-11-10 10:29:45 EST
 **Plan:** [202611/mac\_event\_note\_mode.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_event_note_mode.md)
 
@@ -60,8 +60,8 @@ Complete bob-cli-ji.7: open a private event note from any capture draft with Com
 | read-by | [agent:bob-cli-ji.7.1.land--5][3] | Inspect child epic status, scope, and blockers before verification closeout | 1 |
 | read-by | [agent:bob-cli-ji.7.1.land--8][3] | Verify the child epic scope and closeout evidence | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.7.1.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.7.1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.7.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.7.1.land.md
 
 <!-- sase:referenced-by:end -->

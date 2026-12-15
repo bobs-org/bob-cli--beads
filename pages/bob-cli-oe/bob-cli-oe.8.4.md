@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe.8](bob-cli-oe.8.md) / bob-cli-oe.8.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-oe.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.land.md) · **Assignee:** `bob-cli-oe.8.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-oe.land` · **Assignee:** `bob-cli-oe.8.4` · **Size:** medium
 **Created:** 2026-11-20 21:39:29 EST · **Closed:** 2026-11-20 22:33:36 EST
 **Plan:** [202611/successor\_jump\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_repairs.md)
 

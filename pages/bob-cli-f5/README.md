@@ -14,6 +14,7 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/task_link_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-rh][2] | Same viewport timing node after the earlier CPU sampling mitigation |
 | related | file:explicit:1e940b6823e6b8558799f791 | attached via sase artifact create --bead |
 | related | file:explicit:37dfcb3fc28aee3da970819d | attached via sase artifact create --bead |
 | related | file:explicit:3f28f3367c36f04929e7f6a0 | attached via sase artifact create --bead |
@@ -26,9 +27,10 @@
 | related | file:explicit:be7ba1208ebb2e69d16e7648 | attached via sase artifact create --bead |
 | related | file:explicit:e2d6e77a67e959ecb6b61bdb | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_link_marks.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-rh/README.md
 
 <!-- sase:links:end -->
 
@@ -128,11 +130,15 @@ flowchart TD
 | read-by | [agent:bob-cli-f5.1][1] | Need epic context for phase f5.1 | 1 |
 | read-by | [agent:bob-cli-f5.2][2] | Epic context and phase notes | 1 |
 | read-by | [agent:bob-cli-f5.4][3] | Need parent epic DECISIONS and phase status | 1 |
-| read-by | [agent:bt--1][4] | Assess whether the task-link-mark performance threshold failure belongs on this active epic | 1 |
+| read-by | [agent:bob-cli-hn.land][4] | Check status of tracker referenced by bob-cli-hn child follow-ups | 1 |
+| read-by | [agent:bob-cli-rc.1--1][5] | Check the existing task-link mark performance tracker before proposing the intermittent clean-base timing miss | 2 |
+| read-by | [agent:bt--1][6] | Assess whether the task-link-mark performance threshold failure belongs on this active epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f5.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f5.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f5.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bt.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hn.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rc.1.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bt.md
 
 <!-- sase:referenced-by:end -->

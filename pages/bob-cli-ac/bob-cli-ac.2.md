@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ac](README.md) / bob-cli-ac.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.w1.md) · **Assignee:** `bob-cli-ac.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95.w1` · **Assignee:** `bob-cli-ac.2` · **Size:** medium
 **Created:** 2026-10-20 18:36:53 EDT · **Closed:** 2026-10-20 19:22:49 EDT
 **Plan:** [202610/crates\_io\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/crates_io_release_train.md)
 
@@ -39,6 +39,6 @@ package: rename the package, pin the lib name, seed 0.2.0 and CHANGELOG.md, trim
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ac.2--2][1] | Recheck phase notes and linked design before closing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ac.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ac.2.md
 
 <!-- sase:referenced-by:end -->

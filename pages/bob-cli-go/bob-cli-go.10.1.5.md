@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go.10.1](bob-cli-go.10.1.md) / bob-cli-go.10.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-go.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.10.md) · **Assignee:** `bob-cli-go.10.1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-go.10` · **Assignee:** `bob-cli-go.10.1.5` · **Size:** medium
 **Created:** 2026-11-04 01:50:45 EST · **Closed:** 2026-11-04 08:03:54 EST
 **Plan:** [202611/capture\_transfer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_transfer.md)
 
@@ -44,7 +44,7 @@ transfer-delivery: publish quoted help and transfer contracts, regenerate docume
 | read-by | [agent:bob-cli-go.10.1.5][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-go.10.1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.10.1.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.10.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.10.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->

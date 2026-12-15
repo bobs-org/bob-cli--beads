@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw](README.md) / bob-cli-pw.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.65.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.65.linker.w0.md) · **Assignee:** `bob-cli-pw.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.65.linker.w0` · **Assignee:** `bob-cli-pw.4` · **Size:** medium
 **Created:** 2026-11-24 10:38:46 EST · **Closed:** 2026-11-24 14:04:53 EST
 **Plan:** [202611/meeting\_notes\_event\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/meeting_notes_event_refs.md)
 
@@ -42,6 +42,6 @@ meeting-birth: intake and sync births for a meetings PDF whose marker carries `e
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.4][1] | Need full JSON with notes | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pw.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pw.4/README.md
 
 <!-- sase:referenced-by:end -->

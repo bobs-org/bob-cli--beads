@@ -22,18 +22,6 @@ task-card: In bob-navigation-hotkeys, Task Card x on a lone ^prj shows bob's cas
 - **Depends on:** [bob-cli-ux.6](bob-cli-ux.6.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-ux.9](bob-cli-ux.9.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ux.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md) | [bob-cli-ux.7](bob-cli-ux.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@e98fe2d`](https://github.com/bobs-org/bob-plugins/commit/e98fe2db7a89fa6dff96b52e2c836e63fdd85631) | feat(bob-navigation-hotkeys): cascade Task Card project cancel through bob | [bob-cli-ux.7](bob-cli-ux.7.md) | 2026-12-06 13:54:55 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,7 +29,9 @@ task-card: In bob-navigation-hotkeys, Task Card x on a lone ^prj shows bob's cas
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ux.7][1] | Need the phase scope, design file, notes, and epic DECISIONS | 4 |
+| read-by | [agent:bob-cli-ux.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md
 
 <!-- sase:referenced-by:end -->

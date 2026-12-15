@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ez](README.md) / bob-cli-ez.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2y.linker.w0.md) · **Assignee:** `bob-cli-ez.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2y.linker.w0` · **Assignee:** `bob-cli-ez.1` · **Size:** small
 **Created:** 2026-10-31 13:32:41 EDT · **Closed:** 2026-10-31 13:45:37 EDT
 **Plan:** [202610/gkeep\_footer\_indicator.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gkeep_footer_indicator.md)
 
@@ -41,6 +41,6 @@ keep-adapter-hardening: bound gkeepapi's endless 429 retry, classify rate-limit 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ez.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ez.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ez.1/README.md
 
 <!-- sase:referenced-by:end -->

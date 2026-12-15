@@ -22,12 +22,6 @@ vault-hub: move subscriptions.md under cash and sync albums while bank.md is sti
 - **Blocks:** [bob-cli-qi.4](bob-cli-qi.4.md) ✓ · ⧖ 2026-11-26
 - **Blocks:** [bob-cli-qi.5](bob-cli-qi.5.md) ✓ · ⧖ 2026-11-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-qi.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qi.1/README.md) | [bob-cli-qi.1](bob-cli-qi.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

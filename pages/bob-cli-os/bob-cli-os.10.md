@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-os](README.md) / bob-cli-os.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5r.linker.w0.md) · **Assignee:** `bob-cli-os.10` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5r.linker.w0` · **Assignee:** `bob-cli-os.10` · **Size:** small
 **Created:** 2026-11-21 14:59:42 EST · **Closed:** 2026-11-22 03:39:16 EST
 **Plan:** [202611/spotify\_episode\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/spotify_episode_refs.md)
 
@@ -29,7 +29,14 @@ rollout: give podcasts refs their own kind in Bob Mac Capture, the reading board
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-os.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.10/README.md) | [bob-cli-os.10](bob-cli-os.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-os.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.10/README.md) | [bob-cli-os.10](bob-cli-os.10.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@310c946`](https://github.com/bobs-org/bob-mac-capture/commit/310c946b0e2f0880a623dc7453e8a4c455ff883e) | feat(refs): give podcasts refs their own Podcast kind | [bob-cli-os.10](bob-cli-os.10.md) | 2026-11-22 03:40:07 EST |
+| bob-plugins | [`bob-plugins@e7427ad`](https://github.com/bobs-org/bob-plugins/commit/e7427ad9f61306da00cd605b70e12060a1045162) | feat(ledger-tools): label podcasts refs on the Reading Board | [bob-cli-os.10](bob-cli-os.10.md) | 2026-11-22 03:40:46 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -38,7 +45,9 @@ rollout: give podcasts refs their own kind in Bob Mac Capture, the reading board
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-os.10][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-os.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-os.10/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-os.land/README.md
 
 <!-- sase:referenced-by:end -->

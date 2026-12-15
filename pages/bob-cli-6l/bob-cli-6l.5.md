@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l](README.md) / bob-cli-6l.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.0u.linker.w0/README.md) · **Assignee:** `bob-cli-6l.5` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0u.linker.w0` · **Assignee:** `bob-cli-6l.5` · **Size:** large
 **Created:** 2026-10-11 07:01:05 EDT · **Closed:** 2026-10-11 16:42:36 EDT
 **Plan:** [202610/daily\_stats.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats.md)
 
@@ -20,12 +20,6 @@ charts: hand-rolled SVG focus chart with rolling median, normal band, today/miss
 - **Depends on:** [bob-cli-6l.4](bob-cli-6l.4.md) ✓ · ⧖ 2026-10-11
 - **Blocks:** [bob-cli-6l.6](bob-cli-6l.6.md) ✓ · ⧖ 2026-10-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-6l.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6l.5.md) | [bob-cli-6l.5](bob-cli-6l.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -37,9 +31,9 @@ charts: hand-rolled SVG focus chart with rolling median, normal band, today/miss
 | read-by | [agent:bob-cli-6l.5.1.3][3] | Need chart scope, final decisions, and current notes | 1 |
 | read-by | [agent:bob-cli-6l.5.1.land][4] | Need close status, parent notes, and whether the containing epic stayed open | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

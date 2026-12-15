@@ -7,6 +7,20 @@
 **Created:** 2026-11-11 18:31:19 EST · **Closed:** 2026-11-11 20:17:54 EST
 **Plan:** [202611/album\_catalog\_and\_create.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_catalog_and_create.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-la][1] | That phase added generated-section protection for @host#albums section bullets; this bug is the remaining ^prj drawer path it did not cover |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-la/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 catalog-sync: compose catalog and index edits into standalone/nightly guarded transactions, protect Albums capture sections and completion, and document the shipped catalog behavior.
@@ -45,7 +59,9 @@ catalog-sync: compose catalog and index edits into standalone/nightly guarded tr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k3.6.1.2][1] | Need the phase scope, notes, design file, and epic DECISIONS | 4 |
+| read-by | [agent:research.4j.cld][2] | Check whether generated-section protection already covered ^prj drawer selectors | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k3.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4j.cld/README.md
 
 <!-- sase:referenced-by:end -->

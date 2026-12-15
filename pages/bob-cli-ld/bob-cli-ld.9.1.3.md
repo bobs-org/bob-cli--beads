@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-ld.9.1](bob-cli-ld.9.1.md) / bob-cli-ld.9.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-ld.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.9.md) · **Assignee:** `bob-cli-ld.9.1.3` · **Size:** medium
-**Created:** 2026-11-13 15:29:28 EST
+**Created:** 2026-11-13 15:29:28 EST · **Closed:** 2026-11-14 06:49:11 EST
 **Plan:** [202611/projects\_catalog\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/projects_catalog_card.md)
 
 <!-- sase:links:start -->
@@ -16,6 +16,8 @@
 | related | file:explicit:1f31d6f0e705190a94a38046 | attached via sase artifact create --bead |
 | related | file:explicit:a82786253010f6aaf7592fb4 | attached via sase artifact create --bead |
 | related | file:explicit:c3b273cf00b5beffe099ebd8 | attached via sase artifact create --bead |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -32,6 +34,8 @@ Commands/evidence: `env CARGO_TARGET_DIR=/home/bryan/.cache/sase/tmp/cargo-targe
 Unverified gates remain. `npm test` failed on three unit checks and one performance threshold: two unrelated Live Preview timing checks (848.7 ms and 49.5 ms against 25 ms) and the pre-existing 170-plugin-lifecycle.js 1000-line limit; the performance suite measured a worst chunk of 17.1 ms against 16 ms. `npm run docs:check` and `just docs-check` both fail the reference word budget on `docs/reference/json-outputs.md` (6025/6000), `docs/reference/plugins/bob-ledger-tools.md` (6260/6000), and `docs/reference/plugins/bob-navigation-hotkeys.md` (6019/6000). `just check` completed clippy and the other test targets but failed three existing library tests: `native::gcal::cli::tests::sync_args_read_last_n_days_aliases_and_default_to_none` and the two `native::subprocess_runner::*bounds_pipe_drain_when_detached_grandchild_holds_output` tests.
 
 PROPOSED FOLLOW-UP: Resolve the plugin timing/lifecycle unit failures and the three bob-cli library failures, bring the three reference pages within their word budgets, then rerun `npm test`, `npm run docs:check`, `just docs-check`, and `just check`. Keep bob-cli-ld.9.1.3 open until those gates pass.
+
+[2026-11-14T11:49:11Z · 1cd--code] Implemented and verified the project catalogs acceptance path. Workspace docs gates passed; Rust formatting and Clippy passed. Read-only vault sync reported catalogs current, all 21 catalogs current, 100 projects with 0 errors or warnings, and scratch selectors #notebooks/#albums/#projects were refused as reserved_drawer without changing bytes. Plugin deployment completed.
 
 ## References
 
@@ -55,3 +59,17 @@ PROPOSED FOLLOW-UP: Resolve the plugin timing/lifecycle unit failures and the th
 | bob-plugins | [`bob-plugins@703014d`](https://github.com/bobs-org/bob-plugins/commit/703014db87bfa50ee45681a7a0d80c054dfa8db5) | feat(projects): add Obsidian catalog acceptance | [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) | 2026-11-13 17:11:27 EST |
 | bob-plugins | [`bob-plugins@fe7ffb7`](https://github.com/bobs-org/bob-plugins/commit/fe7ffb73b77c40db96c5bfba6ac09f72a8f207b6) | fix(projects): wait for Obsidian plugin trust before acceptance | [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) | 2026-11-13 17:47:32 EST |
 | bob-plugins | [`bob-plugins@415a33d`](https://github.com/bobs-org/bob-plugins/commit/415a33d7c43cc7e732b430dd3b9a5e294eac7ffe) | fix(projects): preserve catalog folds after editor move | [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) | 2026-11-13 19:52:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1cd--code][1] | Prepare the approved epic close notes with exact gate and child status context | 3 |
+| read-by | [agent:bob-cli-ld.9.1.3--6][2] | Need phase scope and current status before continuing acceptance and deciding close versus follow-up. | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.9.1.3.md
+
+<!-- sase:referenced-by:end -->

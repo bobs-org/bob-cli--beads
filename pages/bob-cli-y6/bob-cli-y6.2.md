@@ -39,8 +39,10 @@ rust-close-helper: route every Rust writer and remover of `completion`/`cancelle
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y6.3][2] | Sibling rust phase may be reference for the JS consolidation | 2 |
+| read-by | [agent:bob-cli-y6.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

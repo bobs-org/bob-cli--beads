@@ -68,7 +68,7 @@ Integration: bob-cli-tz.2 (bdfd8566f) already moved the record-field projection/
 | [bob-cli-ts.3](bob-cli-ts.3.md) | Print profile: album edition typography in note.lua and note.tex | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.4](bob-cli-ts.4.md) | Album edition projection: classify, build the view, serialize the contract | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-ts.5](bob-cli-ts.5.md) | Create integration: coverage check, dry run, -S groups, summary, docs, gate | ✓ closed | medium | 2026-12-03 | 1 | 1 |
-| [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ✓ closed | small | 2026-12-03 | 1 | 0 |
+| [bob-cli-ts.6](bob-cli-ts.6.md) | Acceptance: render every live album and regenerate the SASE Blog Zettel edition | ✓ closed | small | 2026-12-03 | 0 | 0 |
 
 ## Lineage
 
@@ -103,7 +103,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ts.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.3/README.md) | [bob-cli-ts.3](bob-cli-ts.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.4/README.md) | [bob-cli-ts.4](bob-cli-ts.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-ts.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ts.5/README.md) | [bob-cli-ts.5](bob-cli-ts.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.6.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-ts.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.land.md) | [bob-cli-ts](README.md) | 3 |
 
 ## Commits

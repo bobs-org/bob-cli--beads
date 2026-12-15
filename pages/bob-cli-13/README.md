@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / bob-cli-13
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cv](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0cv.md) · **Assignee:** `bob-cli-13.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0cv.md) · **Assignee:** `bob-cli-13.land`
 **Created:** 2026-08-24 15:01:18 EDT · **Closed:** 2026-08-24 16:12:45 EDT
 **Plan:** [202608/capture\_global\_destination\_anywhere.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/capture_global_destination_anywhere.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/capture_global_destination_anywhere.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202608/capture_global_destination_anywhere.md
+
+<!-- sase:links:end -->
 
 ## Description
 

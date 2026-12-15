@@ -42,10 +42,12 @@ assists: add the pomodoro_past_segment completion context and candidates (plus z
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hg.3.1.3][1] | Confirm whether the clean-base clipboard catalog test failures are already tracked | 1 |
 | read-by | [agent:bob-cli-hj.4][2] | Need phase scope | 3 |
-| read-by | [agent:bob-cli-hn.2][3] | Confirm the clean-base duplicate clipboard failures already have a tracker | 1 |
+| read-by | [agent:bob-cli-hj.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hn.2][4] | Confirm the clean-base duplicate clipboard failures already have a tracker | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.3.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.2/README.md
 
 <!-- sase:referenced-by:end -->

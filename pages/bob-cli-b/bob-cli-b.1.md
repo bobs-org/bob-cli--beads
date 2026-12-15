@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-b.1` · **Size:** medium
 **Created:** 2026-07-31 07:55:37 EDT · **Closed:** 2026-07-31 08:03:58 EDT
-**Plan:** [202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
+**Plan:** [plans:202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
 
 ## Description
 
@@ -19,4 +19,4 @@ scan: add src/native/note_tasks.rs, a pure scanner that turns one note's Markdow
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-b.2](bob-cli-b.2.md) ✓
+- **Blocks:** [bob-cli-b.2](bob-cli-b.2.md) ✓ · ⧖ 2026-07-31

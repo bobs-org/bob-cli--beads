@@ -38,7 +38,7 @@ vault-reroot: wait until bob-host-currency shows every host current, then rewrit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | [bob-cli-t6.8.1.3](bob-cli-t6.8.1.3.md) | 1 |
 
 ## Commits
 

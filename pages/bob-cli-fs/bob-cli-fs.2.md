@@ -23,12 +23,6 @@ core: add relations.successor_labels and the LabelEffect policy, build the pure 
 - **Blocks:** [bob-cli-fs.3](bob-cli-fs.3.md) ✓ · ⧖ 2026-11-02
 - **Blocks:** [bob-cli-fs.4](bob-cli-fs.4.md) ✓ · ⧖ 2026-11-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-fs.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fs.2.md) | [bob-cli-fs.2](bob-cli-fs.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

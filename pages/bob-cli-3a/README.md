@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-3a
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3y.md) · **Assignee:** `bob-cli-3a.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3y` · **Assignee:** `bob-cli-3a.land`
 **Created:** 2026-10-01 11:19:39 EDT · **Closed:** 2026-10-01 12:30:36 EDT
 **Plan:** [202610/fresh\_mark.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/fresh_mark.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/fresh_mark.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/fresh_mark.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -74,3 +88,17 @@ flowchart TD
 | bob-plugins | [`bob-plugins@0d018c7`](https://github.com/bobs-org/bob-plugins/commit/0d018c70156e7d9ed124e2103b8ba2b699982a77) | feat(ledger-tools): mark rollout v1.10.0 with docs and manifest | [bob-cli-3a.3](bob-cli-3a.3.md) | 2026-10-01 12:12:00 EDT |
 | bob-plugins | [`bob-plugins@854bdbe`](https://github.com/bobs-org/bob-plugins/commit/854bdbe0495325b88ebe66e2566c7183c8b7facb) | fix(ledger-tools): restore READY badge text wiped by Obsidian text setter | [bob-cli-3a](README.md) | 2026-10-01 12:32:02 EDT |
 | bob-cli--plans | [`bob-cli--plans@36d4fd1`](https://github.com/bobs-org/bob-cli--plans/commit/36d4fd15b6bc9e7686cf8a595a93e6984ca50c08) | chore(plans): mark freshness-mark epic plan done | [bob-cli-3a](README.md) | 2026-10-01 12:32:29 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3a.2][1] | epic context for phase worker | 1 |
+| read-by | [agent:research.35.cld][2] | Check status of freshness mark plan which overlaps rotten visual design | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3a.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.35.cld/README.md
+
+<!-- sase:referenced-by:end -->

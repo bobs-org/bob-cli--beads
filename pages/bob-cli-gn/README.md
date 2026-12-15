@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/image_zoom_origins.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:2a36a78e87df1326774cd894 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/image_zoom_origins.md
 
@@ -97,7 +97,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gh.land][1] | Check whether the gn epic already notes the catalog entry-count test failures from its phase 1 commit 0b4cebdf | 2 |
+| read-by | [agent:bob-cli-gn.land--2][2] | Need epic scope, child IDs, and complete note history for closeout | 2 |
+| read-by | [agent:bob-cli-go.4.1.1--2][3] | Identify whether an open or closed bead already owns the 69-versus-67 catalog drift | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gh.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gn.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.1.md
 
 <!-- sase:referenced-by:end -->

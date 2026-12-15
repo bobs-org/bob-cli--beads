@@ -46,3 +46,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b188144`](https://github.com/bobs-org/bob-cli/commit/b188144e62c06fcbbf71dc372870d2564c64b3f8) | docs(memory): supersede the decay trial-date activation boundary | [bob-cli-44](README.md) | 2026-10-04 07:07:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-44][1] | Need the task scope | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-44/README.md
+
+<!-- sase:referenced-by:end -->

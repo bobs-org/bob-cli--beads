@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq](README.md) / bob-cli-qq.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6m.linker.w0.md) · **Assignee:** `bob-cli-qq.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6m.linker.w0` · **Assignee:** `bob-cli-qq.8` · **Size:** medium
 **Created:** 2026-11-26 16:09:03 EST · **Closed:** 2026-11-27 15:42:56 EST
 **Plan:** [202611/property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md)
 
@@ -18,7 +18,7 @@
 | related | file:explicit:5bf65e106cb27f85a4297967 | GO acceptance review for the Cabinets acceptance phase |
 | related | file:explicit:c152d5bb0c1567dc6d249e66 | attached via sase artifact create --bead |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -82,21 +82,24 @@ acceptance: build a sibling scratch-vault e2e runner. It opens the cabinets gate
 | read-by | [agent:bob-cli-qq.10.4][2] | Acceptance phase: need qq.8 notes, prior attempts, and follow-ups | 2 |
 | read-by | [agent:bob-cli-qq.10.5][3] | switch-on gate: confirm qq.8 closed on GO and qm.7/qp.8 closed | 1 |
 | read-by | [agent:bob-cli-qq.10.6][4] | check acceptance bead status | 1 |
-| read-by | [agent:bob-cli-qq.7][5] | list epic children statuses | 1 |
-| read-by | [agent:bob-cli-qq.8][6] | Check whether the attempts 18-29 evidence artifact attached | 2 |
-| read-by | [agent:bob-cli-qq.8--2][6] | Resume the requested real-Obsidian Cabinets acceptance and inspect current phase obligations | 1 |
-| read-by | [agent:bob-cli-qq.8--3][6] | Inspect the assigned Cabinets epic scope and its required closure workflow | 1 |
-| read-by | [agent:bob-cli-qq.8--7][6] | Check assigned epic phases and notes before completing the requested acceptance closeout | 1 |
-| read-by | [agent:research.6o.cld][7] | Need the in-progress cabinet epic children state to plan parallel link-walk work | 1 |
-| read-by | [agent:research.6o.final][8] | Consolidating link-walk research: need current cabinets finishing-phase status to sequence parallel work | 1 |
+| read-by | [agent:bob-cli-qq.10.land][5] | Need qq.8 PROPOSED FOLLOW-UP notes for landing triage | 1 |
+| read-by | [agent:bob-cli-qq.7][6] | list epic children statuses | 1 |
+| read-by | [agent:bob-cli-qq.8][7] | Check whether the attempts 18-29 evidence artifact attached | 2 |
+| read-by | [agent:bob-cli-qq.8--2][8] | Resume the requested real-Obsidian Cabinets acceptance and inspect current phase obligations | 1 |
+| read-by | [agent:bob-cli-qq.8--3][8] | Inspect the assigned Cabinets epic scope and its required closure workflow | 1 |
+| read-by | [agent:bob-cli-qq.8--7][8] | Check assigned epic phases and notes before completing the requested acceptance closeout | 1 |
+| read-by | [agent:research.6o.cld][9] | Need the in-progress cabinet epic children state to plan parallel link-walk work | 1 |
+| read-by | [agent:research.6o.final][10] | Consolidating link-walk research: need current cabinets finishing-phase status to sequence parallel work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qq.8.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.cld/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.final/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.7/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.8/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qq.8.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.cld/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.final/README.md
 
 <!-- sase:referenced-by:end -->

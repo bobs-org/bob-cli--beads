@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/bob_refs_land_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_refs_land_fixes.md
 
@@ -72,10 +72,12 @@ Integration: no non-epic commits landed in bob-cli or bob-mac-capture after this
 | read-by | [agent:bob-cli-5s.10.2][2] | Need parent epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-5s.10.3][3] | epic decisions | 1 |
 | read-by | [agent:bob-cli-5s.10.4][4] | Need epic decisions and plan scope | 1 |
+| read-by | [agent:bob-cli-5s.10.land--1][5] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.10.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.10.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.10.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.10.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-5s.10.land.md
 
 <!-- sase:referenced-by:end -->

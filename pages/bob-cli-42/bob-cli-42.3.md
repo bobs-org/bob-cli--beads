@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-42](README.md) / bob-cli-42.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.05.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.05.linker.w0.md) · **Assignee:** `bob-cli-42.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.05.linker.w0` · **Assignee:** `bob-cli-42.3` · **Size:** medium
 **Created:** 2026-10-03 16:27:19 EDT · **Closed:** 2026-10-03 17:25:08 EDT
 **Plan:** [202610/ctrl\_shift\_p\_task\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_shift_p_task_card.md)
 
@@ -33,3 +33,15 @@ card-view: add the task header, recommendation timeline, priority strip, stable 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c0ff974`](https://github.com/bobs-org/bob-plugins/commit/c0ff9742efb7c49e948d61f50a06383948acb952) | feat(navigation-hotkeys): render compact Task Card view | [bob-cli-42.3](bob-cli-42.3.md) | 2026-10-03 17:31:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-42.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-42.3/README.md
+
+<!-- sase:referenced-by:end -->

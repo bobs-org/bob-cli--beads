@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ac](README.md) / bob-cli-ac.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.w1.md) · **Assignee:** `bob-cli-ac.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95.w1` · **Assignee:** `bob-cli-ac.5` · **Size:** small
 **Created:** 2026-10-20 18:36:53 EDT · **Closed:** 2026-10-20 23:34:49 EDT
 **Plan:** [202610/crates\_io\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/crates_io_release_train.md)
 
@@ -55,7 +55,7 @@ PENDING REDISPATCH: after this guard-token fix lands on master, re-run github ph
 | read-by | [agent:bob-cli-ac.5][1] | Need full notes, history, and remaining work for github phase | 2 |
 | read-by | [agent:bob-cli-ac.6][2] | Check whether the GitHub phase recorded setup details needed for current maintainer documentation | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.6/README.md
 
 <!-- sase:referenced-by:end -->

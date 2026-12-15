@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.8` · **Size:** large
 **Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-12-01 02:13:03 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -42,3 +42,17 @@ period-strip-when: paint the Gaps fact and pooled coverage hint, and add When to
 | bob-plugins | [`bob-plugins@bacf5d5`](https://github.com/bobs-org/bob-plugins/commit/bacf5d527518ce756132347141b2c6467b243ad1) | feat(period-strip): add Gap Time When charts | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-11-30 23:06:17 EST |
 | bob-cli | [`d3bb205`](https://github.com/bobs-org/bob-cli/commit/d3bb205cd60bf891b9bc3a62f78dd9efb10e84fb) | fix(completion): avoid cache writes during completion | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:12:11 EST |
 | bob-plugins | [`bob-plugins@7e21b8d`](https://github.com/bobs-org/bob-plugins/commit/7e21b8dabb72d02ca86d3355f7e112945625caad) | test(fixtures): align dependent move expectations | [bob-cli-s8.8](bob-cli-s8.8.md) | 2026-12-01 02:18:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-sd.4.1.land][2] | Check whether the vault-cache completion owner kept the process-wide suppression flag deliberately | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-lh
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4l.linker.w0.md) · **Assignee:** `bob-cli-lh.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4l.linker.w0` · **Assignee:** `bob-cli-lh.land`
 **Created:** 2026-11-14 06:52:51 EST · **Closed:** 2026-11-14 10:19:21 EST
 **Plan:** [202611/bank\_badge\_strip\_family.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_badge_strip_family.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bank_badge_strip_family.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_badge_strip_family.md
 
@@ -66,7 +66,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-lj.1](../bob-cli-lj/bob-cli-lj.1.md) ◐ · ⧖ 2026-11-14
+- **Blocks:** [bob-cli-lj.1](../bob-cli-lj/bob-cli-lj.1.md) ✓ · ⧖ 2026-11-14
 
 ## Agents
 
@@ -97,18 +97,26 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dz][1] | Confirm lh is the bank epic that introduced bank report -p before noting the completion-kinds fix | 1 |
-| read-by | [agent:research.4m.cdx][2] | Read requested bank badge epic as the baseline for independent visualization research | 1 |
-| read-by | [agent:research.4m.cld][3] | Research context for bank transaction visualizations on period notes (extending the bank badge epic) | 1 |
-| read-by | [agent:research.4m.final][4] | Consolidating bank period visualization research; need current epic status to resolve researcher disagreement about what has landed | 1 |
-| read-by | [agent:research.4m.gem][5] | Understand bank badge epic context and requirements | 1 |
-| read-by | [agent:research.4m.mus][6] | Researching bank transaction visualizations building on bank badge work | 1 |
+| read-by | [agent:bob-cli-lj.1][1] | Start gate: badge epic must be closed first | 1 |
+| read-by | [agent:bob-cli-lj.2][2] | Start gate: badge epic must be closed first | 2 |
+| read-by | [agent:bob-cli-lj.3][3] | Start gate: badge epic must be closed first | 1 |
+| read-by | [agent:bob-cli-lj.land][4] | Check the badge land note that recorded the Chromium exit-0 skip | 1 |
+| read-by | [agent:dz][5] | Confirm lh is the bank epic that introduced bank report -p before noting the completion-kinds fix | 1 |
+| read-by | [agent:research.4m.cdx][6] | Read requested bank badge epic as the baseline for independent visualization research | 1 |
+| read-by | [agent:research.4m.cld][7] | Research context for bank transaction visualizations on period notes (extending the bank badge epic) | 1 |
+| read-by | [agent:research.4m.final][8] | Consolidating bank period visualization research; need current epic status to resolve researcher disagreement about what has landed | 1 |
+| read-by | [agent:research.4m.gem][9] | Understand bank badge epic context and requirements | 1 |
+| read-by | [agent:research.4m.mus][10] | Researching bank transaction visualizations building on bank badge work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.dz.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4m.cdx/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4m.cld/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4m.final/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4m.gem/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4m.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.dz/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4m.cdx/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4m.cld/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4m.final/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4m.gem/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4m.mus/README.md
 
 <!-- sase:referenced-by:end -->

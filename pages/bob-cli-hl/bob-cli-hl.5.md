@@ -32,12 +32,6 @@ mac: render the Merging-in band inside the new-task card, pending and refusal st
 - **Depends on:** [bob-cli-hl.3](bob-cli-hl.3.md) ✓ · ⧖ 2026-11-05
 - **Depends on:** [bob-cli-hl.4](bob-cli-hl.4.md) ✓ · ⧖ 2026-11-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-hl.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.md) | [bob-cli-hl.5](bob-cli-hl.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -46,8 +40,10 @@ mac: render the Merging-in band inside the new-task card, pending and refusal st
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hl.5.1.1][1] | Need epic DECISIONS for phase work | 1 |
 | read-by | [agent:bob-cli-hl.5.1.land--4][2] | Need epic phase clauses for completion check | 1 |
+| read-by | [agent:bob-cli-hl.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.5.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

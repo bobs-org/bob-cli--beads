@@ -18,12 +18,6 @@ mac: render every Pull-In group from bob's copy, decode and present relation off
 - **Depends on:** [bob-cli-fs.4](bob-cli-fs.4.md) ✓ · ⧖ 2026-11-02
 - **Depends on:** [bob-cli-fs.5](bob-cli-fs.5.md) ✓ · ⧖ 2026-11-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-fs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fs.10.md) | [bob-cli-fs.10](bob-cli-fs.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

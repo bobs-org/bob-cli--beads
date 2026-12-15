@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ex](README.md) / bob-cli-ex.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bp.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bp.f0.md) · **Assignee:** `bob-cli-ex.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bp.f0` · **Assignee:** `bob-cli-ex.3` · **Size:** medium
 **Created:** 2026-10-31 12:01:12 EDT · **Closed:** 2026-10-31 14:14:55 EDT
 **Plan:** [202610/project\_note\_seals.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/project_note_seals.md)
 
@@ -28,7 +28,13 @@ mac_seal: Bob Mac Capture decodes the `project_note` span modifier and the new s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-ex.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.3/README.md) | [bob-cli-ex.3](bob-cli-ex.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-ex.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.3/README.md) | [bob-cli-ex.3](bob-cli-ex.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@6b94f06`](https://github.com/bobs-org/bob-mac-capture/commit/6b94f061a96e8ac22174cad0ddb5bbd1fe19594b) | feat(mac-capture): seal project notes with @ and paint the project chip | [bob-cli-ex.3](bob-cli-ex.3.md) | 2026-10-31 14:15:48 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -38,6 +44,6 @@ mac_seal: Bob Mac Capture decodes the `project_note` span modifier and the new s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ex.3][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.3/README.md
 
 <!-- sase:referenced-by:end -->

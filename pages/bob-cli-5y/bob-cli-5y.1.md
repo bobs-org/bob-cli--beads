@@ -25,12 +25,6 @@ sase-hook-env: the sase file-hook runner exports the producing project's name to
 
 - **Blocks:** [bob-cli-5y.4](bob-cli-5y.4.md) ✓ · ⧖ 2026-10-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-5y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5y.1/README.md) | [bob-cli-5y.1](bob-cli-5y.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-es](README.md) / bob-cli-es.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bh](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bh.md) · **Assignee:** `bob-cli-es.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bh` · **Assignee:** `bob-cli-es.1` · **Size:** medium
 **Created:** 2026-10-30 18:30:34 EDT · **Closed:** 2026-10-30 19:33:10 EDT
 **Plan:** [202610/gcal\_events\_sync\_stamp.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gcal_events_sync_stamp.md)
 
@@ -41,6 +41,6 @@ cli-stamp: add the stamp module (render, recognize, parse, refresh rule), run it
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-es.1--1][1] | Need the phase scope, design file, notes, and DECISIONS | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-es.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-es.1.md
 
 <!-- sase:referenced-by:end -->

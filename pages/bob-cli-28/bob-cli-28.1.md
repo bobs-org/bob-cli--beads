@@ -30,3 +30,19 @@ link-core: add the shared `@`/`^` solo grammar, the keep/move/insert Task Link p
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`22abed4`](https://github.com/bobs-org/bob-cli/commit/22abed47e7e882182f8b544333cf45a3a43d5da9) | feat(capture): solo Pomodoro-link grammar and atomic execution | [bob-cli-28.1](bob-cli-28.1.md) | 2026-09-27 11:17:29 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-28.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-2s.land][2] | Need the phase that introduced the duplicate Clippy failure | 1 |
+| read-by | [agent:bob-cli-55.land][3] | Confirm the causal phase for the clippy follow-ups proposed by bob-cli-55.1 and bob-cli-55.3 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-28.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2s.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-55.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -42,8 +42,10 @@ subopen-reader-rust: add the shared row grammar/parser, read SUBOPEN from the [!
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.2][1] | Need to verify the corrected proposed follow-up before closing this phase | 3 |
+| read-by | [agent:1cd--code][1] | Triage catalog epic follow-ups and record verified implementation evidence | 2 |
+| read-by | [agent:bob-cli-ld.2][2] | Need to verify the corrected proposed follow-up before closing this phase | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-om](README.md) / bob-cli-om.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5o.linker.w0.md) · **Assignee:** `bob-cli-om.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5o.linker.w0` · **Assignee:** `bob-cli-om.7` · **Size:** medium
 **Created:** 2026-11-21 10:32:18 EST · **Closed:** 2026-11-21 14:36:06 EST
 **Plan:** [202611/prose\_wikilink\_completion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_wikilink_completion.md)
 
@@ -47,7 +47,9 @@ record-card: attach proseField to the Record Card's text, suggest, and list stag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-om.7][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-om.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.land/README.md
 
 <!-- sase:referenced-by:end -->

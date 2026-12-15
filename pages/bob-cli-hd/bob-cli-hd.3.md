@@ -41,8 +41,12 @@ reconcile-pass: run the applier over today's open entries after blocked-link con
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-hd.3][1] | full details including notes for implementation | 2 |
+| read-by | [agent:bob-cli-hc.land][1] | Check whether the parallel epic's agents saw the plan/task_move test failures found while landing bob-cli-hc | 1 |
+| read-by | [agent:bob-cli-hd.3][2] | full details including notes for implementation | 2 |
+| read-by | [agent:bob-cli-hd.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
 
 <!-- sase:referenced-by:end -->

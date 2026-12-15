@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bp](README.md) / bob-cli-bp.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2f.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2f.linker.w1.md) · **Assignee:** `bob-cli-bp.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2f.linker.w1` · **Assignee:** `bob-cli-bp.5` · **Size:** medium
 **Created:** 2026-10-24 16:30:45 EDT · **Closed:** 2026-10-24 18:21:34 EDT
 **Plan:** [202610/daily\_note\_day\_strip.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_note_day_strip.md)
 
@@ -49,7 +49,7 @@ strip-mount: mount the strip as a CodeMirror StateField block widget after the l
 | read-by | [agent:bob-cli-bp.5--1][1] | Confirm the required follow-up and manual Mac-check notes before closing | 3 |
 | read-by | [agent:bob-cli-bp.land][2] | Need the child scope and notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bp.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bp.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-bp.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bp.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,7 +43,9 @@ viewer: expose a bob-ledger-tools `attachments` api namespace, then give the Z v
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gn.2][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-gn.land--2][2] | Need every phase note for required epic proposal triage closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gn.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gn.land.md
 
 <!-- sase:referenced-by:end -->

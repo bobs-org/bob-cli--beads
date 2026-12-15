@@ -42,7 +42,9 @@ plugin-z-dispatch: teach the Z resolver and path-bullet import about the video c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mj.4][1] | Need the phase scope, design file, prior notes, and epic decisions before continuing work | 1 |
+| read-by | [agent:bob-cli-mj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-1w](README.md) / bob-cli-1w.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.apollo.e.md) · **Assignee:** `bob-cli-1w.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e` · **Assignee:** `bob-cli-1w.1` · **Size:** medium
 **Created:** 2026-09-03 17:42:11 EDT · **Closed:** 2026-09-03 19:14:26 EDT
 **Plan:** [202609/projects\_tab\_init.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/projects_tab_init.md)
 
@@ -17,10 +17,4 @@ cli: add the repeatable `-p/--project` selector beside `--all`, a `-j/--json` mo
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1w.2](bob-cli-1w.2.md) ◐ · ⧖ 2026-09-03
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-1w.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1w.1/README.md) | [bob-cli-1w.1](bob-cli-1w.1.md) | 0 |
+- **Blocks:** [bob-cli-1w.2](bob-cli-1w.2.md) ✓ · ⧖ 2026-09-03

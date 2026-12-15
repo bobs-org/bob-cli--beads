@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lh](README.md) / bob-cli-lh.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4l.linker.w0.md) · **Assignee:** `bob-cli-lh.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4l.linker.w0` · **Assignee:** `bob-cli-lh.1` · **Size:** medium
 **Created:** 2026-11-14 06:52:51 EST · **Closed:** 2026-11-14 07:54:33 EST
 **Plan:** [202611/bank\_badge\_strip\_family.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_badge_strip_family.md)
 
@@ -40,6 +40,6 @@ report-periods: add -p/--period (resolved by the periods calendar, all time over
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lh.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lh.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lh.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,7 +43,9 @@ batch: implement section 5, including stable pre-pick keys, earliest-item owners
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gj.2.1.2][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-gj.land][2] | Recheck nested note-pull child notes and follow-ups before closing bob-cli-gj | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.land/README.md
 
 <!-- sase:referenced-by:end -->

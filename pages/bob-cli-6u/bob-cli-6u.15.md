@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u](README.md) / bob-cli-6u.15
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.70](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.70.md) · **Assignee:** `bob-cli-6u.15` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.70` · **Assignee:** `bob-cli-6u.15` · **Size:** medium
 **Created:** 2026-10-12 10:26:02 EDT · **Closed:** 2026-10-12 12:15:18 EDT
 **Plan:** [202610/prj\_line\_project\_blocking.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_project_blocking.md)
 
@@ -48,8 +48,8 @@ plugins-compat: 3208e8c follow-up: read ^prj inline scheduled, use the resident 
 | read-by | [agent:bob-cli-6u.15][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-6u.8][3] | Need epic and children status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.72/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.15/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.72.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.15/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.8/README.md
 
 <!-- sase:referenced-by:end -->

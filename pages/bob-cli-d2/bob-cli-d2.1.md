@@ -38,7 +38,9 @@ pointer-fix: make both PDF-sync executors carry the planned birth-only source_ma
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-d2.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-d2.land--1][2] | Final acceptance re-read after recording verification artifacts and blockers | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-d2.land.md
 
 <!-- sase:referenced-by:end -->

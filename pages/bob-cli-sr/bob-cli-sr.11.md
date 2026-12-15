@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sr](README.md) / bob-cli-sr.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.72.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.72.linker.w0.md) · **Assignee:** `bob-cli-sr.11` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.72.linker.w0` · **Assignee:** `bob-cli-sr.11` · **Size:** small
 **Created:** 2026-12-01 12:12:53 EST · **Closed:** 2026-12-02 02:54:57 EST
 **Plan:** [202612/capture\_clip\_line\_owned.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md)
 
@@ -40,6 +40,6 @@ clip-expectation: capture JSON reports `clip_sha256` over the clipboard values a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sr.11][1] | Review this phase bead's recorded notes before coding | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.11/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.11/README.md
 
 <!-- sase:referenced-by:end -->

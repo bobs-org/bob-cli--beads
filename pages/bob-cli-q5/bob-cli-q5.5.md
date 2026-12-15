@@ -89,12 +89,6 @@ plugin-marks: the alarm-clock definition mark that replaces 🍅 while asleep (a
 - **Depends on:** [bob-cli-q5.4](bob-cli-q5.4.md) ✓ · ⧖ 2026-11-25
 - **Blocks:** [bob-cli-q5.6](bob-cli-q5.6.md) ✓ · ⧖ 2026-11-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.5.md) | [bob-cli-q5.5](bob-cli-q5.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

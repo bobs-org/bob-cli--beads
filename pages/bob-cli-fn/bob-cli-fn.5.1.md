@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fn.5](bob-cli-fn.5.md) / bob-cli-fn.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-fn.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fn.land.md) · **Assignee:** `bob-cli-fn.5.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-fn.land` · **Assignee:** `bob-cli-fn.5.1` · **Size:** medium
 **Created:** 2026-11-02 07:14:36 EST · **Closed:** 2026-11-02 07:59:54 EST
 **Plan:** [202611/capture\_list\_section\_names.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_list_section_names.md)
 
@@ -41,6 +41,6 @@ section-selectors: add slug matching to `@route#selector` section selectors, mak
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fn.5.1--2][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fn.5.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fn.5.1.md
 
 <!-- sase:referenced-by:end -->

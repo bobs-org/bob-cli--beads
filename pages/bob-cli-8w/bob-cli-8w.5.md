@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8w](README.md) / bob-cli-8w.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8q.md) · **Assignee:** `bob-cli-8w.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8q` · **Assignee:** `bob-cli-8w.5` · **Size:** medium
 **Created:** 2026-10-17 15:54:14 EDT · **Closed:** 2026-10-17 17:35:54 EDT
 **Plan:** [202610/ctrl\_enter\_capture\_and\_open.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_enter_capture_and_open.md)
 
@@ -39,6 +39,6 @@ mac-open-affordances: add the footer `⌃↩ Open` chip and a destinations capsu
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8w.5][1] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8w.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8w.5/README.md
 
 <!-- sase:referenced-by:end -->

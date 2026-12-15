@@ -42,7 +42,9 @@ prompt-and-cycler: block-id-prompt unlink, delete, and duplicate prune agree tou
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hd.8--1][1] | Need the phase scope, notes, and design file before completing validation | 1 |
+| read-by | [agent:bob-cli-hd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hd.8.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
 
 <!-- sase:referenced-by:end -->

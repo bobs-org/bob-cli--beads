@@ -22,7 +22,7 @@ projects-list-json: add the versioned JSON report (projects, catalogs, findings)
 ## Dependencies
 
 - **Depends on:** [bob-cli-ld.4](bob-cli-ld.4.md) ✓ · ⧖ 2026-11-13
-- **Blocks:** [bob-cli-ld.9](bob-cli-ld.9.md) ◐ · ⧖ 2026-11-13
+- **Blocks:** [bob-cli-ld.9](bob-cli-ld.9.md) ✓ · ⧖ 2026-11-13
 
 ## Agents
 
@@ -42,8 +42,10 @@ projects-list-json: add the versioned JSON report (projects, catalogs, findings)
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.6--1][1] | Need the phase scope and prior verification state after monitored just check failed | 2 |
+| read-by | [agent:1cd--code][1] | Triage all phase follow-up notes in the approved finish plan | 2 |
+| read-by | [agent:bob-cli-ld.6--1][2] | Need the phase scope and prior verification state after monitored just check failed | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.6.md
 
 <!-- sase:referenced-by:end -->

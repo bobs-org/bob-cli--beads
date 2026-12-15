@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sg](README.md) / bob-cli-sg.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.gp.f0.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.gp.f0.f0.md) · **Assignee:** `bob-cli-sg.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.gp.f0.f0` · **Assignee:** `bob-cli-sg.1` · **Size:** medium
 **Created:** 2026-11-30 17:12:46 EST · **Closed:** 2026-11-30 18:06:33 EST
 **Plan:** [202611/ctrl\_j\_close\_log\_bullet.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ctrl_j_close_log_bullet.md)
 
@@ -41,8 +41,12 @@ bob_newline_edits: add the additive top-level `newline_edits` array to `capture-
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-sg.1][1] | Need the phase scope, design file, DECISIONS, and notes before continuing leftover work | 3 |
+| read-by | [agent:bob-cli-s9.10.1.1][1] | Check whether an existing task tracks the clean-base unused BTreeSet lint failure | 1 |
+| read-by | [agent:bob-cli-sg.1][2] | Need the phase scope, design file, DECISIONS, and notes before continuing leftover work | 3 |
+| read-by | [agent:bob-cli-sg.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sg.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sg.land/README.md
 
 <!-- sase:referenced-by:end -->

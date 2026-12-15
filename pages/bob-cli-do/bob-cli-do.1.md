@@ -14,9 +14,3 @@ vault-repair: restore sase_agent_recovery.md from 8ca09ee75^, let bob task recon
 ## Notes
 
 [2026-10-28T14:52:35Z · bob-cli-do.1] Restored sase_agent_recovery.md from 8ca09ee75^ after confirming no unique clobbered lines; bob task reconcile removed the expected 8 stale mirrors; bob ref scan --dry-run passed 549 PDFs with 0 failures on athena and Mac; vault sync landed as d6f1a72dd; Mac note is clean and retains the restored ^prj line; epic-symbols reports none.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-do.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-do.1/README.md) | [bob-cli-do.1](bob-cli-do.1.md) | 0 |

@@ -43,7 +43,9 @@ executable-stubs: repair the Spotify and Gmail executable-stub races and close b
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-re.2][1] | check phase notes for prior work | 2 |
+| read-by | [agent:bob-cli-re.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-re.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-re.land/README.md
 
 <!-- sase:referenced-by:end -->

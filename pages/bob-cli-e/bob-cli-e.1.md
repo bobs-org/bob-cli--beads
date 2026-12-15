@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.s8/README.md) · **Assignee:** `bob-cli-e.1` · **Size:** medium
 **Created:** 2026-08-03 04:08:24 EDT · **Closed:** 2026-08-03 04:14:36 EDT
-**Plan:** [202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
+**Plan:** [plans:202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
 
 ## Description
 
@@ -17,10 +17,4 @@ config: teach the bullet-property config loader a `values: priority` kind with a
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-e.2](bob-cli-e.2.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-e.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.1/README.md) | [bob-cli-e.1](bob-cli-e.1.md) | 0 |
+- **Blocks:** [bob-cli-e.2](bob-cli-e.2.md) ✓ · ⧖ 2026-08-03

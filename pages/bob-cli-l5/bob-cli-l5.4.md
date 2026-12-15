@@ -32,3 +32,15 @@ docs: author docs/gcal-acks.md, update docs/gcal.md (commands, row-ownership tab
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b68af01`](https://github.com/bobs-org/bob-cli/commit/b68af013d1fc403460d988c92b72fe4265767c43) | docs(gcal): document external event acknowledgements | [bob-cli-l5.4](bob-cli-l5.4.md) | 2026-11-13 03:57:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-l5.4][1] | Need the phase scope, prior notes, and design file before continuing assigned work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-l5.4/README.md
+
+<!-- sase:referenced-by:end -->

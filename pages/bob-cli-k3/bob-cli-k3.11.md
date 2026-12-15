@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:6e5e9bf6b52022f12f5b233a | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -58,9 +58,11 @@ albums-wrapup: remove the config `records:` reader and its transition fallback, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k3.11][1] | Verify the transcript artifact and documented docs-check follow-up before phase closure | 3 |
-| read-by | [agent:research.4f.grk][2] | Need cutover/docs-audit status before recommending creating a fifth album for a blog | 1 |
+| read-by | [agent:bob-cli-kr.4.1.2--1][2] | Check whether the unchanged bob-docs broken event-notes page link is an existing tracker | 1 |
+| read-by | [agent:research.4f.grk][3] | Need cutover/docs-audit status before recommending creating a fifth album for a blog | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k3.11/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4f.grk/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kr.4.1.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4f.grk/README.md
 
 <!-- sase:referenced-by:end -->

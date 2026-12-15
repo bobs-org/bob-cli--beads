@@ -37,12 +37,6 @@ vault-migration: gate `bob task rename-drawer REQUIREMENTS NOTES` and one `bob t
 - **Depends on:** [bob-cli-on.5](bob-cli-on.5.md) ✓ · ⧖ 2026-11-21
 - **Depends on:** [bob-cli-on.9](bob-cli-on.9.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-on.16](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-on.16.md) | [bob-cli-on.16](bob-cli-on.16.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

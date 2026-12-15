@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-uj
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7r.final.w0` · **Assignee:** `bob-cli-uj.land`
 **Created:** 2026-12-05 07:53:57 EST · **Closed:** 2026-12-05 16:51:40 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/album_subtracks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-v2][2] | The subtracks epic (outline_updates phase) introduced the tracks consequence whose rewrites over-report |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-v2/README.md
 
 <!-- sase:links:end -->
 
@@ -55,7 +57,7 @@ Any choice of a single-value Choices field can name another choice of the same f
 | [bob-cli-uj.4](bob-cli-uj.4.md) | Chapter pages: a parent track reads its whole subtree | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.5](bob-cli-uj.5.md) | Outline order: record walk and \`\[!records\]\` index follow the tree | ✓ closed | medium | 2026-12-05 | 1 | 4 |
 | [bob-cli-uj.6](bob-cli-uj.6.md) | Edition chapters: album PDFs nest outline groups | ✓ closed | small | 2026-12-05 | 1 | 1 |
-| [bob-cli-uj.7](bob-cli-uj.7.md) | Capture breadcrumbs: record-value completions show where a choice lives | ✓ closed | small | 2026-12-05 | 1 | 2 |
+| [bob-cli-uj.7](bob-cli-uj.7.md) | Capture breadcrumbs: record-value completions show where a choice lives | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.8](bob-cli-uj.8.md) | Plugin paths: every track parser, ring, and heading reader learns nesting | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uj.9](bob-cli-uj.9.md) | Track Card outline: crumbs, chapter contents, choice tree, real-Obsidian e2e | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 
@@ -121,10 +123,10 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uj.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md) | [bob-cli-uj.4](bob-cli-uj.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.5.md) | [bob-cli-uj.5](bob-cli-uj.5.md) | 4 |
 | [bbugyi200.apollo.bob-cli-uj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.6/README.md) | [bob-cli-uj.6](bob-cli-uj.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 2 |
+| [bbugyi200.apollo.bob-cli-uj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md) | [bob-cli-uj.7](bob-cli-uj.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md) | [bob-cli-uj.8](bob-cli-uj.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md) | [bob-cli-uj.9](bob-cli-uj.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md) | [bob-cli-uj](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-uj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.land/README.md) | [bob-cli-uj](README.md) | 3 |
 
 ## Commits
 
@@ -134,7 +136,6 @@ flowchart TD
 | bob-cli | [`3bc5da9`](https://github.com/bobs-org/bob-cli/commit/3bc5da90dfa76903b0dc73541b7cb65a861bef2d) | feat(albums): order walk and index by choice outline | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 10:15:13 EST |
 | bob-cli | [`d1741d2`](https://github.com/bobs-org/bob-cli/commit/d1741d25c8abe5b36f2e648f90ea8e53ef993fcd) | feat(albums): keep mapping-form choices through albums update | [bob-cli-uj.2](bob-cli-uj.2.md) | 2026-12-05 10:29:41 EST |
 | bob-cli | [`a36d67a`](https://github.com/bobs-org/bob-cli/commit/a36d67a66e9dfde27880233fd1a28375a1f8adfe) | feat(capture-complete): order record choices in outline pre-order with breadcrumb detail | [bob-cli-uj.7](bob-cli-uj.7.md) | 2026-12-05 10:40:59 EST |
-| bob-mac-capture | [`bob-mac-capture@52cc0e3`](https://github.com/bobs-org/bob-mac-capture/commit/52cc0e31a9827743175c4a1aed2575a8bb910c72) | feat(capture): render record value detail as secondary text | [bob-cli-uj.7](bob-cli-uj.7.md) | 2026-12-05 10:41:52 EST |
 | bob-cli | [`00cf41b`](https://github.com/bobs-org/bob-cli/commit/00cf41b14372afd2df6943064f3e7c7b6c1d4aa3) | feat(albums): write subtracks at nested paths with sibling rings and inclusive JSON | [bob-cli-uj.3](bob-cli-uj.3.md) | 2026-12-05 10:55:04 EST |
 | bob-cli | [`7bd5bee`](https://github.com/bobs-org/bob-cli/commit/7bd5bee9d29e7314be4dd78bcc316eb90d084ac9) | test(albums): fix outline-order membership assertion | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 10:55:17 EST |
 | bob-cli | [`c0a0c24`](https://github.com/bobs-org/bob-cli/commit/c0a0c24dbfd7ccd112b9f9cd26b7f7abc5b4b436) | fix(albums): pass declaration to track projection test | [bob-cli-uj.5](bob-cli-uj.5.md) | 2026-12-05 11:11:10 EST |
@@ -156,28 +157,38 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-uj.1][1] | need epic scope | 1 |
-| read-by | [agent:bob-cli-uj.3][2] | Need epic scope for subtrack_pages phase | 1 |
-| read-by | [agent:bob-cli-uj.4][3] | Need parent epic DECISIONS, phases, and overall design | 1 |
-| read-by | [agent:bob-cli-uj.7][4] | Need parent epic context | 1 |
-| read-by | [agent:bob-cli-uj.8][5] | check epic status | 1 |
-| read-by | [agent:bob-cli-uj.land][6] | Need the parent link | 2 |
-| read-by | [agent:bob-cli-uk.1][7] | Need uj phase IDs for coordination edges and notes | 1 |
-| read-by | [agent:research.7y.cdx][8] | Determine whether choice-description work can proceed concurrently | 2 |
-| read-by | [agent:research.7y.cld][9] | Understand in-progress epic to plan parallel album choice description work | 1 |
-| read-by | [agent:research.7y.grk][10] | Need epic scope and status to judge coordination with choice descriptions | 1 |
-| read-by | [agent:research.7y.mus][11] | research album choice descriptions coordination with subtracks epic | 1 |
+| read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check whether the failing track-card test is tracked | 1 |
+| read-by | [agent:bob-cli-uj.1][2] | need epic scope | 1 |
+| read-by | [agent:bob-cli-uj.3][3] | Need epic scope for subtrack_pages phase | 1 |
+| read-by | [agent:bob-cli-uj.4][4] | Need parent epic DECISIONS, phases, and overall design | 1 |
+| read-by | [agent:bob-cli-uj.7][5] | Need parent epic context | 1 |
+| read-by | [agent:bob-cli-uj.8][6] | check epic status | 1 |
+| read-by | [agent:bob-cli-uj.land][7] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-uk.1][8] | Need uj phase IDs for coordination edges and notes | 1 |
+| read-by | [agent:research.7y.cdx][9] | Determine whether choice-description work can proceed concurrently | 2 |
+| read-by | [agent:research.7y.cld][10] | Understand in-progress epic to plan parallel album choice description work | 1 |
+| read-by | [agent:research.7y.grk][11] | Need epic scope and status to judge coordination with choice descriptions | 1 |
+| read-by | [agent:research.7y.mus][12] | research album choice descriptions coordination with subtracks epic | 1 |
+| read-by | [agent:research.8w.cdx][13] | Research completed capture foundation and parallel annotation-routing epic | 1 |
+| read-by | [agent:research.8w.cld][14] | Understand the parallel epic to plan concurrency with new capture type filters | 1 |
+| read-by | [agent:research.8w.grk][15] | Need uj epic status to judge parallel-work constraint | 1 |
+| read-by | [agent:research.8w.mus][16] | Research capture type filters parallel work with uj | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.7/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.8/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cdx/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.grk/README.md
-[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.8/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.1/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7y.cdx/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7y.cld/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7y.grk/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7y.mus/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.cdx/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.cld/README.md
+[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.grk/README.md
+[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.mus/README.md
 
 <!-- sase:referenced-by:end -->

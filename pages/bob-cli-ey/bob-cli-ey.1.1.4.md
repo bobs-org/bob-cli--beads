@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey.1.1](bob-cli-ey.1.1.md) / bob-cli-ey.1.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ey.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.md) · **Assignee:** `bob-cli-ey.1.1.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ey.1` · **Assignee:** `bob-cli-ey.1.1.4` · **Size:** small
 **Created:** 2026-10-31 12:58:15 EDT · **Closed:** 2026-10-31 20:49:11 EDT
 **Plan:** [202610/cli\_directives\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/cli_directives_split.md)
 
@@ -40,6 +40,6 @@ bare-hash-type-marker: a free-standing bare `#` at an item edge becomes an incom
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.1.1.4--2][1] | Need notes, remaining work, and epic DECISIONS | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.1.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.1.1.4.md
 
 <!-- sase:referenced-by:end -->

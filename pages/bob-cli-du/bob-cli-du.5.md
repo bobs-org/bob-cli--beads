@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du](README.md) / bob-cli-du.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.aw.md) · **Assignee:** `bob-cli-du.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.aw` · **Assignee:** `bob-cli-du.5` · **Size:** medium
 **Created:** 2026-10-28 14:49:53 EDT · **Closed:** 2026-10-28 15:36:09 EDT
 **Plan:** [202610/relation\_complete\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_complete_labels.md)
 
@@ -40,6 +40,6 @@ cycler-done-api: expose completeTaskLineText and finalizeClosedTasks on the cycl
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-du.5][1] | need assignee name for commit trailer | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.5/README.md
 
 <!-- sase:referenced-by:end -->

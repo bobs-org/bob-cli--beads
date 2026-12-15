@@ -33,14 +33,13 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-wc.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.1.md) | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3a43f48`](https://github.com/bobs-org/bob-cli/commit/3a43f48ae5eeb8c5a4a26af71fa774470758fd06) | fix(highlights): reuse annotated freeze and heal book catalogs | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:10:58 EST |
-| bob-plugins | [`bob-plugins@92431b3`](https://github.com/bobs-org/bob-plugins/commit/92431b3a1f9264c2ff2e96f97060b685dc2b600b) | fix(record-links): stamp dates, hide snippets, and pin index snapshots | [bob-cli-wc.8.1](bob-cli-wc.8.1.md) | 2026-12-09 23:13:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -49,10 +48,12 @@ links-index-fixes: fix the bob-ledger-tools Record Link index so #hide subtrees 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.2][1] | check dependency landed | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread descendant notes for full nested closeout review | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Re-read parent and sibling bead notes before deciding nested epic readiness | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land][2] | Need the child scope and notes for parent readiness recheck | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][3] | Reread descendant notes for full nested closeout review | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Re-read parent and sibling bead notes before deciding nested epic readiness | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

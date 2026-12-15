@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr.4.1](bob-cli-kr.4.1.md) / bob-cli-kr.4.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-kr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.md) · **Assignee:** `bob-cli-kr.4.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-kr.4` · **Assignee:** `bob-cli-kr.4.1.4` · **Size:** medium
 **Created:** 2026-11-12 13:46:53 EST · **Closed:** 2026-11-12 17:40:26 EST
 **Plan:** [202611/album\_schema\_card\_editor.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_card_editor.md)
 
@@ -43,12 +43,14 @@ editor-acceptance: extend the existing scratch-vault album harness to prove real
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.4.1.4][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-kr.4.1.land][2] | Need the child scope and notes | 1 |
-| read-by | [agent:dq--3][3] | Determine prerequisite resolution and whether test repair can close | 1 |
+| read-by | [agent:1cv--1][1] | Final review of every descendant note and follow-up disposition for kr closure | 1 |
+| read-by | [agent:bob-cli-kr.4.1.4][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-kr.4.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:dq--3][4] | Determine prerequisite resolution and whether test repair can close | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-kr.4.1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.1.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.dq.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.4.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.4.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.dq.md
 
 <!-- sase:referenced-by:end -->

@@ -39,12 +39,6 @@ notice-acceptance: with a compatible bob and the built app, run the six end-to-e
 
 - **Depends on:** [bob-cli-q5.8.1.6.4](bob-cli-q5.8.1.6.4.md) ✓ · ⧖ 2026-11-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8.1.6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) | [bob-cli-q5.8.1.6.5](bob-cli-q5.8.1.6.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

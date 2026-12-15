@@ -26,3 +26,15 @@ redraft-w40: redraft the drafted W40 (Sep 28 – Oct 4) under its v2 callout wit
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-j4.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j4.5.md) | [bob-cli-j4.5](bob-cli-j4.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-j4.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j4.land/README.md
+
+<!-- sase:referenced-by:end -->

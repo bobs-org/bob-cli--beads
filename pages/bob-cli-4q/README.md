@@ -7,6 +7,20 @@
 **Created:** 2026-10-06 14:57:17 EDT · **Closed:** 2026-10-06 16:16:27 EDT
 **Plan:** [202610/inbox\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inbox_routing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/inbox_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inbox_routing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 On an open task that lives in an inbox note, every Ctrl+Shift+P Task Card commit and every Ctrl+Shift+Enter toggle first asks where the task goes. Nothing is written until a destination is chosen. The task then lands in its new home with the action applied, and a review-walk landing advances to the next item, so morning triage never needs a separate Ctrl+Shift+M.
@@ -68,3 +82,17 @@ flowchart TD
 | bob-cli | [`0ca5a13`](https://github.com/bobs-org/bob-cli/commit/0ca5a13a16282c3c93b858c5673db3bafc82c3d6) | docs(inbox-routing): say non-closing Task Card answers route last before writing | [bob-cli-4q](README.md) | 2026-10-06 16:18:16 EDT |
 | bob-plugins | [`bob-plugins@a46ce9b`](https://github.com/bobs-org/bob-plugins/commit/a46ce9b397e9ddd0de4fa148a6e3c368049d153e) | fix(inbox-routing): guard no-op moves, cancel pending routes, revalidate toggle source (nav 2.10.1, block-id-prompt 1.23.1) | [bob-cli-4q](README.md) | 2026-10-06 16:19:08 EDT |
 | bob-cli--plans | [`bob-cli--plans@a516c70`](https://github.com/bobs-org/bob-cli--plans/commit/a516c701b909ef79a4d04942d3315803a689491d) | docs(inbox-routing): mark epic plan done | [bob-cli-4q](README.md) | 2026-10-06 16:19:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-dw.land][1] | Confirm closed before removing stale duplicate status: wip from its plan frontmatter | 1 |
+| read-by | [agent:research.0e.mus][2] | final audit of top-10 impact candidates | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+
+<!-- sase:referenced-by:end -->

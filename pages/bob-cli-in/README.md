@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/gmail_sync_ii3_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_sync_ii3_completion.md
 
@@ -93,9 +93,11 @@ flowchart TD
 | read-by | [agent:bob-cli-in.2][1] | Need parent epic notes and DECISIONS for recovery phase | 2 |
 | read-by | [agent:bob-cli-in.3][2] | Need the parent epic decisions and acceptance context for this phase | 1 |
 | read-by | [agent:bob-cli-in.4][3] | Need parent epic DECISIONS that this phase must honor | 1 |
+| read-by | [agent:bob-cli-in.land--1][4] | Need landing-tale status before retrying verification and nested closeout | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-in.land.md
 
 <!-- sase:referenced-by:end -->

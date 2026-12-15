@@ -42,13 +42,7 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`ab27442`](https://github.com/bobs-org/bob-cli/commit/ab27442d45c423d28ebc0dcc1a07b302e38049f5) | feat(capture): guard misplaced %o:\<tag\> directives and cover grammar-50 task-tag edges | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 2026-12-15 14:41:19 EST |
+| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -58,8 +52,10 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.2][1] | Sibling is in_progress though it depends on my phase; check whether it did anything | 1 |
 | read-by | [agent:bob-cli-yz.2.1.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-yz.2.1.4][3] | Check whether the mixed-order guard landed and any notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.4/README.md
 
 <!-- sase:referenced-by:end -->

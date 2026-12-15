@@ -34,3 +34,15 @@ mac-capture: decode the new context, candidates and kind in bob-mac-capture, ren
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@9e61a77`](https://github.com/bobs-org/bob-mac-capture/commit/9e61a773eff320c748e160107e17f0b5f92b9cf6) | feat(capture): active-task pomodoro link completion, preview and notifications | [bob-cli-28.4](bob-cli-28.4.md) | 2026-09-27 12:53:44 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-28.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-28.4/README.md
+
+<!-- sase:referenced-by:end -->

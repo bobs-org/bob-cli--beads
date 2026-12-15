@@ -23,14 +23,13 @@ plugin-tasks-command-closes: after a Bob gesture runs a Tasks set-status command
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md) | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-y6.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md) | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d1f1583`](https://github.com/bobs-org/bob-cli/commit/d1f1583a62820e6ef263d58e2066f86b51ac16f1) | docs(task-instants): list the Tasks-command closes that stamp closed\_at | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:31:31 EST |
-| bob-plugins | [`bob-plugins@be30386`](https://github.com/bobs-org/bob-plugins/commit/be3038677ce38ee83370befc01a887f89fab4452) | feat(tasks): stamp witnessed close minutes after Tasks set-status commands | [bob-cli-y6.11.1.3](bob-cli-y6.11.1.3.md) | 2026-12-15 02:32:18 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,9 +40,11 @@ plugin-tasks-command-closes: after a Bob gesture runs a Tasks set-status command
 | read-by | [agent:bob-cli-y6.11.1.2][1] | check whether phase 3 is concurrently being worked | 1 |
 | read-by | [agent:bob-cli-y6.11.1.3][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y6.11.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-y6.land][4] | Need grandchild phase notes to confirm follow-up triage | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

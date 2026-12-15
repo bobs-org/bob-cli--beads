@@ -52,12 +52,6 @@ PROPOSED FOLLOW-UP: Stabilize the live-vault acceptance run against concurrent o
 
 - **Depends on:** [bob-cli-ts.5](bob-cli-ts.5.md) ✓ · ⧖ 2026-12-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ts.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.6.md) | [bob-cli-ts.6](bob-cli-ts.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

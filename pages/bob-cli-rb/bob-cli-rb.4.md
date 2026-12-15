@@ -50,7 +50,9 @@ macos-ci-check green on snapshot SHA 15c7423d628b65702e61c81f1a5fa06f6ae63c06 (i
 | read-by | [agent:bob-cli-rb.4--1][1] | Need the phase scope, notes, and design after CI Test failure | 2 |
 | read-by | [agent:bob-cli-rb.4--2][1] | Need phase bead status, notes, and follow-up before fixing CI | 1 |
 | read-by | [agent:bob-cli-rb.4--3][1] | Need phase bead status, notes, and remaining work after macos-ci-check failure | 1 |
+| read-by | [agent:bob-cli-rb.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rb.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rb.land/README.md
 
 <!-- sase:referenced-by:end -->

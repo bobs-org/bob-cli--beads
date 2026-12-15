@@ -37,12 +37,6 @@ Close bob-cli-q5.8.1.6.5 by running the six end-to-end wake-notice checks on the
 
 [2026-11-28T14:20:11Z · bob-cli-q5.9.1.7] CONSOLIDATED ACCEPTANCE (notice-land, 2026-11-28). The four child phases are closed. Checks 1, 3–6 machine evidence is in bob-cli-q5.9.1.5 notes #2–3 (app SHA 84506599514cff20f0351ae5d31b6f8938bea04, exact-SHA CI 46100086357); check 2 evidence is in bob-cli-q5.9.1.6 notes #4–5 (natural lock/unlock, wake 18ec388d04e62890-0-47461, 222 silent hold signposts, one return/present/record, passing snapshot seq 608 and attached artifacts). Probe snapshots, signposts, deterministic tests, and render-fixture inspection replace the prior observation requirement per the directive. Tests and residuals are itemized on child phases and q5.9.1.5. Follow-ups carried on notice-land. Harness torn down; final production checks passed (live PID/claim 46053 under ~/Applications, no production bobDirectory, no harness slugs).
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8.1.6.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.8.1.6.5.1.land/README.md) | [bob-cli-q5.8.1.6.5.1](bob-cli-q5.8.1.6.5.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

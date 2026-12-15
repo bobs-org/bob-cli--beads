@@ -31,3 +31,17 @@ nav-writer-fix: await cross-note preparation, load or tolerate every linked note
 |---|---|---|---|---|
 | bob-cli | [`b61727a`](https://github.com/bobs-org/bob-cli/commit/b61727abf00e5d64f9a4008cc779aa55b429dc5a) | docs(deps): pin removeDependency not-on-line refusal in contract S9 | [bob-cli-3n.12.4](bob-cli-3n.12.4.md) | 2026-10-02 23:46:50 EDT |
 | bob-plugins | [`bob-plugins@3ffa187`](https://github.com/bobs-org/bob-plugins/commit/3ffa187b4e2f2d48c61ddcbb5c68ec6aa1ef0469) | fix(nav): cross-note dependency writer await, tolerance, recovery, and undo fixes (1.56.0) | [bob-cli-3n.12.4](bob-cli-3n.12.4.md) | 2026-10-02 23:47:30 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3n.12.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-3n.12.5][2] | need prior phase writer fix baseline for mirror work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.5/README.md
+
+<!-- sase:referenced-by:end -->

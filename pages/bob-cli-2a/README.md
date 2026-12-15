@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2a
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2k.md) · **Assignee:** `bob-cli-2a.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2k` · **Assignee:** `bob-cli-2a.land`
 **Created:** 2026-09-28 10:35:57 EDT · **Closed:** 2026-09-28 12:01:34 EDT
 **Plan:** [202609/pomodoro\_shift\_operators.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_shift_operators.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/pomodoro_shift_operators.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_shift_operators.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -35,7 +49,7 @@ Follow-ups: bob-cli-2a.1 and bob-cli-2a.2 proposed the pre-existing tests/cli.rs
 |---|---|---|---|---|---:|---:|
 | [bob-cli-2a.1](bob-cli-2a.1.md) | Parse and atomically apply Pomodoro session shifts | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 | [bob-cli-2a.2](bob-cli-2a.2.md) | Expose and document the session-operator contract | ✓ closed | medium | 2026-09-28 | 1 | 1 |
-| [bob-cli-2a.3](bob-cli-2a.3.md) | Preview and submit session shifts in Bob Mac Capture | ✓ closed | medium | 2026-09-28 | 1 | 0 |
+| [bob-cli-2a.3](bob-cli-2a.3.md) | Preview and submit session shifts in Bob Mac Capture | ✓ closed | medium | 2026-09-28 | 0 | 1 |
 
 ## Lineage
 
@@ -58,7 +72,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-2a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2a.1/README.md) | [bob-cli-2a.1](bob-cli-2a.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2a.2/README.md) | [bob-cli-2a.2](bob-cli-2a.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-2a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2a.3/README.md) | [bob-cli-2a.3](bob-cli-2a.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-2a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2a.land.md) | [bob-cli-2a](README.md) | 2 |
 
 ## Commits
@@ -67,5 +80,18 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`fe2c0b8`](https://github.com/bobs-org/bob-cli/commit/fe2c0b81d29eb38ef92d8a3824980ae65738733b) | feat(capture): add pomodoro shift operator with staged planner | [bob-cli-2a.1](bob-cli-2a.1.md) | 2026-09-28 11:00:22 EDT |
 | bob-cli | [`0dfbc55`](https://github.com/bobs-org/bob-cli/commit/0dfbc55dad5a21faeb988e6d180fa007d312ddea) | feat(capture): expose and document the Pomodoro shift editor contract | [bob-cli-2a.2](bob-cli-2a.2.md) | 2026-09-28 11:19:35 EDT |
+| bob-mac-capture | [`bob-mac-capture@794f06a`](https://github.com/bobs-org/bob-mac-capture/commit/794f06a14b53bd1cd72fb7763cb5b96645800ab4) | feat(capture): preview and submit Pomodoro session shifts | [bob-cli-2a.3](bob-cli-2a.3.md) | 2026-09-28 11:35:42 EDT |
 | bob-cli | [`b10b45e`](https://github.com/bobs-org/bob-cli/commit/b10b45ec8eb91e66d2d121d7a10f688bc6fb0954) | docs(capture): fix shift example bare -- to --1 | [bob-cli-2a](README.md) | 2026-09-28 12:03:36 EDT |
 | bob-cli--plans | [`bob-cli--plans@3b797f1`](https://github.com/bobs-org/bob-cli--plans/commit/3b797f1128943a2901f15e81d90db541f4abd6c8) | chore(plans): mark pomodoro\_shift\_operators done | [bob-cli-2a](README.md) | 2026-09-28 12:04:02 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2a.1][1] | parent epic context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2a.1/README.md
+
+<!-- sase:referenced-by:end -->

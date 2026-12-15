@@ -19,19 +19,6 @@ bullet-link-row: add the BULLET group and reserved B row to the nav Copy card wi
 
 - **Blocks:** [bob-cli-vt.3](bob-cli-vt.3.md) ✓ · ⧖ 2026-12-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vt.1.md) | [bob-cli-vt.1](bob-cli-vt.1.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@45e1ac8`](https://github.com/bobs-org/bob-plugins/commit/45e1ac8c55017a181043c53f8ac0637bdfd8ce41) | feat(copy-card): add read-only bullet link row | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 07:27:32 EST |
-| bob-plugins | [`bob-plugins@7cb8d5b`](https://github.com/bobs-org/bob-plugins/commit/7cb8d5b38f8a70941c54c63c58d035acc58b6333) | fix(navigation-hotkeys): clean empty copied bullet titles | [bob-cli-vt.1](bob-cli-vt.1.md) | 2026-12-08 08:08:22 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

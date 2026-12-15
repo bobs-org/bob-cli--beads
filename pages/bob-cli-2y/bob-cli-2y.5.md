@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2y](README.md) / bob-cli-2y.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3n](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3n.md) · **Assignee:** `bob-cli-2y.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3n` · **Assignee:** `bob-cli-2y.5` · **Size:** medium
 **Created:** 2026-09-30 16:42:00 EDT · **Closed:** 2026-09-30 17:30:28 EDT
 **Plan:** [202609/retire\_now\_sticky\_lanes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/retire_now_sticky_lanes.md)
 
@@ -34,3 +34,15 @@ today-core: Rust Today engine with conformance vectors in docs/plan.md, lane met
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d06102c`](https://github.com/bobs-org/bob-cli/commit/d06102c7429f55712516911c8a2d5004f038485c) | feat(plan): ledger-derived Today engine with NEXT/PENDING lanes (bob-cli-2y.5) | [bob-cli-2y.5](bob-cli-2y.5.md) | 2026-09-30 17:35:26 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2y.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2y.5/README.md
+
+<!-- sase:referenced-by:end -->

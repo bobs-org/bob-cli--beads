@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-26](README.md) / bob-cli-26.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.20](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.20/README.md) · **Assignee:** `bob-cli-26.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.20` · **Assignee:** `bob-cli-26.2` · **Size:** medium
 **Created:** 2026-09-26 16:50:55 EDT · **Closed:** 2026-09-26 17:24:53 EDT
 **Plan:** [202609/capture\_start\_pomodoro.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_start_pomodoro.md)
 
@@ -33,3 +33,17 @@ capture-editor-contract: expose start metadata, parsing spans, completion-safe r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`dd47456`](https://github.com/bobs-org/bob-cli/commit/dd474564c17bccee8f652c2d54706f3a4e0a935d) | feat(capture): expose atomic-start editor contract, help, and docs | [bob-cli-26.2](bob-cli-26.2.md) | 2026-09-26 17:26:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-26.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-26.4.3.land][2] | Need descendant scope and notes before ancestor landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.4.3.land/README.md
+
+<!-- sase:referenced-by:end -->

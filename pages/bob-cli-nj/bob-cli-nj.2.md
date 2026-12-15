@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nj](README.md) / bob-cli-nj.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.f3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.f3.md) · **Assignee:** `bob-cli-nj.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.f3` · **Assignee:** `bob-cli-nj.2` · **Size:** medium
 **Created:** 2026-11-19 12:14:03 EST · **Closed:** 2026-11-19 15:30:43 EST
 **Plan:** [202611/log\_reason\_recall.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/log_reason_recall.md)
 
@@ -45,6 +45,6 @@ recall-core: add a ledger-tools `api.logs` store (stale-while-revalidate plus a 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nj.2][1] | Need the phase scope, prior notes, epic decisions, and linked design file before continuing assigned work | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nj.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nj.2/README.md
 
 <!-- sase:referenced-by:end -->

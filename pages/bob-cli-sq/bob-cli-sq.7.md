@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sq](README.md) / bob-cli-sq.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.71.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.71.linker.w0.md) · **Assignee:** `bob-cli-sq.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.71.linker.w0` · **Assignee:** `bob-cli-sq.7` · **Size:** small
 **Created:** 2026-12-01 11:51:31 EST · **Closed:** 2026-12-01 17:10:07 EST
 **Plan:** [202612/task\_anatomy\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md)
 
@@ -25,12 +25,6 @@ memory: publish glossary:note-bullet and decisions:task-block-anatomy from the d
 
 - **Depends on:** [bob-cli-sq.6](bob-cli-sq.6.md) ✓ · ⧖ 2026-12-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-sq.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.7.md) | [bob-cli-sq.7](bob-cli-sq.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,6 +33,6 @@ memory: publish glossary:note-bullet and decisions:task-block-anatomy from the d
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sq.7--1][1] | Need current phase status after failed just check | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.7.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sq.7.md
 
 <!-- sase:referenced-by:end -->

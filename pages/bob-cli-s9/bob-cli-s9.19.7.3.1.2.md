@@ -76,7 +76,7 @@ cold-index-coalescing: in bob-plugins bob-ledger-tools, revert the activationAll
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-s9.19.7.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.3.1.2/README.md) | [bob-cli-s9.19.7.3.1.2](bob-cli-s9.19.7.3.1.2.md) | 2 |
 
 ## Commits
 

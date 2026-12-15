@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe](README.md) / bob-cli-oe.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5m.linker.w0.md) · **Assignee:** `bob-cli-oe.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5m.linker.w0` · **Assignee:** `bob-cli-oe.2` · **Size:** medium
 **Created:** 2026-11-20 17:03:14 EST · **Closed:** 2026-11-20 17:35:01 EST
 **Plan:** [202611/successor\_jump\_pin.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_pin.md)
 
@@ -43,6 +43,6 @@ nav-pin-card: in bob-navigation-hotkeys, extract code from fragment 206 to make 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oe.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oe.2/README.md
 
 <!-- sase:referenced-by:end -->

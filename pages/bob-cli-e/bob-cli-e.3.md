@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.s8/README.md) · **Assignee:** `bob-cli-e.3` · **Size:** medium
 **Created:** 2026-08-03 04:08:24 EDT · **Closed:** 2026-08-03 04:35:02 EDT
-**Plan:** [202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
+**Plan:** [plans:202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
 
 ## Description
 
@@ -17,11 +17,5 @@ counted: extend the counted batch planner so N<Ctrl+Shift+P> applies one priorit
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-e.2](bob-cli-e.2.md) ✓
-- **Blocks:** [bob-cli-e.5](bob-cli-e.5.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-e.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.3/README.md) | [bob-cli-e.3](bob-cli-e.3.md) | 0 |
+- **Depends on:** [bob-cli-e.2](bob-cli-e.2.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [bob-cli-e.5](bob-cli-e.5.md) ✓ · ⧖ 2026-08-03

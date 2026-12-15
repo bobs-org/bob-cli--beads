@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mx](README.md) / bob-cli-mx.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.es](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.es.md) · **Assignee:** `bob-cli-mx.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.es` · **Assignee:** `bob-cli-mx.1` · **Size:** small
 **Created:** 2026-11-17 17:59:52 EST · **Closed:** 2026-11-17 19:15:27 EST
 **Plan:** [202611/mac\_walk\_attention\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_walk_attention_marks.md)
 
@@ -36,7 +36,9 @@ scan-once: share one Tasks settings read and one TaskIndex across the freshness 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mx.1--1][1] | Need current phase scope and completion status after failed gate | 2 |
+| read-by | [agent:bob-cli-mx.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mx.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mx.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mx.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -45,8 +45,10 @@ cli-core: add task_dependencies::blocks (parser, formatter, canonical sort, slot
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7e.2--1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-7e.6][2] | need cli-core scope for capture deps | 1 |
+| read-by | [agent:bob-cli-7e.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7e.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-v3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.84.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.84.final.w0.md) · **Assignee:** `bob-cli-v3.land`
-**Created:** 2026-12-06 13:55:53 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.84.final.w0` · **Assignee:** `bob-cli-v3.land`
+**Created:** 2026-12-06 13:55:53 EST · **Closed:** 2026-12-06 21:14:46 EST
 **Plan:** [202612/empty\_gap\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/empty_gap_bullets.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md
 
@@ -50,6 +52,20 @@ FOLLOW-UP TRIAGE:
 
 UNRELATED OBSERVATION: bob-cli-uy (illegal block ghost widget) looks fixed by bob-plugins 2c386ec2 (StateField owns the ghosts). It belongs to the s9 landing and was left untouched.
 
+[2026-12-07T02:14:46Z · bob-cli-v3.land--1] All 7 phases verified against source and commits.
+- bob-cli: 34b936ca, ca29d5f0, 93fc009e, d2c2d053.
+- bob-plugins: f99fe6f1, 62be6526, plus tale commit 4ae06d91 (feat(gap-notes): resolve card kicker, ribbon, and prefill for pin opens). Vault deployed as bob-ledger-tools 1.187.17 from master 5b22721e (descendant of 4ae06d91).
+- bob-mac-capture: c688111e, green on macOS CI run 47702432943.
+Shared vectors are byte-identical between bob-cli and bob-plugins.
+Launch-week backfill pins are in the vault: 2026-12-03 has 0655, 0730, and 1745; 2026-12-06 has 1410.
+Closeout memory records are present: decisions:empty-gap-bullets-track-unnoted-gaps, two partly-superseded decisions, and the Gap Note glossary entry.
+No bob-cli commit that landed during the epic touches gaps, day_span, gcal, or reconcile. Integration found the {date, pin} card gap; the landing tale fixed it and closed bob-cli-v0.
+Local just check had 14,746 passing tests and 1 failure, code_catalog_preserves_source_and_maps_rendered_pages, filed as bob-cli-vc.
+Full CI run 47722674269 on d2c2d053 was green: lint, ubuntu test, macOS test, and package.
+Follow-up triage outcomes are recorded in the bob-cli-v3 notes.
+sase bead epic-symbols bob-cli-v3 listed none. bob-cli has no just symvision recipe.
+The abandoned dirty vault stamp (Bob Ledger Tools 1.187.12 from gone checkout f99fe6f) had already been replaced by a clean ancestor deploy (2570b7ec). Descendant sync of 5b22721e succeeded without -F.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -57,16 +73,16 @@ UNRELATED OBSERVATION: bob-cli-uy (illegal block ghost widget) looks fixed by bo
 | [bob-cli-v3.1](bob-cli-v3.1.md) | bob-cli empty row kind, read-time join, JSON, and list/check | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v3.2](bob-cli-v3.2.md) | bob-cli bullet sync planner, gaps.track\_empty, and bob gaps sync | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-v3.3](bob-cli-v3.3.md) | bob-cli capture, reconcile, and gcal sync hooks | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v3.4](bob-cli-v3.4.md) | bob-plugins empty-row paint, flag layers, and ghost dedup | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v3.5](bob-cli-v3.5.md) | bob-plugins Ctrl+Enter claim, Alt+G gap picker, and card fixes | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [bob-cli-v3.6](bob-cli-v3.6.md) | Bob Mac Capture needs-note count on the idle ribbon | ✓ closed | small | 2026-12-06 | 1 | 1 |
+| [bob-cli-v3.4](bob-cli-v3.4.md) | bob-plugins empty-row paint, flag layers, and ghost dedup | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v3.5](bob-cli-v3.5.md) | bob-plugins Ctrl+Enter claim, Alt+G gap picker, and card fixes | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-v3.6](bob-cli-v3.6.md) | Bob Mac Capture needs-note count on the idle ribbon | ✓ closed | small | 2026-12-06 | 0 | 0 |
 | [bob-cli-v3.7](bob-cli-v3.7.md) | Launch-week backfill and memory records | ✓ closed | small | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-v3: Empty gap bullets: track every noteworthy gap in ## Gaps [in_progress]"]
+    n0["bob-cli-v3: Empty gap bullets: track every noteworthy gap in ## Gaps [closed]"]
     n1["bob-cli-v3.1: bob-cli empty row kind, read-time join, JSON, and list/check [closed]"]
     n2["bob-cli-v3.2: bob-cli bullet sync planner, gaps.track_empty, and bob gaps sync [closed]"]
     n3["bob-cli-v3.3: bob-cli capture, reconcile, and gcal sync hooks [closed]"]
@@ -98,21 +114,25 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-v3.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.1/README.md) | [bob-cli-v3.1](bob-cli-v3.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-v3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.2/README.md) | [bob-cli-v3.2](bob-cli-v3.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-v3.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.3/README.md) | [bob-cli-v3.3](bob-cli-v3.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-v3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.4/README.md) | [bob-cli-v3.4](bob-cli-v3.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-v3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md) | [bob-cli-v3.5](bob-cli-v3.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-v3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-v3.6.md) | [bob-cli-v3.6](bob-cli-v3.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-v3.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.7/README.md) | [bob-cli-v3.7](bob-cli-v3.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-v3.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-v3.land.md) | [bob-cli-v3](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`34b936c`](https://github.com/bobs-org/bob-cli/commit/34b936ca66d9f3674b9f9f787b8b410ee0802e7c) | feat(gap-notes): handle empty gap rows end to end | [bob-cli-v3.1](bob-cli-v3.1.md) | 2026-12-06 16:04:06 EST |
-| bob-mac-capture | [`bob-mac-capture@c688111`](https://github.com/bobs-org/bob-mac-capture/commit/c688111e8a2a432d34d73a059b04b3a4cf36dd52) | feat(mac-capture): show needs-note count on the idle day ribbon | [bob-cli-v3.6](bob-cli-v3.6.md) | 2026-12-06 16:11:51 EST |
-| bob-plugins | [`bob-plugins@f99fe6f`](https://github.com/bobs-org/bob-plugins/commit/f99fe6f14a4d3a7d34df7b89e3f018abef655bb6) | feat(gaps): paint empty rows and suppress duplicate ghosts | [bob-cli-v3.4](bob-cli-v3.4.md) | 2026-12-06 16:49:43 EST |
 | bob-cli | [`ca29d5f`](https://github.com/bobs-org/bob-cli/commit/ca29d5f030127953aab34cc72fa7f9bd2b7106d7) | feat(gap-notes): add empty-bullet planner and bob gaps sync | [bob-cli-v3.2](bob-cli-v3.2.md) | 2026-12-06 17:33:25 EST |
-| bob-plugins | [`bob-plugins@62be652`](https://github.com/bobs-org/bob-plugins/commit/62be6526e97d23daf115a1dd13272d26cf0373ce) | feat(gap-notes): claim gap rows via card API, picker, and Ctrl+Enter | [bob-cli-v3.5](bob-cli-v3.5.md) | 2026-12-06 17:35:54 EST |
 | bob-cli | [`93fc009`](https://github.com/bobs-org/bob-cli/commit/93fc009ed220f8ae021e9301198313d313177ac0) | feat(gaps): hook empty-bullet planner into capture, reconcile, and gcal | [bob-cli-v3.3](bob-cli-v3.3.md) | 2026-12-06 18:55:49 EST |
 | bob-cli | [`d2c2d05`](https://github.com/bobs-org/bob-cli/commit/d2c2d05368fbabab75e1b1106472d1d0d4f40b38) | docs(gaps): backfill launch week and record empty bullets | [bob-cli-v3.7](bob-cli-v3.7.md) | 2026-12-06 19:28:49 EST |
-| bob-plugins | [`bob-plugins@4ae06d9`](https://github.com/bobs-org/bob-plugins/commit/4ae06d91675627b8769f60eabaee8cc5b0d14b43) | feat(gap-notes): resolve card kicker, ribbon, and prefill for pin opens | [bob-cli-v3](README.md) | 2026-12-06 21:03:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-v3.land--1][1] | Confirm epic closed after landing tale | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-v3.land.md
+
+<!-- sase:referenced-by:end -->

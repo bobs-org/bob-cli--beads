@@ -43,8 +43,10 @@ consumption-bob: after bob-cli-h2 and bob-cli-h4 land (or their files go quiet),
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h2.land][1] | Understand why h8.12 is blocked by h2 so the h2 landing unblocks it correctly | 1 |
 | read-by | [agent:bob-cli-h8.12--3][2] | Need current phase status, scope, prior work, and epic decisions before closing | 1 |
+| read-by | [agent:bob-cli-h8.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h8.12.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -40,7 +40,9 @@ cancel-log-indent: make the gcal CANCEL LOG writer reuse the task's existing chi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fv.2--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-fv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fv.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w0](README.md) / bob-cli-w0.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8k.plan` · **Assignee:** `bob-cli-w0.6` · **Size:** medium
 **Created:** 2026-12-08 11:49:59 EST · **Closed:** 2026-12-08 18:31:16 EST
 **Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
 
@@ -44,6 +44,6 @@ audiobook_ingest: route admitted Audible book URLs from capture jobs and Keep th
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.6--1][1] | Need phase scope after just check failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w0.6.md
 
 <!-- sase:referenced-by:end -->

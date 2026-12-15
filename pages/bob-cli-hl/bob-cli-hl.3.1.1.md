@@ -42,9 +42,11 @@ adapter: extract the > explicit-merge adapter unchanged, share source validation
 | read-by | [agent:bob-cli-hl.3.1.1--2][1] | Confirm the phase close event and recorded verification | 4 |
 | read-by | [agent:bob-cli-hl.3.1.2][2] | Check prior phase evidence | 1 |
 | read-by | [agent:bob-cli-hl.3.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hl.land][4] | Need the child scope and notes to collect PROPOSED FOLLOW-UP entries | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.3.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [bob-cli-26](README.md) / bob-cli-26.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-26.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-26.land.md) · **Assignee:** `bob-cli-26.4.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-26.land` · **Assignee:** `bob-cli-26.4.land`
 **Created:** 2026-09-26 17:47:03 EDT · **Closed:** 2026-09-26 18:58:45 EDT
 **Plan:** [202609/pomodoro\_mac\_verification.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_mac_verification.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/pomodoro_mac_verification.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_mac_verification.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,8 +35,14 @@ PROPOSED FOLLOW-UP from bob-cli-26.4.2 (equip host mac 100.108.201.99 with full 
 
 [2026-09-26T22:58:45Z · bob-cli-26.4.3.land] Rechecked phases bob-cli-26.4.1/.2 and closed child epic bob-cli-26.4.3 against the linked plan. Mac commits 7282a7a (tolerant diagnostic range decoder and object/pair/null/absent/malformed test) and 1a5f7a5 (serialized fake-bob multiline record writes) are present; panel source renders Bob-owned session timing/destination and accessibility text. macOS 26 CI run 36277377633 passed build and all 503 Swift tests, including the prior global plus-commit failure and diagnostic decoder test, plus bundle/smoke/install. The local mac host still lacks XCTest and a GUI session, which bob-cli-26.4.2 documented; CI resolves the automated verification requirement. No later non-epic commits in bob-cli or the Mac base branch require integration. The sole PROPOSED FOLLOW-UP from bob-cli-26.4.2, installing full Xcode on the host, was declined in the prior landing note as host administration outside the agent-creatable task catalog; CI provides coverage. All descendant beads are closed, this linked epic plan validates, and no --epic-symbol entries remain. Global plan-link/bead-doctor findings concern older unrelated archive/event history; this repo has no just check or symvision recipe.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-26.4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-26.4.land.md) | [bob-cli-26.4](bob-cli-26.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-26.4.3.land][1] | Need parent scope and landing status for post-child closure | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.4.3.land/README.md
+
+<!-- sase:referenced-by:end -->

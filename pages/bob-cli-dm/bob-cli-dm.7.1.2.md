@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.7.1](bob-cli-dm.7.1.md) / bob-cli-dm.7.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.7.md) · **Assignee:** `bob-cli-dm.7.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.7` · **Assignee:** `bob-cli-dm.7.1.2` · **Size:** medium
 **Created:** 2026-10-28 22:50:54 EDT · **Closed:** 2026-10-28 23:31:40 EDT
 **Plan:** [202610/task\_card\_successor\_themes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_card_successor_themes.md)
 
@@ -39,7 +39,9 @@ card-theme-edit: add the t stage and Ctrl+D use-default with API-backed field se
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.7.1.2][1] | full read | 2 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.7.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.7.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

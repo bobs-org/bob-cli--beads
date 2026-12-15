@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl.6.1](bob-cli-pl.6.1.md) / bob-cli-pl.6.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.6.md) · **Assignee:** `bob-cli-pl.6.1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.6` · **Assignee:** `bob-cli-pl.6.1.5` · **Size:** medium
 **Created:** 2026-11-24 15:49:21 EST · **Closed:** 2026-11-25 17:41:43 EST
 **Plan:** [202611/area\_project\_settings.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_settings.md)
 
@@ -116,7 +116,7 @@ Independent checks: base6906848/current3e851f0 have identical album held-lock er
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-pl.6.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.6.1.5.md) | [bob-cli-pl.6.1.5](bob-cli-pl.6.1.5.md) | 10 |
+| [bbugyi200.apollo.bob-cli-pl.6.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.6.1.5/README.md) | [bob-cli-pl.6.1.5](bob-cli-pl.6.1.5.md) | 10 |
 
 ## Commits
 
@@ -140,17 +140,18 @@ Independent checks: base6906848/current3e851f0 have identical album held-lock er
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.6.1.5][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-pl.6.1.5--1][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-pl.6.1.5--2][1] | Review acceptance scope and prior evidence | 1 |
-| read-by | [agent:bob-cli-pl.6.1.5--3][1] | Recover assigned acceptance scope and previous evidence | 3 |
-| read-by | [agent:bob-cli-pl.6.1.5--4][1] | Inspect assigned phase status, existing notes, and any remaining work before finishing acceptance | 1 |
-| read-by | [agent:bob-cli-pl.6.1.5--5][1] | Verify all failed acceptance artifacts are linked before rerunning | 2 |
-| read-by | [agent:bob-cli-pl.6.1.5--7][1] | Verify all failed settings acceptance evidence references are attached before fixing the harness | 1 |
-| read-by | [agent:bob-cli-pl.6.1.5--8][1] | Review design link and current acceptance notes | 7 |
-| read-by | [agent:bob-cli-pl.6.1.5--9][1] | Verify every failed-run acceptance artifact is attached before the corrected rerun | 2 |
-| read-by | [agent:bob-cli-pl.6.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--1][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--2][2] | Review acceptance scope and prior evidence | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--3][2] | Recover assigned acceptance scope and previous evidence | 3 |
+| read-by | [agent:bob-cli-pl.6.1.5--4][2] | Inspect assigned phase status, existing notes, and any remaining work before finishing acceptance | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--5][2] | Verify all failed acceptance artifacts are linked before rerunning | 2 |
+| read-by | [agent:bob-cli-pl.6.1.5--7][2] | Verify all failed settings acceptance evidence references are attached before fixing the harness | 1 |
+| read-by | [agent:bob-cli-pl.6.1.5--8][2] | Review design link and current acceptance notes | 7 |
+| read-by | [agent:bob-cli-pl.6.1.5--9][2] | Verify every failed-run acceptance artifact is attached before the corrected rerun | 2 |
+| read-by | [agent:bob-cli-pl.6.1.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.6.1.5.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.6.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.6.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pl.6.1.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

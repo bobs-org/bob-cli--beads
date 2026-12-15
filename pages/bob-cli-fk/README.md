@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-fk
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c5.md) · **Assignee:** `bob-cli-fk.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c5` · **Assignee:** `bob-cli-fk.land`
 **Created:** 2026-11-01 21:42:31 EST · **Closed:** 2026-11-02 01:11:41 EST
 **Plan:** [202611/gcal\_event\_buffers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_event_buffers.md)
 
@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-fp][2] | Unblocks macOS verification of bob-cli-fk.6 buffer wings, row capsule, and CaptureAgendaDesignTests buffered renders |
 | related | [bead:bob-cli-fq][3] | Proposed by every bob-cli-fk phase; skipped under memory_event_task_glossary=no |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_event_buffers.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-fp/README.md
@@ -105,7 +105,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fk.6][1] | epic context for phase | 1 |
+| read-by | [agent:bob-cli-fk.land--1][2] | Need the epic plan path and current closeout state | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fk.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fk.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fk.land.md
 
 <!-- sase:referenced-by:end -->

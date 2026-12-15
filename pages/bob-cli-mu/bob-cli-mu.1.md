@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mu](README.md) / bob-cli-mu.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.57.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.57.linker.w0.md) · **Assignee:** `bob-cli-mu.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.57.linker.w0` · **Assignee:** `bob-cli-mu.1` · **Size:** medium
 **Created:** 2026-11-17 15:36:25 EST · **Closed:** 2026-11-17 16:02:11 EST
 **Plan:** [202611/schema\_card\_field\_jumps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_card_field_jumps.md)
 
@@ -46,6 +46,6 @@ field-nav: route the Schema Card's targets through one painted-order helper shar
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mu.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mu.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mu.1/README.md
 
 <!-- sase:referenced-by:end -->

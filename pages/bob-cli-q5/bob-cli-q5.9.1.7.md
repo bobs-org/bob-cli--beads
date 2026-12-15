@@ -35,12 +35,6 @@ notice-land: tear down the harness and confirm production is intact. Write the p
 
 - **Depends on:** [bob-cli-q5.9.1.6](bob-cli-q5.9.1.6.md) ✓ · ⧖ 2026-11-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.9.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.7/README.md) | [bob-cli-q5.9.1.7](bob-cli-q5.9.1.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

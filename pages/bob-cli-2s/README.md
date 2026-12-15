@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2s
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3f](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3f.md) · **Assignee:** `bob-cli-2s.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3f` · **Assignee:** `bob-cli-2s.land`
 **Created:** 2026-09-30 08:28:31 EDT · **Closed:** 2026-09-30 10:49:04 EDT
 **Plan:** [202609/start\_drop\_queued\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/start_drop_queued_links.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/start_drop_queued_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/start_drop_queued_links.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,7 +35,7 @@
 |---|---|---|---|---|---:|---:|
 | [bob-cli-2s.1](bob-cli-2s.1.md) | bob-cli: numbered start lineup and the drop engine | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2s.2](bob-cli-2s.2.md) | bob-cli: \`=\[\<X\>\]\[#name\]~\<K\>\` grammar, editor support, and docs | ✓ closed | medium | 2026-09-30 | 1 | 1 |
-| [bob-cli-2s.3](bob-cli-2s.3.md) | Bob Mac Capture: numbered, drop-aware start card | ✓ closed | medium | 2026-09-30 | 1 | 0 |
+| [bob-cli-2s.3](bob-cli-2s.3.md) | Bob Mac Capture: numbered, drop-aware start card | ✓ closed | medium | 2026-09-30 | 0 | 0 |
 
 ## Lineage
 
@@ -44,7 +58,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-2s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2s.1/README.md) | [bob-cli-2s.1](bob-cli-2s.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2s.2/README.md) | [bob-cli-2s.2](bob-cli-2s.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-2s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2s.3/README.md) | [bob-cli-2s.3](bob-cli-2s.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-2s.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2s.land/README.md) | [bob-cli-2s](README.md) | 1 |
 
 ## Commits
@@ -54,3 +67,15 @@ flowchart TD
 | bob-cli | [`0b50af3`](https://github.com/bobs-org/bob-cli/commit/0b50af3cff1c86fc3bc995585b5896ae27a6edf6) | feat(capture): number whole-item start lineup and add plan\_start\_drop engine | [bob-cli-2s.1](bob-cli-2s.1.md) | 2026-09-30 09:06:14 EDT |
 | bob-cli | [`1121e06`](https://github.com/bobs-org/bob-cli/commit/1121e06d77f6e8a18a771b4a1b172e36ff7bed83) | feat(capture): start-drop grammar for whole-item starts | [bob-cli-2s.2](bob-cli-2s.2.md) | 2026-09-30 09:44:41 EDT |
 | bob-cli--plans | [`bob-cli--plans@735792d`](https://github.com/bobs-org/bob-cli--plans/commit/735792d002462b6bd69248f3d6feddfb19f22ad0) | docs(plan): mark start-drop epic complete | [bob-cli-2s](README.md) | 2026-09-30 10:51:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2s.land][1] | Confirm close and no parent link | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2s.land/README.md
+
+<!-- sase:referenced-by:end -->

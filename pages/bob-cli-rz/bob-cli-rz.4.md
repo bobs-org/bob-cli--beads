@@ -71,7 +71,9 @@ rollout: writes the considered `cabinets:` block to the chezmoi bob config and a
 | read-by | [agent:bob-cli-rz.4--2][1] | Continue the assigned Cabinets rollout and verify its completion scope | 1 |
 | read-by | [agent:bob-cli-rz.4--3][1] | Review the assigned Cabinets rollout scope and verified completion criteria | 1 |
 | read-by | [agent:bob-cli-rz.4--4][1] | Need current assigned Cabinets phase scope and completion criteria | 1 |
+| read-by | [agent:bob-cli-rz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.land.md
 
 <!-- sase:referenced-by:end -->

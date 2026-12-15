@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u.18](bob-cli-6u.18.md) / bob-cli-6u.18.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.land.md) · **Assignee:** `bob-cli-6u.18.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6u.land` · **Assignee:** `bob-cli-6u.18.6` · **Size:** small
 **Created:** 2026-10-12 18:07:07 EDT · **Closed:** 2026-10-12 19:59:58 EDT
 **Plan:** [202610/prj\_line\_blocking\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_blocking_landing_fixes.md)
 
@@ -24,9 +24,3 @@ rollout: bob on the MacBook first, then this host, then plugins on both; dry-run
 - **Depends on:** [bob-cli-6u.18.3](bob-cli-6u.18.3.md) ✓ · ⧖ 2026-10-12
 - **Depends on:** [bob-cli-6u.18.4](bob-cli-6u.18.4.md) ✓ · ⧖ 2026-10-12
 - **Depends on:** [bob-cli-6u.18.5](bob-cli-6u.18.5.md) ✓ · ⧖ 2026-10-12
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-6u.18.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.6/README.md) | [bob-cli-6u.18.6](bob-cli-6u.18.6.md) | 0 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bj](README.md) / bob-cli-bj.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2e.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2e.linker.w0.md) · **Assignee:** `bob-cli-bj.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2e.linker.w0` · **Assignee:** `bob-cli-bj.4` · **Size:** medium
 **Created:** 2026-10-24 13:34:46 EDT · **Closed:** 2026-10-24 16:06:21 EDT
 **Plan:** [202610/relation\_label\_vocabulary.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary.md)
 
@@ -44,6 +44,6 @@ rewrite-txn: extract lock, pre-sync, snapshot and stale check, dirty-path rules,
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-bj.4][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.4/README.md
 
 <!-- sase:referenced-by:end -->

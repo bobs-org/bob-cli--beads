@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-g9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.32.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.32.linker.w0.md) · **Assignee:** `bob-cli-g9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.32.linker.w0` · **Assignee:** `bob-cli-g9.land`
 **Created:** 2026-11-02 15:55:42 EST · **Closed:** 2026-11-03 02:51:40 EST
 **Plan:** [202611/task\_decay\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_decay_ladder.md)
 
@@ -19,7 +19,7 @@
 | related | file:explicit:613f06d6aa05ba3aff6af95d | attached via sase artifact create --bead |
 | related | file:explicit:8e2be0d839fa01e0fd13dfcb | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_decay_ladder.md
 
@@ -133,8 +133,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-g9.3][1] | Need epic DECISIONS and scope for phase work | 1 |
 | read-by | [agent:bob-cli-g9.6][2] | Need epic DECISIONS and sibling phase status | 1 |
+| read-by | [agent:bob-cli-g9.land--x][3] | Confirm the epic was closed with the complete verification record | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-g9.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-g9.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g9.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g9.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-g9.land.md
 
 <!-- sase:referenced-by:end -->

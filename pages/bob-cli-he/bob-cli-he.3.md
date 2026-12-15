@@ -42,7 +42,9 @@ provenance: add clip.history {provider, entries[{age_seconds, app}]} to capture 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-he.3][1] | Need the phase scope, prior notes, and design file | 1 |
+| read-by | [agent:bob-cli-he.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.land/README.md
 
 <!-- sase:referenced-by:end -->

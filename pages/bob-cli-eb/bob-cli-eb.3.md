@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-eb](README.md) / bob-cli-eb.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2u.linker.w0.md) · **Assignee:** `bob-cli-eb.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2u.linker.w0` · **Assignee:** `bob-cli-eb.3` · **Size:** small
 **Created:** 2026-10-29 20:03:07 EDT · **Closed:** 2026-10-30 00:21:24 EDT
 **Plan:** [202610/ref\_table\_layout\_for\_highlights.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md)
 
@@ -44,6 +44,6 @@ data-grid: give every table that stays a grid content-aware column widths and ro
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-eb.3--1][1] | Verify the phase close completed with the pre-existing test failure recorded | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-eb.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-eb.3.md
 
 <!-- sase:referenced-by:end -->

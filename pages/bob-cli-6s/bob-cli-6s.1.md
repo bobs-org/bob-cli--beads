@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6s](README.md) / bob-cli-6s.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0z.linker.w0.md) · **Assignee:** `bob-cli-6s.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0z.linker.w0` · **Assignee:** `bob-cli-6s.1` · **Size:** medium
 **Created:** 2026-10-12 08:34:40 EDT · **Closed:** 2026-10-12 08:53:26 EDT
 **Plan:** [202610/prj\_task\_dep\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_task_dep_links.md)
 
@@ -21,7 +21,7 @@ contract: add docs/task-dependencies.md §13 (storage, R0 hoist, ^prj R-rules, i
 
 - **Blocks:** [bob-cli-6s.11](bob-cli-6s.11.md) ✓ · ⧖ 2026-10-12
 - **Blocks:** [bob-cli-6s.2](bob-cli-6s.2.md) ✓ · ⧖ 2026-10-12
-- **Blocks:** [bob-cli-6s.8](bob-cli-6s.8.md) ◐ · ⧖ 2026-10-12
+- **Blocks:** [bob-cli-6s.8](bob-cli-6s.8.md) ✓ · ⧖ 2026-10-12
 
 ## Agents
 
@@ -43,6 +43,6 @@ contract: add docs/task-dependencies.md §13 (storage, R0 hoist, ^prj R-rules, i
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6s.1][1] | Need full description, notes, and remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6s.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6s.1/README.md
 
 <!-- sase:referenced-by:end -->

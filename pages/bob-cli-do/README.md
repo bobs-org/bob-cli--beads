@@ -38,7 +38,7 @@
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-do.1](bob-cli-do.1.md) | Restore the clobbered note and verify the scan | ✓ closed | small | 2026-10-28 | 1 | 0 |
+| [bob-cli-do.1](bob-cli-do.1.md) | Restore the clobbered note and verify the scan | ✓ closed | small | 2026-10-28 | 0 | 0 |
 | [bob-cli-do.2](bob-cli-do.2.md) | Save before the review walk switches notes | ✓ closed | medium | 2026-10-28 | 1 | 1 |
 | [bob-cli-do.3](bob-cli-do.3.md) | Vault-sync clobber detection and quarantine | ✓ closed | medium | 2026-10-28 | 1 | 1 |
 | [bob-cli-do.4](bob-cli-do.4.md) | Name duplicated-task copies in ref scan failures | ✓ closed | small | 2026-10-28 | 1 | 1 |
@@ -63,7 +63,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-do.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-do.1/README.md) | [bob-cli-do.1](bob-cli-do.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-do.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-do.2/README.md) | [bob-cli-do.2](bob-cli-do.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-do.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-do.3.md) | [bob-cli-do.3](bob-cli-do.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-do.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-do.4/README.md) | [bob-cli-do.4](bob-cli-do.4.md) | 1 |

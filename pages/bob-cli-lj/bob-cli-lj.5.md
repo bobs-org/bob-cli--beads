@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lj](README.md) / bob-cli-lj.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4m.linker.w0.md) · **Assignee:** `bob-cli-lj.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4m.linker.w0` · **Assignee:** `bob-cli-lj.5` · **Size:** small
 **Created:** 2026-11-14 09:39:38 EST · **Closed:** 2026-11-14 14:55:40 EST
 **Plan:** [202611/bank\_period\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_period_charts.md)
 
@@ -45,7 +45,9 @@ docs: document the behavior contract and config in bob-cli and plugin docs, appl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lj.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-lj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lj.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
 
 <!-- sase:referenced-by:end -->

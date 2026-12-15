@@ -23,12 +23,6 @@ album-catalog: write one stable `[!albums]` row per album into each owner's `## 
 - **Blocks:** [bob-cli-k3.7](bob-cli-k3.7.md) ✓ · ⧖ 2026-11-11
 - **Blocks:** [bob-cli-k3.9](bob-cli-k3.9.md) ✓ · ⧖ 2026-11-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-k3.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-k3.6.md) | [bob-cli-k3.6](bob-cli-k3.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

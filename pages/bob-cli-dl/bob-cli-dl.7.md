@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dl](README.md) / bob-cli-dl.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2r.linker.w0.md) · **Assignee:** `bob-cli-dl.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2r.linker.w0` · **Assignee:** `bob-cli-dl.7` · **Size:** medium
 **Created:** 2026-10-28 08:15:27 EDT · **Closed:** 2026-10-28 12:47:42 EDT
 **Plan:** [202610/relation\_cancel\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_cancel_labels.md)
 
@@ -46,7 +46,7 @@ mac-cancel-cue: decode the new additive fields, then render the relation card �
 | read-by | [agent:bob-cli-dl.4][1] | Need sibling phase status | 1 |
 | read-by | [agent:bob-cli-dl.7][2] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.7/README.md
 
 <!-- sase:referenced-by:end -->

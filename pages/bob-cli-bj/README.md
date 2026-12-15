@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-bj
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2e.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2e.linker.w0.md) · **Assignee:** `bob-cli-bj.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2e.linker.w0` · **Assignee:** `bob-cli-bj.land`
 **Created:** 2026-10-24 13:34:45 EDT
 **Plan:** [202610/relation\_label\_vocabulary.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary.md)
 
@@ -15,11 +15,15 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/relation_label_vocabulary.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-bu][2] | Source epic; decision memory_glossary=no deferred this glossary change |
+| related | [bead:bob-cli-dz][3] | bj's relation-card one-off badge prefix (556bb67) is the behavior the failing test does not account for |
+| related | [bead:bob-cli-i9][4] | In-progress relation label vocabulary epic that owns the Obsidian relation-label stage; a flip must not collide with its chooser work |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-bu/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-dz/README.md
+[4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-i9/README.md
 
 <!-- sase:links:end -->
 
@@ -38,6 +42,12 @@ The Bob Mac Capture relation card is a reliable, beautiful chooser: Ctrl+N/P mov
 [2026-10-25T00:42:57Z · bob-cli-bj.12.land] DISCOVERED ISSUE / nested landing audit from bob-cli-bj.12.land: do not close this parent merely because bj.12 closes. Two parent contract parity gaps remain outside that bounded cache/build repair. (A) At bob-cli d8a8f1f8, Catalog::add_journal_only_keys in src/native/relation_labels/mod.rs iterates Prefs::names (journal.rs includes named explicit visible state), retaining unused labels after unhide as visible count-0 rows. At bob-plugins 21e9923, plugins/bob-ledger-tools/src/147-relation-label-model.js relationLabelCatalogRows skips journal-only prefs unless hidden===true. Scratch bob list with an explicit unhide event for see returns see/count0/hidden=false; running the exact JS helper with no edges and see:{hidden:false,name:see} returns []. Fix cross-client catalog agreement with regression coverage, retaining bob current behavior. (B) Mac 569cb36 CapturePanelModel.swift:7111 relationLabelKey(String) collapses whitespace/lowercases but does not strip one trailing colon; Rust task_relations/label.rs:95 collapse_label_text and JS relationLabelKey do. Exact workspace bob relations list -q see: matches an existing see row, but Mac prompt filtering at :7170 uses see: against candidate key see and yields no rows; exact typed-label rename eligibility also uses that helper. Correct Mac normalization and compile/test the change per Mac AGENTS.md. These are bj-owned defects, not new task beads; the bj.12 cache tale must stop at this incomplete parent unless concurrent work resolves them. Prior Mac compilation and three relation-test blockers are repaired and all 122 tests across the four required suites pass on CI 40146325983. Current bob-cli just check passes 5641 tests; plugins focused relation suites pass 55/55. Follow-up triage remains in bj.12 land notes, with bx/by newly filed because current feature type is agent-creatable.
 
 [2026-10-25T00:55:41Z · bob-cli-bj.12.land] bj.12 LANDED, parent stays open: bob-cli-bj.12 closed with the constrained cache sweep (only obsolete catalog-v<older>-<64hex>.json and owned stale atomic temps; future/malformed/unrelated preserved; just check 5641 tests / 18 records green; Mac CI 40146325983 evidence carried; drift nil at d8a8f1f8 / 569cb36 / 21e9923; epic-symbols clean; no symvision recipe; repair plan status set done). Parent blockers from bj.12.land audit note #4 remain at unchanged tips, so this epic is NOT closed: (A) Rust Catalog::add_journal_only_keys retains named explicit unhidden-unused labels as visible count-0 rows while Obsidian relationLabelCatalogRows skips journal-only prefs unless hidden, breaking cross-client catalog agreement; (B) Mac relationLabelKey only collapses whitespace + lowercases while Rust/JS strip one trailing colon, so query `see:` matches in bob/Obsidian but not the Mac card (also affects typed-key rename eligibility; needs compiled Mac fix + regression coverage). Awaiting those two parity fixes; do not mark plan:202610/relation_label_vocabulary.md done.
+
+[2026-10-27T22:09:09Z · bob-cli-db.land] DISCOVERED ISSUE from bob-cli-db.land, proposed by bob-cli-db.1 note #1: relation_labels::rename::renamed_reappeared falsely warns after old -> new -> old, and ignores later explicit unhide. Independently reproduced with an isolated vault containing one LINKS old edge and two valid relation_label.rename journal events (2026-10-24T10:00Z old->new, 11:00Z new->old): bob relations list -a -f json still returned key=old, renamed_to=new. git blame traces this function unchanged to bj.6 commit 4c46dadd1. Apply the later re-adoption exclusion with the existing (ts, host, path, line) fold order: later rename-to or unhide re-adopts; hide does not. Relation labels have no color event (the proposing note copied that part from themes). Add cycle/unhide/hide regression coverage. SASE new-task same-type and all-type searches plus last-week sweeps found no duplicate; routed to this causal active epic instead of creating a task.
+
+[2026-10-28T17:45:59Z · bob-cli-dl.land] DISCOVERED ISSUE: (from bob-cli-dl.land; proposed by bob-cli-dl.3 note #3) plan_dependency_only_item (src/native/capture/dependencies.rs:2962) never calls plan_relation_label_hides and hard-codes relation_label_hides: Vec::new() at dependencies.rs:3170, so || one-off relation labels on @owner (existing-task) captures are silently dropped: no relation_label_hides row, no relation_label.hide journal event, no hides_existing_relation_label warning. The same draft on the new-task form records them via plan.rs:1656. Introduced with the || syntax in 895b9ba7 (bob-cli-bj.5). The relation itself (and any §17 cancel) still commits. No separate task filed because this epic owns the || contract.
+
+[2026-11-11T00:14:15Z · bob-cli-jt.land] DISCOVERED ISSUE: Proposed by bob-cli-jt.2 note #4; independent lander inspection of macOS run 42921174259 (56af1e26) confirms CaptureRelationPanelTests.testRelationCardRenameMergeArmsAndApplies failed at lines 1406/1410/1416/1417/1420: waiting for any errorMessage finished before rename.refusalCode was label_exists and the expected merge preview/footer was available. It passes in next phase run 42925346886 (8028dbfe). git blame assigns the test and its broad waitUntil(errorMessage != nil) to 10016273, bob-cli-bj.9; the percent-alias epic does not alter that path. Investigate the async state/wait race as remaining work of this active relation-rename epic; no duplicate task created. Evidence file:explicit:5d919abc2555b8f911456244
 
 ## Phases
 
@@ -115,7 +125,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-bj.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.11/README.md) | [bob-cli-bj.11](bob-cli-bj.11.md) | 2 |
 | [bbugyi200.apollo.bob-cli-bj.12.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.1/README.md) | [bob-cli-bj.12.1](bob-cli-bj.12.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-bj.12.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.2/README.md) | [bob-cli-bj.12.2](bob-cli-bj.12.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-bj.12.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.3/README.md) | [bob-cli-bj.12.3](bob-cli-bj.12.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-bj.12.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bj.12.land.md) | [bob-cli-bj.12](bob-cli-bj.12.md) | 2 |
 | [bbugyi200.apollo.bob-cli-bj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.2/README.md) | [bob-cli-bj.2](bob-cli-bj.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-bj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.3/README.md) | [bob-cli-bj.3](bob-cli-bj.3.md) | 1 |
@@ -125,7 +134,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-bj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.7/README.md) | [bob-cli-bj.7](bob-cli-bj.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-bj.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.8/README.md) | [bob-cli-bj.8](bob-cli-bj.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-bj.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.9/README.md) | [bob-cli-bj.9](bob-cli-bj.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-bj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bj.land.md) | [bob-cli-bj](README.md) | 0 |
 
 ## Commits
 
@@ -154,10 +162,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-bj.12.2][1] | Need parent DECISIONS and land note triage | 1 |
-| read-by | [agent:bob-cli-bj.2][2] | epic context for phase | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land][1] | Check whether relation-label epic owns relation-index publish code (a5 collision) | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][2] | Check plan ownership overlap with batch-12 candidates | 2 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.land][3] | Check bj latest notes for bv/bw ownership | 2 |
+| read-by | [agent:bob-cli-bj.12.2][4] | Need parent DECISIONS and land note triage | 1 |
+| read-by | [agent:bob-cli-bj.2][5] | epic context for phase | 1 |
+| read-by | [agent:bob-cli-db.land][6] | Confirm routed relation-label reappearance follow-up still has an owner | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.12.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.2/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-db.land/README.md
 
 <!-- sase:referenced-by:end -->

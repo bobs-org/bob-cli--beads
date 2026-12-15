@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2g](README.md) / bob-cli-2g.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-2f.3.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2f.3.w1.md) · **Assignee:** `bob-cli-2g.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-2f.3.w1` · **Assignee:** `bob-cli-2g.1` · **Size:** medium
 **Created:** 2026-09-28 18:28:11 EDT · **Closed:** 2026-09-28 18:43:47 EDT
 **Plan:** [202609/mac\_active\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_active_task_picker.md)
 
@@ -26,4 +26,24 @@ core: add a pure, Foundation-only fuzzy matcher, the task display-text parser fo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2g.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.1/README.md) | [bob-cli-2g.1](bob-cli-2g.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2g.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2g.1/README.md) | [bob-cli-2g.1](bob-cli-2g.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@309431b`](https://github.com/bobs-org/bob-mac-capture/commit/309431b5315925e9281399178533ff208f4bf6f1) | feat(capture): add active-task fuzzy matcher and picker presentation engine | [bob-cli-2g.1](bob-cli-2g.1.md) | 2026-09-28 18:45:30 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2g.1][1] | Need phase scope | 2 |
+| read-by | [agent:bob-cli-2g.land--2][2] | triage phase follow-ups for epic close | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2g.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-2g.land.md
+
+<!-- sase:referenced-by:end -->

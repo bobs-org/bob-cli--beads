@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
 
@@ -147,9 +147,11 @@ flowchart TD
 | read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 2 |
 | read-by | [agent:bob-cli-z0.3][2] | Epic context and sibling phase statuses | 1 |
 | read-by | [agent:bob-cli-z0.4][3] | Check sibling phase status for epic | 1 |
+| read-by | [agent:bob-cli-z0.5][4] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
 
 <!-- sase:referenced-by:end -->

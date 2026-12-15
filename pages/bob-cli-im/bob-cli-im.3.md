@@ -38,7 +38,9 @@ link_body: an `@route:id[#name]=<X>` item whose remaining text is only session-o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-im.3--1][1] | Need the current phase state after verification completion was rejected | 1 |
+| read-by | [agent:bob-cli-im.land--4][2] | Recheck each epic descendant and all its notes before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-im.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-im.land.md
 
 <!-- sase:referenced-by:end -->

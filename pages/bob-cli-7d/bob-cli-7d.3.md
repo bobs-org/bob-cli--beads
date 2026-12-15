@@ -41,7 +41,11 @@ mac-goto-core: add `.taskGoto` source/need strings, decode `target`, give `TaskL
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7d.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-7d.4][2] | Need how mac-goto-core recorded the identical CI lint failure | 1 |
+| read-by | [agent:bob-cli-7d.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.land/README.md
 
 <!-- sase:referenced-by:end -->

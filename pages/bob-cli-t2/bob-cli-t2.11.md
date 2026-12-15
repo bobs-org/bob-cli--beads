@@ -49,7 +49,9 @@ mac_ribbon: decode gap segment notes in Bob Mac Capture and draw the hollow ring
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t2.11][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-t2.11--3][1] | Verify the recorded CI comparison note and phase status | 2 |
+| read-by | [agent:bob-cli-t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-48](README.md) / bob-cli-48.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.07.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.07.linker.w1.md) · **Assignee:** `bob-cli-48.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.07.linker.w1` · **Assignee:** `bob-cli-48.1` · **Size:** small
 **Created:** 2026-10-04 09:05:22 EDT · **Closed:** 2026-10-04 09:21:50 EDT
 **Plan:** [202610/gtd\_pre\_post\_review\_tiers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_pre_post_review_tiers.md)
 
@@ -32,3 +32,17 @@ prep: delete every trial gate, window, and keep rule from docs/freshness.md, rot
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`354b5ae`](https://github.com/bobs-org/bob-cli/commit/354b5ae5e57beeb1d68f52ca3508dc6f21a1c4c4) | docs(freshness): remove trial gates and tag daily checklist chores | [bob-cli-48.1](bob-cli-48.1.md) | 2026-10-04 09:22:47 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-48.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-48.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.land/README.md
+
+<!-- sase:referenced-by:end -->

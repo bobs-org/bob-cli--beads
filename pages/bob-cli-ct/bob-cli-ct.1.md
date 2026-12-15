@@ -41,7 +41,9 @@ links-catalog: extend the render-time catalog filter to record every URI link (e
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ct.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-ct.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.land/README.md
 
 <!-- sase:referenced-by:end -->

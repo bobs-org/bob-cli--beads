@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8l](README.md) / bob-cli-8l.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.85](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.85.md) · **Assignee:** `bob-cli-8l.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.85` · **Assignee:** `bob-cli-8l.4` · **Size:** medium
 **Created:** 2026-10-16 14:11:30 EDT · **Closed:** 2026-10-16 15:38:08 EDT
 **Plan:** [202610/highlights\_tab\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tab_close.md)
 
@@ -39,6 +39,6 @@ close-views: Tabs rows show a quiet close button on hover and selection in a res
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8l.4][1] | Need notes, remaining work, and full bead details before planning | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8l.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8l.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-4i
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5a.md) · **Assignee:** `bob-cli-4i.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5a` · **Assignee:** `bob-cli-4i.land`
 **Created:** 2026-10-05 15:13:23 EDT · **Closed:** 2026-10-05 19:51:17 EDT
 **Plan:** [202610/bang\_task\_complete.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bang_task_complete.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/bang_task_complete.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bang_task_complete.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -29,8 +43,8 @@ A capture item that is exactly `!note:block-id` marks that existing open task Do
 | [bob-cli-4i.2](bob-cli-4i.2.md) | Lex, claim, and parse whole-item \`!note:block-id\` | ✓ closed | medium | 2026-10-05 | 1 | 1 |
 | [bob-cli-4i.3](bob-cli-4i.3.md) | Serve the \`task\_complete\` picker from capture-complete | ✓ closed | medium | 2026-10-05 | 1 | 1 |
 | [bob-cli-4i.4](bob-cli-4i.4.md) | Execute \`!note:block-id\` through the engine with rich JSON and human output | ✓ closed | medium | 2026-10-05 | 1 | 1 |
-| [bob-cli-4i.5](bob-cli-4i.5.md) | Highlight \`!\` tokens and preview completions in Bob Mac Capture | ✓ closed | medium | 2026-10-05 | 1 | 0 |
-| [bob-cli-4i.6](bob-cli-4i.6.md) | Open the Complete picker on \`!\` with Today first | ✓ closed | medium | 2026-10-05 | 1 | 0 |
+| [bob-cli-4i.5](bob-cli-4i.5.md) | Highlight \`!\` tokens and preview completions in Bob Mac Capture | ✓ closed | medium | 2026-10-05 | 1 | 2 |
+| [bob-cli-4i.6](bob-cli-4i.6.md) | Open the Complete picker on \`!\` with Today first | ✓ closed | medium | 2026-10-05 | 1 | 3 |
 
 ## Lineage
 
@@ -79,14 +93,13 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-4i.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.2/README.md) | [bob-cli-4i.2](bob-cli-4i.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-4i.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.3/README.md) | [bob-cli-4i.3](bob-cli-4i.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-4i.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.4/README.md) | [bob-cli-4i.4](bob-cli-4i.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-4i.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-4i.5.md) | [bob-cli-4i.5](bob-cli-4i.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-4i.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-4i.6.md) | [bob-cli-4i.6](bob-cli-4i.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-4i.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.5/README.md) | [bob-cli-4i.5](bob-cli-4i.5.md) | 2 |
+| [bbugyi200.apollo.bob-cli-4i.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.6/README.md) | [bob-cli-4i.6](bob-cli-4i.6.md) | 3 |
 | [bbugyi200.apollo.bob-cli-4i.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.7.1/README.md) | [bob-cli-4i.7.1](bob-cli-4i.7.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-4i.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.7.2/README.md) | [bob-cli-4i.7.2](bob-cli-4i.7.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-4i.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.7.3/README.md) | [bob-cli-4i.7.3](bob-cli-4i.7.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-4i.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-4i.7.4.md) | [bob-cli-4i.7.4](bob-cli-4i.7.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-4i.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-4i.7.4/README.md) | [bob-cli-4i.7.4](bob-cli-4i.7.4.md) | 3 |
 | [bbugyi200.apollo.bob-cli-4i.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-4i.7.land.md) | [bob-cli-4i.7](bob-cli-4i.7.md) | 2 |
-| [bbugyi200.apollo.bob-cli-4i.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-4i.land.md) | [bob-cli-4i](README.md) | 0 |
 
 ## Commits
 
@@ -96,8 +109,28 @@ flowchart TD
 | bob-cli | [`1b6f8bc`](https://github.com/bobs-org/bob-cli/commit/1b6f8bc4396c283e0bf66d95fc504e871bc52d3f) | feat(capture): implement whole-item !note:block-id grammar | [bob-cli-4i.2](bob-cli-4i.2.md) | 2026-10-05 15:38:40 EDT |
 | bob-cli | [`40e561f`](https://github.com/bobs-org/bob-cli/commit/40e561f850e17eb431570dff23b79b8015183f8b) | feat(capture): serve the task\_complete picker from capture-complete | [bob-cli-4i.3](bob-cli-4i.3.md) | 2026-10-05 16:06:03 EDT |
 | bob-cli | [`fbc4f43`](https://github.com/bobs-org/bob-cli/commit/fbc4f4399cf4aae1130218c9092d172dbf95b683) | feat(capture): execute whole-item !note:block-id completions | [bob-cli-4i.4](bob-cli-4i.4.md) | 2026-10-05 16:07:56 EDT |
+| bob-mac-capture | [`bob-mac-capture@c7003c3`](https://github.com/bobs-org/bob-mac-capture/commit/c7003c3eda425a771c3c9c1ca36c08904a7d073b) | feat(capture): preview task completions | [bob-cli-4i.5](bob-cli-4i.5.md) | 2026-10-05 16:19:15 EDT |
+| bob-mac-capture | [`bob-mac-capture@547dbc8`](https://github.com/bobs-org/bob-mac-capture/commit/547dbc8622475ccd57329618a6b50df772091089) | fix(capture): restore ViewBuilder on toggle preview | [bob-cli-4i.5](bob-cli-4i.5.md) | 2026-10-05 16:32:21 EDT |
+| bob-mac-capture | [`bob-mac-capture@57220a2`](https://github.com/bobs-org/bob-mac-capture/commit/57220a252165d906a41f87aa95a8b14bdcf51eff) | feat(capture): open the Complete picker on ! | [bob-cli-4i.6](bob-cli-4i.6.md) | 2026-10-05 17:05:04 EDT |
+| bob-mac-capture | [`bob-mac-capture@6940c93`](https://github.com/bobs-org/bob-mac-capture/commit/6940c93a253a5766ab9c45baf1a08c1a7fb1d886) | fix(capture): use entry sessions for Complete picker badge | [bob-cli-4i.6](bob-cli-4i.6.md) | 2026-10-05 17:36:35 EDT |
+| bob-mac-capture | [`bob-mac-capture@6cc8552`](https://github.com/bobs-org/bob-mac-capture/commit/6cc8552abba5f6943055f8efa31e38d2331cc541) | fix(capture): route plain \[ to Complete picker continuation | [bob-cli-4i.6](bob-cli-4i.6.md) | 2026-10-05 17:42:38 EDT |
 | bob-cli | [`3fbfb7b`](https://github.com/bobs-org/bob-cli/commit/3fbfb7b7e5a720b802fec36a9ce87037842f690a) | feat(capture): picker status filter, today sinking, and parse/claim consistency | [bob-cli-4i.7.2](bob-cli-4i.7.2.md) | 2026-10-05 18:23:16 EDT |
 | bob-cli | [`e0df2ea`](https://github.com/bobs-org/bob-cli/commit/e0df2ea621555149e48e4c26cbe390952b376ceb) | feat(close): route the =x embedded-tree close through complete\_task\_tree | [bob-cli-4i.7.1](bob-cli-4i.7.1.md) | 2026-10-05 18:29:14 EDT |
 | bob-cli | [`db1da70`](https://github.com/bobs-org/bob-cli/commit/db1da70db505d18ff21cd042de583e358ee4e09c) | feat(capture): task-complete strike/move ledger output with struck\_in and dropped | [bob-cli-4i.7.3](bob-cli-4i.7.3.md) | 2026-10-05 18:47:34 EDT |
+| bob-mac-capture | [`bob-mac-capture@7877976`](https://github.com/bobs-org/bob-mac-capture/commit/787797674c3f0384ba7eb9a176e321db9336518d) | fix(capture): finish the Complete picker and completion preview | [bob-cli-4i.7.4](bob-cli-4i.7.4.md) | 2026-10-05 19:01:47 EDT |
+| bob-mac-capture | [`bob-mac-capture@34b6ff0`](https://github.com/bobs-org/bob-mac-capture/commit/34b6ff07322e4c6d0e3aed8470194b4b436190b1) | fix(capture): finish the Complete picker and completion preview | [bob-cli-4i.7.4](bob-cli-4i.7.4.md) | 2026-10-05 19:15:07 EDT |
+| bob-mac-capture | [`bob-mac-capture@4344a54`](https://github.com/bobs-org/bob-mac-capture/commit/4344a542133f9a87046aad498be13b71905de6bc) | fix(capture): finish the Complete picker and completion preview | [bob-cli-4i.7.4](bob-cli-4i.7.4.md) | 2026-10-05 19:20:31 EDT |
 | bob-cli | [`1d4d9fd`](https://github.com/bobs-org/bob-cli/commit/1d4d9fdc4bc28f3694358bbc39dadae781d8f170) | feat(capture): guard batch commits against stale disk preimages | [bob-cli-4i.7](bob-cli-4i.7.md) | 2026-10-05 19:52:27 EDT |
 | bob-cli--plans | [`bob-cli--plans@090e3cf`](https://github.com/bobs-org/bob-cli--plans/commit/090e3cf288bc7b76cbd82871aa45053e3e0f88b6) | chore(plans): mark bang\_task\_complete plans done | [bob-cli-4i.7](bob-cli-4i.7.md) | 2026-10-05 19:53:13 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.0e.mus][1] | final audit of top-10 impact candidates | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+
+<!-- sase:referenced-by:end -->

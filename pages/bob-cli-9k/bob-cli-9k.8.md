@@ -17,7 +17,7 @@
 | related | file:explicit:0f1409dbf3236065be038cb1 | attached via sase artifact create --bead |
 | related | file:explicit:d590262a37f7c98de4bfc541 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/pomodoro_homes_landing.md
 
@@ -59,8 +59,14 @@ Close the gaps the bob-cli-9k landing review found between the shipped Pomodoro 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-9k.8.2][1] | need epic notes and prior phase state | 1 |
 | read-by | [agent:bob-cli-9k.8.land--1][2] | Need the current child epic scope, descendants, and notes before recording final verification | 3 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land][3] | Check whether Pomodoro homes owns fresh-stamp or Pomodoro line writes (cf collision) | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][4] | Find plan link format | 3 |
+| read-by | [agent:research.41.cld][5] | Check whether the homes.rs ensure_root panic is causally linked to the Pomodoro homes finish epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.8.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9k.8.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.41.cld/README.md
 
 <!-- sase:referenced-by:end -->

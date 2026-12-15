@@ -21,12 +21,6 @@ reroot: author and propose a plan that re-parents the six top-level areas to roo
 
 - **Depends on:** [bob-cli-t6.7](bob-cli-t6.7.md) ✓ · ⧖ 2026-12-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-t6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.md) | [bob-cli-t6.8](bob-cli-t6.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -34,7 +28,9 @@ reroot: author and propose a plan that re-parents the six top-level areas to roo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.8.1.land--1][1] | Verify the parent phase closure and the appended implementation verification note | 3 |
+| read-by | [agent:bob-cli-t6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

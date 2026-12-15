@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk.3](bob-cli-lk.3.md) / bob-cli-lk.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-lk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.md) · **Assignee:** `bob-cli-lk.3.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-lk.3` · **Assignee:** `bob-cli-lk.3.1.land`
 **Created:** 2026-11-14 14:00:55 EST · **Closed:** 2026-11-14 21:51:41 EST
 **Plan:** [202611/gmail\_closed\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_closed_reply_reopen.md)
 
@@ -56,8 +56,8 @@ A counted reply or bounce after every effective Gmail linker closes saves its me
 | read-by | [agent:bob-cli-lk.3.1.2][2] | Need parent epic DECISIONS and phase design context | 1 |
 | read-by | [agent:bob-cli-lk.3.1.land--1][3] | Recheck phase status, notes, descendants and parent link before closure | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.1.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lk.3.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-lk.3.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lk.3.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-lk.3.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -42,8 +42,10 @@ mac-start-now: decode `day_span.start_now` tolerantly and select the step by the
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tr.3--1][1] | Need the phase scope, design file, and prior notes before repairing failed verification | 1 |
 | read-by | [agent:bob-cli-tr.4][2] | record-design needs to know what start-now painting actually landed | 1 |
+| read-by | [agent:bob-cli-tr.land--1][3] | Reread children before epic close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md
 
 <!-- sase:referenced-by:end -->

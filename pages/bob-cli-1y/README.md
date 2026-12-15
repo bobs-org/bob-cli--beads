@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-1y
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0if](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0if.md) · **Assignee:** `bob-cli-1y.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0if](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0if.md) · **Assignee:** `bob-cli-1y.land`
 **Created:** 2026-09-10 11:32:32 EDT · **Closed:** 2026-09-10 12:57:20 EDT
 **Plan:** [202609/task\_status\_groups.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_status_groups.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/task_status_groups.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_status_groups.md
 
@@ -68,3 +70,15 @@ flowchart TD
 | bob-cli | [`2744266`](https://github.com/bobs-org/bob-cli/commit/274426600558d1aa1d917f94b8137aae97657477) | feat(task-status-hooks): group task sections | [bob-cli-1y.3](bob-cli-1y.3.md) | 2026-09-10 12:41:22 EDT |
 | bob-cli | [`86e6394`](https://github.com/bobs-org/bob-cli/commit/86e6394d60234227fe5e65a23e0101adbc968756) | refactor(task-status-hooks): retire status-group dead code | [bob-cli-1y](README.md) | 2026-09-10 12:58:25 EDT |
 | bob-cli--plans | [`bob-cli--plans@5fc9b3f`](https://github.com/bobs-org/bob-cli--plans/commit/5fc9b3fac6effb0737a3cd33bd3b7e9c29333d32) | docs(plans): mark task\_status\_groups done | [bob-cli-1y](README.md) | 2026-09-10 12:58:48 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:6w][1] | Need the original task status grouping epic design and rationale for marker comments | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.6w.md
+
+<!-- sase:referenced-by:end -->

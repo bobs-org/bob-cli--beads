@@ -15,12 +15,6 @@ mac_rows: decode optional book rollups into the native reference queue, add one-
 
 [2026-12-10T05:41:41Z · bob-cli-wa.7.1.4--1] mac_rows done: RefsBook.swift book models (RefBookSummary/RefBookCurrent) + kicker helper, rollup preserved via RefRecord/RefItem.make/RefsCatalog, caption kicker in RefsCaption.captionWithMatch, 14 RefsBookTests. just portable-check exit 0 (3311 passed, 1 skipped). macos-ci-check exit 0, SHA f465622728adda552badfd9798bcd5793740c639, run https://github.com/bobs-org/bob-mac-capture/actions/runs/48477455225
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wa.7.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.7.1.4.md) | [bob-cli-wa.7.1.4](bob-cli-wa.7.1.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

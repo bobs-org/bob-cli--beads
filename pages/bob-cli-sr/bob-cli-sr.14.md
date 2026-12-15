@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sr](README.md) / bob-cli-sr.14
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.72.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.72.linker.w0.md) · **Assignee:** `bob-cli-sr.14` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.72.linker.w0` · **Assignee:** `bob-cli-sr.14` · **Size:** small
 **Created:** 2026-12-01 12:12:53 EST · **Closed:** 2026-12-02 10:01:21 EST
 **Plan:** [202612/capture\_clip\_line\_owned.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_line_owned.md)
 
@@ -47,7 +47,7 @@ clip-memory: apply only the accepted memory decisions: add the new decision reco
 | read-by | [agent:bob-cli-sr.14][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:h7][2] | Check status of in-progress phases for the %c user guide | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sr.14/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.h7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.14/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.h7.md
 
 <!-- sase:referenced-by:end -->

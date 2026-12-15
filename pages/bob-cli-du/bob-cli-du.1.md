@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du](README.md) / bob-cli-du.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.aw.md) · **Assignee:** `bob-cli-du.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.aw` · **Assignee:** `bob-cli-du.1` · **Size:** medium
 **Created:** 2026-10-28 14:49:53 EDT · **Closed:** 2026-10-28 15:11:51 EDT
 **Plan:** [202610/relation\_complete\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_complete_labels.md)
 
@@ -43,7 +43,7 @@ complete-contract: write docs/task-relations.md §18 and RV10, amend §§1/2/8/1
 | read-by | [agent:bob-cli-du.1][1] | Need notes, remaining work, and whether earlier work landed | 2 |
 | read-by | [agent:bob-cli-du.5][2] | check dependency landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.5/README.md
 
 <!-- sase:referenced-by:end -->

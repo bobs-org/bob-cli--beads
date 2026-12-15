@@ -39,7 +39,9 @@ description-parser: one linear HTML/plain-text parse into structured lines that 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fv.3][1] | Need full description, notes, design file, and attachments | 3 |
+| read-by | [agent:bob-cli-fv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/record_links_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_finish.md
 
@@ -47,28 +47,18 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 17 |
+| [bbugyi200.athena.bob-cli-wc.8.5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md) | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 7 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9b0ae17`](https://github.com/bobs-org/bob-cli/commit/9b0ae17395f6c82fa5b6fdcaa8e8a73d465f0a6e) | perf(capture): skip album presentation reads for rewrite policy | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:57:37 EST |
-| bob-mac-capture | [`bob-mac-capture@916b3f7`](https://github.com/bobs-org/bob-mac-capture/commit/916b3f7b34403033af5f3cd96bb70ef8a9b9f832) | test(mac-capture): verify settled record alias restoration | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:58:24 EST |
-| bob-plugins | [`bob-plugins@60faef8`](https://github.com/bobs-org/bob-plugins/commit/60faef8dfd37222ae8868f1d6daf97c04009c2f6) | fix(ledger-tools): resolve record links across sibling bullets | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 04:59:06 EST |
 | bob-cli | [`c9d70c0`](https://github.com/bobs-org/bob-cli/commit/c9d70c0567f4f2bf40192bf18237b10a76fa56d4) | perf(capture): buffer album frontmatter reads | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:11:24 EST |
-| bob-mac-capture | [`bob-mac-capture@def4378`](https://github.com/bobs-org/bob-mac-capture/commit/def4378293521c58e17a36ed8c0c9394fd126364) | test(mac-capture): regenerate record link fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:11:59 EST |
 | bob-cli | [`77bd7a4`](https://github.com/bobs-org/bob-cli/commit/77bd7a41b81782abb9b835f99814adb4f8966282) | docs(capture): record comma rewrite gate results | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 05:43:22 EST |
 | bob-cli | [`7f47361`](https://github.com/bobs-org/bob-cli/commit/7f47361e4678d1d3dcdf2f30b2db342278a81eb8) | docs(capture): scrub home path from performance report | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 06:30:15 EST |
-| bob-mac-capture | [`bob-mac-capture@e900eb0`](https://github.com/bobs-org/bob-mac-capture/commit/e900eb07cdd826107acd49094dff656f3d23be99) | test(capture): align record tests with Bob 0.8.0 replies | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 06:30:51 EST |
 | bob-cli | [`83c1d05`](https://github.com/bobs-org/bob-cli/commit/83c1d05ccc76ccbce5e2312663423819f65b2414) | test(refs): resync book fixture before rename | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 07:56:49 EST |
-| bob-mac-capture | [`bob-mac-capture@ad10249`](https://github.com/bobs-org/bob-mac-capture/commit/ad10249420ecc865bfa90cf5efa87c6c586e71cf) | test(capture): align record fixtures and selection | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 07:57:28 EST |
-| bob-mac-capture | [`bob-mac-capture@b7f4120`](https://github.com/bobs-org/bob-mac-capture/commit/b7f41204ccf6aec053583e37d928b7c9e16cac00) | test: report Bob calls in record capture failures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 09:32:58 EST |
 | bob-cli | [`46bcbf7`](https://github.com/bobs-org/bob-cli/commit/46bcbf76c4e21b9aa52157b4006a0333516c4fee) | fix(capture): restore record note wikilinks | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:04:00 EST |
-| bob-mac-capture | [`bob-mac-capture@e44099e`](https://github.com/bobs-org/bob-mac-capture/commit/e44099e29209e3fa7370315255293107b443b2b6) | fix(capture): restore record note wikilinks | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:04:37 EST |
-| bob-mac-capture | [`bob-mac-capture@42776c6`](https://github.com/bobs-org/bob-mac-capture/commit/42776c6483019d4e0cbfd930384a7b4695dee31c) | test(mac-capture): regenerate record wikilink fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 11:22:08 EST |
-| bob-mac-capture | [`bob-mac-capture@a6bb36a`](https://github.com/bobs-org/bob-mac-capture/commit/a6bb36a23807b57de1471129e756ccd1235eaccd) | test(capture): refresh generated record fixtures | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 12:15:54 EST |
-| bob-mac-capture | [`bob-mac-capture@daf566d`](https://github.com/bobs-org/bob-mac-capture/commit/daf566df3bedb66ea618231cb7b50da58a52f1bd) | test(capture): assert the wikilink\_task reply behind record task pickers | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 14:28:01 EST |
 | bob-cli--plans | [`bob-cli--plans@b44037e`](https://github.com/bobs-org/bob-cli--plans/commit/b44037e9f026fdbe1d3678d8e71f834914ba21b4) | chore(plans): mark the record links plans done after nested landing | [bob-cli-wc.8.5](bob-cli-wc.8.5.md) | 2026-12-10 14:28:35 EST |
 
 <!-- sase:referenced-by:start -->
@@ -78,13 +68,15 @@ On a record note, bob's capture-rewrite answers a typed comma with the record_re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.5.2][1] | Need phase notes and final epic decisions for the assigned implementation | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--1][2] | Review the landing scope, phase links, and accumulated notes before closeout. | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Review assigned landing bead scope and remaining plan references | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Review the assigned record wikilinks bead and its recorded verification scope | 3 |
-| read-by | [agent:bob-cli-we.land][3] | Check whether the failing Mac CaptureRecordPanelTests task-picker tests are owned by this active record epic | 2 |
+| read-by | [agent:bob-cli-wc.8.5.land][2] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--1][3] | Review the landing scope, phase links, and accumulated notes before closeout. | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][3] | Review assigned landing bead scope and remaining plan references | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Review the assigned record wikilinks bead and its recorded verification scope | 3 |
+| read-by | [agent:bob-cli-we.land][4] | Check whether the failing Mac CaptureRecordPanelTests task-picker tests are owned by this active record epic | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
 
 <!-- sase:referenced-by:end -->

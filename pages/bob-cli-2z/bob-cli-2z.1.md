@@ -32,3 +32,15 @@ engine: add the `log` entries to the close spec and CloseSelection. Validate eac
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8653c67`](https://github.com/bobs-org/bob-cli/commit/8653c676c6b3f9caa71bee206433b6c8dc61648f) | feat(capture): insert typed Work Log entries on the =x close and report them | [bob-cli-2z.1](bob-cli-2z.1.md) | 2026-09-30 19:17:47 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2z.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.1/README.md
+
+<!-- sase:referenced-by:end -->

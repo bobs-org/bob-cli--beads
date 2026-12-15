@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bp](README.md) / bob-cli-bp.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2f.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2f.linker.w1.md) · **Assignee:** `bob-cli-bp.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2f.linker.w1` · **Assignee:** `bob-cli-bp.4` · **Size:** medium
 **Created:** 2026-10-24 16:30:45 EDT · **Closed:** 2026-10-24 17:56:54 EDT
 **Plan:** [202610/daily\_note\_day\_strip.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_note_day_strip.md)
 
@@ -46,7 +46,7 @@ strip-hosts: add the day-identity and report-selection rules, the strip registry
 | read-by | [agent:bob-cli-bp.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-bp.land][2] | Need the child scope and notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bp.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bp.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bp.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bp.land/README.md
 
 <!-- sase:referenced-by:end -->

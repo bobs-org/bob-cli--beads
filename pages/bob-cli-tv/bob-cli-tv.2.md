@@ -40,7 +40,9 @@ gaps-check: a read-only lint over a day or a Stats range with error/warning find
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tv.2][1] | Need the phase scope, design file, and prior notes before completing this assigned work | 1 |
+| read-by | [agent:bob-cli-tv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
 
 <!-- sase:referenced-by:end -->

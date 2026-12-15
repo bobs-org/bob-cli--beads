@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bj.12](bob-cli-bj.12.md) / bob-cli-bj.12.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-bj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bj.land.md) · **Assignee:** `bob-cli-bj.12.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-bj.land` · **Assignee:** `bob-cli-bj.12.1` · **Size:** small
 **Created:** 2026-10-24 20:05:46 EDT · **Closed:** 2026-10-24 20:20:43 EDT
 **Plan:** [202610/relation\_label\_vocabulary\_landing\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_label_vocabulary_landing_repairs.md)
 
@@ -35,6 +35,6 @@ relation-cache-bound: prune relation catalog cache files whose vault no longer e
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-bj.12.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bj.12.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bj.12.1/README.md
 
 <!-- sase:referenced-by:end -->

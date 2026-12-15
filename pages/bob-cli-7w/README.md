@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-7w
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1j.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1j.linker.w0.md) · **Assignee:** `bob-cli-7w.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1j.linker.w0` · **Assignee:** `bob-cli-7w.land`
 **Created:** 2026-10-15 14:04:18 EDT · **Closed:** 2026-10-15 18:19:33 EDT
 **Plan:** [202610/bulk\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bulk_capture_templates.md)
 
@@ -16,6 +16,8 @@
 | implemented-by | [plan:202610/bulk_capture_templates.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-82][2] | Source epic whose phases proposed this decisions strand (memory_template_decision=no auto-decision) |
 | related | [bead:bob-cli-83][3] | Source epic; phase bob-cli-7w.5 proposed this action (mac_expand_action=no auto-decision) |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bulk_capture_templates.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-82/README.md
@@ -93,3 +95,25 @@ flowchart TD
 | bob-cli | [`0b1bc54`](https://github.com/bobs-org/bob-cli/commit/0b1bc5416a866f8c234022117c2747d1312c6b1b) | feat(capture): finish bulk template landing gaps A1-A8 | [bob-cli-7w](README.md) | 2026-10-15 18:21:34 EDT |
 | bob-mac-capture | [`bob-mac-capture@de43948`](https://github.com/bobs-org/bob-mac-capture/commit/de43948cbc3f3c48774ecfd3735674f11ab82102) | feat(mac-capture): template landing B1-B6 | [bob-cli-7w](README.md) | 2026-10-15 18:22:10 EDT |
 | bob-cli--plans | [`bob-cli--plans@9e3b739`](https://github.com/bobs-org/bob-cli--plans/commit/9e3b73951e87573af125e5bdd732795d11a7923e) | docs(plans): mark bulk\_capture\_templates done for bob-cli-7w landing | [bob-cli-7w](README.md) | 2026-10-15 18:22:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.1n.cdx][1] | Understand the shipped capture-template epic before proposing persistence and app editing | 1 |
+| read-by | [agent:research.1n.cld][2] | Understand capture templates epic context for template persistence research | 1 |
+| read-by | [agent:research.1n.final][3] | Check Expand-template interaction and epic context for saved-templates design | 1 |
+| read-by | [agent:research.1n.gem][4] | Investigating context for capture templates feature | 1 |
+| read-by | [agent:research.1n.grk][5] | Need capture-template epic context for persistence research | 1 |
+| read-by | [agent:research.1n.mus][6] | research template persistence design, need epic context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.grk/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.1n.mus/README.md
+
+<!-- sase:referenced-by:end -->

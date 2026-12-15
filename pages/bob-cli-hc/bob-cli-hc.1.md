@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hc](README.md) / bob-cli-hc.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3c.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3c.linker.w0.md) · **Assignee:** `bob-cli-hc.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3c.linker.w0` · **Assignee:** `bob-cli-hc.1` · **Size:** medium
 **Created:** 2026-11-05 10:03:53 EST · **Closed:** 2026-11-05 11:09:34 EST
 **Plan:** [202611/offclock\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/offclock_types.md)
 
@@ -45,7 +45,7 @@ clock-type-filter: parse the `offclock_types` key, extract a catalog-free effect
 | read-by | [agent:bob-cli-hc.1][1] | Need full bead details and notes | 2 |
 | read-by | [agent:bob-cli-hc.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-hc.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hc.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
 
 <!-- sase:referenced-by:end -->

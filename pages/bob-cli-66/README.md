@@ -14,10 +14,14 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/idle_capture_pomodoro_agenda.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-g6][2] | Idle Pomodoro agenda epic owns the Mac Capture agenda surface that would show the mark |
+| related | [bead:bob-cli-o0][3] | The idle Pomodoro agenda epic owns the empty Bob Mac Capture panel where an intentions line would most likely render. |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/idle_capture_pomodoro_agenda.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-g6/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-o0/README.md
 
 <!-- sase:links:end -->
 
@@ -32,6 +36,8 @@ When the capture panel opens with an empty draft, it already shows today's agend
 [2026-10-10T02:10:35Z · bob-cli-66.land] LAND VERIFICATION (bob-cli-66.land): all 7 phases closed. Commits: bob-cli 6562b71 and 817fd2b; bob-mac-capture febd4dd..f8c9c28, CI 38012589878 green. bob-cli just check is green. epic-symbols is empty. Integration: bob-cli commits 61e5c47..091eda9 (ref-sync, ref create, migrate-tasks, gkeep @route) do not touch the agenda; 091eda9 edits docs/capture.md but not the --tasks section. bob-mac-capture f51cdc1 (bob-cli-5y.12 File-under picker) rides completionVisible, so it already hides the agenda and releases the dim-hold; only a rebase is needed. The source audit found epic-caused bugs that block close. Mac, high: the CapturePanelModel $snapshot sink re-plans from the store's old value (@Published emits in willSet), so the agenda renders the previous snapshot; status-only changes (stale, unsupported) never re-plan; placePanelAtEyeLine sets only y and keeps origin.x=0 from makePanel, so the panel opens at the left edge, and the eye line is not where center() puts it. Mac, medium: the count is not restored on an unchanged refresh after a failure; the Settings diagnostic lags one change behind (willSet); observeBobSettings uses combineLatest+dropFirst, so it needs both settings to change; the filter's directory rule uses OR'd batch flags, so .git dir events count; a '+0 lines' chip appears; headerWithNotesChip draws the time/countdown inside the notes chip. bob-cli: starts_at/ends_at are omitted instead of null; the human header is missing its second separator; a nested log marker inherits its parent's log kind; completed_summary ignores the pomodoro_adjust duration helper. Remaining work goes to a tale plan.
 
 [2026-10-10T02:38:55Z · bob-cli-5y.land] DISCOVERED ISSUE (from bob-cli-5y.land integration review): the idle agenda drops reference-reading identity. Since bob-cli-5y moved every open ref task into root area/project notes as '#task #ref [[ref/...|Title]] ^ref-<slug>' lines (live vault: 32 in sase.md, bob.md, sase_memory.md, sase_goals.md, sase_blog_0.md, sase_agent_history.md), Bryan links them from Pomodoros, so they appear in 'bob capture-pomodoros --tasks'. src/native/capture_pomodoros_agenda.rs resolve_item builds AgendaItem from note_tasks::NoteTask, which already carries task_kind: Some("ref") (added 9041927, before 66.1's 6562b71), but AgendaItem never serializes it and its text comes from clean_description, which strips the #ref after #task. Result: agenda rows show the bare article title with no book glyph, while every other Mac picker draws SF Symbol book for task_kind == "ref" (bob-cli-5y §7, CompletionRowContent.swift). Suggested fix: additive optional task_kind on AgendaItem (skip when None; schema stays 1) plus a book symbol on Mac agenda task rows. Not a correctness bug; recorded here because 66 owns the agenda surface and is still landing.
+
+[2026-10-15T00:44:51Z · bob-cli-7r.land] DISCOVERED ISSUE (from bob-cli-7r.land): CapturePanelModel.subscribeToAgendaStore (Sources/BobMacCapture/CapturePanelModel.swift ~1140, introduced by this epic's 06b2bda 'fix(agenda): repair idle agenda landing bugs B1-B9') sinks NotificationCenter .NSCalendarDayChanged/.NSSystemClockDidChange with no .receive(on: DispatchQueue.main). NSCalendarDayChanged is posted from a libdispatch worker (__postAndResetMidnight), so noteAgendaDayChanged -> publishAgendaLoading -> publishAgendaPlan -> CaptureAgendaHeightResolver -> CaptureAgendaRowMeasurer.renderHeight (CaptureAgendaRowMeasurer.swift:74, NSHostingView fittingSize) runs off the main thread and AppKit throws NSInternalInconsistencyException 'Modifications to the layout engine must not be performed from a background thread'. Reproduced on macOS CI run 38656909109 (bob-mac-capture e5b2ef3): the test run crossed 00:00:00.718 UTC and xctest died with signal 6 during RefsInspectorTests.testShowLaneDoesNotCancelTheListLane, masking every later test. Impact: the live app can crash at local midnight (or on a clock change) whenever a CapturePanelModel with an agenda store is alive. Suggested fix: .receive(on: DispatchQueue.main) (or hop to MainActor) before .sink, plus a test that posts .NSCalendarDayChanged from a background queue.
 
 ## Phases
 
@@ -78,11 +84,11 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-66.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.1/README.md) | [bob-cli-66.1](bob-cli-66.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-66.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.2.md) | [bob-cli-66.2](bob-cli-66.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-66.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.3.md) | [bob-cli-66.3](bob-cli-66.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-66.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.2/README.md) | [bob-cli-66.2](bob-cli-66.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-66.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.3/README.md) | [bob-cli-66.3](bob-cli-66.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-66.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.4/README.md) | [bob-cli-66.4](bob-cli-66.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-66.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.5.md) | [bob-cli-66.5](bob-cli-66.5.md) | 4 |
-| [bbugyi200.athena.bob-cli-66.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.6.md) | [bob-cli-66.6](bob-cli-66.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-66.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.5/README.md) | [bob-cli-66.5](bob-cli-66.5.md) | 4 |
+| [bbugyi200.athena.bob-cli-66.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.6/README.md) | [bob-cli-66.6](bob-cli-66.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-66.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.7/README.md) | [bob-cli-66.7](bob-cli-66.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-66.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.land.md) | [bob-cli-66](README.md) | 8 |
 
@@ -117,7 +123,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-66.7][1] | closeout needs epic context | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][2] | Check plan ownership overlap with batch-12 candidates | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
 
 <!-- sase:referenced-by:end -->

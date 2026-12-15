@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8f](README.md) / bob-cli-8f.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7y.md) · **Assignee:** `bob-cli-8f.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7y` · **Assignee:** `bob-cli-8f.1` · **Size:** medium
 **Created:** 2026-10-16 10:04:17 EDT · **Closed:** 2026-10-16 11:15:57 EDT
 **Plan:** [202610/refs\_link\_to\_today.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/refs_link_to_today.md)
 
@@ -93,8 +93,8 @@ cli: add `bob ref today <REF>` to bob-cli. It resolves a reference and its v2 re
 | read-by | [agent:bob-cli-8f.2][2] | Need real CLI ref-today JSON fixtures and completed contract details | 2 |
 | read-by | [agent:bob-cli-8f.land--2][3] | Need each closed phase's outcomes and follow-up notes before closing the epic | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8f.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8f.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8f.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8f.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8f.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8f.land.md
 
 <!-- sase:referenced-by:end -->

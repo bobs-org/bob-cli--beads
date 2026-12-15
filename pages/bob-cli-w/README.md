@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-w
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-t.land.md) · **Assignee:** `bob-cli-w` · **Size:** medium
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t.land.md) · **Assignee:** `bob-cli-w` · **Size:** medium
 **Created:** 2026-08-15 11:26:51 EDT · **Closed:** 2026-08-17 09:02:47 EDT
 
 ## Description

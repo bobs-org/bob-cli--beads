@@ -20,8 +20,14 @@ split-hub: install the new bob, create the child notes, resolve the report's rou
 - **Depends on:** [bob-cli-9y.1](bob-cli-9y.1.md) ✓ · ⧖ 2026-10-19
 - **Depends on:** [bob-cli-9y.2](bob-cli-9y.2.md) ✓ · ⧖ 2026-10-19
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-9y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.3/README.md) | [bob-cli-9y.3](bob-cli-9y.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-9y.land][1] | Need the child scope and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md
+
+<!-- sase:referenced-by:end -->

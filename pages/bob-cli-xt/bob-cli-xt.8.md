@@ -25,13 +25,7 @@ snapshots_cabinet: Add the derived Snapshots cabinet above Outline and a read-on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@27b268c`](https://github.com/bobs-org/bob-plugins/commit/27b268c5a4c845d3b11e97b06171879a3725561e) | feat(snapshots): add Prose snapshots cabinet | [bob-cli-xt.8](bob-cli-xt.8.md) | 2026-12-13 23:45:38 EST |
+| [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

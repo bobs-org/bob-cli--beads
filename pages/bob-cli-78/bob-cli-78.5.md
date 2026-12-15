@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-78](README.md) / bob-cli-78.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.71](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.71.md) · **Assignee:** `bob-cli-78.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.71` · **Assignee:** `bob-cli-78.5` · **Size:** medium
 **Created:** 2026-10-13 03:14:28 EDT · **Closed:** 2026-10-13 03:57:10 EDT
 **Plan:** [202610/subproject\_cascade.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/subproject_cascade.md)
 
@@ -28,7 +28,13 @@ nav-model: add bob-navigation-hotkeys sub-project discovery and a pure top-down 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-78.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-78.5/README.md) | [bob-cli-78.5](bob-cli-78.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-78.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-78.5/README.md) | [bob-cli-78.5](bob-cli-78.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@5d6392e`](https://github.com/bobs-org/bob-plugins/commit/5d6392e9b9d70e22bd42f084baca4873718cf5bc) | feat(nav): cascade project blocking through sub-projects | [bob-cli-78.5](bob-cli-78.5.md) | 2026-10-13 03:58:34 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -38,6 +44,6 @@ nav-model: add bob-navigation-hotkeys sub-project discovery and a pure top-down 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-78.5][1] | Need full notes, description, and remaining work from earlier agents | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-78.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-78.5/README.md
 
 <!-- sase:referenced-by:end -->

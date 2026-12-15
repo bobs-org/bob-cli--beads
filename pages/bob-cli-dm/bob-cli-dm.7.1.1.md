@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.7.1](bob-cli-dm.7.1.md) / bob-cli-dm.7.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.7.md) · **Assignee:** `bob-cli-dm.7.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.7` · **Assignee:** `bob-cli-dm.7.1.1` · **Size:** medium
 **Created:** 2026-10-28 22:50:54 EDT · **Closed:** 2026-10-28 23:05:08 EDT
 **Plan:** [202610/task\_card\_successor\_themes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_card_successor_themes.md)
 
@@ -38,7 +38,11 @@ card-theme-model: extract crowded Task Card helpers, add the theme projection an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.7.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-e8.7][3] | Check whether existing Task Card theme work already tracks these clean-base test failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.7.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.7.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.7/README.md
 
 <!-- sase:referenced-by:end -->

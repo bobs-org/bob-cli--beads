@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-9j](README.md) / bob-cli-9j.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.91](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.91.md) · **Assignee:** `bob-cli-9j.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.91` · **Assignee:** `bob-cli-9j.4` · **Size:** medium
 **Created:** 2026-10-18 16:26:21 EDT · **Closed:** 2026-10-18 19:06:58 EDT
 **Plan:** [202610/eq\_overrides\_running\_pomodoro.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/eq_overrides_running_pomodoro.md)
 
@@ -45,7 +45,7 @@ mac-warning: add the override banner to the start card, tint the Return button o
 | read-by | [agent:bob-cli-9j.4][1] | Need the phase scope and design file | 5 |
 | read-by | [agent:bob-cli-9j.land--1][2] | Need unchanged phase verification notes and prior commit references for final epic closure. | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-9j.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-9j.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9j.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9j.land.md
 
 <!-- sase:referenced-by:end -->

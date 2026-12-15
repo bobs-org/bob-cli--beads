@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2f
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2u](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2u.md) · **Assignee:** `bob-cli-2f.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2u` · **Assignee:** `bob-cli-2f.land`
 **Created:** 2026-09-28 16:49:29 EDT · **Closed:** 2026-09-28 21:25:13 EDT
 **Plan:** [202609/split\_largest\_rust\_files.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/split_largest_rust_files.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/split_largest_rust_files.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/split_largest_rust_files.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -98,3 +112,15 @@ flowchart TD
 | bob-cli | [`f8b03c2`](https://github.com/bobs-org/bob-cli/commit/f8b03c2bc696c6020a1d246cd29d555e54c6fa1b) | refactor(native): split capture\_pomodoro\_close into directory module | [bob-cli-2f.10](bob-cli-2f.10.md) | 2026-09-28 21:17:06 EDT |
 | bob-cli | [`6260300`](https://github.com/bobs-org/bob-cli/commit/626030001814e5b4f1cb6ea7e0cdc532c9446068) | fix(capture-pomodoro-close): narrow parent re-exports to used paths | [bob-cli-2f](README.md) | 2026-09-28 21:26:20 EDT |
 | bob-cli--plans | [`bob-cli--plans@33c191a`](https://github.com/bobs-org/bob-cli--plans/commit/33c191ad789280d4eeab90c6d93bd481a01eb619) | chore(plans): mark split\_largest\_rust\_files plan done after bob-cli-2f landing | [bob-cli-2f](README.md) | 2026-09-28 21:26:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2f.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2f.land/README.md
+
+<!-- sase:referenced-by:end -->

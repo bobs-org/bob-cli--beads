@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go](README.md) / bob-cli-go.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.36.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.36.linker.w0.md) · **Assignee:** `bob-cli-go.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.36.linker.w0` · **Assignee:** `bob-cli-go.7` · **Size:** medium
 **Created:** 2026-11-03 16:11:31 EST · **Closed:** 2026-11-03 20:23:50 EST
 **Plan:** [202611/task\_move\_merge\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_move_merge_split.md)
 
@@ -44,6 +44,6 @@ nav-split: port the split planner to JS against the copied vectors, then registe
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-go.7][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.7/README.md
 
 <!-- sase:referenced-by:end -->

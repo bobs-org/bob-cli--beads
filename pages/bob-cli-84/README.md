@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-84
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7w.md) · **Assignee:** `bob-cli-84.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7w` · **Assignee:** `bob-cli-84.land`
 **Created:** 2026-10-15 17:50:48 EDT · **Closed:** 2026-10-16 09:36:09 EDT
 **Plan:** [202610/highlights\_tabs\_switcher.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tabs_switcher.md)
 
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/highlights_tabs_switcher.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-8c][2] | Epic whose phases proposed this decision record; decision_record=no deferred it |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tabs_switcher.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-8c/README.md
@@ -60,7 +60,7 @@ CI caveat: landing commit CI is the first in which BobMacCaptureTests compile si
 |---|---|---|---|---|---:|---:|
 | [bob-cli-84.1](bob-cli-84.1.md) | Stable signing identity and Accessibility status | ✓ closed | small | 2026-10-15 | 1 | 1 |
 | [bob-cli-84.2](bob-cli-84.2.md) | RefsCore tab snapshot, matcher, ordering, and session | ✓ closed | medium | 2026-10-15 | 1 | 1 |
-| [bob-cli-84.3](bob-cli-84.3.md) | Highlights-only Accessibility reader | ✓ closed | medium | 2026-10-15 | 1 | 0 |
+| [bob-cli-84.3](bob-cli-84.3.md) | Highlights-only Accessibility reader | ✓ closed | medium | 2026-10-15 | 0 | 0 |
 | [bob-cli-84.4](bob-cli-84.4.md) | Panel model Tabs filter, switching, and states | ✓ closed | medium | 2026-10-15 | 1 | 1 |
 | [bob-cli-84.5](bob-cli-84.5.md) | Tabs rendering, keys, and design tests | ✓ closed | medium | 2026-10-15 | 1 | 1 |
 | [bob-cli-84.6](bob-cli-84.6.md) | ⇧⌘O entry point, live wiring, settings, and docs | ✓ closed | medium | 2026-10-15 | 1 | 1 |
@@ -97,7 +97,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-84.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.1/README.md) | [bob-cli-84.1](bob-cli-84.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-84.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-84.2.md) | [bob-cli-84.2](bob-cli-84.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-84.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.3/README.md) | [bob-cli-84.3](bob-cli-84.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-84.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.4/README.md) | [bob-cli-84.4](bob-cli-84.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-84.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.5/README.md) | [bob-cli-84.5](bob-cli-84.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-84.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-84.6.md) | [bob-cli-84.6](bob-cli-84.6.md) | 1 |
@@ -122,8 +121,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-84.2--2][1] | Need epic DECISIONS and plan for phase 84.2 | 1 |
 | read-by | [agent:bob-cli-84.5][2] | Need epic DECISIONS and phase context | 1 |
+| read-by | [agent:bob-cli-84.land--1][3] | landing verification continuation after monitor wait | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-84.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-84.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-84.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-84.land.md
 
 <!-- sase:referenced-by:end -->

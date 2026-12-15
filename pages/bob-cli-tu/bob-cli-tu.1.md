@@ -43,7 +43,9 @@ stamp-writer: replace the `YYYY-MM-DD: ` prefix with the italic `*STAMP* — ` l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tu.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-tu.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
 
 <!-- sase:referenced-by:end -->

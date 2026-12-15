@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl.4.1](bob-cli-pl.4.1.md) / bob-cli-pl.4.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.4--1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.4.md) · **Assignee:** `bob-cli-pl.4.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.4--1` · **Assignee:** `bob-cli-pl.4.1.2` · **Size:** medium
 **Created:** 2026-11-24 09:51:08 EST · **Closed:** 2026-11-24 10:45:01 EST
 **Plan:** [202611/local\_home\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/local_home_cards.md)
 
@@ -42,6 +42,6 @@ mount-foot: mount the presentation in desktop Live Preview and Reading through t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.4.1.2][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.4.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.4.1.2/README.md
 
 <!-- sase:referenced-by:end -->

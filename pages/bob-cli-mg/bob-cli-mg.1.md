@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mg](README.md) / bob-cli-mg.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.50.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.50.linker.w0.md) · **Assignee:** `bob-cli-mg.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.50.linker.w0` · **Assignee:** `bob-cli-mg.1` · **Size:** medium
 **Created:** 2026-11-16 15:40:33 EST · **Closed:** 2026-11-16 16:33:02 EST
 **Plan:** [202611/wf\_checking\_period\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/wf_checking_period_close.md)
 
@@ -38,7 +38,9 @@ resolver: add the pure bank/balance.rs resolver (coverage spans, final days, bat
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mg.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-mg.land--2][2] | Confirm the historical balance resolver phase outcome for the epic close note. | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mg.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mg.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mg.land.md
 
 <!-- sase:referenced-by:end -->

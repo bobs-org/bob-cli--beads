@@ -41,7 +41,9 @@ landing: fold contiguous merge-target rows by Bob's origin identity for both arr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hl.5.1.4--4][1] | Need the phase scope, decisions, and current notes before resolving verification | 1 |
+| read-by | [agent:bob-cli-hl.land][2] | Need the child scope and notes to collect PROPOSED FOLLOW-UP entries | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

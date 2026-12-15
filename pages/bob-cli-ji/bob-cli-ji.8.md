@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji](README.md) / bob-cli-ji.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.land.md) · **Assignee:** `bob-cli-ji.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.land` · **Assignee:** `bob-cli-ji.8.land`
 **Created:** 2026-11-10 22:31:45 EST · **Closed:** 2026-11-11 02:45:41 EST
 **Plan:** [202611/finish\_private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_private_gcal_event_notes.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/finish_private_gcal_event_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_private_gcal_event_notes.md
 
@@ -56,9 +56,11 @@ Close the gaps the bob-cli-ji land audit found in `bob gcal note`: previews that
 | read-by | [agent:bob-cli-ji.8.1][1] | Need epic DECISIONS that this phase must honor | 1 |
 | read-by | [agent:bob-cli-ji.8.2][2] | Need epic scope, DECISIONS, and design | 1 |
 | read-by | [agent:bob-cli-ji.8.4][3] | Need parent epic DECISIONS and phase split | 1 |
+| read-by | [agent:bob-cli-ji.8.land--2][4] | Need landing audit and follow-up outcomes for closeout triage | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.8.land.md
 
 <!-- sase:referenced-by:end -->

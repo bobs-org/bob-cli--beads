@@ -33,13 +33,7 @@ Verified: 149 targeted tests pass (beats-sheet, command-mode-beats-surface, cabi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@e601306`](https://github.com/bobs-org/bob-plugins/commit/e6013060148f7636fc7134758baff140f3c1f3e8) | feat(beats): add the keyboard-first Beats sheet | [bob-cli-xs.10](bob-cli-xs.10.md) | 2026-12-14 00:55:21 EST |
+| [bbugyi200.athena.bob-cli-xs.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.10/README.md) | [bob-cli-xs.10](bob-cli-xs.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

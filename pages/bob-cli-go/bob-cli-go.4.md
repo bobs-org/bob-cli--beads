@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go](README.md) / bob-cli-go.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.36.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.36.linker.w0.md) · **Assignee:** `bob-cli-go.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.36.linker.w0` · **Assignee:** `bob-cli-go.4` · **Size:** large
 **Created:** 2026-11-03 16:11:30 EST · **Closed:** 2026-11-04 00:14:33 EST
 **Plan:** [202611/task\_move\_merge\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_move_merge_split.md)
 
@@ -26,12 +26,6 @@ merge-engine: implement plan_task_merge, which validates, cuts each source's not
 - **Blocks:** [bob-cli-go.5](bob-cli-go.5.md) ✓ · ⧖ 2026-11-03
 - **Blocks:** [bob-cli-go.6](bob-cli-go.6.md) ✓ · ⧖ 2026-11-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-go.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.md) | [bob-cli-go.4](bob-cli-go.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,8 +33,9 @@ merge-engine: implement plan_task_merge, which validates, cuts each source's not
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-go.4.1.land][1] | Need parent phase acceptance and notes | 1 |
-| read-by | [agent:bob-cli-go.4.1.land--1][1] | Verify the parent phase close triggered by the child and determine remaining closeout evidence | 4 |
+| read-by | [agent:bob-cli-go.4.1.land--1][2] | Verify the parent phase close triggered by the child and determine remaining closeout evidence | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.4.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.land.md
 
 <!-- sase:referenced-by:end -->

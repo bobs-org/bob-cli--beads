@@ -25,7 +25,7 @@ mac-agenda-models: add the CaptureCore `CaptureAgendaSnapshot` decoders (decodeI
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-66.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-66.2.md) | [bob-cli-66.2](bob-cli-66.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-66.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-66.2/README.md) | [bob-cli-66.2](bob-cli-66.2.md) | 1 |
 
 ## Commits
 

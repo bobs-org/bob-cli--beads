@@ -37,3 +37,15 @@ gkeep: the adapter emits shared-link annotations; the R5 URL-only rule becomes a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0a8c879`](https://github.com/bobs-org/bob-cli/commit/0a8c87907f55af9dcfce121a059615f848ef6ab9) | feat(gkeep): clip URL-only Keep notes into reading queue on pull | [bob-cli-52.6](bob-cli-52.6.md) | 2026-10-07 09:42:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-52.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.6/README.md
+
+<!-- sase:referenced-by:end -->

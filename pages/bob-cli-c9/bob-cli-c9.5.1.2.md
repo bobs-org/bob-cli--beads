@@ -40,8 +40,10 @@ guard: Use the archived PDF evidence to hold a restored old PDF before sync can 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-c9.5.1.2--1][1] | Check this phase for prior progress notes and recorded remaining work | 3 |
 | read-by | [agent:bob-cli-c9.5.1.land--1][2] | Review all five closed phase notes and evidence before closing their parent epic | 1 |
+| read-by | [agent:bob-cli-c9.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.5.1.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.5.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 
 <!-- sase:referenced-by:end -->

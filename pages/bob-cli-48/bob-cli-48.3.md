@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-48](README.md) / bob-cli-48.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.07.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.07.linker.w1.md) · **Assignee:** `bob-cli-48.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.07.linker.w1` · **Assignee:** `bob-cli-48.3` · **Size:** medium
 **Created:** 2026-10-04 09:05:23 EDT · **Closed:** 2026-10-04 09:51:56 EDT
 **Plan:** [202610/gtd\_pre\_post\_review\_tiers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_pre_post_review_tiers.md)
 
@@ -34,3 +34,17 @@ rust: land the checklist contract and CL vectors in docs/freshness.md, implement
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f873b7b`](https://github.com/bobs-org/bob-cli/commit/f873b7b6d6d3d6ee4f8bed8d698e4f7969ae589b) | feat(freshness): add PRE/POST checklist tiers (schema 9) | [bob-cli-48.3](bob-cli-48.3.md) | 2026-10-04 09:53:01 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-48.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-48.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-48.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-48.land/README.md
+
+<!-- sase:referenced-by:end -->

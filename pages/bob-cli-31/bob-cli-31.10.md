@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-31](README.md) / bob-cli-31.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.v.linker.w0.md) · **Assignee:** `bob-cli-31.10` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.v.linker.w0` · **Assignee:** `bob-cli-31.10` · **Size:** small
 **Created:** 2026-09-30 19:32:06 EDT · **Closed:** 2026-09-30 23:30:42 EDT
 **Plan:** [202609/task\_freshness\_review.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_freshness_review.md)
 
@@ -37,3 +37,19 @@ rollout: install bob and confirm plugin deploys, run the headless end-to-end che
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`52969e5`](https://github.com/bobs-org/bob-cli/commit/52969e50fa95a107aaaca16532717f81987b5957) | docs(freshness): rollout — glossary strand and finalized Surfaces table (bob-cli-31.10) | [bob-cli-31.10](bob-cli-31.10.md) | 2026-09-30 23:32:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0uk][1] | Summarizing each phase of the bob-cli-31 epic for a research report | 1 |
+| read-by | [agent:bob-cli-31.10][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-32.land][3] | Need freshness epic children and whether stamp test drift is already tracked | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.0uk/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-31.10/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+
+<!-- sase:referenced-by:end -->

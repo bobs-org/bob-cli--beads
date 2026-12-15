@@ -41,7 +41,9 @@ navcard: model twin, the card modal, nav api.mailCloseGuard v1, and guarding eve
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-px.3--4][1] | Review the assigned Bob Navigation Hotkeys phase before recording verification findings and resolving symbols | 1 |
+| read-by | [agent:bob-cli-px.land--1][2] | Read back phase verification for epic close note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md
 
 <!-- sase:referenced-by:end -->

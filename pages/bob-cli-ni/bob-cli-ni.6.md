@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ni](README.md) / bob-cli-ni.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5g.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5g.linker.w0.md) · **Assignee:** `bob-cli-ni.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5g.linker.w0` · **Assignee:** `bob-cli-ni.6` · **Size:** medium
 **Created:** 2026-11-19 10:05:34 EST · **Closed:** 2026-11-19 14:08:40 EST
 **Plan:** [202611/copy\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/copy_chips.md)
 
@@ -50,6 +50,6 @@ adopt: add the gy Vim mapping, turn the GTD agent prompts into chips, reconcile 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ni.6][1] | Need notes and remaining work from prior agents | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ni.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ni.6/README.md
 
 <!-- sase:referenced-by:end -->

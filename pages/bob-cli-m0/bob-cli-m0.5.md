@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-m0](README.md) / bob-cli-m0.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e9.md) · **Assignee:** `bob-cli-m0.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e9` · **Assignee:** `bob-cli-m0.5` · **Size:** medium
 **Created:** 2026-11-15 20:01:48 EST · **Closed:** 2026-11-16 08:23:06 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_window\_prefix.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md)
 
@@ -56,7 +56,7 @@ prefix: wire the capture listener, armed keymap scope, arming gate, dispatch, ca
 | read-by | [agent:bob-cli-m0.5][1] | Need the phase scope, notes, and design file after context compaction | 5 |
 | read-by | [agent:bob-cli-m0.6][2] | Need prefix phase notes for command and underline handoff | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.6/README.md
 
 <!-- sase:referenced-by:end -->

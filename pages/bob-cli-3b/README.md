@@ -7,6 +7,18 @@
 **Created:** 2026-10-01 13:09:36 EDT · **Closed:** 2026-10-01 15:12:02 EDT
 **Plan:** [202610/freshness\_gated\_ready.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/freshness_gated_ready.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/freshness_gated_ready.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/freshness_gated_ready.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The dashboard separates unconfirmed tasks into NEW, keeps confirmed and exempt tasks in READY, and links expired or returned confirmations to rotten.md, with matching live badges and one rotten vocabulary across human and machine views.

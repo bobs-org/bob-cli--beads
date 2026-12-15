@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/day_strip_under_the_badges.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/day_strip_under_the_badges.md
 
@@ -41,7 +41,7 @@ Remaining epic work: (1) The new plan host creates records visible=true and imme
 |---|---|---|---|---|---:|---:|
 | [bob-cli-bz.1](bob-cli-bz.1.md) | New Day strip look — facts line, time-mix line, no buttons, hostile-CSS preview | ✓ closed | medium | 2026-10-25 | 1 | 1 |
 | [bob-cli-bz.2](bob-cli-bz.2.md) | Mount the strip under the bob-plan badges and delete the end-of-note mount | ✓ closed | medium | 2026-10-25 | 1 | 1 |
-| [bob-cli-bz.3](bob-cli-bz.3.md) | Day strip contract in bob-cli docs, and notes on the open memory beads | ✓ closed | small | 2026-10-25 | 1 | 0 |
+| [bob-cli-bz.3](bob-cli-bz.3.md) | Day strip contract in bob-cli docs, and notes on the open memory beads | ✓ closed | small | 2026-10-25 | 0 | 0 |
 
 ## Lineage
 
@@ -64,7 +64,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-bz.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.1/README.md) | [bob-cli-bz.1](bob-cli-bz.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-bz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.2/README.md) | [bob-cli-bz.2](bob-cli-bz.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-bz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.3/README.md) | [bob-cli-bz.3](bob-cli-bz.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-bz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-bz.land.md) | [bob-cli-bz](README.md) | 2 |
 
 ## Commits
@@ -84,8 +83,12 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-bz.1][1] | epic scope | 2 |
 | read-by | [agent:bob-cli-bz.2][2] | Need epic DECISIONS for strip-home phase | 1 |
+| read-by | [agent:research.59.gem][3] | Understand day strip context and requirements for research task | 1 |
+| read-by | [agent:research.59.mus][4] | Need day-strip epic context for working-time-bar redesign research | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.59.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.59.mus/README.md
 
 <!-- sase:referenced-by:end -->

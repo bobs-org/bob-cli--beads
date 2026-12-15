@@ -43,7 +43,9 @@ v2-execution: implement guarded insertion, adoption, line edits, and archive reo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-62.2][1] | check phase notes | 3 |
+| read-by | [agent:bob-cli-62.land--1][2] | landing re-read child status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-62.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-62.land.md
 
 <!-- sase:referenced-by:end -->

@@ -27,8 +27,14 @@ app.
 - **Depends on:** [bob-cli-32.2](bob-cli-32.2.md) ✓ · ⧖ 2026-09-30
 - **Depends on:** [bob-cli-32.3](bob-cli-32.3.md) ✓ · ⧖ 2026-09-30
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-32.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.4/README.md) | [bob-cli-32.4](bob-cli-32.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-32.land][1] | Need the epic scope, children, notes, and parent link | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+
+<!-- sase:referenced-by:end -->

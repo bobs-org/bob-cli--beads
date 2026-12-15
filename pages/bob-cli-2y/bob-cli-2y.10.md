@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2y](README.md) / bob-cli-2y.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3n](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3n.md) · **Assignee:** `bob-cli-2y.10` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3n` · **Assignee:** `bob-cli-2y.10` · **Size:** small
 **Created:** 2026-09-30 16:42:00 EDT · **Closed:** 2026-09-30 18:18:00 EDT
 **Plan:** [202609/retire\_now\_sticky\_lanes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/retire_now_sticky_lanes.md)
 
@@ -22,8 +22,18 @@ dash-lanes: rebuild dash.md as TODAY / PENDING / NEXT / READY with matching chip
 - **Depends on:** [bob-cli-2y.8](bob-cli-2y.8.md) ✓ · ⧖ 2026-09-30
 - **Depends on:** [bob-cli-2y.9](bob-cli-2y.9.md) ✓ · ⧖ 2026-09-30
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-2y.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.10/README.md) | [bob-cli-2y.10](bob-cli-2y.10.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2y.12][1] | rollout needs dash-lanes verification method for Tasks blocks | 1 |
+| read-by | [agent:research.v.grk][2] | Need dash-lanes GTD chores phase to understand current morning review redesign | 1 |
+| read-by | [agent:research.v.mus][3] | freshness research: dash/GTD chore context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2y.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.grk/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.mus/README.md
+
+<!-- sase:referenced-by:end -->

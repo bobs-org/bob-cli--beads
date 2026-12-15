@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-l3](README.md) / bob-cli-l3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dp](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.dp.md) · **Assignee:** `bob-cli-l3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.dp` · **Assignee:** `bob-cli-l3.1` · **Size:** medium
 **Created:** 2026-11-12 16:11:26 EST · **Closed:** 2026-11-12 17:41:29 EST
 **Plan:** [202611/record\_capture\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_capture_repairs.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-l9][1] | The phase requested macOS collision verification; its fixture migration is separate from these older filesystem assumptions |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-l9/README.md
 
@@ -52,7 +52,9 @@ cli-tests: port the RecordVault and sibling fixtures from the retired records: c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-l3.1][1] | Need full notes and remaining work | 2 |
+| read-by | [agent:bob-cli-l3.land--1][2] | Landing tale step 1: re-read every child note for l3 closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-l3.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-l3.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-l3.land.md
 
 <!-- sase:referenced-by:end -->

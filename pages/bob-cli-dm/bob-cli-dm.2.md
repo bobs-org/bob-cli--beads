@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm](README.md) / bob-cli-dm.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2s.linker.w0.md) · **Assignee:** `bob-cli-dm.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2s.linker.w0` · **Assignee:** `bob-cli-dm.2` · **Size:** medium
 **Created:** 2026-10-28 08:45:53 EDT · **Closed:** 2026-10-28 18:34:32 EDT
 **Plan:** [202610/task\_theme\_suggestions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_suggestions.md)
 
@@ -41,7 +41,9 @@ complete-suggest: make `pomodoro_name` completion task-aware (top-level `theme_s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.2--1][1] | Need the phase scope, design file, and prior work notes before completing this phase | 3 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dm.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ms.8.3.1](bob-cli-ms.8.3.1.md) / bob-cli-ms.8.3.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ms.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.md) · **Assignee:** `bob-cli-ms.8.3.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ms.8.3` · **Assignee:** `bob-cli-ms.8.3.1.2` · **Size:** medium
 **Created:** 2026-11-18 08:59:24 EST · **Closed:** 2026-11-19 04:08:14 EST
 **Plan:** [202611/record\_card\_obsidian\_proof.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card_obsidian_proof.md)
 
@@ -21,7 +21,7 @@
 | related | file:explicit:d261482c78a83d29fd563381 | attached via sase artifact create --bead |
 | related | file:explicit:f4d35aae42abc765e89ee7ed | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -101,8 +101,10 @@ Published immutable artifact index (21 files in
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ms.8.3.1.1--c][1] | Confirm the dependent phase remains in progress as requested | 2 |
 | read-by | [agent:bob-cli-ms.8.3.1.2--h][2] | Verify only accepted Record Card phase closed and all ancestors remain open | 2 |
+| read-by | [agent:f2--9][3] | Re-read child status before epic close | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ms.8.3.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ms.8.3.1.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.f2.md
 
 <!-- sase:referenced-by:end -->

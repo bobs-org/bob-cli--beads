@@ -30,12 +30,6 @@ wake-engine: the snooze module (row grammar, states, time grammar), the bob snoo
 - **Blocks:** [bob-cli-q5.2](bob-cli-q5.2.md) ✓ · ⧖ 2026-11-25
 - **Blocks:** [bob-cli-q5.3](bob-cli-q5.3.md) ✓ · ⧖ 2026-11-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.1.md) | [bob-cli-q5.1](bob-cli-q5.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

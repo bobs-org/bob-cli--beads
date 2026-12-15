@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-uj](README.md) / bob-cli-uj.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7r.final.w0` · **Assignee:** `bob-cli-uj.2` · **Size:** medium
 **Created:** 2026-12-05 07:53:57 EST · **Closed:** 2026-12-05 10:27:59 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
@@ -44,7 +44,7 @@ outline_updates: make every `bob albums update` choice op and the span writer ca
 | read-by | [agent:bob-cli-uj.2][1] | Need the phase scope, design file, notes, and DECISIONS before implementing | 3 |
 | read-by | [agent:bob-cli-uj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
 
 <!-- sase:referenced-by:end -->

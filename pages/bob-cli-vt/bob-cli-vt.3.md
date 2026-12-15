@@ -22,18 +22,6 @@ bullet-name-and-copy: make the no-id bullet row actionable when api.blockIdNamin
 - **Depends on:** [bob-cli-vt.1](bob-cli-vt.1.md) ✓ · ⧖ 2026-12-08
 - **Depends on:** [bob-cli-vt.2](bob-cli-vt.2.md) ✓ · ⧖ 2026-12-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.3/README.md) | [bob-cli-vt.3](bob-cli-vt.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@632c54e`](https://github.com/bobs-org/bob-plugins/commit/632c54e9cbd7d32a9edbfac9b1e76fafdef607bc) | feat(copy-card): name bare note bullets before copying links | [bob-cli-vt.3](bob-cli-vt.3.md) | 2026-12-08 08:30:53 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

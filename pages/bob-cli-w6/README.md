@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-w6
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8t.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8t.plan.md) · **Assignee:** `bob-cli-w6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8t.plan` · **Assignee:** `bob-cli-w6.land`
 **Created:** 2026-12-09 09:34:13 EST
 **Plan:** [202612/require\_ref\_capture\_parent\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/require_ref_capture_parent_1.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/require_ref_capture_parent_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/require_ref_capture_parent_1.md
 
@@ -38,7 +38,7 @@ A `bob capture` item that would queue a new reference job must name its parent (
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-w6.1](bob-cli-w6.1.md) | bob-cli additive inbox facts, ref-context route ranking, and listen hint | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 1 | 2 |
+| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 0 | 0 |
 | [bob-cli-w6.3](bob-cli-w6.3.md) | bob-cli \`ref\_parent\_required\` planner refusal | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 
 ## Lineage
@@ -61,20 +61,16 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md) | [bob-cli-w6.1](bob-cli-w6.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c3340e0`](https://github.com/bobs-org/bob-cli/commit/c3340e0440c9f59d93f4f09ddb7b52497025c0a4) | feat(capture): expose inbox facts and rank reference routes | [bob-cli-w6.1](bob-cli-w6.1.md) | 2026-12-09 10:42:50 EST |
-| bob-mac-capture | [`bob-mac-capture@da24d76`](https://github.com/bobs-org/bob-mac-capture/commit/da24d7626effa03bde620ebb92549e4e2a887c21) | feat(mac-capture): File-under parent picker card that never offers inbox | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 14:48:33 EST |
-| bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
 | bob-cli | [`5e5a1b0`](https://github.com/bobs-org/bob-cli/commit/5e5a1b0dbbfaa43742c88079600e67c88da4055d) | feat(capture)!: refuse queued references without a named parent | [bob-cli-w6.3](bob-cli-w6.3.md) | 2026-12-09 18:24:53 EST |
 | bob-cli | [`06c63b9`](https://github.com/bobs-org/bob-cli/commit/06c63b945801c8b0b2e6b5e99d5f2886d6f80009) | fix(capture): repair ref-parent landing is\_inbox parity and reference predicate | [bob-cli-w6](README.md) | 2026-12-09 19:54:59 EST |
-| bob-mac-capture | [`bob-mac-capture@e48f96d`](https://github.com/bobs-org/bob-mac-capture/commit/e48f96d9f0e1a8766a45a5b1074d161367184e4f) | fix(mac-capture): repair ref-parent landing warm-cache filter and offer lifecycle | [bob-cli-w6](README.md) | 2026-12-09 19:55:49 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -83,7 +79,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w6.2--7][1] | Confirm parent epic stays open after closing only w6.2 | 1 |
+| read-by | [agent:bob-cli-wa.6--1][2] | See if named-parent capture work explains the template test failure | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land][3] | Confirm prior root landing outcome still stands | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w6.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
 
 <!-- sase:referenced-by:end -->

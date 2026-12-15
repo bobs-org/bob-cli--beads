@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-3v](README.md) / bob-cli-3v.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4o.md) · **Assignee:** `bob-cli-3v.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4o` · **Assignee:** `bob-cli-3v.6` · **Size:** medium
 **Created:** 2026-10-03 10:37:00 EDT · **Closed:** 2026-10-03 12:19:21 EDT
 **Plan:** [202610/rotten\_keep\_streak.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/rotten_keep_streak.md)
 
@@ -33,3 +33,15 @@ rollout: verify cross-repository reset and rendering behavior, publish the accep
 |---|---|---|---|---|
 | bob-cli | [`89acf06`](https://github.com/bobs-org/bob-cli/commit/89acf0685b1c038174c6e76b34aa9858bfcea3aa) | docs(freshness): keep-streak rollout notes, calibration, and memory publication | [bob-cli-3v.6](bob-cli-3v.6.md) | 2026-10-03 12:21:24 EDT |
 | bob-plugins | [`bob-plugins@9c271e1`](https://github.com/bobs-org/bob-plugins/commit/9c271e1a165d1e9d882f7b295413c7818dd7992a) | docs(readme): nav 1.69.0 version with keepLine counting and decay-card behavior | [bob-cli-3v.6](bob-cli-3v.6.md) | 2026-10-03 12:21:58 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3v.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3v.6/README.md
+
+<!-- sase:referenced-by:end -->

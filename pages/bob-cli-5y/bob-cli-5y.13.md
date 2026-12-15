@@ -32,9 +32,3 @@ live-migration: confirm the Mac runs the new bob, run migrate-tasks against the 
 - **Depends on:** [bob-cli-5y.4](bob-cli-5y.4.md) ✓ · ⧖ 2026-10-09
 - **Depends on:** [bob-cli-5y.6](bob-cli-5y.6.md) ✓ · ⧖ 2026-10-09
 - **Depends on:** [bob-cli-5y.8](bob-cli-5y.8.md) ✓ · ⧖ 2026-10-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-5y.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5y.13/README.md) | [bob-cli-5y.13](bob-cli-5y.13.md) | 0 |

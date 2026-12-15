@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/slash_task_goto.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/slash_task_goto.md
 
@@ -97,8 +97,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-7d.1][1] | need epic scope | 1 |
+| read-by | [agent:bob-cli-7c.land][1] | Check status of concurrently-landed epics for integration with bob-cli-7c | 1 |
+| read-by | [agent:bob-cli-7d.1][2] | need epic scope | 1 |
+| read-by | [agent:bob-cli-7d.land][3] | Need parent_bead field to know whether landing continues upward | 5 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7c.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7d.land/README.md
 
 <!-- sase:referenced-by:end -->

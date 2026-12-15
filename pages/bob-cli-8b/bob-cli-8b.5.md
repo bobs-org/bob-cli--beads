@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8b](README.md) / bob-cli-8b.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1n.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1n.linker.w0.md) · **Assignee:** `bob-cli-8b.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1n.linker.w0` · **Assignee:** `bob-cli-8b.5` · **Size:** medium
 **Created:** 2026-10-16 08:18:36 EDT · **Closed:** 2026-10-16 11:24:32 EDT
 **Plan:** [202610/saved\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/saved_capture_templates.md)
 
@@ -43,6 +43,6 @@ mac-checkout: track the checked-out origin, release it on every abandon path, pa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8b.5][1] | Check for earlier phase work and recorded remaining work before planning | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8b.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8b.5/README.md
 
 <!-- sase:referenced-by:end -->

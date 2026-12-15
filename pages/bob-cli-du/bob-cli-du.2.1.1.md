@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du.2.1](bob-cli-du.2.1.md) / bob-cli-du.2.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-du.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-du.2.md) · **Assignee:** `bob-cli-du.2.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-du.2` · **Assignee:** `bob-cli-du.2.1.1` · **Size:** medium
 **Created:** 2026-10-28 15:26:10 EDT · **Closed:** 2026-10-28 15:48:25 EDT
 **Plan:** [202610/complete\_label\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/complete_label_capture.md)
 
@@ -39,6 +39,6 @@ close-policy: share the cancel/complete label parser, drop overlapping keys from
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-du.2.1.1][1] | Confirm explicit closure of the assigned phase after checks | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.1/README.md
 
 <!-- sase:referenced-by:end -->

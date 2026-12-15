@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-xr](README.md) / bob-cli-xr.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.97.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.97.plan.md) · **Assignee:** `bob-cli-xr.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.97.plan` · **Assignee:** `bob-cli-xr.3` · **Size:** small
 **Created:** 2026-12-13 15:54:42 EST · **Closed:** 2026-12-13 16:52:59 EST
 **Plan:** [202612/version\_identity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/version_identity.md)
 
@@ -19,14 +19,14 @@ mac-stamp: add Scripts/build-version, write the identity into the copied Info.pl
 
 - **Blocks:** [bob-cli-xr.4](bob-cli-xr.4.md) ✓ · ⧖ 2026-12-13
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-xr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.3.md) | [bob-cli-xr.3](bob-cli-xr.3.md) | 1 |
+## Referenced By
 
-## Commits
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-xr.land][1] | Need the child scope and notes | 1 |
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@f4145d4`](https://github.com/bobs-org/bob-mac-capture/commit/f4145d4c2bbbbb3a4f2d5faf3db63e3e77274a49) | feat(mac): stamp the app bundle with its commit | [bob-cli-xr.3](bob-cli-xr.3.md) | 2026-12-13 16:22:36 EST |
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.land/README.md
+
+<!-- sase:referenced-by:end -->

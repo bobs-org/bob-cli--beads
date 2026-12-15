@@ -22,12 +22,6 @@ Final just check ToolRun c8bdb3af80ca97a7d2d15e333be09751 exited 101 after forma
 - **Depends on:** [bob-cli-nh.1](bob-cli-nh.1.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [bob-cli-nh.8](bob-cli-nh.8.md) ✓ · ⧖ 2026-11-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-nh.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-nh.4.md) | [bob-cli-nh.4](bob-cli-nh.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

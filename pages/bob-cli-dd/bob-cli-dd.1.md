@@ -32,3 +32,15 @@ mac-highlights-flake: investigate bob-cli-d4 in bob-mac-capture, repair the demo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@88757e9`](https://github.com/bobs-org/bob-mac-capture/commit/88757e97c4d761e4fbbf4829c1ed6badb7db36af) | test(refs): stabilize Highlights current-tab sync with bounded git backfill wait | [bob-cli-dd.1](bob-cli-dd.1.md) | 2026-10-27 20:17:50 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-dd.1--3][1] | Need bead state and history before recording verification and closing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dd.1.md
+
+<!-- sase:referenced-by:end -->

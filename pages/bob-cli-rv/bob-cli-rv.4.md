@@ -40,7 +40,9 @@ cli-schedule-reopen: stamp the capture `$<N>`, `bob task reroll`, and pull-forwa
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-rv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
 
 <!-- sase:referenced-by:end -->

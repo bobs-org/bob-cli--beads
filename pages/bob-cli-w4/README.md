@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-w4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8q.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8q.plan.md) · **Assignee:** `bob-cli-w4.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8q.plan` · **Assignee:** `bob-cli-w4.land`
 **Created:** 2026-12-09 08:12:27 EST · **Closed:** 2026-12-09 10:16:28 EST
 **Plan:** [202612/property\_card\_editor\_completeness.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/property_card_editor_completeness.md)
 
@@ -49,8 +49,8 @@ Follow-ups: bob-cli-w4.1 note #1 taskLinks 53.3>50 ms and typed-keystroke p95 12
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-w4.1](bob-cli-w4.1.md) | Album Schema Card kind gating | ✓ closed | medium | 2026-12-09 | 1 | 1 |
-| [bob-cli-w4.2](bob-cli-w4.2.md) | Numbered track sections from the Schema Card | ✓ closed | medium | 2026-12-09 | 1 | 2 |
+| [bob-cli-w4.1](bob-cli-w4.1.md) | Album Schema Card kind gating | ✓ closed | medium | 2026-12-09 | 0 | 0 |
+| [bob-cli-w4.2](bob-cli-w4.2.md) | Numbered track sections from the Schema Card | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-w4.3](bob-cli-w4.3.md) | bob-cli editor-coverage parity test | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 | [bob-cli-w4.4](bob-cli-w4.4.md) | Card-editor coverage decision record | ✓ closed | small | 2026-12-09 | 1 | 1 |
 
@@ -77,8 +77,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.1/README.md) | [bob-cli-w4.1](bob-cli-w4.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 2 |
+| [bbugyi200.apollo.bob-cli-w4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md) | [bob-cli-w4.2](bob-cli-w4.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w4.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.3/README.md) | [bob-cli-w4.3](bob-cli-w4.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w4.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md) | [bob-cli-w4.4](bob-cli-w4.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w4.land.md) | [bob-cli-w4](README.md) | 2 |
@@ -87,10 +86,8 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@4690a5e`](https://github.com/bobs-org/bob-plugins/commit/4690a5e15960a1f17deb7090afeeeb90ee190d7f) | feat(ledger-tools): gate Album Schema Card fields by kind | [bob-cli-w4.1](bob-cli-w4.1.md) | 2026-12-09 08:45:07 EST |
 | bob-cli | [`965e61c`](https://github.com/bobs-org/bob-cli/commit/965e61c3b64590ad4bee7344128cfd538dbbefee) | feat(props): guard authored editor coverage | [bob-cli-w4.3](bob-cli-w4.3.md) | 2026-12-09 09:05:08 EST |
 | bob-cli | [`e19d7dc`](https://github.com/bobs-org/bob-cli/commit/e19d7dcb228b1b890f2e10e08025c8d2d40c95db) | docs(records): make Schema Card the primary route for numbered track sections | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:15:58 EST |
-| bob-plugins | [`bob-plugins@0d01a73`](https://github.com/bobs-org/bob-plugins/commit/0d01a73872f355928191ef30a54914fb21b6fd09) | feat(ledger-tools): number and unnumber track sections from the Album Schema Card | [bob-cli-w4.2](bob-cli-w4.2.md) | 2026-12-09 09:16:32 EST |
 | bob-cli | [`a77f43f`](https://github.com/bobs-org/bob-cli/commit/a77f43fa1fef55372d5ef517af610af34a50a7ae) | docs(memory): record that card editors cover authored type-specific fields | [bob-cli-w4.4](bob-cli-w4.4.md) | 2026-12-09 09:24:35 EST |
 | bob-cli | [`e2cfb1c`](https://github.com/bobs-org/bob-cli/commit/e2cfb1cb307c851587edd48d91643bbc7c2d7f10) | test(props): classify deferred Prose and Notebook settings | [bob-cli-w4](README.md) | 2026-12-09 10:18:12 EST |
 | bob-cli--plans | [`bob-cli--plans@d7b490e`](https://github.com/bobs-org/bob-cli--plans/commit/d7b490efc4c2471a6f381a87aa55022854db602e) | chore(plans): mark property-card coverage epic and closeout done | [bob-cli-w4](README.md) | 2026-12-09 10:19:08 EST |
@@ -104,7 +101,7 @@ flowchart TD
 | read-by | [agent:bob-cli-w4.2][1] | need epic context for w4.2 | 1 |
 | read-by | [agent:bob-cli-w4.4][2] | Need parent epic plan, notes, and DECISIONS for coverage-decision phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w4.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w4.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w4.4/README.md
 
 <!-- sase:referenced-by:end -->

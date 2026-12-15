@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5w](README.md) / bob-cli-5w.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0p.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0p.linker.w0.md) · **Assignee:** `bob-cli-5w.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0p.linker.w0` · **Assignee:** `bob-cli-5w.6` · **Size:** medium
 **Created:** 2026-10-09 11:54:15 EDT · **Closed:** 2026-10-09 12:32:40 EDT
 **Plan:** [202610/successor\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_links.md)
 
@@ -47,7 +47,7 @@ nav_card: in bob-navigation-hotkeys, add the Unblocked notice card in a new frag
 | read-by | [agent:bob-cli-5w.6][1] | Need full phase notes and fields | 2 |
 | read-by | [agent:bob-cli-5w.8][2] | Need nav api.notice contract to call from cycler_wiring | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.8/README.md
 
 <!-- sase:referenced-by:end -->

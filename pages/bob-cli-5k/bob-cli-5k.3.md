@@ -23,8 +23,8 @@ check-gate: add `just check` (fmt, clippy, and every test binary with --no-fail-
 - **Blocks:** [bob-cli-5k.6](bob-cli-5k.6.md) ✓ · ⧖ 2026-10-07
 - **Blocks:** [bob-cli-5k.7](bob-cli-5k.7.md) ✓ · ⧖ 2026-10-07
 
-## Agents
+## Commits
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-5k.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5k.3/README.md) | [bob-cli-5k.3](bob-cli-5k.3.md) | 0 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`cc9bd5f`](https://github.com/bobs-org/bob-cli/commit/cc9bd5f56704090f59f3df978661ccde9c3ddb48) | feat(check): add canonical just check gate | [bob-cli-5k.3](bob-cli-5k.3.md) | 2026-10-07 17:43:16 EDT |

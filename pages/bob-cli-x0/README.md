@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-x0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8y.plan.md) · **Assignee:** `bob-cli-x0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8y.plan` · **Assignee:** `bob-cli-x0.land`
 **Created:** 2026-12-11 08:07:56 EST · **Closed:** 2026-12-11 13:18:26 EST
 **Plan:** [202612/refs\_cmd\_p\_scope\_filter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_cmd_p_scope_filter.md)
 
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/refs_cmd_p_scope_filter.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-x5][2] | The ⌘P scope filter epic that built the picker this task extends |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_cmd_p_scope_filter.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-x5/README.md
@@ -42,8 +44,8 @@ In Bob Refs, ⌘P opens a searchable picker that scopes the reference list to on
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-x0.1](bob-cli-x0.1.md) | bob ref rows emit parent\_chain (bob-cli) | ✓ closed | small | 2026-12-11 | 1 | 2 |
-| [bob-cli-x0.2](bob-cli-x0.2.md) | RefsCore scope filter, ranker seam, and picker state (bob-mac-capture) | ✓ closed | medium | 2026-12-11 | 1 | 1 |
-| [bob-cli-x0.3](bob-cli-x0.3.md) | ⌘P picker card, scope token, and panel lifecycle (bob-mac-capture) | ✓ closed | medium | 2026-12-11 | 1 | 2 |
+| [bob-cli-x0.2](bob-cli-x0.2.md) | RefsCore scope filter, ranker seam, and picker state (bob-mac-capture) | ✓ closed | medium | 2026-12-11 | 0 | 0 |
+| [bob-cli-x0.3](bob-cli-x0.3.md) | ⌘P picker card, scope token, and panel lifecycle (bob-mac-capture) | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 
 ## Lineage
 
@@ -65,8 +67,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-x0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.1/README.md) | [bob-cli-x0.1](bob-cli-x0.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-x0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.2.md) | [bob-cli-x0.2](bob-cli-x0.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-x0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.3.md) | [bob-cli-x0.3](bob-cli-x0.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-x0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x0.3.md) | [bob-cli-x0.3](bob-cli-x0.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.land/README.md) | [bob-cli-x0](README.md) | 1 |
 
 ## Commits
@@ -74,8 +75,20 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`df172de`](https://github.com/bobs-org/bob-cli/commit/df172ded7bd9fc60deafd7e86c5f83e2e88f5a2f) | feat(ref): emit parent ancestry on library rows | [bob-cli-x0.1](bob-cli-x0.1.md) | 2026-12-11 08:27:48 EST |
-| bob-mac-capture | [`bob-mac-capture@442fb6a`](https://github.com/bobs-org/bob-mac-capture/commit/442fb6a01d733e631a1bbf5c9b6f6a94f0b62438) | feat(refs): add project scoped filtering | [bob-cli-x0.2](bob-cli-x0.2.md) | 2026-12-11 08:45:12 EST |
 | bob-cli | [`7c59e5d`](https://github.com/bobs-org/bob-cli/commit/7c59e5dde2fb4c371d3451db3c6410ead72b6803) | feat(ref): walk parent\_chain from the frontmatter parent | [bob-cli-x0.1](bob-cli-x0.1.md) | 2026-12-11 09:34:34 EST |
 | bob-cli | [`a680503`](https://github.com/bobs-org/bob-cli/commit/a6805039e7c86279706cbdb2f8096fc9759ed273) | docs(memory): name the ⌘P scope filter in glossary:ref-panel | [bob-cli-x0.3](bob-cli-x0.3.md) | 2026-12-11 11:53:35 EST |
-| bob-mac-capture | [`bob-mac-capture@0638793`](https://github.com/bobs-org/bob-mac-capture/commit/063879300a7ac14e21087dd0c6ba1c87a27b4011) | feat(refs): add the ⌘P scope filter card, token, and panel lifecycle | [bob-cli-x0.3](bob-cli-x0.3.md) | 2026-12-11 11:54:08 EST |
 | bob-cli--plans | [`bob-cli--plans@c325ad4`](https://github.com/bobs-org/bob-cli--plans/commit/c325ad448585392bf77a9c954b854731535ba076) | chore(plans): mark refs\_cmd\_p\_scope\_filter done after bob-cli-x0 lands | [bob-cli-x0](README.md) | 2026-12-11 13:19:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-x0.land][1] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-x2.land][2] | Check whether x0 (which made a6805039 glossary memory edit) is still open, for the glossary drift follow-up | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x0.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x2.land/README.md
+
+<!-- sase:referenced-by:end -->

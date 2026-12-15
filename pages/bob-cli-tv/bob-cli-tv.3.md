@@ -40,7 +40,9 @@ reconcile-follow: a follow pass after type agreement in bob task reconcile that 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tv.3][1] | Need the phase scope, notes, and design file before resuming work | 1 |
+| read-by | [agent:bob-cli-tv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
 
 <!-- sase:referenced-by:end -->

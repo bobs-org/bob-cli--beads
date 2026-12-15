@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-47](README.md) / bob-cli-47.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4z.md) · **Assignee:** `bob-cli-47.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4z` · **Assignee:** `bob-cli-47.4` · **Size:** large
 **Created:** 2026-10-04 07:13:46 EDT · **Closed:** 2026-10-04 09:46:14 EDT
 **Plan:** [202610/split\_largest\_bob\_plugins\_js\_files.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files.md)
 
@@ -31,3 +31,15 @@ split-navigation-hotkeys-tests: move the shared preamble and file-wide helpers i
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@5d074dc`](https://github.com/bobs-org/bob-plugins/commit/5d074dc340173f94cb9353f11a0241d9a8717af5) | refactor(test): split navigation hotkeys suite | [bob-cli-47.4](bob-cli-47.4.md) | 2026-10-04 09:47:50 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-47.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-47.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-f6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bv.md) · **Assignee:** `bob-cli-f6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bv` · **Assignee:** `bob-cli-f6.land`
 **Created:** 2026-11-01 11:24:13 EST · **Closed:** 2026-11-01 21:20:50 EST
 **Plan:** [202611/untracked\_calendar\_events.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/untracked_calendar_events.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/untracked_calendar_events.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-fj][2] | The Calendar landing commit introduced the missing return; f6 was closed before this audit. |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/untracked_calendar_events.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-fj/README.md
 
 <!-- sase:links:end -->
 
@@ -116,19 +118,21 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-f6.3][1] | epic overview | 1 |
-| read-by | [agent:research.2z.cdx][2] | Understand accepted untracked calendar epic scope and progress | 1 |
-| read-by | [agent:research.2z.cld][3] | Context for untracked pomodoro research (epic plan) | 1 |
-| read-by | [agent:research.2z.final][4] | Check f6 untracked-events epic phase state for the consolidated research report | 1 |
-| read-by | [agent:research.2z.gem][5] | Understand untracked calendar events epic context | 1 |
-| read-by | [agent:research.2z.grk][6] | Need epic context for untracked calendar events and the original skip-stats plan | 1 |
-| read-by | [agent:research.2z.mus][7] | research untracked pomodoro design context | 1 |
+| read-by | [agent:bob-cli-f6.land--1][2] | Get the approved plan path for closeout | 2 |
+| read-by | [agent:research.2z.cdx][3] | Understand accepted untracked calendar epic scope and progress | 1 |
+| read-by | [agent:research.2z.cld][4] | Context for untracked pomodoro research (epic plan) | 1 |
+| read-by | [agent:research.2z.final][5] | Check f6 untracked-events epic phase state for the consolidated research report | 1 |
+| read-by | [agent:research.2z.gem][6] | Understand untracked calendar events epic context | 1 |
+| read-by | [agent:research.2z.grk][7] | Need epic context for untracked calendar events and the original skip-stats plan | 1 |
+| read-by | [agent:research.2z.mus][8] | research untracked pomodoro design context | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-f6.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.cdx/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.cld/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.final/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.gem/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.grk/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.2z.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f6.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-f6.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.final/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.gem/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.grk/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2z.mus/README.md
 
 <!-- sase:referenced-by:end -->

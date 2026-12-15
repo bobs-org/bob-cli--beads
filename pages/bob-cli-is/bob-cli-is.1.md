@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-is](README.md) / bob-cli-is.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3r.linker.w0.md) · **Assignee:** `bob-cli-is.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3r.linker.w0` · **Assignee:** `bob-cli-is.1` · **Size:** medium
 **Created:** 2026-11-08 11:42:40 EST · **Closed:** 2026-11-08 12:28:45 EST
 **Plan:** [202611/close\_outcome\_x\_s\_typing\_aliases.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/close_outcome_x_s_typing_aliases.md)
 
@@ -42,7 +42,7 @@ bob-close-alias: add an x/s branch to the expand_sigil_alias rule in bob-cli cap
 | read-by | [agent:bob-cli-is.1][1] | Need notes and remaining work from earlier agents | 3 |
 | read-by | [agent:bob-cli-is.3][2] | check prior phase landing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-is.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-is.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-is.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-is.3/README.md
 
 <!-- sase:referenced-by:end -->

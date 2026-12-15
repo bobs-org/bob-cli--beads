@@ -42,10 +42,12 @@ bob-start-now: add the additive, today-only, open-gap-only `day_span.start_now` 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tr.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-tr.4][2] | record-design needs to know what start_now docs phase 1 already wrote | 1 |
-| read-by | [agent:bob-cli-ts.1--1][3] | Need the prior clean-base reproduction note for these clippy failures | 2 |
+| read-by | [agent:bob-cli-tr.land--1][3] | Reread children before epic close | 2 |
+| read-by | [agent:bob-cli-ts.1--1][4] | Need the prior clean-base reproduction note for these clippy failures | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.1.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ts.1.md
 
 <!-- sase:referenced-by:end -->

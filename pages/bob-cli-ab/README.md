@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ab
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.27.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.27.linker.w0.md) · **Assignee:** `bob-cli-ab.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.27.linker.w0` · **Assignee:** `bob-cli-ab.land`
 **Created:** 2026-10-20 17:44:12 EDT · **Closed:** 2026-10-21 14:48:53 EDT
 **Plan:** [202610/capture\_similar\_tasks\_band.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_similar_tasks_band.md)
 
@@ -47,7 +47,7 @@ Triage: follow-up triage recorded in epic LANDING TRIAGE note: five proposals de
 |---|---|---|---|---|---:|---:|
 | [bob-cli-ab.1](bob-cli-ab.1.md) | Matching engine and the --query harness | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-ab.2](bob-cli-ab.2.md) | Draft mode and the capture-related JSON contract | ✓ closed | medium | 2026-10-20 | 1 | 1 |
-| [bob-cli-ab.3](bob-cli-ab.3.md) | Calibrate thresholds and measure on the Mac | ✓ closed | medium | 2026-10-20 | 1 | 0 |
+| [bob-cli-ab.3](bob-cli-ab.3.md) | Calibrate thresholds and measure on the Mac | ✓ closed | medium | 2026-10-20 | 0 | 0 |
 | [bob-cli-ab.4](bob-cli-ab.4.md) | Mac related lane, settle policy, and setting | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-ab.5](bob-cli-ab.5.md) | Band view inside the preview card | ✓ closed | medium | 2026-10-20 | 1 | 1 |
 | [bob-cli-ab.6](bob-cli-ab.6.md) | Row focus, action strip, and draft-edit actions | ✓ closed | medium | 2026-10-20 | 1 | 1 |
@@ -91,7 +91,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-ab.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.1/README.md) | [bob-cli-ab.1](bob-cli-ab.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ab.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ab.2.md) | [bob-cli-ab.2](bob-cli-ab.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ab.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ab.3.md) | [bob-cli-ab.3](bob-cli-ab.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-ab.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ab.4.md) | [bob-cli-ab.4](bob-cli-ab.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ab.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.5/README.md) | [bob-cli-ab.5](bob-cli-ab.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ab.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.6/README.md) | [bob-cli-ab.6](bob-cli-ab.6.md) | 1 |
@@ -124,8 +123,8 @@ flowchart TD
 | read-by | [agent:bob-cli-ab.7][2] | Need epic context | 1 |
 | read-by | [agent:bob-cli-ab.8][3] | Need parent epic context, prior phase commits and Mac measurements for decisions record | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ab.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ab.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ab.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ab.8/README.md
 
 <!-- sase:referenced-by:end -->

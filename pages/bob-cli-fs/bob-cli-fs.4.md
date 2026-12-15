@@ -22,12 +22,6 @@ capture: raise parked events from x* closes and done events from every Rust mana
 - **Depends on:** [bob-cli-fs.2](bob-cli-fs.2.md) ✓ · ⧖ 2026-11-02
 - **Blocks:** [bob-cli-fs.5](bob-cli-fs.5.md) ✓ · ⧖ 2026-11-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-fs.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fs.4.md) | [bob-cli-fs.4](bob-cli-fs.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j9](README.md) / bob-cli-j9.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3y.linker.w0.md) · **Assignee:** `bob-cli-j9.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3y.linker.w0` · **Assignee:** `bob-cli-j9.3` · **Size:** medium
 **Created:** 2026-11-09 12:18:38 EST · **Closed:** 2026-11-09 15:18:54 EST
 **Plan:** [202611/capture\_alias\_typing\_tips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_alias_typing_tips.md)
 
@@ -55,8 +55,10 @@ Verified:
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j9.3--1][1] | Need the phase scope, notes, and close policy after macos-ci-check failed | 1 |
 | read-by | [agent:bob-cli-j9.4][2] | Need the prior completion-list phase notes and landed scope before extending its tip host | 1 |
+| read-by | [agent:bob-cli-j9.land--2][3] | Confirm phase/task status, descendants, and notes for bob-cli-j9 closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-j9.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j9.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j9.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j9.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j9.land.md
 
 <!-- sase:referenced-by:end -->

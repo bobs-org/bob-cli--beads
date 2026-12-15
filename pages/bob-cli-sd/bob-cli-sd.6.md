@@ -17,12 +17,6 @@ relate: add bob task relate with the merge shell (lock, sync, retry, guarded wri
 - **Depends on:** [bob-cli-sd.5](bob-cli-sd.5.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.9](bob-cli-sd.9.md) ✓ · ⧖ 2026-11-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.6.md) | [bob-cli-sd.6](bob-cli-sd.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

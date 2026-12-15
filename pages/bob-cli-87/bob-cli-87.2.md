@@ -19,12 +19,6 @@ view-core: build the note_snapshot module. It classifies vault notes, resolves n
 
 - **Blocks:** [bob-cli-87.3](bob-cli-87.3.md) ✓ · ⧖ 2026-10-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-87.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-87.2.md) | [bob-cli-87.2](bob-cli-87.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

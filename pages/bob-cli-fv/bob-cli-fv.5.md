@@ -40,7 +40,9 @@ bullet-renderer: turn parsed lines into sanitized, capped bullet bodies with tid
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fv.5--3][1] | Check whether earlier phase work left recorded remainder before closure | 3 |
+| read-by | [agent:bob-cli-fv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fv.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.land/README.md
 
 <!-- sase:referenced-by:end -->

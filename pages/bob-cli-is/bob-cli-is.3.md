@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-is](README.md) / bob-cli-is.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3r.linker.w0.md) · **Assignee:** `bob-cli-is.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3r.linker.w0` · **Assignee:** `bob-cli-is.3` · **Size:** medium
 **Created:** 2026-11-08 11:42:41 EST · **Closed:** 2026-11-08 18:40:27 EST
 **Plan:** [202611/close\_outcome\_x\_s\_typing\_aliases.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/close_outcome_x_s_typing_aliases.md)
 
@@ -36,7 +36,7 @@ mac-close-alias: forward lowercase non-repeat x/s keys through a lexical send pr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-is.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-is.3.md) | [bob-cli-is.3](bob-cli-is.3.md) | 2 |
+| [bbugyi200.apollo.bob-cli-is.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-is.3/README.md) | [bob-cli-is.3](bob-cli-is.3.md) | 2 |
 
 ## Commits
 
@@ -53,9 +53,12 @@ mac-close-alias: forward lowercase non-repeat x/s keys through a lexical send pr
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ir.2.1.land][1] | Need the child scope to see whether it caused the mac-capture docs budget overage | 1 |
 | read-by | [agent:bob-cli-is.3][2] | Need to add verification status note before handoff | 4 |
-| read-by | [agent:bob-cli-is.3--3][2] | Need the phase scope and design file; confirm verification and remaining exact-SHA CI close requirement | 1 |
+| read-by | [agent:bob-cli-is.3--3][3] | Need the phase scope and design file; confirm verification and remaining exact-SHA CI close requirement | 1 |
+| read-by | [agent:bob-cli-iu.land--3][4] | Preserve landed lifecycle integration without duplicate follow-ups | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ir.2.1.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-is.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ir.2.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-is.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-is.3.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-iu.land.md
 
 <!-- sase:referenced-by:end -->

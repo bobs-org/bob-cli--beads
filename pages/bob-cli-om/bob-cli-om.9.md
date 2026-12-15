@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-om](README.md) / bob-cli-om.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5o.linker.w0.md) · **Assignee:** `bob-cli-om.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5o.linker.w0` · **Assignee:** `bob-cli-om.9` · **Size:** medium
 **Created:** 2026-11-21 10:32:18 EST · **Closed:** 2026-11-21 13:13:35 EST
 **Plan:** [202611/prose\_wikilink\_completion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_wikilink_completion.md)
 
@@ -43,8 +43,10 @@ mac-pull-in: wire the Pull-In cancel reason field (S16) in bob-mac-capture to ca
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-om.7][1] | see sibling phase status and notes | 1 |
 | read-by | [agent:bob-cli-om.9][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-om.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.land/README.md
 
 <!-- sase:referenced-by:end -->

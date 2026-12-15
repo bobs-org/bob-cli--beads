@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fd](README.md) / bob-cli-fd.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c3.md) · **Assignee:** `bob-cli-fd.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c3` · **Assignee:** `bob-cli-fd.2` · **Size:** medium
 **Created:** 2026-11-01 15:12:25 EST · **Closed:** 2026-11-01 15:55:50 EST
 **Plan:** [202611/work\_log\_timestamps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/work_log_timestamps.md)
 
@@ -40,6 +40,6 @@ nav-stamp: teach the lane-walk chip to read and show stamps, then stamp every bo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fd.2][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fd.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fd.2/README.md
 
 <!-- sase:referenced-by:end -->

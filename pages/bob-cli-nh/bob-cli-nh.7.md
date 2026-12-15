@@ -22,12 +22,6 @@ card: build the intention card on the kit (kicker, numbered intentions, SUMMARY 
 - **Blocks:** [bob-cli-nh.8](bob-cli-nh.8.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [bob-cli-nh.9](bob-cli-nh.9.md) ✓ · ⧖ 2026-11-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-nh.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-nh.7.md) | [bob-cli-nh.7](bob-cli-nh.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

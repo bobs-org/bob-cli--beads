@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8u.plan` · **Assignee:** `bob-cli-we.3` · **Size:** medium
 **Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-10 07:59:30 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
@@ -50,11 +50,13 @@ scope-menus: bob-cli album, notebook, and prose scoped domains from the warm rou
 | read-by | [agent:bob-cli-we.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-we.4][2] | see what scope-menus delivered | 1 |
 | read-by | [agent:bob-cli-we.5][3] | Check sibling/dependency status and notes (grammar revision, wire contract) | 1 |
-| read-by | [agent:research.8w.grk][4] | Need landed scoped-candidate contract before extending kinds | 1 |
+| read-by | [agent:bob-cli-we.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:research.8w.grk][5] | Need landed scoped-candidate contract before extending kinds | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.grk/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.grk/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_gap_ribbon.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_gap_ribbon.md
 
@@ -96,9 +96,11 @@ flowchart TD
 | read-by | [agent:1jl--code][1] | Need the active capture ribbon epic scope before recording a related docs-media follow-up | 1 |
 | read-by | [agent:bob-cli-tr.1][2] | Need epic scope | 1 |
 | read-by | [agent:bob-cli-tr.4][3] | epic scope | 1 |
+| read-by | [agent:bob-cli-tr.land--1][4] | Recheck parent_bead after close | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1jl.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md
 
 <!-- sase:referenced-by:end -->

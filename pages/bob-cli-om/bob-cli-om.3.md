@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-om](README.md) / bob-cli-om.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5o.linker.w0.md) · **Assignee:** `bob-cli-om.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5o.linker.w0` · **Assignee:** `bob-cli-om.3` · **Size:** medium
 **Created:** 2026-11-21 10:32:18 EST · **Closed:** 2026-11-21 12:27:56 EST
 **Plan:** [202611/prose\_wikilink\_completion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_wikilink_completion.md)
 
@@ -50,15 +50,17 @@ link-band: build the two-mode proseField controller and the LINK band (rendering
 | read-by | [agent:bob-cli-om.5][3] | Need link-band phase notes for the proseField API I build on | 1 |
 | read-by | [agent:bob-cli-om.6][4] | See link-band phase notes about real-Obsidian spike results and blur/rebind behavior | 1 |
 | read-by | [agent:bob-cli-om.7][5] | see sibling phase status and notes | 1 |
-| read-by | [agent:bob-cli-oo.1][6] | Need om.3 status because vault stamp still names its dirty workspace 10 deploy | 2 |
-| read-by | [agent:bob-cli-oo.land][7] | Check whether the prose-field perf flake is already recorded | 1 |
+| read-by | [agent:bob-cli-om.land][6] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-oo.1][7] | Need om.3 status because vault stamp still names its dirty workspace 10 deploy | 2 |
+| read-by | [agent:bob-cli-oo.land][8] | Check whether the prose-field perf flake is already recorded | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.5/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oo.1/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oo.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.land/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.1/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.land/README.md
 
 <!-- sase:referenced-by:end -->

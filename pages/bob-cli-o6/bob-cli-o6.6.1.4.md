@@ -38,12 +38,6 @@ Prior close: 2026-11-21T17:50:43Z · done.
 - **Depends on:** [bob-cli-o6.6.1.3](bob-cli-o6.6.1.3.md) ✓ · ⧖ 2026-11-21
 - **Blocks:** [bob-cli-o6.6.1.5](bob-cli-o6.6.1.5.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-o6.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-o6.6.1.4/README.md) | [bob-cli-o6.6.1.4](bob-cli-o6.6.1.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

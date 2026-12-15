@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph](README.md) / bob-cli-ph.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5x.linker.w0.md) · **Assignee:** `bob-cli-ph.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5x.linker.w0` · **Assignee:** `bob-cli-ph.5` · **Size:** medium
 **Created:** 2026-11-22 17:36:48 EST · **Closed:** 2026-11-25 09:52:42 EST
 **Plan:** [202611/true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/true_case_drawers.md)
 
@@ -44,8 +44,8 @@ drawer-rename: `bob task rename-drawer` writes NEW verbatim, allows case-only re
 | read-by | [agent:bob-cli-ph.land][2] | Need the child scope and notes | 1 |
 | read-by | [agent:g1][3] | Check whether phase is blocked on the release gate | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ph.6.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.g1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.g1/README.md
 
 <!-- sase:referenced-by:end -->

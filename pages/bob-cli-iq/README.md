@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-iq
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3o.linker.w0.md) · **Assignee:** `bob-cli-iq.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3o.linker.w0` · **Assignee:** `bob-cli-iq.land`
 **Created:** 2026-11-08 10:40:42 EST · **Closed:** 2026-11-08 12:46:45 EST
 **Plan:** [202611/highlights\_annotation\_page\_jump.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/highlights_annotation_page_jump.md)
 
@@ -51,7 +51,7 @@ Deploy: the fix reaches the Mac on its next `chezmoi update -a --force`, which r
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-iq.1](bob-cli-iq.1.md) | Hammerspoon page-jump URL handler | ✓ closed | medium | 2026-11-08 | 1 | 0 |
+| [bob-cli-iq.1](bob-cli-iq.1.md) | Hammerspoon page-jump URL handler | ✓ closed | medium | 2026-11-08 | 0 | 0 |
 | [bob-cli-iq.2](bob-cli-iq.2.md) | Pure annotation locator | ✓ closed | medium | 2026-11-08 | 1 | 1 |
 | [bob-cli-iq.3](bob-cli-iq.3.md) | Resolver, exact-path launch, and page request | ✓ closed | medium | 2026-11-08 | 1 | 1 |
 | [bob-cli-iq.4](bob-cli-iq.4.md) | The Highlights toast card | ✓ closed | small | 2026-11-08 | 1 | 1 |
@@ -87,7 +87,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-iq.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-iq.1.md) | [bob-cli-iq.1](bob-cli-iq.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-iq.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.2/README.md) | [bob-cli-iq.2](bob-cli-iq.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-iq.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.3/README.md) | [bob-cli-iq.3](bob-cli-iq.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-iq.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.4/README.md) | [bob-cli-iq.4](bob-cli-iq.4.md) | 1 |
@@ -116,7 +115,7 @@ flowchart TD
 | read-by | [agent:bob-cli-iq.2][1] | need epic plan and decisions | 1 |
 | read-by | [agent:bob-cli-iq.3][2] | Need parent epic status and remaining work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-iq.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-iq.3/README.md
 
 <!-- sase:referenced-by:end -->

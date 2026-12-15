@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.8](bob-cli-pw.8.md) / bob-cli-pw.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.md) · **Assignee:** `bob-cli-pw.8.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.8` · **Assignee:** `bob-cli-pw.8.1.land`
 **Created:** 2026-11-24 23:55:02 EST · **Closed:** 2026-11-25 07:27:33 EST
 **Plan:** [202611/mac\_meeting\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_meeting_notes.md)
 
@@ -73,6 +73,6 @@ docs-check known-unrelated plugin budgets remain at navigation 6029/6000 and plu
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.8.1.land--3][1] | Need epic note and current status before recording CI evidence and closeout | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.8.1.land.md
 
 <!-- sase:referenced-by:end -->

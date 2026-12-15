@@ -25,12 +25,6 @@ mac-preview: add the ⇧↩ relation card (field, suggestion chips with counts, 
 - **Blocks:** [bob-cli-a2.15](bob-cli-a2.15.md) ✓ · ⧖ 2026-10-20
 - **Depends on:** [bob-cli-a2.7](bob-cli-a2.7.md) ✓ · ⧖ 2026-10-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-a2.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.14/README.md) | [bob-cli-a2.14](bob-cli-a2.14.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

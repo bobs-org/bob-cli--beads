@@ -35,12 +35,6 @@ Complete bob-cli-kx.2 with opt-in one-shot Gmail archiving, positive closed-task
 
 [2026-11-13T12:51:16Z · bob-cli-kx.2.1.8.land] Re-audited the parent contract, all seven original closed phases and notes, and the completed nested repair epic. The child fixes close the remaining defects in fresh-scan completeness/race tests, partial live results, unresolvable/auth accounting, and the property generator; all descendants are closed and no epic symbols remain. Rechecked the previous follow-up dispositions: bob-cli-l2 still reproduces; bob-cli-kl failed under the full gate but its exact isolated rerun passed; bob-cli-l7 remains the docs-check offline relative link and already has corroboration. Earlier catalog/glossary and mounted bob-plugins link issues no longer appear: docs-gen and docs-check lint/generated/build/URL stages pass, and just check reports only l2 and kl. No new follow-up was warranted. Verification: 65,536 property cases, all 184 Gmail integration tests, docs-gen, and docs-check stages; full just check has only the two independently tracked failures.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.2.1.land.md) | [bob-cli-kx.2.1](bob-cli-kx.2.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

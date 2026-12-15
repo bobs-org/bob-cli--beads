@@ -48,7 +48,11 @@ fold-core: add the 240s fold kit (state helper, node-based registry, fold row), 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q6.1--4][1] | Verify the docs budget follow-up note before closing the phase | 2 |
+| read-by | [agent:research.6h.cld][2] | Determine which phases landed before epic cancel | 1 |
+| read-by | [agent:research.6h.gem][3] | Audit exact done vs canceled status of every phase in canceled epics pl and q6 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q6.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
 
 <!-- sase:referenced-by:end -->

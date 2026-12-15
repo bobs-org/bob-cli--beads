@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm](README.md) / bob-cli-dm.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2s.linker.w0.md) · **Assignee:** `bob-cli-dm.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2s.linker.w0` · **Assignee:** `bob-cli-dm.4` · **Size:** large
 **Created:** 2026-10-28 08:45:53 EDT · **Closed:** 2026-10-28 19:44:08 EDT
 **Plan:** [202610/task\_theme\_suggestions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_suggestions.md)
 
@@ -41,7 +41,9 @@ capture-write: apply the write rule when a capture names a Pomodoro for a new or
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.4--1][1] | Need the approved capture task-theme plan and completion criteria | 1 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dm.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

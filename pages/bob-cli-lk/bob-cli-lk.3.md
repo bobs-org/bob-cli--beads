@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk](README.md) / bob-cli-lk.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e1.md) · **Assignee:** `bob-cli-lk.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e1` · **Assignee:** `bob-cli-lk.3` · **Size:** large
 **Created:** 2026-11-14 11:42:09 EST · **Closed:** 2026-11-14 21:51:41 EST
 **Plan:** [202611/gmail\_archive\_merge\_and\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_archive_merge_and_reply_reopen.md)
 
@@ -19,12 +19,6 @@ reply-reopen: a recent-activity search and fold of closed enrolled threads. A ne
 
 - **Depends on:** [bob-cli-lk.1](bob-cli-lk.1.md) ✓ · ⧖ 2026-11-14
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-lk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.md) | [bob-cli-lk.3](bob-cli-lk.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -33,6 +27,6 @@ reply-reopen: a recent-activity search and fold of closed enrolled threads. A ne
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lk.3.1.land--1][1] | Verify parent phase status, notes, dependencies and closeout requirements | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-lk.3.1.land.md
 
 <!-- sase:referenced-by:end -->

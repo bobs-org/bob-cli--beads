@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/review_attention_follows_walk.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/review_attention_follows_walk.md
 
@@ -88,7 +88,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-n8.1][1] | Need epic scope for phase n8.1 | 1 |
+| read-by | [agent:bob-cli-n8.land--2][2] | Need the closed review-attention epic context before appending the exact macOS CI result | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n8.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n8.land.md
 
 <!-- sase:referenced-by:end -->

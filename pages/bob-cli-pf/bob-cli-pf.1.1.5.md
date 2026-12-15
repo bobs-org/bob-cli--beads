@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.1.1](bob-cli-pf.1.1.md) / bob-cli-pf.1.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.1.md) · **Assignee:** `bob-cli-pf.1.1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.1` · **Assignee:** `bob-cli-pf.1.1.5` · **Size:** medium
 **Created:** 2026-11-22 14:45:09 EST · **Closed:** 2026-11-22 20:51:11 EST
 **Plan:** [202611/card\_foot\_drawer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/card_foot_drawer.md)
 
@@ -16,7 +16,7 @@
 | related | file:explicit:c7135143af9a4a7d2df51467 | attached via sase artifact create --bead |
 | related | file:explicit:dcd27f31fa7fb913287fdb6a | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -55,7 +55,11 @@ acceptance: add and run the isolated real-Obsidian foot walkthrough, inspect the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.1.1.5][1] | Need phase notes remainder check | 4 |
+| read-by | [agent:bob-cli-pf.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:research.71.cld][3] | Learn how drawer marks were accepted in real Obsidian to recommend the same acceptance for anatomy marks | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.1.1.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.1.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.71.cld/README.md
 
 <!-- sase:referenced-by:end -->

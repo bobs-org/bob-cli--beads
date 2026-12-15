@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.6` · **Size:** large
 **Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 21:51:51 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -48,9 +48,11 @@ periods-gap-time: append gaps to the period facts with a pooled coverage hint, e
 | read-by | [agent:bob-cli-s8.6--3][1] | Verify assigned phase scope, status, plan link, and evidence before resolving symbols and closing | 1 |
 | read-by | [agent:bob-cli-s8.6--4][1] | Verify the approved phase scope and close criteria after required gates | 1 |
 | read-by | [agent:bob-cli-s8.6--5][1] | Verify the approved phase scope and evidence before closing the Gap Time phase | 1 |
-| read-by | [agent:bob-cli-sg.land][2] | Need child scope and notes for its newly introduced search-smoke failure | 1 |
+| read-by | [agent:bob-cli-s8.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-sg.land][3] | Need child scope and notes for its newly introduced search-smoke failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.6.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-sg.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s8.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sg.land/README.md
 
 <!-- sase:referenced-by:end -->

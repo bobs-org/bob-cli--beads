@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gb](README.md) / bob-cli-gb.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.31.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.31.linker.w0.md) · **Assignee:** `bob-cli-gb.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.31.linker.w0` · **Assignee:** `bob-cli-gb.6` · **Size:** medium
 **Created:** 2026-11-02 17:38:45 EST · **Closed:** 2026-11-02 22:31:41 EST
 **Plan:** [202611/off\_on\_tags\_and\_offclock\_areas.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_on_tags_and_offclock_areas.md)
 
@@ -51,7 +51,9 @@ plugins-clock: one spelling table per plugin, #on wins, the ledger-tools chain w
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gb.6][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-gb.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.land/README.md
 
 <!-- sase:referenced-by:end -->

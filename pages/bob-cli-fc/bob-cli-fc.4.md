@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fc](README.md) / bob-cli-fc.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c0.md) · **Assignee:** `bob-cli-fc.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c0` · **Assignee:** `bob-cli-fc.4` · **Size:** medium
 **Created:** 2026-11-01 12:53:08 EST · **Closed:** 2026-11-01 21:28:36 EST
 **Plan:** [202611/capture\_drawer\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_drawer_bullets.md)
 
@@ -46,6 +46,6 @@ mac-capture: paint drawer-bullet spans, summarize multi-note sub-bullet previews
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fc.4--2][1] | Confirm the phase closed with verification and follow-up notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fc.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fc.4.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s1](README.md) / bob-cli-s1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ge](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ge.md) · **Assignee:** `bob-cli-s1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ge` · **Assignee:** `bob-cli-s1.2` · **Size:** medium
 **Created:** 2026-11-29 11:53:05 EST · **Closed:** 2026-11-29 13:33:52 EST
 **Plan:** [202611/prose\_summaries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md)
 
@@ -40,7 +40,9 @@ cli-convert: lift section summaries into frontmatter on extract and lower them b
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s1.2--1][1] | Need current status after just check passed but host completion failed | 1 |
+| read-by | [agent:bob-cli-s1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.land/README.md
 
 <!-- sase:referenced-by:end -->

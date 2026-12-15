@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-3j.9](bob-cli-3j.9.md) / bob-cli-3j.9.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-3j.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-3j.land.md) · **Assignee:** `bob-cli-3j.9.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-3j.land` · **Assignee:** `bob-cli-3j.9.2` · **Size:** medium
 **Created:** 2026-10-02 14:29:07 EDT · **Closed:** 2026-10-02 15:15:20 EDT
 **Plan:** [202610/shell\_completion\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/shell_completion_landing_fixes.md)
 
@@ -28,3 +28,17 @@ lifecycle: run shell probes in their own session so they never stall under a ter
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8f01f33`](https://github.com/bobs-org/bob-cli/commit/8f01f331c4f81d3f2c0a1866b82f9ed161a377ef) | feat(completion): bounded probes, probe-free status, and lifecycle polish | [bob-cli-3j.9.2](bob-cli-3j.9.2.md) | 2026-10-02 15:16:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3j.9.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-3j.9.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3j.9.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3j.9.land/README.md
+
+<!-- sase:referenced-by:end -->

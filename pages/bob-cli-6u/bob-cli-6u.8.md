@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u](README.md) / bob-cli-6u.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.70](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.70.md) · **Assignee:** `bob-cli-6u.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.70` · **Assignee:** `bob-cli-6u.8` · **Size:** medium
 **Created:** 2026-10-12 10:26:02 EDT · **Closed:** 2026-10-12 11:57:36 EDT
 **Plan:** [202610/prj\_line\_project\_blocking.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_project_blocking.md)
 
@@ -43,7 +43,7 @@ cli-capture-deps: & with a ^prj dependent refuses same-note targets and blocks, 
 | read-by | [agent:72][1] | Assess 6u phase state and deps for conflict analysis with 6t | 1 |
 | read-by | [agent:bob-cli-6u.8][2] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.72/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.72.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.8/README.md
 
 <!-- sase:referenced-by:end -->

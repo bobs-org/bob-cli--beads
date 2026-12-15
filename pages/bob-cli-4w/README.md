@@ -7,6 +7,20 @@
 **Created:** 2026-10-06 20:15:52 EDT · **Closed:** 2026-10-07 01:09:08 EDT
 **Plan:** [202610/bob\_ref\_reference\_library.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_reference_library.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/bob_ref_reference_library.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_reference_library.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `bob ref` is the canonical command for Bob's reference library. `find`, `list`, and `show` answer "is this already in my library, what am I reading or planning to read, what have I finished, and what did I note?" correctly on the real vault. Each answer comes in beautiful human output, Markdown, or versioned JSON, and is honest about coverage. The six Highlights pipeline verbs work unchanged under `bob ref` and under the permanent `bob highlights` and `bob highlights-ref` aliases. Annotations no longer carry the leaked marker mirror, and a URL that only a legacy note records can be captured again. A deployed `bob_ref` skill makes "check the library first" the default step for agents that recommend reading.
@@ -22,8 +36,8 @@
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-4w.1](bob-cli-4w.1.md) | Promote bob ref to the canonical command | ✓ closed | medium | 2026-10-06 | 1 | 1 |
-| [bob-cli-4w.10](bob-cli-4w.10.md) | The bob\_ref agent skill | ✓ closed | small | 2026-10-06 | 1 | 0 |
-| [bob-cli-4w.11](bob-cli-4w.11.md) | Live verification, install, and skill deployment on athena | ✓ closed | small | 2026-10-06 | 1 | 0 |
+| [bob-cli-4w.10](bob-cli-4w.10.md) | The bob\_ref agent skill | ✓ closed | small | 2026-10-06 | 1 | 1 |
+| [bob-cli-4w.11](bob-cli-4w.11.md) | Live verification, install, and skill deployment on athena | ✓ closed | small | 2026-10-06 | 0 | 0 |
 | [bob-cli-4w.2](bob-cli-4w.2.md) | Managed-region and note-anatomy parser | ✓ closed | small | 2026-10-06 | 1 | 1 |
 | [bob-cli-4w.3](bob-cli-4w.3.md) | Read-only ref index, reading state, and identity | ✓ closed | medium | 2026-10-06 | 1 | 1 |
 | [bob-cli-4w.4](bob-cli-4w.4.md) | bob ref find and the library CLI plumbing | ✓ closed | medium | 2026-10-06 | 1 | 1 |
@@ -82,8 +96,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-4w.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.1/README.md) | [bob-cli-4w.1](bob-cli-4w.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-4w.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.10/README.md) | [bob-cli-4w.10](bob-cli-4w.10.md) | 0 |
-| [bbugyi200.athena.bob-cli-4w.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.11/README.md) | [bob-cli-4w.11](bob-cli-4w.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-4w.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.10/README.md) | [bob-cli-4w.10](bob-cli-4w.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-4w.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.2/README.md) | [bob-cli-4w.2](bob-cli-4w.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-4w.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.3/README.md) | [bob-cli-4w.3](bob-cli-4w.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-4w.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.4/README.md) | [bob-cli-4w.4](bob-cli-4w.4.md) | 1 |
@@ -107,5 +120,30 @@ flowchart TD
 | bob-cli | [`87498c7`](https://github.com/bobs-org/bob-cli/commit/87498c7bd7b4da89e0a95c1a693e7aa209d4463c) | feat(ref-library): add bob ref find library-membership verdicts | [bob-cli-4w.4](bob-cli-4w.4.md) | 2026-10-06 22:20:45 EDT |
 | bob-cli | [`3642b4a`](https://github.com/bobs-org/bob-cli/commit/3642b4a5c10753bd2013e12eb804a6bd4b74b36d) | feat(ref): add bob ref list reading-queue and filtered library views | [bob-cli-4w.5](bob-cli-4w.5.md) | 2026-10-06 22:56:16 EDT |
 | bob-cli | [`e3e69df`](https://github.com/bobs-org/bob-cli/commit/e3e69dfd24c714ad8840ebcc3b806a3b10257848) | feat(ref): add bob ref show with exact resolution and rich row output | [bob-cli-4w.6](bob-cli-4w.6.md) | 2026-10-06 23:26:16 EDT |
+| chezmoi | [`chezmoi@59fc704`](https://github.com/bbugyi200/dotfiles/commit/59fc70473d7c6e7a14260f23d7460f231e792060) | feat(skills): add bob\_ref agent skill and update bob ref comment | [bob-cli-4w.10](bob-cli-4w.10.md) | 2026-10-06 23:39:59 EDT |
 | bob-cli | [`6d2911c`](https://github.com/bobs-org/bob-cli/commit/6d2911ce416ad2898f5791ea2e602eb4c40aed54) | fix(ref): land bob-cli-4w with output, identity, hygiene, and docs fixes | [bob-cli-4w](README.md) | 2026-10-07 01:12:05 EDT |
 | bob-cli--plans | [`bob-cli--plans@3665857`](https://github.com/bobs-org/bob-cli--plans/commit/36658575fd29ef2a231e3bc327c1ba6d8a61a212) | chore(plans): mark bob\_ref\_reference\_library epic plan done | [bob-cli-4w](README.md) | 2026-10-07 01:12:47 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4w.8][1] | Need epic plan research pointer | 1 |
+| read-by | [agent:research.0e.mus][2] | final audit of top-10 impact candidates | 1 |
+| read-by | [agent:research.3w.cdx][3] | Review completed URL ref-create and namespace migration epics for capture-routing research | 1 |
+| read-by | [agent:research.3w.cld][4] | Research context for routing capture/gkeep URLs to bob ref create | 1 |
+| read-by | [agent:research.3w.final][5] | Context for routing capture/gkeep URLs into bob ref create | 1 |
+| read-by | [agent:research.3w.gem][6] | Research context on bob ref create migration | 1 |
+| read-by | [agent:research.3w.grk][7] | Need the bob-ref migration epic context for capture-to-ref routing research | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.final/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.gem/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e8](README.md) / bob-cli-e8.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2v.linker.w0.md) · **Assignee:** `bob-cli-e8.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2v.linker.w0` · **Assignee:** `bob-cli-e8.8` · **Size:** medium
 **Created:** 2026-10-29 17:20:22 EDT · **Closed:** 2026-10-29 19:41:23 EDT
 **Plan:** [202610/inline\_task\_mentions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inline_task_mentions.md)
 
@@ -42,8 +42,10 @@ plugin-nav: write mention mirrors when the cursor leaves an edited line, show me
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e6.10][1] | Check whether this existing bead tracks the clean-base full-suite failures | 1 |
 | read-by | [agent:bob-cli-e8.8][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-e8.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.land/README.md
 
 <!-- sase:referenced-by:end -->

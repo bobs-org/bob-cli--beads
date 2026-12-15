@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl.9.1](bob-cli-pl.9.1.md) / bob-cli-pl.9.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pl.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.9.md) · **Assignee:** `bob-cli-pl.9.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pl.9` · **Assignee:** `bob-cli-pl.9.1.1` · **Size:** medium
 **Created:** 2026-11-25 19:49:46 EST · **Closed:** 2026-11-25 20:18:10 EST
 **Plan:** [202611/area\_project\_takeover.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_takeover.md)
 
@@ -19,7 +19,7 @@ home-ownership: extend the shared capability and mount coordinator for area/proj
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-pl.9.1.2](bob-cli-pl.9.1.2.md) ◐ · ⧖ 2026-11-25
+- **Blocks:** [bob-cli-pl.9.1.2](bob-cli-pl.9.1.2.md) ✓ · ⧖ 2026-11-25
 
 ## Agents
 
@@ -40,7 +40,13 @@ home-ownership: extend the shared capability and mount coordinator for area/proj
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.9.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.6h.cld][2] | Determine which takeover sub-phases landed | 1 |
+| read-by | [agent:research.6h.gem][3] | Audit exact done vs canceled status of every phase in canceled epics pl and q6 | 1 |
+| read-by | [agent:research.6h.grk][4] | Check whether home-card ownership already landed independently of bank arbitration | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.9.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.9.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
 
 <!-- sase:referenced-by:end -->

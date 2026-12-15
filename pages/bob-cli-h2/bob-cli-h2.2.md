@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-h2](README.md) / bob-cli-h2.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.38.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.38.linker.w0.md) · **Assignee:** `bob-cli-h2.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.38.linker.w0` · **Assignee:** `bob-cli-h2.2` · **Size:** small
 **Created:** 2026-11-04 11:11:57 EST · **Closed:** 2026-11-04 13:48:47 EST
 **Plan:** [202611/past\_pomodoro\_recording.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/past_pomodoro_recording.md)
 
@@ -60,8 +60,10 @@ Prior close: 2026-11-04T18:21:02Z · done.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h2.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-h2.5][2] | Check existing follow-up ownership of the clean-base clippy failure | 1 |
+| read-by | [agent:bob-cli-h2.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h2.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h2.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.land/README.md
 
 <!-- sase:referenced-by:end -->

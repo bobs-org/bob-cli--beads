@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:f3afecaa022a7ff9e2c0cabd | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -54,6 +54,7 @@ acceptance: run the full real-Obsidian matrix over the representative track set 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uc.5][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-uc.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-uc.land--1][2] | Need the acceptance phase context before recording the newly observed out-of-scope performance flake | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uc.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.land.md

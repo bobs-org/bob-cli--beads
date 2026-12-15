@@ -28,12 +28,6 @@ receipts: Make every archive legible and undoable. In bob-cli the bob gmail unar
 - **Depends on:** [bob-cli-kx.2](bob-cli-kx.2.md) ✓ · ⧖ 2026-11-12
 - **Blocks:** [bob-cli-kx.4](bob-cli-kx.4.md) ✓ · ⧖ 2026-11-12
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.3.md) | [bob-cli-kx.3](bob-cli-kx.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-78](README.md) / bob-cli-78.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.71](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.71.md) · **Assignee:** `bob-cli-78.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.71` · **Assignee:** `bob-cli-78.3` · **Size:** medium
 **Created:** 2026-10-13 03:14:28 EDT · **Closed:** 2026-10-13 05:43:36 EDT
 **Plan:** [202610/subproject\_cascade.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/subproject_cascade.md)
 
@@ -24,7 +24,7 @@ cli-close: make capture ! and =x closes read a tagged ^prj as an inherited reaso
 ## Dependencies
 
 - **Depends on:** [bob-cli-78.2](bob-cli-78.2.md) ✓ · ⧖ 2026-10-13
-- **Blocks:** [bob-cli-78.8](bob-cli-78.8.md) ◐ · ⧖ 2026-10-13
+- **Blocks:** [bob-cli-78.8](bob-cli-78.8.md) ✓ · ⧖ 2026-10-13
 
 ## Agents
 
@@ -37,3 +37,15 @@ cli-close: make capture ! and =x closes read a tagged ^prj as an inherited reaso
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6eceb00`](https://github.com/bobs-org/bob-cli/commit/6eceb00b76e1b4b93647451b3febdae07723d8dc) | feat(task-complete): honor project close cascade with tag proxy and pull-in | [bob-cli-78.3](bob-cli-78.3.md) | 2026-10-13 05:54:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-78.3][1] | Need phase notes and remaining work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-78.3/README.md
+
+<!-- sase:referenced-by:end -->

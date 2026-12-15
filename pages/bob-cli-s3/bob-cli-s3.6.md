@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s3](README.md) / bob-cli-s3.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6t.linker.w0.md) · **Assignee:** `bob-cli-s3.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6t.linker.w0` · **Assignee:** `bob-cli-s3.6` · **Size:** small
 **Created:** 2026-11-29 14:26:42 EST · **Closed:** 2026-11-30 00:31:47 EST
 **Plan:** [202611/capture\_percent\_task\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_percent_task_directives.md)
 
@@ -39,6 +39,6 @@ mac: tint the new `fresh` span, render the Item/Task directive groups and row ki
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s3.6--2][1] | Confirm in_progress Mac % presentation phase before close | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s3.6.md
 
 <!-- sase:referenced-by:end -->

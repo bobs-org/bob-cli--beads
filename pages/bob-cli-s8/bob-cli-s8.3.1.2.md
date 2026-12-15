@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8.3.1](bob-cli-s8.3.1.md) / bob-cli-s8.3.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) · **Assignee:** `bob-cli-s8.3.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-s8.3` · **Assignee:** `bob-cli-s8.3.1.2` · **Size:** medium
 **Created:** 2026-11-30 06:42:08 EST · **Closed:** 2026-11-30 09:02:36 EST
 **Plan:** [202611/clock\_pin\_fills.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/clock_pin_fills.md)
 
@@ -43,7 +43,7 @@ linked-past-recording: add an all-link parent-line tail to x= items, resolve and
 | read-by | [agent:bob-cli-s8.3.1.2][1] | Need the phase scope, prior notes, and design file before continuing assigned work | 3 |
 | read-by | [agent:bob-cli-s8.3.1.3][2] | Check phase notes for prior work and sibling state | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.3/README.md
 
 <!-- sase:referenced-by:end -->

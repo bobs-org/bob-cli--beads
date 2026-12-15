@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.4.1](bob-cli-pf.4.1.md) / bob-cli-pf.4.1.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.4.1.land.md) · **Assignee:** `bob-cli-pf.4.1.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.4.1.land` · **Assignee:** `bob-cli-pf.4.1.7.land`
 **Created:** 2026-11-23 03:09:55 EST · **Closed:** 2026-11-23 12:29:38 EST
 **Plan:** [202611/property\_editor\_landing\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_editor_landing_repairs.md)
 
@@ -21,7 +21,7 @@
 | related | file:explicit:bfad2cb954f520df8821b7b4 | attached via sase artifact create --bead |
 | related | file:explicit:fc123a59cb45c2d89a6be43e | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_editor_landing_repairs.md
 
@@ -68,8 +68,10 @@ Unrelated clean-base failures, not this repair: task_reqs README twins (already 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pf.4.1.7.1][1] | parent epic scope for write-safety phase | 1 |
 | read-by | [agent:bob-cli-pf.4.1.7.3--3][2] | Read parent acceptance plan context | 1 |
+| read-by | [agent:bob-cli-pf.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pf.4.1.7.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.4.1.7.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.4.1.7.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pf.4.1.7.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
 
 <!-- sase:referenced-by:end -->

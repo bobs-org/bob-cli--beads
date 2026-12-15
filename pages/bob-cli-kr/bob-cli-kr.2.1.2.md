@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr.2.1](bob-cli-kr.2.1.md) / bob-cli-kr.2.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-kr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.2.md) · **Assignee:** `bob-cli-kr.2.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-kr.2` · **Assignee:** `bob-cli-kr.2.1.2` · **Size:** medium
 **Created:** 2026-11-12 07:56:42 EST · **Closed:** 2026-11-12 10:25:25 EST
 **Plan:** [202611/album\_schema\_writer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_writer.md)
 
@@ -40,8 +40,10 @@ schema-spans: implement conservative nested YAML span edits, exact inverse resto
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.2.1.2][1] | Verify this phase's implementation, validation, and handoff note before closing it | 3 |
+| read-by | [agent:1cv--1][1] | Review nested writer epic and remaining closed descendant notes | 2 |
+| read-by | [agent:bob-cli-kr.2.1.2][2] | Verify this phase's implementation, validation, and handoff note before closing it | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-kr.2.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.2.1.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -38,7 +38,9 @@ brief-attribution: in src/native/periods/brief.rs, resolve original and done/ ar
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.3][1] | Need phase notes and remaining work check | 3 |
+| read-by | [agent:bob-cli-h8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 
 <!-- sase:referenced-by:end -->

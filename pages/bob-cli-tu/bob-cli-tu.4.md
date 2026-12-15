@@ -36,3 +36,15 @@ mac-stamp-preview: render the canonical stamp lead as an italic, secondary-tone 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@30b7f2f`](https://github.com/bobs-org/bob-mac-capture/commit/30b7f2f0eed13a6fbdc78ec39ac7c5fc207552e3) | feat(records): italic stamps in record note previews | [bob-cli-tu.4](bob-cli-tu.4.md) | 2026-12-03 16:26:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-tu.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+
+<!-- sase:referenced-by:end -->

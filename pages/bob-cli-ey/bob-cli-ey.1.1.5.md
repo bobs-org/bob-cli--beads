@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey.1.1](bob-cli-ey.1.1.md) / bob-cli-ey.1.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ey.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.md) · **Assignee:** `bob-cli-ey.1.1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ey.1` · **Assignee:** `bob-cli-ey.1.1.5` · **Size:** medium
 **Created:** 2026-10-31 12:58:15 EDT · **Closed:** 2026-10-31 20:59:12 EDT
 **Plan:** [202610/cli\_directives\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/cli_directives_split.md)
 
@@ -40,6 +40,6 @@ percent-t-templates: add `%t` to the directive lexer and frame the draft's first
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.1.1.5][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ey.1.1.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ey.1.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -40,7 +40,9 @@ small-audit-fixes: prefix-match the pomodoro OVERDUE status, close the perl two-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kq.5--2][1] | Need the phase scope, status, notes, and design file after failed just check recovery | 1 |
+| read-by | [agent:bob-cli-kq.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kq.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kq.land/README.md
 
 <!-- sase:referenced-by:end -->

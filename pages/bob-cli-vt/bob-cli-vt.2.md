@@ -19,18 +19,6 @@ block-id-naming-api: expose a never-rejecting nameLine API that opens the existi
 
 - **Blocks:** [bob-cli-vt.3](bob-cli-vt.3.md) ✓ · ⧖ 2026-12-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vt.2/README.md) | [bob-cli-vt.2](bob-cli-vt.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@874b569`](https://github.com/bobs-org/bob-plugins/commit/874b5692563e837f0409a175f66611b56acf8595) | feat(block-id-prompt): add api.blockIdNaming v1 nameLine prompt | [bob-cli-vt.2](bob-cli-vt.2.md) | 2026-12-08 07:11:25 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

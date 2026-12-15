@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2y
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3n](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3n.md) · **Assignee:** `bob-cli-2y.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3n` · **Assignee:** `bob-cli-2y.land`
 **Created:** 2026-09-30 16:41:59 EDT · **Closed:** 2026-09-30 19:19:54 EDT
 **Plan:** [202609/retire\_now\_sticky\_lanes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/retire_now_sticky_lanes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/retire_now_sticky_lanes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/retire_now_sticky_lanes.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,12 +35,12 @@ Linking a task makes it Next, working it makes it Pending, and no unlink path (h
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-2y.1](bob-cli-2y.1.md) | Pause the MacBook's hooks cron before the first 2026-10-01 pass | ✓ closed | small | 2026-09-30 | 1 | 0 |
-| [bob-cli-2y.10](bob-cli-2y.10.md) | Mutually exclusive dash sections, GTD chores, and lane caps config | ✓ closed | small | 2026-09-30 | 1 | 0 |
-| [bob-cli-2y.11](bob-cli-2y.11.md) | Bob Mac Capture drops #now and presents the link-presence toggle | ✓ closed | medium | 2026-09-30 | 1 | 0 |
+| [bob-cli-2y.1](bob-cli-2y.1.md) | Pause the MacBook's hooks cron before the first 2026-10-01 pass | ✓ closed | small | 2026-09-30 | 0 | 0 |
+| [bob-cli-2y.10](bob-cli-2y.10.md) | Mutually exclusive dash sections, GTD chores, and lane caps config | ✓ closed | small | 2026-09-30 | 0 | 0 |
+| [bob-cli-2y.11](bob-cli-2y.11.md) | Bob Mac Capture drops #now and presents the link-presence toggle | ✓ closed | medium | 2026-09-30 | 0 | 0 |
 | [bob-cli-2y.12](bob-cli-2y.12.md) | Install, deploy, end-to-end check, and Bryan's checklist | ✓ closed | small | 2026-09-30 | 1 | 1 |
 | [bob-cli-2y.2](bob-cli-2y.2.md) | Sticky lanes in bob task-status-hooks, docs, and superseding decision records | ✓ closed | medium | 2026-09-30 | 1 | 1 |
-| [bob-cli-2y.3](bob-cli-2y.3.md) | Install sticky hooks on the MacBook and restore the cron | ✓ closed | small | 2026-09-30 | 1 | 0 |
+| [bob-cli-2y.3](bob-cli-2y.3.md) | Install sticky hooks on the MacBook and restore the cron | ✓ closed | small | 2026-09-30 | 0 | 0 |
 | [bob-cli-2y.4](bob-cli-2y.4.md) | No bob capture path lowers a lane | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2y.5](bob-cli-2y.5.md) | Define Today once; NEXT/PENDING lanes replace NOW in bob plan and the hooks | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2y.6](bob-cli-2y.6.md) | Remove | ✓ closed | medium | 2026-09-30 | 1 | 1 |
@@ -88,12 +102,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.1/README.md) | [bob-cli-2y.1](bob-cli-2y.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2y.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.10/README.md) | [bob-cli-2y.10](bob-cli-2y.10.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2y.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2y.11.md) | [bob-cli-2y.11](bob-cli-2y.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-2y.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.12/README.md) | [bob-cli-2y.12](bob-cli-2y.12.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.2/README.md) | [bob-cli-2y.2](bob-cli-2y.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-2y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.3/README.md) | [bob-cli-2y.3](bob-cli-2y.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-2y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.4/README.md) | [bob-cli-2y.4](bob-cli-2y.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.5/README.md) | [bob-cli-2y.5](bob-cli-2y.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2y.6/README.md) | [bob-cli-2y.6](bob-cli-2y.6.md) | 1 |
@@ -118,3 +128,27 @@ flowchart TD
 | bob-cli | [`297ecb4`](https://github.com/bobs-org/bob-cli/commit/297ecb474445479390dba26e75eb7c52164d9441) | docs(plan): finalize Surfaces table for retired-#now rollout (bob-cli-2y.12) | [bob-cli-2y.12](bob-cli-2y.12.md) | 2026-09-30 18:59:06 EDT |
 | bob-cli | [`af0d17f`](https://github.com/bobs-org/bob-cli/commit/af0d17f211bd7980671a21d2415dc305c9b8e2ed) | chore(hooks): remove In Progress rollback leftovers, fix two stale doc lines (bob-cli-2y) | [bob-cli-2y](README.md) | 2026-09-30 19:23:36 EDT |
 | bob-cli--plans | [`bob-cli--plans@809664a`](https://github.com/bobs-org/bob-cli--plans/commit/809664ae0c37b9f6246c6f610025c6087f84c16f) | chore(plans): mark retire\_now\_sticky\_lanes plan done (bob-cli-2y) | [bob-cli-2y](README.md) | 2026-09-30 19:24:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2y.12][1] | rollout needs epic child status | 1 |
+| read-by | [agent:research.v.cdx][2] | Understand the GTD redesign constraints and active implementation context cited by the user | 1 |
+| read-by | [agent:research.v.cld][3] | Research task freshness design; need epic context for GTD redesign | 1 |
+| read-by | [agent:research.v.final][4] | Consolidating task freshness research; need epic scope, phase status, and trial rules to sequence freshness after the sticky-lanes rollout | 1 |
+| read-by | [agent:research.v.gem][5] | Research context on GTD process redesign | 1 |
+| read-by | [agent:research.v.grk][6] | Need epic scope and GTD redesign context for task freshness research | 1 |
+| read-by | [agent:research.v.mus][7] | freshness research: GTD epic context for task freshness proposal | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2y.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.final/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.grk/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.v.mus/README.md
+
+<!-- sase:referenced-by:end -->

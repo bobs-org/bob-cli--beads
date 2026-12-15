@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2h](README.md) / bob-cli-2h.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.31](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.31.md) · **Assignee:** `bob-cli-2h.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.31` · **Assignee:** `bob-cli-2h.3` · **Size:** medium
 **Created:** 2026-09-29 09:43:07 EDT · **Closed:** 2026-09-29 10:28:34 EDT
 **Plan:** [202609/mac\_block\_id\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_block_id_picker.md)
 
@@ -25,4 +25,22 @@ block-id-core: decode the `block_id` object and `task_block_id` context, add Bob
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2h.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2h.3/README.md) | [bob-cli-2h.3](bob-cli-2h.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2h.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2h.3/README.md) | [bob-cli-2h.3](bob-cli-2h.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8f84c07`](https://github.com/bobs-org/bob-mac-capture/commit/8f84c07d69554c03acbdcb7e363a37c4b578f40a) | feat(capture): decode block-ID contract and build Block ID Picker engine | [bob-cli-2h.3](bob-cli-2h.3.md) | 2026-09-29 10:31:24 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2h.3][1] | Need full phase scope | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2h.3/README.md
+
+<!-- sase:referenced-by:end -->

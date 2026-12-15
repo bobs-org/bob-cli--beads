@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du](README.md) / bob-cli-du.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.aw.md) · **Assignee:** `bob-cli-du.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.aw` · **Assignee:** `bob-cli-du.8` · **Size:** medium
 **Created:** 2026-10-28 14:49:53 EDT · **Closed:** 2026-10-28 20:39:13 EDT
 **Plan:** [202610/relation\_complete\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_complete_labels.md)
 
@@ -40,6 +40,6 @@ mac-complete-cue: generalize the cancel cue into one close-effect presentation, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-du.8][1] | Need phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.8/README.md
 
 <!-- sase:referenced-by:end -->

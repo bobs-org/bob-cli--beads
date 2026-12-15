@@ -102,16 +102,16 @@ FOLLOW-UPS already on this bead: bob-cli-s2 got a +1, bob-cli-y4 and bob-cli-y5 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-xt.1](bob-cli-xt.1.md) | Print prose notes as prose, footnotes included | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.10](bob-cli-xt.10.md) | What changed, inside the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.11](bob-cli-xt.11.md) | Accept it on the real post, then settle memory | ✓ closed | medium | 2026-12-13 | 1 | 3 |
+| [bob-cli-xt.10](bob-cli-xt.10.md) | What changed, inside the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.11](bob-cli-xt.11.md) | Accept it on the real post, then settle memory | ✓ closed | medium | 2026-12-13 | 1 | 2 |
 | [bob-cli-xt.2](bob-cli-xt.2.md) | The write-once store, one history, and the card's data | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.3](bob-cli-xt.3.md) | Typed settings for prose notes | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.4](bob-cli-xt.4.md) | \`bob prose snapshot\`, keeping the text | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.5](bob-cli-xt.5.md) | Reading copies printed from the kept text | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [bob-cli-xt.6](bob-cli-xt.6.md) | Compare versions, and recover old ones from git | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.7](bob-cli-xt.7.md) | The \`=\` editor on prose notes | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.8](bob-cli-xt.8.md) | The Snapshots cabinet and the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [bob-cli-xt.9](bob-cli-xt.9.md) | The Snapshot sheet and every door to it | ✓ closed | medium | 2026-12-13 | 1 | 1 |
+| [bob-cli-xt.7](bob-cli-xt.7.md) | The \`=\` editor on prose notes | ✓ closed | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.8](bob-cli-xt.8.md) | The Snapshots cabinet and the version sheet | ✓ closed | medium | 2026-12-13 | 1 | 0 |
+| [bob-cli-xt.9](bob-cli-xt.9.md) | The Snapshot sheet and every door to it | ✓ closed | medium | 2026-12-13 | 1 | 0 |
 
 ## Lineage
 
@@ -160,17 +160,17 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-xt.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.1.md) | [bob-cli-xt.1](bob-cli-xt.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md) | [bob-cli-xt.10](bob-cli-xt.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 3 |
+| [bbugyi200.athena.bob-cli-xt.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.10/README.md) | [bob-cli-xt.10](bob-cli-xt.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.11.md) | [bob-cli-xt.11](bob-cli-xt.11.md) | 2 |
 | [bbugyi200.athena.bob-cli-xt.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.2/README.md) | [bob-cli-xt.2](bob-cli-xt.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.3/README.md) | [bob-cli-xt.3](bob-cli-xt.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.4/README.md) | [bob-cli-xt.4](bob-cli-xt.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.5/README.md) | [bob-cli-xt.5](bob-cli-xt.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-xt.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.6/README.md) | [bob-cli-xt.6](bob-cli-xt.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.land.md) | [bob-cli-xt](README.md) | 3 |
+| [bbugyi200.athena.bob-cli-xt.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.7/README.md) | [bob-cli-xt.7](bob-cli-xt.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.8.md) | [bob-cli-xt.8](bob-cli-xt.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xt.9/README.md) | [bob-cli-xt.9](bob-cli-xt.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-xt.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xt.land.md) | [bob-cli-xt](README.md) | 2 |
 
 ## Commits
 
@@ -178,19 +178,13 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`5d6469e`](https://github.com/bobs-org/bob-cli/commit/5d6469ee6d14275fe2018d8ab0710c0a8c9a211f) | feat(props): add prose settings contract with prose-aware parents | [bob-cli-xt.3](bob-cli-xt.3.md) | 2026-12-13 21:46:44 EST |
 | bob-cli | [`8c4c8e0`](https://github.com/bobs-org/bob-cli/commit/8c4c8e0b41b652d90aa5927c6800006b052f4c53) | feat(highlights): print prose notes with PROSE masthead and real footnotes | [bob-cli-xt.1](bob-cli-xt.1.md) | 2026-12-13 22:30:05 EST |
-| bob-plugins | [`bob-plugins@a8e1ae0`](https://github.com/bobs-org/bob-plugins/commit/a8e1ae05fba7c393a2385924e3c74a2ef39918c3) | feat(prose): add typed Prose property editor | [bob-cli-xt.7](bob-cli-xt.7.md) | 2026-12-13 22:33:14 EST |
 | bob-cli | [`6f7fe21`](https://github.com/bobs-org/bob-cli/commit/6f7fe21300bf45802b5ec3439f012670b4084497) | feat(prose): add verified snapshot history | [bob-cli-xt.2](bob-cli-xt.2.md) | 2026-12-13 23:04:06 EST |
-| bob-plugins | [`bob-plugins@27b268c`](https://github.com/bobs-org/bob-plugins/commit/27b268c5a4c845d3b11e97b06171879a3725561e) | feat(snapshots): add Prose snapshots cabinet | [bob-cli-xt.8](bob-cli-xt.8.md) | 2026-12-13 23:45:38 EST |
 | bob-cli | [`2d8f27e`](https://github.com/bobs-org/bob-cli/commit/2d8f27eb1241b0492172412ba844b635a8921f6b) | feat(prose): keep a prose note's text with \`bob prose snapshot\` | [bob-cli-xt.4](bob-cli-xt.4.md) | 2026-12-14 01:57:05 EST |
 | bob-cli | [`2fc8f18`](https://github.com/bobs-org/bob-cli/commit/2fc8f182c32d68ad01eaa45f70df2a59f891eec8) | feat(prose): compare versions and recover unread copies from git | [bob-cli-xt.6](bob-cli-xt.6.md) | 2026-12-14 02:47:04 EST |
 | bob-cli | [`f3f35b3`](https://github.com/bobs-org/bob-cli/commit/f3f35b3ebe7fadf3484a7a3473f0e5fe2ae9f5a8) | feat(prose): print reading copies from kept snapshots | [bob-cli-xt.5](bob-cli-xt.5.md) | 2026-12-14 04:29:27 EST |
-| bob-plugins | [`bob-plugins@00fe1dd`](https://github.com/bobs-org/bob-plugins/commit/00fe1dd7f48ee2df6c309ed2f096600de59edf57) | feat(snapshots): add Changes since and Changes in to the version sheet | [bob-cli-xt.10](bob-cli-xt.10.md) | 2026-12-14 06:36:08 EST |
-| bob-plugins | [`bob-plugins@d61306d`](https://github.com/bobs-org/bob-plugins/commit/d61306de7716f61788863816bdfecc5ed4991b0c) | feat(snapshots): add Snapshot sheet with five entry doors and prose reroute | [bob-cli-xt.9](bob-cli-xt.9.md) | 2026-12-14 06:50:38 EST |
 | bob-cli | [`2b25178`](https://github.com/bobs-org/bob-cli/commit/2b25178d641f14505ac3ea4076e31665032b63cd) | fix(prose): settle prose snapshots and record them in memory | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:21:02 EST |
-| bob-plugins | [`bob-plugins@4281005`](https://github.com/bobs-org/bob-plugins/commit/428100515076fa7cd1388f918fac3c5edd0bf711) | fix(snapshots): make the Snapshot sheet work end to end | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 10:23:04 EST |
 | bob-cli | [`725e292`](https://github.com/bobs-org/bob-cli/commit/725e2926c9fd7dd53f0c87547e9bbd4a4b9e162c) | fix(prose): archive before \`bob ref create\` prints in a symlinked vault | [bob-cli-xt.11](bob-cli-xt.11.md) | 2026-12-14 11:09:30 EST |
 | bob-cli | [`2f5437d`](https://github.com/bobs-org/bob-cli/commit/2f5437d2fa51433c25cc7135e6a34cecea8f7f19) | fix(prose): file one reading task per version and speed up the preview | [bob-cli-xt](README.md) | 2026-12-14 13:22:16 EST |
-| bob-plugins | [`bob-plugins@22e43ec`](https://github.com/bobs-org/bob-plugins/commit/22e43ec87696003f3328d43f1856f16899df8beb) | test(snapshots): time the Snapshot sheet against a full-size library | [bob-cli-xt](README.md) | 2026-12-14 13:23:04 EST |
 | bob-cli--plans | [`bob-cli--plans@5c78bee`](https://github.com/bobs-org/bob-cli--plans/commit/5c78beef0cd68d5544989430a6df38a05fd11d52) | docs(plans): mark the prose snapshots epic plan done | [bob-cli-xt](README.md) | 2026-12-14 13:23:40 EST |
 
 <!-- sase:referenced-by:start -->

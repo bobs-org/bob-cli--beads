@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ac](README.md) / bob-cli-ac.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.w1.md) · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95.w1` · **Size:** small
 **Created:** 2026-10-20 18:36:54 EDT · **Closed:** 2026-10-21 00:17:41 EDT
 **Plan:** [202610/crates\_io\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/crates_io_release_train.md)
 
@@ -58,6 +58,6 @@ handoff: verify CI, the train, and the docs against what landed, finish any pend
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ac.8--1][1] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ac.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ac.8.md
 
 <!-- sase:referenced-by:end -->

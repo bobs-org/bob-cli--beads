@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji](README.md) / bob-cli-ji.7
 
 **Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3z.linker.w0.md) · **Assignee:** `bob-cli-ji.7` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3z.linker.w0` · **Assignee:** `bob-cli-ji.7` · **Size:** large
 **Created:** 2026-11-10 05:59:46 EST
 **Plan:** [202611/private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/private_gcal_event_notes.md)
 
@@ -22,12 +22,6 @@ mac: in the bob-mac-capture linked repo, add an Event note mode to the capture p
 - **Depends on:** [bob-cli-ji.4](bob-cli-ji.4.md) ✓ · ⧖ 2026-11-10
 - **Depends on:** [bob-cli-ji.6](bob-cli-ji.6.md) ✓ · ⧖ 2026-11-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-ji.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.md) | [bob-cli-ji.7](bob-cli-ji.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,7 +33,7 @@ mac: in the bob-mac-capture linked repo, add an Event note mode to the capture p
 | read-by | [agent:bob-cli-ji.7.1.land--8][1] | Verify parent phase deliverables before phase closeout | 3 |
 | read-by | [agent:research.40.cld][2] | Check phase progress and notes for guide accuracy | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.7.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.cld/README.md
 
 <!-- sase:referenced-by:end -->

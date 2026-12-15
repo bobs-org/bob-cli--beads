@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-g9](README.md) / bob-cli-g9.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.32.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.32.linker.w0.md) · **Assignee:** `bob-cli-g9.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.32.linker.w0` · **Assignee:** `bob-cli-g9.4` · **Size:** medium
 **Created:** 2026-11-02 15:55:43 EST · **Closed:** 2026-11-02 19:20:44 EST
 **Plan:** [202611/task\_decay\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_decay_ladder.md)
 
@@ -52,6 +52,6 @@ nav-keeps: count due WIP and Next keeps, ask "Why keep it in <rung>?" with the a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-g9.4][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-g9.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g9.4/README.md
 
 <!-- sase:referenced-by:end -->

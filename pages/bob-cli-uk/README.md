@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-uk
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7y.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7y.final.w0.md) · **Assignee:** `bob-cli-uk.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7y.final.w0` · **Assignee:** `bob-cli-uk.land`
 **Created:** 2026-12-05 12:34:59 EST · **Closed:** 2026-12-06 09:09:28 EST
 **Plan:** [202612/album\_choice\_descriptions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md)
 
@@ -51,7 +51,7 @@ Every album choice carries one short, plain-text description that says what qual
 | [bob-cli-uk.3](bob-cli-uk.3.md) | Capture completion and zsh menus carry descriptions | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.4](bob-cli-uk.4.md) | Plugin data layer: normalizers and report models keep descriptions | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.5](bob-cli-uk.5.md) | Stored track pages, chapters, and editions open with the definition | ✓ closed | medium | 2026-12-05 | 1 | 1 |
-| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ✓ closed | medium | 2026-12-05 | 1 | 0 |
+| [bob-cli-uk.6](bob-cli-uk.6.md) | Bob Mac Capture: the Record Card's vertical choice list | ✓ closed | medium | 2026-12-05 | 0 | 0 |
 | [bob-cli-uk.7](bob-cli-uk.7.md) | Track Card: the definition under the headword | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.8](bob-cli-uk.8.md) | Record Card \`=\` picker: two-line choice rows and the field rule | ✓ closed | small | 2026-12-05 | 1 | 1 |
 | [bob-cli-uk.9](bob-cli-uk.9.md) | Schema Card authoring, then bob requires a description on new choices | ✓ closed | medium | 2026-12-05 | 1 | 2 |
@@ -106,11 +106,10 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-uk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.3.md) | [bob-cli-uk.3](bob-cli-uk.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.4/README.md) | [bob-cli-uk.4](bob-cli-uk.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.5/README.md) | [bob-cli-uk.5](bob-cli-uk.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-uk.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.6.md) | [bob-cli-uk.6](bob-cli-uk.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-uk.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md) | [bob-cli-uk.7](bob-cli-uk.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md) | [bob-cli-uk.8](bob-cli-uk.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-uk.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md) | [bob-cli-uk.9](bob-cli-uk.9.md) | 2 |
-| [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.land.md) | [bob-cli-uk](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-uk.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.land.md) | [bob-cli-uk](README.md) | 2 |
 
 ## Commits
 
@@ -127,7 +126,6 @@ flowchart TD
 | bob-plugins | [`bob-plugins@942881f`](https://github.com/bobs-org/bob-plugins/commit/942881f54e7e5780cef83bef926c06de819583a8) | feat(track-card): show album choice descriptions on Track Cards | [bob-cli-uk.7](bob-cli-uk.7.md) | 2026-12-05 16:50:26 EST |
 | bob-cli | [`33ba75d`](https://github.com/bobs-org/bob-cli/commit/33ba75dabbc2fea5ae203eff3584c84a3579f094) | docs(memory): record album-choice policy and backfill gate | [bob-cli-uk.10](bob-cli-uk.10.md) | 2026-12-05 17:18:11 EST |
 | bob-cli | [`e6eafe5`](https://github.com/bobs-org/bob-cli/commit/e6eafe59b6f28d28587a6e43d3a2ccc7b46a9da7) | fix(albums): scrub invalid description sentinels from completion and name choice.set edits | [bob-cli-uk](README.md) | 2026-12-06 09:11:06 EST |
-| bob-plugins | [`bob-plugins@889af15`](https://github.com/bobs-org/bob-plugins/commit/889af153f518f9b777f3d1311fd613b00f56ef1b) | fix(track-ui): assert head-schema-at-field by Status row DOM, not text prefix | [bob-cli-uk](README.md) | 2026-12-06 09:12:08 EST |
 | bob-cli--plans | [`bob-cli--plans@bdf5fd7`](https://github.com/bobs-org/bob-cli--plans/commit/bdf5fd7b5e8d7bde9288ff9eaf5ef90a3906447c) | chore(plans): mark bob-cli-uk epic plan done | [bob-cli-uk](README.md) | 2026-12-06 09:12:57 EST |
 
 <!-- sase:referenced-by:start -->
@@ -142,10 +140,10 @@ flowchart TD
 | read-by | [agent:bob-cli-uk.9][4] | need epic plan scope | 1 |
 | read-by | [agent:bob-cli-ur.1--3][5] | Check the coordination note bead for existing work from this phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.8/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.9/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.8/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ur.1.md
 
 <!-- sase:referenced-by:end -->

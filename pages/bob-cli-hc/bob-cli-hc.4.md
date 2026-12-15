@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hc](README.md) / bob-cli-hc.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3c.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3c.linker.w0.md) · **Assignee:** `bob-cli-hc.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3c.linker.w0` · **Assignee:** `bob-cli-hc.4` · **Size:** medium
 **Created:** 2026-11-05 10:03:54 EST · **Closed:** 2026-11-05 12:21:54 EST
 **Plan:** [202611/offclock\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/offclock_types.md)
 
@@ -57,7 +57,7 @@ plugin-mirror: in the bob-plugins linked repo, teach bob-ledger-tools' `taskEffe
 | read-by | [agent:bob-cli-hc.4--4][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-hc.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hc.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hc.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hc.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
 
 <!-- sase:referenced-by:end -->

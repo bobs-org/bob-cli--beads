@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s1](README.md) / bob-cli-s1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ge](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ge.md) · **Assignee:** `bob-cli-s1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ge` · **Assignee:** `bob-cli-s1.1` · **Size:** medium
 **Created:** 2026-11-29 11:53:05 EST · **Closed:** 2026-11-29 12:26:26 EST
 **Plan:** [202611/prose\_summaries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md)
 
@@ -40,7 +40,9 @@ cli-model: add one summary helper for the frontmatter rules and the section-summ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s1.1][1] | Need remaining description, notes, and design file path | 4 |
+| read-by | [agent:bob-cli-s1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.land/README.md
 
 <!-- sase:referenced-by:end -->

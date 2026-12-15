@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-x2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.91.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.91.plan.md) · **Assignee:** `bob-cli-x2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.91.plan` · **Assignee:** `bob-cli-x2.land`
 **Created:** 2026-12-11 11:58:27 EST · **Closed:** 2026-12-11 15:35:13 EST
 **Plan:** [202612/agent\_signed\_record\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_signed_record_notes.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agent_signed_record_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_signed_record_notes.md
 
@@ -51,8 +51,8 @@ Also noted on bob-cli-x1 that the resolver now returns host-qualified names.
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-x2.1](bob-cli-x2.1.md) | Ledger Tools reads signed record-note leads | ✓ closed | small | 2026-12-11 | 1 | 1 |
-| [bob-cli-x2.2](bob-cli-x2.2.md) | Mac Capture previews render signed leads | ✓ closed | small | 2026-12-11 | 1 | 3 |
+| [bob-cli-x2.1](bob-cli-x2.1.md) | Ledger Tools reads signed record-note leads | ✓ closed | small | 2026-12-11 | 0 | 0 |
+| [bob-cli-x2.2](bob-cli-x2.2.md) | Mac Capture previews render signed leads | ✓ closed | small | 2026-12-11 | 0 | 0 |
 | [bob-cli-x2.3](bob-cli-x2.3.md) | bob-cli signer config, resolver, lead grammar, and records CLI | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [bob-cli-x2.4](bob-cli-x2.4.md) | bob-cli capture surfaces sign record notes | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [bob-cli-x2.5](bob-cli-x2.5.md) | Turn the feature on in Bryan's config | ✓ closed | small | 2026-12-11 | 1 | 2 |
@@ -82,8 +82,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-x2.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.1/README.md) | [bob-cli-x2.1](bob-cli-x2.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-x2.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-x2.2.md) | [bob-cli-x2.2](bob-cli-x2.2.md) | 3 |
 | [bbugyi200.apollo.bob-cli-x2.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.3/README.md) | [bob-cli-x2.3](bob-cli-x2.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x2.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md) | [bob-cli-x2.4](bob-cli-x2.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-x2.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.5/README.md) | [bob-cli-x2.5](bob-cli-x2.5.md) | 2 |
@@ -93,10 +91,6 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@25def3e`](https://github.com/bobs-org/bob-mac-capture/commit/25def3e797e61eb084f707dcaeb6c2bf6bf7e87c) | feat(capture): render signed record note leads | [bob-cli-x2.2](bob-cli-x2.2.md) | 2026-12-11 12:09:39 EST |
-| bob-plugins | [`bob-plugins@a71680b`](https://github.com/bobs-org/bob-plugins/commit/a71680b5c2704dc81f0a195a1f086c95c7ef3f40) | feat(record-links): read agent-signed italic stamp leads | [bob-cli-x2.1](bob-cli-x2.1.md) | 2026-12-11 12:18:07 EST |
-| bob-mac-capture | [`bob-mac-capture@0602b3e`](https://github.com/bobs-org/bob-mac-capture/commit/0602b3e62a0b0c240e4ffb486efc8801862a6945) | fix(capture): build signed record note previews | [bob-cli-x2.2](bob-cli-x2.2.md) | 2026-12-11 12:25:28 EST |
-| bob-mac-capture | [`bob-mac-capture@b2e9b35`](https://github.com/bobs-org/bob-mac-capture/commit/b2e9b35e9f5fdb543bd23d7d0ce1bdc462d2feed) | fix(capture): use shape style for actor lead | [bob-cli-x2.2](bob-cli-x2.2.md) | 2026-12-11 12:37:28 EST |
 | bob-cli | [`f3b20fd`](https://github.com/bobs-org/bob-cli/commit/f3b20fdc17bba32f9db1f877436fd04d64a1a960) | feat(records): sign dated record notes with the configured agent name | [bob-cli-x2.3](bob-cli-x2.3.md) | 2026-12-11 13:32:50 EST |
 | bob-cli | [`f969bc3`](https://github.com/bobs-org/bob-cli/commit/f969bc3bacb68f113b571a1608542a125d6f7930) | feat(capture): sign record notes with the configured agent name | [bob-cli-x2.4](bob-cli-x2.4.md) | 2026-12-11 14:38:46 EST |
 | bob-cli | [`7317229`](https://github.com/bobs-org/bob-cli/commit/73172297db6167b81e589312c80e26681d9c139e) | docs(config): match the agent name grammar to its 64-character limit | [bob-cli-x2.5](bob-cli-x2.5.md) | 2026-12-11 14:50:52 EST |
@@ -113,8 +107,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-x0.land][1] | Check x2 epic status | 2 |
 | read-by | [agent:bob-cli-x2.4][2] | Need epic context and notes | 1 |
+| read-by | [agent:bob-cli-x2.land][3] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x0.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-x2.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x0.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x2.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x2.land/README.md
 
 <!-- sase:referenced-by:end -->

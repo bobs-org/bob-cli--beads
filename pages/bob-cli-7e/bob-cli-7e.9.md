@@ -26,8 +26,14 @@ PROPOSED FOLLOW-UP: bob-cli-3o — Retire R8 legacy dependency readers so legacy
 - **Depends on:** [bob-cli-7e.6](bob-cli-7e.6.md) ✓ · ⧖ 2026-10-13
 - **Depends on:** [bob-cli-7e.8](bob-cli-7e.8.md) ✓ · ⧖ 2026-10-13
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-7e.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.9/README.md) | [bob-cli-7e.9](bob-cli-7e.9.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-7e.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -25,12 +25,6 @@ replay-and-evidence: pin the Rust repair, detect incomplete history, reuse immut
 
 - **Depends on:** [bob-cli-df.2.1.4.1](bob-cli-df.2.1.4.1.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.2.md) | [bob-cli-df.2.1.4.2](bob-cli-df.2.1.4.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

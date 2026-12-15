@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/ref_create_reread.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_create_reread.md
 
@@ -35,12 +35,6 @@ Descendants rechecked closed: phases .1-.5 and child epic .6 with phases .6.1-.6
 
 HEAD still 516d7b98 vs origin/master; no intervening commits. just check monitor eq3yv7874bfh exit 0. No epic-symbols for bob-cli-c9.3.1. just symvision recipe still absent. No new unrelated task. Deliberate non-goals unchanged. Ready to close this epic and then only delegated phase bob-cli-c9.3; leave bob-cli-c9 open.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-c9.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.3.1.land.md) | [bob-cli-c9.3.1](bob-cli-c9.3.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -53,6 +47,7 @@ HEAD still 516d7b98 vs origin/master; no intervening commits. just check monitor
 | read-by | [agent:bob-cli-c9.3.1.6.1][4] | Need inherited shared contract and validation requirements for this phase | 1 |
 | read-by | [agent:bob-cli-c9.3.1.6.4][5] | parent plan contract | 1 |
 | read-by | [agent:bob-cli-c9.3.1.6.land--1][6] | Need parent epic descendants, notes, linked plan, and landing readiness after child epic close | 2 |
+| read-by | [agent:bob-cli-c9.land][7] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.3.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.3.1.4/README.md
@@ -60,5 +55,6 @@ HEAD still 516d7b98 vs origin/master; no intervening commits. just check monitor
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.3.1.6.1/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.3.1.6.4/README.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.3.1.6.land.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 
 <!-- sase:referenced-by:end -->

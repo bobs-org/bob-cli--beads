@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/cabinet_count_thresholds.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_count_thresholds.md
 
@@ -147,6 +147,7 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rz.1][1] | Need parent epic scope, notes, and whether earlier work landed | 1 |
+| read-by | [agent:bob-cli-rz.land][2] | Decide bead_action for the land declaration | 3 |
 | read-by | [agent:bob-cli-rz.land--1][2] | Verify epic state before final keep (e2e still red, not closing) | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.1/README.md

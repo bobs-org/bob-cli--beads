@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bk](README.md) / bob-cli-bk.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.a9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.a9.md) · **Assignee:** `bob-cli-bk.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.a9` · **Assignee:** `bob-cli-bk.2` · **Size:** medium
 **Created:** 2026-10-24 14:00:27 EDT · **Closed:** 2026-10-24 16:32:14 EDT
 **Plan:** [202610/capture\_inbox\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_inbox_routing.md)
 
@@ -48,6 +48,6 @@ route-apply: `-i/--inbox-route` answers move candidates through the task-move en
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-bk.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bk.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bk.2/README.md
 
 <!-- sase:referenced-by:end -->

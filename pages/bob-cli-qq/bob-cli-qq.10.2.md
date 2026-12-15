@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq.10](bob-cli-qq.10.md) / bob-cli-qq.10.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.g7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.g7.md) · **Assignee:** `bob-cli-qq.10.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.g7` · **Assignee:** `bob-cli-qq.10.2` · **Size:** medium
 **Created:** 2026-11-27 09:12:20 EST · **Closed:** 2026-11-27 10:25:03 EST
 **Plan:** [202611/finish\_property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_property_card_cabinets.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:7316b0d305d801541fead234 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -59,8 +59,10 @@ reading-miss: in the 240c host, resolve a Reading surface from the live preview 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qq.10.2][1] | Need the phase scope, notes, and design file before remaining verification | 5 |
 | read-by | [agent:bob-cli-qq.10.4][2] | Acceptance phase needs the landed repair commits and notes | 1 |
+| read-by | [agent:bob-cli-qq.10.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.8](bob-cli-ji.8.md) / bob-cli-ji.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.land.md) · **Assignee:** `bob-cli-ji.8.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.land` · **Assignee:** `bob-cli-ji.8.1` · **Size:** medium
 **Created:** 2026-11-10 22:31:45 EST · **Closed:** 2026-11-10 23:03:45 EST
 **Plan:** [202611/finish\_private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_private_gcal_event_notes.md)
 
@@ -39,6 +39,6 @@ engine: fold private notes per account so a foreign note never hides this accoun
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ji.8.1][1] | Need notes and remaining work if any earlier agent left this open | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.1/README.md
 
 <!-- sase:referenced-by:end -->

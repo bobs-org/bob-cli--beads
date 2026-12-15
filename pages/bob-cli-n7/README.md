@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_triage_t4.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backlog_triage_t4.md
 
@@ -46,7 +46,7 @@ Prior close: 2026-11-18T23:11:31Z · done.
 | [bob-cli-n7.1](bob-cli-n7.1.md) | Make case-sensitive collision tests portable to macOS | ✓ closed | medium | 2026-11-18 | 1 | 1 |
 | [bob-cli-n7.2](bob-cli-n7.2.md) | Fix the macOS /var symlink path failures in note catalog and note goto | ✓ closed | medium | 2026-11-18 | 1 | 1 |
 | [bob-cli-n7.3](bob-cli-n7.3.md) | Make the detached-grandchild pipe-drain tests deterministic and portable | ✓ closed | medium | 2026-11-18 | 1 | 1 |
-| [bob-cli-n7.4](bob-cli-n7.4.md) | Gate the 200-link Live Preview budgets on CPU work | ✓ closed | medium | 2026-11-18 | 1 | 0 |
+| [bob-cli-n7.4](bob-cli-n7.4.md) | Gate the 200-link Live Preview budgets on CPU work | ✓ closed | medium | 2026-11-18 | 1 | 1 |
 
 ## Lineage
 
@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-n7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.1.md) | [bob-cli-n7.1](bob-cli-n7.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-n7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.2.md) | [bob-cli-n7.2](bob-cli-n7.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-n7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.3.md) | [bob-cli-n7.3](bob-cli-n7.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-n7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.4.md) | [bob-cli-n7.4](bob-cli-n7.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-n7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.4.md) | [bob-cli-n7.4](bob-cli-n7.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-n7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n7.land/README.md) | [bob-cli-n7](README.md) | 2 |
 
 ## Commits
@@ -83,6 +83,7 @@ flowchart TD
 | bob-cli | [`509d857`](https://github.com/bobs-org/bob-cli/commit/509d8572b50c753743ee5082d566e7c9adf342e5) | test(collision): normalize filesystem-sensitive cases for macOS | [bob-cli-n7.1](bob-cli-n7.1.md) | 2026-11-18 04:10:47 EST |
 | bob-cli | [`1f6cc7b`](https://github.com/bobs-org/bob-cli/commit/1f6cc7bedbeb6786202d9e003dad3b1cbccd4911) | fix(note-catalog): canonicalize library roots for symlinked vaults | [bob-cli-n7.2](bob-cli-n7.2.md) | 2026-11-18 07:55:27 EST |
 | bob-cli | [`f0857be`](https://github.com/bobs-org/bob-cli/commit/f0857be8a6d084b9e9548919b27178c1b3bb2511) | fix(subprocess): make detached-grandchild pipe-drain tests deterministic and portable | [bob-cli-n7.3](bob-cli-n7.3.md) | 2026-11-18 10:24:41 EST |
+| bob-plugins | [`bob-plugins@b2a6d2b`](https://github.com/bobs-org/bob-plugins/commit/b2a6d2bf56963702af02d45da362db0141c1295b) | test(perf): measure Live Preview budgets with CPU time | [bob-cli-n7.4](bob-cli-n7.4.md) | 2026-11-18 10:45:34 EST |
 | bob-cli | [`b73f4aa`](https://github.com/bobs-org/bob-cli/commit/b73f4aad53c2190f96224eb68483343fd901d4d0) | fix(n7): complete T4 exact macOS verification | [bob-cli-n7](README.md) | 2026-11-18 18:46:12 EST |
 | bob-cli--plans | [`bob-cli--plans@2f12bf1`](https://github.com/bobs-org/bob-cli--plans/commit/2f12bf1ee86357eb8c182cc1c5a7981e8654ea5a) | chore(plans): mark backlog\_triage\_t4 epic plan done | [bob-cli-n7](README.md) | 2026-11-19 04:57:29 EST |
 
@@ -92,6 +93,7 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-n7.land][1] | Need the epic scope, children, and linked plan file | 2 |
 | read-by | [agent:bob-cli-n7.land--a][1] | Re-read the completed T4 epic and confirm it has no parent | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n7.land.md

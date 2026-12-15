@@ -24,7 +24,7 @@ bank-title: new 248cb title mixin adopts the title slot with an emoji-splitting 
 ## Dependencies
 
 - **Depends on:** [bob-cli-q6.2](bob-cli-q6.2.md) ✓ · ⧖ 2026-11-25
-- **Blocks:** [bob-cli-q6.4](bob-cli-q6.4.md) ◐ · ⧖ 2026-11-25
+- **Blocks:** [bob-cli-q6.4](bob-cli-q6.4.md) ✓ · ⧖ 2026-11-25
 
 ## Agents
 
@@ -45,7 +45,11 @@ bank-title: new 248cb title mixin adopts the title slot with an emoji-splitting 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q6.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.6h.cld][2] | Determine which phases landed before epic cancel | 2 |
+| read-by | [agent:research.6h.gem][3] | Audit landed vs unfinished work for canceled epics pl and q6 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
 
 <!-- sase:referenced-by:end -->

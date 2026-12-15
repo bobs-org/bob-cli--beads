@@ -41,7 +41,9 @@ docs-mount-index: stop bob-docs calling an untracked, gitignored mount index.md 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-r7.2--2][1] | Inspect assigned bead status, notes, and close vs keep | 1 |
+| read-by | [agent:bob-cli-r7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r7.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r7.land.md
 
 <!-- sase:referenced-by:end -->

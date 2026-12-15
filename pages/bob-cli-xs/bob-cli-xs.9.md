@@ -47,13 +47,7 @@ Known limits
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@7f879b3`](https://github.com/bobs-org/bob-plugins/commit/7f879b37267fcef95aeeb97a1f11ed8a58478170) | feat(ledger-tools): bind an album to a prose note from its editor | [bob-cli-xs.9](bob-cli-xs.9.md) | 2026-12-13 22:17:37 EST |
+| [bbugyi200.athena.bob-cli-xs.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.9/README.md) | [bob-cli-xs.9](bob-cli-xs.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

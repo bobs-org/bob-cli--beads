@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-db
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ar.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ar.w0.md) · **Assignee:** `bob-cli-db.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ar.w0` · **Assignee:** `bob-cli-db.land`
 **Created:** 2026-10-27 17:11:11 EDT · **Closed:** 2026-10-28 06:47:55 EDT
 **Plan:** [202610/write\_theme\_and\_job\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/write_theme_and_job_split.md)
 
@@ -25,7 +25,7 @@
 | related | [bead:bob-cli-dc][2] | Landing found the same byte-loss pattern in the older rename path; db repair owns split only |
 | related | [bead:bob-cli-de][3] | Catalog row added by closed db landing commit 0a896a45; CLI assertion missed |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/write_theme_and_job_split.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-dc/README.md
@@ -58,7 +58,7 @@ Prior close: 2026-10-27T22:54:53Z · done.
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-db.1](bob-cli-db.1.md) | \`bob themes split\` and the reappearance fix | ✓ closed | medium | 2026-10-27 | 1 | 1 |
-| [bob-cli-db.2](bob-cli-db.2.md) | Split the live JOB blocks and add WRITE | ✓ closed | small | 2026-10-27 | 1 | 0 |
+| [bob-cli-db.2](bob-cli-db.2.md) | Split the live JOB blocks and add WRITE | ✓ closed | small | 2026-10-27 | 0 | 0 |
 
 ## Lineage
 
@@ -77,7 +77,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-db.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-db.1/README.md) | [bob-cli-db.1](bob-cli-db.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-db.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-db.2/README.md) | [bob-cli-db.2](bob-cli-db.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-db.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-db.land/README.md) | [bob-cli-db](README.md) | 3 |
 
 ## Commits
@@ -96,9 +95,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-da.4.1.land--1][1] | Preserve the existing unrelated just check failure and confirm it is tracked on bob-cli-db without duplicating it | 1 |
-| read-by | [agent:bob-cli-dd.3][2] | Need db split repair scope to avoid overlap | 1 |
+| read-by | [agent:bob-cli-db.land][2] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-dd.3][3] | Need db split repair scope to avoid overlap | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-da.4.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dd.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-da.4.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-db.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dd.3/README.md
 
 <!-- sase:referenced-by:end -->

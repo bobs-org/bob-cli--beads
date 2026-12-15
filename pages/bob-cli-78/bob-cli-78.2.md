@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-78](README.md) / bob-cli-78.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.71](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.71.md) · **Assignee:** `bob-cli-78.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.71` · **Assignee:** `bob-cli-78.2` · **Size:** medium
 **Created:** 2026-10-13 03:14:27 EDT · **Closed:** 2026-10-13 04:52:12 EDT
 **Plan:** [202610/subproject\_cascade.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/subproject_cascade.md)
 
@@ -27,7 +27,7 @@ PROPOSED FOLLOW-UP: Update glossary:project-task to describe inherited sub-proje
 - **Depends on:** [bob-cli-78.1](bob-cli-78.1.md) ✓ · ⧖ 2026-10-13
 - **Blocks:** [bob-cli-78.3](bob-cli-78.3.md) ✓ · ⧖ 2026-10-13
 - **Blocks:** [bob-cli-78.4](bob-cli-78.4.md) ✓ · ⧖ 2026-10-13
-- **Blocks:** [bob-cli-78.8](bob-cli-78.8.md) ◐ · ⧖ 2026-10-13
+- **Blocks:** [bob-cli-78.8](bob-cli-78.8.md) ✓ · ⧖ 2026-10-13
 
 ## Agents
 
@@ -49,6 +49,6 @@ PROPOSED FOLLOW-UP: Update glossary:project-task to describe inherited sub-proje
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-78.2--1][1] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-78.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-78.2.md
 
 <!-- sase:referenced-by:end -->

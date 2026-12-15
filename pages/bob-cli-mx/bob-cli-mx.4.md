@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mx](README.md) / bob-cli-mx.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.es](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.es.md) · **Assignee:** `bob-cli-mx.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.es` · **Assignee:** `bob-cli-mx.4` · **Size:** medium
 **Created:** 2026-11-17 17:59:53 EST · **Closed:** 2026-11-17 21:12:55 EST
 **Plan:** [202611/mac\_walk\_attention\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_walk_attention_marks.md)
 
@@ -28,7 +28,7 @@ mac-walks-core: decode `bob walks --format json` on its own process lane, add th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-mx.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mx.4.md) | [bob-cli-mx.4](bob-cli-mx.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-mx.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mx.4/README.md) | [bob-cli-mx.4](bob-cli-mx.4.md) | 1 |
 
 ## Commits
 
@@ -43,7 +43,9 @@ mac-walks-core: decode `bob walks --format json` on its own process lane, add th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mx.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-mx.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mx.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mx.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mx.land/README.md
 
 <!-- sase:referenced-by:end -->

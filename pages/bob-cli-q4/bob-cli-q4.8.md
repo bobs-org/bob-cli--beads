@@ -31,12 +31,6 @@ Follow-up dispositions from the child lander: cycler Notes and frees-mark flakes
 - **Depends on:** [bob-cli-q4.3](bob-cli-q4.3.md) ✓ · ⧖ 2026-11-25
 - **Blocks:** [bob-cli-q4.9](bob-cli-q4.9.md) ✓ · ⧖ 2026-11-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q4.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q4.8.md) | [bob-cli-q4.8](bob-cli-q4.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-yg][2] | The epic that stamps closed_at with the draft minute, which exposed the Work Log stamp mismatch |
 | related | [bead:bob-cli-yh][3] | Its phase 3 reproduced this pre-existing bug and pinned the cancel-label cascade bytes |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_close_writers.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-yg/README.md
@@ -54,8 +54,10 @@ Every witnessed same-day Rust close writes `[closed_at:: YYYY-MM-DDTHH:MM]` besi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.10.1.3][1] | Need the epic context and sibling phases | 1 |
 | read-by | [agent:bob-cli-y6.10.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-y6.land][3] | Need nested child epic scope, children, and landing notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

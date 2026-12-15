@@ -41,7 +41,9 @@ recovery: move the sync recovery evidence to host-local state, make its replay i
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-in.2][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-in.land--1][2] | Need recovery-phase notes before nested landing closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-in.land.md
 
 <!-- sase:referenced-by:end -->

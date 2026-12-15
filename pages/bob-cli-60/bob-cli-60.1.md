@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-60](README.md) / bob-cli-60.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.61.w1.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.61.w1.f0.md) · **Assignee:** `bob-cli-60.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.61.w1.f0` · **Assignee:** `bob-cli-60.1` · **Size:** medium
 **Created:** 2026-10-09 14:20:00 EDT · **Closed:** 2026-10-09 14:25:46 EDT
 **Plan:** [202610/mac\_capture\_auto\_comma\_land.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_capture_auto_comma_land.md)
 
@@ -23,7 +23,13 @@ land-assist: cherry-pick PR #4 (3842ee9) without committing onto fresh master, r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-60.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-60.1/README.md) | [bob-cli-60.1](bob-cli-60.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-60.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-60.1/README.md) | [bob-cli-60.1](bob-cli-60.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8c10d52`](https://github.com/bobs-org/bob-mac-capture/commit/8c10d52c3f30fbc87aa993050b85ce4530aa3304) | feat(close): auto-insert commas between close task numbers | [bob-cli-60.1](bob-cli-60.1.md) | 2026-10-09 14:28:52 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -33,6 +39,6 @@ land-assist: cherry-pick PR #4 (3842ee9) without committing onto fresh master, r
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-60.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-60.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-60.1/README.md
 
 <!-- sase:referenced-by:end -->

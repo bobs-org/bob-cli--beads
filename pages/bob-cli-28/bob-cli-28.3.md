@@ -31,3 +31,15 @@ editor-contract: expose the `pomodoro_link` mode, `^` spans, needs and diagnosti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a819093`](https://github.com/bobs-org/bob-cli/commit/a81909326b42061370d27c1ec9ded5221866f93c) | feat(capture): solo pomodoro links for existing tasks | [bob-cli-28.3](bob-cli-28.3.md) | 2026-09-27 12:20:55 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-28.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-28.3/README.md
+
+<!-- sase:referenced-by:end -->

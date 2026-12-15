@@ -24,12 +24,6 @@ mac-wake-notice: the notifier claim file, snooze-woken receipt observer, pure pr
 - **Depends on:** [bob-cli-q5.7](bob-cli-q5.7.md) ✓ · ⧖ 2026-11-25
 - **Blocks:** [bob-cli-q5.9](bob-cli-q5.9.md) ✓ · ⧖ 2026-11-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.8.md) | [bob-cli-q5.8](bob-cli-q5.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

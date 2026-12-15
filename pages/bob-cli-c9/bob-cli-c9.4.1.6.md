@@ -41,7 +41,9 @@ web: connect article, saved-HTML, PDF-URL, and arXiv capture to the same staged 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-c9.4.1.6][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-c9.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 
 <!-- sase:referenced-by:end -->

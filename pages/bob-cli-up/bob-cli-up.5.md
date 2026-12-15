@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-up](README.md) / bob-cli-up.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.hu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.hu.md) · **Assignee:** `bob-cli-up.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.hu` · **Assignee:** `bob-cli-up.5` · **Size:** small
 **Created:** 2026-12-05 18:29:40 EST · **Closed:** 2026-12-06 02:52:11 EST
 **Plan:** [202612/printed\_outlines.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/printed_outlines.md)
 
@@ -36,9 +36,3 @@ print_acceptance: render album, track (parent, leaf, other field), and record ed
 ## Dependencies
 
 - **Depends on:** [bob-cli-up.4](bob-cli-up.4.md) ✓ · ⧖ 2026-12-05
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-up.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.5/README.md) | [bob-cli-up.5](bob-cli-up.5.md) | 0 |

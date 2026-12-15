@@ -24,12 +24,6 @@ blog-import: add tools/blog_import, a deterministic converter with a word-token 
 - **Depends on:** [bob-cli-vb.2](bob-cli-vb.2.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vb.4](bob-cli-vb.4.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.3/README.md) | [bob-cli-vb.3](bob-cli-vb.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

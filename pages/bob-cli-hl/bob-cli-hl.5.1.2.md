@@ -41,7 +41,9 @@ editor: add a distinct merge-in source picker role, Bob-authored continuations a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hl.5.1.2--1][1] | Need the phase scope, design file, notes, and authorized epic decisions for CI failure triage | 1 |
+| read-by | [agent:bob-cli-hl.land][2] | Need the child scope and notes to collect PROPOSED FOLLOW-UP entries | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

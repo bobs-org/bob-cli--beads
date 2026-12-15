@@ -34,3 +34,17 @@ cancel-docs: document the gesture, the written shape, and its side effects in do
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f7d9c58`](https://github.com/bobs-org/bob-cli/commit/f7d9c58dff9bc16c8510e74f557d100ef09285e1) | docs(cancel): document the cancel gesture and Cancel Log (bob-cli-2w.4) | [bob-cli-2w.4](bob-cli-2w.4.md) | 2026-09-30 14:27:35 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2w.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-2w.land][2] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2w.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2w.land/README.md
+
+<!-- sase:referenced-by:end -->

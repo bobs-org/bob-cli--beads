@@ -18,7 +18,7 @@
 | related | file:explicit:0c22af796820864312c80144 | attached via sase artifact create --bead |
 | related | file:explicit:e56c77e214c8e923a7bb318b | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-pt/README.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-pu/README.md
@@ -67,7 +67,9 @@ mac-diamonds: one SwiftUI requirement mark drawn from bob's state in the live pr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pq.6--3][1] | Restore exact phase scope and prior baseline failure evidence | 1 |
+| read-by | [agent:bob-cli-pq.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pq.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.land/README.md
 
 <!-- sase:referenced-by:end -->

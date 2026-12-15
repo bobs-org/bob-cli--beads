@@ -39,8 +39,10 @@ coordination: make every Gmail read latch auth aborts and give-ups in one inject
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-in.1--1][1] | Need current phase status, notes, and whether close already landed | 1 |
 | read-by | [agent:bob-cli-in.2][2] | Check what coordination phase landed to avoid redoing | 1 |
+| read-by | [agent:bob-cli-in.land--1][3] | Need phase notes and close state before nested landing closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-in.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-in.land.md
 
 <!-- sase:referenced-by:end -->

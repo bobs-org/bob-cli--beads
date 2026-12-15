@@ -14,10 +14,14 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/pdf_callouts.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-u0][2] | Epic whose phase tt.2 (617149f80) changed the projected callout shape without refreshing these goldens |
+| related | [bead:bob-cli-u1][3] | Closed epic introduced the callout test and helper in 4f48b769 |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/pdf_callouts.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-u0/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-u1/README.md
 
 <!-- sase:links:end -->
 
@@ -75,7 +79,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tt.1][1] | epic scope | 1 |
+| read-by | [agent:bob-cli-tu.land][2] | Determine whether the new callout flake is still owned by an active epic | 1 |
+| read-by | [agent:bob-cli-tv.land][3] | Read tt land note about pre-existing goldens | 3 |
+| read-by | [agent:bob-cli-uj.land][4] | Check whether pandoc alerts epic is active | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tt.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tv.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
 
 <!-- sase:referenced-by:end -->

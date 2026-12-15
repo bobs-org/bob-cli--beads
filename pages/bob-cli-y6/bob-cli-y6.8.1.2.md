@@ -27,14 +27,13 @@ minute-rendered-views: fold valid companions in reading view (exact source line)
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1b83084`](https://github.com/bobs-org/bob-cli/commit/1b83084ed42ca345b01116794f508c7a4caa5c6c) | docs(date-marks): pin minute carriers in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:22:51 EST |
-| bob-plugins | [`bob-plugins@c6915da`](https://github.com/bobs-org/bob-plugins/commit/c6915da76057a3dd9aff9729f1fcbaf9bdb902cf) | feat(ledger-tools): show minute companions in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:23:41 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,9 +44,11 @@ minute-rendered-views: fold valid companions in reading view (exact source line)
 | read-by | [agent:bob-cli-y6.8.1.1][1] | Check sibling phase status and notes | 1 |
 | read-by | [agent:bob-cli-y6.8.1.2][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y6.8.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-y6.land][4] | Need grandchild phase notes to confirm follow-up triage | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

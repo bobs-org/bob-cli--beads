@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-eq](README.md) / bob-cli-eq.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b5.md) · **Assignee:** `bob-cli-eq.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b5` · **Assignee:** `bob-cli-eq.2` · **Size:** small
 **Created:** 2026-10-30 16:10:20 EDT · **Closed:** 2026-10-30 16:26:19 EDT
 **Plan:** [202610/obsidian\_task\_wikilinks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/obsidian_task_wikilinks.md)
 
@@ -43,6 +43,6 @@ trigger: pure (( token detection for Markdown notes, its note-only exclusions, a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-eq.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-eq.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-eq.2/README.md
 
 <!-- sase:referenced-by:end -->

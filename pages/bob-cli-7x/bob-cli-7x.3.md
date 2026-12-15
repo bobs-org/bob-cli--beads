@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7x](README.md) / bob-cli-7x.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1k.linker.w0.md) · **Assignee:** `bob-cli-7x.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1k.linker.w0` · **Assignee:** `bob-cli-7x.3` · **Size:** medium
 **Created:** 2026-10-15 15:25:59 EDT · **Closed:** 2026-10-15 16:47:25 EDT
 **Plan:** [202610/bob\_ref\_rename.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_ref_rename.md)
 
@@ -41,6 +41,6 @@ rename-plan: in bob-cli, register `bob ref rename` in the Library help group wit
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7x.3--3][1] | Need the phase scope and design file before closing after verification | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7x.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7x.3.md
 
 <!-- sase:referenced-by:end -->

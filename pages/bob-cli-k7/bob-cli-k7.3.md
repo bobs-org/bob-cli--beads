@@ -41,7 +41,9 @@ mark-contract: in bob-cli docs, add docs/keep-moving-marks.md (the authoritative
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k7.3][1] | Need the phase scope, design file, and prior work notes before implementation | 2 |
+| read-by | [agent:bob-cli-k7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.land/README.md
 
 <!-- sase:referenced-by:end -->

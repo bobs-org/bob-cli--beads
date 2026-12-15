@@ -17,7 +17,7 @@
 | related | [bead:bob-cli-ja][2] | The j6 epic introduced the . -> & and ; -> * fallbacks; ir.land recorded this as DISCOVERED ISSUE note #3 on it |
 | related | [bead:bob-cli-jb][3] | Failed in the j6 landing gate on a tree identical to a passing master run; j6.2 does not change the = path |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/dot_semicolon_modifier_aliases.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ja/README.md
@@ -96,11 +96,14 @@ flowchart TD
 | read-by | [agent:1al--code][1] | Implement mac_add_to_build_fix plan: check newer notes on ownership | 1 |
 | read-by | [agent:bob-cli-j6.1][2] | epic context | 1 |
 | read-by | [agent:bob-cli-j6.land--1][3] | Re-read the landing epic and all attached notes before closeout | 1 |
-| read-by | [agent:research.3x.final][4] | Check whether the in-progress . / ; alias epic affects notebook alias recommendations | 1 |
+| read-by | [agent:bob-cli-j6.land--2][3] | Confirm bob-cli-j6 has no parent after closing | 4 |
+| read-by | [agent:bob-cli-j9.4][4] | Need to build on the landed ampersand and asterisk alias escape work as required by the picker phase | 1 |
+| read-by | [agent:research.3x.final][5] | Check whether the in-progress . / ; alias epic affects notebook alias recommendations | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1al.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j6.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j6.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3x.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j9.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3x.final/README.md
 
 <!-- sase:referenced-by:end -->

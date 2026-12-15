@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr.2.1](bob-cli-kr.2.1.md) / bob-cli-kr.2.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-kr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.2.md) · **Assignee:** `bob-cli-kr.2.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-kr.2` · **Assignee:** `bob-cli-kr.2.1.3` · **Size:** medium
 **Created:** 2026-11-12 07:56:42 EST · **Closed:** 2026-11-12 11:30:59 EST
 **Plan:** [202611/album\_schema\_writer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_writer.md)
 
@@ -41,8 +41,10 @@ schema-command: expose albums update through the CLI and completion, integrate t
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.2.1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:1cv--1][1] | Review nested writer epic closeout and all descendant notes | 2 |
+| read-by | [agent:bob-cli-kr.2.1.3][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-kr.2.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

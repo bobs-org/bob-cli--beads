@@ -18,7 +18,7 @@
 | related | file:explicit:40043e68d7042d82a2439055 | attached via sase artifact create --bead |
 | related | file:explicit:9d4d95d992913e20d1fbc473 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/vim_yank_flash.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-kk/README.md
@@ -102,11 +102,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kb.1][1] | Need epic DECISIONS and scope | 1 |
-| read-by | [agent:bob-cli-kd.6.1.land][2] | Check whether it owns the validation.md missing vim-yank-flash page failure | 2 |
-| read-by | [agent:bob-cli-kd.land][3] | Triage bob-cli-kd follow-ups against existing beads | 1 |
+| read-by | [agent:bob-cli-kb.land--2][2] | Need full notes for closeout | 4 |
+| read-by | [agent:bob-cli-kd.6.1.land][3] | Check whether it owns the validation.md missing vim-yank-flash page failure | 2 |
+| read-by | [agent:bob-cli-kd.land][4] | Triage bob-cli-kd follow-ups against existing beads | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kb.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kb.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e7](README.md) / bob-cli-e7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b3.md) · **Assignee:** `bob-cli-e7.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b3` · **Assignee:** `bob-cli-e7.3` · **Size:** medium
 **Created:** 2026-10-29 17:02:45 EDT · **Closed:** 2026-10-29 19:02:37 EDT
 **Plan:** [202610/wikilink\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/wikilink_task_picker.md)
 
@@ -41,6 +41,6 @@ mac-picker: in bob-mac-capture, add the `.wikilinkTask` picker source that decod
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e7.3][1] | check full description and notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e7.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e7.3/README.md
 
 <!-- sase:referenced-by:end -->

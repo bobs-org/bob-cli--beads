@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-uk](README.md) / bob-cli-uk.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7y.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7y.final.w0.md) · **Assignee:** `bob-cli-uk.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7y.final.w0` · **Assignee:** `bob-cli-uk.3` · **Size:** small
 **Created:** 2026-12-05 12:35:00 EST · **Closed:** 2026-12-05 15:02:37 EST
 **Plan:** [202612/album\_choice\_descriptions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md)
 
@@ -42,6 +42,6 @@ completion_payloads: add `description`, `depth`, and `record.field_description` 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uk.3--1][1] | Need to continue phase, inspect scope and prior notes after monitored test failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uk.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uk.3.md
 
 <!-- sase:referenced-by:end -->

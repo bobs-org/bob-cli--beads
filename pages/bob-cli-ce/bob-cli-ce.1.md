@@ -18,9 +18,3 @@ vault-prep: turn all 16 recursive `nmap … :bob_*<CR>` lines in the vault vimrc
 ## Dependencies
 
 - **Blocks:** [bob-cli-ce.9](bob-cli-ce.9.md) ✓ · ⧖ 2026-10-26
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ce.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ce.1/README.md) | [bob-cli-ce.1](bob-cli-ce.1.md) | 0 |

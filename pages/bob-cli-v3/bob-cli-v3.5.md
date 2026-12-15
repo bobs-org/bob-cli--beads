@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-v3](README.md) / bob-cli-v3.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.84.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.84.final.w0.md) · **Assignee:** `bob-cli-v3.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.84.final.w0` · **Assignee:** `bob-cli-v3.5` · **Size:** medium
 **Created:** 2026-12-06 13:55:53 EST · **Closed:** 2026-12-06 17:34:46 EST
 **Plan:** [202612/empty\_gap\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md)
 
@@ -22,18 +22,6 @@ plugin-keys: route Ctrl+Enter on a ## Gaps row through task-status-cycler to the
 - **Depends on:** [bob-cli-v3.4](bob-cli-v3.4.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v3.7](bob-cli-v3.7.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-v3.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md) | [bob-cli-v3.5](bob-cli-v3.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@62be652`](https://github.com/bobs-org/bob-plugins/commit/62be6526e97d23daf115a1dd13272d26cf0373ce) | feat(gap-notes): claim gap rows via card API, picker, and Ctrl+Enter | [bob-cli-v3.5](bob-cli-v3.5.md) | 2026-12-06 17:35:54 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,6 +30,6 @@ plugin-keys: route Ctrl+Enter on a ## Gaps row through task-status-cycler to the
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-v3.5][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v3.5/README.md
 
 <!-- sase:referenced-by:end -->

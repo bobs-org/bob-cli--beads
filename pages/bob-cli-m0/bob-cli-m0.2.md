@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-m0](README.md) / bob-cli-m0.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e9.md) · **Assignee:** `bob-cli-m0.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e9` · **Assignee:** `bob-cli-m0.2` · **Size:** medium
 **Created:** 2026-11-15 20:01:48 EST · **Closed:** 2026-11-16 05:51:15 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_window\_prefix.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md)
 
@@ -22,12 +22,6 @@ model: add Obsidian-free fragments that turn a layout snapshot into focus/move/s
 - **Blocks:** [bob-cli-m0.3](bob-cli-m0.3.md) ✓ · ⧖ 2026-11-15
 - **Blocks:** [bob-cli-m0.4](bob-cli-m0.4.md) ✓ · ⧖ 2026-11-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-m0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-m0.2.md) | [bob-cli-m0.2](bob-cli-m0.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -37,7 +31,7 @@ model: add Obsidian-free fragments that turn a layout snapshot into focus/move/s
 | read-by | [agent:bob-cli-m0.2--1][1] | Need the phase scope and recorded remaining work after the gate answer | 2 |
 | read-by | [agent:bob-cli-m0.6][2] | Need model phase notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-m0.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-m0.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.6/README.md
 
 <!-- sase:referenced-by:end -->

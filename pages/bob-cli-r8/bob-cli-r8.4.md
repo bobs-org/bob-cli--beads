@@ -38,7 +38,11 @@ wikilink-cold-chunk: make the block-id-prompt task-wikilink cold-build 16 ms chu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-r8.4][1] | Need DECISIONS, design file, and notes | 3 |
+| read-by | [agent:bob-cli-r8.land][2] | Need every child note without truncation | 2 |
+| read-by | [agent:bob-cli-rc.1--1][3] | Check the known snooze fixture failure reference for its existing tracker | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-r8.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r8.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rc.1.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf](README.md) / bob-cli-pf.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5v.linker.w0.md) · **Assignee:** `bob-cli-pf.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5v.linker.w0` · **Assignee:** `bob-cli-pf.2` · **Size:** large
 **Created:** 2026-11-22 14:35:12 EST · **Closed:** 2026-11-22 22:53:14 EST
 **Plan:** [202611/card\_owned\_frontmatter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/card_owned_frontmatter.md)
 
@@ -23,22 +23,18 @@ just check exit 0; focused CLI props 18 passed including lock-wait replan; just 
 
 - **Blocks:** [bob-cli-pf.4](bob-cli-pf.4.md) ✓ · ⧖ 2026-11-22
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-pf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.2.md) | [bob-cli-pf.2](bob-cli-pf.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:fx][1] | Timeline of pf phase closures for pl gate research | 1 |
-| read-by | [agent:research.5y.cld][2] | Check props-cli phase status and whether role-table audit covers area/project keys | 1 |
+| read-by | [agent:bob-cli-pf.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:fx][2] | Timeline of pf phase closures for pl gate research | 1 |
+| read-by | [agent:research.5y.cld][3] | Check props-cli phase status and whether role-table audit covers area/project keys | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.5y.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5y.cld/README.md
 
 <!-- sase:referenced-by:end -->

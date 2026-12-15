@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fn](README.md) / bob-cli-fn.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c1.md) · **Assignee:** `bob-cli-fn.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c1` · **Assignee:** `bob-cli-fn.1` · **Size:** medium
 **Created:** 2026-11-01 23:41:34 EST · **Closed:** 2026-11-02 02:55:47 EST
 **Plan:** [202611/capture\_route\_lists.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_route_lists.md)
 
@@ -49,6 +49,6 @@ list-capture: split list headers into one capture item per bullet (zero-copy sli
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fn.1][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fn.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fn.1/README.md
 
 <!-- sase:referenced-by:end -->

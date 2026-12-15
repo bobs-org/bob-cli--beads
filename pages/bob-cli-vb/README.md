@@ -33,12 +33,12 @@ Once Bryan finishes ~/bob/sase_blog_contents.md, publishing it is mechanical: on
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-vb.1](bob-cli-vb.1.md) | Retire old posts and remove July-slug couplings | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.2](bob-cli-vb.2.md) | Blog configuration and frozen-essay guards | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.3](bob-cli-vb.3.md) | Fail-closed vault-to-post converter and recipes | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.4](bob-cli-vb.4.md) | Post card, portable mirror, and live verification | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.5](bob-cli-vb.5.md) | Fire drill, live checks, and GitHub launch settings | ✓ closed | small | 2026-12-06 | 1 | 0 |
-| [bob-cli-vb.6](bob-cli-vb.6.md) | Vault launch checklist project | ✓ closed | small | 2026-12-06 | 1 | 0 |
+| [bob-cli-vb.1](bob-cli-vb.1.md) | Retire old posts and remove July-slug couplings | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-vb.2](bob-cli-vb.2.md) | Blog configuration and frozen-essay guards | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-vb.3](bob-cli-vb.3.md) | Fail-closed vault-to-post converter and recipes | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-vb.4](bob-cli-vb.4.md) | Post card, portable mirror, and live verification | ✓ closed | medium | 2026-12-06 | 0 | 0 |
+| [bob-cli-vb.5](bob-cli-vb.5.md) | Fire drill, live checks, and GitHub launch settings | ✓ closed | small | 2026-12-06 | 0 | 0 |
+| [bob-cli-vb.6](bob-cli-vb.6.md) | Vault launch checklist project | ✓ closed | small | 2026-12-06 | 0 | 0 |
 
 ## Lineage
 
@@ -67,12 +67,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.1/README.md) | [bob-cli-vb.1](bob-cli-vb.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.2.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.3/README.md) | [bob-cli-vb.3](bob-cli-vb.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.4/README.md) | [bob-cli-vb.4](bob-cli-vb.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.5.md) | [bob-cli-vb.5](bob-cli-vb.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-vb.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.6/README.md) | [bob-cli-vb.6](bob-cli-vb.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-vb.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.land.md) | [bob-cli-vb](README.md) | 1 |
 
 ## Commits

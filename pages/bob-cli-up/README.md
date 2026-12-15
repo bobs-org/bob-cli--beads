@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-up
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.hu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.hu.md) · **Assignee:** `bob-cli-up.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.hu` · **Assignee:** `bob-cli-up.land`
 **Created:** 2026-12-05 18:29:40 EST · **Closed:** 2026-12-06 04:51:08 EST
 **Plan:** [202612/printed\_outlines.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/printed_outlines.md)
 
@@ -59,7 +59,7 @@ Follow-ups: see the LAND TRIAGE note (bob-cli-ul +1, bob-cli-uq filed, bob-cli-u
 | [bob-cli-up.2](bob-cli-up.2.md) | Nested print: depth-aware openers, records, Contents, bookmarks, kickers, and subtree \`-S\` | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-up.3](bob-cli-up.3.md) | Described print: styled ledes, Contents abstracts and rule, and the Key | ✓ closed | medium | 2026-12-05 | 1 | 1 |
 | [bob-cli-up.4](bob-cli-up.4.md) | Track editions: \`bob ref create \<track\>\` prints the chapter from source records | ✓ closed | medium | 2026-12-05 | 1 | 2 |
-| [bob-cli-up.5](bob-cli-up.5.md) | Acceptance: real renders on a scratch vault, visual review, and hand-off | ✓ closed | small | 2026-12-05 | 1 | 0 |
+| [bob-cli-up.5](bob-cli-up.5.md) | Acceptance: real renders on a scratch vault, visual review, and hand-off | ✓ closed | small | 2026-12-05 | 0 | 0 |
 
 ## Lineage
 
@@ -90,7 +90,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-up.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.2/README.md) | [bob-cli-up.2](bob-cli-up.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-up.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md) | [bob-cli-up.3](bob-cli-up.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-up.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.4.md) | [bob-cli-up.4](bob-cli-up.4.md) | 2 |
-| [bbugyi200.apollo.bob-cli-up.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.5/README.md) | [bob-cli-up.5](bob-cli-up.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-up.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-up.land.md) | [bob-cli-up](README.md) | 2 |
 
 ## Commits
@@ -113,6 +112,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-up.3][1] | epic status and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-up.3/README.md
 
 <!-- sase:referenced-by:end -->

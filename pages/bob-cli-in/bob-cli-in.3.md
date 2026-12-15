@@ -40,8 +40,10 @@ acceptance: add the missing tests/gmail_sync.rs composition coverage, including 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-in.2][1] | Check sibling phase status to avoid overlap | 1 |
 | read-by | [agent:bob-cli-in.3][2] | Final review of phase status and notes before closing verified acceptance work | 3 |
+| read-by | [agent:bob-cli-in.land--1][3] | Need acceptance-phase notes before nested landing closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-in.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-in.land.md
 
 <!-- sase:referenced-by:end -->

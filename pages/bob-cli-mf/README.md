@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-mf
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.51.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.51.linker.w0.md) · **Assignee:** `bob-cli-mf.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.51.linker.w0` · **Assignee:** `bob-cli-mf.land`
 **Created:** 2026-11-16 15:38:38 EST · **Closed:** 2026-11-17 05:01:56 EST
 **Plan:** [202611/schema\_editor\_arrange\_and\_emoji.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_editor_arrange_and_emoji.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/schema_editor_arrange_and_emoji.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-mp][2] | improves the suggestForLabel ranking behind the Emoji Slot panel that bob-cli-mf shipped |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_editor_arrange_and_emoji.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-mp/README.md
 
 <!-- sase:links:end -->
 
@@ -69,7 +71,7 @@ No --epic-symbol entries. No parent bead.
 | [bob-cli-mf.3](bob-cli-mf.3.md) | bob-emoji search upgrades and api v1 | ✓ closed | medium | 2026-11-16 | 1 | 1 |
 | [bob-cli-mf.4](bob-cli-mf.4.md) | Album Schema Card visual refresh and region painting | ✓ closed | medium | 2026-11-16 | 1 | 1 |
 | [bob-cli-mf.5](bob-cli-mf.5.md) | Album arrangement editing and one-envelope save | ✓ closed | medium | 2026-11-16 | 1 | 1 |
-| [bob-cli-mf.6](bob-cli-mf.6.md) | Shared Emoji Slot in the album card | ✓ closed | medium | 2026-11-16 | 1 | 0 |
+| [bob-cli-mf.6](bob-cli-mf.6.md) | Shared Emoji Slot in the album card | ✓ closed | medium | 2026-11-16 | 0 | 0 |
 | [bob-cli-mf.7](bob-cli-mf.7.md) | Add-and-place ghosts and pointer drag | ✓ closed | medium | 2026-11-16 | 1 | 1 |
 | [bob-cli-mf.8](bob-cli-mf.8.md) | Bank setup card arrangement parity | ✓ closed | medium | 2026-11-16 | 1 | 1 |
 | [bob-cli-mf.9](bob-cli-mf.9.md) | Emoji Slot for bank categories | ✓ closed | small | 2026-11-16 | 1 | 1 |
@@ -120,7 +122,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-mf.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.3/README.md) | [bob-cli-mf.3](bob-cli-mf.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-mf.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.4/README.md) | [bob-cli-mf.4](bob-cli-mf.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-mf.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.5/README.md) | [bob-cli-mf.5](bob-cli-mf.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-mf.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mf.6.md) | [bob-cli-mf.6](bob-cli-mf.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-mf.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.7/README.md) | [bob-cli-mf.7](bob-cli-mf.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-mf.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.8/README.md) | [bob-cli-mf.8](bob-cli-mf.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-mf.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mf.9/README.md) | [bob-cli-mf.9](bob-cli-mf.9.md) | 1 |
@@ -150,7 +151,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mf.6--5][1] | Confirm the parent epic remains open after closing phase bob-cli-mf.6 | 1 |
+| read-by | [agent:bob-cli-mf.land][2] | Need the epic scope, children, and linked plan file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mf.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mf.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.land/README.md
 
 <!-- sase:referenced-by:end -->

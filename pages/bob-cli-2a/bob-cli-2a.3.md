@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2a](README.md) / bob-cli-2a.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2k.md) · **Assignee:** `bob-cli-2a.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2k` · **Assignee:** `bob-cli-2a.3` · **Size:** medium
 **Created:** 2026-09-28 10:35:57 EDT · **Closed:** 2026-09-28 11:40:22 EDT
 **Plan:** [202609/pomodoro\_shift\_operators.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_shift_operators.md)
 
@@ -19,8 +19,8 @@ mac_shift: decode the shift spec/summary tolerantly, add a pure shift presentati
 
 - **Depends on:** [bob-cli-2a.2](bob-cli-2a.2.md) ✓ · ⧖ 2026-09-28
 
-## Agents
+## Commits
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-2a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2a.3/README.md) | [bob-cli-2a.3](bob-cli-2a.3.md) | 0 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@794f06a`](https://github.com/bobs-org/bob-mac-capture/commit/794f06a14b53bd1cd72fb7763cb5b96645800ab4) | feat(capture): preview and submit Pomodoro session shifts | [bob-cli-2a.3](bob-cli-2a.3.md) | 2026-09-28 11:35:42 EDT |

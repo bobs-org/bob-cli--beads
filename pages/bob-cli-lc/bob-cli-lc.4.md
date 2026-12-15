@@ -19,9 +19,3 @@ vault-rollout: after every host runs the new bob, write the journal-grounded cat
 
 - **Depends on:** [bob-cli-lc.3](bob-cli-lc.3.md) ✓ · ⧖ 2026-11-13
 - **Blocks:** [bob-cli-lc.7](bob-cli-lc.7.md) ✓ · ⧖ 2026-11-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-lc.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lc.4/README.md) | [bob-cli-lc.4](bob-cli-lc.4.md) | 0 |

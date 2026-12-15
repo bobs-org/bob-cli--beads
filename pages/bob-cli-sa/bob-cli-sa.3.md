@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sa](README.md) / bob-cli-sa.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6x.linker.w0.md) · **Assignee:** `bob-cli-sa.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6x.linker.w0` · **Assignee:** `bob-cli-sa.3` · **Size:** medium
 **Created:** 2026-11-30 12:36:39 EST · **Closed:** 2026-11-30 18:41:55 EST
 **Plan:** [202611/cabinet\_minus\_zero\_dash\_ladder.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cabinet_minus_zero_dash_ladder.md)
 
@@ -48,7 +48,11 @@ minus-switch: make `-` always arm, add `-0`, return `_` to Vim, drive `--` throu
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sa.3--1][1] | Need the phase scope, prior notes, and design file before continuing acceptance fixes | 1 |
 | read-by | [agent:bob-cli-sa.3--2][1] | Confirm the assigned phase remains in progress while the acceptance rerun is staged | 1 |
+| read-by | [agent:bob-cli-sa.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-sr.10][3] | Check whether the existing generated-doc drift follow-up already tracks this stale check failure. | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sa.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sa.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sa.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sr.10/README.md
 
 <!-- sase:referenced-by:end -->

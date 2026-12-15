@@ -33,14 +33,13 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
-| bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,6 +50,7 @@ relation-gestures-prompt: wire the Links-to, Linked-from, label, merge/move, and
 | read-by | [agent:bob-cli-vu.3][1] | Need remaining description, notes, and design file path | 5 |
 | read-by | [agent:bob-cli-vu.land--1][2] | Re-read every phase and notes before final epic closeout. | 1 |
 | read-by | [agent:bob-cli-vu.land--3][2] | Review every child phase before finishing the mint-confirm epic closeout | 1 |
+| read-by | [agent:bob-cli-vu.land--6][2] | Verify epic scope, immediate children, status, and recorded outcomes before closeout | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md

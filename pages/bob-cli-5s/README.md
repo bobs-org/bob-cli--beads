@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/bob_refs_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_refs_panel.md
 
@@ -158,18 +158,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-5s.2][1] | Need epic scope for phase work | 1 |
-| read-by | [agent:bob-cli-5s.3][2] | epic context for phase worker | 1 |
-| read-by | [agent:bob-cli-5s.4][3] | Need epic scope for phase work | 2 |
-| read-by | [agent:bob-cli-5s.7][4] | find inspector phase bead id for follow-up citation | 1 |
-| read-by | [agent:bob-cli-5s.8][5] | Need epic status and prior phase progress for inspector work | 1 |
-| read-by | [agent:bob-cli-5s.9][6] | epic scope for closeout | 1 |
+| read-by | [agent:bob-cli-5s.10.land--1][1] | Need parent scope, notes, and descendants | 1 |
+| read-by | [agent:bob-cli-5s.2][2] | Need epic scope for phase work | 1 |
+| read-by | [agent:bob-cli-5s.3][3] | epic context for phase worker | 1 |
+| read-by | [agent:bob-cli-5s.4][4] | Need epic scope for phase work | 2 |
+| read-by | [agent:bob-cli-5s.7][5] | find inspector phase bead id for follow-up citation | 1 |
+| read-by | [agent:bob-cli-5s.8][6] | Need epic status and prior phase progress for inspector work | 1 |
+| read-by | [agent:bob-cli-5s.9][7] | epic scope for closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.7/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.8/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-5s.10.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.8/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5s.9/README.md
 
 <!-- sase:referenced-by:end -->

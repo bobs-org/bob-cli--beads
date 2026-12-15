@@ -62,9 +62,11 @@ Close event: bob-cli-y6:000106:issue_closed:bob-cli-y6.9:2223600aa91d76d7ff14e72
 | read-by | [agent:bob-cli-y6.11.1.1][1] | Check whether Rust birth writers changed shared fixtures | 1 |
 | read-by | [agent:bob-cli-y6.11.1.land][2] | Check sibling phase status for fixture drift and integration | 1 |
 | read-by | [agent:bob-cli-y6.9.1.land][3] | Check parent phase notes after auto-close | 4 |
+| read-by | [agent:bob-cli-y6.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

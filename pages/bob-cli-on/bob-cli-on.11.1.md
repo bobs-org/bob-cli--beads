@@ -39,12 +39,6 @@ Complete bob-cli-on.11 with guarded requirement carry, successor picker v6, orde
 
 [2026-11-23T05:54:15Z · bob-cli-on.11.1.7.land] All six phases and child epic on.11.1.7 closed. Mixed Undo restored: 137 composes closeRestores then reqRestores; public-path 25/25; live e2e 6/6; just check succeeded (ab245f33e7288778f9f38dd7e929f822). Cycler 1.58.1 deployed, nav 2.107.0 synced. Follow-ups remain km/io/ob; p8 separate. Rechecked descendant notes, LAND notes, plan:202611/obsidian_requirement_close_card.md, post-child property-card/props/highlights drift with no integration conflict. No epic-symbols. justfile has no symvision recipe.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-on.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-on.11.1.land.md) | [bob-cli-on.11.1](bob-cli-on.11.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

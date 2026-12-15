@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rust_birth_writers.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md
 
@@ -76,10 +76,12 @@ Close event: bob-cli-y6.9.1:000035:issue_closed:bob-cli-y6.9.1:82aaf4782d479f060
 | read-by | [agent:bob-cli-y6.9.1.2][2] | Need epic decisions and notes | 1 |
 | read-by | [agent:bob-cli-y6.9.1.3][3] | Need epic decisions and notes | 1 |
 | read-by | [agent:bob-cli-y6.9.1.land][4] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-y6.land][5] | Need nested child epic scope, children, and landing notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

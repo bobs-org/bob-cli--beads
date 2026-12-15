@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk.3.1](bob-cli-lk.3.1.md) / bob-cli-lk.3.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-lk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.md) · **Assignee:** `bob-cli-lk.3.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-lk.3` · **Assignee:** `bob-cli-lk.3.1.3` · **Size:** medium
 **Created:** 2026-11-14 14:00:56 EST · **Closed:** 2026-11-14 18:47:25 EST
 **Plan:** [202611/gmail\_closed\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_closed_reply_reopen.md)
 

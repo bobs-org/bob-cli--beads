@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/record_links_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/record_links_landing_fixes.md
 
@@ -33,21 +33,17 @@ Record cards count every same-album link correctly, with #hide children hidden, 
 
 [2026-12-10T19:26:02Z · bob-cli-wc.8.5.land] NESTED CLOSEOUT (bob-cli-wc.8.5.land rerun). Rechecked: phases wc.8.1-.4 closed; child epic wc.8.5 closed after its repairs (comma-rewrite record policy + perf within the 20% gate, live Record Link dates/snippets/jumps and nested-stamp ownership, record-note [[/(( completion restored in bob 46bcbf76, Mac fixtures regenerated and record tests repaired). Landing note #1 outcomes stand: (1) search-smoke declined (no repro), (3) books build errors declined (fixed on origin 4a8c0cad), (4) recorded on bob-cli-s2, and (2) live newestDate plus (5) comma parent_task were delivered by wc.8.5.2 and wc.8.5.1. Note #2's blocker is resolved by the wc.8.5 close. Plan acceptance: #hide/frontmatter counts and the no-rescan index (8.1), the Links cabinet spec (8.2 + 8.5.2), Return after +stem (8.3/8.4 + 8.5.3), the old-app record_ref decoder and verbatim copy (8.4 + 8.5.3). Delivery: all 12 plugins synced at bob-plugins 140fe104; bob-cli ubuntu CI test green at b6d4d437; Mac macos-ci-check snapshot 6b313e2e run 48620740592 passed Lint/Build/Test/Bundle/Verify/Launch/Install; no Cargo.toml/CHANGELOG edits. Post-child drift: bob-cli through e567457e and Mac through 21a9d9b1 (route scopes, type accelerators, books) don't touch record_ref/Record Link code. No epic-symbol entries; bob-cli has no symvision recipe. Pending, plan-permitted: the live Obsidian pass and the Mac latency/e2e pass.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.land.md) | [bob-cli-wc.8](bob-cli-wc.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-wc.8.5.land--2][1] | Reread parent landing bead before nested closeout | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][1] | Review parent epic scope, descendant state, notes, and linked plan readiness | 3 |
+| read-by | [agent:bob-cli-wc.8.5.land][1] | Need the parent link and its landing state after closing wc.8.5 | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread parent landing bead before nested closeout | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Review parent epic scope, descendant state, notes, and linked plan readiness | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-84](README.md) / bob-cli-84.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7w.md) · **Assignee:** `bob-cli-84.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7w` · **Assignee:** `bob-cli-84.1` · **Size:** small
 **Created:** 2026-10-15 17:50:48 EDT · **Closed:** 2026-10-15 18:04:58 EDT
 **Plan:** [202610/highlights\_tabs\_switcher.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tabs_switcher.md)
 
@@ -44,6 +44,6 @@ signing: `just install` signs with a stable self-signed "Bob Mac Capture Local" 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-84.1][1] | need full | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-84.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-84.1/README.md
 
 <!-- sase:referenced-by:end -->

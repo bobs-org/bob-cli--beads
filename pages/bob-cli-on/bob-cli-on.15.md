@@ -20,12 +20,6 @@ mac-close-card: decode requirement groups, carry them through every offer path, 
 - **Depends on:** [bob-cli-on.14](bob-cli-on.14.md) ✓ · ⧖ 2026-11-21
 - **Depends on:** [bob-cli-on.8](bob-cli-on.8.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-on.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-on.15.md) | [bob-cli-on.15](bob-cli-on.15.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

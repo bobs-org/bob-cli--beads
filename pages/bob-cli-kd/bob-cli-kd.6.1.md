@@ -17,7 +17,7 @@
 | related | file:explicit:5108436f9dc3a24ac16be6c0 | attached via sase artifact create --bead |
 | related | file:explicit:e292c8e186caf37aa4a18eee | attached via sase artifact create --bead |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_obsidian.md
 
@@ -60,19 +60,21 @@ Finish bob-cli-kd.6 with month and queue cards, a daily chip, safe bank-row edit
 | read-by | [agent:bob-cli-kd.6.1.4][3] | Need parent epic DECISIONS for bank-ui-marks | 1 |
 | read-by | [agent:bob-cli-kd.6.1.5][4] | Need child epic scope and sibling phase status | 1 |
 | read-by | [agent:bob-cli-kd.6.1.land][5] | Need the epic scope, children, and linked plan file | 1 |
-| read-by | [agent:research.49.cld][6] | research: user guide for first-time bank ack and e2e test of bob-cli-kd | 1 |
-| read-by | [agent:research.49.final][7] | Check sub-phase state and any notes for the consolidated kd e2e test gating | 1 |
-| read-by | [agent:research.49.gem][8] | Check phase 6.1 sub-bead | 1 |
-| read-by | [agent:research.49.mus][9] | kd obsidian child epic status for guide | 1 |
+| read-by | [agent:bob-cli-kd.land][6] | Need the child scope and notes | 1 |
+| read-by | [agent:research.49.cld][7] | research: user guide for first-time bank ack and e2e test of bob-cli-kd | 1 |
+| read-by | [agent:research.49.final][8] | Check sub-phase state and any notes for the consolidated kd e2e test gating | 1 |
+| read-by | [agent:research.49.gem][9] | Check phase 6.1 sub-bead | 1 |
+| read-by | [agent:research.49.mus][10] | kd obsidian child epic status for guide | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.5/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.land.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.final/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.final/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
 
 <!-- sase:referenced-by:end -->

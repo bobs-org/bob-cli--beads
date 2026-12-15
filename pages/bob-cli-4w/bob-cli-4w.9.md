@@ -33,3 +33,17 @@ legacy-capture: shared dedupe refuses only PDF-backed note hits, so a URL record
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a34dc02`](https://github.com/bobs-org/bob-cli/commit/a34dc026c04ed47ae0119e6100bad774c5b2dc7d) | feat(ref): capture URLs recorded only by legacy notes with a warning | [bob-cli-4w.9](bob-cli-4w.9.md) | 2026-10-06 21:27:49 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4w.9][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.3w.grk][2] | Need the capture-URLs-that-only-legacy-note-records follow-up for overlap with this request | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4w.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.grk/README.md
+
+<!-- sase:referenced-by:end -->

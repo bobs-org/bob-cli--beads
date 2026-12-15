@@ -27,12 +27,6 @@ spike: De-risk the mutation path before any code lands: audit gog's HTTP retry b
 
 - **Blocks:** [bob-cli-kx.2](bob-cli-kx.2.md) ✓ · ⧖ 2026-11-12
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kx.1/README.md) | [bob-cli-kx.1](bob-cli-kx.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

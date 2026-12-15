@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq](README.md) / bob-cli-qq.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6m.linker.w0.md) · **Assignee:** `bob-cli-qq.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6m.linker.w0` · **Assignee:** `bob-cli-qq.5` · **Size:** medium
 **Created:** 2026-11-26 16:09:02 EST · **Closed:** 2026-11-26 20:53:20 EST
 **Plan:** [202611/property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md)
 
@@ -39,10 +39,14 @@ keys: route `_` to the details fold (zero extras), a direct toggle (one), or an 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-qq.5][1] | Need full phase scope, notes, and design links | 2 |
-| read-by | [agent:bob-cli-qq.7][2] | list epic children statuses | 1 |
+| read-by | [agent:bob-cli-qq.10.land][1] | Parent qq landing: review phase notes and PROPOSED FOLLOW-UPs | 1 |
+| read-by | [agent:bob-cli-qq.5][2] | Need full phase scope, notes, and design links | 2 |
+| read-by | [agent:bob-cli-qq.7][3] | list epic children statuses | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.5.land][4] | Check cabinet keymap causal scope and replacement grammar | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md
 
 <!-- sase:referenced-by:end -->

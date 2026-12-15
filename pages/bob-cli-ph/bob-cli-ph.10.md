@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph](README.md) / bob-cli-ph.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5x.linker.w0.md) · **Assignee:** `bob-cli-ph.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5x.linker.w0` · **Assignee:** `bob-cli-ph.10` · **Size:** medium
 **Created:** 2026-11-22 17:36:49 EST · **Closed:** 2026-11-26 03:55:01 EST
 **Plan:** [202611/true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/true_case_drawers.md)
 
@@ -55,20 +55,21 @@ cutover: once no unreleased legacy drawer remains, remove ALL-CAPS recognition, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ph.10][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-ph.10--1][1] | Need the phase scope, design file, and recorded work state before recovering failed verification | 1 |
-| read-by | [agent:bob-cli-ph.10--2][1] | Verify current phase scope and allowed closeout target | 1 |
-| read-by | [agent:bob-cli-ph.10--3][1] | Confirm phase scope and recorded work before repairing its verification failures | 1 |
-| read-by | [agent:bob-cli-ph.10--4][1] | Confirm the drawer retirement phase scope and current status | 1 |
-| read-by | [agent:bob-cli-ph.10--5][1] | Confirm phase scope and current status before repairing failed checks | 1 |
-| read-by | [agent:bob-cli-ph.land][2] | Need the child scope and notes | 1 |
-| read-by | [agent:bob-cli-q4.10.1.land][3] | Check whether ph.10 deliberately withheld plugin deployment of retired drawer readers | 2 |
-| read-by | [agent:bob-cli-q8.land][4] | Lander q8: check whether the drawer cutover phase is still open and owns the 97 drawer test failures | 1 |
-| read-by | [agent:g1][5] | Check whether phase is blocked on the release gate | 1 |
+| read-by | [agent:bob-cli-ph.10--1][2] | Need the phase scope, design file, and recorded work state before recovering failed verification | 1 |
+| read-by | [agent:bob-cli-ph.10--2][2] | Verify current phase scope and allowed closeout target | 1 |
+| read-by | [agent:bob-cli-ph.10--3][2] | Confirm phase scope and recorded work before repairing its verification failures | 1 |
+| read-by | [agent:bob-cli-ph.10--4][2] | Confirm the drawer retirement phase scope and current status | 1 |
+| read-by | [agent:bob-cli-ph.10--5][2] | Confirm phase scope and current status before repairing failed checks | 1 |
+| read-by | [agent:bob-cli-ph.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-q4.10.1.land][4] | Check whether ph.10 deliberately withheld plugin deployment of retired drawer readers | 2 |
+| read-by | [agent:bob-cli-q8.land][5] | Lander q8: check whether the drawer cutover phase is still open and owns the 97 drawer test failures | 1 |
+| read-by | [agent:g1][6] | Check whether phase is blocked on the release gate | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.10.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-q4.10.1.land/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.land.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.g1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.10.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q4.10.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.g1/README.md
 
 <!-- sase:referenced-by:end -->

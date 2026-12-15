@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-5w](README.md) / bob-cli-5w.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0p.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.0p.linker.w0.md) · **Assignee:** `bob-cli-5w.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0p.linker.w0` · **Assignee:** `bob-cli-5w.4` · **Size:** medium
 **Created:** 2026-10-09 11:54:15 EDT · **Closed:** 2026-10-09 14:24:24 EDT
 **Plan:** [202610/successor\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_links.md)
 
@@ -48,6 +48,6 @@ capture_close: in bob-cli, run recovery and successor linking in every close tha
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-5w.4][1] | check phase notes and remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5w.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5w.4/README.md
 
 <!-- sase:referenced-by:end -->

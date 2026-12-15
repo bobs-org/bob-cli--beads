@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-99](README.md) / bob-cli-99.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8z.md) · **Assignee:** `bob-cli-99.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8z` · **Assignee:** `bob-cli-99.1` · **Size:** medium
 **Created:** 2026-10-18 13:02:21 EDT · **Closed:** 2026-10-18 14:04:59 EDT
 **Plan:** [202610/reading\_board.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/reading_board.md)
 
@@ -45,7 +45,7 @@ ref-json: add task priority and scheduled date plus a typed `blocked_by` reason 
 | read-by | [agent:bob-cli-99.1][1] | Need notes, remaining work, and whether earlier agent left remainder | 3 |
 | read-by | [agent:bob-cli-99.land--2][2] | Reread child scope and all completion/triage notes before closing the Reading Board epic | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-99.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-99.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-99.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-99.land.md
 
 <!-- sase:referenced-by:end -->

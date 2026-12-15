@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-l3](README.md) / bob-cli-l3.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dp](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.dp.md) · **Assignee:** `bob-cli-l3.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.dp` · **Assignee:** `bob-cli-l3.3` · **Size:** medium
 **Created:** 2026-11-12 16:11:26 EST · **Closed:** 2026-11-12 18:45:53 EST
 **Plan:** [202611/record\_capture\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_capture_repairs.md)
 
@@ -45,8 +45,10 @@ mac-preview: give the live preview a dedicated album_holds_no_tasks refusal pres
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-l5.1][1] | Confirm the existing bead tracking the clean-base docs-check budget failure | 1 |
+| read-by | [agent:bob-cli-l3.land--1][1] | Landing tale step 1: re-read every child note for l3 closeout | 1 |
+| read-by | [agent:bob-cli-l5.1][2] | Confirm the existing bead tracking the clean-base docs-check budget failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-l5.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-l3.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-l5.1/README.md
 
 <!-- sase:referenced-by:end -->

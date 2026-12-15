@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e7](README.md) / bob-cli-e7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b3.md) · **Assignee:** `bob-cli-e7.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b3` · **Assignee:** `bob-cli-e7.1` · **Size:** small
 **Created:** 2026-10-29 17:02:45 EDT · **Closed:** 2026-10-29 17:17:55 EDT
 **Plan:** [202610/wikilink\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/wikilink_task_picker.md)
 
@@ -39,8 +39,10 @@ id-suggestions: in bob-cli, make the shared block-ID suggestion generator ignore
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-e7.1--1][1] | Need notes for remaining work | 2 |
+| read-by | [agent:163.f0--4][1] | closeout: verify phases closed | 1 |
+| read-by | [agent:bob-cli-e7.1--1][2] | Need notes for remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-e7.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.163.f0.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-e7.1.md
 
 <!-- sase:referenced-by:end -->

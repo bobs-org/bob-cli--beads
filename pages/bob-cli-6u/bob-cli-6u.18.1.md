@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u.18](bob-cli-6u.18.md) / bob-cli-6u.18.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6u.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.land.md) · **Assignee:** `bob-cli-6u.18.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6u.land` · **Assignee:** `bob-cli-6u.18.1` · **Size:** medium
 **Created:** 2026-10-12 18:07:06 EDT · **Closed:** 2026-10-12 18:58:52 EDT
 **Plan:** [202610/prj\_line\_blocking\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_blocking_landing_fixes.md)
 
@@ -45,7 +45,7 @@ cli-reconcile-close: fix the two failing CLI fixtures, strip #prj_is_blocked fro
 | read-by | [agent:bob-cli-6u.18.1][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-6u.18.3][2] | Need to confirm the existing bead tracking the two clean-base percent-listen check failures before citing it | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.18.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.18.3/README.md
 
 <!-- sase:referenced-by:end -->

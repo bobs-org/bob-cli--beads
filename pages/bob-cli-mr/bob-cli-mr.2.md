@@ -39,7 +39,9 @@ closed-prereqs: filter capture promotion seeds by graph.open, guard the rewrite 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mr.2--1][1] | Need current bead status and remaining work after host completion failed | 1 |
+| read-by | [agent:bob-cli-mr.land--2][2] | Confirm T1 phase 2 remains closed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.land.md
 
 <!-- sase:referenced-by:end -->

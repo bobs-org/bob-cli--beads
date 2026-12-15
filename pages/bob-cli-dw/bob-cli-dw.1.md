@@ -19,12 +19,6 @@ recovery-assessment-public: resolve bob-cli-dt in sase by exposing the shared fa
 
 [2026-10-28T19:56:05Z · bob-cli-dw.1] Exposed RecoveryAssessment as public in sase src/sase/finalizers/_failed_close_recovery_assess.py (renamed class, all 6 constructors, 2 annotations, added to __all__ keep-sorted) and updated the cross-module import in _failed_close_recovery_snapshots.py plus the retry test. Verified: dt private-import symvision node is gone on just _lint-symvision; ruff/mypy/keep-sorted/fmt pass via sase tool run check; focused recovery suite (7 modules) gives byte-identical results on patched vs clean base (24 pre-existing bead_close Rust-binding env failures, 1 pass) so zero regressions. sase tool run check stays red only on 9 pre-existing unused-public items in untouched files (masked on base; recorded as follow-up) and the pre-existing binding mismatch (recorded as follow-up). No --epic-symbol entries. dt left for the land agent to close.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-dw.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.1/README.md) | [bob-cli-dw.1](bob-cli-dw.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -32,7 +26,9 @@ recovery-assessment-public: resolve bob-cli-dt in sase by exposing the shared fa
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dw.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-dw.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hg](README.md) / bob-cli-hg.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cn](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cn.md) · **Assignee:** `bob-cli-hg.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cn` · **Assignee:** `bob-cli-hg.5` · **Size:** medium
 **Created:** 2026-11-05 12:37:49 EST · **Closed:** 2026-11-05 23:31:32 EST
 **Plan:** [202611/bob\_gmail.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_gmail.md)
 
@@ -41,7 +41,9 @@ mail-note: assemble rendered messages into the mail note file (frontmatter, summ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hg.5][1] | Check prior phase notes before deciding whether to continue | 2 |
+| read-by | [agent:bob-cli-hg.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-hg.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.land/README.md
 
 <!-- sase:referenced-by:end -->

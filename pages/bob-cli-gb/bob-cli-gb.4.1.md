@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gb.4](bob-cli-gb.4.md) / bob-cli-gb.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-gb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gb.4.md) · **Assignee:** `bob-cli-gb.4.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-gb.4` · **Assignee:** `bob-cli-gb.4.1.land`
 **Created:** 2026-11-02 18:52:59 EST · **Closed:** 2026-11-02 23:33:26 EST
 **Plan:** [202611/gcal\_clock\_tags.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_clock_tags.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/gcal_clock_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_clock_tags.md
 
@@ -53,10 +53,12 @@ Google events accept #off and #on, sync renders only explicit tags while creatin
 | read-by | [agent:bob-cli-gb.4.1.2][2] | Need parent epic DECISIONS and assigned scope | 1 |
 | read-by | [agent:bob-cli-gb.4.1.3][3] | Need epic DECISIONS and plan context | 1 |
 | read-by | [agent:bob-cli-gb.4.1.land][4] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-gb.land][5] | Check gcal child-epic descendants for follow-up notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gb.4.1.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.4.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.4.1.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gb.4.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gb.4.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.4.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.4.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.4.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gb.land/README.md
 
 <!-- sase:referenced-by:end -->

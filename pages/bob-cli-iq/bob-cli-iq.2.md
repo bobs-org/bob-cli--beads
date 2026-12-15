@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-iq](README.md) / bob-cli-iq.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3o.linker.w0.md) · **Assignee:** `bob-cli-iq.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3o.linker.w0` · **Assignee:** `bob-cli-iq.2` · **Size:** medium
 **Created:** 2026-11-08 10:40:42 EST · **Closed:** 2026-11-08 10:53:52 EST
 **Plan:** [202611/highlights\_annotation\_page\_jump.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/highlights_annotation_page_jump.md)
 
@@ -40,7 +40,7 @@ locator: in bob-plugins, a pure fragment that maps a ref-note line to its manage
 | read-by | [agent:bob-cli-iq.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-iq.3][2] | Need dependency locator output | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-iq.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-iq.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-iq.3/README.md
 
 <!-- sase:referenced-by:end -->

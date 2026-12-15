@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.8](bob-cli-ji.8.md) / bob-cli-ji.8.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.land.md) · **Assignee:** `bob-cli-ji.8.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.land` · **Assignee:** `bob-cli-ji.8.4` · **Size:** medium
 **Created:** 2026-11-10 22:31:45 EST · **Closed:** 2026-11-11 01:22:50 EST
 **Plan:** [202611/finish\_private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_private_gcal_event_notes.md)
 
@@ -41,6 +41,6 @@ extras: bring `-e` (TTY, vi fallback, git scissors, Edit again loop, empty clear
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ji.8.4][1] | Need the phase scope, design file, notes, and DECISIONS | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.4/README.md
 
 <!-- sase:referenced-by:end -->

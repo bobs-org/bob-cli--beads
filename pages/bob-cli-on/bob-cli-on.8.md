@@ -24,12 +24,6 @@ close-engine: build per-owner requirement groups for managed Done closes, the me
 - **Depends on:** [bob-cli-on.6](bob-cli-on.6.md) ✓ · ⧖ 2026-11-21
 - **Depends on:** [bob-cli-on.7](bob-cli-on.7.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-on.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-on.8.md) | [bob-cli-on.8](bob-cli-on.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

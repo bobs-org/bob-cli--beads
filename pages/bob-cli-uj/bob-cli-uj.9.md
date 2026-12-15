@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-uj](README.md) / bob-cli-uj.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7r.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7r.final.w0.md) · **Assignee:** `bob-cli-uj.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7r.final.w0` · **Assignee:** `bob-cli-uj.9` · **Size:** medium
 **Created:** 2026-12-05 07:53:58 EST · **Closed:** 2026-12-05 12:51:10 EST
 **Plan:** [202612/album\_subtracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_subtracks.md)
 
@@ -56,11 +56,13 @@ card_outline: make the Track Card show the outline. Add clickable ancestor crumb
 | read-by | [agent:bob-cli-uj.10][1] | Need predecessor card_outline work to know what already landed in plugins | 1 |
 | read-by | [agent:bob-cli-uj.9][2] | Final scope and notes check before closing the assigned phase | 2 |
 | read-by | [agent:bob-cli-uj.land][3] | Need the child scope and notes | 1 |
-| read-by | [agent:research.7y.cld][4] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
+| read-by | [agent:bob-cli-uk.7][4] | Gate check: Track Card outline must be closed before track_card | 1 |
+| read-by | [agent:research.7y.cld][5] | Parent researching per-choice descriptions needs to know which in-flight subtrack phases touch Track Card, Album Card, and choice pickers | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uj.9/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-uj.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.7y.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uj.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7y.cld/README.md
 
 <!-- sase:referenced-by:end -->

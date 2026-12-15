@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.7.1](bob-cli-ji.7.1.md) / bob-cli-ji.7.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.md) · **Assignee:** `bob-cli-ji.7.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.7` · **Assignee:** `bob-cli-ji.7.1.2` · **Size:** medium
 **Created:** 2026-11-10 10:29:45 EST · **Closed:** 2026-11-10 12:28:09 EST
 **Plan:** [202611/mac\_event\_note\_mode.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_event_note_mode.md)
 
@@ -42,6 +42,6 @@ session: implement a dedicated event-note model with list/filter/select, explici
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ji.7.1.4--6][1] | Read the prior PROPOSED FOLLOW-UP for the same alias-tip timeouts | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.7.1.4.md
 
 <!-- sase:referenced-by:end -->

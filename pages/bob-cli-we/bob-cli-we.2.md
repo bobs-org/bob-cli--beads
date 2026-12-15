@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8u.plan` · **Assignee:** `bob-cli-we.2` · **Size:** medium
 **Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-09 21:08:06 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
@@ -58,9 +58,11 @@ scope-grammar: bob-cli config loader for capture.route_scopes and route_scope_ex
 | read-by | [agent:bob-cli-we.2--c][2] | Need the assigned phase's scope and completion criteria while rerunning route-scope verification | 1 |
 | read-by | [agent:bob-cli-we.2--d][2] | Need the phase scope and current notes before recording verification evidence | 2 |
 | read-by | [agent:bob-cli-we.5][3] | Find the grammar revision shipped and span shape | 2 |
+| read-by | [agent:bob-cli-we.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1lr.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-we.2.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1lr.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-we.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
 
 <!-- sase:referenced-by:end -->

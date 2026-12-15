@@ -27,13 +27,7 @@ album-links: a Ctrl+L-hintable album link in the Outline cabinet header trail, a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@875e7bc`](https://github.com/bobs-org/bob-plugins/commit/875e7bcc57d9e793c80cff576c50685463ac59a0) | feat(prose): link a bound post and its album from both ends | [bob-cli-y7.4](bob-cli-y7.4.md) | 2026-12-14 20:58:28 EST |
+| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,9 +38,11 @@ album-links: a Ctrl+L-hintable album link in the Outline cabinet header trail, a
 | read-by | [agent:bob-cli-y7.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y7.5][2] | Check sibling phases' notes and whether align-sheet is concurrently editing the same fragments | 1 |
 | read-by | [agent:bob-cli-y7.6][3] | Need sibling phases' close notes to learn what landed and what align-sheet builds on | 1 |
+| read-by | [agent:bob-cli-y7.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.6.1](bob-cli-dm.6.1.md) / bob-cli-dm.6.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.md) · **Assignee:** `bob-cli-dm.6.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.6` · **Assignee:** `bob-cli-dm.6.1.2` · **Size:** medium
 **Created:** 2026-10-28 20:08:12 EDT · **Closed:** 2026-10-28 20:58:17 EDT
 **Plan:** [202610/task\_theme\_link\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_link_picker.md)
 
@@ -40,8 +40,10 @@ picker-intent: preserve selection by key across asynchronous refreshes, render s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.6.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-dm.6.1.land--3][2] | Need child phase 2 notes and close state before dm.6.1 closeout | 1 |
+| read-by | [agent:bob-cli-dm.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.6.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dm.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

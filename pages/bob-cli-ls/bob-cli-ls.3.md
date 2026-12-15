@@ -21,9 +21,3 @@ legacy: move the Zorg table into a legacy_recur notebook under cash, keep every 
 
 - **Depends on:** [bob-cli-ls.1](bob-cli-ls.1.md) ✓ · ⧖ 2026-11-15
 - **Blocks:** [bob-cli-ls.10](bob-cli-ls.10.md) ✓ · ⧖ 2026-11-15
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ls.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ls.3/README.md) | [bob-cli-ls.3](bob-cli-ls.3.md) | 0 |

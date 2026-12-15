@@ -2,18 +2,22 @@
 
 [Bead Pages](../README.md) / [bob-cli-1l](README.md) / bob-cli-1l.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0er](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0er.md) · **Assignee:** `bob-cli-1l.5` · **Size:** small
-**Created:** 2026-08-27 09:54:57 EDT
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0er](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0er.md) · **Assignee:** `bob-cli-1l.5` · **Size:** small
+**Created:** 2026-08-27 09:54:57 EDT · **Closed:** 2026-08-27 17:32:50 EDT
 **Plan:** [202608/restore\_obsidian\_sync.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/restore_obsidian_sync.md)
 
 ## Description
 
 document: update the runbook with measured recommendations, the rebuild procedure, and a reproducible redacted footprint audit.
 
+## Notes
+
+[2026-08-27T21:32:50Z · bob-cli-1n.land] Superseded by epic bob-cli-1n (D7). That epic cut the Bob vault over to a git-only sync channel: bob-vault-sync.service is enabled and active on athena, the MacBook LaunchAgent is bootstrapped, ob-sync-bob.service is disabled and inactive, and the Obsidian Sync core plugin is off in the vault config. Rebuilding the remote Obsidian Sync vault, proving its quota headroom, and recording a sub-1 GB Sync footprint policy are no longer the channel this vault uses, so phases .3, .4, and .5 have no remaining purpose. Phases .1 and .2 stay closed as done and their inventory output was reused by bob-cli-1n's reconcile phase. Closed by bob-cli-1n.land.
+
 ## Dependencies
 
-- **Depends on:** [bob-cli-1l.4](bob-cli-1l.4.md) ◐ · ⧖ 2026-08-27
+- **Depends on:** [bob-cli-1l.4](bob-cli-1l.4.md) ✓ · ⧖ 2026-08-27
 
 ## Agents
 

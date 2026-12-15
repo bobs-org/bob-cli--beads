@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fk](README.md) / bob-cli-fk.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c5.md) · **Assignee:** `bob-cli-fk.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c5` · **Assignee:** `bob-cli-fk.6` · **Size:** medium
 **Created:** 2026-11-01 21:42:32 EST · **Closed:** 2026-11-02 00:13:47 EST
 **Plan:** [202611/gcal\_event\_buffers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_event_buffers.md)
 
@@ -46,6 +46,6 @@ mac-buffers: tolerant buffer decoding, hatched rail wings and buffer-aware first
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fk.6][1] | Need full phase detail including notes | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fk.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fk.6/README.md
 
 <!-- sase:referenced-by:end -->

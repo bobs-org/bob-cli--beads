@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-es
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bh](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bh.md) · **Assignee:** `bob-cli-es.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bh` · **Assignee:** `bob-cli-es.land`
 **Created:** 2026-10-30 18:30:34 EDT · **Closed:** 2026-10-30 20:31:28 EDT
 **Plan:** [202610/gcal\_events\_sync\_stamp.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gcal_events_sync_stamp.md)
 
@@ -75,6 +75,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-es.2][1] | Need parent epic scope, notes, and whether earlier work already landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-es.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-es.2/README.md
 
 <!-- sase:referenced-by:end -->

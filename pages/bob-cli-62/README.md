@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/finish_ref_sync_parent_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/finish_ref_sync_parent_tasks.md
 
@@ -92,9 +92,11 @@ flowchart TD
 | read-by | [agent:bob-cli-62.1][1] | Need epic decisions and plan | 1 |
 | read-by | [agent:bob-cli-62.2][2] | parent epic scope and DECISIONS | 1 |
 | read-by | [agent:bob-cli-62.4--1][3] | check epic land status | 1 |
+| read-by | [agent:bob-cli-62.land--1][4] | Need the parent link | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-62.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-62.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-62.4.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-62.land.md
 
 <!-- sase:referenced-by:end -->

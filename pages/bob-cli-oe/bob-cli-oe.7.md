@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe](README.md) / bob-cli-oe.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5m.linker.w0.md) · **Assignee:** `bob-cli-oe.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5m.linker.w0` · **Assignee:** `bob-cli-oe.7` · **Size:** small
 **Created:** 2026-11-20 17:03:15 EST · **Closed:** 2026-11-20 21:02:03 EST
 **Plan:** [202611/successor\_jump\_pin.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_pin.md)
 
@@ -44,6 +44,6 @@ jump-docs-memory: update bob-cli `docs/freshness.md` §6 for the pinned-close pa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.7][1] | Need notes from earlier agents on remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oe.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oe.7/README.md
 
 <!-- sase:referenced-by:end -->

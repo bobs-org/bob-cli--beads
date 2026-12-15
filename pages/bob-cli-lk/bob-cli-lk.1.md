@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk](README.md) / bob-cli-lk.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e1.md) · **Assignee:** `bob-cli-lk.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e1` · **Assignee:** `bob-cli-lk.1` · **Size:** medium
 **Created:** 2026-11-14 11:42:09 EST · **Closed:** 2026-11-14 13:33:04 EST
 **Plan:** [202611/gmail\_archive\_merge\_and\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_archive_merge_and_reply_reopen.md)
 
@@ -48,6 +48,6 @@ merge-follow: resolve each merged-into source to its target task through the sha
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lk.1][1] | Need the phase scope, design file, notes, and DECISIONS | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lk.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lk.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -14,9 +14,3 @@ launch-note: when the decision is on, create the sase_blog_launch project note t
 ## Notes
 
 [2026-12-06T22:17:08Z · bob-cli-vb.6] Created ~/bob/sase_blog_launch.md (parent [[sase_blog]]) via bob capture @sase_blog^launch@ plus ^sase_blog_launch:prj &sase_blog:v1-draft. 10 resident channel tasks plus ^prj; polls = issues (type:poll GitHub issues). bob projects list: state blocked, waits_on sase_blog#^v1-draft, shown 0 / today 0. All 10 residents [?] with #prj_is_blocked. bob task reconcile was a no-op. bob vault-sync reports current; origin/master has sase_blog_launch.md.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vb.6/README.md) | [bob-cli-vb.6](bob-cli-vb.6.md) | 0 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u](README.md) / bob-cli-6u.17
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.70](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.70.md) · **Assignee:** `bob-cli-6u.17` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.70` · **Assignee:** `bob-cli-6u.17` · **Size:** small
 **Created:** 2026-10-12 10:26:02 EDT · **Closed:** 2026-10-12 17:08:39 EDT
 **Plan:** [202610/prj\_line\_project\_blocking.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_project_blocking.md)
 
@@ -68,8 +68,8 @@ publish: write the project-blocking and unblocked-ticklers decision records, mar
 | read-by | [agent:bob-cli-6u.17--1][2] | Need the phase scope, design file, notes, and DECISIONS after failed check | 1 |
 | read-by | [agent:bob-cli-6u.8][3] | Need epic and children status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.72/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.17.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.72.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-6u.17.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hg.6.1](bob-cli-hg.6.1.md) / bob-cli-hg.6.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-hg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.md) · **Assignee:** `bob-cli-hg.6.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-hg.6` · **Assignee:** `bob-cli-hg.6.1.4` · **Size:** medium
 **Created:** 2026-11-05 23:47:36 EST · **Closed:** 2026-11-06 05:06:27 EST
 **Plan:** [202611/gmail\_save\_list.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_save_list.md)
 
@@ -45,8 +45,8 @@ list-diagnostics: implement real bare/explicit list with pagination and backlink
 | read-by | [agent:bob-cli-hg.6.1.4][2] | Need phase scope and design | 2 |
 | read-by | [agent:bob-cli-hg.6.1.land--1][3] | Recheck child scope, closure notes, and original follow-up disposition for epic closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-hg.12.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-hg.6.1.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.12.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.6.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hg.6.1.land.md
 
 <!-- sase:referenced-by:end -->

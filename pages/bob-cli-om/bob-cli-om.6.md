@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-om](README.md) / bob-cli-om.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5o.linker.w0.md) · **Assignee:** `bob-cli-om.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5o.linker.w0` · **Assignee:** `bob-cli-om.6` · **Size:** medium
 **Created:** 2026-11-21 10:32:18 EST · **Closed:** 2026-11-21 13:41:32 EST
 **Plan:** [202611/prose\_wikilink\_completion.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_wikilink_completion.md)
 
@@ -46,8 +46,12 @@ intention-card: attach proseField to the Intention Card's intention input, summa
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-om.6][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-om.7][2] | see sibling phase status and notes | 1 |
+| read-by | [agent:bob-cli-om.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-oz.5][4] | Identify the protected navigation bundle work before deciding on replacement | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-om.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-om.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.5/README.md
 
 <!-- sase:referenced-by:end -->

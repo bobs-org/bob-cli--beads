@@ -43,7 +43,9 @@ cli-cancel: split the cancel engine's log stamp from `[cancelled::]`, and stamp 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.3--1][1] | Need the phase scope, notes, and remaining work after host completion failure | 1 |
+| read-by | [agent:bob-cli-rv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-q8](README.md) / bob-cli-q8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6f.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6f.linker.w0.md) · **Assignee:** `bob-cli-q8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6f.linker.w0` · **Assignee:** `bob-cli-q8.3` · **Size:** medium
 **Created:** 2026-11-25 18:16:42 EST · **Closed:** 2026-11-25 21:20:36 EST
 **Plan:** [202611/plain\_link\_dependency\_ties.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/plain_link_dependency_ties.md)
 
@@ -44,7 +44,7 @@ capture-writers: & and * absorb the pair's plain links in the same staged write.
 | read-by | [agent:bob-cli-q8.3][1] | Need the authorized glossary wording before editing the strand | 2 |
 | read-by | [agent:bob-cli-q8.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-q8.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.land/README.md
 
 <!-- sase:referenced-by:end -->

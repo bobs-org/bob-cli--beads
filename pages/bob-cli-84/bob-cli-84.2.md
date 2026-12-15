@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-84](README.md) / bob-cli-84.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7w.md) · **Assignee:** `bob-cli-84.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7w` · **Assignee:** `bob-cli-84.2` · **Size:** medium
 **Created:** 2026-10-15 17:50:48 EDT · **Closed:** 2026-10-16 06:58:47 EDT
 **Plan:** [202610/highlights\_tabs\_switcher.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tabs_switcher.md)
 
@@ -44,6 +44,6 @@ tabs-core: pure Foundation types in RefsCore. They cover the snapshot, the reade
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-84.2--2][1] | Check phase notes for remaining work and follow-ups before verifying | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-84.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-84.2.md
 
 <!-- sase:referenced-by:end -->

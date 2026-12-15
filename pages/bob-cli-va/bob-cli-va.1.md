@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-va](README.md) / bob-cli-va.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.86.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.86.plan.md) · **Assignee:** `bob-cli-va.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.86.plan` · **Assignee:** `bob-cli-va.1` · **Size:** medium
 **Created:** 2026-12-06 16:18:37 EST · **Closed:** 2026-12-06 17:33:10 EST
 **Plan:** [202612/track\_section\_numbering.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_section_numbering.md)
 
@@ -41,6 +41,6 @@ numbered-schema-key: add the Choices-only numbered key to the record schema, fin
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-va.1][1] | Need the phase scope, notes, and design file before diagnosing remaining check failures | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-va.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du](README.md) / bob-cli-du.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.aw.md) · **Assignee:** `bob-cli-du.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.aw` · **Assignee:** `bob-cli-du.6` · **Size:** large
 **Created:** 2026-10-28 14:49:53 EDT · **Closed:** 2026-10-28 16:27:50 EDT
 **Plan:** [202610/relation\_complete\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_complete_labels.md)
 
@@ -42,6 +42,6 @@ nav-complete-writer: load closing labels with the both-lists rule, add planRelat
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-du.6--1][1] | Review the assigned implementation epic before recording validation evidence and closing it | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-du.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-du.6.md
 
 <!-- sase:referenced-by:end -->

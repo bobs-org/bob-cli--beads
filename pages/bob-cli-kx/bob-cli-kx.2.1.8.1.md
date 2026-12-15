@@ -19,12 +19,6 @@ ownership: Make planning, apply, and recovery use the close's frozen saved IDs; 
 
 - **Blocks:** [bob-cli-kx.2.1.8.2](bob-cli-kx.2.1.8.2.md) ✓ · ⧖ 2026-11-12
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.2.1.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.2.1.8.1.md) | [bob-cli-kx.2.1.8.1](bob-cli-kx.2.1.8.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

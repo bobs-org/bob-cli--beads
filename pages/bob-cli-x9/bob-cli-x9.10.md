@@ -23,14 +23,13 @@ reading-today-marks: repaint Today marks after the Tasks plugin replaces rendere
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 2 |
+| [bbugyi200.athena.bob-cli-x9.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-x9.10/README.md) | [bob-cli-x9.10](bob-cli-x9.10.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e697024`](https://github.com/bobs-org/bob-cli/commit/e697024aa65ba8f33c4d0900a2e058eb8508bf9e) | docs(today-marks): document Reading-view Tasks replacement refresh | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:04 EST |
-| bob-plugins | [`bob-plugins@2366b3b`](https://github.com/bobs-org/bob-plugins/commit/2366b3bb518279063a28dec8ff5476f704d8591d) | fix(today-marks): repaint Reading tomatoes after Tasks replaces rows | [bob-cli-x9.10](bob-cli-x9.10.md) | 2026-12-12 19:57:38 EST |
 
 <!-- sase:referenced-by:start -->
 

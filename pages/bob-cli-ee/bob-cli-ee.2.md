@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ee](README.md) / bob-cli-ee.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b6.md) · **Assignee:** `bob-cli-ee.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b6` · **Assignee:** `bob-cli-ee.2` · **Size:** medium
 **Created:** 2026-10-30 04:22:33 EDT · **Closed:** 2026-10-30 10:39:28 EDT
 **Plan:** [202610/capture\_type\_marker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_type_marker.md)
 
@@ -42,6 +42,6 @@ existing: let `t:` retype the existing task an item targets (whole-item links, E
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ee.2][1] | Need notes and status | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ee.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ee.2/README.md
 
 <!-- sase:referenced-by:end -->

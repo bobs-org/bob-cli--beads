@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qj](README.md) / bob-cli-qj.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6i.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6i.linker.w0.md) · **Assignee:** `bob-cli-qj.5` · **Size:** xlarge
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6i.linker.w0` · **Assignee:** `bob-cli-qj.5` · **Size:** xlarge
 **Created:** 2026-11-26 10:56:27 EST · **Closed:** 2026-11-27 07:16:37 EST
 **Plan:** [202611/prose\_note\_type.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_note_type.md)
 
@@ -19,12 +19,6 @@ prose-sections: author and propose the epic for bob prose extract/inline and its
 
 - **Depends on:** [bob-cli-qj.4](bob-cli-qj.4.md) ✓ · ⧖ 2026-11-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-qj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qj.5.md) | [bob-cli-qj.5](bob-cli-qj.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -32,12 +26,13 @@ prose-sections: author and propose the epic for bob prose extract/inline and its
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qj.5.1.land][1] | Need the parent phase scope to tell the tale what to verify before closing it | 1 |
-| read-by | [agent:bob-cli-qj.5.1.land--1][1] | Check the parent epic bead status and closure requirements | 1 |
-| read-by | [agent:bob-cli-qj.5.1.land--2][1] | Verify whether the parent prose epic remains closed before closing its child | 2 |
-| read-by | [agent:bob-cli-qj.5.1.land--3][1] | Verify closure, parent phase, and parent epic states after landing | 3 |
-| read-by | [agent:research.6k.gem][2] | Inspect in-progress phase details and progress notes of qi and qj epics | 1 |
+| read-by | [agent:bob-cli-qj.5.1.land--1][2] | Check the parent epic bead status and closure requirements | 1 |
+| read-by | [agent:bob-cli-qj.5.1.land--2][2] | Verify whether the parent prose epic remains closed before closing its child | 2 |
+| read-by | [agent:bob-cli-qj.5.1.land--3][2] | Verify closure, parent phase, and parent epic states after landing | 3 |
+| read-by | [agent:research.6k.gem][3] | Inspect in-progress phase details and progress notes of qi and qj epics | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-qj.5.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6k.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qj.5.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-qj.5.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6k.gem/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-q6
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1g2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1g2.md) · **Assignee:** `bob-cli-q6.land`
-**Created:** 2026-11-25 12:49:31 EST
+**Created:** 2026-11-25 12:49:31 EST · **Closed:** 2026-11-26 08:34:46 EST
 **Plan:** [202611/bank\_property\_card\_fold.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_property_card_fold.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/bank_property_card_fold.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_property_card_fold.md
 
@@ -30,21 +32,21 @@ The bank card on bank.md owns the note top as a title-slot property card whose S
 | [bob-cli-q6.1](bob-cli-q6.1.md) | Shared fold kit, the \`\_\` key, the command, and album Schema | ✓ closed | medium | 2026-11-25 | 1 | 2 |
 | [bob-cli-q6.2](bob-cli-q6.2.md) | Setup collapses by default and the folded card stays honest | ✓ closed | medium | 2026-11-25 | 1 | 1 |
 | [bob-cli-q6.3](bob-cli-q6.3.md) | The bank card moves into the title slot and owns the title | ✓ closed | medium | 2026-11-25 | 1 | 1 |
-| [bob-cli-q6.4](bob-cli-q6.4.md) | Hide native Properties on bank.md behind the fail-open gate | ◐ in_progress | medium | 2026-11-25 | 1 | 7 |
+| [bob-cli-q6.4](bob-cli-q6.4.md) | Hide native Properties on bank.md behind the fail-open gate | ✓ closed | medium | 2026-11-25 | 1 | 7 |
 | [bob-cli-q6.5](bob-cli-q6.5.md) | The \`\_\` key reaches record, area, and project folds | ✓ closed | medium | 2026-11-25 | 1 | 1 |
-| [bob-cli-q6.6](bob-cli-q6.6.md) | Area strip, screenshot review, and passive-rendering proof | ◐ in_progress | small | 2026-11-25 | 1 | 0 |
+| [bob-cli-q6.6](bob-cli-q6.6.md) | Area strip, screenshot review, and passive-rendering proof | ✓ closed | small | 2026-11-25 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-q6: Bank as a proper property card: folded Setup, hidden native Properties, and the `_` fold key [in_progress]"]
+    n0["bob-cli-q6: Bank as a proper property card: folded Setup, hidden native Properties, and the `_` fold key [closed]"]
     n1["bob-cli-q6.1: Shared fold kit, the `_` key, the command, and album Schema [closed]"]
     n2["bob-cli-q6.2: Setup collapses by default and the folded card stays honest [closed]"]
     n3["bob-cli-q6.3: The bank card moves into the title slot and owns the title [closed]"]
-    n4["bob-cli-q6.4: Hide native Properties on bank.md behind the fail-open gate [in_progress]"]
+    n4["bob-cli-q6.4: Hide native Properties on bank.md behind the fail-open gate [closed]"]
     n5["bob-cli-q6.5: The `_` key reaches record, area, and project folds [closed]"]
-    n6["bob-cli-q6.6: Area strip, screenshot review, and passive-rendering proof [in_progress]"]
+    n6["bob-cli-q6.6: Area strip, screenshot review, and passive-rendering proof [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -68,8 +70,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-q6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.3/README.md) | [bob-cli-q6.3](bob-cli-q6.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-q6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q6.4.md) | [bob-cli-q6.4](bob-cli-q6.4.md) | 7 |
 | [bbugyi200.athena.bob-cli-q6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.5/README.md) | [bob-cli-q6.5](bob-cli-q6.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-q6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.6/README.md) | [bob-cli-q6.6](bob-cli-q6.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-q6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q6.land/README.md) | [bob-cli-q6](README.md) | 0 |
 
 ## Commits
 
@@ -87,3 +87,23 @@ flowchart TD
 | bob-plugins | [`bob-plugins@996c718`](https://github.com/bobs-org/bob-plugins/commit/996c718f534801371e3601bac110a80917d3e268) | fix(bob-ledger-tools): restore bank ownership after eligibility changes | [bob-cli-q6.4](bob-cli-q6.4.md) | 2026-11-25 20:16:02 EST |
 | bob-plugins | [`bob-plugins@3f9b8af`](https://github.com/bobs-org/bob-plugins/commit/3f9b8af2786efa0584f9da192d3739b4428ad757) | fix(ledger-tools): reacquire bank ownership after title mount | [bob-cli-q6.4](bob-cli-q6.4.md) | 2026-11-25 20:42:12 EST |
 | bob-plugins | [`bob-plugins@dc6c76f`](https://github.com/bobs-org/bob-plugins/commit/dc6c76f4336d20482aa45a45dda97710ee8aa6e9) | fix(ledger-tools): defer bank ownership until mount settles | [bob-cli-q6.4](bob-cli-q6.4.md) | 2026-11-25 21:07:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.6h.cdx][1] | Inspect canceled property-card epic | 1 |
+| read-by | [agent:research.6h.cld][2] | Research canceled epic to plan bank.md area-note removal | 1 |
+| read-by | [agent:research.6h.gem][3] | Inspect canceled epic bob-cli-q6 for bank.md research | 1 |
+| read-by | [agent:research.6h.grk][4] | Need the canceled bank property card epic scope, close reason, and remaining work | 1 |
+| read-by | [agent:research.6h.mus][5] | Research bank.md area-note removal and property card impact | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.mus/README.md
+
+<!-- sase:referenced-by:end -->

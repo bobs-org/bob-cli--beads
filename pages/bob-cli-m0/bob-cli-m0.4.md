@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-m0](README.md) / bob-cli-m0.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e9.md) · **Assignee:** `bob-cli-m0.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e9` · **Assignee:** `bob-cli-m0.4` · **Size:** medium
 **Created:** 2026-11-15 20:01:48 EST · **Closed:** 2026-11-16 07:18:08 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_window\_prefix.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md)
 
@@ -43,7 +43,7 @@ hint: paint the armed ring, key-cap badge, hint card with minimap, nudges, pulse
 | read-by | [agent:bob-cli-m0.4--1][1] | Confirm phase stayed closed after linked-repo keep commit declaration | 2 |
 | read-by | [agent:bob-cli-m0.5][2] | Need spike verdict and prior-phase notes before implementing prefix | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-m0.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-m0.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.5/README.md
 
 <!-- sase:referenced-by:end -->

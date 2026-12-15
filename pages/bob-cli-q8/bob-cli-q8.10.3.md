@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-q8.10](bob-cli-q8.10.md) / bob-cli-q8.10.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-q8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.land.md) · **Assignee:** `bob-cli-q8.10.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-q8.land` · **Assignee:** `bob-cli-q8.10.3` · **Size:** medium
 **Created:** 2026-11-26 02:09:19 EST · **Closed:** 2026-11-26 05:42:22 EST
 **Plan:** [202611/finish\_plain\_link\_ties.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_plain_link_ties.md)
 
@@ -45,6 +45,6 @@ nav-tie-copy: cycle-locked rows hint the reversing chord. The Depends-on strip r
 | read-by | [agent:bob-cli-q8.10.3--2][1] | Review assigned epic scope and verification/closure requirements | 1 |
 | read-by | [agent:bob-cli-q8.10.3--3][1] | Review the assigned epic scope before applying the failing-check fixes and closure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.10.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q8.10.3.md
 
 <!-- sase:referenced-by:end -->

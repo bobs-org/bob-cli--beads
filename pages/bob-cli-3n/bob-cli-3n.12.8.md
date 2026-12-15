@@ -20,9 +20,3 @@ rollout: reinstall bob from master and sync the plugins on athena and apollo, up
 - **Depends on:** [bob-cli-3n.12.2](bob-cli-3n.12.2.md) ✓ · ⧖ 2026-10-02
 - **Depends on:** [bob-cli-3n.12.3](bob-cli-3n.12.3.md) ✓ · ⧖ 2026-10-02
 - **Depends on:** [bob-cli-3n.12.6](bob-cli-3n.12.6.md) ✓ · ⧖ 2026-10-02
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-3n.12.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.8/README.md) | [bob-cli-3n.12.8](bob-cli-3n.12.8.md) | 0 |

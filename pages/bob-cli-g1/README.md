@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/ledger_frees_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:1c86942de5e48357b13f472a | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ledger_frees_marks.md
 
@@ -123,8 +123,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-g1.1][1] | epic decisions | 1 |
 | read-by | [agent:bob-cli-g1.3][2] | Need epic DECISIONS and remaining notes for live_verify | 1 |
+| read-by | [agent:bob-cli-g1.land--3][3] | Confirm epic closed after landing verification note | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-g1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-g1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -24,7 +24,7 @@ projects-card: render the hued projects card, live chips, per-pane folds, nested
 ## Dependencies
 
 - **Depends on:** [bob-cli-ld.9.1.1](bob-cli-ld.9.1.1.md) ✓ · ⧖ 2026-11-13
-- **Blocks:** [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) ◐ · ⧖ 2026-11-13
+- **Blocks:** [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) ✓ · ⧖ 2026-11-13
 
 ## Agents
 

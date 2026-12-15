@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.11](bob-cli-a0.11.md) / bob-cli-a0.11.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.11.md) · **Assignee:** `bob-cli-a0.11.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.11` · **Assignee:** `bob-cli-a0.11.1.land`
 **Created:** 2026-10-20 03:05:22 EDT · **Closed:** 2026-10-20 08:11:10 EDT
 **Plan:** [202610/mac\_capture\_reference.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_capture_reference.md)
 
@@ -41,13 +41,14 @@ Additional bounded documentation completion: remove the public develop/mac-captu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-a0.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.11.1.land.md) | [bob-cli-a0.11.1](bob-cli-a0.11.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-a0.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.11.1.land.md) | [bob-cli-a0.11.1](bob-cli-a0.11.1.md) | 3 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3f0b4a8`](https://github.com/bobs-org/bob-cli/commit/3f0b4a879cb1688f049a757c2c8b446bf51bc8ad) | docs(mac-capture): correct recovery claims and durable develop-hub guidance | [bob-cli-a0.11.1](bob-cli-a0.11.1.md) | 2026-10-20 08:13:10 EDT |
+| bob-mac-capture | [`bob-mac-capture@532c376`](https://github.com/bobs-org/bob-mac-capture/commit/532c376c7e1844909315732f68b96d68cf72207d) | docs(mac-capture): consolidate README front door, repair stale refs, correct retention and privacy | [bob-cli-a0.11.1](bob-cli-a0.11.1.md) | 2026-10-20 08:14:23 EDT |
 | bob-cli--plans | [`bob-cli--plans@b9859d9`](https://github.com/bobs-org/bob-cli--plans/commit/b9859d96d0109d66e13def962c1df57bff396781) | chore(plans): mark mac\_capture\_reference done | [bob-cli-a0.11.1](bob-cli-a0.11.1.md) | 2026-10-20 08:15:52 EDT |
 
 <!-- sase:referenced-by:start -->
@@ -60,8 +61,8 @@ Additional bounded documentation completion: remove the public develop/mac-captu
 | read-by | [agent:bob-cli-a0.11.1.2][2] | Need epic DECISIONS that this phase must honor | 1 |
 | read-by | [agent:bob-cli-a0.11.1.4][3] | Need prior phase notes, DECISIONS, and README-section mappings | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.11.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.11.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.11.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.11.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.11.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.11.1.4/README.md
 
 <!-- sase:referenced-by:end -->

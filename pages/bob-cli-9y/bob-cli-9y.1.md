@@ -19,8 +19,14 @@ move-cli: add a sync-sandwiched, dry-runnable `bob task move` that moves open to
 
 - **Blocks:** [bob-cli-9y.3](bob-cli-9y.3.md) ✓ · ⧖ 2026-10-19
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-9y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9y.1.md) | [bob-cli-9y.1](bob-cli-9y.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-9y.land][1] | Need the child scope and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md
+
+<!-- sase:referenced-by:end -->

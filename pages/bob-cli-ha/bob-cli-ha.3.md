@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ha](README.md) / bob-cli-ha.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cf](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cf.md) · **Assignee:** `bob-cli-ha.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cf` · **Assignee:** `bob-cli-ha.3` · **Size:** medium
 **Created:** 2026-11-05 05:23:38 EST · **Closed:** 2026-11-05 10:12:34 EST
 **Plan:** [202611/glued\_start\_timing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/glued_start_timing.md)
 
@@ -42,6 +42,6 @@ docs: rewrite capture, reference, task-type, and tutorial pages to teach only th
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ha.3--1][1] | Confirm assigned phase status and design scope after monitor completion | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ha.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ha.3.md
 
 <!-- sase:referenced-by:end -->

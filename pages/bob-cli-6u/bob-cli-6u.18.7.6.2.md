@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u.18.7.6](bob-cli-6u.18.7.6.md) / bob-cli-6u.18.7.6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6u.18.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6u.18.7.land.md) · **Assignee:** `bob-cli-6u.18.7.6.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6u.18.7.land` · **Assignee:** `bob-cli-6u.18.7.6.2` · **Size:** medium
 **Created:** 2026-10-12 22:09:27 EDT · **Closed:** 2026-10-12 22:31:05 EDT
 **Plan:** [202610/prj\_line\_blocking\_final\_audit\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_blocking_final_audit_fixes.md)
 
@@ -40,6 +40,6 @@ nav-fixes: walk through a [?] ^prj on move promotion, report post-write reversal
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6u.18.7.6.2][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.18.7.6.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.18.7.6.2/README.md
 
 <!-- sase:referenced-by:end -->

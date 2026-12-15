@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-8g
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1o.linker.w0.md) · **Assignee:** `bob-cli-8g.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1o.linker.w0` · **Assignee:** `bob-cli-8g.land`
 **Created:** 2026-10-16 10:53:03 EDT · **Closed:** 2026-10-16 17:06:41 EDT
 **Plan:** [202610/article\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/article_notes.md)
 
@@ -41,7 +41,7 @@ Vault notes typed `[[article]]` get house-style section numbers (1. / 1.1 / 1.1.
 | [bob-cli-8g.4](bob-cli-8g.4.md) | bob articles group with format, list, and outline | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 | [bob-cli-8g.5](bob-cli-8g.5.md) | bob articles adopt with preview | ✓ closed | small | 2026-10-16 | 1 | 1 |
 | [bob-cli-8g.6](bob-cli-8g.6.md) | Inbound heading links, nightly check, and memory | ✓ closed | medium | 2026-10-16 | 1 | 1 |
-| [bob-cli-8g.7](bob-cli-8g.7.md) | Vault type note, template, base, and first adoption | ✓ closed | small | 2026-10-16 | 1 | 0 |
+| [bob-cli-8g.7](bob-cli-8g.7.md) | Vault type note, template, base, and first adoption | ✓ closed | small | 2026-10-16 | 0 | 0 |
 | [bob-cli-8g.8](bob-cli-8g.8.md) | bob-articles plugin that formats on save and leave | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 | [bob-cli-8g.9](bob-cli-8g.9.md) | Article reading look and live section signals | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 
@@ -88,7 +88,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-8g.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.4.md) | [bob-cli-8g.4](bob-cli-8g.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-8g.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.5.md) | [bob-cli-8g.5](bob-cli-8g.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-8g.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8g.6/README.md) | [bob-cli-8g.6](bob-cli-8g.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-8g.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8g.7/README.md) | [bob-cli-8g.7](bob-cli-8g.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-8g.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.8.md) | [bob-cli-8g.8](bob-cli-8g.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-8g.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8g.9/README.md) | [bob-cli-8g.9](bob-cli-8g.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-8g.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8g.land.md) | [bob-cli-8g](README.md) | 3 |

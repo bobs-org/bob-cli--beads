@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nu](README.md) / bob-cli-nu.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5k.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5k.linker.w0.md) · **Assignee:** `bob-cli-nu.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5k.linker.w0` · **Assignee:** `bob-cli-nu.7` · **Size:** medium
 **Created:** 2026-11-20 05:59:33 EST · **Closed:** 2026-11-20 12:55:52 EST
 **Plan:** [202611/command\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/command_chips.md)
 
@@ -48,8 +48,8 @@ author: extend the make-or-edit card with a Copy | Run kind row. Run drafts get 
 | read-by | [agent:bob-cli-nu.7][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-nu.8][3] | Check sibling phase deploy state and notes for adopt preflight | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nu.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nu.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nu.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nu.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nu.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nu.8/README.md
 
 <!-- sase:referenced-by:end -->

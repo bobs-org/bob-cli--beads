@@ -42,7 +42,9 @@ flash-plugin: create the hand-edited bob-vim-yank-flash plugin (pushText wrapper
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kb.1][1] | Need notes and design | 2 |
+| read-by | [agent:bob-cli-kb.land--2][2] | Need child notes for disposition | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kb.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kb.land.md
 
 <!-- sase:referenced-by:end -->

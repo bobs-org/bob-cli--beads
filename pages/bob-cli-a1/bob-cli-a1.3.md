@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a1](README.md) / bob-cli-a1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.26.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.26.linker.w0.md) · **Assignee:** `bob-cli-a1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.26.linker.w0` · **Assignee:** `bob-cli-a1.3` · **Size:** medium
 **Created:** 2026-10-20 09:07:41 EDT · **Closed:** 2026-10-20 09:47:50 EDT
 **Plan:** [202610/z\_image\_zoom.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/z_image_zoom.md)
 
@@ -44,6 +44,6 @@ wire: register "Zoom image on cursor line", open the viewer from the resolver, r
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a1.3][1] | Need the phase scope and design file | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -44,6 +44,7 @@ nav-card: add per-row verdict state, keys, the inline cancel reason, the visuals
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hn.4][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-hn.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hn.land--4][2] | Review phase note for approved bob-cli-hn landing closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hn.land.md

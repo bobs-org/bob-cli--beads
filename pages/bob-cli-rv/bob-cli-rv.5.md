@@ -43,7 +43,9 @@ nav-rotten-schedule: add the generic plugin stamp formatter. Stamp every bob-nav
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.5--1][1] | Check the phase scope, notes, and remaining work after validation | 3 |
+| read-by | [agent:bob-cli-rv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rv.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
 
 <!-- sase:referenced-by:end -->

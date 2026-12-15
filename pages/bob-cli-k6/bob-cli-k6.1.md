@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-k6](README.md) / bob-cli-k6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.d9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.d9.md) · **Assignee:** `bob-cli-k6.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.d9` · **Assignee:** `bob-cli-k6.1` · **Size:** medium
 **Created:** 2026-11-11 07:53:18 EST · **Closed:** 2026-11-11 08:37:56 EST
 **Plan:** [202611/ref\_create\_svg\_images.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_create_svg_images.md)
 
@@ -42,7 +42,7 @@ svg-image-guard: add an always-on Lua image filter that swaps SVG embeds for a s
 | read-by | [agent:bob-cli-k6.1][1] | Need the phase scope, recorded prior work, epic decisions, and design file before implementing | 1 |
 | read-by | [agent:bob-cli-ka.1--1][2] | Need k6.1 notes about image-guard report format vs mermaid CLI failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-k6.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ka.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k6.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ka.1.md
 
 <!-- sase:referenced-by:end -->

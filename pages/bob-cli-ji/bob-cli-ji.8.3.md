@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.8](bob-cli-ji.8.md) / bob-cli-ji.8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.land.md) · **Assignee:** `bob-cli-ji.8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.land` · **Assignee:** `bob-cli-ji.8.3` · **Size:** medium
 **Created:** 2026-11-10 22:31:45 EST · **Closed:** 2026-11-11 00:39:34 EST
 **Plan:** [202611/finish\_private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_private_gcal_event_notes.md)
 
@@ -45,7 +45,7 @@ write: fill `errors[].suggestions`, emit `clock` and `invalid` spans, add the mi
 | read-by | [agent:bob-cli-ji.8.3][1] | Confirm the required proposed follow-up notes are recorded before closing | 3 |
 | read-by | [agent:bob-cli-ji.8.4][2] | Need previous phase notes so extras does not redo landed write-contract work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.4/README.md
 
 <!-- sase:referenced-by:end -->

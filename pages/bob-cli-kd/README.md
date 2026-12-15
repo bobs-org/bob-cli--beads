@@ -18,7 +18,7 @@
 | related | [bead:bob-cli-ku][3] | Bank epic whose trial gates this follow-up; plan section lists it as a proposed follow-up |
 | related | [bead:bob-cli-kv][4] | Bank epic whose trial gates this follow-up; plan section lists it as a proposed follow-up |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 18 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_daily_acknowledgment.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-kt/README.md
@@ -51,12 +51,12 @@ FOLLOW-UP TRIAGE: kd.7 #1 subscriptions album -> new bob-cli-kt (large, depends 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-kd.1](bob-cli-kd.1.md) | Restart the habit in the vault with no code | ✓ closed | small | 2026-11-11 | 1 | 0 |
+| [bob-cli-kd.1](bob-cli-kd.1.md) | Restart the habit in the vault with no code | ✓ closed | small | 2026-11-11 | 0 | 0 |
 | [bob-cli-kd.2](bob-cli-kd.2.md) | The bank module, row grammar, and bob bank check | ✓ closed | medium | 2026-11-11 | 1 | 1 |
 | [bob-cli-kd.3](bob-cli-kd.3.md) | Read the bank — list, report, ensure, and ack | ✓ closed | medium | 2026-11-11 | 1 | 1 |
-| [bob-cli-kd.4](bob-cli-kd.4.md) | Weekly QFX import that writes only what you missed | ✓ closed | large | 2026-11-11 | 1 | 0 |
+| [bob-cli-kd.4](bob-cli-kd.4.md) | Weekly QFX import that writes only what you missed | ✓ closed | large | 2026-11-11 | 0 | 0 |
 | [bob-cli-kd.5](bob-cli-kd.5.md) | Prove every transaction — coverage, presence, balance | ✓ closed | medium | 2026-11-11 | 1 | 1 |
-| [bob-cli-kd.6](bob-cli-kd.6.md) | Obsidian bank cards, styled rows, and the daily chip | ✓ closed | large | 2026-11-11 | 1 | 0 |
+| [bob-cli-kd.6](bob-cli-kd.6.md) | Obsidian bank cards, styled rows, and the daily chip | ✓ closed | large | 2026-11-11 | 0 | 0 |
 | [bob-cli-kd.7](bob-cli-kd.7.md) | End-to-end proof, the guide, docs audit, memory, and follow-ups | ✓ closed | medium | 2026-11-11 | 1 | 1 |
 
 ## Lineage
@@ -120,17 +120,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-kd.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.1/README.md) | [bob-cli-kd.1](bob-cli-kd.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-kd.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.2.md) | [bob-cli-kd.2](bob-cli-kd.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.3/README.md) | [bob-cli-kd.3](bob-cli-kd.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-kd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.4.md) | [bob-cli-kd.4](bob-cli-kd.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-kd.4.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.4.1.1/README.md) | [bob-cli-kd.4.1.1](bob-cli-kd.4.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.4.1.2/README.md) | [bob-cli-kd.4.1.2](bob-cli-kd.4.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.4.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.4.1.3.md) | [bob-cli-kd.4.1.3](bob-cli-kd.4.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.4.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.4.1.4/README.md) | [bob-cli-kd.4.1.4](bob-cli-kd.4.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.4.1.land.md) | [bob-cli-kd.4.1](bob-cli-kd.4.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.5/README.md) | [bob-cli-kd.5](bob-cli-kd.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-kd.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.md) | [bob-cli-kd.6](bob-cli-kd.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-kd.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.1/README.md) | [bob-cli-kd.6.1.1](bob-cli-kd.6.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.2/README.md) | [bob-cli-kd.6.1.2](bob-cli-kd.6.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-kd.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.3.md) | [bob-cli-kd.6.1.3](bob-cli-kd.6.1.3.md) | 1 |
@@ -172,24 +169,40 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kd.3][1] | Need epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-kd.7][2] | Need parent epic decisions and remaining phases | 1 |
-| read-by | [agent:bob-cli-kf.land][3] | Check whether the active bank epic owns bank ensure line/append work that overlaps bob-cli-kf.4 integration | 1 |
-| read-by | [agent:de][4] | User asked how to pull in the bank transactions needing acknowledgement this morning; this epic bead holds the context | 1 |
-| read-by | [agent:research.49.cdx][5] | Research first bank acknowledgement and end-to-end epic verification | 1 |
-| read-by | [agent:research.49.cld][6] | research: write user guide for first-time bank transaction acknowledgment and e2e test of the epic | 2 |
-| read-by | [agent:research.49.final][7] | Confirm current epic phase state for the consolidated first-ack + e2e guide | 1 |
-| read-by | [agent:research.49.gem][8] | Research epic details and requirements for first-time bank transaction ack and e2e testing | 1 |
-| read-by | [agent:research.49.grk][9] | Need the epic scope, phases, and e2e wrap-up so the first-run bank-ack guide matches the live bead | 1 |
-| read-by | [agent:research.49.mus][10] | researching user guide for first bank transaction acknowledge and e2e test of kd epic | 1 |
+| read-by | [agent:bob-cli-kd.land][3] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-kf.land][4] | Check whether the active bank epic owns bank ensure line/append work that overlaps bob-cli-kf.4 integration | 1 |
+| read-by | [agent:de][5] | User asked how to pull in the bank transactions needing acknowledgement this morning; this epic bead holds the context | 1 |
+| read-by | [agent:research.49.cdx][6] | Research first bank acknowledgement and end-to-end epic verification | 1 |
+| read-by | [agent:research.49.cld][7] | research: write user guide for first-time bank transaction acknowledgment and e2e test of the epic | 2 |
+| read-by | [agent:research.49.final][8] | Confirm current epic phase state for the consolidated first-ack + e2e guide | 1 |
+| read-by | [agent:research.49.gem][9] | Research epic details and requirements for first-time bank transaction ack and e2e testing | 1 |
+| read-by | [agent:research.49.grk][10] | Need the epic scope, phases, and e2e wrap-up so the first-run bank-ack guide matches the live bead | 1 |
+| read-by | [agent:research.49.mus][11] | researching user guide for first bank transaction acknowledge and e2e test of kd epic | 1 |
+| read-by | [agent:research.4i.cdx][12] | Understand completed bank import epic and accepted scope for independent design research | 1 |
+| read-by | [agent:research.4i.cld][13] | Research context for bank transaction tracking improvements (user-requested) | 1 |
+| read-by | [agent:research.4i.final][14] | Lead-researcher consolidation: need current bank-tracking functionality context for the bank transactions research request | 1 |
+| read-by | [agent:research.4i.gem][15] | Understand bank transactions epic context and current functionality | 1 |
+| read-by | [agent:research.4i.grk][16] | Need the closed bank epic's design, phases, and follow-ups as the current-functionality baseline | 1 |
+| read-by | [agent:research.4i.mus][17] | researching bank transaction tracking improvements | 1 |
+| read-by | [agent:research.4s.mus][18] | Need bank epic context for subscriptions album research | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kf.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.de.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cdx/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.final/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.grk/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kf.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.de.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cdx/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.final/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.grk/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.cdx/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.cld/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.final/README.md
+[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.gem/README.md
+[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.grk/README.md
+[17]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4i.mus/README.md
+[18]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4s.mus/README.md
 
 <!-- sase:referenced-by:end -->

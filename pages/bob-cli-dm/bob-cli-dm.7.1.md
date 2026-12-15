@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.7](bob-cli-dm.7.md) / bob-cli-dm.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.7.md) · **Assignee:** `bob-cli-dm.7.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.7` · **Assignee:** `bob-cli-dm.7.1.land`
 **Created:** 2026-10-28 22:50:54 EDT · **Closed:** 2026-10-29 01:06:45 EDT
 **Plan:** [202610/task\_card\_successor\_themes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_card_successor_themes.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/task_card_successor_themes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_card_successor_themes.md
 
@@ -55,9 +55,13 @@ Task Cards explain and edit task themes, and deliberate successor retargets reme
 | read-by | [agent:bob-cli-dm.7.1.1][1] | Need the parent epic decisions and any phase instructions | 1 |
 | read-by | [agent:bob-cli-dm.7.1.3][2] | Need parent epic DECISIONS and phase list | 1 |
 | read-by | [agent:bob-cli-dm.7.1.4][3] | Need parent epic scope and decisions | 1 |
+| read-by | [agent:bob-cli-dm.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-e8.7][5] | Check whether existing Task Card theme work already tracks these clean-base test failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.7.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.7.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.7.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.7.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.7.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.7.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.5.1](bob-cli-a0.5.1.md) / bob-cli-a0.5.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.5.md) · **Assignee:** `bob-cli-a0.5.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.5` · **Assignee:** `bob-cli-a0.5.1.4` · **Size:** medium
 **Created:** 2026-10-19 23:18:36 EDT · **Closed:** 2026-10-20 00:56:13 EDT
 **Plan:** [202610/docs\_gated\_publication.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/docs_gated_publication.md)
 
@@ -40,6 +40,6 @@ weekly-checks: add the workflow_call-only weekly Material build and online lyche
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.5.1.4][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.5.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.5.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -7,6 +7,20 @@
 **Created:** 2026-10-18 14:40:03 EDT · **Closed:** 2026-10-18 14:50:02 EDT
 **Plan:** [202610/ref\_ingest\_at\_birth.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_ingest_at_birth.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-mo][1] | 9c.1 is the lock-hold this bead would narrow while preserving the PDF-without-ref-note guarantee |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-mo/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 scan-sync-lock: make every writing `bob ref scan` (human and JSON) take bob_sync.lock before scan.lock and hold both through intake and note writes. This closes the window where vault-sync pushes a library PDF without its ref note. Add the `lock_busy` error and document the lock order.
@@ -38,8 +52,10 @@ scan-sync-lock: make every writing `bob ref scan` (human and JSON) take bob_sync
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-9c.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:1da--code][1] | Need the 9c.1 writing-scan lock rationale to cite in the follow-up bead | 1 |
+| read-by | [agent:bob-cli-9c.1--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9c.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1da.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9c.1.md
 
 <!-- sase:referenced-by:end -->

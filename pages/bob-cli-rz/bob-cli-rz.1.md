@@ -38,7 +38,9 @@ counts: first make the bob-plugins cabinet suite green by fixing bob-cli-rq's st
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rz.1][1] | Need remaining notes, design file, and full description | 3 |
+| read-by | [agent:bob-cli-rz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rz.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-rz.land.md
 
 <!-- sase:referenced-by:end -->

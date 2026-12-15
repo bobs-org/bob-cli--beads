@@ -20,9 +20,3 @@ refs-incremental-coherence: classify scan snapshot mismatches by owner, re-plan 
 ## Dependencies
 
 - **Depends on:** [bob-cli-pj.1](bob-cli-pj.1.md) ✓ · ⧖ 2026-11-22
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-pj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pj.2.md) | [bob-cli-pj.2](bob-cli-pj.2.md) | 0 |

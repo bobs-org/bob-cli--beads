@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w0](README.md) / bob-cli-w0.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8k.plan` · **Assignee:** `bob-cli-w0.3` · **Size:** medium
 **Created:** 2026-12-08 11:49:59 EST · **Closed:** 2026-12-08 14:57:01 EST
 **Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
 
@@ -41,6 +41,6 @@ audible_metadata: fetch book metadata from the public catalog API, with product-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.3][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w0.3/README.md
 
 <!-- sase:referenced-by:end -->

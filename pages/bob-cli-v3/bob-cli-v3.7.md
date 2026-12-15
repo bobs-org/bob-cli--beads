@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-v3](README.md) / bob-cli-v3.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.84.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.84.final.w0.md) · **Assignee:** `bob-cli-v3.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.84.final.w0` · **Assignee:** `bob-cli-v3.7` · **Size:** small
 **Created:** 2026-12-06 13:55:54 EST · **Closed:** 2026-12-06 19:27:28 EST
 **Plan:** [202612/empty\_gap\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md)
 
@@ -43,6 +43,6 @@ closeout: run the approved launch-week backfill and write the approved decision 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-v3.7][1] | Confirm the clean-base check failure follow-up was recorded before closing | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v3.7/README.md
 
 <!-- sase:referenced-by:end -->

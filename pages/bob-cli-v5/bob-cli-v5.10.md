@@ -79,18 +79,6 @@ acceptance: run the full writer and UI e2e suites against a bob built from maste
 - **Depends on:** [bob-cli-v5.1](bob-cli-v5.1.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-v5.9](bob-cli-v5.9.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-v5.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v5.10/README.md) | [bob-cli-v5.10](bob-cli-v5.10.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ee433e9`](https://github.com/bobs-org/bob-plugins/commit/ee433e984e972be3a2131045cc561b845f905ec1) | test(albums): walk subtrack authoring in the Schema Card e2e | [bob-cli-v5.10](bob-cli-v5.10.md) | 2026-12-06 21:40:35 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

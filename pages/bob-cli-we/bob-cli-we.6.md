@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-we](README.md) / bob-cli-we.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8u.plan.md) · **Assignee:** `bob-cli-we.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8u.plan` · **Assignee:** `bob-cli-we.6` · **Size:** medium
 **Created:** 2026-12-09 15:39:00 EST · **Closed:** 2026-12-10 12:46:23 EST
 **Plan:** [202612/capture\_digit\_route\_scopes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_digit_route_scopes.md)
 
@@ -30,19 +30,7 @@ mac-scope-expand: bob-mac-capture extends the expansion allowlist to scoped rout
 - **Depends on:** [bob-cli-we.4](bob-cli-we.4.md) ✓ · ⧖ 2026-12-09
 - **Depends on:** [bob-cli-we.5](bob-cli-we.5.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-we.7](bob-cli-we.7.md) ✓ · ⧖ 2026-12-09
-- **Blocks:** [bob-cli-wm.4](../bob-cli-wm/bob-cli-wm.4.md) ◐ · ⧖ 2026-12-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-we.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md) | [bob-cli-we.6](bob-cli-we.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@21a9d9b`](https://github.com/bobs-org/bob-mac-capture/commit/21a9d9b161c60ae35ea2883cc14cb38fc00b7427) | feat(capture): apply route-scope expansions | [bob-cli-we.6](bob-cli-we.6.md) | 2026-12-10 12:47:11 EST |
+- **Blocks:** [bob-cli-wm.4](../bob-cli-wm/bob-cli-wm.4.md) ✓ · ⧖ 2026-12-10
 
 <!-- sase:referenced-by:start -->
 
@@ -52,12 +40,14 @@ mac-scope-expand: bob-mac-capture extends the expansion allowlist to scoped rout
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.5][1] | Check sibling/dependency status and notes (grammar revision, wire contract) | 1 |
 | read-by | [agent:bob-cli-we.6][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:research.8w.cdx][3] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
-| read-by | [agent:research.8w.cld][4] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
+| read-by | [agent:bob-cli-we.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:research.8w.cdx][4] | Identify exact remaining predecessor work for a minimally blocked filter epic | 1 |
+| read-by | [agent:research.8w.cld][5] | Check in-progress route-scope phase status to plan parallel @4-@7 epic | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cdx/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.8w.cld/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.cdx/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8w.cld/README.md
 
 <!-- sase:referenced-by:end -->

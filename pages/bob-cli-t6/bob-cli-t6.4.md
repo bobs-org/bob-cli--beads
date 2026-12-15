@@ -41,7 +41,9 @@ card-cabinets: add the derived Branches cabinet with the exactly-once rule, let 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.4--2][1] | Confirm the existing docs word-cap follow-up and current phase state before closing | 1 |
+| read-by | [agent:bob-cli-t6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t6.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

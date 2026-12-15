@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.7` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.7` · **Size:** large
 **Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 19:55:18 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -16,6 +16,8 @@
 | related | file:explicit:0e044f3d0e225e90f430477e | attached via sase artifact create --bead |
 | related | file:explicit:4a3708c4a5669c3d6fb8c947 | attached via sase artifact create --bead |
 | related | file:explicit:d57ea43fc7e635a93e7f3a93 | attached via sase artifact create --bead |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -52,3 +54,15 @@ day-strip-ribbon: add the sixth GAPS fact with its open-gap hint and a shared da
 |---|---|---|---|---|
 | bob-cli | [`82d39c1`](https://github.com/bobs-org/bob-cli/commit/82d39c103eacc29aee10e51c945aadb70dc46ce5) | docs(stats): Day Strip GAPS fact, shared ribbon contract and budgets, day\_ribbon config, Gap Time Obsidian surface | [bob-cli-s8.7](bob-cli-s8.7.md) | 2026-11-30 19:57:15 EST |
 | bob-plugins | [`bob-plugins@f488a4c`](https://github.com/bobs-org/bob-plugins/commit/f488a4c8ad6d4b8543e7762b773bf9daa7d34d68) | feat(day-strip): GAPS fact, shared day ribbon with live clock and copy fills, day\_ribbon toggle | [bob-cli-s8.7](bob-cli-s8.7.md) | 2026-11-30 19:58:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s8.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
+
+<!-- sase:referenced-by:end -->

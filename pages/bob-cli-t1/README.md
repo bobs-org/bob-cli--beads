@@ -67,7 +67,7 @@ Typing in Bob Mac Capture paints completion rows and settles previews within mea
 |---|---|---|---|---|---:|---:|
 | [bob-cli-t1.1](bob-cli-t1.1.md) | Capture lane benchmark, baseline, and performance runbook | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.10](bob-cli-t1.10.md) | Hold the last good card and rows; never spinner-blank per keystroke | ✓ closed | medium | 2026-12-02 | 1 | 1 |
-| [bob-cli-t1.11](bob-cli-t1.11.md) | Narrow the main-actor keystroke surface in CapturePanelModel | ✓ closed | large | 2026-12-02 | 1 | 0 |
+| [bob-cli-t1.11](bob-cli-t1.11.md) | Narrow the main-actor keystroke surface in CapturePanelModel | ✓ closed | large | 2026-12-02 | 0 | 0 |
 | [bob-cli-t1.12](bob-cli-t1.12.md) | Hidden-lazy refs refresh, staggered post-submit refreshes, cheaper panel show | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.13](bob-cli-t1.13.md) | App-memory snapshots for open-task pickers and type menus | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [bob-cli-t1.14](bob-cli-t1.14.md) | Mac acceptance, session gate verdict, and the latency decision record | ✓ closed | medium | 2026-12-02 | 1 | 1 |
@@ -171,7 +171,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-t1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.1/README.md) | [bob-cli-t1.1](bob-cli-t1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.10/README.md) | [bob-cli-t1.10](bob-cli-t1.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-t1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.md) | [bob-cli-t1.11](bob-cli-t1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-t1.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.1.md) | [bob-cli-t1.11.1.1](bob-cli-t1.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.11.1.2.md) | [bob-cli-t1.11.1.2](bob-cli-t1.11.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-t1.11.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | [bob-cli-t1.11.1.3](bob-cli-t1.11.1.3.md) | 2 |
@@ -192,7 +191,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-t1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.7/README.md) | [bob-cli-t1.7](bob-cli-t1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.8/README.md) | [bob-cli-t1.8](bob-cli-t1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-t1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.9.md) | [bob-cli-t1.9](bob-cli-t1.9.md) | 3 |
-| [bbugyi200.athena.bob-cli-t1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t1.land.md) | [bob-cli-t1](README.md) | 0 |
 
 ## Commits
 

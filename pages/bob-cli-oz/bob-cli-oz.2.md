@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oz](README.md) / bob-cli-oz.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ff](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ff.md) · **Assignee:** `bob-cli-oz.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ff` · **Assignee:** `bob-cli-oz.2` · **Size:** medium
 **Created:** 2026-11-21 17:39:51 EST · **Closed:** 2026-11-22 00:21:09 EST
 **Plan:** [202611/prompt\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prompt_task_links.md)
 
@@ -44,6 +44,6 @@ bip-task-api: expose the existing (( engine as api.taskLinks v1. It adds the pro
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oz.3][1] | Need dependency output for nav-task-band phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oz.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.3/README.md
 
 <!-- sase:referenced-by:end -->

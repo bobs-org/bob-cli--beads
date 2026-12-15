@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/album_slash_record_list.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_slash_record_list.md
 
 <!-- sase:links:end -->
@@ -74,3 +76,15 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@22a95b6`](https://github.com/bobs-org/bob-mac-capture/commit/22a95b6425efd7eb560103d574adc3d7689035ac) | test(ci): wait out SIGTERM cleanup in macos-ci-check tests | [bob-cli-mn.2](bob-cli-mn.2.md) | 2026-11-17 09:32:22 EST |
 | bob-mac-capture | [`bob-mac-capture@4d96d4a`](https://github.com/bobs-org/bob-mac-capture/commit/4d96d4a5a9027967c18f0e25618ef064c4c001ff) | test(capture): keep the follow-up tip after a separator rewrite | [bob-cli-mn.2](bob-cli-mn.2.md) | 2026-11-17 10:10:53 EST |
 | bob-cli--plans | [`bob-cli--plans@f8cebbd`](https://github.com/bobs-org/bob-cli--plans/commit/f8cebbdfe8ecb7df3decb81707ee9030b456de06) | docs(plan): mark album slash record list epic done | [bob-cli-mn](README.md) | 2026-11-17 10:57:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-mn.land][1] | Need the parent link | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mn.land/README.md
+
+<!-- sase:referenced-by:end -->

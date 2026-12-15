@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.5.1](bob-cli-pw.5.1.md) / bob-cli-pw.5.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.5.md) · **Assignee:** `bob-cli-pw.5.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.5` · **Assignee:** `bob-cli-pw.5.1.1` · **Size:** medium
 **Created:** 2026-11-24 15:14:21 EST · **Closed:** 2026-11-24 17:15:22 EST
 **Plan:** [202611/ref\_meet\_cli.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_meet_cli.md)
 
@@ -39,6 +39,6 @@ preparation: build the internal read-only meeting request, preparation, identity
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.5.1.1--2][1] | Need the phase scope and prior completion evidence before finalizing the meeting filing preparation. | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.5.1.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.5.1.1.md
 
 <!-- sase:referenced-by:end -->

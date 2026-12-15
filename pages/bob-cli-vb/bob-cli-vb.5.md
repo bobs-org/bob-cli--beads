@@ -24,9 +24,3 @@ launch-readiness: verify the deployed site state, run a build-only preview again
 ## Dependencies
 
 - **Depends on:** [bob-cli-vb.4](bob-cli-vb.4.md) ✓ · ⧖ 2026-12-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.5.md) | [bob-cli-vb.5](bob-cli-vb.5.md) | 0 |

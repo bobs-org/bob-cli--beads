@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-lm
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4n.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4n.linker.w0.md) · **Assignee:** `bob-cli-lm.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4n.linker.w0` · **Assignee:** `bob-cli-lm.land`
 **Created:** 2026-11-14 12:51:53 EST · **Closed:** 2026-11-14 16:24:53 EST
 **Plan:** [202611/bank\_walk\_family\_b.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_walk_family_b.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bank_walk_family_b.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_walk_family_b.md
 
@@ -118,9 +118,13 @@ flowchart TD
 | read-by | [agent:bob-cli-lj.land][1] | Check whether the bank walk epic is still active, for integrating the period panel waiting link with walk family b | 2 |
 | read-by | [agent:bob-cli-lm.1][2] | Need epic DECISIONS and plan context | 1 |
 | read-by | [agent:bob-cli-lm.3][3] | Need parent epic notes and sibling phase status | 1 |
+| read-by | [agent:bob-cli-ln.land][4] | See how lm land triaged the CI=true Chromium follow-up | 1 |
+| read-by | [agent:eo.f0--code][5] | Check lm note 2 wedge reference | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lj.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lm.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lm.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lm.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lm.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.eo.f0.md
 
 <!-- sase:referenced-by:end -->

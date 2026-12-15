@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0](README.md) / bob-cli-a0.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.md) · **Assignee:** `bob-cli-a0.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95` · **Assignee:** `bob-cli-a0.6` · **Size:** large
 **Created:** 2026-10-19 18:55:42 EDT · **Closed:** 2026-10-20 01:41:50 EDT
 **Plan:** [202610/bob\_public\_docs\_site.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_public_docs_site.md)
 
@@ -23,12 +23,6 @@ learn: create the synthetic demo vault, tutorial runner, and CLI media; write th
 - **Blocks:** [bob-cli-a0.8](bob-cli-a0.8.md) ✓ · ⧖ 2026-10-19
 - **Blocks:** [bob-cli-a0.9](bob-cli-a0.9.md) ✓ · ⧖ 2026-10-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-a0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.6.md) | [bob-cli-a0.6](bob-cli-a0.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -38,7 +32,7 @@ learn: create the synthetic demo vault, tutorial runner, and CLI media; write th
 | read-by | [agent:bob-cli-a0.6.1.2][1] | Need the enclosing Learn scope and decisions | 1 |
 | read-by | [agent:bob-cli-a0.6.1.3][2] | Need enclosing Learn scope and decisions | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.6.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.6.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.6.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.6.1.3/README.md
 
 <!-- sase:referenced-by:end -->

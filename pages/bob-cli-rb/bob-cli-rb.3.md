@@ -39,7 +39,9 @@ mac_lead_preview: decode `lead` tolerantly and show it as a calm `Fix…` hint a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rb.3][1] | Need the phase scope, notes, and design file before completing assigned work | 1 |
+| read-by | [agent:bob-cli-rb.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rb.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rb.land/README.md
 
 <!-- sase:referenced-by:end -->

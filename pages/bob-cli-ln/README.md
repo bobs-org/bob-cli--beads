@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ln
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e2.md) · **Assignee:** `bob-cli-ln.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e2` · **Assignee:** `bob-cli-ln.land`
 **Created:** 2026-11-14 16:33:03 EST · **Closed:** 2026-11-15 07:19:25 EST
 **Plan:** [202611/areas\_catalog.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/areas_catalog.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/areas_catalog.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/areas_catalog.md
 
@@ -95,3 +97,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@3a41a3e`](https://github.com/bobs-org/bob-plugins/commit/3a41a3e901edac12252458d074e2655225e5b190) | feat(areas): add Areas card folds, chips, tooltips, and add-summary | [bob-cli-ln.6](bob-cli-ln.6.md) | 2026-11-15 06:37:34 EST |
 | bob-cli | [`86ec139`](https://github.com/bobs-org/bob-cli/commit/86ec139cf1c114754dc1db698c960f912aa272f6) | fix(areas): land Areas catalogs epic with command-count, glossary, and catalog docs fixes | [bob-cli-ln](README.md) | 2026-11-15 07:21:59 EST |
 | bob-cli--plans | [`bob-cli--plans@33f7ee8`](https://github.com/bobs-org/bob-cli--plans/commit/33f7ee882003ca22227d3827c7ff44629d9391a3) | chore(plans): mark areas\_catalog plan done after bob-cli-ln landing | [bob-cli-ln](README.md) | 2026-11-15 07:22:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ln.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
+
+<!-- sase:referenced-by:end -->

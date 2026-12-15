@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-q8](README.md) / bob-cli-q8.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-q8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.land.md) · **Assignee:** `bob-cli-q8.10.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-q8.land` · **Assignee:** `bob-cli-q8.10.land`
 **Created:** 2026-11-26 02:09:19 EST · **Closed:** 2026-11-26 07:31:09 EST
 **Plan:** [202611/finish\_plain\_link\_ties.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_plain_link_ties.md)
 
@@ -62,7 +62,7 @@ Close the gaps the bob-cli-q8 landing found. Every nav dependency writer, counte
 | read-by | [agent:bob-cli-q8.10.1][1] | need epic scope | 1 |
 | read-by | [agent:bob-cli-q8.10.2][2] | Need parent epic scope for phase q8.10.2 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-q8.10.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-q8.10.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.10.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.10.2/README.md
 
 <!-- sase:referenced-by:end -->

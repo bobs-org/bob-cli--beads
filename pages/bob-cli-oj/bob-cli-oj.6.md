@@ -48,8 +48,10 @@ links-footer: add outer `«`/`»` group arms, the current-group context, the `]}
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oj.6][1] | Need the phase scope, notes, remaining work, and design | 5 |
 | read-by | [agent:bob-cli-oj.7][2] | Need landed phase notes, versions, and follow-ups before adoption and e2e proof | 2 |
+| read-by | [agent:bob-cli-oj.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.land.md
 
 <!-- sase:referenced-by:end -->

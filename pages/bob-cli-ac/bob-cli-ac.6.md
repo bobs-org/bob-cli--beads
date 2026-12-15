@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ac](README.md) / bob-cli-ac.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.w1.md) · **Assignee:** `bob-cli-ac.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95.w1` · **Assignee:** `bob-cli-ac.6` · **Size:** medium
 **Created:** 2026-10-20 18:36:54 EDT · **Closed:** 2026-10-20 23:12:19 EDT
 **Plan:** [202610/crates\_io\_release\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/crates_io_release_train.md)
 
@@ -40,6 +40,6 @@ docs-dev: write the Develop > Releases section (hub, tutorial, explanation, how-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ac.6][1] | Check prior phase notes for recorded remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ac.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ac.6/README.md
 
 <!-- sase:referenced-by:end -->

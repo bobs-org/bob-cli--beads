@@ -20,8 +20,14 @@ nav-walk: give bob-navigation-hotkeys tier-aware jump notices, a commitments-don
 - **Depends on:** [bob-cli-3g.2](bob-cli-3g.2.md) ✓ · ⧖ 2026-10-01
 - **Blocks:** [bob-cli-3g.4](bob-cli-3g.4.md) ✓ · ⧖ 2026-10-01
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-3g.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3g.3/README.md) | [bob-cli-3g.3](bob-cli-3g.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3g.4][1] | Check prior phase status | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3g.4/README.md
+
+<!-- sase:referenced-by:end -->

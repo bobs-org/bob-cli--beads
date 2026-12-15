@@ -42,7 +42,9 @@ mark-core: in bob-ledger-tools, add the pure, synchronous gates, leaf predicate,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k7.4--4][1] | Confirm phase state and recorded clean-base failures before completion | 1 |
+| read-by | [agent:bob-cli-k7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-k7.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.land/README.md
 
 <!-- sase:referenced-by:end -->

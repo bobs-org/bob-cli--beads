@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg.7.1](bob-cli-vg.7.1.md) / bob-cli-vg.7.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) · **Assignee:** `bob-cli-vg.7.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-vg.7` · **Assignee:** `bob-cli-vg.7.1.1` · **Size:** medium
 **Created:** 2026-12-07 03:43:21 EST · **Closed:** 2026-12-07 07:26:32 EST
 **Plan:** [202612/refs\_change\_parent.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/refs_change_parent.md)
 
@@ -23,18 +23,6 @@ reparent-core: add portable Refs reparent JSON and transport contracts, optional
 
 - **Blocks:** [bob-cli-vg.7.1.2](bob-cli-vg.7.1.2.md) ✓ · ⧖ 2026-12-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.1.md) | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@5408dc5`](https://github.com/bobs-org/bob-mac-capture/commit/5408dc511d7de225338c1711823b026e7a581655) | feat(refs): add Change Parent reparent contracts, ranking, and card state | [bob-cli-vg.7.1.1](bob-cli-vg.7.1.1.md) | 2026-12-07 06:48:42 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,8 +30,11 @@ reparent-core: add portable Refs reparent JSON and transport contracts, optional
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.7.1.land][1] | Need the child scope and notes | 1 |
-| read-by | [agent:bob-cli-vg.7.1.land--c][1] | Reread closed descendant before closing parent epic bob-cli-vg.7.1 | 1 |
+| read-by | [agent:bob-cli-vg.7.1.land--c][2] | Reread closed descendant before closing parent epic bob-cli-vg.7.1 | 1 |
+| read-by | [agent:bob-cli-vg.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.7.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vg.7.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

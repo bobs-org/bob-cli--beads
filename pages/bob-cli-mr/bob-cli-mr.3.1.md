@@ -17,7 +17,7 @@
 | related | file:explicit:7aa8ba853d55aee2765444f5 | attached via sase artifact create --bead |
 | related | file:explicit:c5c3f5771f7e66352b19542a | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/highlights_scan_lock_window.md
 
@@ -70,7 +70,9 @@ Follow-ups carried from lander triage: mr.3.1.1 #1 and mr.3.1.2 #1 duplicate gen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mr.3.1.1][1] | need parent epic scope and decisions | 1 |
+| read-by | [agent:bob-cli-mr.land--2][2] | Confirm nested scan plan remains done | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mr.3.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.land.md
 
 <!-- sase:referenced-by:end -->

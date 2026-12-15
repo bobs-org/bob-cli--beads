@@ -55,7 +55,9 @@ athena-hostile-alerts: in the tailnet repo, add per-user CPU telemetry (process-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.7--1][1] | confirm notes landed, bead stays open | 3 |
 | read-by | [agent:bob-cli-h8.7--2][1] | Need the phase scope, design, prior live acceptance, and remaining closure work after confirmed email receipt | 1 |
+| read-by | [agent:bob-cli-h8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h8.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 
 <!-- sase:referenced-by:end -->

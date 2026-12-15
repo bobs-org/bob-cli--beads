@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_mac_capture_history_restore.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_mac_capture_history_restore.md
 
 <!-- sase:links:end -->
@@ -55,3 +57,15 @@ epic-symbols: none.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--plans | [`bob-cli--plans@1faead0`](https://github.com/bobs-org/bob-cli--plans/commit/1faead0bfb5224fb6dd7b7a2fafa7596f9a5c783) | chore(plans): mark bob-mac-capture history restore epic done | [bob-cli-jf.1](bob-cli-jf.1.md) | 2026-11-10 08:15:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-jf.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-jf.1.land/README.md
+
+<!-- sase:referenced-by:end -->

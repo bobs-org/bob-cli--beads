@@ -26,8 +26,16 @@ visual_review: screenshot every surface in light and dark through the e2e harnes
 - **Depends on:** [bob-cli-ft.6](bob-cli-ft.6.md) ✓ · ⧖ 2026-11-02
 - **Depends on:** [bob-cli-ft.7](bob-cli-ft.7.md) ✓ · ⧖ 2026-11-02
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ft.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ft.8/README.md) | [bob-cli-ft.8](bob-cli-ft.8.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-mf.2][1] | Check whether the hardcoded block-marks fixture failure is already tracked | 1 |
+| read-by | [agent:bob-cli-mj.4][2] | Check whether the clean-base block-marks e2e self-test failure is already tracked. | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mf.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.4/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/weekly_reviews_w43_to_w27.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/weekly_reviews_w43_to_w27.md
 
 <!-- sase:links:end -->
@@ -140,3 +142,19 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--plans | [`bob-cli--plans@0b7d34f`](https://github.com/bobs-org/bob-cli--plans/commit/0b7d34f4d4869133b519caa744374da4269e156a) | chore(plans): mark weekly\_reviews\_w43\_to\_w27 done after landing bob-cli-gr | [bob-cli-gr](README.md) | 2026-11-03 22:33:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-gr.land][1] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:research.3b.gem][2] | Check if bob-cli-gr is closed or active | 1 |
+| read-by | [agent:research.3u.cld][3] | See how the W27-W43 backfill drafting epic framed the period-review task | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gr.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3u.cld/README.md
+
+<!-- sase:referenced-by:end -->

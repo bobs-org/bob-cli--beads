@@ -22,12 +22,6 @@ capture-records: teach capture the @dir/ and @dir/^stem record items with key:: 
 - **Depends on:** [bob-cli-ir.2](bob-cli-ir.2.md) ✓ · ⧖ 2026-11-08
 - **Blocks:** [bob-cli-ir.6](bob-cli-ir.6.md) ✓ · ⧖ 2026-11-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ir.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ir.5.md) | [bob-cli-ir.5](bob-cli-ir.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

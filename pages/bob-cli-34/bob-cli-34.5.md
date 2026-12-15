@@ -33,3 +33,15 @@ decay-docs: add the bob-cli docs/projects.md section, the reason-table rows, and
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@0f31093`](https://github.com/bbugyi200/dotfiles/commit/0f31093073d6fb98e1164fa6d2cdeec365f831b4) | docs: document priority roll decay defaults in bob config | [bob-cli-34.5](bob-cli-34.5.md) | 2026-10-01 01:32:22 EDT |
 | bob-cli | [`849e9fe`](https://github.com/bobs-org/bob-cli/commit/849e9fee9dc44d16483e988919dc69ab87bf2ddc) | docs: recommended roll and priority decay docs with config guard test | [bob-cli-34.5](bob-cli-34.5.md) | 2026-10-01 01:39:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-34.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-34.5/README.md
+
+<!-- sase:referenced-by:end -->

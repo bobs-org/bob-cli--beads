@@ -43,9 +43,11 @@ align-cli: preview-by-default command with per-item action overrides, a guarded 
 | read-by | [agent:bob-cli-y7.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y7.5][2] | Read handoff notes from prerequisite phases for merged outline | 1 |
 | read-by | [agent:bob-cli-y7.6][3] | Need align-cli/align-model close notes for the bob prose align JSON contract | 2 |
+| read-by | [agent:bob-cli-y7.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.land/README.md
 
 <!-- sase:referenced-by:end -->

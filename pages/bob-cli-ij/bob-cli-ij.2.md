@@ -41,7 +41,9 @@ plugins: in bob-plugins, mirror nearest-note colors and the grey mute in the hom
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ij.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-ij.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.land/README.md
 
 <!-- sase:referenced-by:end -->

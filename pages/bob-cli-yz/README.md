@@ -84,8 +84,8 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-yz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-yz.2.md) | [bob-cli-yz.2](bob-cli-yz.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-yz.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.1/README.md) | [bob-cli-yz.2.1.1](bob-cli-yz.2.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md) | [bob-cli-yz.2.1.2](bob-cli-yz.2.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-yz.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.4/README.md) | [bob-cli-yz.2.1.4](bob-cli-yz.2.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-yz.2.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.4/README.md) | [bob-cli-yz.2.1.4](bob-cli-yz.2.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-yz.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md) | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-yz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md) | [bob-cli-yz.3](bob-cli-yz.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-yz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md) | [bob-cli-yz.4](bob-cli-yz.4.md) | 0 |
@@ -101,5 +101,3 @@ flowchart TD
 | bob-cli | [`cb3b647`](https://github.com/bobs-org/bob-cli/commit/cb3b647afb4e82dcc5d1435875287702396f4d0a) | refactor(capture): collapse %o and %a into one task-tag kind | [bob-cli-yz.1](bob-cli-yz.1.md) | 2026-12-15 10:53:11 EST |
 | bob-cli | [`4f3a34d`](https://github.com/bobs-org/bob-cli/commit/4f3a34d055fe787eb26eecaeb090a441ee716b02) | refactor(capture): thread a TaskTagCatalog through capture parse, completion, rewrite, and the splice | [bob-cli-yz.2.1.1](bob-cli-yz.2.1.1.md) | 2026-12-15 11:52:11 EST |
 | bob-cli | [`485f258`](https://github.com/bobs-org/bob-cli/commit/485f2589f554ab41f6fe64c0aea3a6f6c5869bd2) | feat(capture)!: replace %o and %a with one %o:\<tag\> task-tag directive (grammar 50) | [bob-cli-yz.2.1.2](bob-cli-yz.2.1.2.md) | 2026-12-15 13:05:59 EST |
-| bob-cli | [`ab27442`](https://github.com/bobs-org/bob-cli/commit/ab27442d45c423d28ebc0dcc1a07b302e38049f5) | feat(capture): guard misplaced %o:\<tag\> directives and cover grammar-50 task-tag edges | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 2026-12-15 14:41:19 EST |
-| bob-cli | [`c58ec2e`](https://github.com/bobs-org/bob-cli/commit/c58ec2e33c86f663b3991cfffaf1a3ceb3169bad) | docs(capture): document the %o:\<tag\> directive and record its decision | [bob-cli-yz.2.1.4](bob-cli-yz.2.1.4.md) | 2026-12-15 15:03:36 EST |

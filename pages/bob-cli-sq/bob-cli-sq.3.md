@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sq](README.md) / bob-cli-sq.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.71.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.71.linker.w0.md) · **Assignee:** `bob-cli-sq.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.71.linker.w0` · **Assignee:** `bob-cli-sq.3` · **Size:** medium
 **Created:** 2026-12-01 11:51:30 EST · **Closed:** 2026-12-01 14:18:50 EST
 **Plan:** [202612/task\_anatomy\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_anatomy_marks.md)
 
@@ -42,6 +42,6 @@ anatomy-contract: add the pure Rust task_anatomy role model, the authoritative t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sq.3--1][1] | Need phase scope, notes, and whether earlier work already landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sq.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sq.3.md
 
 <!-- sase:referenced-by:end -->

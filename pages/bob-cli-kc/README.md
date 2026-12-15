@@ -20,7 +20,7 @@
 | related | file:explicit:df5f52dc2e75c4caa6d1c879 | attached via sase artifact create --bead |
 | related | file:explicit:f83da980d7f71f1ddc4d33d1 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/cmd_y_copy_card.md
 
@@ -112,8 +112,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kc.2][1] | Need epic context | 1 |
 | read-by | [agent:bob-cli-kc.4][2] | Need parent epic DECISIONS, phase list, and remaining work context | 1 |
+| read-by | [agent:bob-cli-ld.2][3] | Need to determine whether active Copy card work caused the current plugins reference budget failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kc.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kc.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.2/README.md
 
 <!-- sase:referenced-by:end -->

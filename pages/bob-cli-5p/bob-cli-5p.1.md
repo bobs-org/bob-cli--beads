@@ -20,7 +20,7 @@ rust: write the RECURRING contract and RC vectors into docs/freshness.md, add du
 ## Dependencies
 
 - **Blocks:** [bob-cli-5p.2](bob-cli-5p.2.md) ✓ · ⧖ 2026-10-08
-- **Blocks:** [bob-cli-5p.4](bob-cli-5p.4.md) ◐ · ⧖ 2026-10-08
+- **Blocks:** [bob-cli-5p.4](bob-cli-5p.4.md) ✓ · ⧖ 2026-10-08
 
 ## Agents
 

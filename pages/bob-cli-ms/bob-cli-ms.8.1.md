@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ms.8](bob-cli-ms.8.md) / bob-cli-ms.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ms.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.land.md) · **Assignee:** `bob-cli-ms.8.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ms.land` · **Assignee:** `bob-cli-ms.8.1` · **Size:** medium
 **Created:** 2026-11-17 22:26:14 EST · **Closed:** 2026-11-18 07:13:58 EST
 **Plan:** [202611/record\_card\_title\_and\_proof.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card_title_and_proof.md)
 
@@ -24,7 +24,7 @@ sheet-title: in bob-ledger-tools, render the record title at the top of the reco
 ## Dependencies
 
 - **Blocks:** [bob-cli-ms.8.2](bob-cli-ms.8.2.md) ✓ · ⧖ 2026-11-17
-- **Blocks:** [bob-cli-ms.8.3](bob-cli-ms.8.3.md) ◐ · ⧖ 2026-11-17
+- **Blocks:** [bob-cli-ms.8.3](bob-cli-ms.8.3.md) ✓ · ⧖ 2026-11-17
 
 ## Agents
 
@@ -46,6 +46,6 @@ sheet-title: in bob-ledger-tools, render the record title at the top of the reco
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ms.8.1--1][1] | Need the phase scope, design file, and remaining notes before finishing the assigned work | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ms.8.1.md
 
 <!-- sase:referenced-by:end -->

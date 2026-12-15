@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7c](README.md) / bob-cli-7c.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.11.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.11.linker.w0.md) · **Assignee:** `bob-cli-7c.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.11.linker.w0` · **Assignee:** `bob-cli-7c.1` · **Size:** medium
 **Created:** 2026-10-13 09:48:12 EDT · **Closed:** 2026-10-13 10:15:00 EDT
 **Plan:** [202610/successor\_offers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/successor_offers.md)
 
@@ -44,7 +44,7 @@ contract: rewrite task-dependencies §12 as Successor Offers (offer ladder, proj
 | read-by | [agent:bob-cli-7c.1--1][1] | Need the phase scope, notes, and design file after failed just check | 1 |
 | read-by | [agent:bob-cli-7c.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-7c.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7c.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7c.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7c.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -46,8 +46,14 @@ Deleted-anchor inbound leftovers (historical, left in place): done/sase_done.md 
 
 - **Blocks:** [bob-cli-9y.3](bob-cli-9y.3.md) ✓ · ⧖ 2026-10-19
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-9y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.2/README.md) | [bob-cli-9y.2](bob-cli-9y.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-9y.land][1] | Need the child scope and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9y.land/README.md
+
+<!-- sase:referenced-by:end -->

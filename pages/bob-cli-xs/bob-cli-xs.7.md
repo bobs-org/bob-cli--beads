@@ -37,13 +37,7 @@ NOT HERE: Open sheet (bob-cli-xs.10) and the stranded-folds sheet (bob-cli-xs.8)
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@f73c112`](https://github.com/bobs-org/bob-plugins/commit/f73c112e31960bdde3a982c8b78784c802e91579) | feat(ledger-tools): show an album's beats on the post it feeds | [bob-cli-xs.7](bob-cli-xs.7.md) | 2026-12-13 21:05:38 EST |
+| [bbugyi200.athena.bob-cli-xs.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.7/README.md) | [bob-cli-xs.7](bob-cli-xs.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/q4_weekly_reviews_v2_redraft.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/q4_weekly_reviews_v2_redraft.md
 
 <!-- sase:links:end -->
@@ -76,3 +78,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--plans | [`bob-cli--plans@9478be3`](https://github.com/bobs-org/bob-cli--plans/commit/9478be34e5f65492c53dd4444132682d29842f86) | chore(plans): mark q4\_weekly\_reviews\_v2\_redraft done after bob-cli-j4 landed | [bob-cli-j4](README.md) | 2026-11-09 12:02:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-j4.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j4.land/README.md
+
+<!-- sase:referenced-by:end -->

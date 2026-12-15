@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph](README.md) / bob-cli-ph.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5x.linker.w0.md) · **Assignee:** `bob-cli-ph.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5x.linker.w0` · **Assignee:** `bob-cli-ph.2` · **Size:** large
 **Created:** 2026-11-22 17:36:48 EST · **Closed:** 2026-11-23 18:31:21 EST
 **Plan:** [202611/true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/true_case_drawers.md)
 
@@ -72,7 +72,7 @@ Smoke: apollo lacks xvfb-run/Obsidian; ran on athena from a detached worktree at
 | read-by | [agent:bob-cli-ph.2--1][1] | Record exact check outcomes and deployment evidence before closing this assigned phase | 1 |
 | read-by | [agent:bob-cli-ph.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.land/README.md
 
 <!-- sase:referenced-by:end -->

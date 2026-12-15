@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-pl](README.md) / bob-cli-pl.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5y.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5y.linker.w1.md) · **Assignee:** `bob-cli-pl.9` · **Size:** large
-**Created:** 2026-11-22 20:56:41 EST
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5y.linker.w1` · **Assignee:** `bob-cli-pl.9` · **Size:** large
+**Created:** 2026-11-22 20:56:41 EST · **Closed:** 2026-11-26 08:34:46 EST
 **Plan:** [202611/area\_project\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_cards.md)
 
 ## Description
@@ -22,12 +22,6 @@ takeover: own the frontmatter on eligible area/project notes behind props_contra
 - **Depends on:** [bob-cli-pl.7](bob-cli-pl.7.md) ✓ · ⧖ 2026-11-22
 - **Depends on:** [bob-cli-pl.8](bob-cli-pl.8.md) ✓ · ⧖ 2026-11-22
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-pl.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.9.md) | [bob-cli-pl.9](bob-cli-pl.9.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -36,8 +30,16 @@ takeover: own the frontmatter on eligible area/project notes behind props_contra
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.9.1.1][1] | Check parent phase scope and decisions | 1 |
 | read-by | [agent:fx][2] | Map the pl epic dependency graph | 1 |
+| read-by | [agent:research.6h.cdx][3] | Distinguish canceled work from landed ownership implementation | 2 |
+| read-by | [agent:research.6h.cld][4] | Learn what pl.9 takeover had landed before cancel | 2 |
+| read-by | [agent:research.6h.gem][5] | Audit landed vs unfinished work for canceled epics pl and q6 | 1 |
+| read-by | [agent:research.6h.grk][6] | Need the bank.md arbitration child epic that mixed area and bank cards | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.9.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.9.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
 
 <!-- sase:referenced-by:end -->

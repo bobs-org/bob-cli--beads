@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nj](README.md) / bob-cli-nj.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.f3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.f3.md) · **Assignee:** `bob-cli-nj.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.f3` · **Assignee:** `bob-cli-nj.1` · **Size:** medium
 **Created:** 2026-11-19 12:14:02 EST · **Closed:** 2026-11-19 14:28:09 EST
 **Plan:** [202611/log\_reason\_recall.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/log_reason_recall.md)
 
@@ -43,6 +43,6 @@ logs-catalog: add a cached scanner over task Schedule, Work, Rotten, and Cancel 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nj.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nj.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nj.1/README.md
 
 <!-- sase:referenced-by:end -->

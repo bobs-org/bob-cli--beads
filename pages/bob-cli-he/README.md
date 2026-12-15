@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/percent_c_history_agreement.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-hp][2] | bob-cli-he's 12e36842 added one of the two duplicate clipboard registrations |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/percent_c_history_agreement.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-hp/README.md
 
 <!-- sase:links:end -->
 
@@ -42,11 +44,11 @@ FOLLOW-UP TRIAGE: (1) he.1 docs-check tutorial gate: resolved, just docs-check p
 | [bob-cli-he.1](bob-cli-he.1.md) | History providers, Alfred adapter, Clipy fixes, and config selection | ✓ closed | medium | 2026-11-05 | 1 | 1 |
 | [bob-cli-he.2](bob-cli-he.2.md) | Trust history only when its newest entry equals the live clipboard | ✓ closed | medium | 2026-11-05 | 1 | 1 |
 | [bob-cli-he.3](bob-cli-he.3.md) | Report history provider and entry ages | ✓ closed | small | 2026-11-05 | 1 | 1 |
-| [bob-cli-he.4](bob-cli-he.4.md) | Mac Clip card shows provider and ages | ✓ closed | small | 2026-11-05 | 1 | 0 |
+| [bob-cli-he.4](bob-cli-he.4.md) | Mac Clip card shows provider and ages | ✓ closed | small | 2026-11-05 | 0 | 0 |
 | [bob-cli-he.5](bob-cli-he.5.md) | Pin Alfred in the managed bob config | ✓ closed | xsmall | 2026-11-05 | 1 | 1 |
 | [bob-cli-he.6](bob-cli-he.6.md) | One clipboard snapshot per capture and bounded clipboard commands | ✓ closed | medium | 2026-11-05 | 1 | 1 |
 | [bob-cli-he.7](bob-cli-he.7.md) | Read-only bob clipboard status report | ✓ closed | medium | 2026-11-05 | 1 | 1 |
-| [bob-cli-he.8](bob-cli-he.8.md) | Acceptance on the Mac and wait tuning | ✓ closed | small | 2026-11-05 | 1 | 0 |
+| [bob-cli-he.8](bob-cli-he.8.md) | Acceptance on the Mac and wait tuning | ✓ closed | small | 2026-11-05 | 0 | 0 |
 
 ## Lineage
 
@@ -85,11 +87,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-he.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.1/README.md) | [bob-cli-he.1](bob-cli-he.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-he.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-he.2.md) | [bob-cli-he.2](bob-cli-he.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-he.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.3/README.md) | [bob-cli-he.3](bob-cli-he.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-he.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-he.4.md) | [bob-cli-he.4](bob-cli-he.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-he.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.5/README.md) | [bob-cli-he.5](bob-cli-he.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-he.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.6/README.md) | [bob-cli-he.6](bob-cli-he.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-he.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.7/README.md) | [bob-cli-he.7](bob-cli-he.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-he.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.8/README.md) | [bob-cli-he.8](bob-cli-he.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-he.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.land/README.md) | [bob-cli-he](README.md) | 2 |
 
 ## Commits
@@ -111,8 +111,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-he.5][1] | epic context | 1 |
+| read-by | [agent:bob-cli-h8.land][1] | Check owner of clipboard catalog test failures | 1 |
+| read-by | [agent:bob-cli-he.5][2] | epic context | 1 |
+| read-by | [agent:bob-cli-he.land][3] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-hn.2][4] | Determine whether an existing task bead already tracks the clean-base clipboard checks | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-he.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.2/README.md
 
 <!-- sase:referenced-by:end -->

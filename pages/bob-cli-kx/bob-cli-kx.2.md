@@ -22,12 +22,6 @@ core: Implement the opt-in gmail.sync.archive machinery: closed-task scan includ
 - **Depends on:** [bob-cli-kx.1](bob-cli-kx.1.md) ✓ · ⧖ 2026-11-12
 - **Blocks:** [bob-cli-kx.3](bob-cli-kx.3.md) ✓ · ⧖ 2026-11-12
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.2.md) | [bob-cli-kx.2](bob-cli-kx.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

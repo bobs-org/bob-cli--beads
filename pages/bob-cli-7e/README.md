@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/prerequisite_blocks_lines.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-7i][2] | BLOCKS-lines epic whose 7e.8 conversion mirror introduced the regression |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prerequisite_blocks_lines.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-7i/README.md
 
 <!-- sase:links:end -->
 
@@ -41,7 +43,7 @@ Every open task that other open tasks depend on carries one machine-owned `🧱 
 | [bob-cli-7e.6](bob-cli-7e.6.md) | Capture \`&\` and dependency drops keep the mirror current | ✓ closed | medium | 2026-10-13 | 1 | 1 |
 | [bob-cli-7e.7](bob-cli-7e.7.md) | Nav planner seam, minting, and cross-note follow-ups | ✓ closed | medium | 2026-10-13 | 1 | 1 |
 | [bob-cli-7e.8](bob-cli-7e.8.md) | Every remaining nav writer, the hand-edit mirror, and undo | ✓ closed | medium | 2026-10-13 | 1 | 1 |
-| [bob-cli-7e.9](bob-cli-7e.9.md) | Install, verify, reach the MacBook, record | ✓ closed | small | 2026-10-13 | 1 | 0 |
+| [bob-cli-7e.9](bob-cli-7e.9.md) | Install, verify, reach the MacBook, record | ✓ closed | small | 2026-10-13 | 0 | 0 |
 
 ## Lineage
 
@@ -93,7 +95,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-7e.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.6/README.md) | [bob-cli-7e.6](bob-cli-7e.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-7e.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.7/README.md) | [bob-cli-7e.7](bob-cli-7e.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-7e.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.8/README.md) | [bob-cli-7e.8](bob-cli-7e.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-7e.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.9/README.md) | [bob-cli-7e.9](bob-cli-7e.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-7e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md) | [bob-cli-7e](README.md) | 1 |
 
 ## Commits
@@ -117,10 +118,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-7e.5][1] | Need epic DECISIONS and remaining phases | 1 |
-| read-by | [agent:bob-cli-7e.6][2] | Need epic scope and DECISIONS | 1 |
+| read-by | [agent:bob-cli-7c.land][1] | Check status of concurrently-landed epics for integration with bob-cli-7c | 1 |
+| read-by | [agent:bob-cli-7e.5][2] | Need epic DECISIONS and remaining phases | 1 |
+| read-by | [agent:bob-cli-7e.6][3] | Need epic scope and DECISIONS | 1 |
+| read-by | [agent:bob-cli-7e.land][4] | Need the epic notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7c.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
 
 <!-- sase:referenced-by:end -->

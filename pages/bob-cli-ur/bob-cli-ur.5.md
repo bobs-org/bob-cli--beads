@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ur](README.md) / bob-cli-ur.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ht](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ht.md) · **Assignee:** `bob-cli-ur.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ht` · **Assignee:** `bob-cli-ur.5` · **Size:** medium
 **Created:** 2026-12-06 03:36:48 EST · **Closed:** 2026-12-06 08:37:51 EST
 **Plan:** [202612/described\_album\_fields.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_album_fields.md)
 
@@ -61,9 +61,9 @@ backfill: after bob-cli-uk.10 closes, apply the approved field copy one guarded 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.5][1] | Confirm the assigned phase is still open before completing its authorized memory and closure steps | 2 |
-| read-by | [agent:bob-cli-ur.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-ur.land][2] | Need the child scope and notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.land/README.md
 
 <!-- sase:referenced-by:end -->

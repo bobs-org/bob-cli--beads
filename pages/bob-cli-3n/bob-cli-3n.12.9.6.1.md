@@ -33,3 +33,15 @@ nav-writer-regressions: build the recovery snapshot for field-only clears and ga
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@f905e10`](https://github.com/bobs-org/bob-plugins/commit/f905e1042727d09527fadd7bad3fddfa125f74db) | fix(nav): close writer regressions — recovery snapshot gate, counted single-transaction remove, blockquote refusals, DP30 (1.62.0) | [bob-cli-3n.12.9.6.1](bob-cli-3n.12.9.6.1.md) | 2026-10-03 03:09:26 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3n.12.9.6.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.1/README.md
+
+<!-- sase:referenced-by:end -->

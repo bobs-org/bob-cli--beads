@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-eb](README.md) / bob-cli-eb.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2u.linker.w0.md) · **Assignee:** `bob-cli-eb.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2u.linker.w0` · **Assignee:** `bob-cli-eb.5` · **Size:** small
 **Created:** 2026-10-29 20:03:07 EDT · **Closed:** 2026-10-29 20:14:58 EDT
 **Plan:** [202610/ref\_table\_layout\_for\_highlights.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_table_layout_for_highlights.md)
 
@@ -37,6 +37,6 @@ pdfkit-report: write ready-to-send drafts for the Highlights developer and Apple
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-eb.5][1] | Verify the completed phase close and recorded evidence | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-eb.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-eb.5/README.md
 
 <!-- sase:referenced-by:end -->

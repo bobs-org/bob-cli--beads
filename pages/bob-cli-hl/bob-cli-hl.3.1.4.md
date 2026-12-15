@@ -44,8 +44,10 @@ feedback: implement merge_in_pending, fd-0 shell protection, existing-merge teac
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hl.3.1.4][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-hl.3.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hl.land][3] | Need the child scope and notes to collect PROPOSED FOLLOW-UP entries | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

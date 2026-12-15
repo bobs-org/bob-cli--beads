@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ur
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ht](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ht.md) · **Assignee:** `bob-cli-ur.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ht` · **Assignee:** `bob-cli-ur.land`
 **Created:** 2026-12-06 03:36:48 EST · **Closed:** 2026-12-06 14:34:28 EST
 **Plan:** [202612/described\_album\_fields.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_album_fields.md)
 
@@ -50,7 +50,7 @@ Every new album field is born with a one-sentence description of what belongs in
 | [bob-cli-ur.1](bob-cli-ur.1.md) | bob-cli: field.add carries a description, legacy gaps warn, menus and records show say it | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [bob-cli-ur.2](bob-cli-ur.2.md) | bob-plugins: field descriptions on every read surface | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [bob-cli-ur.3](bob-cli-ur.3.md) | Schema Card authoring, then bob requires a description on every new field | ✓ closed | medium | 2026-12-06 | 1 | 2 |
-| [bob-cli-ur.4](bob-cli-ur.4.md) | Bob Mac Capture: the field list and every active field show their rule | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [bob-cli-ur.4](bob-cli-ur.4.md) | Bob Mac Capture: the field list and every active field show their rule | ✓ closed | medium | 2026-12-06 | 0 | 0 |
 | [bob-cli-ur.5](bob-cli-ur.5.md) | Describe the vault's 40 remaining fields and accept every surface | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
@@ -82,9 +82,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ur.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ur.1.md) | [bob-cli-ur.1](bob-cli-ur.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ur.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md) | [bob-cli-ur.2](bob-cli-ur.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.3/README.md) | [bob-cli-ur.3](bob-cli-ur.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ur.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md) | [bob-cli-ur.5](bob-cli-ur.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 5 |
+| [bbugyi200.apollo.bob-cli-ur.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md) | [bob-cli-ur](README.md) | 2 |
 
 ## Commits
 
@@ -96,11 +95,7 @@ flowchart TD
 | bob-cli | [`b978bd0`](https://github.com/bobs-org/bob-cli/commit/b978bd0d74f8a8b0681ae77c8d69a479b15978f2) | feat(albums)!: require a description on every new album field | [bob-cli-ur.3](bob-cli-ur.3.md) | 2026-12-06 07:34:07 EST |
 | bob-plugins | [`bob-plugins@e71130c`](https://github.com/bobs-org/bob-plugins/commit/e71130c0df576475c8efc622a499a0be85599215) | feat(bob-ledger-tools): author field descriptions in the Schema Card | [bob-cli-ur.3](bob-cli-ur.3.md) | 2026-12-06 07:34:48 EST |
 | bob-cli | [`ed67c2c`](https://github.com/bobs-org/bob-cli/commit/ed67c2c4a403c9d6a6490bcd7a6b8765e1a670f9) | feat(albums): backfill field descriptions without page churn | [bob-cli-ur.5](bob-cli-ur.5.md) | 2026-12-06 08:39:30 EST |
-| bob-mac-capture | [`bob-mac-capture@ed8fccc`](https://github.com/bobs-org/bob-mac-capture/commit/ed8fccc14bf11f3c3cab66cd3a203f27ff68c904) | feat(record-card): render field descriptions in candidate rows and rule lines | [bob-cli-ur.4](bob-cli-ur.4.md) | 2026-12-06 08:39:53 EST |
 | bob-cli | [`66d654d`](https://github.com/bobs-org/bob-cli/commit/66d654da1d1fd3d3992a3ea31f776002d3a7e8e7) | docs(albums): document field descriptions in capture menus and records show | [bob-cli-ur](README.md) | 2026-12-06 09:15:29 EST |
-| bob-mac-capture | [`bob-mac-capture@a42401f`](https://github.com/bobs-org/bob-mac-capture/commit/a42401f3ad93cfcba87cff0660cfd83a56bd073f) | feat(capture): add described fields to album records | [bob-cli-ur](README.md) | 2026-12-06 12:57:00 EST |
-| bob-plugins | [`bob-plugins@84244d0`](https://github.com/bobs-org/bob-plugins/commit/84244d031b64387ec768bf8036b6863f2b051063) | feat(ledger): add described album fields to track cards | [bob-cli-ur](README.md) | 2026-12-06 12:57:43 EST |
-| bob-mac-capture | [`bob-mac-capture@5732896`](https://github.com/bobs-org/bob-mac-capture/commit/573289661a097141176668187e171332aa9cf83b) | test(record-card): repair described-field expectations and assist-driven keyboard test | [bob-cli-ur](README.md) | 2026-12-06 14:35:32 EST |
 | bob-cli--plans | [`bob-cli--plans@5f97ac4`](https://github.com/bobs-org/bob-cli--plans/commit/5f97ac422321caf7826e990f95284e547468555f) | chore(plans): mark described album fields epic and landing tale done | [bob-cli-ur](README.md) | 2026-12-06 14:36:04 EST |
 
 <!-- sase:referenced-by:start -->
@@ -111,10 +106,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.2][1] | parent epic scope | 1 |
 | read-by | [agent:bob-cli-ur.4][2] | Need parent epic scope | 1 |
-| read-by | [agent:bob-cli-ur.land][3] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-ur.land][3] | Need the epic scope, children, and linked plan file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.land/README.md
 
 <!-- sase:referenced-by:end -->

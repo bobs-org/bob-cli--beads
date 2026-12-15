@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw.8.1](bob-cli-pw.8.1.md) / bob-cli-pw.8.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pw.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.md) · **Assignee:** `bob-cli-pw.8.1.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pw.8` · **Assignee:** `bob-cli-pw.8.1.2` · **Size:** small
 **Created:** 2026-11-24 23:55:02 EST · **Closed:** 2026-11-25 00:47:03 EST
 **Plan:** [202611/mac\_meeting\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_meeting_notes.md)
 
@@ -41,6 +41,6 @@ meetings-library: add RefKind.meeting, the Meetings scope on Command-6, presenta
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.8.1.2--1][1] | Need the phase scope, design file, notes, and prior work status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.8.1.2.md
 
 <!-- sase:referenced-by:end -->

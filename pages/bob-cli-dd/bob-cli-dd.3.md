@@ -7,6 +7,20 @@
 **Created:** 2026-10-27 18:53:11 EDT · **Closed:** 2026-10-27 19:11:05 EDT
 **Plan:** [202610/backlog\_batch\_b3.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/backlog_batch_b3.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-de][1] | Phase note 1 proposed this unrelated follow-up |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-de/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 theme-rename-bytes: resolve bob-cli-dc in bob-cli by preserving CRLF, mixed terminators, trailing spaces, and missing final newline in global theme rename; verify exact unchanged bytes and retain transaction/journal semantics.
@@ -21,7 +35,13 @@ theme-rename-bytes: resolve bob-cli-dc in bob-cli by preserving CRLF, mixed term
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-dd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dd.3/README.md) | [bob-cli-dd.3](bob-cli-dd.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-dd.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dd.3/README.md) | [bob-cli-dd.3](bob-cli-dd.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0421192`](https://github.com/bobs-org/bob-cli/commit/0421192684d525f556f44aa35a6e5ff61ef3660b) | fix(themes): preserve every byte outside renamed theme spans | [bob-cli-dd.3](bob-cli-dd.3.md) | 2026-10-27 19:12:02 EDT |
 
 <!-- sase:referenced-by:start -->
 

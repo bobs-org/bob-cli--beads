@@ -22,12 +22,6 @@ watch: fetch watched threads every run, refresh their mail notes, and apply each
 - **Blocks:** [bob-cli-ii.5](bob-cli-ii.5.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [bob-cli-ii.8](bob-cli-ii.8.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ii.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ii.4.md) | [bob-cli-ii.4](bob-cli-ii.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

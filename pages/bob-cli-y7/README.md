@@ -19,7 +19,7 @@
 | related | [bead:bob-cli-yc][4] | Follow-up triaged from epic bob-cli-y7's phase notes |
 | related | [bead:bob-cli-yd][5] | Follow-up triaged from epic bob-cli-y7's phase notes |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/merge_beats_outline.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ya/README.md
@@ -89,10 +89,10 @@ FOLLOW-UP TRIAGE:
 |---|---|---|---|---|---:|---:|
 | [bob-cli-y7.1](bob-cli-y7.1.md) | Align planner and report contract (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 | [bob-cli-y7.2](bob-cli-y7.2.md) | bob prose align command and prose\_align\_v1 (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 1 |
-| [bob-cli-y7.3](bob-cli-y7.3.md) | Plugin heading-words parity (bob-plugins) | ✓ closed | small | 2026-12-14 | 1 | 1 |
-| [bob-cli-y7.4](bob-cli-y7.4.md) | Album link on Outline and the album's way back (bob-plugins) | ✓ closed | small | 2026-12-14 | 1 | 1 |
-| [bob-cli-y7.5](bob-cli-y7.5.md) | Merged Outline cabinet (bob-plugins) | ✓ closed | medium | 2026-12-14 | 1 | 2 |
-| [bob-cli-y7.6](bob-cli-y7.6.md) | Align sheet, gB, and Align entry points (bob-plugins + vault vimrc) | ✓ closed | medium | 2026-12-14 | 1 | 2 |
+| [bob-cli-y7.3](bob-cli-y7.3.md) | Plugin heading-words parity (bob-plugins) | ✓ closed | small | 2026-12-14 | 1 | 0 |
+| [bob-cli-y7.4](bob-cli-y7.4.md) | Album link on Outline and the album's way back (bob-plugins) | ✓ closed | small | 2026-12-14 | 1 | 0 |
+| [bob-cli-y7.5](bob-cli-y7.5.md) | Merged Outline cabinet (bob-plugins) | ✓ closed | medium | 2026-12-14 | 1 | 1 |
+| [bob-cli-y7.6](bob-cli-y7.6.md) | Align sheet, gB, and Align entry points (bob-plugins + vault vimrc) | ✓ closed | medium | 2026-12-14 | 1 | 1 |
 
 ## Lineage
 
@@ -125,24 +125,20 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-y7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.1/README.md) | [bob-cli-y7.1](bob-cli-y7.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.2/README.md) | [bob-cli-y7.2](bob-cli-y7.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-y7.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md) | [bob-cli-y7.5](bob-cli-y7.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-y7.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md) | [bob-cli-y7.6](bob-cli-y7.6.md) | 2 |
+| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-y7.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md) | [bob-cli-y7.5](bob-cli-y7.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-y7.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md) | [bob-cli-y7.6](bob-cli-y7.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-y7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.land/README.md) | [bob-cli-y7](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@875e7bc`](https://github.com/bobs-org/bob-plugins/commit/875e7bcc57d9e793c80cff576c50685463ac59a0) | feat(prose): link a bound post and its album from both ends | [bob-cli-y7.4](bob-cli-y7.4.md) | 2026-12-14 20:58:28 EST |
 | bob-cli | [`6cb7d2f`](https://github.com/bobs-org/bob-cli/commit/6cb7d2fbaefaa934adc18a23e4d6b03e14dd8caf) | feat(prose): plan album alignment against the post's headings | [bob-cli-y7.1](bob-cli-y7.1.md) | 2026-12-14 21:31:09 EST |
-| bob-plugins | [`bob-plugins@da008a7`](https://github.com/bobs-org/bob-plugins/commit/da008a70a5caf3b3b77184e28e745425fcd7243f) | fix(beats): read heading words exactly as bob does | [bob-cli-y7.3](bob-cli-y7.3.md) | 2026-12-14 21:49:45 EST |
 | bob-cli | [`d68a131`](https://github.com/bobs-org/bob-cli/commit/d68a131d785de0475917a75cd49b0ca0e6f8fcc6) | feat(prose): align an album's sections with its note's headings | [bob-cli-y7.2](bob-cli-y7.2.md) | 2026-12-14 22:49:52 EST |
 | bob-cli | [`72aec4e`](https://github.com/bobs-org/bob-cli/commit/72aec4ea313646c425d97520987e47c844d96d54) | docs(memory): describe the merged Outline in the prose glossary | [bob-cli-y7.5](bob-cli-y7.5.md) | 2026-12-14 23:24:13 EST |
-| bob-plugins | [`bob-plugins@2aa7b16`](https://github.com/bobs-org/bob-plugins/commit/2aa7b16c670319555e3b811ce6ab15745be7f594) | feat(ledger-tools): merge the album's beats into the Prose Card Outline | [bob-cli-y7.5](bob-cli-y7.5.md) | 2026-12-14 23:24:46 EST |
 | bob-cli | [`222c6df`](https://github.com/bobs-org/bob-cli/commit/222c6df2784c9d92e6dfbd526752be43f1c13783) | docs(memory): add gB and the Align sheet to the prose glossary | [bob-cli-y7.6](bob-cli-y7.6.md) | 2026-12-15 00:13:19 EST |
-| bob-plugins | [`bob-plugins@84b96e1`](https://github.com/bobs-org/bob-plugins/commit/84b96e1e12870baf565f49b07a354435538b8304) | feat(ledger-tools): add the Align sheet that previews and applies bob prose align | [bob-cli-y7.6](bob-cli-y7.6.md) | 2026-12-15 00:14:50 EST |
 | bob-cli--plans | [`bob-cli--plans@6ddee3c`](https://github.com/bobs-org/bob-cli--plans/commit/6ddee3c40722928953a4b28276238cd0cf48f597) | chore(plans): mark merge\_beats\_outline done after landing bob-cli-y7 | [bob-cli-y7](README.md) | 2026-12-15 00:47:47 EST |
 
 <!-- sase:referenced-by:start -->
@@ -155,10 +151,12 @@ flowchart TD
 | read-by | [agent:bob-cli-y7.4][2] | Need epic context and phase list | 1 |
 | read-by | [agent:bob-cli-y7.5][3] | Check phase statuses for what gB/Align exists before glossary edit | 1 |
 | read-by | [agent:bob-cli-y7.6][4] | Need epic context and sibling phase status | 1 |
+| read-by | [agent:bob-cli-y7.land][5] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.land/README.md
 
 <!-- sase:referenced-by:end -->

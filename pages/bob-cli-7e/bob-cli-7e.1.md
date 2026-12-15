@@ -42,7 +42,9 @@ contract: write docs/task-dependencies.md §14 (grammar, membership, minting, or
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7e.1--1][1] | Need the phase scope, design file, notes, and remaining work | 1 |
+| read-by | [agent:bob-cli-7e.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-7e.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7e.land/README.md
 
 <!-- sase:referenced-by:end -->

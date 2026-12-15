@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ix](README.md) / bob-cli-ix.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3s.linker.w0.md) · **Assignee:** `bob-cli-ix.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3s.linker.w0` · **Assignee:** `bob-cli-ix.1` · **Size:** large
 **Created:** 2026-11-09 05:24:37 EST · **Closed:** 2026-11-09 06:55:09 EST
 **Plan:** [202611/sized\_pomodoro\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/sized_pomodoro_close.md)
 
@@ -43,6 +43,6 @@ grammar: add the shared size lexer and `PomodoroCloseSpec.size`, claim sized who
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ix.1--1][1] | Confirm assigned phase is complete so this recovery turn can close it | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ix.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ix.1.md
 
 <!-- sase:referenced-by:end -->

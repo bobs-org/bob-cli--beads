@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s3](README.md) / bob-cli-s3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6t.linker.w0.md) · **Assignee:** `bob-cli-s3.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6t.linker.w0` · **Assignee:** `bob-cli-s3.1` · **Size:** small
 **Created:** 2026-11-29 14:26:42 EST · **Closed:** 2026-11-29 15:34:15 EST
 **Plan:** [202611/capture\_percent\_task\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_percent_task_directives.md)
 
@@ -40,7 +40,7 @@ groundwork: add the single `%` directive registry every later phase extends, and
 | read-by | [agent:bob-cli-s0.land--3][1] | Review the upstream capture directive registry phase while checking item-start alias integration | 1 |
 | read-by | [agent:bob-cli-s3.1][2] | Need the phase scope, prior notes, design file, and governing decisions before completing the assigned phase | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s0.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s3.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s0.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s3.1/README.md
 
 <!-- sase:referenced-by:end -->

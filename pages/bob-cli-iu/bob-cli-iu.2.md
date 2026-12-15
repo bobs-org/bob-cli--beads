@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-iu](README.md) / bob-cli-iu.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.d0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.d0.md) · **Assignee:** `bob-cli-iu.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.d0` · **Assignee:** `bob-cli-iu.2` · **Size:** medium
 **Created:** 2026-11-08 16:46:40 EST · **Closed:** 2026-11-08 17:56:56 EST
 **Plan:** [202611/dot\_route\_alias.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/dot_route_alias.md)
 
@@ -42,7 +42,9 @@ mac-dot-fast-escape: generalize the `=` gesture arm and probe by key so a fast `
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-iu.2--1][1] | Check if earlier dot-route alias work landed and bead state before redoing verification | 1 |
+| read-by | [agent:bob-cli-iu.land--3][2] | Reread latest descendant notes before close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-iu.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-iu.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-iu.land.md
 
 <!-- sase:referenced-by:end -->

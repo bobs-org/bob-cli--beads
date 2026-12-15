@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/ref_create_mermaid_figures.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_create_mermaid_figures.md
 
 <!-- sase:links:end -->
@@ -80,3 +82,17 @@ flowchart TD
 | bob-cli | [`99b2ac4`](https://github.com/bobs-org/bob-cli/commit/99b2ac4085705d021d332bee440d52897364cd17) | feat(highlights): finish Mermaid diagram acceptance | [bob-cli-8y.4](bob-cli-8y.4.md) | 2026-10-17 22:19:05 EDT |
 | bob-cli | [`fd3f400`](https://github.com/bobs-org/bob-cli/commit/fd3f400b142ab667ca4ba885ebe5a8d2ea9976c1) | fix(highlights): repair Mermaid landing edge cases | [bob-cli-8y](README.md) | 2026-10-17 23:01:19 EDT |
 | bob-cli--plans | [`bob-cli--plans@cbf4447`](https://github.com/bobs-org/bob-cli--plans/commit/cbf444746d46a00cb4c426e93fc6119630054559) | docs(plan): mark Mermaid figures epic complete | [bob-cli-8y](README.md) | 2026-10-17 23:02:25 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-8y.land--1][1] | Need actual epic state, prior triage outcomes, and closeout context | 2 |
+| read-by | [agent:bob-cli-99.2--1][2] | Match the clean-base Mermaid failures to the existing tracking bead before recording a follow-up | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8y.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-99.2.md
+
+<!-- sase:referenced-by:end -->

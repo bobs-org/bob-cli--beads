@@ -39,7 +39,9 @@ mac: preview banner, a Mail Close card opened from bob's refusal, Y to confirm w
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-px.5][1] | check phase notes and remaining work | 2 |
+| read-by | [agent:bob-cli-px.land--1][2] | Read back phase verification for epic close note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-px.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md
 
 <!-- sase:referenced-by:end -->

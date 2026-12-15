@@ -41,7 +41,9 @@ bare_plus: a bare start name now ends at its last byte that is neither a digit n
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-im.2--2][1] | Need current phase status, notes, and remaining work after green just check | 1 |
+| read-by | [agent:bob-cli-im.land--4][2] | Recheck each epic descendant and all its notes before closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-im.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-im.land.md
 
 <!-- sase:referenced-by:end -->

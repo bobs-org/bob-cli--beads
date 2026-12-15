@@ -19,12 +19,6 @@ scan-lock: per scan_lock, plan the library lock-free and lock only for intake an
 
 - **Depends on:** [bob-cli-mr.2](bob-cli-mr.2.md) ✓ · ⧖ 2026-11-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-mr.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.3.md) | [bob-cli-mr.3](bob-cli-mr.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -32,7 +26,9 @@ scan-lock: per scan_lock, plan the library lock-free and lock only for intake an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mr.3.1.1][1] | need ancestor decisions | 1 |
+| read-by | [agent:bob-cli-mr.land--2][2] | Confirm T1 phase 3 remains closed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mr.3.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.land.md
 
 <!-- sase:referenced-by:end -->

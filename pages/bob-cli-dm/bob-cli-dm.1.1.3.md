@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.1.1](bob-cli-dm.1.1.md) / bob-cli-dm.1.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.1.md) · **Assignee:** `bob-cli-dm.1.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.1` · **Assignee:** `bob-cli-dm.1.1.3` · **Size:** medium
 **Created:** 2026-10-28 09:05:51 EDT · **Closed:** 2026-10-28 16:50:46 EDT
 **Plan:** [202610/task\_theme\_core.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_core.md)
 
@@ -38,7 +38,9 @@ preservation-contract: test existing task writers, fix field loss, publish the t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.1.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.1.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.1.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

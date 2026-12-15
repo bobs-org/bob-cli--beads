@@ -16,12 +16,14 @@
 | implemented-by | [plan:202610/ref_code_block_copy.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-ci][2] | Active epic cc's Mac phases (cc.7-cc.9) touch the same RefsPanelModel Highlights paths; cc.7's new Copy test also fails |
 | related | [bead:bob-cli-co][3] | Epic that shipped bob ref attach-source and ran the first backfill pass (phase bob-cli-cc.6) |
+| related | [bead:bob-cli-cr][4] | cc.9 c7a5f37 introduced the failing test and code picker wiring |
 
 _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_code_block_copy.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ci/README.md
 [3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-co/README.md
+[4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-cr/README.md
 
 <!-- sase:links:end -->
 
@@ -154,14 +156,14 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.1--5][1] | Cite the owning task for unchanged-base catalog/completion/help and source_store just-check failures | 1 |
-| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.land][2] | Check ownership of cc-owned Mac CI and just-check failures at batch-14 landing | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.land][2] | Check ownership of cc-owned Mac CI and just-check failures at batch-14 landing | 2 |
 | read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land][3] | Need the epic scope to attach ref code catalog and source_store test failures | 2 |
 | read-by | [agent:bob-cli-c9.land][4] | Check whether active epic cc owns the ref code help/catalog CI failures and overwrite source-store integration | 1 |
 | read-by | [agent:bob-cli-cc.3][5] | Need parent epic plan and design | 1 |
 | read-by | [agent:bob-cli-cc.5][6] | Need parent epic scope and sibling phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.land.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.land.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-cc.3/README.md

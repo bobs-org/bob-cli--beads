@@ -19,8 +19,14 @@ vault: add the empty `**Headline:**` slot to the daily template, add the concise
 
 - **Depends on:** [bob-cli-mw.1](bob-cli-mw.1.md) ✓ · ⧖ 2026-11-17
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-mw.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.4/README.md) | [bob-cli-mw.4](bob-cli-mw.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-mw.land--m][1] | Need audited scope, completion state, stale-symbol references, child status, parent links, and causal-epic evidence for the requested closeout. | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
+
+<!-- sase:referenced-by:end -->

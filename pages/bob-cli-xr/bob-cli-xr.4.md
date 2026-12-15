@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-xr](README.md) / bob-cli-xr.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.97.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.97.plan.md) · **Assignee:** `bob-cli-xr.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.97.plan` · **Assignee:** `bob-cli-xr.4` · **Size:** medium
 **Created:** 2026-12-13 15:54:42 EST · **Closed:** 2026-12-13 22:54:19 EST
 **Plan:** [202612/version\_identity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/version_identity.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b6f38804cf29cbdfedb1a12c | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -42,23 +42,6 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 - **Depends on:** [bob-cli-xr.3](bob-cli-xr.3.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [bob-cli-xr.5](bob-cli-xr.5.md) ✓ · ⧖ 2026-12-13
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-xr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md) | [bob-cli-xr.4](bob-cli-xr.4.md) | 6 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@ba70532`](https://github.com/bobs-org/bob-mac-capture/commit/ba705327185c6ef2f3851cc1a754ac01826ed3a0) | feat(capture): show both build versions in the panel title | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 17:33:41 EST |
-| bob-mac-capture | [`bob-mac-capture@7ff32d6`](https://github.com/bobs-org/bob-mac-capture/commit/7ff32d6feaf743a3560498bab2a64ac0ef11023a) | fix(capture): qualify the title-half factories in the version store | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 17:42:12 EST |
-| bob-mac-capture | [`bob-mac-capture@407f6af`](https://github.com/bobs-org/bob-mac-capture/commit/407f6af27f4a48afda5b0dc142270b2464a12bdb) | fix(capture): wait for the CLI read in the app-highlight test | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 18:14:17 EST |
-| bob-mac-capture | [`bob-mac-capture@11002d8`](https://github.com/bobs-org/bob-mac-capture/commit/11002d8273cedf5cdf3ab61b1115b9cc03fd9665) | fix(capture): hide the title anchor in design renders | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 19:00:20 EST |
-| bob-mac-capture | [`bob-mac-capture@7e832b3`](https://github.com/bobs-org/bob-mac-capture/commit/7e832b39398d639266e8e4bbe89c05fe3139f439) | fix(capture): show a newly found bob as pending in the title | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 21:06:44 EST |
-| bob-mac-capture | [`bob-mac-capture@e74193d`](https://github.com/bobs-org/bob-mac-capture/commit/e74193d197669eb300d6a880758f3e645cc20faf) | test(capture): wait for the failed version read before asserting | [bob-cli-xr.4](bob-cli-xr.4.md) | 2026-12-13 22:17:24 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -66,10 +49,13 @@ mac-title: drop the BOB wordmark and show the glyph with both versions, per-side
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-xr.4][1] | check phase notes and remaining work | 2 |
-| read-by | [agent:bob-cli-xr.4--1][1] | Continue the phase after the passing macOS gate | 1 |
-| read-by | [agent:bob-cli-xr.5][2] | Check predecessor mac-title landed so settings can reuse store | 1 |
+| read-by | [agent:bob-cli-xr.4--1][2] | Continue the phase after the passing macOS gate | 1 |
+| read-by | [agent:bob-cli-xr.5][3] | Check predecessor mac-title landed so settings can reuse store | 1 |
+| read-by | [agent:bob-cli-xr.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-xr.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-xr.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-xr.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xr.land/README.md
 
 <!-- sase:referenced-by:end -->

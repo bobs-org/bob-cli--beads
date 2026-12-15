@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey](README.md) / bob-cli-ey.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2x.linker.w0.md) · **Assignee:** `bob-cli-ey.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2x.linker.w0` · **Assignee:** `bob-cli-ey.2` · **Size:** large
 **Created:** 2026-10-31 12:52:03 EDT · **Closed:** 2026-11-01 02:42:28 EST
 **Plan:** [202610/capture\_drawers\_and\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_drawers_and_directives.md)
 
@@ -52,8 +52,10 @@ BREAKING CHANGE: removes attached @route+id#type and @route^id#type forms, -S/--
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.2--3][1] | final state check before closing drawer phase | 2 |
 | read-by | [agent:bob-cli-ey.5][2] | Check whether drawer completion rows (recent/new/refused/consequence) were deferred | 1 |
+| read-by | [agent:bob-cli-ey.7.land--1][3] | Parent closeout recheck per capture_retype_closeout section 5 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ey.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ey.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.7.land.md
 
 <!-- sase:referenced-by:end -->

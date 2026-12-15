@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr](README.md) / bob-cli-kr.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4b.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4b.linker.w0.md) · **Assignee:** `bob-cli-kr.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4b.linker.w0` · **Assignee:** `bob-cli-kr.1` · **Size:** medium
 **Created:** 2026-11-12 07:00:44 EST · **Closed:** 2026-11-12 07:43:45 EST
 **Plan:** [202611/album\_schema\_render\_and\_edit.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_render_and_edit.md)
 
@@ -40,8 +40,10 @@ report-additions: add suggest, default, bounds, line, filled, per-choice counts,
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.1--1][1] | Need phase scope and notes before final verification and close | 2 |
+| read-by | [agent:1cv--1][1] | Final review of every descendant note and follow-up disposition for kr closure | 1 |
+| read-by | [agent:bob-cli-kr.1--1][2] | Need phase scope and notes before final verification and close | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kr.1.md
 
 <!-- sase:referenced-by:end -->

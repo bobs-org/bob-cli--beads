@@ -173,7 +173,9 @@ tools/docs/tests/test_
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.13][1] | Check phase notes for prior work and recorded remainder | 4 |
+| read-by | [agent:bob-cli-h8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 
 <!-- sase:referenced-by:end -->

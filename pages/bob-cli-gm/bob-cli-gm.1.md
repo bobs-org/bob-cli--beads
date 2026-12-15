@@ -26,12 +26,6 @@ grammar: recognize a leading or trailing run of `@route+id` markers in the execu
 - **Blocks:** [bob-cli-gm.2](bob-cli-gm.2.md) ✓ · ⧖ 2026-11-03
 - **Blocks:** [bob-cli-gm.3](bob-cli-gm.3.md) ✓ · ⧖ 2026-11-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-gm.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gm.1.md) | [bob-cli-gm.1](bob-cli-gm.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

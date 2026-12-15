@@ -26,18 +26,6 @@ card-refresh: in bob-plugins bob-ledger-tools, carry out bob-cli-s9.19.4: filter
 - **Depends on:** [bob-cli-s9.19.7.3](bob-cli-s9.19.7.3.md) ✓ · ⧖ 2026-12-05
 - **Blocks:** [bob-cli-s9.19.7.5](bob-cli-s9.19.7.5.md) ✓ · ⧖ 2026-12-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-s9.19.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.19.7.4/README.md) | [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@0fd09b5`](https://github.com/bobs-org/bob-plugins/commit/0fd09b571dca385612b66b75bd7a30b8a0e85254) | fix(ledger-tools): filter card and cabinet refreshes onto burst lanes | [bob-cli-s9.19.7.4](bob-cli-s9.19.7.4.md) | 2026-12-07 08:48:54 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

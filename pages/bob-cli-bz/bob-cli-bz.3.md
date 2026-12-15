@@ -18,9 +18,3 @@ strip-docs: in bob-cli, rewrite the docs/stats.md "Day strip" section for the sh
 ## Dependencies
 
 - **Depends on:** [bob-cli-bz.2](bob-cli-bz.2.md) ✓ · ⧖ 2026-10-25
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-bz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bz.3/README.md) | [bob-cli-bz.3](bob-cli-bz.3.md) | 0 |

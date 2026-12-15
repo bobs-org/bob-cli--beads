@@ -45,6 +45,7 @@ contract: write the binding bob-cli docs contract in docs/task-dependencies.md Â
 | read-by | [agent:bob-cli-hn.1][1] | Verify recorded phase notes before closing | 3 |
 | read-by | [agent:bob-cli-hn.2][2] | Check whether the approved supersession target was created in the earlier contract phase | 1 |
 | read-by | [agent:bob-cli-hn.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-hn.land--4][3] | Review phase note for approved bob-cli-hn landing closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hn.2/README.md

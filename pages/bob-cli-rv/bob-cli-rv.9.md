@@ -40,7 +40,11 @@ memory: apply the accepted memory decisions (the new decision record with its su
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.9][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-rv.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-t2.4--1][3] | Check whether the vault-format budget issue is resolved or still an existing follow-up | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
 
 <!-- sase:referenced-by:end -->

@@ -22,8 +22,8 @@ ledger: mirror the RECURRING overlay, ordering, and counts in bob-ledger-tools, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-5p.1](bob-cli-5p.1.md) ✓ · ⧖ 2026-10-08
-- **Blocks:** [bob-cli-5p.3](bob-cli-5p.3.md) ◐ · ⧖ 2026-10-08
-- **Blocks:** [bob-cli-5p.4](bob-cli-5p.4.md) ◐ · ⧖ 2026-10-08
+- **Blocks:** [bob-cli-5p.3](bob-cli-5p.3.md) ✓ · ⧖ 2026-10-08
+- **Blocks:** [bob-cli-5p.4](bob-cli-5p.4.md) ✓ · ⧖ 2026-10-08
 
 ## Agents
 
@@ -36,3 +36,17 @@ ledger: mirror the RECURRING overlay, ordering, and counts in bob-ledger-tools, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@9233b0c`](https://github.com/bobs-org/bob-plugins/commit/9233b0cb717b3d09ba2de3da60a1eeb4528e4a22) | feat(ledger-tools): add RECURRING freshness tier with overlay, queue and footer | [bob-cli-5p.2](bob-cli-5p.2.md) | 2026-10-08 11:39:17 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-5p.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-6u.10][2] | Check prior tracked picker-single test failures before logging the clean-base failures | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5p.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.10/README.md
+
+<!-- sase:referenced-by:end -->

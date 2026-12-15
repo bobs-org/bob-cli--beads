@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2n](README.md) / bob-cli-2n.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.35](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.35.md) · **Assignee:** `bob-cli-2n.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.35` · **Assignee:** `bob-cli-2n.6` · **Size:** medium
 **Created:** 2026-09-29 15:35:25 EDT · **Closed:** 2026-09-29 17:40:47 EDT
 **Plan:** [202609/project\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/project_task_links.md)
 
@@ -24,4 +24,22 @@ mac: in bob-mac-capture, color the new spans, route `project_task_block_id` into
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2n.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2n.6.md) | [bob-cli-2n.6](bob-cli-2n.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2n.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2n.6/README.md) | [bob-cli-2n.6](bob-cli-2n.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@ff41276`](https://github.com/bobs-org/bob-mac-capture/commit/ff41276e187dda2f6cf73daa8106c6c1da59ea46) | feat(capture): support project task links | [bob-cli-2n.6](bob-cli-2n.6.md) | 2026-09-29 17:34:35 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2n.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2n.6/README.md
+
+<!-- sase:referenced-by:end -->

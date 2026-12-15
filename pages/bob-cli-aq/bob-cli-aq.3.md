@@ -41,7 +41,9 @@ footer-preview: bob-ledger-tools shows the compact preview in the footer's hint 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-aq.3][1] | need full | 2 |
+| read-by | [agent:bob-cli-aq.land--1][2] | Verify closed child notes before epic closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-aq.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-aq.land.md
 
 <!-- sase:referenced-by:end -->

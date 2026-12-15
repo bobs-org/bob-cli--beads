@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0](README.md) / bob-cli-a0.13
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.md) · **Assignee:** `bob-cli-a0.13` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95` · **Assignee:** `bob-cli-a0.13` · **Size:** medium
 **Created:** 2026-10-19 18:55:43 EDT · **Closed:** 2026-10-20 16:39:38 EDT
 **Plan:** [202610/bob\_public\_docs\_site.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_public_docs_site.md)
 
@@ -45,12 +45,6 @@ polish: enable llms.txt, run the agent reader test, fix label misses, do a final
 - **Depends on:** [bob-cli-a0.12](bob-cli-a0.12.md) ✓ · ⧖ 2026-10-19
 - **Depends on:** [bob-cli-a0.5](bob-cli-a0.5.md) ✓ · ⧖ 2026-10-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-a0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.13.md) | [bob-cli-a0.13](bob-cli-a0.13.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -60,7 +54,7 @@ polish: enable llms.txt, run the agent reader test, fix label misses, do a final
 | read-by | [agent:9m--1][1] | Need phase notes for handoff step 6 | 3 |
 | read-by | [agent:bob-cli-a0.13--3][2] | Verify phase closure and review recorded scope/proposals before finishing the handoff | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.9m.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.13.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.9m.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-a0.13.md
 
 <!-- sase:referenced-by:end -->

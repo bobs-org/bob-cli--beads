@@ -7,6 +7,18 @@
 **Created:** 2026-10-03 05:16:50 EDT · **Closed:** 2026-10-03 07:44:01 EDT
 **Plan:** [202610/split\_largest\_rust\_files.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_rust_files.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/split_largest_rust_files.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_rust_files.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Refactor the five Rust files identified in this plan, in sequence, into cohesive modules whose production and test files each contain at most 1500 physical lines, preserving existing behavior, interfaces, and test coverage. Each large phase owns planning its final split against the code present when it starts.

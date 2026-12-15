@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-31
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.v.linker.w0.md) · **Assignee:** `bob-cli-31.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.v.linker.w0` · **Assignee:** `bob-cli-31.land`
 **Created:** 2026-09-30 19:32:05 EDT · **Closed:** 2026-10-01 00:08:07 EDT
 **Plan:** [202609/task\_freshness\_review.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_freshness_review.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/task_freshness_review.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/task_freshness_review.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -32,7 +46,7 @@ Every visible, non-recurring Ready task can carry a human-confirmed [fresh:: YYY
 | [bob-cli-31.6](bob-cli-31.6.md) | Review keys in Bob Navigation Hotkeys | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-31.7](bob-cli-31.7.md) | Bob Navigation Hotkeys gestures stamp freshness; Ctrl+Shift+P refresh row | ✓ closed | medium | 2026-09-30 | 1 | 2 |
 | [bob-cli-31.8](bob-cli-31.8.md) | Status cycling and Task Link gestures stamp freshness | ✓ closed | medium | 2026-09-30 | 1 | 2 |
-| [bob-cli-31.9](bob-cli-31.9.md) | Review note, dash chip, vim maps, chores, and config | ✓ closed | small | 2026-09-30 | 1 | 0 |
+| [bob-cli-31.9](bob-cli-31.9.md) | Review note, dash chip, vim maps, chores, and config | ✓ closed | small | 2026-09-30 | 0 | 0 |
 
 ## Lineage
 
@@ -88,7 +102,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-31.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-31.6/README.md) | [bob-cli-31.6](bob-cli-31.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-31.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-31.7/README.md) | [bob-cli-31.7](bob-cli-31.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-31.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-31.8/README.md) | [bob-cli-31.8](bob-cli-31.8.md) | 2 |
-| [bbugyi200.apollo.bob-cli-31.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-31.9/README.md) | [bob-cli-31.9](bob-cli-31.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-31.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-31.land.md) | [bob-cli-31](README.md) | 3 |
 
 ## Commits
@@ -110,3 +123,21 @@ flowchart TD
 | bob-cli | [`6710c74`](https://github.com/bobs-org/bob-cli/commit/6710c748752969e82504bedbdfcb1956704bc317) | test(freshness): land epic bob-cli-31 — fix linked\_task\_tests stamps, clear epic clippy warnings | [bob-cli-31](README.md) | 2026-10-01 00:18:31 EDT |
 | bob-plugins | [`bob-plugins@eff561e`](https://github.com/bobs-org/bob-plugins/commit/eff561ecca07b5a8d30d2502f92b41b388a8505e) | feat(freshness): stamp only rewritten lines in block-id-prompt 1.17.0, guard cycler follow-up stamp 1.19.0 | [bob-cli-31](README.md) | 2026-10-01 00:19:08 EDT |
 | bob-cli--plans | [`bob-cli--plans@bb4b7a6`](https://github.com/bobs-org/bob-cli--plans/commit/bb4b7a68576eb59057daf3ed0383767217c7dc22) | docs(freshness): mark task\_freshness\_review plan done | [bob-cli-31](README.md) | 2026-10-01 00:19:34 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0uk][1] | Summarizing each phase of the bob-cli-31 epic for a research report | 2 |
+| read-by | [agent:bob-cli-31.land--1][2] | implement approved freshness landing closeout plan | 1 |
+| read-by | [agent:bob-cli-32.land][3] | Need freshness epic status to see if the stamp-test failures belong there | 3 |
+| read-by | [agent:research.32.gem][4] | Investigate recent changes to GTD and pomodoro practices | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.0uk/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-31.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-32.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.32.gem/README.md
+
+<!-- sase:referenced-by:end -->

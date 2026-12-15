@@ -19,18 +19,6 @@ links-cabinet-fixes: bring the record-card Links cabinet and Walk footer up to t
 
 - **Depends on:** [bob-cli-wc.8.1](bob-cli-wc.8.1.md) ✓ · ⧖ 2026-12-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md) | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ecb1474`](https://github.com/bobs-org/bob-plugins/commit/ecb1474d72150d55a68e350cf300063357df2fd0) | feat(record-links): Links cabinet and Walk footer conformance | [bob-cli-wc.8.2](bob-cli-wc.8.2.md) | 2026-12-09 23:34:19 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -38,10 +26,12 @@ links-cabinet-fixes: bring the record-card Links cabinet and Walk footer up to t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-wc.8.2][1] | check remaining notes and close state | 2 |
-| read-by | [agent:bob-cli-wc.8.5.land--2][2] | Reread descendant notes for full nested closeout review | 1 |
-| read-by | [agent:bob-cli-wc.8.5.land--3][2] | Re-read parent and sibling bead notes before deciding nested epic readiness | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land][2] | Need the child scope and notes for parent readiness recheck | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--2][3] | Reread descendant notes for full nested closeout review | 1 |
+| read-by | [agent:bob-cli-wc.8.5.land--3][3] | Re-read parent and sibling bead notes before deciding nested epic readiness | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wc.8.5.land.md
 
 <!-- sase:referenced-by:end -->

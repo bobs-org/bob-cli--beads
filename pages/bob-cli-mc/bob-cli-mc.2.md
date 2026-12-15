@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-mc](README.md) / bob-cli-mc.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4y.linker.w0.md) · **Assignee:** `bob-cli-mc.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4y.linker.w0` · **Assignee:** `bob-cli-mc.2` · **Size:** medium
 **Created:** 2026-11-16 11:01:02 EST · **Closed:** 2026-11-16 11:59:59 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_numbered\_tab\_jump.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_numbered_tab_jump.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:b79ef7c12eaaec467009169b | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -61,9 +61,11 @@ actions: execute focus-tab plans losslessly (load if deferred, session check, se
 | read-by | [agent:bob-cli-mc.2][1] | Need full notes, decisions, design, and remaining work | 7 |
 | read-by | [agent:bob-cli-mc.3][2] | Need actions phase status to avoid conflicts | 1 |
 | read-by | [agent:bob-cli-mc.4][3] | Need GO LIVE e2e run pattern from closed actions phase | 2 |
+| read-by | [agent:bob-cli-mc.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mc.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mc.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mc.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go](README.md) / bob-cli-go.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.36.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.36.linker.w0.md) · **Assignee:** `bob-cli-go.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.36.linker.w0` · **Assignee:** `bob-cli-go.6` · **Size:** medium
 **Created:** 2026-11-03 16:11:31 EST · **Closed:** 2026-11-04 01:33:17 EST
 **Plan:** [202611/task\_move\_merge\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_move_merge_split.md)
 
@@ -27,13 +27,14 @@ merge-label: add relations.merge_labels and LabelEffect::Merge with the four-lis
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-go.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.6/README.md) | [bob-cli-go.6](bob-cli-go.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-go.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.6/README.md) | [bob-cli-go.6](bob-cli-go.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3741ce2`](https://github.com/bobs-org/bob-cli/commit/3741ce2e79e5341942d2ff57cc536c8bd27c0799) | feat(capture): add configurable merge relations | [bob-cli-go.6](bob-cli-go.6.md) | 2026-11-04 01:37:01 EST |
+| chezmoi | [`chezmoi@5699cb0`](https://github.com/bbugyi200/dotfiles/commit/5699cb01bb5f6efd5ce7dc7e5c709316e666903d) | feat(config): enable merged-into relation defaults | [bob-cli-go.6](bob-cli-go.6.md) | 2026-11-04 01:37:42 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,6 +44,6 @@ merge-label: add relations.merge_labels and LabelEffect::Merge with the four-lis
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-go.6][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.6/README.md
 
 <!-- sase:referenced-by:end -->

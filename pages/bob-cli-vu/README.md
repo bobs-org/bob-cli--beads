@@ -21,7 +21,7 @@
 | related | file:explicit:8e80a2e5f29a628786879e2e | attached via sase artifact create --bead |
 | related | file:explicit:a848057540319b2eb7e3275c | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/prompt_before_minting_task_ids.md
 
@@ -45,9 +45,9 @@ Ctrl+Shift+B and every other interactive Depends-On, Blocks, and relation gestur
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-vu.1](bob-cli-vu.1.md) | Planner overrides, mint reports, and the commit callback | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-vu.2](bob-cli-vu.2.md) | Depends-On and Blocks gestures ask first | ✓ closed | medium | 2026-12-08 | 1 | 2 |
-| [bob-cli-vu.3](bob-cli-vu.3.md) | Links and Linked-from gestures ask first | ✓ closed | small | 2026-12-08 | 1 | 2 |
+| [bob-cli-vu.1](bob-cli-vu.1.md) | Planner overrides, mint reports, and the commit callback | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [bob-cli-vu.2](bob-cli-vu.2.md) | Depends-On and Blocks gestures ask first | ✓ closed | medium | 2026-12-08 | 1 | 1 |
+| [bob-cli-vu.3](bob-cli-vu.3.md) | Links and Linked-from gestures ask first | ✓ closed | small | 2026-12-08 | 1 | 1 |
 
 ## Lineage
 
@@ -68,23 +68,16 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-vu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md) | [bob-cli-vu.1](bob-cli-vu.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.3.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 4 |
+| [bbugyi200.athena.bob-cli-vu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md) | [bob-cli-vu.2](bob-cli-vu.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.3/README.md) | [bob-cli-vu.3](bob-cli-vu.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-vu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vu.land.md) | [bob-cli-vu](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@cac0be2`](https://github.com/bobs-org/bob-plugins/commit/cac0be2057938abaf1a204901a0bd6eed6714fc4) | feat(navigation-hotkeys): add mint-confirm seam with planner overrides and commit callback | [bob-cli-vu.1](bob-cli-vu.1.md) | 2026-12-08 07:43:45 EST |
 | bob-cli | [`aab29d2`](https://github.com/bobs-org/bob-cli/commit/aab29d2a014e5a96c7dc98b5daf3349a2aa3fc7c) | docs(task-dependencies): document mint-confirm for Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:31:52 EST |
-| bob-plugins | [`bob-plugins@b8ead91`](https://github.com/bobs-org/bob-plugins/commit/b8ead91057723f938a918267e5607425713d1c23) | feat(navigation-hotkeys): prompt before minting ids on Depends-On and Blocks | [bob-cli-vu.2](bob-cli-vu.2.md) | 2026-12-08 08:32:21 EST |
 | bob-cli | [`6d80ef6`](https://github.com/bobs-org/bob-cli/commit/6d80ef6ac690af461e586929a4736414b69c8191) | docs(task-relations): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:52:39 EST |
-| bob-plugins | [`bob-plugins@cd663b5`](https://github.com/bobs-org/bob-plugins/commit/cd663b5bb3f74cc9435c4b843380b172c1338232) | feat(navigation-hotkeys): prompt before minting relation source ids | [bob-cli-vu.3](bob-cli-vu.3.md) | 2026-12-08 08:53:06 EST |
-| bob-plugins | [`bob-plugins@461e8c1`](https://github.com/bobs-org/bob-plugins/commit/461e8c1e95430e34b5e2e8ab4519c0bc446771fd) | fix(navigation): revalidate mint-confirm writes | [bob-cli-vu](README.md) | 2026-12-08 10:45:29 EST |
-| bob-plugins | [`bob-plugins@ddda50a`](https://github.com/bobs-org/bob-plugins/commit/ddda50aae9fce3f6e3841f5120d78f8c1f4b55ac) | fix(navigation): unlock mint-confirm prompt acceptance | [bob-cli-vu](README.md) | 2026-12-08 10:56:39 EST |
-| bob-plugins | [`bob-plugins@8eff0b1`](https://github.com/bobs-org/bob-plugins/commit/8eff0b1212b9ace71211a66cd3a5a112b38d15dd) | fix(navigation): verify rendered mint-confirm prompts | [bob-cli-vu](README.md) | 2026-12-08 11:08:58 EST |
 | bob-cli--plans | [`bob-cli--plans@93362ce`](https://github.com/bobs-org/bob-cli--plans/commit/93362ce8417e7eebd1606807ec2ba3150badbd25) | chore(plans): mark mint-confirm epic plan done | [bob-cli-vu](README.md) | 2026-12-08 11:51:09 EST |
 
 <!-- sase:referenced-by:start -->
@@ -97,6 +90,7 @@ flowchart TD
 | read-by | [agent:bob-cli-vu.2][2] | Need parent epic DECISIONS and status | 1 |
 | read-by | [agent:bob-cli-vu.land--1][3] | Review the approved mint-confirm epic and its current closeout state. | 1 |
 | read-by | [agent:bob-cli-vu.land--3][3] | Inspect the target epic before repairing its remaining mint-confirm acceptance failures | 1 |
+| read-by | [agent:bob-cli-vu.land--6][3] | Confirm the closed epic final state and null parent_id | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vu.2/README.md

@@ -40,7 +40,9 @@ warnings: limit Recent suggestions to configured themes and emit `theme_not_conf
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dk.2--2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-dk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dk.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dk.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -41,7 +41,9 @@ memory: apply only the accepted memory decisions with /sase_memory_write, then r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pq.7][1] | Need the phase scope, design file, prior notes, and epic decisions before completing this reserved phase | 3 |
+| read-by | [agent:bob-cli-pq.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,9 +43,3 @@ verify: on athena, run the live article, PDF, arXiv, blocked, corporate link, li
 - **Depends on:** [bob-cli-52.6](bob-cli-52.6.md) ✓ · ⧖ 2026-10-07
 - **Depends on:** [bob-cli-52.7](bob-cli-52.7.md) ✓ · ⧖ 2026-10-07
 - **Depends on:** [bob-cli-52.8](bob-cli-52.8.md) ✓ · ⧖ 2026-10-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-52.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.9/README.md) | [bob-cli-52.9](bob-cli-52.9.md) | 0 |

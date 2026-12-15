@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2r](README.md) / bob-cli-2r.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3c.md) · **Assignee:** `bob-cli-2r.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3c` · **Assignee:** `bob-cli-2r.4` · **Size:** medium
 **Created:** 2026-09-30 07:52:28 EDT · **Closed:** 2026-09-30 10:18:18 EDT
 **Plan:** [202609/pomodoro\_full\_block\_preview.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_full_block_preview.md)
 
@@ -26,4 +26,23 @@ mac_block_view: add PomodoroBlockView (status rail, diff gutter, indent guides, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-2r.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.4/README.md) | [bob-cli-2r.4](bob-cli-2r.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-2r.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2r.4/README.md) | [bob-cli-2r.4](bob-cli-2r.4.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@ecd428a`](https://github.com/bobs-org/bob-mac-capture/commit/ecd428a9f18e8b347d8486a43f0494ae7fa27277) | feat(capture): show full Pomodoro blocks in the preview | [bob-cli-2r.4](bob-cli-2r.4.md) | 2026-09-30 10:00:12 EDT |
+| bob-mac-capture | [`bob-mac-capture@5497775`](https://github.com/bobs-org/bob-mac-capture/commit/549777559801e649fced5e734c354b7dcec15a9a) | fix(capture): build block view against ShapeStyle-only hierarchy colors | [bob-cli-2r.4](bob-cli-2r.4.md) | 2026-09-30 10:09:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2r.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2r.4/README.md
+
+<!-- sase:referenced-by:end -->

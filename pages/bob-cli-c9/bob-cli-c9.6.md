@@ -46,9 +46,11 @@ record: write the accepted recapture decision record and correct the Reference T
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-c9.6][1] | Need phase scope and design file | 2 |
-| read-by | [agent:bob-cli-ce.6][2] | Check whether the docs-lint failure already has follow-up ownership | 1 |
+| read-by | [agent:bob-cli-c9.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-ce.6][3] | Check whether the docs-lint failure already has follow-up ownership | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ce.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ce.6/README.md
 
 <!-- sase:referenced-by:end -->

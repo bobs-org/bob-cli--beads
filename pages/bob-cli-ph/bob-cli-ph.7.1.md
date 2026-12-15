@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph.7](bob-cli-ph.7.md) / bob-cli-ph.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ph.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.7.md) · **Assignee:** `bob-cli-ph.7.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ph.7` · **Assignee:** `bob-cli-ph.7.1.land`
 **Created:** 2026-11-25 08:48:55 EST · **Closed:** 2026-11-25 18:56:13 EST
 **Plan:** [202611/obsidian\_true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_true_case_drawers.md)
 
@@ -88,8 +88,8 @@ Obsidian renders and types tray-marked true-case drawers, writes bold headers, a
 | read-by | [agent:bob-cli-ph.7.1.land--3][3] | Need current drawer phase status and evidence links for closeout | 1 |
 | read-by | [agent:bob-cli-ph.7.1.land--7][3] | Verify drawer phase bead status and scope before attaching evidence and closing | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ph.7.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ph.7.1.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.7.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.7.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.7.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.7.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -24,13 +24,7 @@ record_beats: show derived Carries and host chips on the Record Card, pick hosts
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@55bb30e`](https://github.com/bobs-org/bob-plugins/commit/55bb30e16647465e6ec22a21e3d4c865d2a2d9d5) | feat(record-card): add prose beat hosts and stranded-fold resolution | [bob-cli-xs.8](bob-cli-xs.8.md) | 2026-12-14 00:21:07 EST |
+| [bbugyi200.athena.bob-cli-xs.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-xs.8/README.md) | [bob-cli-xs.8](bob-cli-xs.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

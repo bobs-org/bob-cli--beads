@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0](README.md) / bob-cli-a0.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.95](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.95.md) · **Assignee:** `bob-cli-a0.10` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.95` · **Assignee:** `bob-cli-a0.10` · **Size:** large
 **Created:** 2026-10-19 18:55:42 EDT · **Closed:** 2026-10-20 01:48:58 EDT
 **Plan:** [202610/bob\_public\_docs\_site.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_public_docs_site.md)
 
@@ -23,12 +23,6 @@ plugins-ref: create bob-plugins docs with generated inventory and command tables
 - **Depends on:** [bob-cli-a0.3](bob-cli-a0.3.md) ✓ · ⧖ 2026-10-19
 - **Depends on:** [bob-cli-a0.4](bob-cli-a0.4.md) ✓ · ⧖ 2026-10-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-a0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.10.md) | [bob-cli-a0.10](bob-cli-a0.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -37,6 +31,6 @@ plugins-ref: create bob-plugins docs with generated inventory and command tables
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.10.1.land--1][1] | Final verification of authorized phase closure and acceptance note | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.10.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-a0.10.1.land.md
 
 <!-- sase:referenced-by:end -->

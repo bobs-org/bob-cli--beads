@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey.7](bob-cli-ey.7.md) / bob-cli-ey.7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ey.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.land.md) · **Assignee:** `bob-cli-ey.7.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ey.land` · **Assignee:** `bob-cli-ey.7.3` · **Size:** medium
 **Created:** 2026-11-01 03:50:53 EST · **Closed:** 2026-11-01 04:47:31 EST
 **Plan:** [202611/finish\_capture\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_capture_drawers.md)
 
@@ -44,7 +44,9 @@ mac-ci-regressions: fix the twelve macOS-hosted XCTest regressions that the mac-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.7.3--2][1] | Need the phase scope, design file, notes, and DECISIONS before closing | 1 |
+| read-by | [agent:bob-cli-ey.7.land--1][2] | Closeout recheck per capture_retype_closeout section 5 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.7.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.7.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.7.land.md
 
 <!-- sase:referenced-by:end -->

@@ -15,12 +15,6 @@ w9-lineage: add the typed bead supersedes link from this epic to bob-cli-w9, che
 
 [2026-12-09T17:13:23Z · bob-cli-wc.1] Added bead:bob-cli-wc supersedes bead:bob-cli-w9; verified plan supersedes plan:202612/record_links.md already exists; recorded successor notes on bob-cli-w9 and bob-cli-wb; verified predecessor remains closed, absorbed bug remains ready, and no epic-symbol entries remain.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-wc.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.1/README.md) | [bob-cli-wc.1](bob-cli-wc.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

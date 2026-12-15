@@ -40,7 +40,9 @@ live-bullets: locate the journaled block, rewrite or remove it while untouched, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fv.7--1][1] | Need remaining notes, design file, and full phase description | 2 |
+| read-by | [agent:bob-cli-fv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fv.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.land/README.md
 
 <!-- sase:referenced-by:end -->

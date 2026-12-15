@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2h](README.md) / bob-cli-2h.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.31](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.31.md) · **Assignee:** `bob-cli-2h.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.31` · **Assignee:** `bob-cli-2h.5` · **Size:** medium
 **Created:** 2026-09-29 09:43:07 EDT · **Closed:** 2026-09-29 11:12:23 EDT
 **Plan:** [202609/mac\_block\_id\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/mac_block_id_picker.md)
 
@@ -24,9 +24,3 @@ block-id-design: finish the link and new-ID visuals (scope token, availability b
 ## Dependencies
 
 - **Depends on:** [bob-cli-2h.4](bob-cli-2h.4.md) ✓ · ⧖ 2026-09-29
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-2h.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2h.5/README.md) | [bob-cli-2h.5](bob-cli-2h.5.md) | 0 |

@@ -20,13 +20,7 @@ cli: build the interactive one-key review queue (termios raw mode), the note bra
 - **Depends on:** [bob-cli-l5.1](bob-cli-l5.1.md) ✓ · ⧖ 2026-11-12
 - **Depends on:** [bob-cli-l5.2](bob-cli-l5.2.md) ✓ · ⧖ 2026-11-12
 - **Blocks:** [bob-cli-l5.4](bob-cli-l5.4.md) ✓ · ⧖ 2026-11-12
-- **Blocks:** [bob-cli-l5.5](bob-cli-l5.5.md) ◐ · ⧖ 2026-11-12
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-l5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-l5.3.md) | [bob-cli-l5.3](bob-cli-l5.3.md) | 0 |
+- **Blocks:** [bob-cli-l5.5](bob-cli-l5.5.md) ✓ · ⧖ 2026-11-12
 
 <!-- sase:referenced-by:start -->
 

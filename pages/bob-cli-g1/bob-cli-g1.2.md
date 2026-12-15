@@ -45,7 +45,11 @@ ledger_mark: implement the pure core, Live Preview and Reading mixin, CSS, wirin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-g1.2--4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-g1.land--3][2] | Need all three phase notes, follow-ups, and close evidence before epic close | 1 |
+| read-by | [agent:bob-cli-h8.13][3] | Check whether the existing theme-plugin task covers menu vector and fixture-copy failures | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-g1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-g1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.13/README.md
 
 <!-- sase:referenced-by:end -->

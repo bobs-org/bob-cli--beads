@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j8](README.md) / bob-cli-j8.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3x.linker.w0.md) · **Assignee:** `bob-cli-j8.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3x.linker.w0` · **Assignee:** `bob-cli-j8.10` · **Size:** medium
 **Created:** 2026-11-09 12:11:28 EST · **Closed:** 2026-11-10 08:48:47 EST
 **Plan:** [202611/bob\_notebooks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_notebooks.md)
 
@@ -59,6 +59,6 @@ notebooks-wrapup: walk every notebook gesture end to end in a temporary vault, a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j8.10][1] | Need the phase scope, notes, and design file before remaining wrapup edits | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j8.10/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j8.10/README.md
 
 <!-- sase:referenced-by:end -->

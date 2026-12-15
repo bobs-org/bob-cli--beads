@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/item_start_alias_restore.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/item_start_alias_restore.md
 
@@ -62,7 +62,7 @@ REMAINING EPIC WORK: Mac docs/typing-tips.md still has a false '43 or newer | ol
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-uf.1](bob-cli-uf.1.md) | bob-cli: item-start . types @ and \\ types # | ✓ closed | medium | 2026-12-04 | 1 | 1 |
-| [bob-cli-uf.2](bob-cli-uf.2.md) | Mac Capture: make the restored item-start aliases the default | ✓ closed | medium | 2026-12-04 | 1 | 1 |
+| [bob-cli-uf.2](bob-cli-uf.2.md) | Mac Capture: make the restored item-start aliases the default | ✓ closed | medium | 2026-12-04 | 0 | 0 |
 
 ## Lineage
 
@@ -81,16 +81,13 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-uf.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uf.1/README.md) | [bob-cli-uf.1](bob-cli-uf.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-uf.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uf.2.md) | [bob-cli-uf.2](bob-cli-uf.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-uf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uf.land.md) | [bob-cli-uf](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-uf.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uf.land.md) | [bob-cli-uf](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b6c3fdb`](https://github.com/bobs-org/bob-cli/commit/b6c3fdbb303fc5b1d06f8ed4f2fe692b3a82c5c4) | feat(capture): type @ from an item-start dot and # from an item-start backslash | [bob-cli-uf.1](bob-cli-uf.1.md) | 2026-12-04 13:26:46 EST |
-| bob-mac-capture | [`bob-mac-capture@36ddf4e`](https://github.com/bobs-org/bob-mac-capture/commit/36ddf4ed2102bfacf10700a7c8ed85faeb1d02cc) | feat(mac-capture): document and test item-start . for @ and \\ for # | [bob-cli-uf.2](bob-cli-uf.2.md) | 2026-12-04 13:55:09 EST |
-| bob-mac-capture | [`bob-mac-capture@b5578e7`](https://github.com/bobs-org/bob-mac-capture/commit/b5578e7fef9a53b0392ff00cadfb3e38575cf075) | test(mac-capture): persist moved-lesson reset and name alias eras | [bob-cli-uf](README.md) | 2026-12-04 15:46:08 EST |
 | bob-cli--plans | [`bob-cli--plans@904f38d`](https://github.com/bobs-org/bob-cli--plans/commit/904f38d1a695a5dd14e3b5894a4e3e8ad9922d96) | chore(plans): mark item-start alias restore and landing plans done | [bob-cli-uf](README.md) | 2026-12-04 15:46:36 EST |
 
 <!-- sase:referenced-by:start -->
@@ -100,7 +97,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-uf.1][1] | epic scope | 1 |
+| read-by | [agent:research.6d.cld][2] | See how a successor epic links its superseded predecessor | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uf.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6d.cld/README.md
 
 <!-- sase:referenced-by:end -->

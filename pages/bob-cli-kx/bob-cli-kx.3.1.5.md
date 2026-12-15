@@ -22,12 +22,6 @@ mail_banner: implement the Bob Mail banner button over Bob-owned receipt data an
 - **Depends on:** [bob-cli-kx.3.1.4](bob-cli-kx.3.1.4.md) ✓ · ⧖ 2026-11-13
 - **Blocks:** [bob-cli-kx.3.1.6](bob-cli-kx.3.1.6.md) ✓ · ⧖ 2026-11-13
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kx.3.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.3.1.5.md) | [bob-cli-kx.3.1.5](bob-cli-kx.3.1.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

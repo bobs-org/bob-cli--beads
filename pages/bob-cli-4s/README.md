@@ -7,6 +7,20 @@
 **Created:** 2026-10-06 15:45:26 EDT · **Closed:** 2026-10-06 19:49:16 EDT
 **Plan:** [202610/highlights\_create\_listen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_create_listen.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/highlights_create_listen.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_create_listen.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `bob highlights create <TARGET>` accepts every document target that `sase-listen render -e full` accepts (Markdown files, local PDFs, PDF URLs, arXiv paper URLs, and web article URLs) and installs one marker-stamped PDF into the Highlights intake. A PDF is stamped as-is, never re-rendered. `--listen` runs the configured `highlights.listen_command` (Bryan's chezmoi config sets `sase-listen render {target} -e full -o {audio}`) with its output streamed unchanged, and binds the published episode as the PDF's companion audio. `bob highlights scan` then writes a ref note with an audio player. When the target is already captured, `--listen` attaches the new episode to the existing ref note instead. Every article or paper Bryan listens to ends up tracked in his Obsidian ref system. Nothing is ever written to the vault unless every step succeeded.
@@ -92,3 +106,25 @@ flowchart TD
 | bob-cli | [`fe1c05f`](https://github.com/bobs-org/bob-cli/commit/fe1c05f067e8843863fd3ce164e572511063515c) | docs(highlights): record live-verify results for listen attach flow | [bob-cli-4s.6](bob-cli-4s.6.md) | 2026-10-06 18:54:20 EDT |
 | bob-cli | [`f5e7c78`](https://github.com/bobs-org/bob-cli/commit/f5e7c782ba6e9663867c59dbbba4612315ff82c7) | feat(highlights): finish bob-cli-4s listen landing fixes | [bob-cli-4s](README.md) | 2026-10-06 19:50:24 EDT |
 | bob-cli--plans | [`bob-cli--plans@fd2e070`](https://github.com/bobs-org/bob-cli--plans/commit/fd2e070965383457abefe241285615d7f4083a2d) | chore(plans): mark highlights\_create\_listen epic plan done | [bob-cli-4s](README.md) | 2026-10-06 19:51:09 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4s.2][1] | Need epic status and sibling phase state | 1 |
+| read-by | [agent:research.0e.mus][2] | final audit of top-10 impact candidates | 1 |
+| read-by | [agent:research.3w.cdx][3] | Review completed URL ref-create and namespace migration epics for capture-routing research | 1 |
+| read-by | [agent:research.3w.cld][4] | Research context for routing capture/gkeep URLs to bob ref create | 1 |
+| read-by | [agent:research.3w.gem][5] | Research context on bob highlights create url support | 1 |
+| read-by | [agent:research.3w.grk][6] | Need the highlights-create URL epic context for capture-to-ref routing research | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4s.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3w.grk/README.md
+
+<!-- sase:referenced-by:end -->

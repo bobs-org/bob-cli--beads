@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/bob_tick.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-nf][2] | bob tick epic that introduced src/native/tick/gates.rs readiness_gate and the tests/cli/tick.rs fixture |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_tick.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-nf/README.md
 
 <!-- sase:links:end -->
 
@@ -93,7 +95,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nb.2][1] | Need parent epic scope and decisions | 1 |
+| read-by | [agent:bob-cli-nb.land][2] | Need the parent link | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nb.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nb.land/README.md
 
 <!-- sase:referenced-by:end -->

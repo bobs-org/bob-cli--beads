@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-s1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ge](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ge.md) · **Assignee:** `bob-cli-s1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ge` · **Assignee:** `bob-cli-s1.land`
 **Created:** 2026-11-29 11:53:05 EST · **Closed:** 2026-11-29 15:26:29 EST
 **Plan:** [202611/prose\_summaries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/prose_summaries.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md
 
@@ -37,7 +37,7 @@ Every prose note carries a one-line `summary:` that bob checks, cards and cabine
 | [bob-cli-s1.2](bob-cli-s1.2.md) | Summaries through extract, inline, and adopt | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [bob-cli-s1.3](bob-cli-s1.3.md) | Bob Prose modals and section deks | ✓ closed | medium | 2026-11-29 | 1 | 2 |
 | [bob-cli-s1.4](bob-cli-s1.4.md) | Prose Card, Prose cabinet, and Outline cabinet summaries | ✓ closed | medium | 2026-11-29 | 1 | 1 |
-| [bob-cli-s1.5](bob-cli-s1.5.md) | Summaries for the vault's prose notes | ✓ closed | xsmall | 2026-11-29 | 1 | 0 |
+| [bob-cli-s1.5](bob-cli-s1.5.md) | Summaries for the vault's prose notes | ✓ closed | xsmall | 2026-11-29 | 0 | 0 |
 | [bob-cli-s1.6](bob-cli-s1.6.md) | Glossary and decision memory | ✓ closed | small | 2026-11-29 | 1 | 1 |
 
 ## Lineage
@@ -75,7 +75,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-s1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s1.2.md) | [bob-cli-s1.2](bob-cli-s1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.3/README.md) | [bob-cli-s1.3](bob-cli-s1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-s1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.4/README.md) | [bob-cli-s1.4](bob-cli-s1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-s1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.5/README.md) | [bob-cli-s1.5](bob-cli-s1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-s1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.6/README.md) | [bob-cli-s1.6](bob-cli-s1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-s1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.land/README.md) | [bob-cli-s1](README.md) | 1 |
 
@@ -99,8 +98,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:1i0--code][1] | Determine whether the active prose summaries epic owns this unchanged docs-check word-budget regression | 2 |
 | read-by | [agent:bob-cli-s1.4][2] | Need epic scope for phase s1.4 | 1 |
+| read-by | [agent:bob-cli-s1.land][3] | Need the parent link | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1i0.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1i0.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.land/README.md
 
 <!-- sase:referenced-by:end -->

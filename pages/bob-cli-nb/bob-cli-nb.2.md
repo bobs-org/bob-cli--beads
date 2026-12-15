@@ -40,7 +40,9 @@ gates: add the today's-note readiness gate for gcal and tasks; gcal's once-a-day
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nb.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-nb.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nb.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nb.land/README.md
 
 <!-- sase:referenced-by:end -->

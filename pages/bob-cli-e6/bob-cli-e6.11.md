@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e6](README.md) / bob-cli-e6.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2t.linker.w0.md) · **Assignee:** `bob-cli-e6.11` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2t.linker.w0` · **Assignee:** `bob-cli-e6.11` · **Size:** medium
 **Created:** 2026-10-29 16:16:34 EDT · **Closed:** 2026-10-29 22:36:50 EDT
 **Plan:** [202610/task\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_types.md)
 
@@ -40,6 +40,6 @@ link-picker-retype: replace the block-id-prompt theme write guards with the rety
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e6.11][1] | Need the phase scope, notes, and design file after compaction | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e6.11/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.11/README.md
 
 <!-- sase:referenced-by:end -->

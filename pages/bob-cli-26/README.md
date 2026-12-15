@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-26
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.20](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.20/README.md) · **Assignee:** `bob-cli-26.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.20` · **Assignee:** `bob-cli-26.land`
 **Created:** 2026-09-26 16:50:55 EDT · **Closed:** 2026-09-26 19:00:34 EDT
 **Plan:** [202609/capture\_start\_pomodoro.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_start_pomodoro.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/capture_start_pomodoro.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_start_pomodoro.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -82,7 +96,7 @@ error: recipe `install` failed on line 22 with exit code 1
 |---|---|---|---|---|---:|---:|
 | [bob-cli-26.1](bob-cli-26.1.md) | Capture grammar and atomic Pomodoro start | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 | [bob-cli-26.2](bob-cli-26.2.md) | Editor protocol, help, and documentation | ✓ closed | medium | 2026-09-26 | 1 | 1 |
-| [bob-cli-26.3](bob-cli-26.3.md) | Bob Mac Capture start preview and submission | ✓ closed | medium | 2026-09-26 | 1 | 0 |
+| [bob-cli-26.3](bob-cli-26.3.md) | Bob Mac Capture start preview and submission | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 
 ## Lineage
 
@@ -116,13 +130,10 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-26.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.1/README.md) | [bob-cli-26.1](bob-cli-26.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-26.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.2/README.md) | [bob-cli-26.2](bob-cli-26.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-26.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.3/README.md) | [bob-cli-26.3](bob-cli-26.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-26.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.1/README.md) | [bob-cli-26.4.1](bob-cli-26.4.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-26.4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.2/README.md) | [bob-cli-26.4.2](bob-cli-26.4.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-26.4.3.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.3.1/README.md) | [bob-cli-26.4.3.1](bob-cli-26.4.3.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-26.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.3/README.md) | [bob-cli-26.3](bob-cli-26.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-26.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.1/README.md) | [bob-cli-26.4.1](bob-cli-26.4.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-26.4.3.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.3.1/README.md) | [bob-cli-26.4.3.1](bob-cli-26.4.3.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-26.4.3.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-26.4.3.land/README.md) | [bob-cli-26.4.3](bob-cli-26.4.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-26.4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-26.4.land.md) | [bob-cli-26.4](bob-cli-26.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-26.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-26.land.md) | [bob-cli-26](README.md) | 0 |
 
 ## Commits
 
@@ -130,4 +141,21 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`a9a3465`](https://github.com/bobs-org/bob-cli/commit/a9a3465326af6b5415a95cf1804081c404f4fdcc) | feat(capture): atomic Pomodoro start via se\<X\> suffix | [bob-cli-26.1](bob-cli-26.1.md) | 2026-09-26 17:08:17 EDT |
 | bob-cli | [`dd47456`](https://github.com/bobs-org/bob-cli/commit/dd474564c17bccee8f652c2d54706f3a4e0a935d) | feat(capture): expose atomic-start editor contract, help, and docs | [bob-cli-26.2](bob-cli-26.2.md) | 2026-09-26 17:26:00 EDT |
+| bob-mac-capture | [`bob-mac-capture@7fae3fd`](https://github.com/bobs-org/bob-mac-capture/commit/7fae3fda97232e030029eafb9baf1a15dbfba747) | feat(mac-capture): decode additive start contract and preview session | [bob-cli-26.3](bob-cli-26.3.md) | 2026-09-26 17:39:23 EDT |
+| bob-mac-capture | [`bob-mac-capture@7282a7a`](https://github.com/bobs-org/bob-mac-capture/commit/7282a7a9bd9dde8eaf503ea7d9de8b09efa5c1bb) | fix(mac-capture): repair Pomodoro diagnostic range decoding | [bob-cli-26.4.1](bob-cli-26.4.1.md) | 2026-09-26 17:51:41 EDT |
+| bob-mac-capture | [`bob-mac-capture@1a5f7a5`](https://github.com/bobs-org/bob-mac-capture/commit/1a5f7a5d53e643942ff2bb589cc7a9fd920872dc) | fix(ci): serialize fake-bob record appends with atomic mkdir lock | [bob-cli-26.4.3.1](bob-cli-26.4.3.1.md) | 2026-09-26 18:52:50 EDT |
 | bob-cli--plans | [`bob-cli--plans@64fcb57`](https://github.com/bobs-org/bob-cli--plans/commit/64fcb5726cf8d436cdc82fae19c5a012558d8d7f) | docs(plans): mark Pomodoro capture epics done | [bob-cli-26.4.3](bob-cli-26.4.3.md) | 2026-09-26 19:01:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-26.3][1] | Need epic goal and plan context for mac-capture phase | 1 |
+| read-by | [agent:bob-cli-26.4.3.land][2] | Recheck ancestor scope and notes after child landing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-26.4.3.land/README.md
+
+<!-- sase:referenced-by:end -->

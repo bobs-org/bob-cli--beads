@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l](README.md) / bob-cli-6l.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.0u.linker.w0/README.md) · **Assignee:** `bob-cli-6l.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0u.linker.w0` · **Assignee:** `bob-cli-6l.1` · **Size:** medium
 **Created:** 2026-10-11 07:01:05 EDT · **Closed:** 2026-10-11 07:20:34 EDT
 **Plan:** [202610/daily\_stats.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats.md)
 
@@ -44,8 +44,8 @@ journal: bob-ledger-tools gains api.stats v1 (serialized append queue) and bob-n
 | read-by | [agent:bob-cli-6l.5.1.2][2] | Need prior clean-base test failure triage for the plugin full suite | 1 |
 | read-by | [agent:bob-cli-6l.5.1.land][3] | Need prior triage of the clean-base npm failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

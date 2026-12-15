@@ -41,7 +41,9 @@ origins: add the `.bob/attachments/<host>.jsonl` origin journal, have `%c` recor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gn.1--1][1] | Need phase scope check for stale landing | 1 |
+| read-by | [agent:bob-cli-gn.land--2][2] | Need every phase note for required epic proposal triage closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gn.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gn.land.md
 
 <!-- sase:referenced-by:end -->

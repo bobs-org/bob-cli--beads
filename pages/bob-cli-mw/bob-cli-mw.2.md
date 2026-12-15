@@ -19,12 +19,6 @@ plugins: bob-ledger-tools reads the day-row `headline`, renders it in the Days t
 
 - **Depends on:** [bob-cli-mw.1](bob-cli-mw.1.md) ✓ · ⧖ 2026-11-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-mw.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.2.md) | [bob-cli-mw.2](bob-cli-mw.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -32,7 +26,9 @@ plugins: bob-ledger-tools reads the day-row `headline`, renders it in the Days t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mw.2--1][1] | Need phase scope, design file, decisions, and prior notes before continuing | 1 |
+| read-by | [agent:bob-cli-mw.land--m][2] | Need audited scope, completion state, stale-symbol references, child status, parent links, and causal-epic evidence for the requested closeout. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
 
 <!-- sase:referenced-by:end -->

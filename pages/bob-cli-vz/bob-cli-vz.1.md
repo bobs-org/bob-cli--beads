@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vz](README.md) / bob-cli-vz.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i4.md) · **Assignee:** `bob-cli-vz.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.i4` · **Assignee:** `bob-cli-vz.1` · **Size:** medium
 **Created:** 2026-12-08 11:09:01 EST · **Closed:** 2026-12-08 11:53:23 EST
 **Plan:** [202612/capture\_panel\_keep\_mark.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_keep_mark.md)
 
@@ -41,8 +41,9 @@ bob-indicator: add the additive keep.indicator block to bob gkeep status JSON, K
 | read-by | [agent:bob-cli-vz.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-vz.land--1][2] | closeout: phase audit | 1 |
 | read-by | [agent:bob-cli-vz.land--2][2] | closeout verification phases | 1 |
+| read-by | [agent:bob-cli-vz.land--3][2] | audit phase commits for epic closeout | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vz.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vz.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vz.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vz.land.md
 
 <!-- sase:referenced-by:end -->

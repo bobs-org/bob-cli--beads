@@ -45,8 +45,10 @@ verification: complete section 7, audit NP1–NP28, add CLI fixture assertions, 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gh.8][1] | Determine whether the existing note-pull phase tracks the clean-base compiler failure | 1 |
 | read-by | [agent:bob-cli-gj.2.1.4--4][2] | Need the phase scope, design file, and prior recorded work before completing verification | 1 |
+| read-by | [agent:bob-cli-gj.land][3] | Recheck nested note-pull child notes and follow-ups before closing bob-cli-gj | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gh.8/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gj.2.1.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.land/README.md
 
 <!-- sase:referenced-by:end -->

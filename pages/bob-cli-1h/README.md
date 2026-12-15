@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-1h
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ▤ memory
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-1e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-1e.land.md) · **Assignee:** `bob-cli-1h` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-1e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1e.land.md) · **Assignee:** `bob-cli-1h` · **Size:** small
 **Created:** 2026-08-27 09:16:50 EDT · **Closed:** 2026-09-06 14:05:25 EDT
 
 ## Description

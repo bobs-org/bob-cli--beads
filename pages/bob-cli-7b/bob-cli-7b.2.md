@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7b](README.md) / bob-cli-7b.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.7c.w0.md) · **Assignee:** `bob-cli-7b.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.w0` · **Assignee:** `bob-cli-7b.2` · **Size:** medium
 **Created:** 2026-10-13 08:12:08 EDT · **Closed:** 2026-10-13 10:13:07 EDT
 **Plan:** [202610/capture\_link\_drops\_blocking\_deps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_link_drops_blocking_deps.md)
 
@@ -44,8 +44,8 @@ cli-gestures: route `@route+id!`, `@route+id[#name]`, and `@route:id=x…` throu
 | read-by | [agent:bob-cli-7b.3][2] | Check whether cli-gestures landed so close/toggle JSON fixtures can be generated | 1 |
 | read-by | [agent:bob-cli-7b.4][3] | Need cli-gestures close note for evidence commits | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7b.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7b.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7b.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7b.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7b.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7b.4/README.md
 
 <!-- sase:referenced-by:end -->

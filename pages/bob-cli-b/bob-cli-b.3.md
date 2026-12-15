@@ -5,7 +5,7 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-b.3` · **Size:** medium
 **Created:** 2026-07-31 07:55:38 EDT · **Closed:** 2026-07-31 08:22:36 EDT
-**Plan:** [202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
+**Plan:** [plans:202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
 
 ## Description
 
@@ -19,5 +19,5 @@ list: add the read-only bob capture-tasks subcommand that lists a note's open ta
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-b.2](bob-cli-b.2.md) ✓
-- **Blocks:** [bob-cli-b.4](bob-cli-b.4.md) ✓
+- **Depends on:** [bob-cli-b.2](bob-cli-b.2.md) ✓ · ⧖ 2026-07-31
+- **Blocks:** [bob-cli-b.4](bob-cli-b.4.md) ✓ · ⧖ 2026-07-31

@@ -22,12 +22,6 @@ store-quarantine: add historical durability evidence, accepted-event snapshots, 
 - **Depends on:** [bob-cli-df.2.1.1](bob-cli-df.2.1.1.md) ✓ · ⧖ 2026-10-27
 - **Blocks:** [bob-cli-df.2.1.3](bob-cli-df.2.1.3.md) ✓ · ⧖ 2026-10-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-df.2.1.2/README.md) | [bob-cli-df.2.1.2](bob-cli-df.2.1.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7w](README.md) / bob-cli-7w.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1j.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1j.linker.w0.md) · **Assignee:** `bob-cli-7w.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1j.linker.w0` · **Assignee:** `bob-cli-7w.3` · **Size:** medium
 **Created:** 2026-10-15 14:04:18 EDT · **Closed:** 2026-10-15 15:56:23 EDT
 **Plan:** [202610/bulk\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bulk_capture_templates.md)
 
@@ -43,6 +43,6 @@ parse: teach `capture-parse` template drafts through the masked copy, with place
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7w.3][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7w.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7w.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-3u](README.md) / bob-cli-3u.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4m](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4m.md) · **Assignee:** `bob-cli-3u.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4m` · **Assignee:** `bob-cli-3u.5` · **Size:** small
 **Created:** 2026-10-03 09:11:57 EDT · **Closed:** 2026-10-03 11:58:43 EDT
 **Plan:** [202610/capture\_task\_dependencies.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_task_dependencies.md)
 
@@ -24,8 +24,14 @@ dependency-verification: exercise real CLI-to-app fixtures, inspect rendered pic
 - **Depends on:** [bob-cli-3u.3](bob-cli-3u.3.md) ✓ · ⧖ 2026-10-03
 - **Depends on:** [bob-cli-3u.4](bob-cli-3u.4.md) ✓ · ⧖ 2026-10-03
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-3u.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3u.5/README.md) | [bob-cli-3u.5](bob-cli-3u.5.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3u.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3u.land/README.md
+
+<!-- sase:referenced-by:end -->

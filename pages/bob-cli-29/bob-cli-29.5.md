@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-29](README.md) / bob-cli-29.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2i.md) · **Assignee:** `bob-cli-29.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2i` · **Assignee:** `bob-cli-29.5` · **Size:** medium
 **Created:** 2026-09-28 06:24:49 EDT · **Closed:** 2026-09-28 08:36:27 EDT
 **Plan:** [202609/capture\_pomodoro\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_pomodoro_close.md)
 
@@ -25,4 +25,24 @@ mac-close-preview: in bob-mac-capture, decode the additive `pomodoro_close` cont
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-29.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.5/README.md) | [bob-cli-29.5](bob-cli-29.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-29.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.5/README.md) | [bob-cli-29.5](bob-cli-29.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@4351e1c`](https://github.com/bobs-org/bob-mac-capture/commit/4351e1c69a2b326f29f633dc466fd0da67e7d899) | feat(capture): add Pomodoro close previews | [bob-cli-29.5](bob-cli-29.5.md) | 2026-09-28 08:38:04 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-29.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-29.6.land][2] | Need parent descendant scope and notes for nested landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-29.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-29.6.land/README.md
+
+<!-- sase:referenced-by:end -->

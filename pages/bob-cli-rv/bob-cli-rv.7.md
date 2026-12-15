@@ -37,3 +37,15 @@ cycler-bip: stamp task-status-cycler's unblock Schedule entry, its planCancel ca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c7df074`](https://github.com/bobs-org/bob-plugins/commit/c7df074b20de4b2d48ce26e755b6270c61ae3fd5) | feat(logs): stamp cycler/bip Schedule entries and requirement twins at the write minute | [bob-cli-rv.7](bob-cli-rv.7.md) | 2026-11-28 12:16:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-rv.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
+
+<!-- sase:referenced-by:end -->

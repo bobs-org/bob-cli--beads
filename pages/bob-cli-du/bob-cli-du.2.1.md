@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du.2](bob-cli-du.2.md) / bob-cli-du.2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-du.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-du.2.md) · **Assignee:** `bob-cli-du.2.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-du.2` · **Assignee:** `bob-cli-du.2.1.land`
 **Created:** 2026-10-28 15:26:10 EDT · **Closed:** 2026-10-28 19:32:45 EDT
 **Plan:** [202610/complete\_label\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/complete_label_capture.md)
 
@@ -56,8 +56,8 @@ Finish bob-cli-du.2 by composing complete-label relation commits with existing t
 | read-by | [agent:bob-cli-du.2.1.2][2] | Need epic DECISIONS | 1 |
 | read-by | [agent:bob-cli-du.2.1.4][3] | Need child epic status for acceptance phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@
 | related | file:explicit:4ea0ec4a426fca44ad0e64e8 | attached via sase artifact create --bead |
 | related | file:explicit:93c39bb2954df550e568ab38 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/artifact_link_quarantine_landing_repairs.md
 
@@ -37,12 +37,6 @@ Preserve the earliest provable durable payload and make quarantined replays sett
 
 [2026-10-28T14:35:22Z · bob-cli-df.2.1.4.3.3.land--2] Rechecked ancestor ordering/replay/descendants/linked-plan readiness and drift: children 2.1.4.1/2.1.4.2/2.1.4.3 all CLOSED, epic-symbols empty, sase a1d1ea04da + core 49870f00 landing verified with 125 focused tests and check a88473fd (only known symvision witness 13ea2a464... and plans-sidecar run c22e8134). Dispositions stand: dh+1, dg+1, df DISCOVERED, dn new, none declined.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.4.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.land.md) | [bob-cli-df.2.1.4](bob-cli-df.2.1.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -50,7 +44,9 @@ Preserve the earliest provable durable payload and make quarantined replays sett
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-df.2.1.4.1--5][1] | Need parent epic decisions that govern the artifact-link collision ordering phase | 1 |
+| read-by | [agent:bob-cli-df.2.1.4.3.3.land--2][2] | Reread descendants for close readiness | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.land.md
 
 <!-- sase:referenced-by:end -->

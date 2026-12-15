@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-uk](README.md) / bob-cli-uk.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7y.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7y.final.w0.md) · **Assignee:** `bob-cli-uk.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7y.final.w0` · **Assignee:** `bob-cli-uk.7` · **Size:** medium
 **Created:** 2026-12-05 12:35:00 EST · **Closed:** 2026-12-05 16:48:39 EST
 **Plan:** [202612/album\_choice\_descriptions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_choice_descriptions.md)
 
@@ -52,7 +52,7 @@ track_card: after bob-cli-uj.9 and bob-cli-uj.10 close, paint the description as
 | read-by | [agent:bob-cli-s9.19.7.3.1.2][1] | Check whether the failing track-card choice-description test is tracked | 1 |
 | read-by | [agent:bob-cli-uk.7][2] | Need notes and comments from earlier agents | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s9.19.7.3.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-uk.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.19.7.3.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-uk.7/README.md
 
 <!-- sase:referenced-by:end -->

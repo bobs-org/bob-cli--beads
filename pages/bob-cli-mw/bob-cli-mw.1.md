@@ -45,8 +45,10 @@ cli: add the shared daily-headline parser, put `headline` on week-report day col
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mw.1][1] | Need current phase status, notes, and remaining work before closing | 3 |
 | read-by | [agent:bob-cli-mw.3][2] | check if cli phase did glossary strand | 1 |
+| read-by | [agent:bob-cli-mw.land--m][3] | Need audited scope, completion state, stale-symbol references, child status, parent links, and causal-epic evidence for the requested closeout. | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
 
 <!-- sase:referenced-by:end -->

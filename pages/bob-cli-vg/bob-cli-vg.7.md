@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.7` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8b.plan` · **Assignee:** `bob-cli-vg.7` · **Size:** large
 **Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 19:53:59 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
@@ -25,12 +25,6 @@ Do not close parent epic bob-cli-vg; Obsidian reference-side gestures (bob-cli-v
 
 - **Depends on:** [bob-cli-vg.3](bob-cli-vg.3.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.md) | [bob-cli-vg.7](bob-cli-vg.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -38,8 +32,11 @@ Do not close parent epic bob-cli-vg; Obsidian reference-side gestures (bob-cli-v
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.7.1.land][1] | Need parent phase scope and closeout requirements | 1 |
-| read-by | [agent:bob-cli-vg.7.1.land--c][1] | Confirm close note with macOS evidence is on phase 7 | 3 |
+| read-by | [agent:bob-cli-vg.7.1.land--c][2] | Confirm close note with macOS evidence is on phase 7 | 3 |
+| read-by | [agent:bob-cli-vg.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.7.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.7.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vg.7.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

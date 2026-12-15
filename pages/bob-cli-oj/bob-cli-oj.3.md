@@ -27,12 +27,6 @@ Verification: just fmt passed; just check passed; just install on athena install
 
 - **Blocks:** [bob-cli-oj.4](bob-cli-oj.4.md) ✓ · ⧖ 2026-11-21
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-oj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.3.md) | [bob-cli-oj.3](bob-cli-oj.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -44,11 +38,13 @@ Verification: just fmt passed; just check passed; just install on athena install
 | read-by | [agent:bob-cli-oj.3.1.4][3] | Need outer phase final decisions relevant to grouped walk documentation | 1 |
 | read-by | [agent:bob-cli-oj.6][4] | Need sibling phase statuses so I do not redo landed work or collide with group-rail | 1 |
 | read-by | [agent:bob-cli-oj.7][5] | Need sibling phase outcomes, versions, and notes before adopting and proving | 1 |
+| read-by | [agent:bob-cli-oj.land][6] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.3.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.3.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.3.1.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.6/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.land.md
 
 <!-- sase:referenced-by:end -->

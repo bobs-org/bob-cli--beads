@@ -43,7 +43,9 @@ presentation: implement section 6, including note-pull groups and copy, human su
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gj.2.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-gj.land][2] | Recheck nested note-pull child notes and follow-ups before closing bob-cli-gj | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.2.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gj.land/README.md
 
 <!-- sase:referenced-by:end -->

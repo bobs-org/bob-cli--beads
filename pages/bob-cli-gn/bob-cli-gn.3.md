@@ -53,7 +53,9 @@ pathz: detect a bullet that holds only an image path, import it through bob, rew
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gn.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-gn.land--2][2] | Need every phase note for required epic proposal triage closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gn.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gn.land.md
 
 <!-- sase:referenced-by:end -->

@@ -36,7 +36,9 @@ durable-vault-writes: bind bank ensure's write-guard preimage to its single plan
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kq.4][1] | Confirm the recorded follow-up note before closing this phase | 2 |
+| read-by | [agent:bob-cli-kq.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kq.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kq.land/README.md
 
 <!-- sase:referenced-by:end -->

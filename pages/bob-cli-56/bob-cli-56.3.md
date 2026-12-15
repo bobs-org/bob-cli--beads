@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-56](README.md) / bob-cli-56.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5j](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5j.md) · **Assignee:** `bob-cli-56.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5j` · **Assignee:** `bob-cli-56.3` · **Size:** small
 **Created:** 2026-10-07 10:18:29 EDT · **Closed:** 2026-10-07 10:51:47 EDT
 **Plan:** [202610/in\_progress\_task\_link\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/in_progress_task_link_marks.md)
 
@@ -31,3 +31,17 @@ cycler-keys: route single and counted Alt+[ / Alt+] presses on Pomodoro Task Lin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@c04ee02`](https://github.com/bobs-org/bob-plugins/commit/c04ee021005b82b76d7e5789580f89482e6ee7b0) | feat(task-status-cycler): delegate Task Link lane lines to nav toggle | [bob-cli-56.3](bob-cli-56.3.md) | 2026-10-07 10:52:51 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-56.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-56.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qp](README.md) / bob-cli-qp.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6l.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6l.linker.w0.md) · **Assignee:** `bob-cli-qp.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6l.linker.w0` · **Assignee:** `bob-cli-qp.4` · **Size:** medium
 **Created:** 2026-11-26 14:22:08 EST · **Closed:** 2026-11-26 15:43:30 EST
 **Plan:** [202611/ref\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ref_cards.md)
 
@@ -44,9 +44,11 @@ ref-card: the pure identity model and the DOM. The host mounts behind the gate a
 | read-by | [agent:bob-cli-qp.4][1] | Check phase notes for prior implementation and recorded remaining work | 2 |
 | read-by | [agent:bob-cli-qp.5][2] | need prior phase work | 1 |
 | read-by | [agent:bob-cli-qp.6][3] | Check phase notes for prior implementation and recorded remaining work | 2 |
+| read-by | [agent:bob-cli-qp.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qp.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qp.land/README.md
 
 <!-- sase:referenced-by:end -->

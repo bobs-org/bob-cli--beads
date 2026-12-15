@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ms](README.md) / bob-cli-ms.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.55.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.55.linker.w0.md) · **Assignee:** `bob-cli-ms.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.55.linker.w0` · **Assignee:** `bob-cli-ms.2` · **Size:** medium
 **Created:** 2026-11-17 11:29:54 EST · **Closed:** 2026-11-17 15:39:13 EST
 **Plan:** [202611/record\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card.md)
 
@@ -43,7 +43,7 @@ record-envelope: add bob records update -i FILE, a guarded envelope of typed fie
 | read-by | [agent:bob-cli-ms.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-ms.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ms.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ms.land/README.md
 
 <!-- sase:referenced-by:end -->

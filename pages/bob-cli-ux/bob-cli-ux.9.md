@@ -32,8 +32,14 @@ acceptance: Install bob, deploy the plugins, rehearse the whole round trip on a 
 - **Depends on:** [bob-cli-ux.7](bob-cli-ux.7.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [bob-cli-ux.8](bob-cli-ux.8.md) ✓ · ⧖ 2026-12-06
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ux.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.9/README.md) | [bob-cli-ux.9](bob-cli-ux.9.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ux.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md
+
+<!-- sase:referenced-by:end -->

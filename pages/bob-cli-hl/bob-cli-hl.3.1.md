@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/capture_merge_in_execution.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_merge_in_execution.md
 
@@ -58,10 +58,12 @@ FOLLOW-UP TRIAGE: +1 bob-cli-hp (clipboard; hl.3.1.3 #1, hl.3.1.4 #1, hl.3.1.5 #
 | read-by | [agent:bob-cli-hl.3.1.2][2] | Need parent epic decisions | 1 |
 | read-by | [agent:bob-cli-hl.3.1.4][3] | Need parent epic plan and decisions | 1 |
 | read-by | [agent:bob-cli-hl.3.1.land][4] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-hl.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.3.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

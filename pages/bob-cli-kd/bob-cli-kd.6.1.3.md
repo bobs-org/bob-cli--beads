@@ -16,7 +16,7 @@
 | related | file:explicit:406f620cf619e73fcdb56669 | attached via sase artifact create --bead |
 | related | file:explicit:459723958199a494a5792a15 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -69,10 +69,12 @@ PROPOSED FOLLOW-UP: Make the rollout documentation targeted startup smoke test c
 | read-by | [agent:bob-cli-kd.6.1.4][2] | Need closed cards phase notes to see what already landed for marks to build on | 1 |
 | read-by | [agent:bob-cli-kd.6.1.5][3] | Need sibling phase close notes and evidence refs | 1 |
 | read-by | [agent:bob-cli-kd.6.1.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-kd.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.3.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.6.1.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.6.1.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
 
 <!-- sase:referenced-by:end -->

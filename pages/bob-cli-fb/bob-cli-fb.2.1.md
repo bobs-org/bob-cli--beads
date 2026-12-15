@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fb.2](bob-cli-fb.2.md) / bob-cli-fb.2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-fb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.md) · **Assignee:** `bob-cli-fb.2.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-fb.2` · **Assignee:** `bob-cli-fb.2.1.land`
 **Created:** 2026-11-01 13:00:27 EST · **Closed:** 2026-11-01 21:08:29 EST
 **Plan:** [202611/leaf\_keep\_moving\_rust.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/leaf_keep_moving_rust.md)
 
@@ -53,7 +53,7 @@ Complete bob-cli-fb.2 with tested leaf detection, successor offers, capture sele
 | read-by | [agent:bob-cli-fb.2.1.2][1] | Need parent epic plan and DECISIONS | 1 |
 | read-by | [agent:bob-cli-fb.2.1.land--1][2] | Need parent link before close | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.2.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fb.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fb.2.1.land.md
 
 <!-- sase:referenced-by:end -->

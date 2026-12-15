@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-mu
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.57.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.57.linker.w0.md) · **Assignee:** `bob-cli-mu.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.57.linker.w0` · **Assignee:** `bob-cli-mu.land`
 **Created:** 2026-11-17 15:36:25 EST · **Closed:** 2026-11-17 18:16:41 EST
 **Plan:** [202611/schema\_card\_field\_jumps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/schema_card_field_jumps.md)
 
@@ -109,7 +109,7 @@ flowchart TD
 | read-by | [agent:bob-cli-mu.3][1] | Check epic status and sibling phases | 1 |
 | read-by | [agent:eo.f0--code][2] | Need notes | 4 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mu.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.eo.f0.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mu.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.eo.f0.md
 
 <!-- sase:referenced-by:end -->

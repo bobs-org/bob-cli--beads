@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-dl
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2r.linker.w0.md) · **Assignee:** `bob-cli-dl.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2r.linker.w0` · **Assignee:** `bob-cli-dl.land`
 **Created:** 2026-10-28 08:15:26 EDT · **Closed:** 2026-10-28 14:22:45 EDT
 **Plan:** [202610/relation\_cancel\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_cancel_labels.md)
 
@@ -122,7 +122,7 @@ flowchart TD
 | read-by | [agent:bob-cli-dl.4][1] | Need epic children status | 1 |
 | read-by | [agent:bob-cli-dl.8][2] | Need parent epic status and rollout expectations | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.8/README.md
 
 <!-- sase:referenced-by:end -->

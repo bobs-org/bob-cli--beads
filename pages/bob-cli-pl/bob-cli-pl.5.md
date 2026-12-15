@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl](README.md) / bob-cli-pl.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5y.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5y.linker.w1.md) · **Assignee:** `bob-cli-pl.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5y.linker.w1` · **Assignee:** `bob-cli-pl.5` · **Size:** medium
 **Created:** 2026-11-22 20:56:40 EST · **Closed:** 2026-11-24 16:29:42 EST
 **Plan:** [202611/area\_project\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_cards.md)
 
@@ -21,7 +21,7 @@ card-live: patch the cards in place from the already-cached areas/projects repor
 
 - **Depends on:** [bob-cli-pl.3](bob-cli-pl.3.md) ✓ · ⧖ 2026-11-22
 - **Depends on:** [bob-cli-pl.4](bob-cli-pl.4.md) ✓ · ⧖ 2026-11-22
-- **Blocks:** [bob-cli-pl.9](bob-cli-pl.9.md) ◐ · ⧖ 2026-11-22
+- **Blocks:** [bob-cli-pl.9](bob-cli-pl.9.md) ✓ · ⧖ 2026-11-22
 
 ## Agents
 
@@ -43,8 +43,12 @@ card-live: patch the cards in place from the already-cached areas/projects repor
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pl.5][1] | Need notes and remaining work | 2 |
 | read-by | [agent:fx][2] | Map the pl epic dependency graph | 1 |
+| read-by | [agent:research.6h.cld][3] | Determine which phases landed before epic cancel | 1 |
+| read-by | [agent:research.6h.gem][4] | Audit exact done vs canceled status of every phase in canceled epics pl and q6 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-pl.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pl.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
 
 <!-- sase:referenced-by:end -->

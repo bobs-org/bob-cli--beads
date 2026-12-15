@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr.4.1](bob-cli-kr.4.1.md) / bob-cli-kr.4.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-kr.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.md) · **Assignee:** `bob-cli-kr.4.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-kr.4` · **Assignee:** `bob-cli-kr.4.1.2` · **Size:** medium
 **Created:** 2026-11-12 13:46:53 EST · **Closed:** 2026-11-12 15:25:24 EST
 **Plan:** [202611/album\_schema\_card\_editor.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_card_editor.md)
 
@@ -26,22 +26,18 @@ editable-card: connect the existing Schema Card to the update session, implement
 - **Depends on:** [bob-cli-kr.4.1.1](bob-cli-kr.4.1.1.md) ✓ · ⧖ 2026-11-12
 - **Blocks:** [bob-cli-kr.4.1.3](bob-cli-kr.4.1.3.md) ✓ · ⧖ 2026-11-12
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-kr.4.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.1.2.md) | [bob-cli-kr.4.1.2](bob-cli-kr.4.1.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.4.1.2--1][1] | Need the phase scope and design file before completing approved deploy | 1 |
-| read-by | [agent:bob-cli-kr.4.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:1cv--1][1] | Final review of every descendant note and follow-up disposition for kr closure | 1 |
+| read-by | [agent:bob-cli-kr.4.1.2--1][2] | Need the phase scope and design file before completing approved deploy | 1 |
+| read-by | [agent:bob-cli-kr.4.1.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.1.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.4.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kr.4.1.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.4.1.land/README.md
 
 <!-- sase:referenced-by:end -->

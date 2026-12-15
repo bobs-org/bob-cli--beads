@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6u](README.md) / bob-cli-6u.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.70](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.70.md) · **Assignee:** `bob-cli-6u.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.70` · **Assignee:** `bob-cli-6u.3` · **Size:** medium
 **Created:** 2026-10-12 10:25:46 EDT · **Closed:** 2026-10-12 11:20:59 EDT
 **Plan:** [202610/prj\_line\_project\_blocking.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/prj_line_project_blocking.md)
 
@@ -48,8 +48,8 @@ cli-freshness: placement (run-extending key, mark/clear/prune helpers, stamps cl
 | read-by | [agent:bob-cli-6u.3][2] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-6u.8][3] | Need epic and children status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.72/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6u.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.72.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6u.8/README.md
 
 <!-- sase:referenced-by:end -->

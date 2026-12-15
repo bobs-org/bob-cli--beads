@@ -14,10 +14,14 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/gap_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-tl][2] | Closed Gap Notes epic whose da3fc66b added the Gaps section painter and its unregistered test |
+| related | [bead:bob-cli-tp][3] | Closed Gap Notes epic whose Mac phase (6671b3aa) introduced the required running field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gap_notes.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-tl/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-tp/README.md
 
 <!-- sase:links:end -->
 
@@ -167,10 +171,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-t2.1][1] | parent epic scope | 1 |
-| read-by | [agent:bob-cli-t6.3][2] | Check whether the clean-base docs-check budget failure is already tracked before recording this phase follow-up | 1 |
+| read-by | [agent:1je][1] | Check whether the Gap Notes epic is still active before filing the Mac decode bug | 1 |
+| read-by | [agent:bob-cli-s9.15.1.8.1.land][2] | Confirm the prior lander's follow-up dispositions for bob-cli-s9.15.1.8.1 still hold | 1 |
+| read-by | [agent:bob-cli-t2.1][3] | parent epic scope | 1 |
+| read-by | [agent:bob-cli-t2.land][4] | Need the parent link | 3 |
+| read-by | [agent:bob-cli-t6.3][5] | Check whether the clean-base docs-check budget failure is already tracked before recording this phase follow-up | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.1je/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.1/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.3/README.md
 
 <!-- sase:referenced-by:end -->

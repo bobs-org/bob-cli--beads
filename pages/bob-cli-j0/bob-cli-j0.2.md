@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j0](README.md) / bob-cli-j0.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.d4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.d4.md) · **Assignee:** `bob-cli-j0.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.d4` · **Assignee:** `bob-cli-j0.2` · **Size:** medium
 **Created:** 2026-11-09 07:43:10 EST · **Closed:** 2026-11-09 08:14:29 EST
 **Plan:** [202611/lost\_task\_guards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/lost_task_guards.md)
 
@@ -57,6 +57,6 @@ rename_atomic: reproduce the split undo in real Obsidian, apply each note's rena
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j0.2][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j0.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nj](README.md) / bob-cli-nj.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.f3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.f3.md) · **Assignee:** `bob-cli-nj.8` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.f3` · **Assignee:** `bob-cli-nj.8` · **Size:** small
 **Created:** 2026-11-19 12:14:03 EST · **Closed:** 2026-11-19 20:13:29 EST
 **Plan:** [202611/log\_reason\_recall.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/log_reason_recall.md)
 
@@ -41,6 +41,6 @@ recall-memory: write the Log Recall decision record and glossary term through /s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nj.8][1] | Confirm the assigned phase closed after verification | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nj.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-nj.8/README.md
 
 <!-- sase:referenced-by:end -->

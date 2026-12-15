@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w0](README.md) / bob-cli-w0.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.10` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8k.plan` · **Assignee:** `bob-cli-w0.10` · **Size:** small
 **Created:** 2026-12-08 11:50:00 EST · **Closed:** 2026-12-08 19:40:55 EST
 **Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
 
@@ -46,6 +46,6 @@ rollout: add the refs.base books branch and upgrade the Phase-0 note in place to
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.10--1][1] | Need the phase scope, design, notes, and current status after just check failed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.10.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w0.10.md
 
 <!-- sase:referenced-by:end -->

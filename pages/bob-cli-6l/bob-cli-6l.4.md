@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l](README.md) / bob-cli-6l.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.0u.linker.w0/README.md) · **Assignee:** `bob-cli-6l.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0u.linker.w0` · **Assignee:** `bob-cli-6l.4` · **Size:** medium
 **Created:** 2026-10-11 07:01:05 EDT · **Closed:** 2026-10-11 14:04:27 EDT
 **Plan:** [202610/daily\_stats.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats.md)
 
@@ -45,6 +45,6 @@ page: bob-ledger-tools api.stats v2 spawns bob stats with stale-while-revalidate
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6l.4][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.4/README.md
 
 <!-- sase:referenced-by:end -->

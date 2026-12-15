@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j8](README.md) / bob-cli-j8.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3x.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3x.linker.w0.md) · **Assignee:** `bob-cli-j8.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3x.linker.w0` · **Assignee:** `bob-cli-j8.8` · **Size:** large
 **Created:** 2026-11-09 12:11:28 EST · **Closed:** 2026-11-10 07:57:25 EST
 **Plan:** [202611/bob\_notebooks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_notebooks.md)
 
@@ -87,7 +87,7 @@ PROPOSED FOLLOW-UP: After bob-cli-jf restoration, retarget Scripts/macos-ci-chec
 | read-by | [agent:bob-cli-j8.8--2][2] | Read phase status before classifying or repairing the conceal highlight CI failure | 1 |
 | read-by | [agent:bob-cli-j8.8--4][2] | Verify the diagnostic note recorded the exact CI failure before finalizing | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.1aq/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-j8.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.1aq/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j8.8.md
 
 <!-- sase:referenced-by:end -->

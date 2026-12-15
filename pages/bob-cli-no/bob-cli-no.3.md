@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-no](README.md) / bob-cli-no.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5j.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5j.linker.w0.md) · **Assignee:** `bob-cli-no.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5j.linker.w0` · **Assignee:** `bob-cli-no.3` · **Size:** small
 **Created:** 2026-11-19 14:47:07 EST · **Closed:** 2026-11-19 17:26:47 EST
 **Plan:** [202611/bank\_import\_delete.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_import_delete.md)
 
@@ -45,6 +45,6 @@ card: in bob-plugins, turn the bank queue card's static "Weekly import" footer t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-no.3][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-no.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-no.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -25,8 +25,16 @@ apt-health: reinstall unattended-upgrades with the repo.plex.tv origin, add the 
 
 [2026-10-17T19:24:53Z · bob-cli-8v.1] Verified Gate 1/1b/2 already landed (Gate 2 ledger outcome=completed, all four commands exit 0; the gate turn timed out before a successor). unattended-upgrades plex_and_security is live; dry-run Allowed origins include origin=Plex Media Server Repository,label=Plex Media Server Repository,site=repo.plex.tv plus Debian-Security; is_allowed_origin accepts plexmediaserver 1.43.4.10903-e5521bd8c. Collector Result=success ExecMainStatus=0; every athena_apt_source_up=1 including cli.github.com; athena_apt_orphan_list_files=0. Prometheus group athena.apt loaded; promtool check/test rules SUCCESS. Gmail delivered FIRING AthenaAlertPipelineTest, FIRING AthenaAptSourceStale, FIRING AthenaRootDiskSpaceWarning, then RESOLVED AthenaAptSourceStale; email notifications_total=4 failed=0. GitHub CLI key rotated to 7F38BBB59D064DBCB3D84D725612B36462313325 with .expired-2026-09-06 backup. Timers apt-daily, apt-daily-upgrade, athena-apt-source-health scheduled. Copied installed files into tailnet athena/ with runbook. Closed bob-cli-8s. Did not close parent epic bob-cli-8v. No --epic-symbol leftovers.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-8v.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8v.1.md) | [bob-cli-8v.1](bob-cli-8v.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-8v.1--1][1] | Confirm the assigned phase is still closed after keep commit | 2 |
+| read-by | [agent:bob-cli-8v.land--1][2] | Closeout recheck of status and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8v.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8v.land.md
+
+<!-- sase:referenced-by:end -->

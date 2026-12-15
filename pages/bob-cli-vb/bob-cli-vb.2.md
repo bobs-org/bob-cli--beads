@@ -22,12 +22,6 @@ blog-ready: enable footnotes, required excerpts, and an author byline; emit per-
 - **Depends on:** [bob-cli-vb.1](bob-cli-vb.1.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-vb.3](bob-cli-vb.3.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-vb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vb.2.md) | [bob-cli-vb.2](bob-cli-vb.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

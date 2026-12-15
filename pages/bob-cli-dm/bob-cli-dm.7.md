@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm](README.md) / bob-cli-dm.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2s.linker.w0.md) · **Assignee:** `bob-cli-dm.7` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2s.linker.w0` · **Assignee:** `bob-cli-dm.7` · **Size:** large
 **Created:** 2026-10-28 08:45:53 EDT · **Closed:** 2026-10-29 01:06:45 EDT
 **Plan:** [202610/task\_theme\_suggestions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_suggestions.md)
 
@@ -19,8 +19,16 @@ card-successor: the Task Card shows the task theme line, gains a `t` stage and C
 
 - **Depends on:** [bob-cli-dm.6](bob-cli-dm.6.md) ✓ · ⧖ 2026-10-28
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-dm.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.7.md) | [bob-cli-dm.7](bob-cli-dm.7.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-dm.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-e8.7][2] | Check whether existing Task Card theme work already tracks these clean-base test failures | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.7/README.md
+
+<!-- sase:referenced-by:end -->

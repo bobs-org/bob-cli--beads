@@ -42,8 +42,10 @@ quick-roll-key: add the Task card roll-by-recommendation command on the chosen k
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-aq.1--1][1] | Need the phase scope, design file, DECISIONS, and existing notes | 1 |
 | read-by | [agent:bob-cli-aq.2][2] | Need phase 1 scope to build phase 2 on top | 1 |
+| read-by | [agent:bob-cli-aq.land--1][3] | Verify closed child notes before epic closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-aq.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-aq.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-aq.land.md
 
 <!-- sase:referenced-by:end -->

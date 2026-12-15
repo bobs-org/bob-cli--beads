@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.2.1.7](bob-cli-a0.2.1.7.md) / bob-cli-a0.2.1.7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.2.1.land.md) · **Assignee:** `bob-cli-a0.2.1.7.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.2.1.land` · **Assignee:** `bob-cli-a0.2.1.7.3` · **Size:** medium
 **Created:** 2026-10-19 21:02:59 EDT · **Closed:** 2026-10-19 21:24:06 EDT
 **Plan:** [202610/docs\_toolchain\_landing\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/docs_toolchain_landing_fixes.md)
 
@@ -37,6 +37,6 @@ links-authoring: enable offline lychee fragment checking, scan every text source
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.2.1.7.3][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.2.1.7.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.2.1.7.3/README.md
 
 <!-- sase:referenced-by:end -->

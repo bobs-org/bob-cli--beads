@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ur](README.md) / bob-cli-ur.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ht](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ht.md) · **Assignee:** `bob-cli-ur.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ht` · **Assignee:** `bob-cli-ur.4` · **Size:** medium
 **Created:** 2026-12-06 03:36:48 EST · **Closed:** 2026-12-06 08:38:51 EST
 **Plan:** [202612/described\_album\_fields.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_album_fields.md)
 
@@ -21,18 +21,6 @@ mac: decode field-key descriptions, give the Record Card field list two-line row
 
 - **Depends on:** [bob-cli-ur.1](bob-cli-ur.1.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-ur.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md) | [bob-cli-ur.4](bob-cli-ur.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@ed8fccc`](https://github.com/bobs-org/bob-mac-capture/commit/ed8fccc14bf11f3c3cab66cd3a203f27ff68c904) | feat(record-card): render field descriptions in candidate rows and rule lines | [bob-cli-ur.4](bob-cli-ur.4.md) | 2026-12-06 08:39:53 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,10 +29,10 @@ mac: decode field-key descriptions, give the Record Card field list two-line row
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ur.4][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-ur.5][2] | Need the current Mac Capture acceptance status to report in the backfill hand-off | 3 |
-| read-by | [agent:bob-cli-ur.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-ur.land][3] | Need the child scope and notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ur.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.land/README.md
 
 <!-- sase:referenced-by:end -->

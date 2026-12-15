@@ -38,7 +38,9 @@ assets-and-packages: create the bob-obsidian-assets workspace crate, move the ex
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-da.4.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-da.4.1.land--1][2] | Reread the completed payload-move child and capture its verification evidence for epic closeout | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-da.4.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-da.4.1.land.md
 
 <!-- sase:referenced-by:end -->

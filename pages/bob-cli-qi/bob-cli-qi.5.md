@@ -39,12 +39,6 @@ count-sweep: dry-run the landed retire-project-count-keys tool against the live 
 - **Depends on:** [bob-cli-qi.3](bob-cli-qi.3.md) ✓ · ⧖ 2026-11-26
 - **Blocks:** [bob-cli-qi.6](bob-cli-qi.6.md) ✓ · ⧖ 2026-11-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-qi.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qi.5/README.md) | [bob-cli-qi.5](bob-cli-qi.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

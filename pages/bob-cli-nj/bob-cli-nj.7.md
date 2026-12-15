@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-nj](README.md) / bob-cli-nj.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.f3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.f3.md) · **Assignee:** `bob-cli-nj.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.f3` · **Assignee:** `bob-cli-nj.7` · **Size:** medium
 **Created:** 2026-11-19 12:14:03 EST · **Closed:** 2026-11-19 16:40:39 EST
 **Plan:** [202611/log\_reason\_recall.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/log_reason_recall.md)
 
@@ -25,12 +25,6 @@ mac-worklog-recall: request completion inside close-log summary spans, decode th
 - **Depends on:** [bob-cli-nj.6](bob-cli-nj.6.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [bob-cli-nj.8](bob-cli-nj.8.md) ✓ · ⧖ 2026-11-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-nj.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-nj.7.md) | [bob-cli-nj.7](bob-cli-nj.7.md) | 0 |
-
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
@@ -46,6 +40,6 @@ mac-worklog-recall: request completion inside close-log summary spans, decode th
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-nh.4.1.land][1] | Need the phase scope behind the newly measured Mac reference growth | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-nh.4.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-nh.4.1.land.md
 
 <!-- sase:referenced-by:end -->

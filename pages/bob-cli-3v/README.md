@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-3v
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4o.md) · **Assignee:** `bob-cli-3v.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4o` · **Assignee:** `bob-cli-3v.land`
 **Created:** 2026-10-03 10:36:59 EDT · **Closed:** 2026-10-03 12:59:53 EDT
 **Plan:** [202610/rotten\_keep\_streak.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/rotten_keep_streak.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/rotten_keep_streak.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/rotten_keep_streak.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -82,3 +96,15 @@ flowchart TD
 | bob-cli | [`b013618`](https://github.com/bobs-org/bob-cli/commit/b013618ed08ae8c8eb7efacf8872db151caaf58a) | docs(freshness): land rotten keep-streak decision card hardening and contract docs | [bob-cli-3v](README.md) | 2026-10-03 13:01:50 EDT |
 | bob-plugins | [`bob-plugins@a3d4df1`](https://github.com/bobs-org/bob-plugins/commit/a3d4df1588613cd7f20d1eb4d4a0275f46cfd238) | feat(nav): harden decay-card revalidation and add handler suite (1.70.0) | [bob-cli-3v](README.md) | 2026-10-03 13:02:23 EDT |
 | bob-cli--plans | [`bob-cli--plans@ee9063e`](https://github.com/bobs-org/bob-cli--plans/commit/ee9063e9d7b5bb8f65854f2ae1a8f561e2d72da1) | chore(plan): mark rotten\_keep\_streak done | [bob-cli-3v](README.md) | 2026-10-03 13:02:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3v.5][1] | Need epic context for phase 3v.5 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3v.5/README.md
+
+<!-- sase:referenced-by:end -->

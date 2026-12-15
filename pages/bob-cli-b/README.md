@@ -5,7 +5,19 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-b.land`
 **Created:** 2026-07-31 07:55:37 EDT · **Closed:** 2026-07-31 08:40:45 EDT
-**Plan:** [202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
+**Plan:** [plans:202607/capture\_sub\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/capture_sub_bullets.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202607/capture_sub_bullets.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -28,12 +40,12 @@ No PROPOSED FOLLOW-UP entries were omitted because none existed on child bead hi
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [bob-cli-b.1](bob-cli-b.1.md) | Shared note-task scanner | ✓ closed | medium | 0 | 0 |
-| [bob-cli-b.2](bob-cli-b.2.md) | Sub-bullet capture in bob capture | ✓ closed | medium | 0 | 0 |
-| [bob-cli-b.3](bob-cli-b.3.md) | bob capture-tasks discovery command | ✓ closed | medium | 0 | 0 |
-| [bob-cli-b.4](bob-cli-b.4.md) | Hammerspoon task picker | ✓ closed | medium | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-b.1](bob-cli-b.1.md) | Shared note-task scanner | ✓ closed | medium | 2026-07-31 | 0 | 0 |
+| [bob-cli-b.2](bob-cli-b.2.md) | Sub-bullet capture in bob capture | ✓ closed | medium | 2026-07-31 | 0 | 0 |
+| [bob-cli-b.3](bob-cli-b.3.md) | bob capture-tasks discovery command | ✓ closed | medium | 2026-07-31 | 0 | 0 |
+| [bob-cli-b.4](bob-cli-b.4.md) | Hammerspoon task picker | ✓ closed | medium | 2026-07-31 | 0 | 0 |
 
 ## Lineage
 
@@ -57,4 +69,4 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-b.land.md) | [bob-cli-b](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-b.land.md) | [bob-cli-b](README.md) | 0 |

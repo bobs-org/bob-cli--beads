@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.2.1](bob-cli-a0.2.1.md) / bob-cli-a0.2.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.2.md) · **Assignee:** `bob-cli-a0.2.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.2` · **Assignee:** `bob-cli-a0.2.1.4` · **Size:** medium
 **Created:** 2026-10-19 19:05:38 EDT · **Closed:** 2026-10-19 19:48:02 EDT
 **Plan:** [202610/docs\_toolchain.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/docs_toolchain.md)
 
@@ -42,6 +42,6 @@ url-links: implement built-site URL and anchor resolution, live and curated URL 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.2.1.4][1] | Confirm phase bead closed | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.2.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.2.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/embedded_assets_split.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/embedded_assets_split.md
 
@@ -53,7 +53,9 @@ Complete bob-cli-da.4 with byte-identical embedded assets in a separate crate, b
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-da.4.1.1][1] | Check parent epic decisions before closing phase | 1 |
+| read-by | [agent:bob-cli-da.4.1.land--1][2] | Confirm the epic close and its parent link after recording the closeout audit | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-da.4.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-da.4.1.land.md
 
 <!-- sase:referenced-by:end -->

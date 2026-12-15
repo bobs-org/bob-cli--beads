@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-25](README.md) / bob-cli-25.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1a](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.apollo.1a.md) · **Assignee:** `bob-cli-25.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1a` · **Assignee:** `bob-cli-25.5` · **Size:** small
 **Created:** 2026-09-20 18:07:13 EDT · **Closed:** 2026-09-20 19:04:35 EDT
 **Plan:** [202609/capture\_project\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_project_notes.md)
 
@@ -24,4 +24,10 @@ mac: teach the macOS capture panel the new span kind and capture kind so the `+`
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-25.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-25.5/README.md) | [bob-cli-25.5](bob-cli-25.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-25.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-25.5/README.md) | [bob-cli-25.5](bob-cli-25.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@54861b3`](https://github.com/bobs-org/bob-mac-capture/commit/54861b30d9e00f04eed97d39b869c82ae7ae877e) | feat(mac-capture): support project-note capture kind and span | [bob-cli-25.5](bob-cli-25.5.md) | 2026-09-20 19:05:25 EDT |

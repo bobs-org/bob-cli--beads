@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-f9](README.md) / bob-cli-f9.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.by](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.by.md) · **Assignee:** `bob-cli-f9.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.by` · **Assignee:** `bob-cli-f9.2` · **Size:** medium
 **Created:** 2026-11-01 12:12:35 EST · **Closed:** 2026-11-01 13:33:20 EST
 **Plan:** [202611/retire\_type\_cap\_today\_roots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/retire_type_cap_today_roots.md)
 
@@ -40,7 +40,9 @@ cli-drop-type-cap: remove the type cap from bob-cli config, plan budget, capture
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-f9.2][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-f9.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-f9.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f9.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f9.land/README.md
 
 <!-- sase:referenced-by:end -->

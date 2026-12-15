@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-1l](README.md) / bob-cli-1l.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0er](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0er.md) · **Assignee:** `bob-cli-1l.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0er](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0er.md) · **Assignee:** `bob-cli-1l.1` · **Size:** medium
 **Created:** 2026-08-27 09:54:57 EDT · **Closed:** 2026-08-27 10:15:50 EDT
 **Plan:** [202608/restore\_obsidian\_sync.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/restore_obsidian_sync.md)
 
@@ -17,7 +17,7 @@ audit: produce a read-only, cross-device inventory that distinguishes live bytes
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1l.2](bob-cli-1l.2.md) ◐ · ⧖ 2026-08-27
+- **Blocks:** [bob-cli-1l.2](bob-cli-1l.2.md) ✓ · ⧖ 2026-08-27
 
 ## Agents
 

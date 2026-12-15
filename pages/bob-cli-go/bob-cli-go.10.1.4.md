@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go.10.1](bob-cli-go.10.1.md) / bob-cli-go.10.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-go.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.10.md) · **Assignee:** `bob-cli-go.10.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-go.10` · **Assignee:** `bob-cli-go.10.1.4` · **Size:** medium
 **Created:** 2026-11-04 01:50:45 EST · **Closed:** 2026-11-04 07:24:48 EST
 **Plan:** [202611/capture\_transfer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_transfer.md)
 
@@ -66,8 +66,8 @@ Prior close: 2026-11-04T10:18:06Z · done.
 | read-by | [agent:bob-cli-go.10.1.5][2] | Check existing PROPOSED FOLLOW-UP tracking the arrow failures | 1 |
 | read-by | [agent:bob-cli-go.10.1.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.10.1.4.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.10.1.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.10.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.10.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.10.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->

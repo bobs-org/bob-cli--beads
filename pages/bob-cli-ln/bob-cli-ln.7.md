@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ln](README.md) / bob-cli-ln.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e2.md) · **Assignee:** `bob-cli-ln.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e2` · **Assignee:** `bob-cli-ln.7` · **Size:** small
 **Created:** 2026-11-14 16:33:04 EST · **Closed:** 2026-11-14 22:56:09 EST
 **Plan:** [202611/areas\_catalog.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/areas_catalog.md)
 
@@ -40,7 +40,9 @@ areas-memory: record the nested-forest decision and teach the Area Note glossary
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ln.7][1] | check phase notes and remaining work | 2 |
+| read-by | [agent:bob-cli-ln.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ln.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
 
 <!-- sase:referenced-by:end -->

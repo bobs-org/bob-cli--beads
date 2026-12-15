@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-sg](README.md) / bob-cli-sg.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.gp.f0.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.gp.f0.f0.md) · **Assignee:** `bob-cli-sg.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.gp.f0.f0` · **Assignee:** `bob-cli-sg.2` · **Size:** medium
 **Created:** 2026-11-30 17:12:46 EST · **Closed:** 2026-11-30 21:06:26 EST
 **Plan:** [202611/ctrl\_j\_close\_log\_bullet.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ctrl_j_close_log_bullet.md)
 
@@ -43,7 +43,9 @@ mac_ctrl_j: decode `newline_edits` tolerantly, resolve the edit for a collapsed 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-sg.2--2][1] | Need phase scope and verification criteria before fixing CI failures or closing this phase | 1 |
+| read-by | [agent:bob-cli-sg.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-sg.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sg.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-sg.land/README.md
 
 <!-- sase:referenced-by:end -->

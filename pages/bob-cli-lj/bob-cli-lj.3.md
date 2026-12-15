@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lj](README.md) / bob-cli-lj.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4m.linker.w0.md) · **Assignee:** `bob-cli-lj.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4m.linker.w0` · **Assignee:** `bob-cli-lj.3` · **Size:** medium
 **Created:** 2026-11-14 09:39:37 EST · **Closed:** 2026-11-14 11:11:32 EST
 **Plan:** [202611/bank\_period\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_period_charts.md)
 
@@ -16,7 +16,7 @@
 | related | file:explicit:10ef95e71189bcd4077661ef | attached via sase artifact create --bead |
 | related | file:explicit:548429245dfd9e3508568266 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -54,7 +54,9 @@ paint: render the model into the read-only panel DOM with stats-strip styling, c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lj.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-lj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lj.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
 
 <!-- sase:referenced-by:end -->

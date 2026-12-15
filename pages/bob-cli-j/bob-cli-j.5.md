@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j](README.md) / bob-cli-j.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.5` · **Size:** medium
 **Created:** 2026-08-13 20:32:35 EDT · **Closed:** 2026-08-13 21:58:46 EDT
 **Plan:** [202608/bob\_mac\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/bob_mac_capture.md)
 
@@ -27,4 +27,10 @@ intelligence: connect macOS 26 attributed editing to capture-parse spans, add an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-j.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.5/README.md) | [bob-cli-j.5](bob-cli-j.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-j.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.5/README.md) | [bob-cli-j.5](bob-cli-j.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@792fca6`](https://github.com/bobs-org/bob-mac-capture/commit/792fca695c84fd949a83579bbc105515195b6a0a) | feat: add capture editor intelligence | [bob-cli-j.5](bob-cli-j.5.md) | 2026-08-13 22:01:10 EDT |

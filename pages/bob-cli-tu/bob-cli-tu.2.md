@@ -48,7 +48,9 @@ tidy-restamp: teach tidy (and therefore nightly) to rewrite legacy date-colon `#
 | read-by | [agent:bob-cli-tu.2--1][1] | Need the phase scope, design file, notes, and epic decision constraints | 1 |
 | read-by | [agent:bob-cli-tu.2--3][1] | Need current phase scope and close requirements before resolving its epic symbols | 2 |
 | read-by | [agent:bob-cli-tu.2--4][1] | Verify the corrected gate-status note and phase status | 3 |
+| read-by | [agent:bob-cli-tu.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
 
 <!-- sase:referenced-by:end -->

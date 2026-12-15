@@ -23,12 +23,6 @@ pairing: add one metadata-first source/archive resolver, move every filename-der
 - **Blocks:** [bob-cli-j5.5](bob-cli-j5.5.md) ✓ · ⧖ 2026-11-09
 - **Blocks:** [bob-cli-j5.6](bob-cli-j5.6.md) ✓ · ⧖ 2026-11-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-j5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j5.4.md) | [bob-cli-j5.4](bob-cli-j5.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

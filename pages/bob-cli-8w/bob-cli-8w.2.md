@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8w](README.md) / bob-cli-8w.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.8q.md) · **Assignee:** `bob-cli-8w.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8q` · **Assignee:** `bob-cli-8w.2` · **Size:** medium
 **Created:** 2026-10-17 15:54:14 EDT · **Closed:** 2026-10-17 16:15:18 EDT
 **Plan:** [202610/ctrl\_enter\_capture\_and\_open.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_enter_capture_and_open.md)
 
@@ -41,6 +41,6 @@ obsidian-open-uri: in bob-plugins, register a read-only `obsidian://bob-open-not
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8w.2--1][1] | Need the phase scope, design file, prior notes, and remaining work after monitored command failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-8w.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-8w.2.md
 
 <!-- sase:referenced-by:end -->

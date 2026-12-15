@@ -15,11 +15,13 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/pomodoro_homes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-9n][2] | Source epic: Pomodoro homes resolver, R9 homes object, and the live-surface pattern this task extends |
+| related | [bead:bob-cli-j7][3] | 9k found JS/Rust parent-unwrapping disagreements (list-shaped parents); same class of parser divergence, different input form |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/pomodoro_homes.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-9n/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-j7/README.md
 
 <!-- sase:links:end -->
 
@@ -104,7 +106,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-9k.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.8.3/README.md) | [bob-cli-9k.8.3](bob-cli-9k.8.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-9k.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.8.4/README.md) | [bob-cli-9k.8.4](bob-cli-9k.8.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-9k.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9k.8.land.md) | [bob-cli-9k.8](bob-cli-9k.8.md) | 3 |
-| [bbugyi200.athena.bob-cli-9k.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9k.land.md) | [bob-cli-9k](README.md) | 0 |
 
 ## Commits
 
@@ -138,10 +139,14 @@ flowchart TD
 | read-by | [agent:bob-cli-9k.3--1][2] | Need parent epic decisions and remaining phases | 1 |
 | read-by | [agent:bob-cli-9k.4][3] | Need parent epic decisions and remaining phases | 1 |
 | read-by | [agent:bob-cli-9k.8.land--1][4] | Need parent epic scope and prior notes for the closeout update | 3 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][5] | Check plan ownership overlap with batch-12 candidates | 2 |
+| read-by | [agent:research.3b.cld][6] | Check whether stale in_progress epics still own open phases that could conflict with candidate beads | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9k.3.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-9k.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-9k.8.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
 
 <!-- sase:referenced-by:end -->

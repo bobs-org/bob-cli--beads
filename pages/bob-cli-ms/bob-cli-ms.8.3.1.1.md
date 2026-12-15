@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ms.8.3.1](bob-cli-ms.8.3.1.md) / bob-cli-ms.8.3.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ms.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.md) · **Assignee:** `bob-cli-ms.8.3.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ms.8.3` · **Assignee:** `bob-cli-ms.8.3.1.1` · **Size:** medium
 **Created:** 2026-11-18 08:59:24 EST · **Closed:** 2026-11-18 18:01:25 EST
 **Plan:** [202611/record\_card\_obsidian\_proof.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card_obsidian_proof.md)
 
@@ -32,7 +32,7 @@
 | related | file:explicit:e6af3da4c2cf3cca7a5e83be | attached via sase artifact create --bead |
 | related | file:explicit:ecedee8cd441a00ce81a2254 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -115,7 +115,11 @@ All six final-verification screenshots were individually inspected. Native type/
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ms.8.3.1.1--4][1] | Review phase scope and prior verification references | 1 |
 | read-by | [agent:bob-cli-ms.8.3.1.1--c][1] | Verify the phase remains open and the gate evidence was appended without replacing earlier references | 2 |
+| read-by | [agent:f2--9][2] | Re-read child status before epic close | 3 |
+| read-by | [agent:research.5i.cld][3] | Learn why record Properties hiding became selective, for property-card layout design | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ms.8.3.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.f2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.cld/README.md
 
 <!-- sase:referenced-by:end -->

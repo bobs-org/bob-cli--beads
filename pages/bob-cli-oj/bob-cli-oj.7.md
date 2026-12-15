@@ -19,7 +19,7 @@
 | related | file:explicit:ee698e8f342e2740746c0830 | attached via sase artifact create --bead |
 | related | file:explicit:fde96ae50f55a1ea41d67ab8 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -65,8 +65,10 @@ adopt-and-prove: verify every host runs plugins and a bob that support grouped w
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oj.6][1] | Need sibling phase statuses so I do not redo landed work or collide with group-rail | 1 |
 | read-by | [agent:bob-cli-oj.7][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-oj.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oj.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oj.land.md
 
 <!-- sase:referenced-by:end -->

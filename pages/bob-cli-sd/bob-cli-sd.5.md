@@ -22,9 +22,3 @@ capture: run the planner for moving closing edges before the cancel and complete
 - **Depends on:** [bob-cli-sd.4](bob-cli-sd.4.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.6](bob-cli-sd.6.md) ✓ · ⧖ 2026-11-30
 - **Blocks:** [bob-cli-sd.7](bob-cli-sd.7.md) ✓ · ⧖ 2026-11-30
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-sd.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-sd.5.md) | [bob-cli-sd.5](bob-cli-sd.5.md) | 0 |

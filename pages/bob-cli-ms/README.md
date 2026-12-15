@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ms
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.55.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.55.linker.w0.md) · **Assignee:** `bob-cli-ms.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.55.linker.w0` · **Assignee:** `bob-cli-ms.land`
 **Created:** 2026-11-17 11:29:54 EST
 **Plan:** [202611/record\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/record_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_card.md
 
@@ -65,6 +65,10 @@ Every healthy record note shows its album-defined fields as a quiet, beautiful r
 
 [2026-11-18T03:22:19Z · bob-cli-ms.land] LANDING PAUSED (bob-cli-ms.land): all 7 phases verified on bob-cli 97f844ca / bob-plugins f8a8619, and the vault deploy is byte-identical to origin/master. Three gaps remain and are epic work: (a) Bryan's note #3 (no H1 in records; title at the top of the record sheet) was never built: 191/191 live records still carry an H1 equal to their title, and the sheet shows only the crumb; (b) test-ledger-tools-record-sheet.cjs midnight rollover fails on any date but 2026-11-17 (ms.7 #2); (c) the plan's real-Obsidian CDP proof (obsidian-record-card-e2e.cjs) never ran, and the Properties-hide CSS uses direct-child selectors (.markdown-source-view.X > .metadata-container) that likely miss Obsidian's real DOM. A child epic with parent_bead bob-cli-ms was proposed with phases sheet-title, h1-retire, and obsidian-proof; its land agent resumes this landing. Integration since the epic started: cfc3177c (records tidy) is compatible and is extended by h1-retire; c50f8895 registered tidy in the three registries; the mu field-jump co-landing items are present (= threads field, no bob-album-schema-dialog classes on the card). epic-symbols: none.
 
+[2026-11-19T18:15:27Z · bob-cli-ms.8.land] LAND AUDIT (pending final gates): Resumed parent landing alongside bob-cli-ms.8. Read all 10 prior parent notes, all seven original phase scopes and every note, all ms.8 descendants and notes, both main plans and completed proof/integration plans, source implementations and epic commits, and post-start CLI/plugin drift through e7aa392d/febfc6b. Parent's three previous blockers (title/no-H1, frozen rollover clock, real Obsidian proof) are resolved; inline_title=hide and decision_record=no honored. Latest raw proof independently checks 144/144 assertions, zero console exceptions, unchanged passive note hashes and exact hashes for
+
+… and 1753 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -92,8 +96,8 @@ flowchart TD
     n8["bob-cli-ms.8: Finish the Record Card: the title moves into the sheet, records drop their H1, and real Obsidian proves it [in_progress]"]
     n9["bob-cli-ms.8.1: Record sheet shows the title and mounts on H1-less records [closed]"]
     n10["bob-cli-ms.8.2: bob writes records without an H1 and tidy removes redundant ones [closed]"]
-    n11["bob-cli-ms.8.3: Real-Obsidian Record Card walkthrough, hide-selector fix, and vault coverage [in_progress]"]
-    n12["bob-cli-ms.8.3.1: Prove the Record Card in real Obsidian and verify vault coverage [in_progress]"]
+    n11["bob-cli-ms.8.3: Real-Obsidian Record Card walkthrough, hide-selector fix, and vault coverage [closed]"]
+    n12["bob-cli-ms.8.3.1: Prove the Record Card in real Obsidian and verify vault coverage [closed]"]
     n13["bob-cli-ms.8.3.1.1: Prove record sheet rendering and fix Properties hiding in real Obsidian [closed]"]
     n14["bob-cli-ms.8.3.1.2: Prove Record Card entry points and guarded keyboard edits [closed]"]
     n15["bob-cli-ms.8.3.1.3: Verify live record coverage and the final deployed build [closed]"]
@@ -138,13 +142,11 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ms.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.7/README.md) | [bob-cli-ms.7](bob-cli-ms.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ms.8.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.1.md) | [bob-cli-ms.8.1](bob-cli-ms.8.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ms.8.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.8.2/README.md) | [bob-cli-ms.8.2](bob-cli-ms.8.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ms.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.md) | [bob-cli-ms.8.3](bob-cli-ms.8.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-ms.8.3.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.1.md) | [bob-cli-ms.8.3.1.1](bob-cli-ms.8.3.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ms.8.3.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.2.md) | [bob-cli-ms.8.3.1.2](bob-cli-ms.8.3.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ms.8.3.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.3.md) | [bob-cli-ms.8.3.1.3](bob-cli-ms.8.3.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ms.8.3.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.8.3.1.land.md) | [bob-cli-ms.8.3.1](bob-cli-ms.8.3.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ms.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.8.land/README.md) | [bob-cli-ms.8](bob-cli-ms.8.md) | 0 |
-| [bbugyi200.apollo.bob-cli-ms.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.land.md) | [bob-cli-ms](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-ms.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.land/README.md) | [bob-cli-ms](README.md) | 1 |
 
 ## Commits
 
@@ -180,13 +182,25 @@ flowchart TD
 | read-by | [agent:bob-cli-mw.1][5] | Cite whether records-tidy catalog/completion failures belong to this epic | 1 |
 | read-by | [agent:bob-cli-mw.land--m][6] | Need audited scope, completion state, stale-symbol references, child status, parent links, and causal-epic evidence for the requested closeout. | 1 |
 | read-by | [agent:eo.f0--code][7] | Need note number for report | 2 |
+| read-by | [agent:f2--9][8] | Final verification that root ancestor remains open | 2 |
+| read-by | [agent:research.5i.cdx][9] | Research the property-card design context requested by Bryan | 1 |
+| read-by | [agent:research.5i.cld][10] | Context for property card unification research | 1 |
+| read-by | [agent:research.5i.gem][11] | Verify ms and nh epic scope and decisions for research critique | 2 |
+| read-by | [agent:research.5i.grk][12] | Need Record Card epic context for H1-into-schema-card unification research | 1 |
+| read-by | [agent:research.5i.mus][13] | Need epic context for property-card unification research | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mr.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ms.7/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ms.land.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-mw.1/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-mw.land.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.eo.f0.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mr.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ms.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ms.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ms.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mw.1/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mw.land.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.eo.f0.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.f2.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.cdx/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.cld/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.gem/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.grk/README.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5i.mus/README.md
 
 <!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@
 | related | file:explicit:e858c70bd5973981965d2fbe | attached via sase artifact create --bead |
 | related | file:explicit:f5ddb7ad06ac2f48744b7d06 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -56,7 +56,9 @@ audit: on a scratch vault only, compare every rendered mark with `bob capture --
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k7.6][1] | Need the phase scope, design file, notes, and whether earlier work already landed | 3 |
+| read-by | [agent:bob-cli-k7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k7.land/README.md
 
 <!-- sase:referenced-by:end -->

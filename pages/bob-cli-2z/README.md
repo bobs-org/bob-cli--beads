@@ -7,6 +7,18 @@
 **Created:** 2026-09-30 18:46:56 EDT · **Closed:** 2026-09-30 20:43:37 EDT
 **Plan:** [202609/close\_work\_log\_entries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/close_work_log_entries.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/close_work_log_entries.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/close_work_log_entries.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `bob capture '=x2,3 2 wired the lexer'` closes the running Pomodoro with tasks 2 and 3 in progress and first adds `wired the lexer` as a sub-bullet under Task Link 2, so the unchanged close writes it to that task's Work Log. Bob Mac Capture highlights, previews, and submits the same drafts, and every mistake is caught loudly before anything is written.
@@ -26,7 +38,7 @@
 | [bob-cli-2z.1](bob-cli-2z.1.md) | Close planner inserts typed Work Log entries and reports them | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2z.2](bob-cli-2z.2.md) | Lex, parse, chain, and document the =x Work Log tail | ✓ closed | medium | 2026-09-30 | 1 | 1 |
 | [bob-cli-2z.3](bob-cli-2z.3.md) | Bob Mac Capture highlights, previews, and submits close Work Log entries | ✓ closed | medium | 2026-09-30 | 1 | 1 |
-| [bob-cli-2z.4](bob-cli-2z.4.md) | Install bob, verify end to end with dry runs, and hand Bryan the Mac steps | ✓ closed | small | 2026-09-30 | 1 | 0 |
+| [bob-cli-2z.4](bob-cli-2z.4.md) | Install bob, verify end to end with dry runs, and hand Bryan the Mac steps | ✓ closed | small | 2026-09-30 | 0 | 0 |
 
 ## Lineage
 
@@ -53,7 +65,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-2z.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.1/README.md) | [bob-cli-2z.1](bob-cli-2z.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-2z.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.2/README.md) | [bob-cli-2z.2](bob-cli-2z.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-2z.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.3/README.md) | [bob-cli-2z.3](bob-cli-2z.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-2z.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2z.4/README.md) | [bob-cli-2z.4](bob-cli-2z.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-2z.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-2z.land.md) | [bob-cli-2z](README.md) | 2 |
 
 ## Commits

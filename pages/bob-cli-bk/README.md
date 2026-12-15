@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-bk
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.a9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.a9.md) · **Assignee:** `bob-cli-bk.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.a9` · **Assignee:** `bob-cli-bk.land`
 **Created:** 2026-10-24 14:00:26 EDT · **Closed:** 2026-10-24 19:03:14 EDT
 **Plan:** [202610/capture\_inbox\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_inbox_routing.md)
 
@@ -14,8 +14,10 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/capture_inbox_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-bw][2] | Closed epic that added the inbox-route card, argv builder, and this test |
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_inbox_routing.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-bw/README.md
 
 <!-- sase:links:end -->
 

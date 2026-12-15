@@ -7,6 +7,20 @@
 **Created:** 2026-11-11 13:33:44 EST · **Closed:** 2026-11-11 14:09:31 EST
 **Plan:** [202611/security\_audit\_fixes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/security_audit_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-kl][1] | Phase that added the bounded-drain runner and these two tests (commit 7b3f3512) |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-kl/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 subprocess-hardening: bound the post-exit pipe-drain phase with a deadline, fix the straggler-kill PID-reuse ordering, and reject huge sleep values that panic Duration::from_secs_f64 in bob pomodoro notify.

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/gtd_root_and_area_colors.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gtd_root_and_area_colors.md
 
@@ -37,7 +37,7 @@ New daily notes root their ^gtd row at gtd.md and the built-in Review time keeps
 |---|---|---|---|---|---:|---:|
 | [bob-cli-ij.1](bob-cli-ij.1.md) | bob-cli nearest-note colors, grey mute, and Review time on gtd | ✓ closed | medium | 2026-11-07 | 1 | 1 |
 | [bob-cli-ij.2](bob-cli-ij.2.md) | bob-plugins mirrors and grey root lanes | ✓ closed | medium | 2026-11-07 | 1 | 1 |
-| [bob-cli-ij.3](bob-cli-ij.3.md) | Vault adoption and live verification | ✓ closed | small | 2026-11-07 | 1 | 0 |
+| [bob-cli-ij.3](bob-cli-ij.3.md) | Vault adoption and live verification | ✓ closed | small | 2026-11-07 | 0 | 0 |
 
 ## Lineage
 
@@ -61,7 +61,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-ij.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.1/README.md) | [bob-cli-ij.1](bob-cli-ij.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-ij.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.2/README.md) | [bob-cli-ij.2](bob-cli-ij.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-ij.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.3/README.md) | [bob-cli-ij.3](bob-cli-ij.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-ij.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.land/README.md) | [bob-cli-ij](README.md) | 1 |
 
 ## Commits
@@ -80,8 +79,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ij.1][1] | Need epic notes and context | 1 |
 | read-by | [agent:bob-cli-ij.2][2] | Need epic notes/context | 1 |
+| read-by | [agent:bob-cli-ij.land][3] | Need the parent link | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.land/README.md
 
 <!-- sase:referenced-by:end -->

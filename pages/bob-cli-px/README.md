@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/email_task_close_confirmation.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/email_task_close_confirmation.md
 
 <!-- sase:links:end -->
@@ -61,7 +63,7 @@ Follow-up triage: props clippy already fixed by 3deee354; ledger 25ms perf flake
 | [bob-cli-px.3](bob-cli-px.3.md) | Mail Close Card and guard API in Bob Navigation Hotkeys | ✓ closed | medium | 2026-11-24 | 1 | 1 |
 | [bob-cli-px.4](bob-cli-px.4.md) | Task Status Cycler closes go through the guard | ✓ closed | medium | 2026-11-24 | 1 | 1 |
 | [bob-cli-px.5](bob-cli-px.5.md) | Bob Mac Capture shows the Mail Close Card | ✓ closed | medium | 2026-11-24 | 1 | 1 |
-| [bob-cli-px.6](bob-cli-px.6.md) | Cross-surface verification and records | ✓ closed | small | 2026-11-24 | 1 | 0 |
+| [bob-cli-px.6](bob-cli-px.6.md) | Cross-surface verification and records | ✓ closed | small | 2026-11-24 | 0 | 0 |
 
 ## Lineage
 
@@ -98,7 +100,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-px.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.3.md) | [bob-cli-px.3](bob-cli-px.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-px.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-px.4/README.md) | [bob-cli-px.4](bob-cli-px.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-px.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-px.5/README.md) | [bob-cli-px.5](bob-cli-px.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-px.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.6.md) | [bob-cli-px.6](bob-cli-px.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-px.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md) | [bob-cli-px](README.md) | 3 |
 
 ## Commits
@@ -113,3 +114,15 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@7d369ae`](https://github.com/bobs-org/bob-mac-capture/commit/7d369ae870a9b1fdc7b29654b08ef5171e2ccafb) | fix(mac-capture): order mailCloseVisible after moveChoiceFilterIsEmpty and drop unreachable Return | [bob-cli-px](README.md) | 2026-11-24 17:22:57 EST |
 | bob-plugins | [`bob-plugins@4ecbf21`](https://github.com/bobs-org/bob-plugins/commit/4ecbf218ee100fcb26d690930de3bdaac5ac440f) | feat(plugins): finish Mail Close Card prompt-once, checkbox guard, and card spec | [bob-cli-px](README.md) | 2026-11-24 17:23:23 EST |
 | bob-cli--plans | [`bob-cli--plans@9bd60a9`](https://github.com/bobs-org/bob-cli--plans/commit/9bd60a9a562fcc83486ba25a34baf6aca6546284) | docs(plans): mark email\_task\_close\_confirmation done for bob-cli-px | [bob-cli-px](README.md) | 2026-11-24 17:48:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-px.land--1][1] | Need plan path for frontmatter update | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md
+
+<!-- sase:referenced-by:end -->

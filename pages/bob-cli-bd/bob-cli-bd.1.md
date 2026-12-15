@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-bd](README.md) / bob-cli-bd.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2d.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2d.linker.w0.md) · **Assignee:** `bob-cli-bd.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2d.linker.w0` · **Assignee:** `bob-cli-bd.1` · **Size:** medium
 **Created:** 2026-10-24 07:59:21 EDT · **Closed:** 2026-10-24 08:34:49 EDT
 **Plan:** [202610/ref\_note\_annotation\_sections.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ref_note_annotation_sections.md)
 
@@ -47,8 +47,8 @@ gates: fix bob-cli-ba so hard-wrapped quote lines starting with `# ` stay quote 
 | read-by | [agent:bob-cli-an.6.6.6.5.land][2] | Concurrent commit 6ec2f16a overlaps epic bob-cli-an.6.6.6.5 phase 1 quote-heading fix; need its scope | 1 |
 | read-by | [agent:bob-cli-bd.1][3] | need full detail incl notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-an.6.6.6.5.6.5.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-an.6.6.6.5.land/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bd.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bd.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@
 | related | file:explicit:63ae84e2d7c276db27a5cf47 | attached via sase artifact create --bead |
 | related | file:explicit:7ab52cb4f56575ba18bda295 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/day_strip_above_badges_root_parents.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-c6/README.md
@@ -51,7 +51,7 @@ On every canonical daily note the Day strip sits above the bob-plan badges, and 
 | [bob-cli-c5.2](bob-cli-c5.2.md) | The root\_parent dimension in bob stats | ✓ closed | medium | 2026-10-25 | 1 | 1 |
 | [bob-cli-c5.3](bob-cli-c5.3.md) | Day strip above the badges with a full-width root-parent bar | ✓ closed | medium | 2026-10-25 | 1 | 1 |
 | [bob-cli-c5.4](bob-cli-c5.4.md) | Stats dash Root parents view and plugin rollup removal | ✓ closed | medium | 2026-10-25 | 1 | 1 |
-| [bob-cli-c5.5](bob-cli-c5.5.md) | Contract docs, heading total cleanup, glossary strands | ✓ closed | small | 2026-10-25 | 1 | 0 |
+| [bob-cli-c5.5](bob-cli-c5.5.md) | Contract docs, heading total cleanup, glossary strands | ✓ closed | small | 2026-10-25 | 0 | 0 |
 
 ## Lineage
 
@@ -82,7 +82,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-c5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.2/README.md) | [bob-cli-c5.2](bob-cli-c5.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-c5.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.3/README.md) | [bob-cli-c5.3](bob-cli-c5.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-c5.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.4/README.md) | [bob-cli-c5.4](bob-cli-c5.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-c5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.5/README.md) | [bob-cli-c5.5](bob-cli-c5.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-c5.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c5.land.md) | [bob-cli-c5](README.md) | 3 |
 
 ## Commits
@@ -103,12 +102,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.land][1] | Check whether the active Day strip epic causally owns the openStatsForDay newLeaf defect | 1 |
-| read-by | [agent:bob-cli-c5.1][2] | epic scope for c5.1 | 1 |
-| read-by | [agent:bob-cli-c5.4][3] | Need epic scope and prior phase status | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][1] | Check whether c5 landed so c6 is actionable | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.land][2] | Check whether the active Day strip epic causally owns the openStatsForDay newLeaf defect | 1 |
+| read-by | [agent:bob-cli-c5.1][3] | epic scope for c5.1 | 1 |
+| read-by | [agent:bob-cli-c5.4][4] | Need epic scope and prior phase status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.1/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.4/README.md
 
 <!-- sase:referenced-by:end -->

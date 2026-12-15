@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm](README.md) / bob-cli-dm.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2s.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2s.linker.w0.md) · **Assignee:** `bob-cli-dm.9` · **Size:** xsmall
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2s.linker.w0` · **Assignee:** `bob-cli-dm.9` · **Size:** xsmall
 **Created:** 2026-10-28 08:45:54 EDT · **Closed:** 2026-10-28 22:49:04 EDT
 **Plan:** [202610/task\_theme\_suggestions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_suggestions.md)
 
@@ -23,8 +23,14 @@ seed-defaults: add the agreed `theme:` frontmatter to dev, love, job, sase_blog,
 - **Depends on:** [bob-cli-dm.6](bob-cli-dm.6.md) ✓ · ⧖ 2026-10-28
 - **Depends on:** [bob-cli-dm.8](bob-cli-dm.8.md) ✓ · ⧖ 2026-10-28
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-dm.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.9/README.md) | [bob-cli-dm.9](bob-cli-dm.9.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-dm.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
+
+<!-- sase:referenced-by:end -->

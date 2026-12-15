@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j](README.md) / bob-cli-j.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.005](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.005.md) · **Assignee:** `bob-cli-j.3` · **Size:** medium
 **Created:** 2026-08-13 20:32:34 EDT · **Closed:** 2026-08-13 21:31:35 EDT
 **Plan:** [202608/bob\_mac\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/bob_mac_capture.md)
 
@@ -29,4 +29,10 @@ foundation: scaffold bobs-org/bob-mac-capture as a macOS 26 SwiftPM app with a p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-j.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.3/README.md) | [bob-cli-j.3](bob-cli-j.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-j.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j.3/README.md) | [bob-cli-j.3](bob-cli-j.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@9030832`](https://github.com/bobs-org/bob-mac-capture/commit/9030832550926893eaebabda513dfa44f493f886) | feat: add macOS capture app foundation | [bob-cli-j.3](bob-cli-j.3.md) | 2026-08-13 21:34:23 EDT |

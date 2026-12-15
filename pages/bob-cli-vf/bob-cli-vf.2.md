@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vf](README.md) / bob-cli-vf.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8a.plan.md) · **Assignee:** `bob-cli-vf.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8a.plan` · **Assignee:** `bob-cli-vf.2` · **Size:** medium
 **Created:** 2026-12-06 21:42:35 EST · **Closed:** 2026-12-07 06:08:18 EST
 **Plan:** [202612/highlights\_cmd\_s\_scoped\_ref\_scan.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/highlights_cmd_s_scoped_ref_scan.md)
 
@@ -62,6 +62,6 @@ Close event: bob-cli-vf:000015:issue_closed:bob-cli-vf.2:77c965bef809a598b803bf0
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vf.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vf.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vf.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -24,7 +24,7 @@ mac-archive-scope: claim the reserved Command-X in Notes to toggle a Go To · Ar
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-mb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mb.4.md) | [bob-cli-mb.4](bob-cli-mb.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-mb.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mb.4/README.md) | [bob-cli-mb.4](bob-cli-mb.4.md) | 1 |
 
 ## Commits
 

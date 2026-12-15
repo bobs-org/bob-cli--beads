@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg.6.1](bob-cli-vg.6.1.md) / bob-cli-vg.6.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-vg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.md) · **Assignee:** `bob-cli-vg.6.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-vg.6` · **Assignee:** `bob-cli-vg.6.1.1` · **Size:** medium
 **Created:** 2026-12-07 03:40:44 EST · **Closed:** 2026-12-07 06:30:23 EST
 **Plan:** [202612/ref\_reparent\_obsidian\_gestures.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_obsidian_gestures.md)
 
@@ -27,18 +27,6 @@ reparent-service: add the desktop ledger-tools refReparent API, capability avail
 
 - **Blocks:** [bob-cli-vg.6.1.2](bob-cli-vg.6.1.2.md) ✓ · ⧖ 2026-12-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-vg.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md) | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@2138f15`](https://github.com/bobs-org/bob-plugins/commit/2138f159592765a4c12e148e62e21170bfabd2b9) | feat(ledger-tools): add api.refReparent reference reparent service | [bob-cli-vg.6.1.1](bob-cli-vg.6.1.1.md) | 2026-12-07 06:31:26 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -48,9 +36,11 @@ reparent-service: add the desktop ledger-tools refReparent API, capability avail
 | read-by | [agent:bob-cli-vg.6.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-vg.6.1.2][2] | Check sibling phase deliverables to reuse service API | 1 |
 | read-by | [agent:bob-cli-vg.6.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-vg.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vg.6.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.6.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

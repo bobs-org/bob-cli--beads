@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-m0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.e9.md) · **Assignee:** `bob-cli-m0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e9` · **Assignee:** `bob-cli-m0.land`
 **Created:** 2026-11-15 20:01:48 EST · **Closed:** 2026-11-16 10:16:07 EST
 **Plan:** [202611/obsidian\_ctrl\_w\_window\_prefix.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/obsidian_ctrl_w_window_prefix.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-me][2] | c725370 (bob-cli-m0.5) added the shadowing module-level Platform const |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/obsidian_ctrl_w_window_prefix.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-me/README.md
 
 <!-- sase:links:end -->
 
@@ -38,7 +40,7 @@ In Bob's Obsidian, Ctrl+W followed by a key focuses, moves, and creates main-are
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-m0.1](bob-cli-m0.1.md) | Real-Obsidian layout and keyboard spike | ✓ closed | medium | 2026-11-15 | 1 | 1 |
-| [bob-cli-m0.2](bob-cli-m0.2.md) | Pure layout model, planners, key table, and view model | ✓ closed | medium | 2026-11-15 | 1 | 0 |
+| [bob-cli-m0.2](bob-cli-m0.2.md) | Pure layout model, planners, key table, and view model | ✓ closed | medium | 2026-11-15 | 0 | 0 |
 | [bob-cli-m0.3](bob-cli-m0.3.md) | Live layout adapter and lossless executor | ✓ closed | medium | 2026-11-15 | 1 | 1 |
 | [bob-cli-m0.4](bob-cli-m0.4.md) | Ring, card, minimap, and motion painter | ✓ closed | medium | 2026-11-15 | 1 | 1 |
 | [bob-cli-m0.5](bob-cli-m0.5.md) | Ctrl+W prefix state machine | ✓ closed | medium | 2026-11-15 | 1 | 1 |
@@ -74,7 +76,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-m0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.1/README.md) | [bob-cli-m0.1](bob-cli-m0.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-m0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-m0.2.md) | [bob-cli-m0.2](bob-cli-m0.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-m0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.3/README.md) | [bob-cli-m0.3](bob-cli-m0.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-m0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-m0.4.md) | [bob-cli-m0.4](bob-cli-m0.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-m0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.5/README.md) | [bob-cli-m0.5](bob-cli-m0.5.md) | 1 |
@@ -101,18 +102,24 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-m0.1][1] | epic scope | 1 |
 | read-by | [agent:bob-cli-m0.6][2] | need epic context | 1 |
-| read-by | [agent:research.4y.cdx][3] | Understand accepted Ctrl+W window-management design before proposing tab addressing | 1 |
-| read-by | [agent:research.4y.cld][4] | Context for ctrl+w split-window keymaps research (ctrl+w N tab jump design) | 1 |
-| read-by | [agent:research.4y.gem][5] | Inspect bob-cli-m0 epic bead for existing <ctrl+w> split window keymap context | 1 |
-| read-by | [agent:research.4y.grk][6] | Need epic context for shipped Ctrl+W window prefix as base for tab-jump design | 1 |
-| read-by | [agent:research.4y.mus][7] | research context for ctrl+w N tab jump design, need epic background on ctrl+w keymaps | 1 |
+| read-by | [agent:bob-cli-mc.1][3] | Need the epic's recorded clean-base gate failures and any existing follow-up tracking | 1 |
+| read-by | [agent:bob-cli-mc.land][4] | Need the m0 land triage of pre-existing reds to see how bracket-mode-indicator and highlights-hints were handled | 1 |
+| read-by | [agent:research.4y.cdx][5] | Understand accepted Ctrl+W window-management design before proposing tab addressing | 1 |
+| read-by | [agent:research.4y.cld][6] | Context for ctrl+w split-window keymaps research (ctrl+w N tab jump design) | 1 |
+| read-by | [agent:research.4y.final][7] | Confirm epic status and whether cld's DISCOVERED ISSUE note about selectedTab landed, for the consolidated tab-jump report | 1 |
+| read-by | [agent:research.4y.gem][8] | Inspect bob-cli-m0 epic bead for existing <ctrl+w> split window keymap context | 1 |
+| read-by | [agent:research.4y.grk][9] | Need epic context for shipped Ctrl+W window prefix as base for tab-jump design | 1 |
+| read-by | [agent:research.4y.mus][10] | research context for ctrl+w N tab jump design, need epic background on ctrl+w keymaps | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-m0.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.cdx/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.cld/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.gem/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.grk/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.4y.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m0.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.1/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mc.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.cdx/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.cld/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.final/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.gem/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.grk/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.4y.mus/README.md
 
 <!-- sase:referenced-by:end -->

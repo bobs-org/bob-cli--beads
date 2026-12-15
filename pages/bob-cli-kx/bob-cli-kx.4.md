@@ -18,7 +18,7 @@ polish: In bob-plugins, show the no-network close-time notice when a managed Don
 ## Dependencies
 
 - **Depends on:** [bob-cli-kx.3](bob-cli-kx.3.md) ✓ · ⧖ 2026-11-12
-- **Blocks:** [bob-cli-kx.5](bob-cli-kx.5.md) ◐ · ⧖ 2026-11-12
+- **Blocks:** [bob-cli-kx.5](bob-cli-kx.5.md) ✓ · ⧖ 2026-11-12
 
 ## Agents
 
@@ -39,7 +39,9 @@ polish: In bob-plugins, show the no-network close-time notice when a managed Don
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-kx.3.1.land--5][1] | Verify that only the requested receipt phase closed and protected ancestor/sibling statuses remain unchanged | 1 |
+| read-by | [agent:bob-cli-kx.4--1][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.3.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kx.4.md
 
 <!-- sase:referenced-by:end -->

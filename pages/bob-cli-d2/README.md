@@ -20,7 +20,7 @@
 | related | file:explicit:a56b38495295a784e55ac0a0 | attached via sase artifact create --bead |
 | related | file:explicit:c61a26370b705cae1446a6ed | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/research_ref_saved_markdown.md
 
@@ -85,10 +85,24 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-d2.1][1] | epic context | 1 |
-| read-by | [agent:bob-cli-d2.3][2] | Need epic decisions and sibling phase status | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.6.6.6.land][1] | Need the concurrent d2 epic status, its notes, and whether its attach-source JSON repair landed | 1 |
+| read-by | [agent:bob-cli-d2.1][2] | epic context | 1 |
+| read-by | [agent:bob-cli-d2.3][3] | Need epic decisions and sibling phase status | 1 |
+| read-by | [agent:bob-cli-d2.land--1][4] | Final acceptance re-read after recording verification artifacts and blockers | 4 |
+| read-by | [agent:bob-cli-d3.land][5] | Check whether the active saved-Markdown epic overlaps or conflicts with bob-cli-d3's web routes | 1 |
+| read-by | [agent:bob-cli-hg.14--3][6] | Check whether the active reference-ingestion epic caused or owns the Highlights ingest timestamp test flake. | 1 |
+| read-by | [agent:research.3b.cld][7] | Check whether stale in_progress epics still own open phases that could conflict with candidate beads | 1 |
+| read-by | [agent:research.6i.cdx][8] | Check active epic ownership overlap with selected completion and reference-source bug candidates | 1 |
+| read-by | [agent:research.6v.cdx][9] | Check if the source attachment work changed the root verification used by intake | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.6.6.6.6.6.6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-d2.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d3.land/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hg.14.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6i.cdx/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6v.cdx/README.md
 
 <!-- sase:referenced-by:end -->

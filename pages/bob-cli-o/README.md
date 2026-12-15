@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-o
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-m.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-m.land/README.md) · **Assignee:** `bob-cli-o` · **Size:** large
 **Created:** 2026-08-14 12:12:46 EDT · **Closed:** 2026-08-17 14:48:27 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-5l][1] | bob-cli-o fixed the same fork/writable-fd ETXTBSY race for tests/cli helpers only; reuse its scratch+cp writer |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-5l/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -32,7 +44,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-o](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.bob-cli-o.md) | [bob-cli-o](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-o.md) | [bob-cli-o](README.md) | 1 |
 
 ## Commits
 

@@ -18,6 +18,8 @@
 | related | file:explicit:91758fc9fdedaa22e257bcbf | attached via sase artifact create --bead |
 | related | file:explicit:94b918e0c38dda3c76624b9d | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -38,8 +40,14 @@ verify: replay the original accident on every surface, capture light and dark ca
 - **Depends on:** [bob-cli-px.4](bob-cli-px.4.md) ✓ · ⧖ 2026-11-24
 - **Depends on:** [bob-cli-px.5](bob-cli-px.5.md) ✓ · ⧖ 2026-11-24
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-px.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.6.md) | [bob-cli-px.6](bob-cli-px.6.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-px.land--1][1] | Read back phase verification for epic close note | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md
+
+<!-- sase:referenced-by:end -->

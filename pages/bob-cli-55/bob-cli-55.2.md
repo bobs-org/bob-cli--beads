@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-55](README.md) / bob-cli-55.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5i.md) · **Assignee:** `bob-cli-55.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5i` · **Assignee:** `bob-cli-55.2` · **Size:** medium
 **Created:** 2026-10-07 09:55:37 EDT · **Closed:** 2026-10-07 10:04:29 EDT
 **Plan:** [202610/review\_footer\_short\_labels\_tickler.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/review_footer_short_labels_tickler.md)
 
@@ -30,3 +30,17 @@ plugins-tickler-footer: in linked bob-plugins, rename the returned tier to tickl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@cf0053c`](https://github.com/bobs-org/bob-plugins/commit/cf0053ca7851862cacc992b56a08be34fcf36af4) | feat(freshness): rename returned tier to tickler with footer abbreviations | [bob-cli-55.2](bob-cli-55.2.md) | 2026-10-07 10:08:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-55.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-55.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-55.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-55.land/README.md
+
+<!-- sase:referenced-by:end -->

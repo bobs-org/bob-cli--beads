@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-bc
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2c.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2c.linker.w1.md) · **Assignee:** `bob-cli-bc.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2c.linker.w1` · **Assignee:** `bob-cli-bc.land`
 **Created:** 2026-10-24 07:52:22 EDT · **Closed:** 2026-10-24 16:56:44 EDT
 **Plan:** [202610/pomodoro\_themes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/pomodoro_themes.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/pomodoro_themes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-dc][2] | The closed themes epic introduced the global rename rewrite in phase bc.6 |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/pomodoro_themes.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-dc/README.md
 
 <!-- sase:links:end -->
 
@@ -161,10 +163,12 @@ flowchart TD
 | read-by | [agent:bob-cli-bc.13][2] | Confirm whether every theme-contract phase is shipped before removing planned markers | 1 |
 | read-by | [agent:bob-cli-bc.5--6][3] | Need epic DECISIONS and phase list for theme-json close | 1 |
 | read-by | [agent:bob-cli-bc.9][4] | epic context for phase | 1 |
+| read-by | [agent:bob-cli-bc.land--2][5] | Confirm the Pomodoro themes epic is closed after recording verification | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-an.6.6.6.5.6.5.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bc.13/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-bc.5.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-bc.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bc.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-bc.5.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-bc.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-bc.land.md
 
 <!-- sase:referenced-by:end -->

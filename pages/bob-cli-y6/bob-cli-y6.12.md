@@ -24,14 +24,13 @@ note-stamp-gate: add one shared gate (Rust + JS twins, shared vectors) so captur
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 2 |
+| [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c4aed87`](https://github.com/bobs-org/bob-cli/commit/c4aed87ad94afc80f7508ef21754067236db23bc) | feat(capture)!: leave notes filed in their task's birth minute unstamped | [bob-cli-y6.12](bob-cli-y6.12.md) | 2026-12-15 05:41:23 EST |
-| bob-plugins | [`bob-plugins@1b03da7`](https://github.com/bobs-org/bob-plugins/commit/1b03da71532d1de351ce5cd170e7b725a97a647b) | feat(tasks): leave notes finished in their task's birth minute unstamped | [bob-cli-y6.12](bob-cli-y6.12.md) | 2026-12-15 05:42:17 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,8 +40,10 @@ note-stamp-gate: add one shared gate (Rust + JS twins, shared vectors) so captur
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.11.1.land][1] | Check sibling phase status for fixture drift and integration | 1 |
 | read-by | [agent:bob-cli-y6.12][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-y6.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/stamped_record_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:11e1806994132cab9e8cda1d | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/stamped_record_notes.md
 
@@ -48,7 +48,7 @@ Every proposal disposition: tu.1 #1 collapsible_if resolved by 48400385; added e
 |---|---|---|---|---|---:|---:|
 | [bob-cli-tu.1](bob-cli-tu.1.md) | Minute stamps in the record-note writers | ✓ closed | medium | 2026-12-03 | 1 | 1 |
 | [bob-cli-tu.2](bob-cli-tu.2.md) | bob records tidy restamps date-colon notes | ✓ closed | medium | 2026-12-03 | 1 | 4 |
-| [bob-cli-tu.3](bob-cli-tu.3.md) | One-time vault migration | ✓ closed | small | 2026-12-03 | 1 | 0 |
+| [bob-cli-tu.3](bob-cli-tu.3.md) | One-time vault migration | ✓ closed | small | 2026-12-03 | 0 | 0 |
 | [bob-cli-tu.4](bob-cli-tu.4.md) | Italic stamps in Mac Capture record previews | ✓ closed | small | 2026-12-03 | 1 | 1 |
 
 ## Lineage
@@ -75,7 +75,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-tu.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md) | [bob-cli-tu.1](bob-cli-tu.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-tu.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tu.2.md) | [bob-cli-tu.2](bob-cli-tu.2.md) | 4 |
-| [bbugyi200.athena.bob-cli-tu.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.3/README.md) | [bob-cli-tu.3](bob-cli-tu.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-tu.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.4/README.md) | [bob-cli-tu.4](bob-cli-tu.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-tu.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md) | [bob-cli-tu](README.md) | 1 |
 
@@ -98,7 +97,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tu.1][1] | Need epic scope | 1 |
+| read-by | [agent:bob-cli-tu.land][2] | Need the epic scope, children, and linked plan file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tu.land/README.md
 
 <!-- sase:referenced-by:end -->

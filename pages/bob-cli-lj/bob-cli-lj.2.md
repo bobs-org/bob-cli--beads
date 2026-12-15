@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lj](README.md) / bob-cli-lj.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4m.linker.w0.md) · **Assignee:** `bob-cli-lj.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4m.linker.w0` · **Assignee:** `bob-cli-lj.2` · **Size:** medium
 **Created:** 2026-11-14 09:39:37 EST · **Closed:** 2026-11-14 10:16:32 EST
 **Plan:** [202611/bank\_period\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_period_charts.md)
 
@@ -44,7 +44,11 @@ model: strictly decode `charts` in bob-ledger-tools, add the `-c` fetch spec and
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lj.2][1] | Confirm the phase bead stayed closed after sibling-repo keep commit | 4 |
+| read-by | [agent:bob-cli-lj.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-ln.land][3] | Check the earlier Chromium CI=true note bob-cli-ln.6 cited | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lj.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ln.land/README.md
 
 <!-- sase:referenced-by:end -->

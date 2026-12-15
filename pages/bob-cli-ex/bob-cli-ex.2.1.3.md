@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ex.2.1](bob-cli-ex.2.1.md) / bob-cli-ex.2.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ex.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ex.2.md) · **Assignee:** `bob-cli-ex.2.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ex.2` · **Assignee:** `bob-cli-ex.2.1.3` · **Size:** medium
 **Created:** 2026-10-31 13:56:45 EDT · **Closed:** 2026-10-31 16:58:37 EDT
 **Plan:** [202610/project\_note\_offer\_form.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/project_note_offer_form.md)
 
@@ -41,6 +41,6 @@ offer_contracts: update capture, project, and successor documentation and only t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ex.2.1.3][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.2.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

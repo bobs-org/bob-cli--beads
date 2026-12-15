@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-3l](README.md) / bob-cli-3l.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.47](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.47.md) · **Assignee:** `bob-cli-3l.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.47` · **Assignee:** `bob-cli-3l.2` · **Size:** small
 **Created:** 2026-10-02 15:17:49 EDT · **Closed:** 2026-10-02 15:53:57 EDT
 **Plan:** [202610/unnumbered\_close\_log\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/unnumbered_close_log_bullets.md)
 
@@ -23,4 +23,22 @@ mac: decode an absent `log[].index` as nil, add real-bob parse and preview fixtu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-3l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3l.2/README.md) | [bob-cli-3l.2](bob-cli-3l.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-3l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-3l.2/README.md) | [bob-cli-3l.2](bob-cli-3l.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@68ed00d`](https://github.com/bobs-org/bob-mac-capture/commit/68ed00db214eeac5b75716887f982d00cad397fa) | feat(mac): decode absent log index as nil with unnumbered-bullet fixtures and docs | [bob-cli-3l.2](bob-cli-3l.2.md) | 2026-10-02 15:56:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3l.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3l.2/README.md
+
+<!-- sase:referenced-by:end -->

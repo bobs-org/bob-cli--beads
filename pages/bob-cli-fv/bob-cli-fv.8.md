@@ -131,7 +131,9 @@ Full initial rendered note for visual review (tabs preserved, all data synthetic
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fv.8][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-fv.8--1][1] | Need the phase scope, design file, decisions, and prior notes before completing the assigned phase | 3 |
+| read-by | [agent:bob-cli-fv.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fv.8.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fv.land/README.md
 
 <!-- sase:referenced-by:end -->

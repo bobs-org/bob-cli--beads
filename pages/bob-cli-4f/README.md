@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-4f
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.54](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.54.md) · **Assignee:** `bob-cli-4f.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.54` · **Assignee:** `bob-cli-4f.land`
 **Created:** 2026-10-04 21:42:18 EDT · **Closed:** 2026-10-04 23:10:36 EDT
 **Plan:** [202610/split\_largest\_bob\_plugins\_js\_files\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files_1.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/split_largest_bob_plugins_js_files_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files_1.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -67,3 +81,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@474d6fe`](https://github.com/bobs-org/bob-plugins/commit/474d6fe063f0096296728b52702e4331d0371be6) | refactor(test): split ledger-tools freshness suite | [bob-cli-4f.3](bob-cli-4f.3.md) | 2026-10-04 22:38:30 EDT |
 | bob-plugins | [`bob-plugins@b662018`](https://github.com/bobs-org/bob-plugins/commit/b66201867008d00d48c5535ca9ab2ea2ef197e12) | refactor(test): split navigation dependencies-stage suite | [bob-cli-4f.4](bob-cli-4f.4.md) | 2026-10-04 23:01:57 EDT |
 | bob-cli--plans | [`bob-cli--plans@e78d93b`](https://github.com/bobs-org/bob-cli--plans/commit/e78d93b242441106b30d42e9c5e19cb01d6f1216) | docs(plans): mark bob-cli-4f complete | [bob-cli-4f](README.md) | 2026-10-04 23:12:25 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-4f.land][1] | Need the parent link | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-4f.land/README.md
+
+<!-- sase:referenced-by:end -->

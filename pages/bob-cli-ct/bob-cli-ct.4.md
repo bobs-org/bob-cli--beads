@@ -39,7 +39,9 @@ mac-core: decode `bob ref links`, add the L row, its key resolution, loading que
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ct.4][1] | Need full phase description, notes, and design file path | 3 |
+| read-by | [agent:bob-cli-ct.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ct.land/README.md
 
 <!-- sase:referenced-by:end -->

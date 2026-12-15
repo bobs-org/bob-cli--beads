@@ -21,12 +21,6 @@ execute: stage the new task, then run one explicit merge into it through a helpe
 - **Blocks:** [bob-cli-hl.5](bob-cli-hl.5.md) ✓ · ⧖ 2026-11-05
 - **Blocks:** [bob-cli-hl.6](bob-cli-hl.6.md) ✓ · ⧖ 2026-11-05
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-hl.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.3.md) | [bob-cli-hl.3](bob-cli-hl.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,8 +29,10 @@ execute: stage the new task, then run one explicit merge into it through a helpe
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hl.3.1.4][1] | Need epic DECISIONS governing phase work | 1 |
 | read-by | [agent:bob-cli-hl.3.1.land][2] | Need the parent phase scope and notes for later closure | 2 |
+| read-by | [agent:bob-cli-hl.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.3.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -42,7 +42,9 @@ ref-pdf-emoji: route the generic pandoc-to-XeLaTeX render in highlights_ref/crea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.11][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-h8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 
 <!-- sase:referenced-by:end -->

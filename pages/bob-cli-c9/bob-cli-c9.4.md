@@ -20,12 +20,6 @@ overwrite: -f overwrite on any host, for references with no PDF annotations. Inc
 - **Depends on:** [bob-cli-c9.3](bob-cli-c9.3.md) ✓ · ⧖ 2026-10-25
 - **Blocks:** [bob-cli-c9.5](bob-cli-c9.5.md) ✓ · ⧖ 2026-10-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-c9.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-c9.4.md) | [bob-cli-c9.4](bob-cli-c9.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -33,7 +27,9 @@ overwrite: -f overwrite on any host, for references with no PDF annotations. Inc
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-c9.4.1.6][1] | outer epic decisions for web phase | 1 |
+| read-by | [agent:bob-cli-c9.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.4.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c9.land/README.md
 
 <!-- sase:referenced-by:end -->

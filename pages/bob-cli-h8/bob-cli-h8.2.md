@@ -7,6 +7,20 @@
 **Created:** 2026-11-04 16:39:09 EST · **Closed:** 2026-11-04 17:13:13 EST
 **Plan:** [202611/top\_ten\_bead\_bundles.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/top_ten_bead_bundles.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-or][1] | h8.2 added find_inclusion_proof for dirty stamps only; this extends it to clean stamps |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-or/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 plugin-sync-proof: in src/native/plugins/deploy.rs, let a clean-checkout sync overwrite a dirty deploy stamp from another checkout or host when one commit reachable from HEAD holds the stamped bundle byte for byte. Keep every other refusal. Add tests, help text, and docs. Clear the live drift without --force, and close bob-cli-fy (and bob-cli-e4 once both hosts are synced).
@@ -35,8 +49,16 @@ plugin-sync-proof: in src/native/plugins/deploy.rs, let a clean-checkout sync ov
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.13][1] | Check whether the assigned plugin-sync phase owns this dirty-deploy refusal | 1 |
 | read-by | [agent:bob-cli-h8.2][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-h8.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-o6.6.1.land][4] | Need the candidate report for the clean-stamp deploy guard follow-up | 1 |
+| read-by | [agent:bob-cli-r8.2][5] | need inclusion proof history for pb fix | 1 |
+| read-by | [agent:bob-cli-r8.land][6] | Verify original inclusion-proof rationale and guard contract | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-o6.6.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-r8.2/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-r8.land.md
 
 <!-- sase:referenced-by:end -->

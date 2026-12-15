@@ -7,6 +7,20 @@
 **Created:** 2026-09-30 23:56:47 EDT · **Closed:** 2026-10-01 02:07:54 EDT
 **Plan:** [202609/priority\_roll\_decay.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/priority_roll_decay.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/priority_roll_decay.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/priority_roll_decay.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 In the Ctrl+Shift+P picker, Ctrl+Enter on `scheduled` takes the recommended roll in one keypress, and the date it will write is shown on the `scheduled` row. The roll follows a configurable decay ladder read from the task's Schedule Log. A level is re-rolled `rolls` times (default 1), the next recommended roll moves the task one level down (P2 → P3), and past the last level it cancels the task. This works for single tasks, `^prj` tasks, counted sessions and Task Link sessions, and every write is a guarded, logged, one-undo edit.
@@ -70,3 +84,19 @@ flowchart TD
 | chezmoi | [`chezmoi@0f31093`](https://github.com/bbugyi200/dotfiles/commit/0f31093073d6fb98e1164fa6d2cdeec365f831b4) | docs: document priority roll decay defaults in bob config | [bob-cli-34.5](bob-cli-34.5.md) | 2026-10-01 01:32:22 EDT |
 | bob-cli | [`849e9fe`](https://github.com/bobs-org/bob-cli/commit/849e9fee9dc44d16483e988919dc69ab87bf2ddc) | docs: recommended roll and priority decay docs with config guard test | [bob-cli-34.5](bob-cli-34.5.md) | 2026-10-01 01:39:45 EDT |
 | bob-plugins | [`bob-plugins@9da50dd`](https://github.com/bobs-org/bob-plugins/commit/9da50dd5ea9959823c9a7c288383f8992fbf6b2b) | feat(nav-hotkeys): land priority roll decay epic bob-cli-34 | [bob-cli-34](README.md) | 2026-10-01 02:09:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-34.3][1] | Need epic context for phase work | 1 |
+| read-by | [agent:bob-cli-34.4][2] | Need parent epic status for phase work | 1 |
+| read-by | [agent:research.32.cld][3] | Tomorrow's highlight pomodoro is this epic; need its scope to judge whether priority auto-decay fits Bryan's GTD practice | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-34.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-34.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.32.cld/README.md
+
+<!-- sase:referenced-by:end -->

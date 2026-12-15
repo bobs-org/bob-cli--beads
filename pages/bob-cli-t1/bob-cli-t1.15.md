@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_latency_land_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_latency_land_repairs.md
 
@@ -68,9 +68,11 @@ Verification: just check via ToolRun 22f5c9b8356fe79a384568a1d11812f4 failed onl
 | read-by | [agent:bob-cli-t1.15.1][1] | Need parent epic DECISIONS, plan, and remaining work context | 1 |
 | read-by | [agent:bob-cli-t1.15.3][2] | Need parent epic scope for mac-accept | 1 |
 | read-by | [agent:bob-cli-tk.land][3] | Check whether t1.15's Go To snapshot probe concern is resolved by bob-cli-tk grammar 43 | 1 |
+| read-by | [agent:bob-cli-ur.land][4] | Check prior notes on background lane flake | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t1.15.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tk.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ur.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@
 | related | file:explicit:8b1e3e3d29e9da1068d1903a | attached via sase artifact create --bead |
 | related | file:explicit:b0b1cf7d0ebffcf831676b9c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -59,7 +59,9 @@ card-core: register the path-canonical root species and its ringed medallion til
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t6.2][1] | Need remaining notes and design file path for finish-phase glossary and decision work | 5 |
+| read-by | [agent:bob-cli-t6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t6.land/README.md
 
 <!-- sase:referenced-by:end -->

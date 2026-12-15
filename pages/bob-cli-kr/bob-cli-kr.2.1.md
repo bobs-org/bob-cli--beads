@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-kr.2](bob-cli-kr.2.md) / bob-cli-kr.2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-kr.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-kr.2.md) · **Assignee:** `bob-cli-kr.2.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-kr.2` · **Assignee:** `bob-cli-kr.2.1.land`
 **Created:** 2026-11-12 07:56:42 EST · **Closed:** 2026-11-12 13:34:29 EST
 **Plan:** [202611/album\_schema\_writer.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_writer.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/album_schema_writer.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_schema_writer.md
 
@@ -64,8 +64,10 @@ NEXT: validated medium tale sase_plan_album_writer_landing_repairs.md repairs on
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-kr.2.1.1][1] | Need parent epic scope and decisions | 1 |
+| read-by | [agent:1cv--1][1] | Review nested writer epic and remaining closed descendant notes | 2 |
+| read-by | [agent:bob-cli-kr.2.1.1][2] | Need parent epic scope and decisions | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-kr.2.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cv.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kr.2.1.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/artifact_link_collision_quarantine.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:15c5f62a7ee80433016f062f | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/artifact_link_collision_quarantine.md
 
@@ -34,12 +34,6 @@ Preserve the earliest durable artifact-link payload, retain conflicting replays 
 
 [2026-10-28T14:35:58Z · bob-cli-df.2.1.4.3.3.land--2] Rechecked original retention/canonical selection/unrelated-write/doctor contracts: children 2.1.1/2.1.2/2.1.3 and epic 2.1.4 all CLOSED, epic-symbols empty, sase a1d1ea04da + core 49870f00 landing verified with 125 focused tests and check a88473fd (only known symvision witness 13ea2a464... and plans-sidecar run c22e8134). All repairs present, no new tasks.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.land.md) | [bob-cli-df.2.1](bob-cli-df.2.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -49,9 +43,11 @@ Preserve the earliest durable artifact-link payload, retain conflicting replays 
 | read-by | [agent:bob-cli-df.2.1.1][1] | Need epic decisions and landing scope | 1 |
 | read-by | [agent:bob-cli-df.2.1.2][2] | Need epic DECISIONS that are final for this phase | 2 |
 | read-by | [agent:bob-cli-df.2.1.4.1--5][3] | Need the governing parent epic scope and decisions for this repair | 1 |
+| read-by | [agent:bob-cli-df.2.1.4.3.3.land--2][4] | Check children for close | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-df.2.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-df.2.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.1.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.land.md
 
 <!-- sase:referenced-by:end -->

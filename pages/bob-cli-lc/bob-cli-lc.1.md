@@ -18,9 +18,3 @@ weekly-chore: in the vault, turn the Monday Bank import chore into the single we
 ## Dependencies
 
 - **Blocks:** [bob-cli-lc.8](bob-cli-lc.8.md) ✓ · ⧖ 2026-11-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-lc.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lc.1/README.md) | [bob-cli-lc.1](bob-cli-lc.1.md) | 0 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-db](README.md) / bob-cli-db.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ar.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ar.w0.md) · **Assignee:** `bob-cli-db.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ar.w0` · **Assignee:** `bob-cli-db.2` · **Size:** small
 **Created:** 2026-10-27 17:11:11 EDT · **Closed:** 2026-10-27 18:01:26 EDT
 **Plan:** [202610/write\_theme\_and\_job\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/write_theme_and_job_split.md)
 
@@ -19,8 +19,14 @@ vault_migrate: hide JOB, split its 89 blocks with the planned mapping in one vau
 
 - **Depends on:** [bob-cli-db.1](bob-cli-db.1.md) ✓ · ⧖ 2026-10-27
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-db.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-db.2/README.md) | [bob-cli-db.2](bob-cli-db.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-db.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-db.land/README.md
+
+<!-- sase:referenced-by:end -->

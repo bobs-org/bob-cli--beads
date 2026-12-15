@@ -40,7 +40,9 @@ mac: route Command-X in the Go To picker to a refetch with --closed-tasks, rende
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h3.2--1][1] | Confirm the docs drift follow-up note is recorded before closing the verified phase | 2 |
+| read-by | [agent:bob-cli-h3.land--1][2] | Need reviewed epic scope, phase proposals, and final closeout evidence | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h3.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h3.land.md
 
 <!-- sase:referenced-by:end -->

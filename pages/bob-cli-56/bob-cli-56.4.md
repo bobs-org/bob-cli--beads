@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-56](README.md) / bob-cli-56.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5j](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5j.md) · **Assignee:** `bob-cli-56.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5j` · **Assignee:** `bob-cli-56.4` · **Size:** small
 **Created:** 2026-10-07 10:18:29 EDT · **Closed:** 2026-10-07 10:57:11 EDT
 **Plan:** [202610/in\_progress\_task\_link\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/in_progress_task_link_marks.md)
 
@@ -33,3 +33,17 @@ docs-verify: document the mark and toggle contract in bob-cli `docs/plan.md` (ve
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2d568fa`](https://github.com/bobs-org/bob-cli/commit/2d568fa1d942003491effa9ec0973ef7dfd84217) | docs(plan): document In Progress marks and the Task Link lane toggle | [bob-cli-56.4](bob-cli-56.4.md) | 2026-10-07 10:58:03 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-56.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-56.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.land/README.md
+
+<!-- sase:referenced-by:end -->

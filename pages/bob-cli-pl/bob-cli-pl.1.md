@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pl](README.md) / bob-cli-pl.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5y.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5y.linker.w1.md) · **Assignee:** `bob-cli-pl.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5y.linker.w1` · **Assignee:** `bob-cli-pl.1` · **Size:** medium
 **Created:** 2026-11-22 20:56:40 EST · **Closed:** 2026-11-24 11:57:25 EST
 **Plan:** [202611/area\_project\_cards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/area_project_cards.md)
 
@@ -17,7 +17,7 @@
 | related | file:explicit:5c8a64dd5b630b4d7f26d2e5 | attached via sase artifact create --bead |
 | related | file:explicit:7e981553181fd23c81d6b221 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -54,7 +54,7 @@ COMPLETION: Source tests, CRLF fixture, three-view real Obsidian Base acceptance
 ## Dependencies
 
 - **Depends on:** [bob-cli-pf](../bob-cli-pf/README.md) ✓ · ⧖ 2026-11-22
-- **Blocks:** [bob-cli-pl.9](bob-cli-pl.9.md) ◐ · ⧖ 2026-11-22
+- **Blocks:** [bob-cli-pl.9](bob-cli-pl.9.md) ✓ · ⧖ 2026-11-22
 
 ## Agents
 
@@ -78,9 +78,13 @@ COMPLETION: Source tests, CRLF fixture, three-view real Obsidian Base acceptance
 | read-by | [agent:1fn--code][1] | Check whether retiring project-note frontmatter writers covers the requirement close Undo guard | 1 |
 | read-by | [agent:bob-cli-pl.1--4][2] | Review the latest phase acceptance evidence before final receipt and closure | 1 |
 | read-by | [agent:fx][3] | Research whether the pl epic's dependency on pf is necessary | 1 |
+| read-by | [agent:research.6h.cld][4] | Determine which phases landed before epic cancel | 1 |
+| read-by | [agent:research.6h.gem][5] | Audit exact done vs canceled status of every phase in canceled epics pl and q6 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1fn.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.1.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.fx/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1fn.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pl.1.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.fx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
 
 <!-- sase:referenced-by:end -->

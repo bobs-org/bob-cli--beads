@@ -24,9 +24,3 @@ record: in bob-cli, add the decisions strand for the typical-day comparison and 
 ## Dependencies
 
 - **Depends on:** [bob-cli-cn.2](bob-cli-cn.2.md) ✓ · ⧖ 2026-10-26
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-cn.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-cn.3/README.md) | [bob-cli-cn.3](bob-cli-cn.3.md) | 0 |

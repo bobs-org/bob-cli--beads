@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-42](README.md) / bob-cli-42.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.05.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.05.linker.w0.md) · **Assignee:** `bob-cli-42.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.05.linker.w0` · **Assignee:** `bob-cli-42.4` · **Size:** medium
 **Created:** 2026-10-03 16:27:20 EDT · **Closed:** 2026-10-03 18:15:44 EDT
 **Plan:** [202610/ctrl\_shift\_p\_task\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ctrl_shift_p_task_card.md)
 
@@ -33,3 +33,17 @@ card-dispatch: route card gestures through existing stages and writers, guarante
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b3269d9`](https://github.com/bobs-org/bob-plugins/commit/b3269d9b95bd752ce0478dc5c385ebc19dfbcb44) | feat(navigation): connect task card actions and safe link resolution | [bob-cli-42.4](bob-cli-42.4.md) | 2026-10-03 18:32:24 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-42.4][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-42.5][2] | Need prior phase notes for schedule-input integration | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-42.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-42.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-2o](README.md) / bob-cli-2o.12
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.38](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.38.md) · **Assignee:** `bob-cli-2o.12` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.38` · **Assignee:** `bob-cli-2o.12` · **Size:** medium
 **Created:** 2026-09-29 18:09:57 EDT · **Closed:** 2026-09-29 21:47:10 EDT
 **Plan:** [202609/pomodoro\_plan\_budget\_now\_tag.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/pomodoro_plan_budget_now_tag.md)
 
@@ -22,8 +22,20 @@ mac-close-now: render the `dropped` close outcome and the `~` span, the `now_tag
 - **Depends on:** [bob-cli-2o.5](bob-cli-2o.5.md) ✓ · ⧖ 2026-09-29
 - **Depends on:** [bob-cli-2o.6](bob-cli-2o.6.md) ✓ · ⧖ 2026-09-29
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-2o.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2o.12/README.md) | [bob-cli-2o.12](bob-cli-2o.12.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.s.cdx][1] | Research bob-cli-2o implementation and closure evidence | 1 |
+| read-by | [agent:research.s.cld][2] | Research report on what bob-cli-2o phases implemented and any deviations | 1 |
+| read-by | [agent:research.s.grk][3] | Need phase close notes and what shipped for bob-cli-2o research | 1 |
+| read-by | [agent:research.s.mus][4] | research bob-cli-2o epic phase scope for report | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.s.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.s.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.s.grk/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.s.mus/README.md
+
+<!-- sase:referenced-by:end -->

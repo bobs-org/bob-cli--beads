@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-29
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2i.md) · **Assignee:** `bob-cli-29.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2i` · **Assignee:** `bob-cli-29.land`
 **Created:** 2026-09-28 06:24:49 EDT · **Closed:** 2026-09-28 10:19:40 EDT
 **Plan:** [202609/capture\_pomodoro\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_pomodoro_close.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/capture_pomodoro_close.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/capture_pomodoro_close.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -44,7 +58,7 @@ A capture item `=x` closes today's running Pomodoro exactly the way Obsidian's P
 | [bob-cli-29.2](bob-cli-29.2.md) | Pomodoro close engine, linked-task effects and Work Log | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 | [bob-cli-29.3](bob-cli-29.3.md) | =x grammar, atomic capture transaction, and outputs | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 | [bob-cli-29.4](bob-cli-29.4.md) | Editor contract, help, and docs for =x | ✓ closed | medium | 2026-09-28 | 1 | 1 |
-| [bob-cli-29.5](bob-cli-29.5.md) | Bob Mac Capture close preview, footer, and notifications | ✓ closed | medium | 2026-09-28 | 1 | 0 |
+| [bob-cli-29.5](bob-cli-29.5.md) | Bob Mac Capture close preview, footer, and notifications | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 
 ## Lineage
 
@@ -82,11 +96,10 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-29.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-29.2.md) | [bob-cli-29.2](bob-cli-29.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-29.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.3/README.md) | [bob-cli-29.3](bob-cli-29.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-29.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.4/README.md) | [bob-cli-29.4](bob-cli-29.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-29.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.5/README.md) | [bob-cli-29.5](bob-cli-29.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-29.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.5/README.md) | [bob-cli-29.5](bob-cli-29.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-29.6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.6.1/README.md) | [bob-cli-29.6.1](bob-cli-29.6.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-29.6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.6.2/README.md) | [bob-cli-29.6.2](bob-cli-29.6.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-29.6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.6.2/README.md) | [bob-cli-29.6.2](bob-cli-29.6.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-29.6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-29.6.land/README.md) | [bob-cli-29.6](bob-cli-29.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-29.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-29.land.md) | [bob-cli-29](README.md) | 0 |
 
 ## Commits
 
@@ -96,5 +109,22 @@ flowchart TD
 | bob-cli | [`25b2bf1`](https://github.com/bobs-org/bob-cli/commit/25b2bf16cba0fd3c21df120a835f771f63f2c71f) | feat(capture): add Pomodoro linked task close effects | [bob-cli-29.2](bob-cli-29.2.md) | 2026-09-28 07:33:44 EDT |
 | bob-cli | [`1f640e1`](https://github.com/bobs-org/bob-cli/commit/1f640e13f2e6cef55f06b641f2aebe92bc2412ae) | feat(capture): close running Pomodoro with =x grammar and atomic transaction | [bob-cli-29.3](bob-cli-29.3.md) | 2026-09-28 08:09:11 EDT |
 | bob-cli | [`24ba977`](https://github.com/bobs-org/bob-cli/commit/24ba977d2d1198019e2af3543e6375ae2357cba2) | feat(capture): expose and document Pomodoro close editor contract | [bob-cli-29.4](bob-cli-29.4.md) | 2026-09-28 08:30:54 EDT |
+| bob-mac-capture | [`bob-mac-capture@4351e1c`](https://github.com/bobs-org/bob-mac-capture/commit/4351e1c69a2b326f29f633dc466fd0da67e7d899) | feat(capture): add Pomodoro close previews | [bob-cli-29.5](bob-cli-29.5.md) | 2026-09-28 08:38:04 EDT |
 | bob-cli | [`ec31329`](https://github.com/bobs-org/bob-cli/commit/ec3132963f89f15aef1344f3bbef954793325c06) | fix(capture): close-contract fixes for =x Pomodoro close, clippy cleanup, docs, and required tests | [bob-cli-29.6.1](bob-cli-29.6.1.md) | 2026-09-28 09:40:15 EDT |
+| bob-mac-capture | [`bob-mac-capture@aa4e156`](https://github.com/bobs-org/bob-mac-capture/commit/aa4e156e17811ae454d2dbf20eee29bf893c2dc0) | feat(capture): bring Pomodoro close preview to spec with real-bob fixtures | [bob-cli-29.6.2](bob-cli-29.6.2.md) | 2026-09-28 10:02:42 EDT |
+| bob-mac-capture | [`bob-mac-capture@67e1498`](https://github.com/bobs-org/bob-mac-capture/commit/67e1498b1dc25014ebe0034dc1daeb7d2a42ea07) | fix(capture): repair close re-presentation wait and batch fixture decode | [bob-cli-29.6.2](bob-cli-29.6.2.md) | 2026-09-28 10:07:21 EDT |
 | bob-cli--plans | [`bob-cli--plans@d5f9dd0`](https://github.com/bobs-org/bob-cli--plans/commit/d5f9dd094181919e279f40589d147d1c36163b52) | docs(plan): mark Pomodoro close epics done | [bob-cli-29.6](bob-cli-29.6.md) | 2026-09-28 10:20:42 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-29.3][1] | Need parent epic status | 1 |
+| read-by | [agent:bob-cli-29.6.land][2] | Need parent link, prior landing note, descendants, and plan readiness for nested landing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-29.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-29.6.land/README.md
+
+<!-- sase:referenced-by:end -->

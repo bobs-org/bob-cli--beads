@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw](README.md) / bob-cli-pw.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.65.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.65.linker.w0.md) · **Assignee:** `bob-cli-pw.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.65.linker.w0` · **Assignee:** `bob-cli-pw.1` · **Size:** medium
 **Created:** 2026-11-24 10:38:46 EST · **Closed:** 2026-11-24 13:14:08 EST
 **Plan:** [202611/meeting\_notes\_event\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/meeting_notes_event_refs.md)
 
@@ -44,7 +44,7 @@ notes-normalizer: pure Rust module that reads notes text, detects its shape, bui
 | read-by | [agent:bob-cli-pl.1--4][1] | Check whether the normalizer phase already records the compile failures | 2 |
 | read-by | [agent:bob-cli-pw.1--3][2] | Verify the intermittent test follow-up is recorded before phase completion | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pl.1.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pl.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.1.md
 
 <!-- sase:referenced-by:end -->

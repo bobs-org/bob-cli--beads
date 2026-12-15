@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ji
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3z.linker.w0.md) · **Assignee:** `bob-cli-ji.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3z.linker.w0` · **Assignee:** `bob-cli-ji.land`
 **Created:** 2026-11-10 05:59:46 EST · **Closed:** 2026-11-11 02:46:36 EST
 **Plan:** [202611/private\_gcal\_event\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/private_gcal_event_notes.md)
 
@@ -18,7 +18,7 @@
 | related | [bead:bob-cli-k1][3] | Epic that shipped event and series note scopes |
 | related | [bead:bob-cli-k2][4] | Epic that added gcal.row note provenance the tooltip would read |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/private_gcal_event_notes.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-k0/README.md
@@ -57,7 +57,7 @@ Bryan can give any Google Calendar event (including events other people own and 
 | [bob-cli-ji.4](bob-cli-ji.4.md) | Writing, previewing, and applying notes | ✓ closed | medium | 2026-11-10 | 1 | 1 |
 | [bob-cli-ji.5](bob-cli-ji.5.md) | Editor, adopt, doctor check, and fragile-description hint | ✓ closed | small | 2026-11-10 | 1 | 1 |
 | [bob-cli-ji.6](bob-cli-ji.6.md) | Decision record, glossary term, and guide | ✓ closed | small | 2026-11-10 | 1 | 1 |
-| [bob-cli-ji.7](bob-cli-ji.7.md) | Bob Mac Capture Event note mode | ✓ closed | large | 2026-11-10 | 1 | 0 |
+| [bob-cli-ji.7](bob-cli-ji.7.md) | Bob Mac Capture Event note mode | ✓ closed | large | 2026-11-10 | 0 | 0 |
 
 ## Lineage
 
@@ -131,7 +131,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ji.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.4/README.md) | [bob-cli-ji.4](bob-cli-ji.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ji.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.5/README.md) | [bob-cli-ji.5](bob-cli-ji.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ji.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.6/README.md) | [bob-cli-ji.6](bob-cli-ji.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-ji.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.md) | [bob-cli-ji.7](bob-cli-ji.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-ji.7.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.7.1.1/README.md) | [bob-cli-ji.7.1.1](bob-cli-ji.7.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-ji.7.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.2.md) | [bob-cli-ji.7.1.2](bob-cli-ji.7.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ji.7.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.3.md) | [bob-cli-ji.7.1.3](bob-cli-ji.7.1.3.md) | 1 |
@@ -144,7 +143,6 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-ji.8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.3/README.md) | [bob-cli-ji.8.3](bob-cli-ji.8.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ji.8.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.4/README.md) | [bob-cli-ji.8.4](bob-cli-ji.8.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-ji.8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.8.land.md) | [bob-cli-ji.8](bob-cli-ji.8.md) | 3 |
-| [bbugyi200.apollo.bob-cli-ji.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.land.md) | [bob-cli-ji](README.md) | 0 |
 
 ## Commits
 
@@ -189,20 +187,22 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ji.7.1.land--8][1] | Confirm the parent epic remains open after phase closeout | 1 |
 | read-by | [agent:bob-cli-ji.8.1][2] | Need parent legend/epic DECISIONS that phases must honor | 1 |
-| read-by | [agent:research.40.cdx][3] | Inspect the epic context for an independent private event metadata guide | 1 |
-| read-by | [agent:research.40.cld][4] | Context for writing a user guide on adding metadata to private event tasks | 1 |
-| read-by | [agent:research.40.final][5] | Ground consolidated private-event-notes guide in the epic's current status and guide requirements | 1 |
-| read-by | [agent:research.40.gem][6] | Understand requirements and context for adding metadata to private event tasks | 1 |
-| read-by | [agent:research.40.grk][7] | Need full epic bead context including notes and follow-ups for the user-guide research | 1 |
-| read-by | [agent:research.40.mus][8] | research guide on adding metadata to private event tasks | 1 |
+| read-by | [agent:bob-cli-ji.8.land--2][3] | Need parent epic scope for closeout readiness | 3 |
+| read-by | [agent:research.40.cdx][4] | Inspect the epic context for an independent private event metadata guide | 1 |
+| read-by | [agent:research.40.cld][5] | Context for writing a user guide on adding metadata to private event tasks | 1 |
+| read-by | [agent:research.40.final][6] | Ground consolidated private-event-notes guide in the epic's current status and guide requirements | 1 |
+| read-by | [agent:research.40.gem][7] | Understand requirements and context for adding metadata to private event tasks | 1 |
+| read-by | [agent:research.40.grk][8] | Need full epic bead context including notes and follow-ups for the user-guide research | 1 |
+| read-by | [agent:research.40.mus][9] | research guide on adding metadata to private event tasks | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.1.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.8.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.cdx/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.cld/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.final/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.gem/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.grk/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.40.mus/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.7.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.8.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ji.8.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.cdx/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.cld/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.final/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.gem/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.grk/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.40.mus/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-f6](README.md) / bob-cli-f6.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bv.md) · **Assignee:** `bob-cli-f6.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bv` · **Assignee:** `bob-cli-f6.8` · **Size:** medium
 **Created:** 2026-11-01 11:24:14 EST · **Closed:** 2026-11-01 19:57:39 EST
 **Plan:** [202611/untracked\_calendar\_events.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/untracked_calendar_events.md)
 
@@ -45,6 +45,6 @@ mac-rail-and-cards: draw the day rail and render event runs, far-run and conflic
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-f6.8--4][1] | Need phase scope, notes and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-f6.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-f6.8.md
 
 <!-- sase:referenced-by:end -->

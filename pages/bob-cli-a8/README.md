@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/mac_capture_panel_switch_and_perf.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-ao][2] | Epic whose land closeout (b47f28b) added the failing hosted test while the Mac was offline |
 | related | file:explicit:6e8d6331b082d9387b7f142e | attached via sase artifact create --bead |
 | related | file:explicit:78b480232df324bc6ff25313 | attached via sase artifact create --bead |
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_capture_panel_switch_and_perf.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ao/README.md
 
 <!-- sase:links:end -->
 

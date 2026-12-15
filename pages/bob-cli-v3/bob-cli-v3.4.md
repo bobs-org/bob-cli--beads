@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-v3](README.md) / bob-cli-v3.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.84.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.84.final.w0.md) · **Assignee:** `bob-cli-v3.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.84.final.w0` · **Assignee:** `bob-cli-v3.4` · **Size:** medium
 **Created:** 2026-12-06 13:55:53 EST · **Closed:** 2026-12-06 16:48:10 EST
 **Plan:** [202612/empty\_gap\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md)
 
@@ -24,18 +24,6 @@ plugin-paint: update the JS row/write twins from the shared vectors, paint empty
 - **Depends on:** [bob-cli-v3.1](bob-cli-v3.1.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [bob-cli-v3.5](bob-cli-v3.5.md) ✓ · ⧖ 2026-12-06
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-v3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.4/README.md) | [bob-cli-v3.4](bob-cli-v3.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@f99fe6f`](https://github.com/bobs-org/bob-plugins/commit/f99fe6f14a4d3a7d34df7b89e3f018abef655bb6) | feat(gaps): paint empty rows and suppress duplicate ghosts | [bob-cli-v3.4](bob-cli-v3.4.md) | 2026-12-06 16:49:43 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -45,7 +33,7 @@ plugin-paint: update the JS row/write twins from the shared vectors, paint empty
 | read-by | [agent:bob-cli-v3.4][1] | Need the phase scope, earlier work notes, epic decisions, and design file | 1 |
 | read-by | [agent:bob-cli-v3.5][2] | check if plugin-paint dependency landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v3.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v3.5/README.md
 
 <!-- sase:referenced-by:end -->

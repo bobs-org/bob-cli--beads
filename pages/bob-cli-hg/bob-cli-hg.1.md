@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hg](README.md) / bob-cli-hg.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cn](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cn.md) · **Assignee:** `bob-cli-hg.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cn` · **Assignee:** `bob-cli-hg.1` · **Size:** medium
 **Created:** 2026-11-05 12:37:49 EST · **Closed:** 2026-11-05 17:50:14 EST
 **Plan:** [202611/bob\_gmail.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bob_gmail.md)
 
@@ -62,7 +62,9 @@ Prior close: 2026-11-05T19:16:49Z · done.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hg.1--1][1] | Need the phase scope, design file, and recovery notes before closure | 1 |
+| read-by | [agent:bob-cli-hg.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hg.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.land/README.md
 
 <!-- sase:referenced-by:end -->

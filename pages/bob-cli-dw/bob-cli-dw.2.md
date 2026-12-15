@@ -17,12 +17,6 @@ lsp-store-lock-flake: resolve bob-cli-dv in sase tests/test_sase_core_wheel_cach
 
 [2026-10-28T19:55:10Z · bob-cli-dw.2] Handshake holds first fake cargo until the second store prints Waiting for the shared build lock. Node passed 3/3 serial, 8/8 concurrent, and 2/2 xdist-8 file runs. sase tool run check 17abb6ac1c88a765f54da30f7a710db5 failed only the pre-existing _RecoveryAssessment lint (bob-cli-dt), reproduced on clean master; no --epic-symbol leftovers.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-dw.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.2/README.md) | [bob-cli-dw.2](bob-cli-dw.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -30,7 +24,9 @@ lsp-store-lock-flake: resolve bob-cli-dv in sase tests/test_sase_core_wheel_cach
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dw.2][1] | Need notes, design, DECISIONS, and remaining work | 2 |
+| read-by | [agent:bob-cli-dw.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.land/README.md
 
 <!-- sase:referenced-by:end -->

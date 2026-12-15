@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-js](README.md) / bob-cli-js.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.41.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.41.linker.w0.md) · **Assignee:** `bob-cli-js.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.41.linker.w0` · **Assignee:** `bob-cli-js.1` · **Size:** medium
 **Created:** 2026-11-10 11:49:24 EST · **Closed:** 2026-11-10 12:40:22 EST
 **Plan:** [202611/period\_strip\_two\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/period_strip_two_charts.md)
 
@@ -42,6 +42,6 @@ strip_polish: plugin-only fixes on today's strip (legend hues, legend rank, tick
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-js.1--1][1] | Need the phase scope, design file, notes, and decisions before finishing verification | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-js.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-js.1.md
 
 <!-- sase:referenced-by:end -->

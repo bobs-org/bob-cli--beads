@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oz](README.md) / bob-cli-oz.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ff](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ff.md) · **Assignee:** `bob-cli-oz.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ff` · **Assignee:** `bob-cli-oz.7` · **Size:** small
 **Created:** 2026-11-21 17:39:52 EST · **Closed:** 2026-11-22 08:08:17 EST
 **Plan:** [202611/prompt\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prompt_task_links.md)
 
@@ -79,6 +79,6 @@ Prior close: 2026-11-22T12:30:33Z · done.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oz.7][1] | Check whether earlier work for this closed bead landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oz.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oz.7/README.md
 
 <!-- sase:referenced-by:end -->

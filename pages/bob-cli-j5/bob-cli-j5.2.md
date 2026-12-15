@@ -19,9 +19,3 @@ guarded-writer: run every archive write under the shared lock through the guarde
 
 - **Depends on:** [bob-cli-j5.1](bob-cli-j5.1.md) ✓ · ⧖ 2026-11-09
 - **Blocks:** [bob-cli-j5.3](bob-cli-j5.3.md) ✓ · ⧖ 2026-11-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-j5.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j5.2.md) | [bob-cli-j5.2](bob-cli-j5.2.md) | 0 |

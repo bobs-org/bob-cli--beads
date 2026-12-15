@@ -34,7 +34,9 @@ catalog-protocol-count: resolve bob-cli-de in bob-cli by updating the protocol-1
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-df.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-go.4.1.1--2][2] | Check whether the catalog count mismatch is already tracked | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-df.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.1.md
 
 <!-- sase:referenced-by:end -->

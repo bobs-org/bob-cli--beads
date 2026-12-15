@@ -19,7 +19,7 @@
 | related | file:explicit:ca9bfcba02f2502cd9513085 | attached via sase artifact create --bead |
 | related | file:explicit:d3a8bc5a7270ff27ea05e3dc | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -76,8 +76,10 @@ obsidian-marks: bob-ledger-tools replaces the hash-run mask with four diamond ma
 | --- | --- | --- | ---: |
 | read-by | [agent:1fk][1] | Research whether pq.3/pq.5 truly depend on bob-cli-ph | 1 |
 | read-by | [agent:bob-cli-pq.3][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-pq.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.1fk/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pq.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pq.land/README.md
 
 <!-- sase:referenced-by:end -->

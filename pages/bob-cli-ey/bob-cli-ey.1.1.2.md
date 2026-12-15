@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey.1.1](bob-cli-ey.1.1.md) / bob-cli-ey.1.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ey.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.md) · **Assignee:** `bob-cli-ey.1.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ey.1` · **Assignee:** `bob-cli-ey.1.1.2` · **Size:** medium
 **Created:** 2026-10-31 12:58:15 EDT · **Closed:** 2026-10-31 18:06:53 EDT
 **Plan:** [202610/cli\_directives\_split.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/cli_directives_split.md)
 
@@ -54,6 +54,6 @@ directive-lexer-clip: add `capture_language/directive.rs` (edge position rule, t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.1.1.2--3][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.1.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ey.1.1.2.md
 
 <!-- sase:referenced-by:end -->

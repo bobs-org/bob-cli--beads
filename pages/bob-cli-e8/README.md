@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-e8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2v.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2v.linker.w0.md) · **Assignee:** `bob-cli-e8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2v.linker.w0` · **Assignee:** `bob-cli-e8.land`
 **Created:** 2026-10-29 17:20:21 EDT · **Closed:** 2026-10-30 11:16:02 EDT
 **Plan:** [202610/inline\_task\_mentions.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inline_task_mentions.md)
 
@@ -19,7 +19,7 @@
 | related | [bead:bob-cli-em][4] | Follow-up from the inline task mentions epic (plan 202610/inline_task_mentions.md Follow-ups section) |
 | related | [bead:bob-cli-en][5] | Follow-up from the inline task mentions epic (plan 202610/inline_task_mentions.md Follow-ups section) |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/inline_task_mentions.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ek/README.md
@@ -138,11 +138,13 @@ flowchart TD
 | read-by | [agent:bob-cli-e8.4][3] | Determine whether the finished capture phase is pending epic integration or missing from master | 1 |
 | read-by | [agent:bob-cli-e8.5][4] | Check epic phase statuses | 1 |
 | read-by | [agent:bob-cli-e8.8][5] | Need epic status and sibling phase completion for plugin-nav | 1 |
+| read-by | [agent:bob-cli-e8.land][6] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-e6.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.1/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.5/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-e8.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-e6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.8/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e8.land/README.md
 
 <!-- sase:referenced-by:end -->

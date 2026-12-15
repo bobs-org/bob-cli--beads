@@ -7,6 +7,20 @@
 **Created:** 2026-09-30 13:42:47 EDT · **Closed:** 2026-09-30 14:45:02 EDT
 **Plan:** [202609/cancel\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/cancel_task_picker.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/cancel_task_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/cancel_task_picker.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 In Obsidian, Ctrl+Shift+P on a #task line (bare or counted) or on a dedicated Task Link offers a pinned Cancel row. It asks for an optional reason, then closes the task(s) as Cancelled `[-]` with a `[cancelled:: YYYY-MM-DD]` stamp and records the reason under a managed `❌ **CANCEL LOG**` child. It also removes the tasks' links from today's open Pomodoros, unblocks their dependents right away, and confirms with a rich notice card.
@@ -75,3 +89,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@2faa272`](https://github.com/bobs-org/bob-plugins/commit/2faa2726f047291f6bf7402cefbbf0da5af2ba5b) | feat(nav-hotkeys): cancel tasks with optional reason from Ctrl+Shift+P picker | [bob-cli-2w.3](bob-cli-2w.3.md) | 2026-09-30 14:15:33 EDT |
 | bob-cli | [`f7d9c58`](https://github.com/bobs-org/bob-cli/commit/f7d9c58dff9bc16c8510e74f557d100ef09285e1) | docs(cancel): document the cancel gesture and Cancel Log (bob-cli-2w.4) | [bob-cli-2w.4](bob-cli-2w.4.md) | 2026-09-30 14:27:35 EDT |
 | bob-cli--plans | [`bob-cli--plans@fc4bc89`](https://github.com/bobs-org/bob-cli--plans/commit/fc4bc89743ae439b16d0ca2845f6061045a1c65c) | docs(plan): mark cancel task picker epic done | [bob-cli-2w](README.md) | 2026-09-30 14:47:08 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2w.land][1] | Need the parent link | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2w.land/README.md
+
+<!-- sase:referenced-by:end -->

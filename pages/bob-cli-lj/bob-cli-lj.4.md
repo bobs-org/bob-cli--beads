@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lj](README.md) / bob-cli-lj.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4m.linker.w0.md) · **Assignee:** `bob-cli-lj.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4m.linker.w0` · **Assignee:** `bob-cli-lj.4` · **Size:** medium
 **Created:** 2026-11-14 09:39:38 EST · **Closed:** 2026-11-14 14:44:27 EST
 **Plan:** [202611/bank\_period\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_period_charts.md)
 
@@ -42,7 +42,9 @@ hosts: mount the third sibling host in every period `bob-stats-strip` fence behi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lj.4--1][1] | Need phase scope, existing progress notes, epic decisions, and design file before final verification and closure | 2 |
+| read-by | [agent:bob-cli-lj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lj.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-lj.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lj.land/README.md
 
 <!-- sase:referenced-by:end -->

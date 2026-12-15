@@ -34,9 +34,3 @@ quarantine-paths: consume the landed core repair, reject malformed operation pat
 ## Dependencies
 
 - **Depends on:** [bob-cli-df.2.1.4.3.3.1](bob-cli-df.2.1.4.3.3.1.md) ✓ · ⧖ 2026-10-28
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.4.3.3.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.2.md) | [bob-cli-df.2.1.4.3.3.2](bob-cli-df.2.1.4.3.3.2.md) | 0 |

@@ -5,7 +5,19 @@
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.s8/README.md) · **Assignee:** `bob-cli-e.land`
 **Created:** 2026-08-03 04:08:24 EDT · **Closed:** 2026-08-03 04:57:12 EDT
-**Plan:** [202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
+**Plan:** [plans:202608/priority\_property.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/priority_property.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202608/priority_property.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -25,13 +37,13 @@ No PROPOSED FOLLOW-UP entries were recorded on any child bead, so no task beads 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [bob-cli-e.1](bob-cli-e.1.md) | Config schema for \`values: priority\` | ✓ closed | medium | 1 | 0 |
-| [bob-cli-e.2](bob-cli-e.2.md) | Priority value stage and single-task write | ✓ closed | medium | 1 | 0 |
-| [bob-cli-e.3](bob-cli-e.3.md) | Counted-session priority writes | ✓ closed | medium | 1 | 0 |
-| [bob-cli-e.4](bob-cli-e.4.md) | Priority-derived suggestion in the date picker | ✓ closed | medium | 1 | 0 |
-| [bob-cli-e.5](bob-cli-e.5.md) | Docs, version bump, and vault deploy | ✓ closed | small | 1 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-e.1](bob-cli-e.1.md) | Config schema for \`values: priority\` | ✓ closed | medium | 2026-08-03 | 0 | 0 |
+| [bob-cli-e.2](bob-cli-e.2.md) | Priority value stage and single-task write | ✓ closed | medium | 2026-08-03 | 0 | 0 |
+| [bob-cli-e.3](bob-cli-e.3.md) | Counted-session priority writes | ✓ closed | medium | 2026-08-03 | 0 | 0 |
+| [bob-cli-e.4](bob-cli-e.4.md) | Priority-derived suggestion in the date picker | ✓ closed | medium | 2026-08-03 | 0 | 0 |
+| [bob-cli-e.5](bob-cli-e.5.md) | Docs, version bump, and vault deploy | ✓ closed | small | 2026-08-03 | 0 | 0 |
 
 ## Lineage
 
@@ -54,14 +66,3 @@ flowchart TD
     n3 -.-> n5
     n4 -.-> n5
 ```
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-e.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.1/README.md) | [bob-cli-e.1](bob-cli-e.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-e.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.2/README.md) | [bob-cli-e.2](bob-cli-e.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-e.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.3/README.md) | [bob-cli-e.3](bob-cli-e.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-e.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.4/README.md) | [bob-cli-e.4](bob-cli-e.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-e.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.5/README.md) | [bob-cli-e.5](bob-cli-e.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-e.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e.land/README.md) | [bob-cli-e](README.md) | 0 |

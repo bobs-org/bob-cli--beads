@@ -23,7 +23,7 @@
 | related | file:explicit:f06e06e178b9a9869e5e8205 | attached via sase artifact create --bead |
 | related | file:explicit:fcaf37ab1946ab7130326e16 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/ctrl_jk_section_map.md
 
@@ -112,9 +112,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qq.10.land][1] | Check Section Map epic scope for absorbed-heading interaction with cabinets | 1 |
-| read-by | [agent:bob-cli-rc.2][2] | parent epic status and notes | 1 |
+| read-by | [agent:bob-cli-ra.land][2] | Check whether Ctrl+J Section Map plan is mislinked to bob-cli-ra | 1 |
+| read-by | [agent:bob-cli-rc.2][3] | parent epic status and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rc.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ra.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rc.2/README.md
 
 <!-- sase:referenced-by:end -->

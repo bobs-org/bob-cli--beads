@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fd](README.md) / bob-cli-fd.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c3.md) · **Assignee:** `bob-cli-fd.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c3` · **Assignee:** `bob-cli-fd.1` · **Size:** small
 **Created:** 2026-11-01 15:12:25 EST · **Closed:** 2026-11-01 15:42:02 EST
 **Plan:** [202611/work\_log\_timestamps.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/work_log_timestamps.md)
 
@@ -39,6 +39,6 @@ mac-strip: make the close card's Work Log stripper accept stamped and date-only 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fd.1][1] | Need full notes, design, and remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fd.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fd.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s1](README.md) / bob-cli-s1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ge](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ge.md) · **Assignee:** `bob-cli-s1.5` · **Size:** xsmall
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ge` · **Assignee:** `bob-cli-s1.5` · **Size:** xsmall
 **Created:** 2026-11-29 11:53:06 EST · **Closed:** 2026-11-29 12:53:49 EST
 **Plan:** [202611/prose\_summaries.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/prose_summaries.md)
 
@@ -22,8 +22,14 @@ vault: write summaries for every prose note in the vault. Add `summary: ""` to t
 - **Depends on:** [bob-cli-s1.1](bob-cli-s1.1.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [bob-cli-s1.6](bob-cli-s1.6.md) ✓ · ⧖ 2026-11-29
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-s1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s1.5/README.md) | [bob-cli-s1.5](bob-cli-s1.5.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-s1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s1.land/README.md
+
+<!-- sase:referenced-by:end -->

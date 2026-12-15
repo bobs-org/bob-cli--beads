@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fb](README.md) / bob-cli-fb.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bz.md) · **Assignee:** `bob-cli-fb.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bz` · **Assignee:** `bob-cli-fb.4` · **Size:** large
 **Created:** 2026-11-01 12:29:36 EST · **Closed:** 2026-11-01 17:12:43 EST
 **Plan:** [202611/leaf\_project\_keep\_moving\_offers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/leaf_project_keep_moving_offers.md)
 
@@ -45,6 +45,6 @@ cycler: port the rule to task-status-cycler for every Obsidian close surface. Co
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fb.4--1][1] | Review assigned phase scope and record any unrelated gate issue correctly | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fb.4.md
 
 <!-- sase:referenced-by:end -->

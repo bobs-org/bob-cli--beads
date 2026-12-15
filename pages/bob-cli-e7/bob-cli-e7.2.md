@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-e7](README.md) / bob-cli-e7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b3.md) · **Assignee:** `bob-cli-e7.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b3` · **Assignee:** `bob-cli-e7.2` · **Size:** medium
 **Created:** 2026-10-29 17:02:45 EDT · **Closed:** 2026-10-29 17:45:30 EDT
 **Plan:** [202610/wikilink\_task\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/wikilink_task_picker.md)
 
@@ -41,6 +41,6 @@ bob-contract: in bob-cli, detect the `((query` field, serve the vault-wide `wiki
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-e7.2--1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-e7.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-e7.2.md
 
 <!-- sase:referenced-by:end -->

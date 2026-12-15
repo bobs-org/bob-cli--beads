@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / bob-cli-2p
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.36.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.36.w0.md) · **Assignee:** `bob-cli-2p.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.36.w0` · **Assignee:** `bob-cli-2p.land`
 **Created:** 2026-09-29 19:17:57 EDT · **Closed:** 2026-09-29 21:30:05 EDT
 **Plan:** [202609/named\_pomodoro\_start.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/named_pomodoro_start.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/named_pomodoro_start.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/named_pomodoro_start.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -33,7 +45,7 @@ Tale gates: cargo fmt --check clean; cargo test green (1267 lib + 596 cli); carg
 | [bob-cli-2p.2](bob-cli-2p.2.md) | Named starts in \`bob capture-parse\` | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 | [bob-cli-2p.3](bob-cli-2p.3.md) | \`pomodoro\_start\_name\` completion context in \`bob capture-complete\` | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 | [bob-cli-2p.4](bob-cli-2p.4.md) | Capture docs and README for named starts | ✓ closed | small | 2026-09-29 | 1 | 1 |
-| [bob-cli-2p.5](bob-cli-2p.5.md) | Bob Mac Capture support for named starts | ✓ closed | medium | 2026-09-29 | 1 | 0 |
+| [bob-cli-2p.5](bob-cli-2p.5.md) | Bob Mac Capture support for named starts | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 
 ## Lineage
 
@@ -68,8 +80,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-2p.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2p.2/README.md) | [bob-cli-2p.2](bob-cli-2p.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2p.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2p.3/README.md) | [bob-cli-2p.3](bob-cli-2p.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-2p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2p.4/README.md) | [bob-cli-2p.4](bob-cli-2p.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-2p.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2p.5.md) | [bob-cli-2p.5](bob-cli-2p.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-2p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2p.land.md) | [bob-cli-2p](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-2p.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-2p.5/README.md) | [bob-cli-2p.5](bob-cli-2p.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-2p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-2p.land.md) | [bob-cli-2p](README.md) | 3 |
 
 ## Commits
 
@@ -79,5 +91,7 @@ flowchart TD
 | bob-cli | [`4a480bf`](https://github.com/bobs-org/bob-cli/commit/4a480bf014d8c4448442da8e869dccbcdc624589) | feat(capture): support named pomodoro starts in editor parse | [bob-cli-2p.2](bob-cli-2p.2.md) | 2026-09-29 19:49:07 EDT |
 | bob-cli | [`f41ab05`](https://github.com/bobs-org/bob-cli/commit/f41ab0550a1fe9f4ed988a3186e6d5c454f01e00) | feat(capture): add pomodoro\_start\_name completion context for =\<X\>#name | [bob-cli-2p.3](bob-cli-2p.3.md) | 2026-09-29 20:15:51 EDT |
 | bob-cli | [`8d79b1d`](https://github.com/bobs-org/bob-cli/commit/8d79b1dfa9b738dae1bc626edabae2cf58836e43) | docs(capture): document =\<X\>#pomodoro named starts | [bob-cli-2p.4](bob-cli-2p.4.md) | 2026-09-29 20:29:45 EDT |
+| bob-mac-capture | [`bob-mac-capture@219983f`](https://github.com/bobs-org/bob-mac-capture/commit/219983f66548995143da215cd81da4b4f7b3c122) | feat(capture): named pomodoro starts with =\<X\>#name | [bob-cli-2p.5](bob-cli-2p.5.md) | 2026-09-29 20:40:15 EDT |
+| bob-mac-capture | [`bob-mac-capture@94dafa7`](https://github.com/bobs-org/bob-mac-capture/commit/94dafa754c871215235b4db84dcd684e1fe62a2f) | fix(capture): show plan cap badge on named start New and Again rows | [bob-cli-2p](README.md) | 2026-09-29 21:26:33 EDT |
 | bob-cli | [`090e3eb`](https://github.com/bobs-org/bob-cli/commit/090e3eb49ae8248c6d9e5ac9b2169ccd742a9365) | fix(capture): preview plan budget on again rows, fix named-start help and docs | [bob-cli-2p](README.md) | 2026-09-29 21:32:24 EDT |
 | bob-cli--plans | [`bob-cli--plans@02fe09e`](https://github.com/bobs-org/bob-cli--plans/commit/02fe09e1e86153ee35804bd9c67dddde816b2c42) | docs(plans): mark named\_pomodoro\_start done | [bob-cli-2p](README.md) | 2026-09-29 21:32:51 EDT |

@@ -17,7 +17,7 @@
 | related | file:explicit:d575f7782834af6068901dba | attached via sase artifact create --bead |
 | related | file:explicit:dcacd48a80543ebadfdc52ad | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_merge_in_mac.md
 
@@ -58,9 +58,11 @@ Bob Mac Capture safely previews and submits new-task merge-in captures with sour
 | read-by | [agent:bob-cli-hl.5.1.1][1] | Need parent epic plan decisions and scope | 1 |
 | read-by | [agent:bob-cli-hl.5.1.2--1][2] | Need parent epic decisions and closeout requirements for its editor phase | 1 |
 | read-by | [agent:bob-cli-hl.5.1.land--4][3] | Need the assigned landing phase requirements and closeout criteria | 1 |
+| read-by | [agent:bob-cli-hl.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.5.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.1.2.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hl.5.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hl.land/README.md
 
 <!-- sase:referenced-by:end -->

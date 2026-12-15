@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/quick_roll_alt_p.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:0a34f570c8df4a1a3090c7f9 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/quick_roll_alt_p.md
 
@@ -91,9 +91,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-aq.2][1] | parent epic scope | 1 |
-| read-by | [agent:research.55.final][2] | Check overlap of in-progress Alt+P review-walk preview epic with proposed Rotten Log prompt | 1 |
+| read-by | [agent:bob-cli-aq.land--1][2] | Need the parent link | 2 |
+| read-by | [agent:research.55.final][3] | Check overlap of in-progress Alt+P review-walk preview epic with proposed Rotten Log prompt | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-aq.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.55.final/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-aq.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.55.final/README.md
 
 <!-- sase:referenced-by:end -->

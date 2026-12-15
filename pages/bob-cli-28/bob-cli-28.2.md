@@ -31,3 +31,17 @@ active-task-discovery: build a read-only scanner that lists In Progress and Next
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a75c176`](https://github.com/bobs-org/bob-cli/commit/a75c17601ff776add39b3b1769c4814249bf2319) | feat(capture): add active-task discovery module | [bob-cli-28.2](bob-cli-28.2.md) | 2026-09-27 11:37:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-28.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-28.3][2] | check prior phase output | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-28.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-28.3/README.md
+
+<!-- sase:referenced-by:end -->

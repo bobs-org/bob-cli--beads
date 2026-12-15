@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ex](README.md) / bob-cli-ex.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bp.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bp.f0.md) · **Assignee:** `bob-cli-ex.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bp.f0` · **Assignee:** `bob-cli-ex.1` · **Size:** medium
 **Created:** 2026-10-31 12:01:12 EDT · **Closed:** 2026-10-31 13:46:21 EDT
 **Plan:** [202610/project\_note\_seals.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/project_note_seals.md)
 
@@ -43,7 +43,7 @@ seal_grammar: bob-cli switches `@route^id+` to `@route^id@` in the execution gra
 | read-by | [agent:bob-cli-ex.1][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-ex.3][2] | See what ex.1 landed | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ex.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ex.3/README.md
 
 <!-- sase:referenced-by:end -->

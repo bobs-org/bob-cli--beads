@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-a0.6](bob-cli-a0.6.md) / bob-cli-a0.6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-a0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-a0.6.md) · **Assignee:** `bob-cli-a0.6.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-a0.6` · **Assignee:** `bob-cli-a0.6.1.land`
 **Created:** 2026-10-19 23:17:16 EDT · **Closed:** 2026-10-20 01:41:50 EDT
 **Plan:** [202610/learn\_path.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/learn_path.md)
 
@@ -54,6 +54,6 @@ New readers can follow a verified first Bob day in a synthetic vault, understand
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-a0.6.1.3][1] | Need parent epic DECISIONS | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-a0.6.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a0.6.1.3/README.md
 
 <!-- sase:referenced-by:end -->

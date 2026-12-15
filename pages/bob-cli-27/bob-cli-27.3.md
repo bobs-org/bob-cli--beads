@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-27](README.md) / bob-cli-27.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.21](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.21.md) · **Assignee:** `bob-cli-27.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.21` · **Assignee:** `bob-cli-27.3` · **Size:** medium
 **Created:** 2026-09-26 19:06:51 EDT · **Closed:** 2026-09-26 19:47:54 EDT
 **Plan:** [202609/adjust\_pomodoro\_duration.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/adjust_pomodoro_duration.md)
 
@@ -23,4 +23,24 @@ mac_presentation: decode Bob's additive adjustment result and present accurate d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-27.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.3/README.md) | [bob-cli-27.3](bob-cli-27.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-27.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-27.3/README.md) | [bob-cli-27.3](bob-cli-27.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@3c9fe83`](https://github.com/bobs-org/bob-mac-capture/commit/3c9fe83c91a36a2a50f37871bafa1db60770da28) | feat(mac-capture): decode Pomodoro adjustment contract and preview before/after timing | [bob-cli-27.3](bob-cli-27.3.md) | 2026-09-26 19:48:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-27.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-27.4.land][2] | Recheck parent descendant scope and notes before parent landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-27.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-27.4.land/README.md
+
+<!-- sase:referenced-by:end -->

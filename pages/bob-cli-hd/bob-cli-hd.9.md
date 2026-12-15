@@ -45,8 +45,14 @@ audit-and-records: check the shared vectors are byte-identical, make the routing
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-hd.9][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-h8.land][1] | Check owner epic of theme vector drift | 1 |
+| read-by | [agent:bob-cli-hc.land][2] | Check whether the parallel epic's agents saw the plan/task_move test failures found while landing bob-cli-hc | 1 |
+| read-by | [agent:bob-cli-hd.9][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-hd.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hd.land/README.md
 
 <!-- sase:referenced-by:end -->

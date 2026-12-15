@@ -37,3 +37,15 @@ capture: turn routing on in `capture` and `capture-parse`. Plan reference items 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c9b361b`](https://github.com/bobs-org/bob-cli/commit/c9b361b205cc8fc529187ab1418b20009f5ce671) | feat(capture): queue bare links for the reading queue | [bob-cli-52.7](bob-cli-52.7.md) | 2026-10-07 10:46:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-52.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-52.7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-tz](README.md) / bob-cli-tz.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.7g.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.7g.final.w0.md) · **Assignee:** `bob-cli-tz.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.7g.final.w0` · **Assignee:** `bob-cli-tz.6` · **Size:** medium
 **Created:** 2026-12-03 16:29:58 EST · **Closed:** 2026-12-03 20:35:16 EST
 **Plan:** [202612/album\_tracks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/album_tracks.md)
 
@@ -46,7 +46,7 @@ track_sync: plan track creates, updates, and deletes from the sync snapshot with
 | read-by | [agent:bob-cli-tz.6][1] | Confirm the phase note and status before closing | 3 |
 | read-by | [agent:bob-cli-tz.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-tz.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-tz.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tz.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tz.land/README.md
 
 <!-- sase:referenced-by:end -->

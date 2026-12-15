@@ -23,12 +23,6 @@ album-records: route all eight config call sites through the registry so record 
 - **Blocks:** [bob-cli-k3.5](bob-cli-k3.5.md) ✓ · ⧖ 2026-11-11
 - **Blocks:** [bob-cli-k3.8](bob-cli-k3.8.md) ✓ · ⧖ 2026-11-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-k3.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-k3.4.md) | [bob-cli-k3.4](bob-cli-k3.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

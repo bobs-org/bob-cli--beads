@@ -40,7 +40,9 @@ mac-video-card: count videos in the clip header, show size_bytes, and render a c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-mj.5--1][1] | Need the phase scope, notes, and design file before closing after green macos-ci-check | 1 |
+| read-by | [agent:bob-cli-mj.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-mj.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-mj.land/README.md
 
 <!-- sase:referenced-by:end -->

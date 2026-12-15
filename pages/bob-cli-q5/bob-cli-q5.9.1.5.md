@@ -45,12 +45,6 @@ Attachments: meeting signposts, check-3 driver log, c3m wake JSON, osascript shi
 - **Depends on:** [bob-cli-q5.9.1.4](bob-cli-q5.9.1.4.md) ✓ · ⧖ 2026-11-27
 - **Blocks:** [bob-cli-q5.9.1.6](bob-cli-q5.9.1.6.md) ✓ · ⧖ 2026-11-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.9.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.9.1.5.md) | [bob-cli-q5.9.1.5](bob-cli-q5.9.1.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

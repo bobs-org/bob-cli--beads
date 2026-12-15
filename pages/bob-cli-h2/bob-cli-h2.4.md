@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-h2](README.md) / bob-cli-h2.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.38.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.38.linker.w0.md) · **Assignee:** `bob-cli-h2.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.38.linker.w0` · **Assignee:** `bob-cli-h2.4` · **Size:** medium
 **Created:** 2026-11-04 11:11:57 EST · **Closed:** 2026-11-04 15:30:06 EST
 **Plan:** [202611/past\_pomodoro\_recording.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/past_pomodoro_recording.md)
 
@@ -42,10 +42,12 @@ guard: replace the strict guard with the full per-token `!` rules. Running sessi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h2.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-h2.5][2] | Check existing follow-up ownership of the clean-base clippy failure | 1 |
-| read-by | [agent:bob-cli-h3.land--1][3] | Determine which active Pomodoro epic phases own the Rust files flagged by canonical formatting verification | 1 |
+| read-by | [agent:bob-cli-h2.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-h3.land--1][4] | Determine which active Pomodoro epic phases own the Rust files flagged by canonical formatting verification | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h2.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-h2.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-h3.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h2.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-h3.land.md
 
 <!-- sase:referenced-by:end -->

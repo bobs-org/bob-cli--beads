@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ee.1](bob-cli-ee.1.md) / bob-cli-ee.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ee.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ee.1.md) · **Assignee:** `bob-cli-ee.1.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ee.1` · **Assignee:** `bob-cli-ee.1.1.land`
 **Created:** 2026-10-30 04:33:10 EDT · **Closed:** 2026-10-30 09:35:45 EDT
 **Plan:** [202610/capture\_type\_grammar.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_type_grammar.md)
 
@@ -59,8 +59,8 @@ REMAINING EPIC WORK, reproduced against freshly built f40a625a in scratch vaults
 | read-by | [agent:bob-cli-ee.1.1.3][2] | parent epic scope and decisions | 1 |
 | read-by | [agent:bob-cli-ee.1.1.land--1][3] | Need the landing audit and child state | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ee.1.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ee.1.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ee.1.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ee.1.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ee.1.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ee.1.1.land.md
 
 <!-- sase:referenced-by:end -->

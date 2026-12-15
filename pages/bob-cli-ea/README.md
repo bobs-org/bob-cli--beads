@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ea
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2w.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2w.linker.w0.md) · **Assignee:** `bob-cli-ea.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2w.linker.w0` · **Assignee:** `bob-cli-ea.land`
 **Created:** 2026-10-29 19:40:03 EDT · **Closed:** 2026-10-30 04:37:20 EDT
 **Plan:** [202610/bob\_gcal\_daily\_events.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_gcal_daily_events.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/bob_gcal_daily_events.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-eh][2] | bob-cli-ea.8 commit 1295e52 introduced the second onLayoutReady registration that breaks these harnesses |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/bob_gcal_daily_events.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-eh/README.md
 
 <!-- sase:links:end -->
 
@@ -135,16 +137,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-e6.land--4][1] | Verify the independent Clippy failure evidence was recorded on its active owning epic | 2 |
-| read-by | [agent:bob-cli-ea.3][2] | Need epic DECISIONS and plan context for phase work | 1 |
-| read-by | [agent:bob-cli-ea.6][3] | epic scope and decisions | 1 |
-| read-by | [agent:bob-cli-ea.9][4] | epic context | 1 |
-| read-by | [agent:bob-cli-ea.land][5] | Need the parent link after close | 2 |
+| read-by | [agent:bob-cli-e6.land][1] | Check whether gcal epic tracks the ledger-tools startup-storm/relationIndex test failures caused by 1295e52 | 2 |
+| read-by | [agent:bob-cli-e6.land--4][2] | Verify the independent Clippy failure evidence was recorded on its active owning epic | 2 |
+| read-by | [agent:bob-cli-ea.3][3] | Need epic DECISIONS and plan context for phase work | 1 |
+| read-by | [agent:bob-cli-ea.6][4] | epic scope and decisions | 1 |
+| read-by | [agent:bob-cli-ea.9][5] | epic context | 1 |
+| read-by | [agent:bob-cli-ea.land][6] | Need the parent link after close | 2 |
+| read-by | [agent:bob-cli-ee.1.1.1][7] | Verify the existing owner for the reproduced clean-base GCal Clippy failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-e6.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ea.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ea.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ea.9/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ea.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-e6.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-e6.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ea.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ea.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ea.9/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ea.land/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ee.1.1.1/README.md
 
 <!-- sase:referenced-by:end -->

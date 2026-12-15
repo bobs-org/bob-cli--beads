@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vy](README.md) / bob-cli-vy.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.i5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.i5.md) · **Assignee:** `bob-cli-vy.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.i5` · **Assignee:** `bob-cli-vy.1` · **Size:** medium
 **Created:** 2026-12-08 11:02:18 EST · **Closed:** 2026-12-08 12:36:23 EST
 **Plan:** [202612/capture\_copy\_task\_text.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_copy_task_text.md)
 
@@ -42,8 +42,9 @@ bob-copy-text: add capture.copy_template (Copy card grammar), the -y/--copy-text
 | read-by | [agent:bob-cli-vy.land--1][2] | Re-read the benchmark phase evidence and follow-up state before closeout | 1 |
 | read-by | [agent:bob-cli-vy.land--2][2] | Recheck the closed CLI phase requirements before epic closeout | 1 |
 | read-by | [agent:bob-cli-vy.land--3][2] | Verify phase 1 evidence and outstanding acceptance items for copy-text closeout | 1 |
+| read-by | [agent:bob-cli-vy.land--4][2] | Need to verify phase-1 requirements and prior acceptance notes before epic closeout | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-vy.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vy.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vy.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vy.land.md
 
 <!-- sase:referenced-by:end -->

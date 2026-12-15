@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-l3](README.md) / bob-cli-l3.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dp](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.dp.md) · **Assignee:** `bob-cli-l3.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.dp` · **Assignee:** `bob-cli-l3.2` · **Size:** medium
 **Created:** 2026-11-12 16:11:26 EST · **Closed:** 2026-11-12 16:46:27 EST
 **Plan:** [202611/record\_capture\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/record_capture_repairs.md)
 
@@ -38,7 +38,9 @@ mac-accept: narrow acceptSelectedCompletion's record dispatch to Record Card con
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-l3.2][1] | Confirm whether the required close completed before finalizing this phase | 3 |
+| read-by | [agent:bob-cli-l3.land--1][2] | Landing tale step 1: re-read every child note for l3 closeout | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-l3.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-l3.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-l3.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pf.4.1.7](bob-cli-pf.4.1.7.md) / bob-cli-pf.4.1.7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-pf.4.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.4.1.land.md) · **Assignee:** `bob-cli-pf.4.1.7.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-pf.4.1.land` · **Assignee:** `bob-cli-pf.4.1.7.3` · **Size:** medium
 **Created:** 2026-11-23 03:09:55 EST · **Closed:** 2026-11-23 08:10:22 EST
 **Plan:** [202611/property\_editor\_landing\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_editor_landing_repairs.md)
 
@@ -22,7 +22,7 @@
 | related | file:explicit:ecf5c6414d93a939ff5ec9be | attached via sase artifact create --bead |
 | related | file:explicit:f6260a2e647be44fbff28af9 | attached via sase artifact create --bead |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -90,7 +90,9 @@ Further targeted real-app probes passed 7 day write/undo assertions, then expose
 | read-by | [agent:bob-cli-pf.4.1.7.3--3][1] | Read scope and prior evidence before continuing write acceptance | 1 |
 | read-by | [agent:bob-cli-pf.4.1.7.3--4][1] | Review assigned acceptance scope and prior evidence | 1 |
 | read-by | [agent:bob-cli-pf.4.1.7.3--5][1] | Recover acceptance scope and existing evidence | 1 |
+| read-by | [agent:bob-cli-pf.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pf.4.1.7.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pf.4.1.7.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-pf.land/README.md
 
 <!-- sase:referenced-by:end -->

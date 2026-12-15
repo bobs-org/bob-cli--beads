@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/start_timing_later_offset.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/start_timing_later_offset.md
 
 <!-- sase:links:end -->
@@ -82,3 +84,15 @@ flowchart TD
 | bob-cli | [`572ce97`](https://github.com/bobs-org/bob-cli/commit/572ce974c9d933e8bb0547418fd421d22e2957b3) | feat(capture): refuse operator-only link-start bodies | [bob-cli-im.3](bob-cli-im.3.md) | 2026-11-08 09:42:54 EST |
 | bob-cli | [`984f819`](https://github.com/bobs-org/bob-cli/commit/984f8196a816c43100757190c6a9361fe653e797) | fix(capture)!: finish signed-start diagnostics and landing | [bob-cli-im](README.md) | 2026-11-08 12:01:13 EST |
 | bob-cli--plans | [`bob-cli--plans@3214e55`](https://github.com/bobs-org/bob-cli--plans/commit/3214e557d65301d0a378f3e062124d53f8f84f20) | docs(plan): mark signed start timing plan done | [bob-cli-im](README.md) | 2026-11-08 12:01:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-im.land--4][1] | Inspect the epic's parent link immediately before closeout | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-im.land.md
+
+<!-- sase:referenced-by:end -->

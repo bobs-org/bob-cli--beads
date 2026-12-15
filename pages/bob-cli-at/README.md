@@ -18,14 +18,20 @@
 | related | [bead:bob-cli-az][3] | Follow-up proposed by bob-cli-at.7; builds on the coordinated marker-write executor, hold vocabulary, and decisions:open-pdf-writes-are-coordinated |
 | related | [bead:bob-cli-b0][4] | Follow-up proposed by bob-cli-at.7; builds on the coordinated marker-write executor, hold vocabulary, and decisions:open-pdf-writes-are-coordinated |
 | related | [bead:bob-cli-b1][5] | Follow-up proposed by bob-cli-at.7; builds on the coordinated marker-write executor, hold vocabulary, and decisions:open-pdf-writes-are-coordinated |
+| related | [bead:bob-cli-b5][6] | introduced by bob-cli-at.7 commit 134016ce; 7e3bdb2e fixed only the pandoc dependency |
+| related | [bead:bob-cli-b6][7] | bob-cli-at.7 added the decision strand without regenerating docs |
+| related | [bead:bob-cli-b7][8] | bob-cli-at.6 scan-receipt observer (6dc2c12) preceded the failures |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_coordinated_marker_writes.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ay/README.md
 [3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-az/README.md
 [4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-b0/README.md
 [5]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-b1/README.md
+[6]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-b5/README.md
+[7]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-b6/README.md
+[8]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-b7/README.md
 
 <!-- sase:links:end -->
 
@@ -111,18 +117,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-at.2--2][1] | Need epic DECISIONS and phase list to confirm this phase's remaining work | 1 |
-| read-by | [agent:bob-cli-at.3][2] | Need parent epic decisions, phase list, and design context | 1 |
-| read-by | [agent:bob-cli-at.4][3] | epic context for phase 4 | 1 |
-| read-by | [agent:bob-cli-at.6][4] | Need epic-level DECISIONS, phase list, and remaining work context | 1 |
-| read-by | [agent:bob-cli-at.7][5] | epic context | 1 |
-| read-by | [agent:bob-cli-at.land][6] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:bob-cli-an.6.land][1] | Check whether the epic whose commits turned master CI red is still active | 1 |
+| read-by | [agent:bob-cli-at.2--2][2] | Need epic DECISIONS and phase list to confirm this phase's remaining work | 1 |
+| read-by | [agent:bob-cli-at.3][3] | Need parent epic decisions, phase list, and design context | 1 |
+| read-by | [agent:bob-cli-at.4][4] | epic context for phase 4 | 1 |
+| read-by | [agent:bob-cli-at.6][5] | Need epic-level DECISIONS, phase list, and remaining work context | 1 |
+| read-by | [agent:bob-cli-at.7][6] | epic context | 1 |
+| read-by | [agent:bob-cli-at.land][7] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-at.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-at.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.7/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-at.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -18,9 +18,3 @@ closeout: rewrite the Day strip and Stats block contract in docs/stats.md, remov
 ## Dependencies
 
 - **Depends on:** [bob-cli-c5.4](bob-cli-c5.4.md) ✓ · ⧖ 2026-10-25
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-c5.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-c5.5/README.md) | [bob-cli-c5.5](bob-cli-c5.5.md) | 0 |

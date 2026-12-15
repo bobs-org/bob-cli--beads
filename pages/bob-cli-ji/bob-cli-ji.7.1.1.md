@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ji.7.1](bob-cli-ji.7.1.md) / bob-cli-ji.7.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ji.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ji.7.md) · **Assignee:** `bob-cli-ji.7.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ji.7` · **Assignee:** `bob-cli-ji.7.1.1` · **Size:** medium
 **Created:** 2026-11-10 10:29:45 EST · **Closed:** 2026-11-10 11:20:21 EST
 **Plan:** [202611/mac\_event\_note\_mode.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/mac_event_note_mode.md)
 
@@ -43,6 +43,6 @@ contract: produce full normalized bob-cli JSON fixtures, expose structured effec
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ji.7.1.1][1] | Need the phase scope and linked epic design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ji.7.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ji.7.1.1/README.md
 
 <!-- sase:referenced-by:end -->

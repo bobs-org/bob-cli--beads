@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-ep
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.be](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.be.md) · **Assignee:** `bob-cli-ep.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.be` · **Assignee:** `bob-cli-ep.land`
 **Created:** 2026-10-30 15:04:29 EDT · **Closed:** 2026-10-31 10:23:03 EDT
 **Plan:** [202610/capture\_hash\_type\_marker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_hash_type_marker.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/capture_hash_type_marker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_hash_type_marker.md
 
@@ -65,3 +67,23 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@9d023bb`](https://github.com/bobs-org/bob-mac-capture/commit/9d023bb34a39bbf9ced0144e114eec9b1d6498b8) | feat(mac-capture): type tasks with #\<type\> fixtures, tests, and docs | [bob-cli-ep.2](bob-cli-ep.2.md) | 2026-10-31 09:48:14 EDT |
 | bob-cli | [`c7e1f62`](https://github.com/bobs-org/bob-cli/commit/c7e1f62a4e79cbeeb8210d4e751c9e40ed78f70c) | docs(capture): fix stale @route+id# completion help after #\<type\> | [bob-cli-ep](README.md) | 2026-10-31 10:23:28 EDT |
 | bob-cli--plans | [`bob-cli--plans@34e7db5`](https://github.com/bobs-org/bob-cli--plans/commit/34e7db51dba7f66b61789a670d58324e3419dc01) | docs(plans): mark capture\_hash\_type\_marker plan done | [bob-cli-ep](README.md) | 2026-10-31 10:24:34 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.2x.cdx][1] | Understand the recent hash task type design and implementation before recommending its replacement | 1 |
+| read-by | [agent:research.2x.cld][2] | Context on recent #type capture syntax changes for capture-syntax cleanup research | 1 |
+| read-by | [agent:research.2x.gem][3] | Understand context of recent #type capture syntax changes | 1 |
+| read-by | [agent:research.2x.grk][4] | Need the closed #type epic context and land-review notes before designing drawers and percent directives | 1 |
+| read-by | [agent:research.2x.mus][5] | research capture syntax cleanup design context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.grk/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.mus/README.md
+
+<!-- sase:referenced-by:end -->

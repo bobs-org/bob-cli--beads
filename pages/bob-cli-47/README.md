@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-47
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.4z.md) · **Assignee:** `bob-cli-47.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4z` · **Assignee:** `bob-cli-47.land`
 **Created:** 2026-10-04 07:13:45 EDT · **Closed:** 2026-10-04 10:18:51 EDT
 **Plan:** [202610/split\_largest\_bob\_plugins\_js\_files.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/split_largest_bob_plugins_js_files.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/split_largest_bob_plugins_js_files.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -68,3 +82,15 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b854201`](https://github.com/bobs-org/bob-plugins/commit/b8542019284ca72e2dfe36b60c523edbe47b36ed) | refactor(test): split task-status-cycler suite | [bob-cli-47.5](bob-cli-47.5.md) | 2026-10-04 10:09:02 EDT |
 | bob-plugins | [`bob-plugins@cd89f31`](https://github.com/bobs-org/bob-plugins/commit/cd89f31ddad384b3cefce1e9cbe7884ad6c07e3e) | fix(parity): accept mixin-split helper classes in check-split-parity | [bob-cli-47](README.md) | 2026-10-04 10:19:49 EDT |
 | bob-cli--plans | [`bob-cli--plans@7c50cc1`](https://github.com/bobs-org/bob-cli--plans/commit/7c50cc1e1f52a3262cc8fdcfee5c7ed003716de2) | chore(plans): mark split\_largest\_bob\_plugins\_js\_files done | [bob-cli-47](README.md) | 2026-10-04 10:20:29 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-47.land][1] | Confirm closed state and parent link | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-47.land/README.md
+
+<!-- sase:referenced-by:end -->

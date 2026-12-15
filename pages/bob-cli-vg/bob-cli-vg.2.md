@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-vg](README.md) / bob-cli-vg.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8b.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8b.plan.md) · **Assignee:** `bob-cli-vg.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8b.plan` · **Assignee:** `bob-cli-vg.2` · **Size:** large
 **Created:** 2026-12-06 21:46:06 EST · **Closed:** 2026-12-07 02:02:32 EST
 **Plan:** [202612/ref\_reparent\_residence\_rule.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_reparent_residence_rule.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-vs][1] | Proposing phase: PROPOSED FOLLOW-UP note #1 asked for this skill update after the reparent command contract landed |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-vs/README.md
 
@@ -57,7 +57,9 @@ reparent-command: add the reference-addressed `bob ref reparent` facade over the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-vg.2--1][1] | Confirm phase closed with follow-up note and remaining parent open | 1 |
+| read-by | [agent:bob-cli-vg.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-vg.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-vg.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-vg.land/README.md
 
 <!-- sase:referenced-by:end -->

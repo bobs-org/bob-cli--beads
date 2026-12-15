@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l.2.1](bob-cli-6l.2.1.md) / bob-cli-6l.2.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6l.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6l.2.md) · **Assignee:** `bob-cli-6l.2.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6l.2` · **Assignee:** `bob-cli-6l.2.1.1` · **Size:** medium
 **Created:** 2026-10-11 07:36:42 EDT · **Closed:** 2026-10-11 08:27:41 EDT
 **Plan:** [202610/daily\_stats\_engine.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats_engine.md)
 
@@ -43,7 +43,7 @@ contracts: implement the schema-1 report and request types, isolated stats confi
 | read-by | [agent:bob-cli-6l.2.1.1][1] | Need the phase scope and design file | 6 |
 | read-by | [agent:bob-cli-6l.2.1.3][2] | Check the existing note for the clean-base CLI percent-listen test failures | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.2.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.2.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.2.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

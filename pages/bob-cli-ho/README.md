@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/gtd_checklist_stages.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-hs][2] | Closed checklist rollout changed the README schema row that invalidates the old snapshot hash |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gtd_checklist_stages.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-hs/README.md
 
 <!-- sase:links:end -->
 
@@ -48,7 +50,7 @@ Follow-up triage already recorded on the epic remains: bob-cli-hp +1, bob-cli-f8
 | [bob-cli-ho.3](bob-cli-ho.3.md) | Checklist stages in bob-ledger-tools (JS mirror, namespace v14, footer) | ✓ closed | medium | 2026-11-05 | 1 | 2 |
 | [bob-cli-ho.4](bob-cli-ho.4.md) | Stage labels beside the sunrise and flag in the editor | ✓ closed | medium | 2026-11-05 | 1 | 2 |
 | [bob-cli-ho.5](bob-cli-ho.5.md) | Stage-end ticks and staged-advance regression tests in navigation | ✓ closed | small | 2026-11-05 | 1 | 1 |
-| [bob-cli-ho.6](bob-cli-ho.6.md) | Config, vault rows, end-to-end verification, and the decision record | ✓ closed | small | 2026-11-05 | 1 | 0 |
+| [bob-cli-ho.6](bob-cli-ho.6.md) | Config, vault rows, end-to-end verification, and the decision record | ✓ closed | small | 2026-11-05 | 0 | 0 |
 
 ## Lineage
 
@@ -86,7 +88,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ho.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.3/README.md) | [bob-cli-ho.3](bob-cli-ho.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-ho.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.4/README.md) | [bob-cli-ho.4](bob-cli-ho.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-ho.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.5/README.md) | [bob-cli-ho.5](bob-cli-ho.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-ho.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.6/README.md) | [bob-cli-ho.6](bob-cli-ho.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-ho.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ho.land.md) | [bob-cli-ho](README.md) | 3 |
 
 ## Commits
@@ -110,10 +111,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ho.1][1] | need epic scope | 1 |
-| read-by | [agent:bob-cli-ho.4][2] | Need parent epic decisions and phase status | 1 |
+| read-by | [agent:bob-cli-hg.5][1] | Check whether the clean-base capture verdict, catalog schema, and root-help snapshot failures are already tracked | 1 |
+| read-by | [agent:bob-cli-hn.6.1.land--1][2] | Recheck current landing scope, close notes, and prior follow-up tracker status | 1 |
+| read-by | [agent:bob-cli-ho.1][3] | need epic scope | 1 |
+| read-by | [agent:bob-cli-ho.4][4] | Need parent epic decisions and phase status | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hn.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.1/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.4/README.md
 
 <!-- sase:referenced-by:end -->

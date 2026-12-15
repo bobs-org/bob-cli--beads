@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l](README.md) / bob-cli-6l.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.0u.linker.w0/README.md) · **Assignee:** `bob-cli-6l.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0u.linker.w0` · **Assignee:** `bob-cli-6l.6` · **Size:** small
 **Created:** 2026-10-11 07:01:05 EDT · **Closed:** 2026-10-11 17:00:17 EDT
 **Plan:** [202610/daily\_stats.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/daily_stats.md)
 
@@ -49,6 +49,6 @@ rollout: verify end to end on the live vault and every installed surface, record
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-6l.6--1][1] | Need the phase scope, notes, and design after failed check | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6l.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-6l.6.md
 
 <!-- sase:referenced-by:end -->

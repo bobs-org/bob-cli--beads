@@ -42,7 +42,9 @@ offers: add the pure offer engine (settled back-gap and late-close tail rules) a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-t2.5][1] | Need the phase scope, design file, notes, and epic DECISIONS | 4 |
+| read-by | [agent:bob-cli-t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-t2.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.land.md
 
 <!-- sase:referenced-by:end -->

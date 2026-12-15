@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ee](README.md) / bob-cli-ee.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.b6.md) · **Assignee:** `bob-cli-ee.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b6` · **Assignee:** `bob-cli-ee.3` · **Size:** medium
 **Created:** 2026-10-30 04:22:33 EDT · **Closed:** 2026-10-30 11:14:10 EDT
 **Plan:** [202610/capture\_type\_marker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/capture_type_marker.md)
 
@@ -44,6 +44,6 @@ complete: add the `task_type` capture-complete context with configured-type cand
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ee.3--6][1] | Need phase scope, design file, and recorded follow-up notes before closing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ee.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ee.3.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gg](README.md) / bob-cli-gg.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ca](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.ca.md) · **Assignee:** `bob-cli-gg.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ca` · **Assignee:** `bob-cli-gg.1` · **Size:** small
 **Created:** 2026-11-03 10:19:38 EST · **Closed:** 2026-11-03 10:38:54 EST
 **Plan:** [202611/event\_link\_times.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/event_link_times.md)
 
@@ -41,6 +41,6 @@ contract: write docs/event-link-times.md with which-links, resolution, look, pla
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gg.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gg.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gg.1/README.md
 
 <!-- sase:referenced-by:end -->

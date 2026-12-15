@@ -42,7 +42,9 @@ capture: last-gate post-pass that finds Gmail Tasks a capture would close, the m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-px.2][1] | Need notes, remaining work, and whether earlier agents already landed capture work | 5 |
+| read-by | [agent:bob-cli-px.land--1][2] | Read back phase verification for epic close note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-px.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-px.land.md
 
 <!-- sase:referenced-by:end -->

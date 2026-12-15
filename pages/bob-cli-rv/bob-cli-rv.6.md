@@ -42,7 +42,11 @@ nav-cancel: split nav's cancel planners' stamp from `[cancelled::]`. Add an opti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-rv.6][1] | Need remaining notes and design-file path for leftover work | 3 |
+| read-by | [agent:bob-cli-rv.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-t2.4--1][3] | Confirm the existing clean-base vault-format budget follow-up before documenting docs-check results | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-rv.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-t2.4.md
 
 <!-- sase:referenced-by:end -->

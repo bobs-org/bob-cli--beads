@@ -25,12 +25,6 @@ takeover: stop the stale waiting agents and the pending nine-question round, rec
 
 - **Blocks:** [bob-cli-q5.9.1.5](bob-cli-q5.9.1.5.md) ✓ · ⧖ 2026-11-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.9.1.1/README.md) | [bob-cli-q5.9.1.1](bob-cli-q5.9.1.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

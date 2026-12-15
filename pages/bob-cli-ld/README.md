@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-ld
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1c6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1c6.md) · **Assignee:** `bob-cli-ld.land`
-**Created:** 2026-11-13 10:58:46 EST
+**Created:** 2026-11-13 10:58:46 EST · **Closed:** 2026-11-14 06:50:07 EST
 **Plan:** [202611/subprojects\_catalog\_section.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/subprojects_catalog_section.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/subprojects_catalog_section.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/subprojects_catalog_section.md
 
@@ -25,12 +25,16 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 Every area and project note lists its direct child projects in one bob-owned `> [!projects]` callout under a `## Projects` heading Bryan owns, rendered by Bob Ledger Tools as a card in the notebook/album family. The `🧩 **Sub-projects:**` bullet under `^prj` is retired, and no reader ever mistakes a parent for finished while it still has open children.
 
+## Notes
+
+[2026-11-14T11:50:07Z · 1cd--code] Approved finish_subprojects_catalog_epic plan implemented. Catalog ownership/lifecycle changes, documentation retirement and caps, plugin rebuild/deploy, live-vault dry-run/list verification, scratch selector refusal checks, and tracker triage are recorded on the phases and ld.10. CI outcomes are documented: docs and plugin validation gates passed; Rust fmt/Clippy passed; the known l2 deterministic GCal failure reproduced alone and kl raw pipe-drain failure passed alone after the full-suite failure. No version or changelog edits were made.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-ld.1](bob-cli-ld.1.md) | PROJECTS region spec and generated-heading guards | ✓ closed | small | 2026-11-13 | 1 | 1 |
-| [bob-cli-ld.10](bob-cli-ld.10.md) | Docs sweep, decision record, and vault preview | ◐ in_progress | small | 2026-11-13 | 1 | 0 |
+| [bob-cli-ld.10](bob-cli-ld.10.md) | Docs sweep, decision record, and vault preview | ✓ closed | small | 2026-11-13 | 1 | 0 |
 | [bob-cli-ld.2](bob-cli-ld.2.md) | Rust catalog row grammar and dual-format SUBOPEN reader | ✓ closed | medium | 2026-11-13 | 1 | 1 |
 | [bob-cli-ld.3](bob-cli-ld.3.md) | Plugin dual-format SUBOPEN reader and conversion guard | ✓ closed | medium | 2026-11-13 | 1 | 1 |
 | [bob-cli-ld.4](bob-cli-ld.4.md) | Pure sub-project catalog planner and renderer | ✓ closed | medium | 2026-11-13 | 1 | 1 |
@@ -38,15 +42,15 @@ Every area and project note lists its direct child projects in one bob-owned `> 
 | [bob-cli-ld.6](bob-cli-ld.6.md) | bob projects list -f json report | ✓ closed | medium | 2026-11-13 | 1 | 1 |
 | [bob-cli-ld.7](bob-cli-ld.7.md) | Guarded projects sync writes the catalog and retires the line | ✓ closed | large | 2026-11-13 | 1 | 1 |
 | [bob-cli-ld.8](bob-cli-ld.8.md) | Capture writes the parent catalog row at birth | ✓ closed | medium | 2026-11-13 | 1 | 1 |
-| [bob-cli-ld.9](bob-cli-ld.9.md) | Bob Ledger Tools projects catalog card | ◐ in_progress | large | 2026-11-13 | 1 | 0 |
+| [bob-cli-ld.9](bob-cli-ld.9.md) | Bob Ledger Tools projects catalog card | ✓ closed | large | 2026-11-13 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-ld: Sub-projects move into a [in_progress]"]
+    n0["bob-cli-ld: Sub-projects move into a [closed]"]
     n1["bob-cli-ld.1: PROJECTS region spec and generated-heading guards [closed]"]
-    n2["bob-cli-ld.10: Docs sweep, decision record, and vault preview [in_progress]"]
+    n2["bob-cli-ld.10: Docs sweep, decision record, and vault preview [closed]"]
     n3["bob-cli-ld.2: Rust catalog row grammar and dual-format SUBOPEN reader [closed]"]
     n4["bob-cli-ld.3: Plugin dual-format SUBOPEN reader and conversion guard [closed]"]
     n5["bob-cli-ld.4: Pure sub-project catalog planner and renderer [closed]"]
@@ -54,11 +58,11 @@ flowchart TD
     n7["bob-cli-ld.6: bob projects list -f json report [closed]"]
     n8["bob-cli-ld.7: Guarded projects sync writes the catalog and retires the line [closed]"]
     n9["bob-cli-ld.8: Capture writes the parent catalog row at birth [closed]"]
-    n10["bob-cli-ld.9: Bob Ledger Tools projects catalog card [in_progress]"]
-    n11["bob-cli-ld.9.1: Bob Ledger Tools projects catalog card [in_progress]"]
+    n10["bob-cli-ld.9: Bob Ledger Tools projects catalog card [closed]"]
+    n11["bob-cli-ld.9.1: Bob Ledger Tools projects catalog card [closed]"]
     n12["bob-cli-ld.9.1.1: Shared projects report service and debounced auto-sync [closed]"]
     n13["bob-cli-ld.9.1.2: Projects catalog card in Reading view and Live Preview [closed]"]
-    n14["bob-cli-ld.9.1.3: Real Obsidian acceptance, documentation, and deployment [in_progress]"]
+    n14["bob-cli-ld.9.1.3: Real Obsidian acceptance, documentation, and deployment [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -103,7 +107,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-ld.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.6.md) | [bob-cli-ld.6](bob-cli-ld.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-ld.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.7.md) | [bob-cli-ld.7](bob-cli-ld.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-ld.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.8.md) | [bob-cli-ld.8](bob-cli-ld.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-ld.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.9.md) | [bob-cli-ld.9](bob-cli-ld.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-ld.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.9.1.1/README.md) | [bob-cli-ld.9.1.1](bob-cli-ld.9.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-ld.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.9.1.2/README.md) | [bob-cli-ld.9.1.2](bob-cli-ld.9.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-ld.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.9.1.3.md) | [bob-cli-ld.9.1.3](bob-cli-ld.9.1.3.md) | 3 |
@@ -134,10 +137,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.1][1] | Need phase notes and the epic design decisions before implementation | 1 |
-| read-by | [agent:bob-cli-ld.4][2] | epic scope | 1 |
+| read-by | [agent:1cd--code][1] | Review the approved epic before carrying out its land steps | 3 |
+| read-by | [agent:bob-cli-ld.1][2] | Need phase notes and the epic design decisions before implementation | 1 |
+| read-by | [agent:bob-cli-ld.4][3] | epic scope | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.4/README.md
 
 <!-- sase:referenced-by:end -->

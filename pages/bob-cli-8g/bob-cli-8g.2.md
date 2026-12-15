@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8g](README.md) / bob-cli-8g.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1o.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1o.linker.w0.md) · **Assignee:** `bob-cli-8g.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1o.linker.w0` · **Assignee:** `bob-cli-8g.2` · **Size:** medium
 **Created:** 2026-10-16 10:53:03 EDT · **Closed:** 2026-10-16 12:47:02 EDT
 **Plan:** [202610/article\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/article_notes.md)
 
@@ -42,6 +42,6 @@ links: heading identity and in-note link refresh, the report-only findings, the 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8g.2][1] | Check existing phase notes before planning the remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8g.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8g.2/README.md
 
 <!-- sase:referenced-by:end -->

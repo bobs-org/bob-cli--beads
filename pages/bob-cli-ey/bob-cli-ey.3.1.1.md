@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ey.3.1](bob-cli-ey.3.1.md) / bob-cli-ey.3.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ey.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ey.3.md) · **Assignee:** `bob-cli-ey.3.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ey.3` · **Assignee:** `bob-cli-ey.3.1.1` · **Size:** medium
 **Created:** 2026-10-31 23:32:59 EDT · **Closed:** 2026-10-31 23:58:20 EDT
 **Plan:** [202610/mac\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_directives.md)
 
@@ -39,6 +39,6 @@ wire-fixtures: add grammar, initial_selection, directive spans and candidates, a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ey.3.1.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ey.3.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ey.3.1.1/README.md
 
 <!-- sase:referenced-by:end -->

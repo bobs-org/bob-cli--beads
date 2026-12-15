@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.6.1](bob-cli-dm.6.1.md) / bob-cli-dm.6.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.md) · **Assignee:** `bob-cli-dm.6.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.6` · **Assignee:** `bob-cli-dm.6.1.1` · **Size:** medium
 **Created:** 2026-10-28 20:08:12 EDT · **Closed:** 2026-10-28 20:23:37 EDT
 **Plan:** [202610/task\_theme\_link\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_link_picker.md)
 
@@ -40,9 +40,11 @@ suggestion-model: add task context and the synchronous suggestion snapshot to bo
 | read-by | [agent:bob-cli-dm.6.1.1][1] | Need the phase scope and design file | 4 |
 | read-by | [agent:bob-cli-dm.6.1.2][2] | check phase 1 completion | 1 |
 | read-by | [agent:bob-cli-dm.6.1.land--3][3] | Need child phase 1 notes and close state before dm.6.1 closeout | 1 |
+| read-by | [agent:bob-cli-dm.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.6.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.6.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.6.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.6.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dm.6.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

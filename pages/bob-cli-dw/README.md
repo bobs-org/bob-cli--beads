@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/backlog_batch_b6.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/backlog_batch_b6.md
 
@@ -37,8 +37,8 @@ Resolve bob-cli-dt, bob-cli-dv, bob-cli-dr, bob-cli-ca, and bob-cli-dj with repr
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-dw.1](bob-cli-dw.1.md) | Expose RecoveryAssessment for failed-close snapshot imports | ✓ closed | small | 2026-10-28 | 1 | 0 |
-| [bob-cli-dw.2](bob-cli-dw.2.md) | Make the LSP store identity-lock wait test contend deterministically | ✓ closed | small | 2026-10-28 | 1 | 0 |
+| [bob-cli-dw.1](bob-cli-dw.1.md) | Expose RecoveryAssessment for failed-close snapshot imports | ✓ closed | small | 2026-10-28 | 0 | 0 |
+| [bob-cli-dw.2](bob-cli-dw.2.md) | Make the LSP store identity-lock wait test contend deterministically | ✓ closed | small | 2026-10-28 | 0 | 0 |
 | [bob-cli-dw.3](bob-cli-dw.3.md) | Restore the unconfigured-theme caret-underline XCTests on macOS CI | ✓ closed | large | 2026-10-28 | 1 | 0 |
 | [bob-cli-dw.4](bob-cli-dw.4.md) | Retune the capture\_related paired lib perf gates after post-fix recurrence | ✓ closed | small | 2026-10-28 | 1 | 1 |
 | [bob-cli-dw.5](bob-cli-dw.5.md) | Stop claiming Cancel-row and reconcile apply the same canceled-link cleanup | ✓ closed | small | 2026-10-28 | 1 | 1 |
@@ -64,8 +64,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-dw.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.1/README.md) | [bob-cli-dw.1](bob-cli-dw.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-dw.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.2/README.md) | [bob-cli-dw.2](bob-cli-dw.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-dw.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dw.3.md) | [bob-cli-dw.3](bob-cli-dw.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-dw.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.4/README.md) | [bob-cli-dw.4](bob-cli-dw.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-dw.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dw.5.md) | [bob-cli-dw.5](bob-cli-dw.5.md) | 1 |
@@ -87,8 +85,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dw.2][1] | Need epic DECISIONS and plan context | 1 |
 | read-by | [agent:bob-cli-dw.5--1][2] | Need epic DECISIONS and whether capture_related flake is tracked | 1 |
+| read-by | [agent:bob-cli-dw.land][3] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dw.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dw.land/README.md
 
 <!-- sase:referenced-by:end -->

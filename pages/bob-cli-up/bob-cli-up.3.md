@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-up](README.md) / bob-cli-up.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.hu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.hu.md) · **Assignee:** `bob-cli-up.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.hu` · **Assignee:** `bob-cli-up.3` · **Size:** medium
 **Created:** 2026-12-05 18:29:40 EST · **Closed:** 2026-12-05 23:12:18 EST
 **Plan:** [202612/printed\_outlines.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/printed_outlines.md)
 
@@ -42,6 +42,6 @@ described_print: give group ledes their own quiet style, print the group field's
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-up.3][1] | check phase notes and remaining work | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-up.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-up.3/README.md
 
 <!-- sase:referenced-by:end -->

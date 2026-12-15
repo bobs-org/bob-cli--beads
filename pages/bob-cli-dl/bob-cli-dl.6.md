@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dl](README.md) / bob-cli-dl.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2r.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2r.linker.w0.md) · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2r.linker.w0` · **Size:** medium
 **Created:** 2026-10-28 08:15:27 EDT · **Closed:** 2026-10-28 11:05:35 EDT
 **Plan:** [202610/relation\_cancel\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/relation_cancel_labels.md)
 
@@ -42,7 +42,7 @@ nav-cancel-cue: add ⊘ cancels row meta and a configured-label overlay, a ⊘-p
 | read-by | [agent:bob-cli-dl.4][1] | Need sibling phase status | 1 |
 | read-by | [agent:bob-cli-dl.6--1][2] | Need the phase scope, notes, and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dl.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dl.6.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dl.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dl.6.md
 
 <!-- sase:referenced-by:end -->

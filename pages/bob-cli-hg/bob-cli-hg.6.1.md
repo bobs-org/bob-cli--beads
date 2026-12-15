@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hg.6](bob-cli-hg.6.md) / bob-cli-hg.6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-hg.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.md) · **Assignee:** `bob-cli-hg.6.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-hg.6` · **Assignee:** `bob-cli-hg.6.1.land`
 **Created:** 2026-11-05 23:47:35 EST · **Closed:** 2026-11-06 06:58:56 EST
 **Plan:** [202611/gmail\_save\_list.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_save_list.md)
 
@@ -17,7 +17,7 @@
 | related | file:explicit:18705a7c72a5c9d067cf6be1 | attached via sase artifact create --bead |
 | related | file:explicit:e7aea0b4b642b917e1e2d9f7 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_save_list.md
 
@@ -75,8 +75,10 @@ The linked Gmail save/list plan is marked status: done. Parent bob-cli-hg.6 has 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-hg.6.1.3][1] | Need the epic decisions governing the save transaction phase | 1 |
 | read-by | [agent:bob-cli-hg.6.1.land--1][2] | Inspect the approved Gmail epic closeout scope, child beads, and recorded decisions | 2 |
+| read-by | [agent:bob-cli-hg.land][3] | Check whether save-failure notes from Bryan were addressed in save landing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-hg.6.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hg.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.6.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hg.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hg.land/README.md
 
 <!-- sase:referenced-by:end -->

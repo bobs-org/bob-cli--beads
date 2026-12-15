@@ -30,12 +30,6 @@ Leave outer epic bob-cli-ft open.
 - **Blocks:** [bob-cli-ft.4](bob-cli-ft.4.md) ✓ · ⧖ 2026-11-02
 - **Blocks:** [bob-cli-ft.7](bob-cli-ft.7.md) ✓ · ⧖ 2026-11-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ft.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ft.3.md) | [bob-cli-ft.3](bob-cli-ft.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

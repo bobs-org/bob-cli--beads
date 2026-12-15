@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ph.8](bob-cli-ph.8.md) / bob-cli-ph.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-ph.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.8.md) · **Assignee:** `bob-cli-ph.8.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-ph.8` · **Assignee:** `bob-cli-ph.8.1.land`
 **Created:** 2026-11-25 20:55:59 EST · **Closed:** 2026-11-26 06:37:25 EST
 **Plan:** [202611/finish\_mac\_true\_case\_drawers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_mac_true_case_drawers.md)
 
@@ -58,8 +58,8 @@ Bob Mac Capture builds green again, draws Bob-annotated drawer headers as a tray
 | read-by | [agent:bob-cli-ph.8.1.land--2][3] | drawer land gate retry follow-up: need bead state and plan refs | 1 |
 | read-by | [agent:bob-cli-ph.8.1.land--4][3] | Land tale: need phase bead status and scope for closures | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.10.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.8.1.1.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ph.8.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ph.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.8.1.1.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.8.1.land.md
 
 <!-- sase:referenced-by:end -->

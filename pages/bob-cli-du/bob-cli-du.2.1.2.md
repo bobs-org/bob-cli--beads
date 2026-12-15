@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-du.2.1](bob-cli-du.2.1.md) / bob-cli-du.2.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-du.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-du.2.md) · **Assignee:** `bob-cli-du.2.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-du.2` · **Assignee:** `bob-cli-du.2.1.2` · **Size:** medium
 **Created:** 2026-10-28 15:26:10 EDT · **Closed:** 2026-10-28 16:22:56 EDT
 **Plan:** [202610/complete\_label\_capture.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/complete_label_capture.md)
 
@@ -40,6 +40,6 @@ shared-completion: extract complete_existing_task from the whole-item ! adapter,
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-du.2.1.2][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-du.2.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-du.2.1.2/README.md
 
 <!-- sase:referenced-by:end -->

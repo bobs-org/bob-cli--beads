@@ -21,12 +21,6 @@ glossary-drift: Resolve bob-cli-mz by regenerating the glossary and passing the 
 
 - **Blocks:** [bob-cli-n5.2](bob-cli-n5.2.md) ✓ · ⧖ 2026-11-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-n5.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.1/README.md) | [bob-cli-n5.1](bob-cli-n5.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -34,7 +28,9 @@ glossary-drift: Resolve bob-cli-mz by regenerating the glossary and passing the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-n5.5][1] | Check phase bead status precedent | 1 |
+| read-by | [agent:bob-cli-n5.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-n5.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n5.land.md
 
 <!-- sase:referenced-by:end -->

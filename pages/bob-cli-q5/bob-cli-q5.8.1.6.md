@@ -30,9 +30,3 @@ Finish bob-cli-q5.8.1 by making the landed Mac wake notice compile, verify every
 [2026-11-28T14:27:24Z · bob-cli-q5.9.1.7] REPAIR EPIC LAND (notice-land, 2026-11-28). All five child phases are closed. Repair work and evidence are recorded across commits 9af75ccb (runtime verification), f3975629 (HUD contract), e443aa40 (records/docs), and acceptance source 84506599; the probe SHA exact-SHA CI run 46100086357 passed. Earlier phase gates include 45932873351, 45948302176, and 45957005662. The final harness/docs-only commit is 5bda4cc3; current-checkout just docs-check passed all implemented gates (449 passed, 1 skipped) and just check-scripts passed (43 checks). No worktree changes were produced. Untriaged follow-ups were copied to notice-land with source bead/note citations.
 
 [2026-11-28T14:27:29Z · bob-cli-q5.9.1.7] All repair child phases closed; commits, exact-SHA CI, docs gate, and shell-script gate recorded; follow-ups carried to notice-land.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.8.1.6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q5.8.1.6.land/README.md) | [bob-cli-q5.8.1.6](bob-cli-q5.8.1.6.md) | 0 |

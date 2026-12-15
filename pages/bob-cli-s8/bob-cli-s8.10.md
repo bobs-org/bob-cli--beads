@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8](README.md) / bob-cli-s8.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6u.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6u.linker.w0.md) · **Assignee:** `bob-cli-s8.10` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6u.linker.w0` · **Assignee:** `bob-cli-s8.10` · **Size:** large
 **Created:** 2026-11-30 04:07:07 EST · **Closed:** 2026-11-30 19:19:28 EST
 **Plan:** [202611/gap\_time.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gap_time.md)
 
@@ -17,7 +17,7 @@
 | related | file:explicit:c60b84354d9233c3c309d799 | attached via sase artifact create --bead |
 | related | file:explicit:ecb38c88aee15211c21c0516 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -61,7 +61,9 @@ mac-day-ribbon: decode day_span, draw one fixed ribbon row under the title with 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s8.10--1][1] | continuing day ribbon follow-up: need status and remaining plan | 1 |
 | read-by | [agent:bob-cli-s8.10--2][1] | check bead status continuing s8.10 | 1 |
+| read-by | [agent:bob-cli-s8.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.10.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s8.10.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.land/README.md
 
 <!-- sase:referenced-by:end -->

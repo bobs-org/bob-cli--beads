@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s8.3.1](bob-cli-s8.3.1.md) / bob-cli-s8.3.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-s8.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s8.3.md) · **Assignee:** `bob-cli-s8.3.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-s8.3` · **Assignee:** `bob-cli-s8.3.1.4` · **Size:** medium
 **Created:** 2026-11-30 06:42:08 EST · **Closed:** 2026-11-30 14:50:55 EST
 **Plan:** [202611/clock\_pin\_fills.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/clock_pin_fills.md)
 
@@ -46,7 +46,7 @@ fill-token-contract: add day_span fill and open_hint fields, prove every emitted
 | read-by | [agent:bob-cli-s8.3.1.3][1] | Check phase notes for prior work and sibling state | 1 |
 | read-by | [agent:bob-cli-s8.3.1.4][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s8.3.1.4/README.md
 
 <!-- sase:referenced-by:end -->

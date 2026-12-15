@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-wm](README.md) / bob-cli-wm.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8w.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8w.plan.md) · **Assignee:** `bob-cli-wm.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8w.plan` · **Assignee:** `bob-cli-wm.4` · **Size:** medium
 **Created:** 2026-12-10 09:09:12 EST · **Closed:** 2026-12-10 15:35:20 EST
 **Plan:** [202612/task\_home\_route\_scopes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_home_route_scopes_1.md)
 
@@ -26,18 +26,6 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 - **Depends on:** [bob-cli-wm.2](bob-cli-wm.2.md) ✓ · ⧖ 2026-12-10
 - **Blocks:** [bob-cli-wm.5](bob-cli-wm.5.md) ✓ · ⧖ 2026-12-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-wm.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md) | [bob-cli-wm.4](bob-cli-wm.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@18f8b44`](https://github.com/bobs-org/bob-mac-capture/commit/18f8b442c92bda45d6653b20b965cdd05aac6c9a) | feat(capture): present task-home route-scope menus with crumbs, summaries, and hints | [bob-cli-wm.4](bob-cli-wm.4.md) | 2026-12-10 15:36:14 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -46,8 +34,10 @@ mac-home-rows: after bob-cli-we.5 and we.6 land, bob-mac-capture decodes the new
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-we.6][1] | Check sibling Mac phase scope to avoid conflicting route-row presentation changes | 1 |
 | read-by | [agent:bob-cli-wm.4][2] | Check for notes from earlier agents on this phase | 3 |
+| read-by | [agent:bob-cli-wm.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-we.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wm.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-we.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wm.land/README.md
 
 <!-- sase:referenced-by:end -->

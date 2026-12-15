@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fc](README.md) / bob-cli-fc.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c0.md) · **Assignee:** `bob-cli-fc.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c0` · **Assignee:** `bob-cli-fc.1` · **Size:** medium
 **Created:** 2026-11-01 12:53:08 EST · **Closed:** 2026-11-01 14:37:21 EST
 **Plan:** [202611/capture\_drawer\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_drawer_bullets.md)
 
@@ -42,8 +42,10 @@ drawer-bullets: make a first-level bullet's leading `#` a drawer shortcut instea
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fc.1][1] | Confirm closed status before final declaration | 4 |
 | read-by | [agent:bob-cli-fc.4--2][2] | Confirm the existing task tracking the planned third-level authored bullet grammar follow-up | 1 |
+| read-by | [agent:bob-cli-q8.3][3] | Check whether drawer-bullets search-smoke coverage is already tracked | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fc.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fc.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fc.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fc.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.3/README.md
 
 <!-- sase:referenced-by:end -->

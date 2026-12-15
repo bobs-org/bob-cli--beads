@@ -22,9 +22,3 @@ rollout: add the stage lists to the chezmoi-managed bob config, tag the existing
 - **Depends on:** [bob-cli-ho.3](bob-cli-ho.3.md) ✓ · ⧖ 2026-11-05
 - **Depends on:** [bob-cli-ho.4](bob-cli-ho.4.md) ✓ · ⧖ 2026-11-05
 - **Depends on:** [bob-cli-ho.5](bob-cli-ho.5.md) ✓ · ⧖ 2026-11-05
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ho.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ho.6/README.md) | [bob-cli-ho.6](bob-cli-ho.6.md) | 0 |

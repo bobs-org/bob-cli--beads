@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-hc](README.md) / bob-cli-hc.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.3c.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.3c.linker.w0.md) · **Assignee:** `bob-cli-hc.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.3c.linker.w0` · **Assignee:** `bob-cli-hc.2` · **Size:** medium
 **Created:** 2026-11-05 10:03:53 EST · **Closed:** 2026-11-05 12:16:45 EST
 **Plan:** [202611/offclock\_types.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/offclock_types.md)
 
@@ -42,7 +42,7 @@ clock-surfaces: give the `bob gcal list` probe line `[type:: MEET]` so preview m
 | read-by | [agent:bob-cli-hc.2--1][1] | Verify the assigned phase close completed after the green gate and empty epic-symbol check | 1 |
 | read-by | [agent:bob-cli-hc.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hc.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-hc.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hc.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hc.land/README.md
 
 <!-- sase:referenced-by:end -->

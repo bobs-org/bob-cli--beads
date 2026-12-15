@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fc](README.md) / bob-cli-fc.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c0.md) · **Assignee:** `bob-cli-fc.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c0` · **Assignee:** `bob-cli-fc.3` · **Size:** medium
 **Created:** 2026-11-01 12:53:08 EST · **Closed:** 2026-11-01 20:53:14 EST
 **Plan:** [202611/capture\_drawer\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_drawer_bullets.md)
 
@@ -44,6 +44,6 @@ bullet-menu: open the drawer completion menu at a first-level bullet's `#`, repl
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fc.3][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fc.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fc.3/README.md
 
 <!-- sase:referenced-by:end -->

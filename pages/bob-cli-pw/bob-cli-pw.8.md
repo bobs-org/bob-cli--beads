@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-pw](README.md) / bob-cli-pw.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.65.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.65.linker.w0.md) · **Assignee:** `bob-cli-pw.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.65.linker.w0` · **Assignee:** `bob-cli-pw.8` · **Size:** large
 **Created:** 2026-11-24 10:38:47 EST · **Closed:** 2026-11-25 07:27:33 EST
 **Plan:** [202611/meeting\_notes\_event\_refs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/meeting_notes_event_refs.md)
 
@@ -23,12 +23,6 @@ Green macOS snapshot: https://github.com/bobs-org/bob-mac-capture/actions/runs/4
 
 - **Depends on:** [bob-cli-pw.5](bob-cli-pw.5.md) ✓ · ⧖ 2026-11-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.bob-cli-pw.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.md) | [bob-cli-pw.8](bob-cli-pw.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -37,6 +31,6 @@ Green macOS snapshot: https://github.com/bobs-org/bob-mac-capture/actions/runs/4
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-pw.8.1.land--3][1] | Need parent phase status, children, and notes before closeout of pw.8.1 | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-pw.8.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-pw.8.1.land.md
 
 <!-- sase:referenced-by:end -->

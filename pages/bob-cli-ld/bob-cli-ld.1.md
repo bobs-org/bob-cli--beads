@@ -39,8 +39,10 @@ catalog-guards: add the PROJECTS RegionSpec and make every generated catalog hea
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.1][1] | Confirm the assigned phase is closed after implementation and verification | 5 |
+| read-by | [agent:1cd--code][1] | Triage all phase follow-up notes in the approved finish plan | 2 |
+| read-by | [agent:bob-cli-ld.1][2] | Confirm the assigned phase is closed after implementation and verification | 5 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lr](README.md) / bob-cli-lr.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.4q.linker.w1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.4q.linker.w1.md) · **Assignee:** `bob-cli-lr.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.4q.linker.w1` · **Assignee:** `bob-cli-lr.2` · **Size:** medium
 **Created:** 2026-11-15 12:24:27 EST · **Closed:** 2026-11-15 13:58:29 EST
 **Plan:** [202611/gcal\_calendar\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gcal_calendar_marks.md)
 
@@ -41,7 +41,9 @@ marked-rows: render the mark at the front of the Google-owned title span through
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lr.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-lr.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-lr.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lr.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-lr.land/README.md
 
 <!-- sase:referenced-by:end -->

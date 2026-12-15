@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_triage_t2.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/backlog_triage_t2.md
 
@@ -95,9 +95,13 @@ flowchart TD
 | read-by | [agent:bob-cli-my.2][1] | Need epic scope and decisions for phase work | 1 |
 | read-by | [agent:bob-cli-my.3][2] | epic context | 1 |
 | read-by | [agent:bob-cli-my.4][3] | Need the epic DECISIONS and completion requirements for phase clobber-evidence | 2 |
+| read-by | [agent:bob-cli-my.land][4] | Need the parent link | 3 |
+| read-by | [agent:bob-cli-n5.land][5] | Need the T2 lander's re-triage summary and chain selection rationale to continue the chain | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-my.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-my.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-my.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-my.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-n5.land.md
 
 <!-- sase:referenced-by:end -->

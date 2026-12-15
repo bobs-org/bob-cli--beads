@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-q6](README.md) / bob-cli-q6.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1g2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1g2.md) · **Assignee:** `bob-cli-q6.4` · **Size:** medium
-**Created:** 2026-11-25 12:49:32 EST
+**Created:** 2026-11-25 12:49:32 EST · **Closed:** 2026-11-26 08:34:46 EST
 **Plan:** [202611/bank\_property\_card\_fold.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_property_card_fold.md)
 
 <!-- sase:links:start -->
@@ -17,7 +17,7 @@
 | related | file:explicit:584357fd5217b2cf25553314 | attached via sase artifact create --bead |
 | related | file:explicit:8cb18931c93e107b0e3fe289 | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -31,10 +31,17 @@ bank-takeover: spike bank.md YAML parity in real Obsidian, add bank to the 240q 
 
 [2026-11-25T23:05:55Z · bob-cli-q6.4] PROPOSED FOLLOW-UP: Investigate the 8 unrelated Navigation Hotkeys unit failures exposed after rebuilding its unchanged source fragments: six task-move history/runtime tests, the routed Alt+N due inbox-row test, and splitRequirementCarry guarded Undo. This full unit run had 9676 passes and 8 failures; the performance stage passed. Related prior carry implementation coverage is bob-cli-on.11.1.4.
 
+[2026-11-26T08:32:09Z · bob-cli-q6.4] RECOVERY COORDINATION: Confirmed q6.4 implementation and approved glossary corrections already landed (bob-cli 1ca74ece; plugin fixes through dc6c76f4, now at e82bd932). Fresh six-suite focused run passes 150/150: bank setup/title, frontmatter ownership, capability routing, home host, and takeover offline wrapper. No epic-symbol entries. Latest real acceptance remains NO-GO, and the already-running child epic bob-cli-pl.9.1.2.1 now owns the overlapping Bank/Area probe, mount/foot, editor, and Bank-only acceptance repairs; its phase bob-cli-pl.9.1.2.1.4 provides the required retained proof and deployment. Waiting on that phase avoids a duplicate child epic and concurrent edits to its source. After it completes, inspect its Bank matrix against q6.4 requirements, finish any uncovered denied-context/focus checks, update only the two authorized glossary strands if the accepted Area/Bank split requires it, reconcile q6.4 docs without conflicting with pl.9.1.4, and close only q6.4 after epic-symbols. Keep q6.4 in progress until that evidence exists.
+
+[2026-11-26T08:33:10Z · bob-cli-q6.4] ACCEPTANCE GAP: Prior r4 report (/tmp/bob-cli-q6-4-frontmatter-takeover-final-20261126-r4.json) shows bank-vim-k-gg-live failing only cursor placement: target 205, actual 456, actualOwned true, native container inert and hidden. Current runner still calls setCursor(main, 10, 0), which is inside the bank fixture YAML; the body starts after its closing fence. When reviewing the recovery Bank profile, verify it positions the cursor on visible body text and then exercises real gg/k/Up with focus evidence, rather than requiring placement inside hidden Properties. Do not weaken the ownership gate or cursor assertions. Existing recovery phase bob-cli-pl.9.1.2.1.1 owns the harness; no competing edit made here.
+
+[2026-11-26T08:33:36Z · bob-cli-q6.4] VERIFICATION: npm run build:check passed for all nine fragmented plugins at bob-plugins e82bd932. Both workspace checkouts remain clean; no new source, generated files, docs, or memory changes in this coordination turn. Dependency added to bob-cli-pl.9.1.2.1.4 for the already-running Bank acceptance/deployment recovery.
+
 ## Dependencies
 
+- **Depends on:** [bob-cli-pl.9.1.2.1.4](../bob-cli-pl/bob-cli-pl.9.1.2.1.4.md) ✓ · ⧖ 2026-11-26
 - **Depends on:** [bob-cli-q6.3](bob-cli-q6.3.md) ✓ · ⧖ 2026-11-25
-- **Blocks:** [bob-cli-q6.6](bob-cli-q6.6.md) ◐ · ⧖ 2026-11-25
+- **Blocks:** [bob-cli-q6.6](bob-cli-q6.6.md) ✓ · ⧖ 2026-11-25
 
 ## Agents
 
@@ -66,8 +73,16 @@ bank-takeover: spike bank.md YAML parity in real Obsidian, add bank to the 240q 
 | read-by | [agent:bob-cli-q6.4--6][2] | Review assigned q6.4 acceptance scope and required close conditions | 1 |
 | read-by | [agent:bob-cli-q6.4--7][2] | Need q6.4 scope and close criteria before resolving acceptance entries | 1 |
 | read-by | [agent:bob-cli-q6.4--8][2] | Review q6.4 acceptance scope and prior phase evidence before classification | 1 |
+| read-by | [agent:research.6h.cdx][3] | Check bank takeover completion evidence | 2 |
+| read-by | [agent:research.6h.cld][4] | Find what q6 bank takeover/polish work landed before cancel | 2 |
+| read-by | [agent:research.6h.gem][5] | Audit landed vs unfinished work for canceled epics pl and q6 | 1 |
+| read-by | [agent:research.6h.grk][6] | Need q6.4 close resolution and leftover acceptance work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ph.7.1.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q6.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6h.grk/README.md
 
 <!-- sase:referenced-by:end -->

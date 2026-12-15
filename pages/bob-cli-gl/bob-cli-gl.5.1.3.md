@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gl.5.1](bob-cli-gl.5.1.md) / bob-cli-gl.5.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-gl.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gl.5.md) · **Assignee:** `bob-cli-gl.5.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-gl.5` · **Assignee:** `bob-cli-gl.5.1.3` · **Size:** medium
 **Created:** 2026-11-03 16:14:54 EST · **Closed:** 2026-11-03 20:22:51 EST
 **Plan:** [202611/capture\_move\_execution.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_move_execution.md)
 
@@ -44,7 +44,9 @@ move_presentation: Add human move output and the no-move discoverability hint, r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gl.5.1.3--1][1] | Verify the docs follow-up and warm dry-run evidence are recorded before closing | 4 |
+| read-by | [agent:bob-cli-gl.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gl.5.1.3.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gl.5.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gl.land/README.md
 
 <!-- sase:referenced-by:end -->

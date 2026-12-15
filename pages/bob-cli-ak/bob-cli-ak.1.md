@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ak](README.md) / bob-cli-ak.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.28.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.28.linker.w0.md) · **Assignee:** `bob-cli-ak.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.28.linker.w0` · **Assignee:** `bob-cli-ak.1` · **Size:** medium
 **Created:** 2026-10-21 08:49:59 EDT · **Closed:** 2026-10-21 09:18:53 EDT
 **Plan:** [202610/gtd\_checklist\_glyphs\_and\_recurrence\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gtd_checklist_glyphs_and_recurrence_marks.md)
 
@@ -42,6 +42,6 @@ checklist-glyphs: render a canonical, conflict-free `#task #gtd #pre|#post` run 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ak.1--1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ak.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ak.1.md
 
 <!-- sase:referenced-by:end -->

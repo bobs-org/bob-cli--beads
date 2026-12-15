@@ -44,7 +44,9 @@ mac-file-under: open a File under picker for a bare URL, insert the chosen @rout
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-5y.12--1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.8t.cld][2] | See what Mac capture already does to ask where a captured link belongs | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-5y.12.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.8t.cld/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-lk.3.1](bob-cli-lk.3.1.md) / bob-cli-lk.3.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-lk.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.md) · **Assignee:** `bob-cli-lk.3.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-lk.3` · **Assignee:** `bob-cli-lk.3.1.4` · **Size:** medium
 **Created:** 2026-11-14 14:00:56 EST · **Closed:** 2026-11-14 19:48:30 EST
 **Plan:** [202611/gmail\_closed\_reply\_reopen.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/gmail_closed_reply_reopen.md)
 
@@ -43,6 +43,6 @@ reopen-contract: finish the additive reopened watch row and reason, quiet human 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-lk.3.1.4--1][1] | Need phase scope and status after monitor check failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-lk.3.1.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-lk.3.1.4.md
 
 <!-- sase:referenced-by:end -->

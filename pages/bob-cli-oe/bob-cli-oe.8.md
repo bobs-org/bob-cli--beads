@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe](README.md) / bob-cli-oe.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-oe.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.land.md) · **Assignee:** `bob-cli-oe.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-oe.land` · **Assignee:** `bob-cli-oe.8.land`
 **Created:** 2026-11-20 21:39:28 EST · **Closed:** 2026-11-21 09:53:28 EST
 **Plan:** [202611/successor\_jump\_repairs.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_repairs.md)
 
@@ -72,6 +72,6 @@ Follow-ups: epic note #1 checklist park is already fixed by 767a5970. oc/km/io c
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.8.2][1] | Check repair epic decisions and prior work notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oe.8.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oe.8.2/README.md
 
 <!-- sase:referenced-by:end -->

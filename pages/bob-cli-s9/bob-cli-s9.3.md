@@ -21,6 +21,19 @@ mac-dotfiles: in chezmoi, set the vault-sync LaunchAgent cadence per the sync_in
 
 - **Blocks:** [bob-cli-s9.18](bob-cli-s9.18.md) ✓ · ⧖ 2026-11-30
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-s9.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-s9.3/README.md) | [bob-cli-s9.3](bob-cli-s9.3.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@7480755`](https://github.com/bbugyi200/dotfiles/commit/748075559141730e6f6a64a317649bbad7ed225e) | feat(mac-sync): add reload support and SSH multiplexing | [bob-cli-s9.3](bob-cli-s9.3.md) | 2026-11-30 10:46:25 EST |
+| chezmoi | [`chezmoi@2d83acd`](https://github.com/bbugyi200/dotfiles/commit/2d83acdd6cc292f2e2f7803136ac04b224e8b2b2) | fix(mac-sync): harden ping handoff, bob task env, and SSH multiplexing | [bob-cli-s9.3](bob-cli-s9.3.md) | 2026-11-30 11:22:18 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

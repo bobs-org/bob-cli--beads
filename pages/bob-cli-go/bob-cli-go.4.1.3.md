@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-go.4.1](bob-cli-go.4.1.md) / bob-cli-go.4.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-go.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.md) · **Assignee:** `bob-cli-go.4.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-go.4` · **Assignee:** `bob-cli-go.4.1.3` · **Size:** medium
 **Created:** 2026-11-03 18:14:56 EST · **Closed:** 2026-11-03 22:18:47 EST
 **Plan:** [202611/task\_merge\_engine.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/task_merge_engine.md)
 
@@ -44,12 +44,13 @@ integration: complete plan_task_merge with ledger-slot offers, explicit selectio
 | read-by | [agent:bob-cli-gl.5.1.3--1][1] | Check whether the in-progress task-merge planner integration is expected to consume prepare_task_merge | 1 |
 | read-by | [agent:bob-cli-go.4.1.3--4][2] | Need the current phase scope, design, and recorded progress before closure | 1 |
 | read-by | [agent:bob-cli-go.4.1.land][3] | Need the child scope and notes | 1 |
-| read-by | [agent:bob-cli-go.4.1.land--1][3] | Recheck ledger offer and planner contract scope and notes before parent epic closeout | 1 |
-| read-by | [agent:bob-cli-go.6][4] | Need to cite the existing task tracking the docs strand front matter failure | 1 |
+| read-by | [agent:bob-cli-go.4.1.land--1][4] | Recheck ledger offer and planner contract scope and notes before parent epic closeout | 1 |
+| read-by | [agent:bob-cli-go.6][5] | Need to cite the existing task tracking the docs strand front matter failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-gl.5.1.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.3.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-go.4.1.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-go.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gl.5.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.4.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-go.4.1.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-go.6/README.md
 
 <!-- sase:referenced-by:end -->

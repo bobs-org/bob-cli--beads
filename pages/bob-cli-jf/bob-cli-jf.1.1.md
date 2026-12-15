@@ -16,6 +16,8 @@
 | related | file:explicit:56505b5871a0c00d9ec89aa2 | attached via sase artifact create --bead |
 | related | file:explicit:9c06ef579a77645b1ef8134e | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -47,8 +49,14 @@ BAD 9a0bb25c4b55b547a6d92c35c93017471e74feff and the accidental bob-cli history 
 
 … and 604 more characters
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-jf.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-jf.1.1.md) | [bob-cli-jf.1.1](bob-cli-jf.1.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-jf.1.land][1] | Need the child scope and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-jf.1.land/README.md
+
+<!-- sase:referenced-by:end -->

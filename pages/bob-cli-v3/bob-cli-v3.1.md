@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-v3](README.md) / bob-cli-v3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.84.final.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.84.final.w0.md) · **Assignee:** `bob-cli-v3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.84.final.w0` · **Assignee:** `bob-cli-v3.1` · **Size:** medium
 **Created:** 2026-12-06 13:55:53 EST · **Closed:** 2026-12-06 16:02:52 EST
 **Plan:** [202612/empty\_gap\_bullets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/empty_gap_bullets.md)
 
@@ -43,6 +43,6 @@ empty-rows: parse `- **HHMM**` as a pin-only Empty row, classify it in the join 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-v3.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-v3.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-v3.1/README.md
 
 <!-- sase:referenced-by:end -->

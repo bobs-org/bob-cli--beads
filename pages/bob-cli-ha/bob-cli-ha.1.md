@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ha](README.md) / bob-cli-ha.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.cf](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.cf.md) · **Assignee:** `bob-cli-ha.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.cf` · **Assignee:** `bob-cli-ha.1` · **Size:** medium
 **Created:** 2026-11-05 05:23:38 EST · **Closed:** 2026-11-05 08:11:39 EST
 **Plan:** [202611/glued\_start\_timing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/glued_start_timing.md)
 
@@ -41,6 +41,6 @@ start-grammar: new bare-name rule, glued start lexer with retired-spelling teach
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ha.1--2][1] | Need the phase scope, design file, notes, and current completion state after verification | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ha.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ha.1.md
 
 <!-- sase:referenced-by:end -->

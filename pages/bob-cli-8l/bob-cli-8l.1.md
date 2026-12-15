@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8l](README.md) / bob-cli-8l.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.85](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.85.md) · **Assignee:** `bob-cli-8l.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.85` · **Assignee:** `bob-cli-8l.1` · **Size:** medium
 **Created:** 2026-10-16 14:11:30 EDT · **Closed:** 2026-10-16 14:20:00 EDT
 **Plan:** [202610/highlights\_tab\_close.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/highlights_tab_close.md)
 
@@ -40,6 +40,6 @@ close-core: pure Foundation additions to RefsCore. They add the close result and
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8l.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8l.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8l.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-fb
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bz.md) · **Assignee:** `bob-cli-fb.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bz` · **Assignee:** `bob-cli-fb.land`
 **Created:** 2026-11-01 12:29:36 EST · **Closed:** 2026-11-01 23:52:15 EST
 **Plan:** [202611/leaf\_project\_keep\_moving\_offers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/leaf_project_keep_moving_offers.md)
 
@@ -45,7 +45,7 @@ FIXES FROM THIS TALE: (bob-cli) 'test(keep-moving): count routing and root scans
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-fb.1](bob-cli-fb.1.md) | Contract, glossary, and docs | ✓ closed | medium | 2026-11-01 | 1 | 1 |
-| [bob-cli-fb.2](bob-cli-fb.2.md) | Rust engine and capture reporting | ✓ closed | large | 2026-11-01 | 1 | 0 |
+| [bob-cli-fb.2](bob-cli-fb.2.md) | Rust engine and capture reporting | ✓ closed | large | 2026-11-01 | 0 | 0 |
 | [bob-cli-fb.3](bob-cli-fb.3.md) | Obsidian picker and notice presentation | ✓ closed | medium | 2026-11-01 | 1 | 1 |
 | [bob-cli-fb.4](bob-cli-fb.4.md) | Obsidian cycler engine | ✓ closed | large | 2026-11-01 | 1 | 2 |
 | [bob-cli-fb.5](bob-cli-fb.5.md) | Bob Mac Capture presentation | ✓ closed | medium | 2026-11-01 | 1 | 1 |
@@ -87,7 +87,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-fb.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.1/README.md) | [bob-cli-fb.1](bob-cli-fb.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-fb.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.md) | [bob-cli-fb.2](bob-cli-fb.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-fb.2.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.1.1.md) | [bob-cli-fb.2.1.1](bob-cli-fb.2.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-fb.2.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.2.1.2/README.md) | [bob-cli-fb.2.1.2](bob-cli-fb.2.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-fb.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.2.1.3/README.md) | [bob-cli-fb.2.1.3](bob-cli-fb.2.1.3.md) | 1 |
@@ -125,8 +124,8 @@ flowchart TD
 | read-by | [agent:bob-cli-fb.2.1.land--1][2] | Verify epic left open for land agent | 2 |
 | read-by | [agent:research.5m.final][3] | Check keep-moving rollout state (Mac/plugin phases) since starts-after would add a fifth successor group on the same surfaces | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-fb.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fb.2.1.land.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.5m.final/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-fb.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fb.2.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.5m.final/README.md
 
 <!-- sase:referenced-by:end -->

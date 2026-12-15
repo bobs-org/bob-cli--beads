@@ -42,8 +42,11 @@ mac-modifier-alias-escapes: generalize the reply-keyed equals-gesture arm to `.`
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j6.2--1][1] | Need phase scope, design, DECISIONS, and prior remaining work | 2 |
 | read-by | [agent:bob-cli-j6.land--1][2] | Re-read the closed Mac phase including every note before closing its parent | 1 |
+| read-by | [agent:bob-cli-j6.land--2][2] | Re-read phase 2 and its notes before closing the epic | 1 |
+| read-by | [agent:bob-cli-j9.4][3] | Need exact landed ampersand and asterisk restore arms for picker-tip hit withdrawal | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j6.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-j6.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j9.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -40,7 +40,9 @@ writers: Stop recovering residents when a project is canceled (flip the locked t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ux.5][1] | Reconfirm the approved decision rationale and phase scope for the authorized project-cancel record | 2 |
+| read-by | [agent:bob-cli-ux.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ux.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq](README.md) / bob-cli-qq.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6m.linker.w0.md) · **Assignee:** `bob-cli-qq.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6m.linker.w0` · **Assignee:** `bob-cli-qq.6` · **Size:** medium
 **Created:** 2026-11-26 16:09:02 EST · **Closed:** 2026-11-26 21:31:32 EST
 **Plan:** [202611/property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/property_card_cabinets.md)
 
@@ -39,10 +39,12 @@ host-cabinets: register providers for the four owner catalogs. Each renders the 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-qq.6][1] | Need the phase scope, design file, decisions, and prior phase notes before completing assigned work | 2 |
-| read-by | [agent:bob-cli-qq.7][2] | list epic children statuses | 3 |
+| read-by | [agent:bob-cli-qq.10.land][1] | Parent qq landing: review phase notes and PROPOSED FOLLOW-UPs | 1 |
+| read-by | [agent:bob-cli-qq.6][2] | Need the phase scope, design file, decisions, and prior phase notes before completing assigned work | 2 |
+| read-by | [agent:bob-cli-qq.7][3] | list epic children statuses | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.7/README.md
 
 <!-- sase:referenced-by:end -->

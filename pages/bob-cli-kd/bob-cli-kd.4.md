@@ -24,12 +24,6 @@ bank-import: parse Wells Fargo QFX (OFX 1.x SGML and 2.x XML) plus one CSV profi
 - **Depends on:** [bob-cli-kd.3](bob-cli-kd.3.md) ✓ · ⧖ 2026-11-11
 - **Blocks:** [bob-cli-kd.5](bob-cli-kd.5.md) ✓ · ⧖ 2026-11-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-kd.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.4.md) | [bob-cli-kd.4](bob-cli-kd.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,23 +33,25 @@ bank-import: parse Wells Fargo QFX (OFX 1.x SGML and 2.x XML) plus one CSV profi
 | read-by | [agent:bob-cli-kd.4.1.1][1] | Need parent phase DECISIONS that remain final | 1 |
 | read-by | [agent:bob-cli-kd.4.1.4][2] | Need parent epic DECISIONS for docs-ritual phase | 1 |
 | read-by | [agent:bob-cli-kd.4.1.land--1][3] | Verify the just check diagnosis was appended and the phase remains open | 2 |
-| read-by | [agent:de][4] | Check whether the QFX import phase and its repair tale are done before advising this morning's bank pull-in | 1 |
-| read-by | [agent:df--code][5] | Need phase scope and final decisions | 2 |
-| read-by | [agent:research.49.cdx][6] | Separate implemented daily CLI from remaining import, proof, and UI acceptance work | 1 |
-| read-by | [agent:research.49.cld][7] | research: user guide for first-time bank ack and e2e test of bob-cli-kd | 1 |
-| read-by | [agent:research.49.gem][8] | Understand phase 4 import commands | 1 |
-| read-by | [agent:research.49.grk][9] | Need import, balance, and Obsidian child-epic status so the first-run guide does not promise unshipped gestures | 1 |
-| read-by | [agent:research.49.mus][10] | research kd epic phase scope for user guide | 1 |
+| read-by | [agent:bob-cli-kd.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:de][5] | Check whether the QFX import phase and its repair tale are done before advising this morning's bank pull-in | 1 |
+| read-by | [agent:df--code][6] | Need phase scope and final decisions | 2 |
+| read-by | [agent:research.49.cdx][7] | Separate implemented daily CLI from remaining import, proof, and UI acceptance work | 1 |
+| read-by | [agent:research.49.cld][8] | research: user guide for first-time bank ack and e2e test of bob-cli-kd | 1 |
+| read-by | [agent:research.49.gem][9] | Understand phase 4 import commands | 1 |
+| read-by | [agent:research.49.grk][10] | Need import, balance, and Obsidian child-epic status so the first-run guide does not promise unshipped gestures | 1 |
+| read-by | [agent:research.49.mus][11] | research kd epic phase scope for user guide | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.4.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.4.1.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-kd.4.1.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.de.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.df.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cdx/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.grk/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kd.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.de.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.df.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cdx/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.cld/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.gem/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.grk/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.49.mus/README.md
 
 <!-- sase:referenced-by:end -->

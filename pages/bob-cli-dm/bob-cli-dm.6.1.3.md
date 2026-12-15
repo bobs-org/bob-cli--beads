@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.6.1](bob-cli-dm.6.1.md) / bob-cli-dm.6.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.md) · **Assignee:** `bob-cli-dm.6.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.6` · **Assignee:** `bob-cli-dm.6.1.3` · **Size:** medium
 **Created:** 2026-10-28 20:08:12 EDT · **Closed:** 2026-10-28 21:26:10 EDT
 **Plan:** [202610/task\_theme\_link\_picker.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/task_theme_link_picker.md)
 
@@ -39,8 +39,10 @@ guarded-theme-write: revalidate the shown suggestion, apply the shared field wri
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.6.1.3][1] | Need full phase details, notes, and design | 3 |
 | read-by | [agent:bob-cli-dm.6.1.land--3][2] | Need child phase 3 notes and close state before dm.6.1 closeout | 1 |
+| read-by | [agent:bob-cli-dm.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.6.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.6.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.6.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-dm.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

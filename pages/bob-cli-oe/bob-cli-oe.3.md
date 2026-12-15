@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oe](README.md) / bob-cli-oe.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5m.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5m.linker.w0.md) · **Assignee:** `bob-cli-oe.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5m.linker.w0` · **Assignee:** `bob-cli-oe.3` · **Size:** medium
 **Created:** 2026-11-20 17:03:14 EST · **Closed:** 2026-11-20 18:05:45 EST
 **Plan:** [202611/successor\_jump\_pin.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/successor_jump_pin.md)
 
@@ -42,6 +42,6 @@ nav-jump-landing: add nav `api.landOnTask(target)`, which re-finds the task by i
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oe.3][1] | Need the phase scope, design file, notes, and DECISIONS before finishing remaining work | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oe.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oe.3/README.md
 
 <!-- sase:referenced-by:end -->

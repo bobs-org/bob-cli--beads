@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-2b
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.2q.md) · **Assignee:** `bob-cli-2b.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2q` · **Assignee:** `bob-cli-2b.land`
 **Created:** 2026-09-28 10:45:18 EDT · **Closed:** 2026-09-28 12:26:56 EDT
 **Plan:** [202609/bob\_randomize.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202609/bob_randomize.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/bob_randomize.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202609/bob_randomize.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -66,3 +80,15 @@ flowchart TD
 | bob-cli | [`35c6ba4`](https://github.com/bobs-org/bob-cli/commit/35c6ba4a6c21cd684002342d11780a6abe92d189) | docs(randomize): add full contract guide and cross-links | [bob-cli-2b.4](bob-cli-2b.4.md) | 2026-09-28 12:05:56 EDT |
 | bob-cli | [`8487fe2`](https://github.com/bobs-org/bob-cli/commit/8487fe28dba27ad396b135a87c172b4b54a41a39) | fix(randomize): reject unrepresentable until offsets and priority rolls without wrapping | [bob-cli-2b](README.md) | 2026-09-28 12:30:42 EDT |
 | bob-cli--plans | [`bob-cli--plans@dfcd446`](https://github.com/bobs-org/bob-cli--plans/commit/dfcd4462d0324cc32b357bd771cf43c9c65844f6) | docs(plans): mark bob\_randomize epic and date-bounds land complete | [bob-cli-2b](README.md) | 2026-09-28 12:31:04 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-2b.1][1] | Need epic status and sibling phases | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-2b.1/README.md
+
+<!-- sase:referenced-by:end -->

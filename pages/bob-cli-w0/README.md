@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-w0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8k.plan.md) · **Assignee:** `bob-cli-w0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8k.plan` · **Assignee:** `bob-cli-w0.land`
 **Created:** 2026-12-08 11:49:58 EST · **Closed:** 2026-12-08 21:03:05 EST
 **Plan:** [202612/audible\_books\_route.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/audible_books_route.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/audible_books_route.md
 
@@ -35,7 +35,7 @@ An Audible book link given to `bob ref create`, capture, or Keep files one dedup
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-w0.1](bob-cli-w0.1.md) | File Four Thousand Weeks today from authored Markdown | ✓ closed | small | 2026-12-08 | 1 | 0 |
+| [bob-cli-w0.1](bob-cli-w0.1.md) | File Four Thousand Weeks today from authored Markdown | ✓ closed | small | 2026-12-08 | 0 | 0 |
 | [bob-cli-w0.10](bob-cli-w0.10.md) | refs.base books branch, upgrade the filed book, and live smoke | ✓ closed | small | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.2](bob-cli-w0.2.md) | Audible link identity, canonical dedupe, and routing guards | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.3](bob-cli-w0.3.md) | Browserless catalog ladder, chapters, and cover | ✓ closed | medium | 2026-12-08 | 1 | 1 |
@@ -43,8 +43,8 @@ An Audible book link given to `bob ref create`, capture, or Keep files one dedup
 | [bob-cli-w0.5](bob-cli-w0.5.md) | The audiobook route in bob ref create | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.6](bob-cli-w0.6.md) | Capture jobs and Keep file Audible books through the same route | ✓ closed | medium | 2026-12-08 | 1 | 1 |
 | [bob-cli-w0.7](bob-cli-w0.7.md) | bob audible search for canonical book links | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-w0.8](bob-cli-w0.8.md) | Ref Card byline, generalized Listen chip, and Reading Board books | ✓ closed | medium | 2026-12-08 | 1 | 1 |
-| [bob-cli-w0.9](bob-cli-w0.9.md) | Bob Refs shows books with cover, tint, and search words | ✓ closed | small | 2026-12-08 | 1 | 1 |
+| [bob-cli-w0.8](bob-cli-w0.8.md) | Ref Card byline, generalized Listen chip, and Reading Board books | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [bob-cli-w0.9](bob-cli-w0.9.md) | Bob Refs shows books with cover, tint, and search words | ✓ closed | small | 2026-12-08 | 0 | 0 |
 
 ## Lineage
 
@@ -84,7 +84,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-w0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.1/README.md) | [bob-cli-w0.1](bob-cli-w0.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-w0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.10.md) | [bob-cli-w0.10](bob-cli-w0.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md) | [bob-cli-w0.2](bob-cli-w0.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.3/README.md) | [bob-cli-w0.3](bob-cli-w0.3.md) | 1 |
@@ -92,16 +91,12 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.5/README.md) | [bob-cli-w0.5](bob-cli-w0.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.6.md) | [bob-cli-w0.6](bob-cli-w0.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.7/README.md) | [bob-cli-w0.7](bob-cli-w0.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.8/README.md) | [bob-cli-w0.8](bob-cli-w0.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.9.md) | [bob-cli-w0.9](bob-cli-w0.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w0.land.md) | [bob-cli-w0](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@f2e3314`](https://github.com/bobs-org/bob-mac-capture/commit/f2e331482f0a721a5411338a2dca983f716572f9) | feat(refs): present audiobook books in Bob Refs | [bob-cli-w0.9](bob-cli-w0.9.md) | 2026-12-08 12:11:41 EST |
-| bob-plugins | [`bob-plugins@b034a10`](https://github.com/bobs-org/bob-plugins/commit/b034a109895dd3f08d338413094e0293d42a0266) | feat(ref-card): show narrator, runtime, and audio-primary Listen | [bob-cli-w0.8](bob-cli-w0.8.md) | 2026-12-08 12:16:46 EST |
 | bob-cli | [`c511f18`](https://github.com/bobs-org/bob-cli/commit/c511f18fba2d723b5d4188bb0c4620da10c5db15) | feat(web-clip): render audiobook book dossiers | [bob-cli-w0.4](bob-cli-w0.4.md) | 2026-12-08 12:17:57 EST |
 | bob-cli | [`cfc1218`](https://github.com/bobs-org/bob-cli/commit/cfc1218dd06c346945f15dd8c537b6811b588cda) | feat(highlights): add Audible identity layer | [bob-cli-w0.2](bob-cli-w0.2.md) | 2026-12-08 13:17:58 EST |
 | bob-cli | [`191b8c4`](https://github.com/bobs-org/bob-cli/commit/191b8c49448c4058b4240e55596573de6846ff51) | feat(highlights): add Audible book metadata ladder, chapters, and cover | [bob-cli-w0.3](bob-cli-w0.3.md) | 2026-12-08 14:58:39 EST |
@@ -119,7 +114,15 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w0.2][1] | Need epic scope for audible_identity phase | 1 |
+| read-by | [agent:research.6c.cdx][2] | Read Audible epic scope and its linked plan for chapter-project research | 2 |
+| read-by | [agent:research.6c.cld][3] | Context on Audible ref note PDF epic for chapter-task research | 1 |
+| read-by | [agent:research.6c.grk][4] | Need Audible books epic context for book chapter tasks research | 1 |
+| read-by | [agent:research.6c.mus][5] | Research Audible ref PDF epic context for chapter-task design | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w0.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-w0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6c.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6c.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6c.grk/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6c.mus/README.md
 
 <!-- sase:referenced-by:end -->

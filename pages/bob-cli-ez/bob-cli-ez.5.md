@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ez](README.md) / bob-cli-ez.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2y.linker.w0.md) · **Assignee:** `bob-cli-ez.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2y.linker.w0` · **Assignee:** `bob-cli-ez.5` · **Size:** medium
 **Created:** 2026-10-31 13:32:41 EDT · **Closed:** 2026-10-31 15:59:28 EDT
 **Plan:** [202610/gkeep\_footer\_indicator.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gkeep_footer_indicator.md)
 
@@ -45,7 +45,7 @@ keep-indicator-view: add the bob-keep-inbox status-bar item to bob-ledger-tools 
 | read-by | [agent:bob-cli-ez.5][1] | check full scope | 3 |
 | read-by | [agent:bob-cli-ez.6][2] | Check whether its existing notes track the base-tree status-bar fixture failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ez.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-ez.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ez.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ez.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@
 | related | file:explicit:ab5d6c3294bc3abbcfb7bf7b | attached via sase artifact create --bead |
 | related | file:explicit:e79819a22e42975e194405f7 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/artifact_link_copy_skew_path_repairs.md
 
@@ -54,7 +54,9 @@ Preserve earliest provable history across skewed copies and reject unsafe quaran
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-df.2.1.4.3.3.1--3][1] | Need the parent epic decisions governing this phase | 1 |
+| read-by | [agent:bob-cli-df.2.1.4.3.3.land--2][2] | Need landing audit note | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.land.md
 
 <!-- sase:referenced-by:end -->

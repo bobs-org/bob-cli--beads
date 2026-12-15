@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-dm.5.1](bob-cli-dm.5.1.md) / bob-cli-dm.5.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-dm.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-dm.5.md) · **Assignee:** `bob-cli-dm.5.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-dm.5` · **Assignee:** `bob-cli-dm.5.1.3` · **Size:** medium
 **Created:** 2026-10-28 17:46:54 EDT · **Closed:** 2026-10-28 19:07:16 EDT
 **Plan:** [202610/ledger\_task\_theme\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/ledger_task_theme_mirror.md)
 
@@ -38,7 +38,9 @@ task-theme-rendered: reuse the mark model in Reading view, Tasks, and Dataview r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-dm.5.1.3][1] | Need DECISIONS, notes, and whether earlier work landed | 3 |
+| read-by | [agent:bob-cli-dm.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-dm.5.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.5.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-dm.land/README.md
 
 <!-- sase:referenced-by:end -->

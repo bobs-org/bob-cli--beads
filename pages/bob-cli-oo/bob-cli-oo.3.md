@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-oo](README.md) / bob-cli-oo.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.5q.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.5q.linker.w0.md) · **Assignee:** `bob-cli-oo.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.5q.linker.w0` · **Assignee:** `bob-cli-oo.3` · **Size:** small
 **Created:** 2026-11-21 12:07:08 EST · **Closed:** 2026-11-21 15:06:32 EST
 **Plan:** [202611/bank\_row\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/bank_row_notes.md)
 
@@ -50,8 +50,10 @@ Parent epic bob-cli-oo left open.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-oo.3--1][1] | Continue the phase after the monitored plugin test result; need scope, notes, and closeout requirements | 1 |
 | read-by | [agent:bob-cli-oo.4][2] | Check prior phase notes for handoff items to note-stage, including the early glossary edit | 1 |
+| read-by | [agent:bob-cli-oo.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-oo.3.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-oo.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-oo.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-oo.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -21,12 +21,6 @@ ordering-policy: preserve earliest evidence, compare actual instants, and respec
 
 - **Blocks:** [bob-cli-df.2.1.4.2](bob-cli-df.2.1.4.2.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-df.2.1.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.1.md) | [bob-cli-df.2.1.4.1](bob-cli-df.2.1.4.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

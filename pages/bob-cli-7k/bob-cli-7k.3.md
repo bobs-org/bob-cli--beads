@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-7k](README.md) / bob-cli-7k.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.19.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.19.linker.w0.md) · **Assignee:** `bob-cli-7k.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.19.linker.w0` · **Assignee:** `bob-cli-7k.3` · **Size:** medium
 **Created:** 2026-10-14 09:32:31 EDT · **Closed:** 2026-10-14 10:18:46 EDT
 **Plan:** [202610/refs\_ctrl\_y\_copy\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/refs_ctrl_y_copy_card.md)
 
@@ -42,6 +42,6 @@ refs-copy-components: in the app target, add the checked pasteboard write, the s
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-7k.3][1] | Need notes, remaining work, and close-out evidence | 5 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-7k.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-7k.3/README.md
 
 <!-- sase:referenced-by:end -->

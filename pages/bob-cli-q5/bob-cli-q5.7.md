@@ -21,12 +21,6 @@ mac-agenda: decode the additive snoozed/woke_at agenda fields, add a dim Later-t
 - **Depends on:** [bob-cli-q5.3](bob-cli-q5.3.md) ✓ · ⧖ 2026-11-25
 - **Blocks:** [bob-cli-q5.8](bob-cli-q5.8.md) ✓ · ⧖ 2026-11-25
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-q5.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-q5.7.md) | [bob-cli-q5.7](bob-cli-q5.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

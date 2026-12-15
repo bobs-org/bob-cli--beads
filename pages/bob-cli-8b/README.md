@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-8b
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1n.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1n.linker.w0.md) · **Assignee:** `bob-cli-8b.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1n.linker.w0` · **Assignee:** `bob-cli-8b.land`
 **Created:** 2026-10-16 08:18:36 EDT
 **Plan:** [202610/saved\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/saved_capture_templates.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/saved_capture_templates.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/saved_capture_templates.md
 
@@ -32,6 +32,10 @@ Every successful `@@template:` capture saves its template block to a bob-owned s
 [2026-10-16T16:01:01Z · bob-cli-8b.land] LAND TRIAGE (bob-cli-8b.land): PROPOSED FOLLOW-UPs — decision record (8b.2 #1, 8b.3 #1, 8b.5 #1) filed as memory task bob-cli-8h; glossary strand saved-template (8b.2 #2, 8b.3 #2, 8b.5 #2) filed as memory task bob-cli-8i (linked to 8h); both small and ready; the epic itself did not edit memory, per memory_saved_templates_decision=no and memory_saved_template_glossary=no. Plan step 7 note on bob-cli-83 was present (8b.5). Discovered non-epic issues: note_snapshot cargo fmt drift plus profile tests pandoc_maps_every_contract_construct_to_tex (lifted link) and renders_contract_with_clean_text_layer_and_metadata (titlesec.sty missing) recorded as a DISCOVERED ISSUE note on active epic bob-cli-87 (caused by its child bob-cli-87.2.1), no task; six untracked Refs* XCTests red on every macOS CI run since the rename-card/Highlights Tabs epics filed as ci task bob-cli-8j (linked to the existing trackers bob-cli-7p, bob-cli-7h, and bob-cli-8e, which already cover the other baseline failures, so nothing new was filed for those); missing .swift-format config, which caused cb4c01e's whole-file 4-to-2-space re-indent (~10k-line diff, 1.5k with -w), filed as small bug bob-cli-8k. Integration: bob-cli-89 (Mac preserves BOB_CONFIG not BOB_CONFIG_FILE) closed superseded, since cb4c01e fixed it; bob-cli-8a annotated with the --template-origin identity-gate precedent. Declined: duplicated helpers in store.rs/command.rs beyond the shared template_origin_arg (refactor only, no behavior change); BOB_CAPTURE_TEMPLATES_FILE chmod-ing an existing parent dir to 0700 (follows the contract's create_state_lock_file reuse); save rejecting a misplaced header inside rows (the contract says misplaced header is a definition issue); the Mac setPlainDraft fallback when no editable NSTextView exists (never hit in the app); armed delete not disarmed by Tab/Command chords (matches the stash picker, as the contract requires). Epic-caused remaining work found: see the landing tale.
 
 [2026-10-16T16:06:39Z · 10p] DISCOVERED ISSUE: bob-cli-8b.5 commit 6a7046e added SettingsView.swift catch-as-BobClientError without import CaptureCore, so just install / xcode-swift.sh build fails with cannot find type BobClientError in scope (CI run 38923816910 Build). Linux portable-check cannot type-check BobMacCapture; phase 8b.5 closed with the Mac host offline. Tale plan:202610/fix_mac_capture_install_missing_capturecore_import.md is landing the one-line import. Process gap already tracked by bob-cli-1x (+1 recorded). No new task.
+
+[2026-10-16T18:00:27Z · bob-cli-87.3.1.land] RESOLUTION EVIDENCE from bob-cli-87.3.1.land: triaged bob-cli-87.3.1.1 PROPOSED FOLLOW-UP note 1 (capture-template completion kinds and canonical command path coverage). Current 6c53e13 includes f2ced0c; inspected the three kinds entries and five NativeCommand additions. cargo test --lib every_ -- --nocapture passes all 54 tests, including both formerly failing tests. No remaining defect reproduction or new task; snapshot epic records the proposal as already resolved. Evidence file:explicit:d0d45785d14fd9cc8f6cbfc1.
+
+[2026-11-01T00:30:11Z · bob-cli-ey.1.1.5] bob-cli-ey.1.1.5 (cli-directives): the old template header form is gone. The `%t` directive on the draft's first item replaced it (`template_directive_misplaced` replaced `template_header_misplaced`; the `template_header` span is now a `directive` span with directive=template). Shelf content IDs are unchanged (canonical text already excluded the header), and `bob capture-templates show` / the `draft` field now render the definition with " %t" appended to its first line, then a blank line. Reword any text here that still says "@template:" to "%t".
 
 ## Phases
 
@@ -95,8 +99,18 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8b.1][1] | Need epic DECISIONS and scope for phase work | 1 |
 | read-by | [agent:bob-cli-8f.1][2] | Cite existing tracker for capture-templates kinds and NativeCommand coverage failures | 1 |
+| read-by | [agent:bob-cli-an.6.6.6.5.6.5.5.6.6.6.land][3] | Check plan ownership overlap with batch-12 candidates | 2 |
+| read-by | [agent:bob-cli-an.6.6.land][4] | need plan path | 2 |
+| read-by | [agent:bob-cli-ey.1.1.5][5] | check land | 4 |
+| read-by | [agent:research.2x.final][6] | Check status of saved-templates epic that renders @@template: drafts | 1 |
+| read-by | [agent:research.2x.grk][7] | Need whether the in-progress saved-templates epic still depends on @@template: first-line rewrite, so %t can land without colliding | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8b.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8f.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8b.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8f.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.6.5.6.5.5.6.6.6.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-an.6.6.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ey.1.1.5/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.final/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.2x.grk/README.md
 
 <!-- sase:referenced-by:end -->

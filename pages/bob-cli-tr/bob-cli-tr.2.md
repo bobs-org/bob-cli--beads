@@ -39,7 +39,9 @@ mac-ribbon: in bob-mac-capture, replace the bead-on-thread ribbon with the chann
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-tr.4][1] | record-design needs to know what ribbon design actually landed | 1 |
+| read-by | [agent:bob-cli-tr.land--1][2] | Reread children before epic close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-tr.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-tr.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-gf](README.md) / bob-cli-gf.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.c9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.c9.md) · **Assignee:** `bob-cli-gf.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.c9` · **Assignee:** `bob-cli-gf.3` · **Size:** medium
 **Created:** 2026-11-03 09:51:51 EST · **Closed:** 2026-11-03 11:35:52 EST
 **Plan:** [202611/off\_clock\_link\_chips.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_link_chips.md)
 
@@ -46,6 +46,6 @@ live_verify: drive the chip in an isolated real-Obsidian scratch vault, compare 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-gf.3][1] | Need current notes and remaining closeout scope | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-gf.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-gf.3/README.md
 
 <!-- sase:referenced-by:end -->

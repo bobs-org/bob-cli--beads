@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-1e](README.md) / bob-cli-1e.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0en](https://github.com/bobs-org/bob-cli--agents/blob/main/families/bbugyi200.athena.0en.md) · **Assignee:** `bob-cli-1e.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0en](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.0en.md) · **Assignee:** `bob-cli-1e.2` · **Size:** medium
 **Created:** 2026-08-27 08:13:35 EDT · **Closed:** 2026-08-27 08:29:30 EDT
 **Plan:** [202608/unsync\_old\_lib.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202608/unsync_old_lib.md)
 
@@ -19,9 +19,3 @@ evacuate: quiesce the sync service and nightly cron, rename old_lib to a dot-pre
 
 - **Depends on:** [bob-cli-1e.1](bob-cli-1e.1.md) ✓ · ⧖ 2026-08-27
 - **Blocks:** [bob-cli-1e.3](bob-cli-1e.3.md) ✓ · ⧖ 2026-08-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-1e.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1e.2/README.md) | [bob-cli-1e.2](bob-cli-1e.2.md) | 0 |

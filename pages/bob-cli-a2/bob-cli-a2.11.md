@@ -25,12 +25,6 @@ nav-links-stage: add the Task Card row `l` and Ctrl+Shift+L, the Links stage (op
 - **Depends on:** [bob-cli-a2.8](bob-cli-a2.8.md) ✓ · ⧖ 2026-10-20
 - **Depends on:** [bob-cli-a2.9](bob-cli-a2.9.md) ✓ · ⧖ 2026-10-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-a2.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-a2.11/README.md) | [bob-cli-a2.11](bob-cli-a2.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -21,7 +21,7 @@ catalog-at-birth: project-note captures stage the parent's catalog row in the sa
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-ld.10](bob-cli-ld.10.md) ◐ · ⧖ 2026-11-13
+- **Blocks:** [bob-cli-ld.10](bob-cli-ld.10.md) ✓ · ⧖ 2026-11-13
 - **Depends on:** [bob-cli-ld.7](bob-cli-ld.7.md) ✓ · ⧖ 2026-11-13
 
 ## Agents
@@ -42,8 +42,10 @@ catalog-at-birth: project-note captures stage the parent's catalog row in the sa
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-ld.8--1][1] | Need the phase scope, design file, notes, and DECISIONS after just check failed | 1 |
+| read-by | [agent:1cd--code][1] | Triage catalog epic follow-ups and record verified implementation evidence | 2 |
+| read-by | [agent:bob-cli-ld.8--1][2] | Need the phase scope, design file, notes, and DECISIONS after just check failed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.8.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1cd.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ld.8.md
 
 <!-- sase:referenced-by:end -->

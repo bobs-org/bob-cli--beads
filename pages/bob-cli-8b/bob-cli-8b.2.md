@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-8b](README.md) / bob-cli-8b.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1n.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.1n.linker.w0.md) · **Assignee:** `bob-cli-8b.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1n.linker.w0` · **Assignee:** `bob-cli-8b.2` · **Size:** medium
 **Created:** 2026-10-16 08:18:36 EDT · **Closed:** 2026-10-16 09:15:34 EDT
 **Plan:** [202610/saved\_capture\_templates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/saved_capture_templates.md)
 
@@ -44,6 +44,6 @@ protocol: add the `bob capture-templates` group (list default, show, save, delet
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-8b.2][1] | Check recorded phase notes before planning | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-8b.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-8b.2/README.md
 
 <!-- sase:referenced-by:end -->

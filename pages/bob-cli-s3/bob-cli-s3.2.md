@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-s3](README.md) / bob-cli-s3.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.6t.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.6t.linker.w0.md) · **Assignee:** `bob-cli-s3.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.6t.linker.w0` · **Assignee:** `bob-cli-s3.2` · **Size:** large
 **Created:** 2026-11-29 14:26:42 EST · **Closed:** 2026-11-29 19:21:56 EST
 **Plan:** [202611/capture\_percent\_task\_directives.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/capture_percent_task_directives.md)
 
@@ -41,6 +41,6 @@ migrate: lex the three line-owned task directives at either line edge into the e
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-s3.2--2][1] | Confirm phase scope is complete before closing on host commit | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-s3.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s3.2.md
 
 <!-- sase:referenced-by:end -->

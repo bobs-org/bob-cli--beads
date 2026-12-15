@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/transfer_previews.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-hi][2] | h4 shipped the merge card, merge_offers for label merges, and the Pull-In merge title, and kept message strings byte-identical; these copy fixes touch its outputs and byte-pinned tests. |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/transfer_previews.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-hi/README.md
@@ -42,6 +42,8 @@ When Bryan types a `>` transfer line (`@a+x @b+y > @c…`) in Bob Mac Capture, t
 - Integration: the 35 bob-cli and 4 Mac commits since the epic started do not conflict. hd.5's batch-level type_agreement is additive and does not touch the transfer blocks.
 - Fixed in this tale: the verb-flip VoiceOver announcement, the stale footer after pending/refusal, the section-merge copy, the orange rename detail, the removed same-status move chip, and the pending-card VoiceOver label. Verified with portable-check 2178 tests 0 failures on athena; mac scratch ./Scripts/bundle.sh release-complete plus just typecheck-tests 4/4 PASS; exact-snapshot macOS CI run 42099437742 green except the 13 bob-cli-h7 clean-base failures (exact match with master run 42079206476 at 6e09f2c). The staged monitor gate never started, so equivalent manual ci/precommit snapshot branches were used and deleted after (runs 42091249189, 42094381116, 42099437742); the tale's refusal-footer test failed twice on test-setup bugs (fixed) and passes since. Three additional singleton flakes seen once each across the runs are noted on bob-cli-h7.
 - Follow-ups: bob-cli-h7 tracks the macOS CI failures. All other phase proposals were already fixed on master (see epic note). just symvision does not exist in bob-cli, skipped.
+
+[2026-11-05T20:46:28Z · bob-cli-h4.land--1] Monitor 8qagj1 post-close run 42103399471 (snapshot 8f68b361, base 0f5e353 = committed h4 fix): Lint ok, Build ok, Test red ONLY on the 13 bob-cli-h7 clean-base cases (byte-identical to artifact 2ddc54ea7b2c3c3427488ee5 and master run 42079206476). All transfer suites passed in the same job: CaptureTransferPresentationTests 18/18, CaptureTransferPendingTests 8/8, CaptureTransferCardDesignTests 2/2. Mac scratch bundle+typecheck did not run (ssh to mac timed out); prior mac scratch green on this tree stands (bundle.sh release-complete, typecheck-tests 4/4 PASS). No new defect; no fix needed.
 
 ## Phases
 
@@ -80,7 +82,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-h8.12](../bob-cli-h8/bob-cli-h8.12.md) ◐ · ⧖ 2026-11-04
+- **Blocks:** [bob-cli-h8.12](../bob-cli-h8/bob-cli-h8.12.md) ✓ · ⧖ 2026-11-04
 
 ## Agents
 
@@ -115,18 +117,20 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h0.land][1] | Check whether h4 owns the current note_pull fixture drift from h4.2 | 1 |
 | read-by | [agent:bob-cli-h4.2][2] | Need epic decisions and scope | 1 |
-| read-by | [agent:research.3b.cdx][3] | Compare active epic scope with high-impact correctness and CI task candidates | 1 |
-| read-by | [agent:research.3b.cld][4] | Check active epic scope and discovered issues for conflicts with candidate task beads | 1 |
-| read-by | [agent:research.3b.gem][5] | Check running epic h4 to avoid conflicts | 1 |
-| read-by | [agent:research.3b.mus][6] | research top beads needs active epic scope to avoid conflicts | 1 |
-| read-by | [agent:research.3f.cld][7] | Check whether the in-progress transfer-preview epic already covers merge-preview defects G1-G7 found while researching capture < | 1 |
+| read-by | [agent:bob-cli-h8.land][3] | Check status of task beads the epic was meant to close | 1 |
+| read-by | [agent:research.3b.cdx][4] | Compare active epic scope with high-impact correctness and CI task candidates | 1 |
+| read-by | [agent:research.3b.cld][5] | Check active epic scope and discovered issues for conflicts with candidate task beads | 1 |
+| read-by | [agent:research.3b.gem][6] | Check running epic h4 to avoid conflicts | 1 |
+| read-by | [agent:research.3b.mus][7] | research top beads needs active epic scope to avoid conflicts | 1 |
+| read-by | [agent:research.3f.cld][8] | Check whether the in-progress transfer-preview epic already covers merge-preview defects G1-G7 found while researching capture < | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h0.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h4.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cdx/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.gem/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.mus/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3f.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cdx/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.gem/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3b.mus/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.3f.cld/README.md
 
 <!-- sase:referenced-by:end -->

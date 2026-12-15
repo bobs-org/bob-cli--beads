@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-ez](README.md) / bob-cli-ez.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2y.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2y.linker.w0.md) · **Assignee:** `bob-cli-ez.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2y.linker.w0` · **Assignee:** `bob-cli-ez.2` · **Size:** medium
 **Created:** 2026-10-31 13:32:41 EDT · **Closed:** 2026-10-31 14:26:19 EDT
 **Plan:** [202610/gkeep\_footer\_indicator.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/gkeep_footer_indicator.md)
 
@@ -41,6 +41,6 @@ keep-status-cache: add the 0600 status.json cache under bob's state dir with a d
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-ez.2--1][1] | Need the phase scope, design file, notes, and DECISIONS after monitor verification | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-ez.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-ez.2.md
 
 <!-- sase:referenced-by:end -->

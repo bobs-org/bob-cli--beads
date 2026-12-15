@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-qq.10](bob-cli-qq.10.md) / bob-cli-qq.10.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.g7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.g7.md) · **Assignee:** `bob-cli-qq.10.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.g7` · **Assignee:** `bob-cli-qq.10.4` · **Size:** medium
 **Created:** 2026-11-27 09:12:20 EST · **Closed:** 2026-11-27 15:46:34 EST
 **Plan:** [202611/finish\_property\_card\_cabinets.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_property_card_cabinets.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:5bf65e106cb27f85a4297967 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -62,12 +62,14 @@ acceptance: run the full gate-open cabinets runner on athena twice, review every
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-qq.10.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-qq.10.5][2] | See acceptance phase notes and evidence refs | 1 |
-| read-by | [agent:research.6o.final][3] | Consolidating link-walk research: need current cabinets finishing-phase status to sequence parallel work | 1 |
-| read-by | [agent:research.6o.gem][4] | Check remaining bob-cli-qq work and property-card kit seams for parallel execution analysis | 1 |
+| read-by | [agent:bob-cli-qq.10.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:research.6o.final][4] | Consolidating link-walk research: need current cabinets finishing-phase status to sequence parallel work | 1 |
+| read-by | [agent:research.6o.gem][5] | Check remaining bob-cli-qq work and property-card kit seams for parallel execution analysis | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-qq.10.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.final/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.6o.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-qq.10.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.final/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.6o.gem/README.md
 
 <!-- sase:referenced-by:end -->

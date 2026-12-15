@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl.6.1](bob-cli-fl.6.1.md) / bob-cli-fl.6.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-fl.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.6.md) · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-fl.6` · **Size:** medium
 **Created:** 2026-11-02 05:03:38 EST · **Closed:** 2026-11-02 10:39:57 EST
 **Plan:** [202611/stats\_clock\_ui.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/stats_clock_ui.md)
 
@@ -46,6 +46,6 @@ day-strip-clock-hint: add the separate off-clock link below WORKED, open Stats w
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fl.6.1.5--1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.6.1.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fl.6.1.5.md
 
 <!-- sase:referenced-by:end -->

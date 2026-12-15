@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-va](README.md) / bob-cli-va.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.86.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.86.plan.md) · **Assignee:** `bob-cli-va.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.86.plan` · **Assignee:** `bob-cli-va.2` · **Size:** medium
 **Created:** 2026-12-06 16:18:37 EST · **Closed:** 2026-12-06 18:26:35 EST
 **Plan:** [202612/track\_section\_numbering.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/track_section_numbering.md)
 
@@ -42,6 +42,6 @@ numbered-track-render: move the prose token grammar into a shared markdown modul
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-va.2][1] | Need full bead with notes | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-va.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-va.2/README.md
 
 <!-- sase:referenced-by:end -->

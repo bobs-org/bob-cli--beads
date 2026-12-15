@@ -18,6 +18,8 @@
 | related | file:explicit:2e6b68e6e526d103d9c39738 | attached via sase artifact create --bead |
 | related | file:explicit:65cfd4bea965ad1e3eef0b63 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/artifact_link_provenance_closeout.md
 
 <!-- sase:links:end -->
@@ -41,3 +43,15 @@ Preserve earliest durability across copied histories and prove quarantine recove
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-df.2.1.4.3.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-df.2.1.4.3.land/README.md) | [bob-cli-df.2.1.4.3](bob-cli-df.2.1.4.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-df.2.1.4.3.3.land--2][1] | Reread descendants for close readiness | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-df.2.1.4.3.3.land.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-q8.10](bob-cli-q8.10.md) / bob-cli-q8.10.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-q8.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-q8.land.md) · **Assignee:** `bob-cli-q8.10.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-q8.land` · **Assignee:** `bob-cli-q8.10.2` · **Size:** medium
 **Created:** 2026-11-26 02:09:19 EST · **Closed:** 2026-11-26 02:39:48 EST
 **Plan:** [202611/finish\_plain\_link\_ties.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/finish_plain_link_ties.md)
 
@@ -44,6 +44,6 @@ nav-tie-writers: counted-session and counted-batch dependency adds absorb plain 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-q8.10.2][1] | Need final scope before closing nav-tie-writers | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-q8.10.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-q8.10.2/README.md
 
 <!-- sase:referenced-by:end -->

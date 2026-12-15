@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-j8.6.1](bob-cli-j8.6.1.md) / bob-cli-j8.6.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-j8.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-j8.6.md) · **Assignee:** `bob-cli-j8.6.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-j8.6` · **Assignee:** `bob-cli-j8.6.1.3` · **Size:** medium
 **Created:** 2026-11-09 15:15:01 EST · **Closed:** 2026-11-09 18:53:42 EST
 **Plan:** [202611/notebook\_catalog\_ui.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/notebook_catalog_ui.md)
 
@@ -44,7 +44,9 @@ notebook-ui-header: render linked ancestry and child-notebook chips in both view
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-j8.6.1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-kc.1][2] | Need the existing stylesheet hex follow-up to cite | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j8.6.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-j8.6.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-kc.1/README.md
 
 <!-- sase:referenced-by:end -->

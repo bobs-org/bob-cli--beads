@@ -17,7 +17,7 @@
 | related | file:explicit:a6b747946294df16b787c942 | attached via sase artifact create --bead |
 | related | file:explicit:f20b1594f834db3006f4bb8c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -75,7 +75,9 @@ sase bead epic-symbols bob-cli-d2.3: no entries.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-d2.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-d2.land--1][2] | Final acceptance re-read after recording verification artifacts and blockers | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-d2.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-d2.land.md
 
 <!-- sase:referenced-by:end -->

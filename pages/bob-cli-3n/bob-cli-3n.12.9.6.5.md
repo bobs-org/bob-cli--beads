@@ -23,9 +23,3 @@ rollout: reinstall bob and sync the plugins on athena and apollo, update the Mac
 - **Depends on:** [bob-cli-3n.12.9.6.2](bob-cli-3n.12.9.6.2.md) ✓ · ⧖ 2026-10-03
 - **Depends on:** [bob-cli-3n.12.9.6.3](bob-cli-3n.12.9.6.3.md) ✓ · ⧖ 2026-10-03
 - **Depends on:** [bob-cli-3n.12.9.6.4](bob-cli-3n.12.9.6.4.md) ✓ · ⧖ 2026-10-03
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-3n.12.9.6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.12.9.6.5/README.md) | [bob-cli-3n.12.9.6.5](bob-cli-3n.12.9.6.5.md) | 0 |

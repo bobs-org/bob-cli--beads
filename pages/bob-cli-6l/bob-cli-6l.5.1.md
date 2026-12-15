@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-6l.5](bob-cli-6l.5.md) / bob-cli-6l.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-6l.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-6l.5.md) · **Assignee:** `bob-cli-6l.5.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.bob-cli-6l.5` · **Assignee:** `bob-cli-6l.5.1.land`
 **Created:** 2026-10-11 14:15:46 EDT · **Closed:** 2026-10-11 16:42:36 EDT
 **Plan:** [202610/stats\_charts.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/stats_charts.md)
 
@@ -54,9 +54,9 @@ Follow-ups, none caused by this epic: percent-listen CLI failures reproduced (2 
 | read-by | [agent:bob-cli-6l.5.1.3][3] | epic decisions | 2 |
 | read-by | [agent:bob-cli-6l.5.1.land][4] | Need the epic scope, children, and linked plan file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-6l.5.1.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-6l.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

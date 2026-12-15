@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/album_model.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/album_model.md
 
@@ -55,7 +55,11 @@ Complete bob-cli-k3.2 with album and record recognition, album-local schema diag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-k3.2.1.2][1] | Need the parent epic decisions governing this phase | 1 |
+| read-by | [agent:bob-cli-ld.1][2] | Need to confirm the existing task tracking json-outputs.md's docs budget failure | 2 |
+| read-by | [agent:bob-cli-ld.2][3] | Need to determine whether the current json-outputs.md word-budget failure already has an owner | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-k3.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ld.2/README.md
 
 <!-- sase:referenced-by:end -->

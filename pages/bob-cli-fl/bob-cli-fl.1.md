@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-fl](README.md) / bob-cli-fl.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.2z.linker.w0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.2z.linker.w0.md) · **Assignee:** `bob-cli-fl.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.2z.linker.w0` · **Assignee:** `bob-cli-fl.1` · **Size:** medium
 **Created:** 2026-11-01 21:46:35 EST · **Closed:** 2026-11-01 23:55:55 EST
 **Plan:** [202611/off\_clock\_pomodoros.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/off_clock_pomodoros.md)
 
@@ -42,7 +42,9 @@ off-clock-ledger: replace SessionTracking with SessionClock, read and write [off
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-fl.1--5][1] | Need the phase scope, design file, and prior notes before completing the assigned phase | 2 |
+| read-by | [agent:bob-cli-gl.5.1.3--1][2] | Check whether existing task-merge or clean-base clippy work tracks the prepare_task_merge unused-import failure | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-fl.1.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-fl.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-gl.5.1.3.md
 
 <!-- sase:referenced-by:end -->

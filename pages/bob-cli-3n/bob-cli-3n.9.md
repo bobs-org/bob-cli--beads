@@ -26,8 +26,14 @@ fleet-rollout: install bob from master and sync the four plugins on this host, t
 - **Depends on:** [bob-cli-3n.7](bob-cli-3n.7.md) ✓ · ⧖ 2026-10-02
 - **Depends on:** [bob-cli-3n.8](bob-cli-3n.8.md) ✓ · ⧖ 2026-10-02
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-3n.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.9/README.md) | [bob-cli-3n.9](bob-cli-3n.9.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-3n.10][1] | Need fleet rollout results for migrate preflight | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-3n.10/README.md
+
+<!-- sase:referenced-by:end -->

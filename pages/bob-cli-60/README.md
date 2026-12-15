@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-60
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.61.w1.f0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.61.w1.f0.md) · **Assignee:** `bob-cli-60.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.61.w1.f0` · **Assignee:** `bob-cli-60.land`
 **Created:** 2026-10-09 14:20:00 EDT · **Closed:** 2026-10-09 17:34:35 EDT
 **Plan:** [202610/mac\_capture\_auto\_comma\_land.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/mac_capture_auto_comma_land.md)
 
@@ -43,8 +43,8 @@ Bob Mac Capture's master carries a compiling, CI-green close-task auto-comma (ty
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-60.1](bob-cli-60.1.md) | Salvage PR | ✓ closed | medium | 2026-10-09 | 1 | 0 |
-| [bob-cli-60.2](bob-cli-60.2.md) | Drive the macOS 26 SwiftPM CI run green for the landed assist and close PR | ✓ closed | small | 2026-10-09 | 1 | 0 |
+| [bob-cli-60.1](bob-cli-60.1.md) | Salvage PR | ✓ closed | medium | 2026-10-09 | 1 | 1 |
+| [bob-cli-60.2](bob-cli-60.2.md) | Drive the macOS 26 SwiftPM CI run green for the landed assist and close PR | ✓ closed | small | 2026-10-09 | 0 | 0 |
 
 ## Lineage
 
@@ -62,14 +62,15 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-60.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-60.1/README.md) | [bob-cli-60.1](bob-cli-60.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-60.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-60.2.md) | [bob-cli-60.2](bob-cli-60.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-60.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-60.land.md) | [bob-cli-60](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-60.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-60.1/README.md) | [bob-cli-60.1](bob-cli-60.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-60.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-60.land.md) | [bob-cli-60](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8c10d52`](https://github.com/bobs-org/bob-mac-capture/commit/8c10d52c3f30fbc87aa993050b85ce4530aa3304) | feat(close): auto-insert commas between close task numbers | [bob-cli-60.1](bob-cli-60.1.md) | 2026-10-09 14:28:52 EDT |
+| bob-mac-capture | [`bob-mac-capture@1b522df`](https://github.com/bobs-org/bob-mac-capture/commit/1b522df0a34688f9b2df504d8c153b7f974359ec) | feat(close): provenance-aware Backspace and client-generation invalidation | [bob-cli-60](README.md) | 2026-10-09 17:36:46 EDT |
 | bob-cli--plans | [`bob-cli--plans@da897cc`](https://github.com/bobs-org/bob-cli--plans/commit/da897cc1479467669941487daa3fc15b0cd30e9b) | chore(plans): mark mac\_capture\_auto\_comma\_land done | [bob-cli-60](README.md) | 2026-10-09 17:37:29 EDT |
 
 <!-- sase:referenced-by:start -->
@@ -80,6 +81,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-5z.land][1] | Check whether the CaptureCloseTaskCommaTests CI failure from 8c10d52 (bob-cli-60.1) is already recorded on this active epic | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-5z.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-5z.land/README.md
 
 <!-- sase:referenced-by:end -->

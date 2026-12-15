@@ -21,12 +21,6 @@ own-the-page: fix the Live Preview and Reading hosts so the card adopts the titl
 
 - **Blocks:** [bob-cli-uc.3](bob-cli-uc.3.md) ✓ · ⧖ 2026-12-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-uc.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-uc.2.md) | [bob-cli-uc.2](bob-cli-uc.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

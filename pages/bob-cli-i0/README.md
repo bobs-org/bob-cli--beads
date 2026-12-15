@@ -17,7 +17,7 @@
 | related | file:explicit:6a890c61c8d441a10ef03bd5 | attached via sase artifact create --bead |
 | related | file:explicit:e490bba9ca8d65a7afe3cd32 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/install_all_wait_and_whats_new.md
 
@@ -114,7 +114,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-i0.2][1] | Need epic scope for phase i0.2 | 1 |
+| read-by | [agent:bob-cli-i0.land--4][2] | Need current epic status and notes before close | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-i0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-i0.land.md
 
 <!-- sase:referenced-by:end -->

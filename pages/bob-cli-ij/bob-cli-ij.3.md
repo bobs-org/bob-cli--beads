@@ -20,8 +20,14 @@ vault: install bob from master, re-root the daily template's ^gtd row at gtd, se
 - **Depends on:** [bob-cli-ij.1](bob-cli-ij.1.md) ✓ · ⧖ 2026-11-07
 - **Depends on:** [bob-cli-ij.2](bob-cli-ij.2.md) ✓ · ⧖ 2026-11-07
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.bob-cli-ij.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.3/README.md) | [bob-cli-ij.3](bob-cli-ij.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-ij.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-ij.land/README.md
+
+<!-- sase:referenced-by:end -->

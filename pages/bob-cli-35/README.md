@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-35
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3s](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.3s.md) · **Assignee:** `bob-cli-35.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3s` · **Assignee:** `bob-cli-35.land`
 **Created:** 2026-10-01 02:07:05 EDT · **Closed:** 2026-10-01 04:21:04 EDT
 **Plan:** [202610/web\_url\_highlights\_clip.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/web_url_highlights_clip.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/web_url_highlights_clip.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/web_url_highlights_clip.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -68,3 +82,19 @@ flowchart TD
 | bob-cli | [`a35b255`](https://github.com/bobs-org/bob-cli/commit/a35b255e872f4fa2cbe8d831644a7a64f68d0611) | docs(web-clip): record live-verify gate for bob highlights clip | [bob-cli-35.5](bob-cli-35.5.md) | 2026-10-01 04:05:33 EDT |
 | bob-cli | [`6b37d39`](https://github.com/bobs-org/bob-cli/commit/6b37d3977b18a77990e9ea5f44a7b32cde74c9e9) | chore(web-clip): land epic bob-cli-35 — doc integration, hermetic doctor tests, stale hint | [bob-cli-35](README.md) | 2026-10-01 04:22:19 EDT |
 | bob-cli--plans | [`bob-cli--plans@15dedf0`](https://github.com/bobs-org/bob-cli--plans/commit/15dedf0513978206e9b6ac7b2423155f78d6619d) | chore(plans): mark web\_url\_highlights\_clip epic plan done (bob-cli-35) | [bob-cli-35](README.md) | 2026-10-01 04:22:53 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-35.2][1] | need epic status and sibling phase state | 1 |
+| read-by | [agent:bob-cli-35.5][2] | Need parent epic scope for phase 35.5 | 2 |
+| read-by | [agent:bob-cli-35.land][3] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-35.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-35.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-35.land/README.md
+
+<!-- sase:referenced-by:end -->

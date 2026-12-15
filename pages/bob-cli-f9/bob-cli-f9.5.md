@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-f9](README.md) / bob-cli-f9.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.by](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.by.md) · **Assignee:** `bob-cli-f9.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.by` · **Assignee:** `bob-cli-f9.5` · **Size:** medium
 **Created:** 2026-11-01 12:12:36 EST · **Closed:** 2026-11-01 16:09:51 EST
 **Plan:** [202611/retire\_type\_cap\_today\_roots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/retire_type_cap_today_roots.md)
 
@@ -45,7 +45,9 @@ plugins-today-roots: add a pure planTodayRoots model, paint the ringed roots lin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-f9.5][1] | Need remaining notes, DECISIONS, and close preconditions | 2 |
+| read-by | [agent:bob-cli-f9.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-f9.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f9.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-f9.land/README.md
 
 <!-- sase:referenced-by:end -->

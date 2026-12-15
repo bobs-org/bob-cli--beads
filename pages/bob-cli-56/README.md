@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / bob-cli-56
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5j](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.5j.md) · **Assignee:** `bob-cli-56.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5j` · **Assignee:** `bob-cli-56.land`
 **Created:** 2026-10-07 10:18:28 EDT · **Closed:** 2026-10-07 11:15:22 EDT
 **Plan:** [202610/in\_progress\_task\_link\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202610/in_progress_task_link_marks.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/in_progress_task_link_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202610/in_progress_task_link_marks.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -67,3 +81,19 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c04ee02`](https://github.com/bobs-org/bob-plugins/commit/c04ee021005b82b76d7e5789580f89482e6ee7b0) | feat(task-status-cycler): delegate Task Link lane lines to nav toggle | [bob-cli-56.3](bob-cli-56.3.md) | 2026-10-07 10:52:51 EDT |
 | bob-cli | [`2d568fa`](https://github.com/bobs-org/bob-cli/commit/2d568fa1d942003491effa9ec0973ef7dfd84217) | docs(plan): document In Progress marks and the Task Link lane toggle | [bob-cli-56.4](bob-cli-56.4.md) | 2026-10-07 10:58:03 EDT |
 | bob-cli--plans | [`bob-cli--plans@1c209e2`](https://github.com/bobs-org/bob-cli--plans/commit/1c209e25a261dc99843a2ca0090a37569e2863b5) | docs(plan): mark the In Progress Task Link marks plan done | [bob-cli-56](README.md) | 2026-10-07 11:18:37 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-56.2][1] | epic status check | 1 |
+| read-by | [agent:bob-cli-56.land][2] | Need the parent link | 4 |
+| read-by | [agent:research.0e.mus][3] | final audit of top-10 impact candidates | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-56.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.0e.mus/README.md
+
+<!-- sase:referenced-by:end -->

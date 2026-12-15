@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/past_pomodoro_segment_suffix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202611/past_pomodoro_segment_suffix.md
 
@@ -41,7 +41,7 @@ Follow-ups: hj.1#1, hj.2#1, and hj.3#1 declined (the clippy errors are already f
 | [bob-cli-hj.2](bob-cli-hj.2.md) | Segment suffix lexer, pins, spans, and teaching errors | ✓ closed | medium | 2026-11-05 | 1 | 1 |
 | [bob-cli-hj.3](bob-cli-hj.3.md) | Record pinned runs end to end and ship grammar 14 | ✓ closed | medium | 2026-11-05 | 1 | 1 |
 | [bob-cli-hj.4](bob-cli-hj.4.md) | Segment picker, dash-to-tilde rewrite, and submit guards | ✓ closed | medium | 2026-11-05 | 1 | 1 |
-| [bob-cli-hj.5](bob-cli-hj.5.md) | Decision record for segment placement | ✓ closed | small | 2026-11-05 | 1 | 0 |
+| [bob-cli-hj.5](bob-cli-hj.5.md) | Decision record for segment placement | ✓ closed | small | 2026-11-05 | 0 | 0 |
 | [bob-cli-hj.6](bob-cli-hj.6.md) | Bob Mac Capture segment typing, picker, card, and guard | ✓ closed | medium | 2026-11-05 | 1 | 2 |
 
 ## Lineage
@@ -76,7 +76,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-hj.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.2/README.md) | [bob-cli-hj.2](bob-cli-hj.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-hj.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.3/README.md) | [bob-cli-hj.3](bob-cli-hj.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-hj.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.4/README.md) | [bob-cli-hj.4](bob-cli-hj.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-hj.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.5/README.md) | [bob-cli-hj.5](bob-cli-hj.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-hj.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-hj.6.md) | [bob-cli-hj.6](bob-cli-hj.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-hj.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.land/README.md) | [bob-cli-hj](README.md) | 2 |
 
@@ -101,8 +100,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-h8.land][1] | Check owner of clipboard catalog test failures | 1 |
 | read-by | [agent:bob-cli-hj.3][2] | epic context for phase 3 | 1 |
+| read-by | [agent:bob-cli-hj.land][3] | Need the parent link after closing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-h8.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-hj.land/README.md
 
 <!-- sase:referenced-by:end -->

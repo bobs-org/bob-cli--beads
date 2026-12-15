@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-j0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.d4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.d4.md) · **Assignee:** `bob-cli-j0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.d4` · **Assignee:** `bob-cli-j0.land`
 **Created:** 2026-11-09 07:43:10 EST · **Closed:** 2026-11-09 10:00:21 EST
 **Plan:** [202611/lost\_task\_guards.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/lost_task_guards.md)
 
@@ -57,7 +57,7 @@ Children j0.1–j0.4 closed. No parent.
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-j0.1](bob-cli-j0.1.md) | Restore the 2026-11-09 losses and re-audit the vault | ✓ closed | small | 2026-11-09 | 1 | 0 |
+| [bob-cli-j0.1](bob-cli-j0.1.md) | Restore the 2026-11-09 losses and re-audit the vault | ✓ closed | small | 2026-11-09 | 0 | 0 |
 | [bob-cli-j0.2](bob-cli-j0.2.md) | Make block-ID renames one undo step and undo-coherent across notes | ✓ closed | medium | 2026-11-09 | 1 | 1 |
 | [bob-cli-j0.3](bob-cli-j0.3.md) | Stop Keep links from seeding block IDs | ✓ closed | small | 2026-11-09 | 1 | 1 |
 | [bob-cli-j0.4](bob-cli-j0.4.md) | vault-sync task-loss tripwire | ✓ closed | medium | 2026-11-09 | 1 | 1 |
@@ -81,7 +81,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-j0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.1/README.md) | [bob-cli-j0.1](bob-cli-j0.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-j0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.2/README.md) | [bob-cli-j0.2](bob-cli-j0.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-j0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.3/README.md) | [bob-cli-j0.3](bob-cli-j0.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-j0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-j0.4/README.md) | [bob-cli-j0.4](bob-cli-j0.4.md) | 1 |
