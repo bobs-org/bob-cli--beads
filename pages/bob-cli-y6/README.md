@@ -20,7 +20,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 | [bob-cli-y6.11](bob-cli-y6.11.md) | Plugin writers stamp witnessed births and closes | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.12](bob-cli-y6.12.md) | Notes in the birth minute stay unstamped | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.2](bob-cli-y6.2.md) | One Rust close-field pair helper | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
-| [bob-cli-y6.3](bob-cli-y6.3.md) | One JS close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 1 |
+| [bob-cli-y6.3](bob-cli-y6.3.md) | One JS close-field pair helper | ✓ closed | medium | 2026-12-14 | 1 | 2 |
 | [bob-cli-y6.4](bob-cli-y6.4.md) | Native DQL datetime typing parity | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.5](bob-cli-y6.5.md) | Instant contract, shared vectors, and Rust readers | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.6](bob-cli-y6.6.md) | Rust lints, tidy repair, and additive JSON | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11/README.md) | [bob-cli-y6.11](bob-cli-y6.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.2/README.md) | [bob-cli-y6.2](bob-cli-y6.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md) | [bob-cli-y6.3](bob-cli-y6.3.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.4/README.md) | [bob-cli-y6.4](bob-cli-y6.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.5/README.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 0 |
@@ -95,3 +95,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e805ab2`](https://github.com/bobs-org/bob-cli/commit/e805ab23cb1e9ef141a4b79dddfc424f8a2224ff) | docs(relations): name the plugins' close-field twin as the Done writer | [bob-cli-y6.3](bob-cli-y6.3.md) | 2026-12-14 20:45:53 EST |
+| bob-plugins | [`bob-plugins@2c8f088`](https://github.com/bobs-org/bob-plugins/commit/2c8f088331c1421847a8ff77b49e736247374ba8) | refactor(plugins): route task close dates through one shared twin | [bob-cli-y6.3](bob-cli-y6.3.md) | 2026-12-14 20:46:37 EST |
