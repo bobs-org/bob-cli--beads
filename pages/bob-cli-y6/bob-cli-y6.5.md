@@ -23,7 +23,7 @@ instant-contract: write the companion storage/validity/display contract and shar
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y6.6](bob-cli-y6.6.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.6](bob-cli-y6.6.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.7](bob-cli-y6.7.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ◐ · ⧖ 2026-12-14
 
@@ -38,3 +38,15 @@ instant-contract: write the companion storage/validity/display contract and shar
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`129c423`](https://github.com/bobs-org/bob-cli/commit/129c42320fd45d5e3bbf42dfc75348a02aed1008) | feat(tasks): add the task-instants contract, shared vectors, and Rust readers | [bob-cli-y6.5](bob-cli-y6.5.md) | 2026-12-14 22:14:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.7][1] | Need closed phase notes for instant contract details | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md
+
+<!-- sase:referenced-by:end -->
