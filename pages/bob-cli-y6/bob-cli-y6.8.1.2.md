@@ -27,13 +27,14 @@ minute-rendered-views: fold valid companions in reading view (exact source line)
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1b83084`](https://github.com/bobs-org/bob-cli/commit/1b83084ed42ca345b01116794f508c7a4caa5c6c) | docs(date-marks): pin minute carriers in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:22:51 EST |
+| bob-plugins | [`bob-plugins@c6915da`](https://github.com/bobs-org/bob-plugins/commit/c6915da76057a3dd9aff9729f1fcbaf9bdb902cf) | feat(ledger-tools): show minute companions in reading view and Tasks results | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 2026-12-15 00:23:41 EST |
 
 <!-- sase:referenced-by:start -->
 
