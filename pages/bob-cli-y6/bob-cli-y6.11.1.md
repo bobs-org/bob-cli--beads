@@ -49,7 +49,13 @@ Phase 3 recorded no follow-ups. Its note that scripts/test-obsidian-task-settle-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--plans | [`bob-cli--plans@3fca9a5`](https://github.com/bobs-org/bob-cli--plans/commit/3fca9a5edf8560428c8a017d34bfb84ae2f2db4d) | chore(plans): mark plugin\_instant\_writers done after landing bob-cli-y6.11.1 | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 2026-12-15 02:48:37 EST |
 
 <!-- sase:referenced-by:start -->
 

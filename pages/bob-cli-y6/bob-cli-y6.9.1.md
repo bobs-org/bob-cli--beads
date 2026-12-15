@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rust_birth_writers.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Every gesture-born Rust task birth writes `[created_at:: YYYY-MM-DDTHH:MM]` from
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.9.1.1][1] | Need epic decisions and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
+
+<!-- sase:referenced-by:end -->

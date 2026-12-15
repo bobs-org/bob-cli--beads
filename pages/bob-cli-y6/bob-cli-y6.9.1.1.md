@@ -23,7 +23,7 @@ capture-births: add the task_instants birth-stamp helper, give the format_task_l
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -37,3 +37,15 @@ capture-births: add the task_instants birth-stamp helper, give the format_task_l
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b779151`](https://github.com/bobs-org/bob-cli/commit/b779151f8312a181a7be48ca1d71298d74c29cb3) | feat(capture)!: stamp capture births with created\_at | [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) | 2026-12-15 03:20:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.9.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
+
+<!-- sase:referenced-by:end -->
