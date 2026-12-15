@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/req_birth_minutes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/req_birth_minutes.md
 
 <!-- sase:links:end -->
@@ -27,8 +29,8 @@ A requirement added to a task after the task's own creation session stores one t
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-z1.1](bob-cli-z1.1.md) | One semantic key text for req rows | ✓ closed | small | 2026-12-15 | 1 | 2 |
-| [bob-cli-z1.2](bob-cli-z1.2.md) | Req-mode resolver, gate, vectors, and docs | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z1.1](bob-cli-z1.1.md) | One semantic key text for req rows | ✓ closed | small | 2026-12-15 | 1 | 1 |
+| [bob-cli-z1.2](bob-cli-z1.2.md) | Req-mode resolver, gate, vectors, and docs | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z1.3](bob-cli-z1.3.md) | Clean every Rust reader and add additive JSON | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z1.4](bob-cli-z1.4.md) | The Obsidian renderer | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z1.5](bob-cli-z1.5.md) | Rust writers for capture and merge | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -41,7 +43,7 @@ A requirement added to a task after the task's own creation session stores one t
 flowchart TD
     n0["bob-cli-z1: Requirements carry their birth minute only when it is news [in_progress]"]
     n1["bob-cli-z1.1: One semantic key text for req rows [closed]"]
-    n2["bob-cli-z1.2: Req-mode resolver, gate, vectors, and docs [in_progress]"]
+    n2["bob-cli-z1.2: Req-mode resolver, gate, vectors, and docs [closed]"]
     n3["bob-cli-z1.3: Clean every Rust reader and add additive JSON [in_progress]"]
     n4["bob-cli-z1.4: The Obsidian renderer [in_progress]"]
     n5["bob-cli-z1.5: Rust writers for capture and merge [in_progress]"]
@@ -68,8 +70,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-z1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md) | [bob-cli-z1.1](bob-cli-z1.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-z1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.2/README.md) | [bob-cli-z1.2](bob-cli-z1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-z1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md) | [bob-cli-z1.1](bob-cli-z1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.2/README.md) | [bob-cli-z1.2](bob-cli-z1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md) | [bob-cli-z1.3](bob-cli-z1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-z1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md) | [bob-cli-z1.5](bob-cli-z1.5.md) | 0 |
@@ -82,4 +84,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`93f8d2b`](https://github.com/bobs-org/bob-cli/commit/93f8d2b090915265e12a23bcaba46f40ec5507a8) | fix(reqs): key req rows by one semantic text so close card and carry agree | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:23 EST |
-| bob-plugins | [`bob-plugins@dc823b0`](https://github.com/bobs-org/bob-plugins/commit/dc823b072ebb0170c3c1b9732815d6659f263f82) | fix(reqs): key req rows by one semantic text in every twin | [bob-cli-z1.1](bob-cli-z1.1.md) | 2026-12-15 14:24:59 EST |
+| bob-cli | [`f503e0b`](https://github.com/bobs-org/bob-cli/commit/f503e0b7d78c1a956c5604817d41c3127e1ec6f7) | feat(reqs): add the req birth-minute resolver, placer, gate, and shared vectors | [bob-cli-z1.2](bob-cli-z1.2.md) | 2026-12-15 15:33:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z1.1][1] | Need epic context and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md
+
+<!-- sase:referenced-by:end -->
