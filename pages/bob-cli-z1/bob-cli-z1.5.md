@@ -13,7 +13,7 @@ req-birth-capture: gate inserted req roots in capture (both insert and same-line
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z1.3](bob-cli-z1.3.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z1.3](bob-cli-z1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z1.4](bob-cli-z1.4.md) ✓ · ⧖ 2026-12-15
 
 ## Agents

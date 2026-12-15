@@ -22,7 +22,7 @@ req-birth-contract: add the req birth-minute resolver, placer, gate, and effecti
 ## Dependencies
 
 - **Depends on:** [bob-cli-z1.1](bob-cli-z1.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z1.3](bob-cli-z1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z1.3](bob-cli-z1.3.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z1.4](bob-cli-z1.4.md) ✓ · ⧖ 2026-12-15
 
 ## Agents

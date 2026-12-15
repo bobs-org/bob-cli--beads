@@ -13,7 +13,7 @@ req-birth-obsidian-writers: gate o/O req scaffolds on flush with the O-chain cre
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z1.3](bob-cli-z1.3.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z1.3](bob-cli-z1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z1.4](bob-cli-z1.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z1.7](bob-cli-z1.7.md) ◐ · ⧖ 2026-12-15
 
