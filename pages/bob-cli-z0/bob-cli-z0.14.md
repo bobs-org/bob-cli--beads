@@ -21,3 +21,15 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+
+<!-- sase:referenced-by:end -->

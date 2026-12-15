@@ -32,3 +32,15 @@ snapshot_store: extract publish, lock, verify, damage, doctor, and Git-rule code
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`855d292`](https://github.com/bobs-org/bob-cli/commit/855d292bd5d4a07bd71e5f29772b91eec0896637) | feat(snapshots): extract a shared write-once version store with a legacy prose union reader | [bob-cli-z0.2](bob-cli-z0.2.md) | 2026-12-15 11:51:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z0.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+
+<!-- sase:referenced-by:end -->
