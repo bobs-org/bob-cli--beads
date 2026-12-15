@@ -17,7 +17,7 @@ rust-close-helper: route every Rust writer and remover of `completion`/`cancelle
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y6.10](bob-cli-y6.10.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.10](bob-cli-y6.10.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

@@ -42,7 +42,7 @@ Close event: bob-cli-y6:000106:issue_closed:bob-cli-y6.9:2223600aa91d76d7ff14e72
 ## Dependencies
 
 - **Depends on:** [bob-cli-y6.1](bob-cli-y6.1.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y6.10](bob-cli-y6.10.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.10](bob-cli-y6.10.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.12](bob-cli-y6.12.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.8](bob-cli-y6.8.md) ✓ · ⧖ 2026-12-14
