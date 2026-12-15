@@ -21,4 +21,4 @@ instant-contract: write the companion storage/validity/display contract and shar
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.5/README.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.5.md) | [bob-cli-y6.5](bob-cli-y6.5.md) | 0 |

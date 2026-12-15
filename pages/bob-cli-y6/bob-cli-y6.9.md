@@ -13,7 +13,7 @@ rust-birth-writers: write `created_at` from one clock per gesture at every gestu
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.1](bob-cli-y6.1.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.1](bob-cli-y6.1.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.10](bob-cli-y6.10.md) ◐ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y6.12](bob-cli-y6.12.md) ◐ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.5](bob-cli-y6.5.md) ◐ · ⧖ 2026-12-14
