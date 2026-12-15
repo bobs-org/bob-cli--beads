@@ -43,8 +43,10 @@ project-merge-close-minutes: give `bob projects cancel` and every project-cancel
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.10.1.2][1] | Check sibling phase state since it's in progress | 1 |
 | read-by | [agent:bob-cli-y6.10.1.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y6.10.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->

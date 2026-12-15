@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-y6
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6r.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6r.plan.md) · **Assignee:** `bob-cli-y6.land`
-**Created:** 2026-12-14 20:23:41 EST
+**Created:** 2026-12-14 20:23:41 EST · **Closed:** 2026-12-15 09:16:41 EST
 **Plan:** [202612/task\_birth\_close\_minutes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_birth_close_minutes.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_birth_close_minutes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_birth_close_minutes.md
 
@@ -41,6 +41,11 @@ Every task Bob witnesses being born or closed records that minute in an optional
 
 [2026-12-15T13:47:19Z · bob-cli-y6.10.1.land] DISCOVERED ISSUE update on #1 (shared close-minute fixture; required by plan:202612/rust_close_writers.md, recorded by the bob-cli-y6.10.1 land agent). The parity half of #1 is resolved: bob-cli 5d567bb9 made Rust set_close and insert_close_at strip every closed_at before writing, and every clear strip it too. src/native/task_close_fields/tests.rs copies all 15 bob-plugins minute_cases and minute_clears whose family bytes agree, verbatim, and they pass byte for byte. Still open: a bob-cli-owned shared close-minute fixture that both sides run. It needs per-family expectations, because the families differ on purpose. JS Done re-append removes [cancelled::], while Rust Done keeps it. JS has a re-append Cancel, while Rust Cancel only upserts in place. So promote the JS minute_cases with a family or engine discriminator, not as one expected string.
 
+[2026-12-15T14:16:41Z · bob-cli-y6.land] Landed. VERIFIED (step 1): read all 12 phases and the 4 nested child epics (y6.8.1, y6.9.1, y6.10.1, y6.11.1) with every note; reviewed the epic commits (bob-cli e805ab23 32b6a892 1e287d8f 8b37b714 129c4232 ff09d64d e42e4c3e 644e50ec ac58066d 1b83084e f76b4714 62d36598 d1f1583a b779151f 7751698e 840f9e6a 8f8f0dfc 749f0383 c4aed87a 5d567bb9 2a10fd6b 4d965c3f de1fecac c1cbd7b8; bob-plugins 2c8f0883 ce97dbf9 35af5858 15221d09 c6915da7 29081149 ef888b18 be303867 1b03da71) against the plan. Every reviewer DECISION was honored: value_shape=datetime ([created_at::]/[closed_at::] YYYY-MM-DDTHH:MM), close_keys=one_key (task_close_fields.rs place_close_minute/strip_close_minute and the JS 022/016 twin), note_gate_grace=strict (note_stamp.rs in_birth_minute + JS twins, NS18-NS36), memory_note_bullet (glossary:note-bullet Content updated), memory_decision_record (decisions:task-lines-carry-birth-and-close-minutes). Child plans rust_birth_writers, rust_close_writers, plugin_instant_writers, date_mark_minutes are status: done. Phase follow-ups resolved in-epic: y6.5#1 (book overwrite carries chapter created_at, 840f9e6a), y6.5#2 (guard.rs without_close_date_stamp drops a closed_at before #hide), y6.5#3 (JS removal collapse, 35af5858). Gate evidence: y6.10.1 land ran just check (15908 passed, 0 failed) and just docs-check on c1cbd7b8, the current bob-cli HEAD; this landing changed no bob-cli files.
+INTEGRATION (step 2): non-epic commits since start: bob-cli y7 prose album (6cb7d2fb d68a131d 72aec4ea 222c6df2; no task writers), d25c60bf (ref match order), agents 39ed6113/8e9839b5/623e6bc5/f79b2674 (requests titles use note_tasks clean_description, bind lands its link left of the companion, %a captures go through format_task_line), v0.9.1 release; bob-plugins 0e1378b8 agent chips, 84b96e1e Align, 2aa7b16c/da008a70/875e7bcc prose, d725d725 Keep viewer: none duplicates or conflicts with the companions. Epic-caused gaps fixed in this landing (bob-plugins): (a) DISCOVERED ISSUE #4: recopied tests/fixtures/task_split vectors.json + README.md (SP70-SP74 input.now) byte for byte, and scripts/test-navigation-task-split-vectors.cjs now passes input.now as the gesture minute with the real taskInstants resolver (all 74 pass; mutation without the minute fails SP70); (b) y6.7#1: pomodoroClockTaskLabel (ledger-tools 036, cycler 062) drops whole [key:: value] fields like bob's INLINE_FIELD_RE, so the pomodoro_clock_mixed notice no longer leaks '2026-12-14T19:15]' from every stamped task (new tests in both plugins fail on the old code). npm test exit 0 (12409 pass/0 fail, perf 48/48), npm run docs:check pass, bob plugins sync deployed bob-ledger-tools and task-status-cycler on athena. Every shared fixture (task_split, task_instants, note_stamp x4, task_cancel, offer_close, relation_complete, mail_close x2, req_close x2, pomodoro_clock x2) is now byte-identical to bob-cli. HOSTS: apollo and the Mac still need 'bo
+
+… and 952 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -62,7 +67,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-y6: Task birth and close minutes [in_progress]"]
+    n0["bob-cli-y6: Task birth and close minutes [closed]"]
     n1["bob-cli-y6.1: Stop Task Split and promote leaking inline fields [closed]"]
     n2["bob-cli-y6.10: Rust writers stamp witnessed closes [closed]"]
     n3["bob-cli-y6.10.1: Rust writers stamp witnessed closes [closed]"]
@@ -170,7 +175,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md) | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md) | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 1 |
 
 ## Commits
 
@@ -211,6 +216,7 @@ flowchart TD
 | bob-cli | [`de1feca`](https://github.com/bobs-org/bob-cli/commit/de1fecac68c49d86255e6725cf4177198db85da2) | feat(projects)!: stamp project cascades and task merges with one closed\_at minute | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 2026-12-15 08:17:45 EST |
 | bob-cli | [`c1cbd7b`](https://github.com/bobs-org/bob-cli/commit/c1cbd7b8253f146214cc38053e71597d2f95468e) | docs: show closed\_at in capture-syntax close examples and drop a phantom witness-table writer | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:03 EST |
 | bob-cli--plans | [`bob-cli--plans@9d5a016`](https://github.com/bobs-org/bob-cli--plans/commit/9d5a0162a32bce55d22868e23edb5fe35da59565) | chore(plans): mark rust\_close\_writers done after the bob-cli-y6.10.1 landing | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:55 EST |
+| bob-plugins | [`bob-plugins@3644128`](https://github.com/bobs-org/bob-plugins/commit/3644128e6e0d7087e977e349a5bfb23aff5592d3) | fix(tasks): pin split birth minutes and keep companions out of Pomodoro clock labels | [bob-cli-y6](README.md) | 2026-12-15 09:17:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -219,17 +225,19 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.1][1] | Need epic notes and context | 1 |
-| read-by | [agent:bob-cli-y6.11.1.land][2] | Check existing notes before recording discovered issues from the y6.11.1 landing | 2 |
-| read-by | [agent:bob-cli-y6.3][3] | Need epic context and sibling phases | 1 |
-| read-by | [agent:bob-cli-y6.6][4] | Need epic notes and sibling phases | 1 |
-| read-by | [agent:bob-cli-y6.7][5] | Need epic context and sibling phases | 1 |
-| read-by | [agent:bob-cli-y6.9.1.land][6] | Check remaining phases and notes to route y6.9.1 follow-ups causally tied to the task-minutes epic | 3 |
+| read-by | [agent:bob-cli-y6.10.1.land][2] | Check active parent epic notes for existing DISCOVERED ISSUE entries before filing y6.10.1 follow-ups | 1 |
+| read-by | [agent:bob-cli-y6.11.1.land][3] | Check existing notes before recording discovered issues from the y6.11.1 landing | 2 |
+| read-by | [agent:bob-cli-y6.3][4] | Need epic context and sibling phases | 1 |
+| read-by | [agent:bob-cli-y6.6][5] | Need epic notes and sibling phases | 1 |
+| read-by | [agent:bob-cli-y6.7][6] | Need epic context and sibling phases | 1 |
+| read-by | [agent:bob-cli-y6.9.1.land][7] | Check remaining phases and notes to route y6.9.1 follow-ups causally tied to the task-minutes epic | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.3/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

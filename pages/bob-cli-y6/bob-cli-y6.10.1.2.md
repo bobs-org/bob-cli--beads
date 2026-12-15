@@ -44,8 +44,10 @@ capture-close-minutes: pass the capture draft clock as the close minute for `!` 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.10.1.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y6.10.1.3][2] | Check what sibling phase 2 landed and notes | 1 |
+| read-by | [agent:bob-cli-y6.10.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->
