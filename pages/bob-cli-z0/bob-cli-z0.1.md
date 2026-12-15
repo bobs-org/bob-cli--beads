@@ -34,3 +34,15 @@ git_root_guard: implement and close bead bob-cli-yx. Require the canonical vault
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`72ba354`](https://github.com/bobs-org/bob-cli/commit/72ba35417effcde9eac8816cd1f4ef6a4f2ae9c9) | fix(vault-git): never commit, sync, or intake into a repository that encloses the vault | [bob-cli-z0.1](bob-cli-z0.1.md) | 2026-12-15 11:11:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z0.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md
+
+<!-- sase:referenced-by:end -->

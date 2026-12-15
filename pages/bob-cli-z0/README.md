@@ -37,7 +37,7 @@
 | [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.2](bob-cli-z0.2.md) | Shared write-once version store with a legacy prose union reader | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.3](bob-cli-z0.3.md) | A second same-day print never silently replaces a queued PDF | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.5](bob-cli-z0.5.md) | Kept-universe album loader and album-family subjects | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -59,7 +59,7 @@ flowchart TD
     n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [in_progress]"]
     n9["bob-cli-z0.2: Shared write-once version store with a legacy prose union reader [in_progress]"]
     n10["bob-cli-z0.3: A second same-day print never silently replaces a queued PDF [in_progress]"]
-    n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [in_progress]"]
+    n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [closed]"]
     n12["bob-cli-z0.5: Kept-universe album loader and album-family subjects [in_progress]"]
     n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [in_progress]"]
     n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [in_progress]"]
@@ -118,7 +118,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md) | [bob-cli-z0.2](bob-cli-z0.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md) | [bob-cli-z0.3](bob-cli-z0.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md) | [bob-cli-z0.5](bob-cli-z0.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 0 |
@@ -131,3 +131,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`72ba354`](https://github.com/bobs-org/bob-cli/commit/72ba35417effcde9eac8816cd1f4ef6a4f2ae9c9) | fix(vault-git): never commit, sync, or intake into a repository that encloses the vault | [bob-cli-z0.1](bob-cli-z0.1.md) | 2026-12-15 11:11:03 EST |
+| bob-cli | [`3ff7cf4`](https://github.com/bobs-org/bob-cli/commit/3ff7cf468d2d9430b2c7f1fc26499dc594927bcf) | feat(snapshots): capture note source sets and verify prints from kept bytes | [bob-cli-z0.4](bob-cli-z0.4.md) | 2026-12-15 11:43:59 EST |
