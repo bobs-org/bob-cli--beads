@@ -37,13 +37,14 @@ Every witnessed same-day Rust close writes `[closed_at:: YYYY-MM-DDTHH:MM]` besi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md) | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md) | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c1cbd7b`](https://github.com/bobs-org/bob-cli/commit/c1cbd7b8253f146214cc38053e71597d2f95468e) | docs: show closed\_at in capture-syntax close examples and drop a phantom witness-table writer | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:03 EST |
+| bob-cli--plans | [`bob-cli--plans@9d5a016`](https://github.com/bobs-org/bob-cli--plans/commit/9d5a0162a32bce55d22868e23edb5fe35da59565) | chore(plans): mark rust\_close\_writers done after the bob-cli-y6.10.1 landing | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:55 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -148,7 +148,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.10.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.1/README.md) | [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.10.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.2/README.md) | [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.10.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md) | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-y6.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md) | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md) | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.11.md) | [bob-cli-y6.11](bob-cli-y6.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md) | [bob-cli-y6.11.1.1](bob-cli-y6.11.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md) | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2 |
@@ -210,6 +210,7 @@ flowchart TD
 | bob-cli | [`4d965c3`](https://github.com/bobs-org/bob-cli/commit/4d965c3f3a1d1700bb8d34846d4296b0b8ecb299) | feat(capture)!: stamp capture closes with the draft minute | [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) | 2026-12-15 07:03:14 EST |
 | bob-cli | [`de1feca`](https://github.com/bobs-org/bob-cli/commit/de1fecac68c49d86255e6725cf4177198db85da2) | feat(projects)!: stamp project cascades and task merges with one closed\_at minute | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 2026-12-15 08:17:45 EST |
 | bob-cli | [`c1cbd7b`](https://github.com/bobs-org/bob-cli/commit/c1cbd7b8253f146214cc38053e71597d2f95468e) | docs: show closed\_at in capture-syntax close examples and drop a phantom witness-table writer | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:03 EST |
+| bob-cli--plans | [`bob-cli--plans@9d5a016`](https://github.com/bobs-org/bob-cli--plans/commit/9d5a0162a32bce55d22868e23edb5fe35da59565) | chore(plans): mark rust\_close\_writers done after the bob-cli-y6.10.1 landing | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 2026-12-15 08:49:55 EST |
 
 <!-- sase:referenced-by:start -->
 
