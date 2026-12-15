@@ -29,13 +29,14 @@ align-sheet: keyboard-first Align sheet driving bob prose align, the gB mapping,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md) | [bob-cli-y7.6](bob-cli-y7.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-y7.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.6/README.md) | [bob-cli-y7.6](bob-cli-y7.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`222c6df`](https://github.com/bobs-org/bob-cli/commit/222c6df2784c9d92e6dfbd526752be43f1c13783) | docs(memory): add gB and the Align sheet to the prose glossary | [bob-cli-y7.6](bob-cli-y7.6.md) | 2026-12-15 00:13:19 EST |
+| bob-plugins | [`bob-plugins@84b96e1`](https://github.com/bobs-org/bob-plugins/commit/84b96e1e12870baf565f49b07a354435538b8304) | feat(ledger-tools): add the Align sheet that previews and applies bob prose align | [bob-cli-y7.6](bob-cli-y7.6.md) | 2026-12-15 00:14:50 EST |
 
 <!-- sase:referenced-by:start -->
 
