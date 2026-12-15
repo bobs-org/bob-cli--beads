@@ -32,3 +32,15 @@ split-keep-births: stamp Task Split and Close Card req-carry births from the ges
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7751698`](https://github.com/bobs-org/bob-cli/commit/7751698e7ba49a475e16e3ea94e111246a030788) | feat(tasks): stamp Task Split, req carry, and Keep births with created\_at | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 2026-12-15 04:09:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.9.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
+
+<!-- sase:referenced-by:end -->

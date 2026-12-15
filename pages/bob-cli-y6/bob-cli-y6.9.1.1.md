@@ -45,7 +45,9 @@ capture-births: add the task_instants birth-stamp helper, give the format_task_l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.9.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y6.9.1.2][2] | Check earlier phase notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
 
 <!-- sase:referenced-by:end -->

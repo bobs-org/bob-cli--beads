@@ -35,7 +35,9 @@ js-instant-writers: apply the same witness rule to every bob-plugins birth and c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.11.1.land][1] | Confirm the parent phase closed and see its close note | 2 |
+| read-by | [agent:bob-cli-y6.9.1.2][2] | Check whether js-instant-writers is closed for the SP70+ follow-up | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
 
 <!-- sase:referenced-by:end -->

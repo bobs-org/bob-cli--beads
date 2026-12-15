@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.9.md) | [bob-cli-y6.9](bob-cli-y6.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md) | [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md) | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-y6.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md) | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md) | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 0 |
 
@@ -171,6 +171,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@3fca9a5`](https://github.com/bobs-org/bob-cli--plans/commit/3fca9a5edf8560428c8a017d34bfb84ae2f2db4d) | chore(plans): mark plugin\_instant\_writers done after landing bob-cli-y6.11.1 | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 2026-12-15 02:48:37 EST |
 | bob-cli | [`b779151`](https://github.com/bobs-org/bob-cli/commit/b779151f8312a181a7be48ca1d71298d74c29cb3) | feat(capture)!: stamp capture births with created\_at | [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) | 2026-12-15 03:20:44 EST |
 | bob-cli | [`7751698`](https://github.com/bobs-org/bob-cli/commit/7751698e7ba49a475e16e3ea94e111246a030788) | feat(tasks): stamp Task Split, req carry, and Keep births with created\_at | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 2026-12-15 04:09:57 EST |
+| bob-cli | [`840f9e6`](https://github.com/bobs-org/bob-cli/commit/840f9e6ac6fa63b934970a277d1c32499bd3f49f) | feat(ref): stamp bob ref create and book births with created\_at | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 2026-12-15 04:23:56 EST |
 
 <!-- sase:referenced-by:start -->
 
