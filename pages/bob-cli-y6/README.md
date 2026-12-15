@@ -64,7 +64,7 @@ flowchart TD
     n3["bob-cli-y6.10.1: Rust writers stamp witnessed closes [in_progress]"]
     n4["bob-cli-y6.10.1.1: Close-pair minute, reopen strips, and engine plumbing [closed]"]
     n5["bob-cli-y6.10.1.2: Capture closes stamp the draft minute [closed]"]
-    n6["bob-cli-y6.10.1.3: Project cascades and merges stamp one minute [in_progress]"]
+    n6["bob-cli-y6.10.1.3: Project cascades and merges stamp one minute [closed]"]
     n7["bob-cli-y6.11: Plugin writers stamp witnessed births and closes [closed]"]
     n8["bob-cli-y6.11.1: Plugin writers stamp witnessed births and closes [closed]"]
     n9["bob-cli-y6.11.1.1: Plugin births write created_at [closed]"]
@@ -143,7 +143,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.10.md) | [bob-cli-y6.10](bob-cli-y6.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.10.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.1/README.md) | [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.10.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.2/README.md) | [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-y6.10.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md) | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.10.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.3/README.md) | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.10.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10.1.land/README.md) | [bob-cli-y6.10.1](bob-cli-y6.10.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.11.md) | [bob-cli-y6.11](bob-cli-y6.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.11.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md) | [bob-cli-y6.11.1.1](bob-cli-y6.11.1.1.md) | 1 |
@@ -165,7 +165,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.9.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md) | [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md) | [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-y6.9.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md) | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.land/README.md) | [bob-cli-y6](README.md) | 0 |
 
 ## Commits
@@ -193,7 +193,9 @@ flowchart TD
 | bob-cli | [`749f038`](https://github.com/bobs-org/bob-cli/commit/749f0383383c99e8d24eb2de752adff0e69f1eb5) | test(agents): pin a capture-born birth minute through bob agents bind | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 05:07:03 EST |
 | bob-cli | [`c4aed87`](https://github.com/bobs-org/bob-cli/commit/c4aed87ad94afc80f7508ef21754067236db23bc) | feat(capture)!: leave notes filed in their task's birth minute unstamped | [bob-cli-y6.12](bob-cli-y6.12.md) | 2026-12-15 05:41:23 EST |
 | bob-cli | [`5d567bb`](https://github.com/bobs-org/bob-cli/commit/5d567bb966e1803fadfd4cdeefd3bda123d1d985) | feat(tasks): place witnessed closed\_at minutes in the close-field pair | [bob-cli-y6.10.1.1](bob-cli-y6.10.1.1.md) | 2026-12-15 06:06:05 EST |
+| bob-cli--plans | [`bob-cli--plans@c01e1ce`](https://github.com/bobs-org/bob-cli--plans/commit/c01e1ce04f3f4201d8ab0b8a645244254031f5ea) | chore(plans): mark rust\_birth\_writers done after bob-cli-y6.9.1 lands | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 06:54:23 EST |
 | bob-cli | [`4d965c3`](https://github.com/bobs-org/bob-cli/commit/4d965c3f3a1d1700bb8d34846d4296b0b8ecb299) | feat(capture)!: stamp capture closes with the draft minute | [bob-cli-y6.10.1.2](bob-cli-y6.10.1.2.md) | 2026-12-15 07:03:14 EST |
+| bob-cli | [`de1feca`](https://github.com/bobs-org/bob-cli/commit/de1fecac68c49d86255e6725cf4177198db85da2) | feat(projects)!: stamp project cascades and task merges with one closed\_at minute | [bob-cli-y6.10.1.3](bob-cli-y6.10.1.3.md) | 2026-12-15 08:17:45 EST |
 
 <!-- sase:referenced-by:start -->
 

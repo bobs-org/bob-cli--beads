@@ -57,13 +57,14 @@ Close event: bob-cli-y6.9.1:000035:issue_closed:bob-cli-y6.9.1:82aaf4782d479f060
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`749f038`](https://github.com/bobs-org/bob-cli/commit/749f0383383c99e8d24eb2de752adff0e69f1eb5) | test(agents): pin a capture-born birth minute through bob agents bind | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 05:07:03 EST |
+| bob-cli--plans | [`bob-cli--plans@c01e1ce`](https://github.com/bobs-org/bob-cli--plans/commit/c01e1ce04f3f4201d8ab0b8a645244254031f5ea) | chore(plans): mark rust\_birth\_writers done after bob-cli-y6.9.1 lands | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 06:54:23 EST |
 
 <!-- sase:referenced-by:start -->
 
