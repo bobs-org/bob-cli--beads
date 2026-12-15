@@ -13,7 +13,7 @@ heading-parity: make beatsHeadingWords byte-identical to Rust heading_words, tes
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y7.1](bob-cli-y7.1.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y7.1](bob-cli-y7.1.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y7.5](bob-cli-y7.5.md) ◐ · ⧖ 2026-12-14
 
 ## Agents

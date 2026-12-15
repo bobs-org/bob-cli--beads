@@ -27,10 +27,16 @@ album-links: a Ctrl+L-hintable album link in the Outline cabinet header trail, a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-y7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md) | [bob-cli-y7.4](bob-cli-y7.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@875e7bc`](https://github.com/bobs-org/bob-plugins/commit/875e7bcc57d9e793c80cff576c50685463ac59a0) | feat(prose): link a bound post and its album from both ends | [bob-cli-y7.4](bob-cli-y7.4.md) | 2026-12-14 20:58:28 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y7.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.4/README.md
+
+<!-- sase:referenced-by:end -->
