@@ -59,7 +59,7 @@ flowchart TD
     n10["bob-cli-y6.7: JS instant resolver and placement twin [closed]"]
     n11["bob-cli-y6.8: Date marks show today's minute [in_progress]"]
     n12["bob-cli-y6.8.1: Date marks show today's minute [in_progress]"]
-    n13["bob-cli-y6.8.1.1: Minute model, api option, and Live Preview folding [in_progress]"]
+    n13["bob-cli-y6.8.1.1: Minute model, api option, and Live Preview folding [closed]"]
     n14["bob-cli-y6.8.1.2: Reading view, Tasks results, rollover, and accessibility [in_progress]"]
     n15["bob-cli-y6.9: Rust writers stamp witnessed births [in_progress]"]
     n0 --> n1
@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-y6.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.6/README.md) | [bob-cli-y6.6](bob-cli-y6.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.7/README.md) | [bob-cli-y6.7](bob-cli-y6.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.8.md) | [bob-cli-y6.8](bob-cli-y6.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-y6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md) | [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.1/README.md) | [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.2/README.md) | [bob-cli-y6.8.1.2](bob-cli-y6.8.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.8.1.land/README.md) | [bob-cli-y6.8.1](bob-cli-y6.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9/README.md) | [bob-cli-y6.9](bob-cli-y6.9.md) | 0 |
@@ -128,6 +128,7 @@ flowchart TD
 | bob-cli | [`ff09d64`](https://github.com/bobs-org/bob-cli/commit/ff09d64db79d17f6fa4e4eaf32f9b4229a6b0f37) | docs(tasks): list the bob-plugins task-instant readers in the rollout | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:49:28 EST |
 | bob-plugins | [`bob-plugins@35af585`](https://github.com/bobs-org/bob-plugins/commit/35af58589b819428e0609e6178a5f20f343a255c) | feat(ledger-tools): add the taskInstants twin and companion-aware placement | [bob-cli-y6.7](bob-cli-y6.7.md) | 2026-12-14 22:50:11 EST |
 | bob-cli | [`e42e4c3`](https://github.com/bobs-org/bob-cli/commit/e42e4c3e7814b620803d1d9796eb4a2ba86deffd) | docs(date-marks): pin Live Preview minute folding, repair exclusion, and reveal | [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) | 2026-12-14 23:38:17 EST |
+| bob-plugins | [`bob-plugins@15221d0`](https://github.com/bobs-org/bob-plugins/commit/15221d09c83a8fc7a7010afd770ee55fe9948a89) | feat(ledger-tools): fold minute companions into Live Preview date marks | [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) | 2026-12-14 23:39:03 EST |
 
 <!-- sase:referenced-by:start -->
 

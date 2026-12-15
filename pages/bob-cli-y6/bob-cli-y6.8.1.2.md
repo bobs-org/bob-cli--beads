@@ -13,7 +13,7 @@ minute-rendered-views: fold valid companions in reading view (exact source line)
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [bob-cli-y6.8.1.1](bob-cli-y6.8.1.1.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
