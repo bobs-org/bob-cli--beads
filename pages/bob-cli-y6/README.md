@@ -15,7 +15,7 @@ Every task Bob witnesses being born or closed records that minute in an optional
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-y6.1](bob-cli-y6.1.md) | Stop Task Split and promote leaking inline fields | ✓ closed | small | 2026-12-14 | 1 | 1 |
+| [bob-cli-y6.1](bob-cli-y6.1.md) | Stop Task Split and promote leaking inline fields | ✓ closed | small | 2026-12-14 | 1 | 2 |
 | [bob-cli-y6.10](bob-cli-y6.10.md) | Rust writers stamp witnessed closes | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.11](bob-cli-y6.11.md) | Plugin writers stamp witnessed births and closes | ◐ in_progress | large | 2026-12-14 | 1 | 0 |
 | [bob-cli-y6.12](bob-cli-y6.12.md) | Notes in the birth minute stay unstamped | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
@@ -76,7 +76,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.1/README.md) | [bob-cli-y6.1](bob-cli-y6.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.1/README.md) | [bob-cli-y6.1](bob-cli-y6.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-y6.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.10/README.md) | [bob-cli-y6.10](bob-cli-y6.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11/README.md) | [bob-cli-y6.11](bob-cli-y6.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-y6.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.12/README.md) | [bob-cli-y6.12](bob-cli-y6.12.md) | 0 |
@@ -98,6 +98,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@2c8f088`](https://github.com/bobs-org/bob-plugins/commit/2c8f088331c1421847a8ff77b49e736247374ba8) | refactor(plugins): route task close dates through one shared twin | [bob-cli-y6.3](bob-cli-y6.3.md) | 2026-12-14 20:46:37 EST |
 | bob-cli | [`32b6a89`](https://github.com/bobs-org/bob-cli/commit/32b6a8922c1b2569a66001f584acdf9ce8169240) | refactor(tasks): route every close-date write through one pair helper | [bob-cli-y6.2](bob-cli-y6.2.md) | 2026-12-14 20:55:43 EST |
 | bob-cli | [`1e287d8`](https://github.com/bobs-org/bob-cli/commit/1e287d8fc9514125b787b85603621ed9ace500de) | fix(split): keep inline fields out of a split task's title, ID, and alias | [bob-cli-y6.1](bob-cli-y6.1.md) | 2026-12-14 21:14:48 EST |
+| bob-plugins | [`bob-plugins@ce97dbf`](https://github.com/bobs-org/bob-plugins/commit/ce97dbf9cb11e96001da2c751dd6f6fe70c79053) | fix(split): keep inline fields out of split tasks and normalize promoted datetimes | [bob-cli-y6.1](bob-cli-y6.1.md) | 2026-12-14 21:15:24 EST |
 
 <!-- sase:referenced-by:start -->
 
