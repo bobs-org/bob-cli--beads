@@ -26,7 +26,7 @@ grammar-break: feat(capture)!, GRAMMAR_REVISION 50, one atomic commit. The %o fa
 ## Dependencies
 
 - **Depends on:** [bob-cli-yz.2.1.1](bob-cli-yz.2.1.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

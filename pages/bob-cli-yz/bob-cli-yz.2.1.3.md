@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-yz.2.1](bob-cli-yz.2.1.md) / bob-cli-yz.2.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-yz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-yz.2.md) · **Assignee:** `bob-cli-yz.2.1.3` · **Size:** medium
-**Created:** 2026-12-15 11:05:38 EST
+**Created:** 2026-12-15 11:05:38 EST · **Closed:** 2026-12-15 14:41:56 EST
 **Plan:** [202612/percent\_o\_grammar\_50.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/percent_o_grammar_50.md)
 
 ## Description
@@ -31,10 +31,12 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 
 [2026-12-15T19:40:03Z · bob-cli-yz.2.1.3] PROPOSED FOLLOW-UP: (sase host) a commit-finalizer failure after an accepted declaration loses the agent's work — the tmp_261215_130728 run failed with "unreadable_bead_status: the assigned bead status could not be read; close is refused", then the workspace was reset with tracked edits discarded and only untracked files stashed; the finalizer should retry the transient bead read or keep the full diff (tracked included) recoverable
 
+[2026-12-15T19:41:56Z · bob-cli-yz.2.1.3] Closed by explicit `sase stitch create -B close` after create_commit landed ab27442d4 ("feat(capture): guard misplaced %o:<tag> directives and cover grammar-50 task-tag edges"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-yz.2.1.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-yz.2.1.2](bob-cli-yz.2.1.2.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.2.1.4](bob-cli-yz.2.1.4.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.2.1.4](bob-cli-yz.2.1.4.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -55,7 +57,9 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.2][1] | Sibling is in_progress though it depends on my phase; check whether it did anything | 1 |
+| read-by | [agent:bob-cli-yz.2.1.3][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->
