@@ -32,7 +32,9 @@ rust-birth-writers: write `created_at` from one clock per gesture at every gestu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.11.1.1][1] | Check whether Rust birth writers changed shared fixtures | 1 |
+| read-by | [agent:bob-cli-y6.11.1.land][2] | Check sibling phase status for fixture drift and integration | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
 
 <!-- sase:referenced-by:end -->

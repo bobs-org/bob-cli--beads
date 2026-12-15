@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/plugin_instant_writers.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/plugin_instant_writers.md
 
@@ -49,13 +49,7 @@ Phase 3 recorded no follow-ups. Its note that scripts/test-obsidian-task-settle-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli--plans | [`bob-cli--plans@3fca9a5`](https://github.com/bobs-org/bob-cli--plans/commit/3fca9a5edf8560428c8a017d34bfb84ae2f2db4d) | chore(plans): mark plugin\_instant\_writers done after landing bob-cli-y6.11.1 | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 2026-12-15 02:48:37 EST |
+| [bbugyi200.athena.bob-cli-y6.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md) | [bob-cli-y6.11.1](bob-cli-y6.11.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -65,8 +59,10 @@ Phase 3 recorded no follow-ups. Its note that scripts/test-obsidian-task-settle-
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.11.1.1][1] | Need parent epic context | 1 |
 | read-by | [agent:bob-cli-y6.11.1.3][2] | Need epic context and notes from sibling phases | 1 |
+| read-by | [agent:bob-cli-y6.11.1.land][3] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.land/README.md
 
 <!-- sase:referenced-by:end -->

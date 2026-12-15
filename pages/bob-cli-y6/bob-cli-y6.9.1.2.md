@@ -13,7 +13,7 @@ split-keep-births: stamp Task Split and Close Card req-carry births from the ges
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

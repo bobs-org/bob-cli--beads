@@ -13,7 +13,7 @@ ref-book-births: carry one birth minute from `bob ref create` through SyncOption
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-y6.9.1.1](bob-cli-y6.9.1.1.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
