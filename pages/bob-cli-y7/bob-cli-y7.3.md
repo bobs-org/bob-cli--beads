@@ -28,10 +28,16 @@ heading-parity: make beatsHeadingWords byte-identical to Rust heading_words, tes
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-y7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md) | [bob-cli-y7.3](bob-cli-y7.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@da008a7`](https://github.com/bobs-org/bob-plugins/commit/da008a70a5caf3b3b77184e28e745425fcd7243f) | fix(beats): read heading words exactly as bob does | [bob-cli-y7.3](bob-cli-y7.3.md) | 2026-12-14 21:49:45 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y7.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md
+
+<!-- sase:referenced-by:end -->

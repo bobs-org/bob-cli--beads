@@ -23,7 +23,7 @@ align-model: add heading levels to PostOutline, a pure align planner beside matc
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-y7.2](bob-cli-y7.2.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y7.2](bob-cli-y7.2.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [bob-cli-y7.3](bob-cli-y7.3.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
