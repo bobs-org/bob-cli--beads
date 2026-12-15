@@ -42,7 +42,13 @@ coverage-and-guard: test(capture) plus feat(capture). CLI-level coverage of ever
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-yz.2.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.3/README.md) | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ab27442`](https://github.com/bobs-org/bob-cli/commit/ab27442d45c423d28ebc0dcc1a07b302e38049f5) | feat(capture): guard misplaced %o:\<tag\> directives and cover grammar-50 task-tag edges | [bob-cli-yz.2.1.3](bob-cli-yz.2.1.3.md) | 2026-12-15 14:41:19 EST |
 
 <!-- sase:referenced-by:start -->
 

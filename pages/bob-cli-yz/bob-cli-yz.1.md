@@ -21,7 +21,7 @@ tag-kind-unify: refactor(capture) with no grammar, wire, copy, or byte change. O
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-yz.2](bob-cli-yz.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.2](bob-cli-yz.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

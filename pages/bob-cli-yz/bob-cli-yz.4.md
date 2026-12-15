@@ -13,7 +13,7 @@ tag-menu: feat(capture). A task_tag completion context (opened by %o, %o:, %o;) 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-yz.2](bob-cli-yz.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-yz.2](bob-cli-yz.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.5](bob-cli-yz.5.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
