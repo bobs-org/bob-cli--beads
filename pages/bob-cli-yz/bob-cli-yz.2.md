@@ -13,7 +13,7 @@ tag-directive-grammar: feat(capture)! grammar 50. Add the %o: lexer family, a Ta
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-yz.1](bob-cli-yz.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-yz.1](bob-cli-yz.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.3](bob-cli-yz.3.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.4](bob-cli-yz.4.md) ◐ · ⧖ 2026-12-15
 
@@ -21,4 +21,16 @@ tag-directive-grammar: feat(capture)! grammar 50. Add the %o: lexer family, a Ta
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-yz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2/README.md) | [bob-cli-yz.2](bob-cli-yz.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-yz.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-yz.2.md) | [bob-cli-yz.2](bob-cli-yz.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-yz.1][1] | Check whether phase 2 concurrently started; avoid conflicts | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.1/README.md
+
+<!-- sase:referenced-by:end -->
