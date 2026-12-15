@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
 
@@ -30,7 +30,7 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -52,7 +52,7 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 flowchart TD
     n0["bob-cli-z0: Universal note snapshots: one archive-first engine for every note Bob prints [in_progress]"]
     n1["bob-cli-z0.1: Vault Git writes never escape to an enclosing repository [closed]"]
-    n2["bob-cli-z0.10: Kind-aware bob snapshots diff [in_progress]"]
+    n2["bob-cli-z0.10: Kind-aware bob snapshots diff [closed]"]
     n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [in_progress]"]
     n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [in_progress]"]
     n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
@@ -111,7 +111,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-z0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md) | [bob-cli-z0.1](bob-cli-z0.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
@@ -138,6 +138,7 @@ flowchart TD
 | bob-cli | [`5b33adc`](https://github.com/bobs-org/bob-cli/commit/5b33adc464dcc2d62359a79ef85913ef9989b674) | fix(ref): never silently replace a queued same-day snapshot PDF | [bob-cli-z0.3](bob-cli-z0.3.md) | 2026-12-15 12:03:06 EST |
 | bob-cli | [`36c7ed8`](https://github.com/bobs-org/bob-cli/commit/36c7ed81cd36eeb8462034ef77cf8a0835a4c780) | feat(snapshots): keep an album as one subject and print it from kept files only | [bob-cli-z0.5](bob-cli-z0.5.md) | 2026-12-15 13:28:12 EST |
 | bob-cli | [`6a4dbb6`](https://github.com/bobs-org/bob-cli/commit/6a4dbb6764055ba8fd9a5375ae19737d487da157) | feat(snapshots): add eligibility, derived history, live drift, and read-only bob snapshots list/show/check | [bob-cli-z0.6](bob-cli-z0.6.md) | 2026-12-15 15:50:32 EST |
+| bob-cli | [`4e446ee`](https://github.com/bobs-org/bob-cli/commit/4e446ee20764b9967a9afac32b604f9e6c3bf610) | feat(snapshots): add kind-aware bob snapshots diff with snapshot\_diff\_v1 JSON | [bob-cli-z0.10](bob-cli-z0.10.md) | 2026-12-15 17:26:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -149,10 +150,12 @@ flowchart TD
 | read-by | [agent:bob-cli-z0.3][2] | Epic context and sibling phase statuses | 1 |
 | read-by | [agent:bob-cli-z0.4][3] | Check sibling phase status for epic | 1 |
 | read-by | [agent:bob-cli-z0.5][4] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.6][5] | Check sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
 
 <!-- sase:referenced-by:end -->

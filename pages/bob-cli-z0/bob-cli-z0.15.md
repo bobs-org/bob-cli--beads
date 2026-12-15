@@ -13,7 +13,7 @@ version_sheet: generalize the prose version sheet (Contents-first for the album 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z0.10](bob-cli-z0.10.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.10](bob-cli-z0.10.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.14](bob-cli-z0.14.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
 

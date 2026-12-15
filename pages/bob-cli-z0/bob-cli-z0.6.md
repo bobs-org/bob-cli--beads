@@ -29,7 +29,7 @@ snapshot_history: add eligibility with teaching refusals and derived per-subject
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.10](bob-cli-z0.10.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.10](bob-cli-z0.10.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.11](bob-cli-z0.11.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.2](bob-cli-z0.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.5](bob-cli-z0.5.md) ✓ · ⧖ 2026-12-15
@@ -54,7 +54,9 @@ snapshot_history: add eligibility with teaching refusals and derived per-subject
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.6][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
 
 <!-- sase:referenced-by:end -->
