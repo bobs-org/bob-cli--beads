@@ -19,7 +19,7 @@ date-mark-display: fold each companion into its date's mark so today reads `+ 19
 
 - **Blocks:** [bob-cli-y6.11](bob-cli-y6.11.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [bob-cli-y6.7](bob-cli-y6.7.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [bob-cli-y6.9](bob-cli-y6.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

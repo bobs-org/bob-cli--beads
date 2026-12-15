@@ -28,13 +28,14 @@ plugin-local-close-writers: give the close-field twin its `minute` (strip `close
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md) | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-y6.11.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.11.1.2/README.md) | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`62d3659`](https://github.com/bobs-org/bob-cli/commit/62d36598726aff2f16029ba242f7c71f8a90758f) | docs(task-instants): list the plugin local close writers that stamp closed\_at | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2026-12-15 02:01:15 EST |
+| bob-plugins | [`bob-plugins@ef888b1`](https://github.com/bobs-org/bob-plugins/commit/ef888b18da387851e207cfa608fe908b485dbc8e) | feat(tasks): stamp witnessed close minutes from plugin local close writers | [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) | 2026-12-15 02:02:06 EST |
 
 <!-- sase:referenced-by:start -->
 

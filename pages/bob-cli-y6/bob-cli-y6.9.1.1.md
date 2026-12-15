@@ -24,7 +24,7 @@ capture-births: add the task_instants birth-stamp helper, give the format_task_l
 ## Dependencies
 
 - **Blocks:** [bob-cli-y6.9.1.2](bob-cli-y6.9.1.2.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -46,8 +46,10 @@ capture-births: add the task_instants birth-stamp helper, give the format_task_l
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.9.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-y6.9.1.2][2] | Check earlier phase notes | 1 |
+| read-by | [agent:bob-cli-y6.9.1.3][3] | See what the birth helper phase landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md
 
 <!-- sase:referenced-by:end -->

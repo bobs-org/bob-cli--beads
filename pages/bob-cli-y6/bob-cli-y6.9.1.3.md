@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-y6.9.1](bob-cli-y6.9.1.md) / bob-cli-y6.9.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.9.md) · **Assignee:** `bob-cli-y6.9.1.3` · **Size:** medium
-**Created:** 2026-12-15 00:50:21 EST
+**Created:** 2026-12-15 00:50:21 EST · **Closed:** 2026-12-15 04:24:38 EST
 **Plan:** [202612/rust\_birth\_writers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md)
 
 ## Description
@@ -18,6 +18,8 @@ ref-book-births: carry one birth minute from `bob ref create` through SyncOption
 [2026-12-15T09:22:37Z · bob-cli-y6.9.1.3] PROPOSED FOLLOW-UP: Decide whether capture ref-job and Keep URL reading-task births should carry a minute — the plan said a capture ref job worker "runs bob ref create", but the worker calls ingest_url directly after the capture moment, so this phase leaves those births date-only; the job file records the capture instant (created_at) if Bryan wants it threaded with a matching created date.
 
 [2026-12-15T09:22:42Z · bob-cli-y6.9.1.3] PROPOSED FOLLOW-UP: capture-births doc gap — docs/reference/capture-syntax.md (lines ~218-647) and docs/index.md (~34-42) still show newly captured #task lines without [created_at::]; also src/native/capture_project_note.rs:1189 has a duplicated #[test] attribute (duplicate_macro_attributes warning) from b779151f.
+
+[2026-12-15T09:24:38Z · bob-cli-y6.9.1.3] Closed by explicit `sase stitch create -B close` after create_commit landed 840f9e6a ("feat(ref): stamp bob ref create and book births with created_at"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-y6.9.1.3` if more work remains.
 
 ## Dependencies
 
@@ -34,3 +36,15 @@ ref-book-births: carry one birth minute from `bob ref create` through SyncOption
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`840f9e6`](https://github.com/bobs-org/bob-cli/commit/840f9e6ac6fa63b934970a277d1c32499bd3f49f) | feat(ref): stamp bob ref create and book births with created\_at | [bob-cli-y6.9.1.3](bob-cli-y6.9.1.3.md) | 2026-12-15 04:23:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-y6.9.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-y6.9](bob-cli-y6.9.md) / bob-cli-y6.9.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-y6.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-y6.9.md) · **Assignee:** `bob-cli-y6.9.1.land`
-**Created:** 2026-12-15 00:50:20 EST
+**Created:** 2026-12-15 00:50:20 EST · **Closed:** 2026-12-15 04:53:16 EST
 **Plan:** [202612/rust\_birth\_writers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rust_birth_writers.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/rust_birth_writers.md
 
@@ -25,11 +25,21 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 Every gesture-born Rust task birth writes `[created_at:: YYYY-MM-DDTHH:MM]` from the gesture's one clock (capture, project-note capture, Task Split and req carry, `bob ref create` reading tasks, book births), Google Keep imports write Keep's own instant, and every reconstruction, recurring line, and ambiguous writer stays date-only, with capture lanes inside their latency budgets.
 
+## Notes
+
+[2026-12-15T09:53:16Z · bob-cli-y6.9.1.land] Land verified. Step 1: read all three phases (y6.9.1.1 capture-births b779151f, y6.9.1.2 split-keep-births 7751698e, y6.9.1.3 ref-book-births 840f9e6a) and their notes, and reviewed the source against plan:202612/rust_birth_writers.md and its governing decisions. task_instants::stamp_birth is the one placement path (None/refusal/authored created_at unchanged, trailing newline kept); format_task_line/format_pomodoro_task_line/format_task_line_with_status take Option birth; capture Task/^id/:/%z/%f births and the queued ref fallback pass the draft now; gmail passes None; Keep derives (created, minute) from Keep's one instant in Bob's zone (unparseable -> None); project-note residents stamp only when Bob appends created; plan_task_split/carry_req stamp from one clock per gesture (Close Card threads the capture draft clock, no second sample); SyncOptions/PdfSyncPlan.birth_minute is Some only on the synchronous bob ref create pipeline, Insert stamps only ReadingTaskKind::Birth, book birth stamps ^prj owner + chapter 1, overwrite accepts/carries one valid chapter-1 minute and still protects others, promotion/annotations/migration/scans/drains/reopens stay date-only. No closed_at written, no Cargo.toml/CHANGELOG edits; feat(capture)! marks the documented output break. Bench (y6.9.1.1, 15 runs, base 8e9839b5): worst lane dry-run-plain 11.1->11.9 ms p50 (+6.8%), all lanes in budget. Smoke test on a scratch vault with BOB_NOW=2026-12-14 19:15:42 TZ=America/New_York: plain capture -> [created_at:: 2026-12-14T19:15] [created::2026-12-14]; %f -> [fresh:: ] [created_at:: ] [created::]; typed [repeat:: every day] date-only; & capture puts the companion left of [created::] [id::] [dependsOn::]; bob task split stamps the new task; bob task tidy reports 0 repairs. Step 2 integration: commits since the epic started are 623e6bc5 (agents requests, read-only), f79b2674 (bob agents bind), and three docs-only task-instants Rollout bullets for plugin writers. bind consumes #agent and lands its link left of the companion; added bind_tests a_capture_born_minute_stays_beside_created_after_bind and confirmed end to end (requests title clean, bound line resolves, tidy clean). Epic-caused doc drift fixed: docs/reference/capture-syntax.md Output/markdown byte examples, docs/index.md inline line, docs/guides/add-prerequisites.md, docs/start/first-bob-day.md now show the companion (09:02 = docs sandbox DEFAULT_NOW and capture.svg); bob-task card fences left alone (the docs renderer has no minute folding and they depict cards, not bytes); clarified task-instants.md Rollout 'a Keep import' -> 'a Keep link's reading task'. Removed the duplicated #[test] on capture_project_note.rs managed_log_shaped_bullets_are_not_special_cased (pre-existing since 8e9839b5, reported by y6.9.1.1 #3 and y6.9.1.3 #3). Gates: just check exit 0 (15875 passed, 0 failed), just docs-check passed. Follow-up triage: y6.9.1.1 #2 bench_capture A/B noise -> new task bob-cli-yf (bug, small; sequential per-binary sampling, related to bob-cli-ww/ug, not a duplicate); y6.9.1.1 #3 and y6.9.1.3 #3 duplicate #[test] -> fixed here; y6.9.1.3 #3 doc gap -> fixed here (epic-caused); y6.9.1.2 #1 bob-plugins task_split vectors copy lacks SP70-SP74/input.now (verified at bob-plugins be303867) -> DISCOVERED ISSUE note on bob-cli-y6 (causal to the parent epic, whose y6.11 phase owns the JS copy); y6.9.1.3 #2 capture ref-job/Keep-link reading-task minute -> DISCOVERED ISSUE note on bob-cli-y6 (witness-rule classification call for Bryan; currently date-only and documented). Declined: a docs bob-task fence minute renderer (cards are not byte claims). epic-symbols: none.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-y6.9.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.land/README.md) | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`749f038`](https://github.com/bobs-org/bob-cli/commit/749f0383383c99e8d24eb2de752adff0e69f1eb5) | test(agents): pin a capture-born birth minute through bob agents bind | [bob-cli-y6.9.1](bob-cli-y6.9.1.md) | 2026-12-15 05:07:03 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -39,8 +49,10 @@ Every gesture-born Rust task birth writes `[created_at:: YYYY-MM-DDTHH:MM]` from
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y6.9.1.1][1] | Need epic decisions and notes | 1 |
 | read-by | [agent:bob-cli-y6.9.1.2][2] | Need epic decisions and notes | 1 |
+| read-by | [agent:bob-cli-y6.9.1.3][3] | Need epic decisions and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y6.9.1.3/README.md
 
 <!-- sase:referenced-by:end -->
