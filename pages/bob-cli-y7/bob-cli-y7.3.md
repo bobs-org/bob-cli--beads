@@ -43,7 +43,9 @@ heading-parity: make beatsHeadingWords byte-identical to Rust heading_words, tes
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y7.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y7.5][2] | Read handoff notes from prerequisite phases for merged outline | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 
 <!-- sase:referenced-by:end -->

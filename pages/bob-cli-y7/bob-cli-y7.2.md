@@ -41,7 +41,9 @@ align-cli: preview-by-default command with per-item action overrides, a guarded 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-y7.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-y7.5][2] | Read handoff notes from prerequisite phases for merged outline | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-y7.5/README.md
 
 <!-- sase:referenced-by:end -->
