@@ -13,7 +13,7 @@ plugin-tasks-command-closes: after a Bob gesture runs a Tasks set-status command
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-y6.11.1.2](bob-cli-y6.11.1.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
