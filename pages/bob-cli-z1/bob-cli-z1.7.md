@@ -13,7 +13,7 @@ req-birth-toggle-promote: translate note stamps to and from the req field in tog
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z1.6](bob-cli-z1.6.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z1.6](bob-cli-z1.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

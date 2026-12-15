@@ -27,7 +27,7 @@ req-birth-readers: optional created_at on req JSON surfaces, semantic text on ev
 
 - **Depends on:** [bob-cli-z1.2](bob-cli-z1.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z1.5](bob-cli-z1.5.md) ◐ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z1.6](bob-cli-z1.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z1.6](bob-cli-z1.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -40,3 +40,15 @@ req-birth-readers: optional created_at on req JSON surfaces, semantic text on ev
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1ca8a2f`](https://github.com/bobs-org/bob-cli/commit/1ca8a2f5e8c9495086bd1caad1642f6ad18508e1) | feat(reqs): show req birth minutes as additive JSON, clean every req text, and repair them in tidy | [bob-cli-z1.3](bob-cli-z1.3.md) | 2026-12-15 17:09:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md
+
+<!-- sase:referenced-by:end -->
