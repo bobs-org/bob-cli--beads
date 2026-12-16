@@ -22,7 +22,7 @@ same-note-split: strip the staged task line's line ending with taskSplitStripEnd
 ## Dependencies
 
 - **Depends on:** [bob-cli-104.5](bob-cli-104.5.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-104.7](bob-cli-104.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-104.7](bob-cli-104.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
