@@ -13,7 +13,7 @@ reconcile-keeps-prose: in task_status_hooks/structure.rs, delete duplicate compl
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-104.2](bob-cli-104.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-104.2](bob-cli-104.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.4](bob-cli-104.4.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

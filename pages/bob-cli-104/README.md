@@ -7,6 +7,18 @@
 **Created:** 2026-12-16 09:14:40 EST
 **Plan:** [202612/ranked\_beads\_fix\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ranked_beads_fix_train.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/ranked_beads_fix_train.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ranked_beads_fix_train.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Seventeen verified task beads are fixed in ranked order by one agent at a time: the docs-check and proptest gates stop lying, unattended reconcile and direct cancel stop deleting authored text, the brief panic and the broken same-note Task Split are gone, close writers stop losing fields, the json-outputs page has headroom, and the most corroborated test flakes are fixed. The land agent alone verifies every fix on the integrated tree and closes each task bead with failing-before and passing-after evidence, plus the re-checked stale beads.
@@ -15,9 +27,9 @@ Seventeen verified task beads are fixed in ranked order by one agent at a time: 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-104.1](bob-cli-104.1.md) | Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs | ✓ closed | small | 2026-12-16 | 1 | 1 |
+| [bob-cli-104.1](bob-cli-104.1.md) | Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs | ✓ closed | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.10](bob-cli-104.10.md) | Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-104.2](bob-cli-104.2.md) | Fix the albums prose\_rules proptest on both saved seeds | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-104.2](bob-cli-104.2.md) | Fix the albums prose\_rules proptest on both saved seeds | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-104.3](bob-cli-104.3.md) | Stop unattended reconcile from deleting prose lines and continuation paragraphs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.4](bob-cli-104.4.md) | Fix the cancel prune list-marker bug and make direct cancel keep notes | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.5](bob-cli-104.5.md) | Stop bob periods brief from panicking on multi-byte Work Log leads | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
@@ -33,7 +45,7 @@ flowchart TD
     n0["bob-cli-104: Fix the seventeen highest-impact task beads, one phase at a time [in_progress]"]
     n1["bob-cli-104.1: Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs [closed]"]
     n2["bob-cli-104.10: Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline [in_progress]"]
-    n3["bob-cli-104.2: Fix the albums prose_rules proptest on both saved seeds [in_progress]"]
+    n3["bob-cli-104.2: Fix the albums prose_rules proptest on both saved seeds [closed]"]
     n4["bob-cli-104.3: Stop unattended reconcile from deleting prose lines and continuation paragraphs [in_progress]"]
     n5["bob-cli-104.4: Fix the cancel prune list-marker bug and make direct cancel keep notes [in_progress]"]
     n6["bob-cli-104.5: Stop bob periods brief from panicking on multi-byte Work Log leads [in_progress]"]
@@ -66,9 +78,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.1/README.md) | [bob-cli-104.1](bob-cli-104.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-104.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.1/README.md) | [bob-cli-104.1](bob-cli-104.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.10/README.md) | [bob-cli-104.10](bob-cli-104.10.md) | 0 |
-| [bbugyi200.athena.bob-cli-104.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.2/README.md) | [bob-cli-104.2](bob-cli-104.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-104.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.2/README.md) | [bob-cli-104.2](bob-cli-104.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-104.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.3/README.md) | [bob-cli-104.3](bob-cli-104.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.4/README.md) | [bob-cli-104.4](bob-cli-104.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md) | [bob-cli-104.5](bob-cli-104.5.md) | 0 |
@@ -82,4 +94,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@7af52d3`](https://github.com/bobs-org/bob-plugins/commit/7af52d3155b953dff624e38dd4aed0ea0723ddef) | fix(docs-check): isolate cache clone target dir and serialize concurrent runs | [bob-cli-104.1](bob-cli-104.1.md) | 2026-12-16 09:30:55 EST |
+| bob-cli | [`af20675`](https://github.com/bobs-org/bob-cli/commit/af20675c27b0a8a8082b335fc25b9b2ff6bea48e) | fix(albums): keep prose\_rules seeds from failing an accepted write | [bob-cli-104.2](bob-cli-104.2.md) | 2026-12-16 10:07:15 EST |
