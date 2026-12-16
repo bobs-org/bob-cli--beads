@@ -27,10 +27,11 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`702041d`](https://github.com/bobs-org/bob-cli/commit/702041dc0cfde4fa409d5c2382c82b3c4c39a38d) | docs(decisions): publish task card tags decision | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:39:55 EST |
+| bob-plugins | [`bob-plugins@cd47102`](https://github.com/bobs-org/bob-plugins/commit/cd4710202fe27352a3a21de2124ca3a5aaef9194) | feat(navigation): add task card tags stage model | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:40:35 EST |
