@@ -7,6 +7,18 @@
 **Created:** 2026-12-16 10:42:03 EST
 **Plan:** [202612/recurring\_task\_continuity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/recurring_task_continuity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomodoro and link-based closes, capture `!`, Mac Capture, relation complete labels, and the Task Card) goes through one Bob recurrence planner. In one write with one undo, it closes the occurrence and writes the next one, with Tasks' date math and Tasks syntax on disk. It moves the recipe (reqs, named drawers, open subtasks) forward and keeps the record (notes, logs, wires, relations) on the closed row. Where the chain scope applies, it links the new occurrence back with `recurred from`. No close path ends a series or loses its steps silently. Cancel becomes an honest Skip or Stop. The Task Card gains a Repeat stage.
@@ -15,11 +27,11 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-105.1](bob-cli-105.1.md) | A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-105.10](bob-cli-105.10.md) | Task Card Skip and Stop and honest recurring copy across navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.1](bob-cli-105.1.md) | A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-105.10](bob-cli-105.10.md) | Task Card Skip and Stop and honest recurring copy across navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.11](bob-cli-105.11.md) | Date-anchored chain chips, traveling-drawer marks, and the recurrence header | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-105.12](bob-cli-105.12.md) | Task Card \`r\` Repeat stage with live preview and skip missed runs | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-105.13](bob-cli-105.13.md) | Cross-surface acceptance, docs, and memory as answered | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.12](bob-cli-105.12.md) | Task Card \`r\` Repeat stage with live preview and skip missed runs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-105.13](bob-cli-105.13.md) | Cross-surface acceptance, docs, and memory as answered | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.2](bob-cli-105.2.md) | The \`recurred from\` relation pair and occurrence-dated, archive-aware IDs | ◐ in_progress | small | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.3](bob-cli-105.3.md) | The recurring close planner, where the recipe travels and the record stays | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.4](bob-cli-105.4.md) | Skip, Stop, and the pristine reopen reversal in the same planner | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -27,14 +39,14 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 | [bob-cli-105.6](bob-cli-105.6.md) | Recurring lints and tidy stripping of leaked per-occurrence fields | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.7](bob-cli-105.7.md) | ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.8](bob-cli-105.8.md) | One-write, one-undo recurring Done in the active editor | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-105: Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away [in_progress]"]
-    n1["bob-cli-105.1: A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors [in_progress]"]
+    n1["bob-cli-105.1: A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors [closed]"]
     n2["bob-cli-105.10: Task Card Skip and Stop and honest recurring copy across navigation hotkeys [in_progress]"]
     n3["bob-cli-105.11: Date-anchored chain chips, traveling-drawer marks, and the recurrence header [in_progress]"]
     n4["bob-cli-105.12: Task Card `r` Repeat stage with live preview and skip missed runs [in_progress]"]
@@ -83,8 +95,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-105.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.1/README.md) | [bob-cli-105.1](bob-cli-105.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.1/README.md) | [bob-cli-105.1](bob-cli-105.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md) | [bob-cli-105.10](bob-cli-105.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md) | [bob-cli-105.11](bob-cli-105.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.12/README.md) | [bob-cli-105.12](bob-cli-105.12.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.13/README.md) | [bob-cli-105.13](bob-cli-105.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md) | [bob-cli-105.2](bob-cli-105.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.3/README.md) | [bob-cli-105.3](bob-cli-105.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.4/README.md) | [bob-cli-105.4](bob-cli-105.4.md) | 0 |
@@ -92,9 +107,12 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.6/README.md) | [bob-cli-105.6](bob-cli-105.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 0 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5f8d027`](https://github.com/bobs-org/bob-cli/commit/5f8d0271c79045aaa905c61a50a6be665704862f) | feat(relations): reserve recurring chain labels | [bob-cli-105.2](bob-cli-105.2.md) | 2026-12-16 10:47:08 EST |
+| bob-cli | [`c2679e5`](https://github.com/bobs-org/bob-cli/commit/c2679e5d2c7632767a0500a682b169d82bf6d048) | feat(task-recur): add recurrence rule engine with Tasks-parity vectors and docs | [bob-cli-105.1](bob-cli-105.1.md) | 2026-12-16 12:24:59 EST |

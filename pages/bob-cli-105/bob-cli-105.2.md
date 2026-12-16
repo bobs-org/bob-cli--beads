@@ -15,6 +15,8 @@ chain_primitives: add the `recurred from`/`recurred to` named inverse pair with 
 
 [2026-12-16T15:46:20Z · bob-cli-105.2] PROPOSED FOLLOW-UP: Finish archive-aware occurrence ID minting: collect IDs from the paired done/ archive plus note, add occurrence-dated minting, and route every recurring-line mint through it; this turn only landed the named inverse pair, effect-config reservation, and relation docs.
 
+[2026-12-16T17:04:51Z · bob-cli-105.2] PROPOSED FOLLOW-UP: Align the two task-sync fixtures with the reconcile prose/paragraph preservation work in bob-cli-104.3 (bob-cli-xd and bob-cli-xc) — just check fails identically on clean HEAD 1c069079 and the patch. In tests/cli/task_status_hooks/sync.rs, task_status_hooks_prunes_duplicate_lines_before_dependency_sync at line 1414 gets 0 removed duplicates vs 1 expected and task_status_hooks_syncs_fixture_and_is_idempotent at line 258 gets 3 struck references vs 2 expected. Reproduced with the clean binary and unchanged tests and fixtures from HEAD.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
@@ -30,3 +32,15 @@ chain_primitives: add the `recurred from`/`recurred to` named inverse pair with 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5f8d027`](https://github.com/bobs-org/bob-cli/commit/5f8d0271c79045aaa905c61a50a6be665704862f) | feat(relations): reserve recurring chain labels | [bob-cli-105.2](bob-cli-105.2.md) | 2026-12-16 10:47:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.2][1] | Need prior phase notes and design scope before implementation | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md
+
+<!-- sase:referenced-by:end -->
