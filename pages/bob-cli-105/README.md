@@ -32,7 +32,7 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 | [bob-cli-105.11](bob-cli-105.11.md) | Date-anchored chain chips, traveling-drawer marks, and the recurrence header | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.12](bob-cli-105.12.md) | Task Card \`r\` Repeat stage with live preview and skip missed runs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.13](bob-cli-105.13.md) | Cross-surface acceptance, docs, and memory as answered | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
-| [bob-cli-105.2](bob-cli-105.2.md) | The \`recurred from\` relation pair and occurrence-dated, archive-aware IDs | ◐ in_progress | small | 2026-12-16 | 1 | 1 |
+| [bob-cli-105.2](bob-cli-105.2.md) | The \`recurred from\` relation pair and occurrence-dated, archive-aware IDs | ✓ closed | small | 2026-12-16 | 1 | 2 |
 | [bob-cli-105.3](bob-cli-105.3.md) | The recurring close planner, where the recipe travels and the record stays | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.4](bob-cli-105.4.md) | Skip, Stop, and the pristine reopen reversal in the same planner | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.5](bob-cli-105.5.md) | Capture \`!\`, Pomodoro \`x\`, and relation complete labels spawn through the planner | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -51,7 +51,7 @@ flowchart TD
     n3["bob-cli-105.11: Date-anchored chain chips, traveling-drawer marks, and the recurrence header [in_progress]"]
     n4["bob-cli-105.12: Task Card `r` Repeat stage with live preview and skip missed runs [in_progress]"]
     n5["bob-cli-105.13: Cross-surface acceptance, docs, and memory as answered [in_progress]"]
-    n6["bob-cli-105.2: The `recurred from` relation pair and occurrence-dated, archive-aware IDs [in_progress]"]
+    n6["bob-cli-105.2: The `recurred from` relation pair and occurrence-dated, archive-aware IDs [closed]"]
     n7["bob-cli-105.3: The recurring close planner, where the recipe travels and the record stays [in_progress]"]
     n8["bob-cli-105.4: Skip, Stop, and the pristine reopen reversal in the same planner [in_progress]"]
     n9["bob-cli-105.5: Capture `!`, Pomodoro `x`, and relation complete labels spawn through the planner [in_progress]"]
@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md) | [bob-cli-105.11](bob-cli-105.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.12/README.md) | [bob-cli-105.12](bob-cli-105.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.13/README.md) | [bob-cli-105.13](bob-cli-105.13.md) | 0 |
-| [bbugyi200.apollo.bob-cli-105.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md) | [bob-cli-105.2](bob-cli-105.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md) | [bob-cli-105.2](bob-cli-105.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.3/README.md) | [bob-cli-105.3](bob-cli-105.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.4/README.md) | [bob-cli-105.4](bob-cli-105.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md) | [bob-cli-105.5](bob-cli-105.5.md) | 0 |
@@ -116,3 +116,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`5f8d027`](https://github.com/bobs-org/bob-cli/commit/5f8d0271c79045aaa905c61a50a6be665704862f) | feat(relations): reserve recurring chain labels | [bob-cli-105.2](bob-cli-105.2.md) | 2026-12-16 10:47:08 EST |
 | bob-cli | [`c2679e5`](https://github.com/bobs-org/bob-cli/commit/c2679e5d2c7632767a0500a682b169d82bf6d048) | feat(task-recur): add recurrence rule engine with Tasks-parity vectors and docs | [bob-cli-105.1](bob-cli-105.1.md) | 2026-12-16 12:24:59 EST |
+| bob-cli | [`004d825`](https://github.com/bobs-org/bob-cli/commit/004d8253419fe6cc008db0463d6742373bed1d56) | feat(tasks): reserve dated recurring task IDs across notes and archives | [bob-cli-105.2](bob-cli-105.2.md) | 2026-12-16 12:36:27 EST |
