@@ -13,7 +13,7 @@ tag-mac-capture: in bob-mac-capture, decode the task_tag rows, span hue, and aut
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-yz.5](bob-cli-yz.5.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-yz.5](bob-cli-yz.5.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

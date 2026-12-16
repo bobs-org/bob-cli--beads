@@ -32,7 +32,7 @@ tag-catalog-config: feat(capture). A lenient per-entry capture.tags loader that 
 ## Dependencies
 
 - **Depends on:** [bob-cli-yz.2](bob-cli-yz.2.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.5](bob-cli-yz.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.5](bob-cli-yz.5.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.6](bob-cli-yz.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
