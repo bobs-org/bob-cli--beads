@@ -24,7 +24,7 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.15](bob-cli-z0.15.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.15](bob-cli-z0.15.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -45,11 +45,13 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.12][1] | see sibling phase status to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.14][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.13][2] | check sibling phase progress to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.14][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.2][4] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

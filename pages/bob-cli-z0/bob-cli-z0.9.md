@@ -38,10 +38,12 @@ ref_create_keeps: add the two vault Git rules for the new store. Per the ref_cre
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.9][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.13][1] | check sibling phase progress to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.9][3] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md
 
 <!-- sase:referenced-by:end -->

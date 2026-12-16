@@ -15,7 +15,7 @@ finish: complete docs and the vocabulary pass, run `bob snapshots recover` on th
 
 - **Depends on:** [bob-cli-z0.11](bob-cli-z0.11.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.13](bob-cli-z0.13.md) ✓ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-z0.15](bob-cli-z0.15.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.15](bob-cli-z0.15.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.9](bob-cli-z0.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
