@@ -25,7 +25,13 @@ docs-check-isolation: give the managed bob-cli cache clone its own per-run CARGO
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.1/README.md) | [bob-cli-104.1](bob-cli-104.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-104.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.1/README.md) | [bob-cli-104.1](bob-cli-104.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@7af52d3`](https://github.com/bobs-org/bob-plugins/commit/7af52d3155b953dff624e38dd4aed0ea0723ddef) | fix(docs-check): isolate cache clone target dir and serialize concurrent runs | [bob-cli-104.1](bob-cli-104.1.md) | 2026-12-16 09:30:55 EST |
 
 <!-- sase:referenced-by:start -->
 

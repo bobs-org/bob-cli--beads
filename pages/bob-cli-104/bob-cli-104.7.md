@@ -13,7 +13,7 @@ close-field-twins: fix the unclosed [cancelled:: scan (bob-cli-yk) and, per canc
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-104.6](bob-cli-104.6.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-104.6](bob-cli-104.6.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.8](bob-cli-104.8.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

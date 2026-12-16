@@ -41,7 +41,9 @@ reconcile-keeps-prose: in task_status_hooks/structure.rs, delete duplicate compl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-104.5][2] | Check prior evidence and planned ownership for the two task_status_hooks assertions found while verifying 104.5 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
 
 <!-- sase:referenced-by:end -->

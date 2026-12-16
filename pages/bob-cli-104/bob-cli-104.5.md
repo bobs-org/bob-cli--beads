@@ -32,7 +32,7 @@ brief-char-boundary: replace the byte slices in periods/brief.rs dated_entry_tex
 ## Dependencies
 
 - **Depends on:** [bob-cli-104.4](bob-cli-104.4.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-104.6](bob-cli-104.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-104.6](bob-cli-104.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -53,7 +53,7 @@ brief-char-boundary: replace the byte slices in periods/brief.rs dated_entry_tex
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-104.5][1] | Need the phase scope, notes, and design file before completing reserved work | 3 |
+| read-by | [agent:bob-cli-104.5][1] | Need the phase scope, notes, and design file before completing reserved work | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
 
