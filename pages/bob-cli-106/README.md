@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md) | [bob-cli-106.7](bob-cli-106.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md) | [bob-cli-106](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md) | [bob-cli-106](README.md) | 3 |
 
 ## Commits
 
@@ -104,6 +104,7 @@ flowchart TD
 | bob-cli | [`a1b3c96`](https://github.com/bobs-org/bob-cli/commit/a1b3c963c598a97f23d6a6707bfbabf60b98cc0d) | fix(capture): point existing-task tag refusals at Task Card | [bob-cli-106.8](bob-cli-106.8.md) | 2026-12-16 16:18:28 EST |
 | bob-cli | [`fa73a6e`](https://github.com/bobs-org/bob-cli/commit/fa73a6eddc99b2c3c5eadc1ada6a8ddb38546ca4) | docs(config): trim capture rows back under the reference word budget | [bob-cli-106](README.md) | 2026-12-16 16:42:37 EST |
 | bob-cli | [`c855c07`](https://github.com/bobs-org/bob-cli/commit/c855c073d7ff7a6cbb1bc849c42684236a40e399) | fix(tasks): accept Next and Blocked marks in the task-line tag contract | [bob-cli-106](README.md) | 2026-12-16 17:14:22 EST |
+| bob-plugins | [`bob-plugins@936cd94`](https://github.com/bobs-org/bob-plugins/commit/936cd9463fbadbfa2152ef10459a0dfc340ecf0d) | fix(navigation): let Task Card Tags edit Next and Blocked tasks | [bob-cli-106](README.md) | 2026-12-16 17:15:06 EST |
 
 <!-- sase:referenced-by:start -->
 
