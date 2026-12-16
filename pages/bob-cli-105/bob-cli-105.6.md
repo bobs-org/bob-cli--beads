@@ -33,3 +33,15 @@ recurring_lints: add the recurring_invalid_rule, recurring_stale_fields, and rep
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7909f7d`](https://github.com/bobs-org/bob-cli/commit/7909f7d258be0998b981fc2be5e540d9698b87c7) | feat(freshness): add recurring lints and strip leaked occurrence fields | [bob-cli-105.6](bob-cli-105.6.md) | 2026-12-16 15:27:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.6][1] | Need notes for earlier remaining work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.6/README.md
+
+<!-- sase:referenced-by:end -->

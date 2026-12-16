@@ -19,7 +19,7 @@ spawn_planner: add a pure plan_recurring_close for Done over task_block_layout a
 
 - **Depends on:** [bob-cli-105.1](bob-cli-105.1.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.2](bob-cli-105.2.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.4](bob-cli-105.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.6](bob-cli-105.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents

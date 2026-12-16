@@ -14,7 +14,7 @@ js_twin: twin the rule engine, shorthand, labels, ID mint, and spawn/lifecycle p
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.11](bob-cli-105.11.md) ◐ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.4](bob-cli-105.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.8](bob-cli-105.8.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
