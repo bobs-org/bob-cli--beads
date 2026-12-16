@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-z0
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6v.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6v.plan.md) · **Assignee:** `bob-cli-z0.land`
-**Created:** 2026-12-15 10:32:48 EST
+**Created:** 2026-12-15 10:32:48 EST · **Closed:** 2026-12-16 10:09:58 EST
 **Plan:** [202612/universal\_note\_snapshots.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md)
 
 <!-- sase:links:start -->
@@ -53,6 +53,12 @@ DECLINED (already resolved): z0.5 #3 -U near_stems cost (fixed in z0.8: lazy nea
 
 z0.16 note #1 'NO COMMIT (unexplained): agent killed' is superseded: the resumed z0.16 committed bob-cli edd11bf3c and bob-plugins 6f216e07.
 
+[2026-12-16T15:09:44Z · bob-cli-z0.land--1] Release budgets (release binary, read-only on ~/bob, n=21 each, cargo build --release --bin bob exit 0 in 4m37s): vault-wide 'bob snapshots list -f json' p95=242.4ms mean=210.0ms min=191.6ms — OVER the 150ms budget; 'bob snapshots list sase_blog_zettel -f json' p95=156.6ms mean=144.4ms min=133.7ms — WITHIN the 200ms budget.
+
+[2026-12-16T15:09:58Z · bob-cli-z0.land--1] Tale verified and epic closed. just check green (monitor 4wn6yw, exit 0). All 16 phases z0.1-z0.16 verified closed. Tale commits: bob-cli f029624b3 (section options, per-target drift) on 93eeda0d4 (queued_names flake fix, stale allow(dead_code) removal) over edd11bf3c docs base; bob-plugins aa9b0421 landing (chips, headers, retry, species, prints). Lander fixed the queued_names re-lock flake (5s bounded wait) and removed stale phase-staging allow(dead_code)/unused_imports. Post-epic drift reviewed: agents, capture percent-o and req birth-minute commits do not touch snapshots, vault Git, or note walkers. Triage: tasks bob-cli-zk through bob-cli-103 filed, +1 on bob-cli-zc, DISCOVERED ISSUE on bob-cli-87, remainder declined as resolved. Tale fixes: (1) -S section prints record sorted section: options and never satisfy default-copy dedupe, with CLI test + chip word; (2) per-target members/measure on live.targets and readings via Scopes/measure.rs, single-note subjects omit them, with unit + plugin fixture tests; (3) failed sheet print releases the printing mark at once with Notice on busy Retry; (4) tracks/ pages classify as Track on cold open; (5) stale cached unchanged never shown while a refresh/preview is pending. Release budgets on ~/bob (n=21, read-only): vault-wide list -f json p95 242.4ms (OVER 150ms budget), sase_blog_
+
+… and 135 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -78,7 +84,7 @@ z0.16 note #1 'NO COMMIT (unexplained): agent killed' is superseded: the resumed
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-z0: Universal note snapshots: one archive-first engine for every note Bob prints [in_progress]"]
+    n0["bob-cli-z0: Universal note snapshots: one archive-first engine for every note Bob prints [closed]"]
     n1["bob-cli-z0.1: Vault Git writes never escape to an enclosing repository [closed]"]
     n2["bob-cli-z0.10: Kind-aware bob snapshots diff [closed]"]
     n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [closed]"]
@@ -154,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md) | [bob-cli-z0](README.md) | 3 |
+| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md) | [bob-cli-z0](README.md) | 4 |
 
 ## Commits
 
@@ -180,6 +186,7 @@ flowchart TD
 | bob-cli | [`93eeda0`](https://github.com/bobs-org/bob-cli/commit/93eeda0d476d91865db4b1c70b149a6a32cc60a1) | fix(snapshots): steady the queued-names lock test and retire stale phase allowances | [bob-cli-z0](README.md) | 2026-12-16 08:33:58 EST |
 | bob-cli | [`f029624`](https://github.com/bobs-org/bob-cli/commit/f029624b3f22ec54d145a957ffb1bdd9fed9aed2) | feat(snapshots): land universal note snapshots tale (section options, per-target drift) | [bob-cli-z0](README.md) | 2026-12-16 09:42:30 EST |
 | bob-plugins | [`bob-plugins@aa9b042`](https://github.com/bobs-org/bob-plugins/commit/aa9b04214c9c27005fb85f938aa74c2c6b51a421) | feat(ledger-tools): land universal snapshots tale (chips, headers, retry, species, prints) | [bob-cli-z0](README.md) | 2026-12-16 09:43:21 EST |
+| bob-cli--plans | [`bob-cli--plans@4268e59`](https://github.com/bobs-org/bob-cli--plans/commit/4268e592a1c998fa58fa21a09438966c69c2b6e2) | docs(plans): mark universal\_note\_snapshots done on epic close | [bob-cli-z0](README.md) | 2026-12-16 10:11:05 EST |
 
 <!-- sase:referenced-by:start -->
 
