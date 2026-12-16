@@ -30,7 +30,13 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@671e634`](https://github.com/bobs-org/bob-plugins/commit/671e6343919c3ac9ea5b06c2ad3ef8b232815cb6) | feat(snapshots): show the Snapshots cabinet on every eligible card | [bob-cli-z0.14](bob-cli-z0.14.md) | 2026-12-15 23:33:12 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -39,9 +45,11 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.12][1] | see sibling phase status to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.14][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

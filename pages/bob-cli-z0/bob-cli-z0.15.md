@@ -29,8 +29,10 @@ version_sheet: generalize the prose version sheet (Contents-first for the album 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.14][1] | See sibling phase status, notes, and what the SnapshotService provides to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

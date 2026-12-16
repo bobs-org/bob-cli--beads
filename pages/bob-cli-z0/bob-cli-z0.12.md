@@ -21,7 +21,7 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.13](bob-cli-z0.13.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.13](bob-cli-z0.13.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.14](bob-cli-z0.14.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
@@ -29,7 +29,13 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@d7234c0`](https://github.com/bobs-org/bob-plugins/commit/d7234c00767bac11e7c3d0223e41855e4b3c9231) | feat(snapshots): share one SnapshotService in Ledger Tools for every note | [bob-cli-z0.12](bob-cli-z0.12.md) | 2026-12-15 22:57:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -38,9 +44,11 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.12][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.14][2] | See sibling phase status, notes, and what the SnapshotService provides to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

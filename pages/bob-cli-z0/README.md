@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
 
@@ -44,9 +44,9 @@ _Plus 10 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ✓ closed | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ✓ closed | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ✓ closed | medium | 2026-12-15 | 1 | 1 |
+| [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ✓ closed | medium | 2026-12-15 | 1 | 1 |
+| [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.15](bob-cli-z0.15.md) | Contents-first version sheet and the Ref Card Printed-from strip | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.2](bob-cli-z0.2.md) | Shared write-once version store with a legacy prose union reader | ✓ closed | medium | 2026-12-15 | 1 | 1 |
@@ -56,7 +56,7 @@ _Plus 10 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ✓ closed | small | 2026-12-15 | 1 | 1 |
+| [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ✓ closed | small | 2026-12-15 | 1 | 0 |
 
 ## Lineage
 
@@ -67,7 +67,7 @@ flowchart TD
     n2["bob-cli-z0.10: Kind-aware bob snapshots diff [closed]"]
     n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [closed]"]
     n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [closed]"]
-    n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
+    n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [closed]"]
     n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [closed]"]
     n7["bob-cli-z0.15: Contents-first version sheet and the Ref Card Printed-from strip [in_progress]"]
     n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [in_progress]"]
@@ -125,9 +125,9 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md) | [bob-cli-z0.1](bob-cli-z0.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
-| [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
-| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md) | [bob-cli-z0.15](bob-cli-z0.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md) | [bob-cli-z0.2](bob-cli-z0.2.md) | 1 |
@@ -137,7 +137,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 0 |
 
 ## Commits
@@ -154,7 +154,9 @@ flowchart TD
 | bob-cli | [`9afe5a6`](https://github.com/bobs-org/bob-cli/commit/9afe5a6ba499f93f5c58d16e288f4c5d646e2cba) | feat(snapshots): print reading copies from any kept version, one per (version, target, options) | [bob-cli-z0.7](bob-cli-z0.7.md) | 2026-12-15 18:16:24 EST |
 | bob-cli | [`d2f0984`](https://github.com/bobs-org/bob-cli/commit/d2f0984c6205aefa45fed1477a79bca19a006ece) | feat(snapshots): add bob snapshots recover for exact vault-Git backfill of reading copies | [bob-cli-z0.11](bob-cli-z0.11.md) | 2026-12-15 18:46:45 EST |
 | bob-cli | [`c8a1ebc`](https://github.com/bobs-org/bob-cli/commit/c8a1ebc92af4f3b1cf88f562c1c289e39d7bfa23) | feat(snapshots): add bob snapshots keep to freeze, publish, commit, and print a note version | [bob-cli-z0.8](bob-cli-z0.8.md) | 2026-12-15 22:14:27 EST |
-| bob-cli | [`02f9dc3`](https://github.com/bobs-org/bob-cli/commit/02f9dc3625b90c33de42eb025ec54a9ae4a52e7d) | feat(ref): keep a snapshot version before bob ref create prints any eligible note | [bob-cli-z0.9](bob-cli-z0.9.md) | 2026-12-15 23:35:13 EST |
+| bob-plugins | [`bob-plugins@d7234c0`](https://github.com/bobs-org/bob-plugins/commit/d7234c00767bac11e7c3d0223e41855e4b3c9231) | feat(snapshots): share one SnapshotService in Ledger Tools for every note | [bob-cli-z0.12](bob-cli-z0.12.md) | 2026-12-15 22:57:34 EST |
+| bob-plugins | [`bob-plugins@671e634`](https://github.com/bobs-org/bob-plugins/commit/671e6343919c3ac9ea5b06c2ad3ef8b232815cb6) | feat(snapshots): show the Snapshots cabinet on every eligible card | [bob-cli-z0.14](bob-cli-z0.14.md) | 2026-12-15 23:33:12 EST |
+| bob-plugins | [`bob-plugins@3b532cd`](https://github.com/bobs-org/bob-plugins/commit/3b532cd4a4dba01e713cff2b4151815c54c0741e) | feat(snapshots): open the species-aware Snapshot sheet on every eligible note | [bob-cli-z0.13](bob-cli-z0.13.md) | 2026-12-15 23:45:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -163,25 +165,27 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.3][1] | Need the epic scope to judge whether the queued_names flake belongs to it | 1 |
-| read-by | [agent:bob-cli-z0.11][2] | Confirm the snapshots epic owns the queued_names lock test before adding a DISCOVERED ISSUE note | 2 |
-| read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 2 |
-| read-by | [agent:bob-cli-z0.3][4] | Epic context and sibling phase statuses | 1 |
-| read-by | [agent:bob-cli-z0.4][5] | Check sibling phase status for epic | 1 |
-| read-by | [agent:bob-cli-z0.5][6] | see sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.6][7] | Check sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.7][8] | Check sibling phase statuses and notes | 1 |
-| read-by | [agent:bob-cli-z1.5][9] | conflict-repair gate failure: check whether one_stem_is_named_by_one_print_at_a_time is a known pre-existing failure | 1 |
-| read-by | [agent:bob-cli-z1.7][10] | Check existing notes for queued_names flake | 3 |
+| read-by | [agent:bob-cli-yz.land][2] | Check if the queued_names flake is already noted on the epic that added the test | 1 |
+| read-by | [agent:bob-cli-z0.11][3] | Confirm the snapshots epic owns the queued_names lock test before adding a DISCOVERED ISSUE note | 2 |
+| read-by | [agent:bob-cli-z0.2][4] | see sibling phase statuses to avoid conflicting edits | 2 |
+| read-by | [agent:bob-cli-z0.3][5] | Epic context and sibling phase statuses | 1 |
+| read-by | [agent:bob-cli-z0.4][6] | Check sibling phase status for epic | 1 |
+| read-by | [agent:bob-cli-z0.5][7] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.6][8] | Check sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.7][9] | Check sibling phase statuses and notes | 1 |
+| read-by | [agent:bob-cli-z1.5][10] | conflict-repair gate failure: check whether one_stem_is_named_by_one_print_at_a_time is a known pre-existing failure | 1 |
+| read-by | [agent:bob-cli-z1.7][11] | Check existing notes for queued_names flake | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
-[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
-[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.5/README.md
-[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.5/README.md
+[11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->
