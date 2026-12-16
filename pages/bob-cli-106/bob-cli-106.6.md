@@ -18,19 +18,13 @@ tags-commit: Commit a staged draft as one guarded write per note, with a commit-
 ## Dependencies
 
 - **Depends on:** [bob-cli-106.5](bob-cli-106.5.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@e98c393`](https://github.com/bobs-org/bob-plugins/commit/e98c3931be6f086afe0b1bb73fd055b54631ea54) | feat(navigation): guard Task Card Tags commits and settle the walk | [bob-cli-106.6](bob-cli-106.6.md) | 2026-12-16 15:02:07 EST |
+| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

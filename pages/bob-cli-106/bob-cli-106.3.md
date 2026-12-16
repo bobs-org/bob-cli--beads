@@ -20,19 +20,13 @@ ledger-tags-api: Add the additive `api.taskTags` v1 in bob-ledger-tools. It fetc
 ## Dependencies
 
 - **Depends on:** [bob-cli-106.1](bob-cli-106.1.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@89983f4`](https://github.com/bobs-org/bob-plugins/commit/89983f4113a603150e80238657da885d90801373) | feat(ledger-tools): add api.taskTags catalog cache and clock resolver | [bob-cli-106.3](bob-cli-106.3.md) | 2026-12-16 14:11:32 EST |
+| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
