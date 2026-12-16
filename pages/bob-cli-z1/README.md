@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-z1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md) | [bob-cli-z1.5](bob-cli-z1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 2 |
-| [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-z1.land.md) | [bob-cli-z1](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-z1.land.md) | [bob-cli-z1](README.md) | 2 |
 
 ## Commits
 
@@ -115,6 +115,7 @@ flowchart TD
 | bob-cli | [`b425618`](https://github.com/bobs-org/bob-cli/commit/b425618d91ba98b8695ff92eec208e955f873108) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:09:27 EST |
 | bob-plugins | [`bob-plugins@b115090`](https://github.com/bobs-org/bob-plugins/commit/b1150904f87414ad3f228d7a54c1fb848a5cb8dc) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:13:35 EST |
 | bob-cli | [`7fb07ff`](https://github.com/bobs-org/bob-cli/commit/7fb07ff62bd34b3de3fdd9734d5a9fa1cb473b63) | docs(date-marks): req marks follow owner and parent edits in Live Preview | [bob-cli-z1](README.md) | 2026-12-15 22:31:03 EST |
+| bob-plugins | [`bob-plugins@2d0f6b3`](https://github.com/bobs-org/bob-plugins/commit/2d0f6b3b973ce7fa346edf496ec3f4d9a405524e) | fix(date-marks): refresh req marks on owner and parent edits in Live Preview | [bob-cli-z1](README.md) | 2026-12-15 22:31:51 EST |
 
 <!-- sase:referenced-by:start -->
 
