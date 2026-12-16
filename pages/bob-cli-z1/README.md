@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-z1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9f.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9f.plan.md) · **Assignee:** `bob-cli-z1.land`
-**Created:** 2026-12-15 13:16:30 EST
+**Created:** 2026-12-15 13:16:30 EST · **Closed:** 2026-12-15 22:29:15 EST
 **Plan:** [202612/req\_birth\_minutes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/req_birth_minutes.md)
 
 <!-- sase:links:start -->
@@ -25,6 +25,27 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 A requirement added to a task after the task's own creation session stores one trailing `[created_at:: YYYY-MM-DDTHH:MM]` and renders in Obsidian as a quiet `◇ foobar + 12:24` date mark, a sibling of the task's own `+ 12:12`. Requirements born with their task stay plain. Every writer, reader, row key, and JSON surface stays consistent, so the field never leaks into titles, keys, or Mac text.
 
+## Notes
+
+[2026-12-16T02:51:14Z · bob-cli-z1.land] LAND TRIAGE (bob-cli-z1.land) of every PROPOSED FOLLOW-UP:
+- queued_names flaky test (z1.1, z1.2, z1.3, z1.5, z1.7). Caused by active epic bob-cli-z0 (added in z0.3 5b33adc46), not z1. Recorded as a DISCOVERED ISSUE corroboration on bob-cli-z0 with this lander's own fail on b425618d and an isolated pass; no task.
+- september_shaped_vault_finishes_fast flake (z1.3 #4): +1 on bob-cli-gz.
+- test-editor-update-cpu-performance.cjs load failures (z1.6 #1): +1 on bob-cli-w5. Same file and synthetic-budget node; the expanded typing miss is noted there.
+- api.taskLinks typed-keystrokes p95 flake (z1.4 #1): new bob-cli-z7 (flake, small).
+- Mac Capture req birth badge (z1.3 #2, z1.7 #2.1, plan OQ7): new bob-cli-z8 (feature, medium), related to bob-cli-yt.
+- Nearest-ancestor note gate under stamped reqs (z1.7 #2.3, plan OQ6): new bob-cli-z9 (feature, medium).
+- bench_capture req lanes (z1.5 #2): new bob-cli-za (feature, small), related to bob-cli-yf and bob-cli-ww.
+- Plugin docs budgets (z1.4 #3, z1.7 #3): +1 on bob-cli-rs for bob-navigation-hotkeys.md (5998/6000). New bob-cli-zb (feature, small) for bob-ledger-tools.md 6000/6000, task-status-cycler.md 5973, and develop/plugin-apis.md 8303/8000.
+- DECLINED, echo-suppression toggle (z1.7 #2.2): the reviewer chose echo_suppression = no, and decisions:requirements-carry-their-birth-minute lists 'Bryan finds the marks noisy' as the reopen trigger. There is no such evidence yet, so a task now would be a wish list.
+- DECLINED, revisit recurring owners (z1.7 #2.4): the same decision record lists 'reqs under recurring owners need minutes' as a reopen trigger. Nothing yet shows they do.
+- DECLINED, insert-session witness for raw-typed reqs (z1.6 #3, plan follow-up): the same record lists it as a reopen trigger, with raw-typed reqs as an accepted cost and no evidence yet that they need minutes. The session ending only on cycler commands, blur, leaf switch, leaving the block, or the 2-minute idle cap is within the plan's design.
+- DECLINED, non-Vim '- [' assist stamping (z1.6 #2): the task-status-cycler o/O and assist flows are Vim-mode gestures. Non-Vim typing staying plain is the plan's R3 rule (no witness, no field), not a defect.
+- NOT A LEAK, raw [created_at::] in Mac preview block lines (z1.5 #3): block-line text is verbatim by design, and task-line companions show raw there too. The plan keeps capture dry-run bytes raw; bob-cli-z8 covers the badge.
+- EPIC-CAUSED, stale Live Preview req mark (z1.4 #2): confirmed in bob-ledger-tools. updateTaskMarkDecorations re-plans only changed lines, so an edit to the owner or an ancestor line leaves a req line's mark (tooltip lead, or the mark itself when the line stops or starts being a req) stale until that line rebuilds. Planned as remaining epic work.
+INTEGRATION: open task bob-cli-yj (split_stale_ref on a note-stamped req) duplicated z1.1's fix, so it is closed as superseded. None of the 13 non-epic bob-cli commits since 93f8d2b0 (%o:<tag> capture, snapshots, agents writer refusals, writer pin and intent digest) adds a req writer or req text surface. intent_digest hashing whole block bytes matches how task companions are treated. No non-epic bob-plugins commits landed since f898107a.
+
+[2026-12-16T03:29:15Z · bob-cli-z1.land] Verified all 7 phases against notes, DECISIONS (storage_key=created_at, two_minutes idle cap, no echo suppression, carry stubs keep the field, memory edits limited to decisions + glossary:task-requirement), and commits (bob-cli 93f8d2b0 f503e0b7 1ca8a2f5 2e0f6277 3fe83329 b425618d; bob-plugins dc823b07 0e453ee7 4d3394bd b1150904). Lander just check on b425618d: everything green except the z0-owned queued_names flake (passes alone). Integration: closed bob-cli-yj as superseded by z1.1; no other post-start commit needed changes. Follow-ups triaged per the LAND TRIAGE note. Remaining epic-caused defect fixed (plan:202612/req_mark_owner_edits_and_z1_landing.md): Live Preview req marks now refresh on owner/ancestor edits. The shared bounded updater (265b) gained an optional `extraDirtyLines` hook, called only on non-full doc changes. The date-mark provider passes `dateMarkReqStampedLineNumbers` (136c), which returns visible lines that pass REQ_INSTANTS_PRECHECK_RE and have reqBirth(text).minute !== null. Other providers are unchanged, and a plain note still never builds the forest. The bob-plugins commit (base b1150904) and the bob-cli docs/date-marks.md sentence are committed by the host at the end of this land turn; their SHAs were not yet known when this note was written. Tests: bob-plugins npm run build + build:check ok; scripts/test-ledger-tools-date-marks-reqs.cjs 27/27, including 7 new incremental tests (owner minute edit relabels the lead 12m -> 4m, owner losing #task drops the mark, parent gaining #task adds it, plain note re-plans only changed lines with 0 forest builds, dirty set unchanged without the hook, hook skipped on selection/viewport/full updates); the 3 stale-case tests fail with the wiring removed. npm run test:unit 12546 pass / 0 fail; npm run test:perf 48/48, including test-editor-update-cpu-performance; bundle-budget test green (no re-baseline); npm run docs:check passed; bob-cli just docs-check passed; bob plugins sync deployed bob-ledger-tools (vault main.js matches the build). No --epic-symbol entries for bob-cli-z1.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -41,7 +62,7 @@ A requirement added to a task after the task's own creation session stores one t
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-z1: Requirements carry their birth minute only when it is news [in_progress]"]
+    n0["bob-cli-z1: Requirements carry their birth minute only when it is news [closed]"]
     n1["bob-cli-z1.1: One semantic key text for req rows [closed]"]
     n2["bob-cli-z1.2: Req-mode resolver, gate, vectors, and docs [closed]"]
     n3["bob-cli-z1.3: Clean every Rust reader and add additive JSON [closed]"]
@@ -77,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-z1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md) | [bob-cli-z1.5](bob-cli-z1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 2 |
-| [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.land/README.md) | [bob-cli-z1](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-z1.land.md) | [bob-cli-z1](README.md) | 1 |
 
 ## Commits
 
@@ -93,6 +114,7 @@ flowchart TD
 | bob-cli | [`3fe8332`](https://github.com/bobs-org/bob-cli/commit/3fe83329a306b25fdb249adb94c16d386b767097) | feat(capture): stamp requirement roots added to existing tasks and merge heads with their birth minute | [bob-cli-z1.5](bob-cli-z1.5.md) | 2026-12-15 20:04:36 EST |
 | bob-cli | [`b425618`](https://github.com/bobs-org/bob-cli/commit/b425618d91ba98b8695ff92eec208e955f873108) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:09:27 EST |
 | bob-plugins | [`bob-plugins@b115090`](https://github.com/bobs-org/bob-plugins/commit/b1150904f87414ad3f228d7a54c1fb848a5cb8dc) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:13:35 EST |
+| bob-cli | [`7fb07ff`](https://github.com/bobs-org/bob-cli/commit/7fb07ff62bd34b3de3fdd9734d5a9fa1cb473b63) | docs(date-marks): req marks follow owner and parent edits in Live Preview | [bob-cli-z1](README.md) | 2026-12-15 22:31:03 EST |
 
 <!-- sase:referenced-by:start -->
 
