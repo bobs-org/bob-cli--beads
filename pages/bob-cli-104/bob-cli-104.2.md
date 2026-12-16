@@ -28,7 +28,7 @@ No epic decision branch applies to this phase (direct_cancel_notes, cancel_clear
 ## Dependencies
 
 - **Depends on:** [bob-cli-104.1](bob-cli-104.1.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-104.3](bob-cli-104.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-104.3](bob-cli-104.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -41,3 +41,15 @@ No epic decision branch applies to this phase (direct_cancel_notes, cancel_clear
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`af20675`](https://github.com/bobs-org/bob-cli/commit/af20675c27b0a8a8082b335fc25b9b2ff6bea48e) | fix(albums): keep prose\_rules seeds from failing an accepted write | [bob-cli-104.2](bob-cli-104.2.md) | 2026-12-16 10:07:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.2][1] | Need phase notes and remaining work from prior agents | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.2/README.md
+
+<!-- sase:referenced-by:end -->

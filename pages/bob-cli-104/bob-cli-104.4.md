@@ -13,7 +13,7 @@ cancel-keeps-notes: stop remove_token_and_normalize_gap from trimming into the l
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-104.3](bob-cli-104.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-104.3](bob-cli-104.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.5](bob-cli-104.5.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
