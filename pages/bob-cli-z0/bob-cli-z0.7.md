@@ -48,12 +48,14 @@ reading_copy: generalize create_prose_reading_copy to print any (version, target
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.7][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-z0.8][3] | See how sibling phases recorded budgets and closing notes | 2 |
+| read-by | [agent:bob-cli-z0.16][1] | Collect closing-note measurements and verification for the finish budget table | 2 |
+| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.7][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.8][4] | See how sibling phases recorded budgets and closing notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -40,14 +40,16 @@ queued_names: implement and close bead bob-cli-y5 using the report's choice. Sna
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.3][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-z0.7][3] | Learn what earlier phases built for reading_copy | 1 |
-| read-by | [agent:bob-cli-z0.8][4] | Check how earlier phases measured source-set capture timing against keep budgets | 1 |
+| read-by | [agent:bob-cli-z0.16][1] | Collect closing-note measurements and verification for the finish budget table | 2 |
+| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.3][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.7][4] | Learn what earlier phases built for reading_copy | 1 |
+| read-by | [agent:bob-cli-z0.8][5] | Check how earlier phases measured source-set capture timing against keep budgets | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
 
 <!-- sase:referenced-by:end -->

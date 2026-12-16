@@ -47,12 +47,14 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 | read-by | [agent:bob-cli-z0.13][2] | see what SnapshotService landed for the sheet phase | 1 |
 | read-by | [agent:bob-cli-z0.14][3] | See sibling phase status, notes, and what the SnapshotService provides to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.15][4] | Sibling phase notes: what SnapshotService, cabinet, sheet, and diff provide, to build version_sheet on top | 1 |
-| read-by | [agent:bob-cli-z0.2][5] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.16][5] | Extract exact timing figures for each phase from the untruncated notes | 2 |
+| read-by | [agent:bob-cli-z0.2][6] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

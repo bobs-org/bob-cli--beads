@@ -52,11 +52,13 @@ version_sheet: generalize the prose version sheet (Contents-first for the album 
 | read-by | [agent:bob-cli-z0.13][1] | check sibling phase progress to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.14][2] | See sibling phase status, notes, and what the SnapshotService provides to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.15][3] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-z0.2][4] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.16][4] | Collect closing-note measurements and verification for the finish budget table | 1 |
+| read-by | [agent:bob-cli-z0.2][5] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->
