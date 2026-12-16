@@ -13,7 +13,7 @@ tags-stage-ui: Add the Tags card row and header line, the card key, and the stag
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-106.3](bob-cli-106.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-106.3](bob-cli-106.3.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-106.6](bob-cli-106.6.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.8](bob-cli-106.8.md) ◐ · ⧖ 2026-12-16
 

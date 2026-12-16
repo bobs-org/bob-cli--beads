@@ -17,14 +17,20 @@ tags-catalog-cli: Add a read-only top-level `bob tags` command (bare runs `list`
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-106.3](bob-cli-106.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.3](bob-cli-106.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.5](bob-cli-106.5.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c7e8859`](https://github.com/bobs-org/bob-cli/commit/c7e885915b399f802a624f6cde9355250933d3c3) | feat(tags): add bob tags catalog report | [bob-cli-106.1](bob-cli-106.1.md) | 2026-12-16 13:36:29 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -31,3 +31,15 @@ nav-twin: Port task_line_tags into a pure JS twin fragment in bob-navigation-hot
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e0a4ba5`](https://github.com/bobs-org/bob-plugins/commit/e0a4ba5ed47cda7c8387090a75c1097d2e794915) | feat(bob-navigation-hotkeys): add JS twin of task\_line\_tags with copy-parity tests | [bob-cli-106.4](bob-cli-106.4.md) | 2026-12-16 13:42:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-106.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md
+
+<!-- sase:referenced-by:end -->
