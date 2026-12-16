@@ -14,3 +14,9 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.4](bob-cli-109.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5/README.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |

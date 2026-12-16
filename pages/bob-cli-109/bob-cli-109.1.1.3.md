@@ -14,3 +14,9 @@ placement: share past preflight, overlap checks, trims and filing for one parsed
 ## Dependencies
 
 - **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.3/README.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 0 |

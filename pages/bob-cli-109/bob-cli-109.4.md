@@ -15,3 +15,9 @@ took-card: build the Took card in bob-plugins' bob-ledger-tools as a cross-plugi
 
 - **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.5](bob-cli-109.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |

@@ -14,3 +14,9 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6/README.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |

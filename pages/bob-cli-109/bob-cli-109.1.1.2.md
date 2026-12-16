@@ -14,3 +14,9 @@ retirement: extend scoped retirement and its structural planner to return one ma
 ## Dependencies
 
 - **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.2/README.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 0 |

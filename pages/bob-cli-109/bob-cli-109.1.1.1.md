@@ -14,3 +14,15 @@ eligibility: implement the Took predicate, effective type and clock lookup, and 
 ## Dependencies
 
 - **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`039b70a`](https://github.com/bobs-org/bob-cli/commit/039b70a9cc961ccac761b81f2ddcc406de6c81c9) | feat(capture): add Took task eligibility planner | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:45:23 EST |
