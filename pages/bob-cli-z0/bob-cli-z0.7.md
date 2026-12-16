@@ -28,7 +28,7 @@ reading_copy: generalize create_prose_reading_copy to print any (version, target
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.6](bob-cli-z0.6.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -49,7 +49,9 @@ reading_copy: generalize create_prose_reading_copy to print any (version, target
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.7][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
 
 <!-- sase:referenced-by:end -->

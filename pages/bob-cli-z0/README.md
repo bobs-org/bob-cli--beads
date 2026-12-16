@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
 
@@ -25,13 +25,23 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 `gs` (or `bob snapshots keep`) on any eligible note (prose, album, track, record, project, area, notebook, or ordinary note) keeps the exact bytes of everything its print reads before printing a reading copy from those bytes. Every eligible card shows that history in one Snapshots cabinet, and an album keeps one history for its album, track, and record prints.
 
+## Notes
+
+[2026-12-15T23:35:22Z · bob-cli-yz.3] DISCOVERED ISSUE: flaky lib test native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time (added by bob-cli-z0.3 in 5b33adc46). On bob-cli master after rebasing bob-cli-yz.3 onto 6b7906e93 (capture task-tag changes only; no highlights_ref/ref edits), RUST_TEST_THREADS=16 cargo test --lib failed it in 2 of 3 full-lib runs; it passed 5 of 5 isolated runs (cargo test --lib -- native::highlights_ref::queued_names). Panic at src/native/highlights_ref/queued_names.rs:134:14: 'free again once the first print installs: CommandError { message: "another print of post_261213 is still running on this host; try again when it finishes", code: Some("name_busy") }' — i.e. the re-lock after drop(held) still sees the stem busy. Unverified hypothesis: lock_waiting resolves its directory from the process-wide XDG_STATE_HOME on every call (queued_names.rs:66, bob_cli_state_dir()), so a concurrent test sharing or swapping that env/state dir can hold or observe the same stem's lock under parallel load. Impact: intermittently fails the canonical just check gate.
+
+[2026-12-15T23:48:58Z · bob-cli-z0.11] DISCOVERED ISSUE (independent corroboration from the bob-cli-z0.11 conflict-repair gate): native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time failed once more in just check (RUST_TEST_THREADS=16, lib target) on the rebase of bob-cli-z0.11 onto 4e446ee20, with the same panic at queued_names.rs:134 ('free again once the first print installs', code name_busy). On the unchanged tree it passed alone and in a full-lib rerun (10005 passed), and it passed again in a later full just check. Evidence against the env-race hypothesis in note #1: TestEnvGuard is a thread-local override, and state_home() resolves XDG_STATE_HOME through env::var_os, which consults that override first (src/native/env.rs:67 and 265). The test's lock dir is therefore private to its thread under a pid-keyed scratch dir. Alternative unverified hypothesis: the Duration::ZERO re-lock right after drop(held) races with a concurrent lib test spawning a subprocess. A fork/posix_spawn child briefly shares the flock'd open file description between fork and exec, before O_CLOEXEC closes it, so the lock outlives drop(held) by a few microseconds. A short wait instead of Duration::ZERO, or asserting the release with a bounded retry, would make the test robust.
+
+[2026-12-16T02:11:10Z · bob-cli-z1.7] DISCOVERED ISSUE (third corroboration, from the bob-cli-z1.7 conflict-repair gate): native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time failed once more in just check (RUST_TEST_THREADS=16, lib target: 10079 passed, 1 failed) while rebasing 8b95c813 onto b995d3e1, with the same name_busy panic at queued_names.rs:134. The rebase touched no highlights_ref code. On the unchanged tree it passed 3 of 3 isolated runs and a full bob-obsidian lib rerun (10080 passed). Consistent with note #2's Duration::ZERO re-lock racing a concurrent fork-before-exec; a bounded wait on the final re-lock would make it robust.
+
+[2026-12-16T02:39:56Z · bob-cli-z1.land] DISCOVERED ISSUE (corroboration from the bob-cli-z1 land agent): native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time failed again in a full just check on bob-cli master b425618d (RUST_TEST_THREADS=16; bob-obsidian lib 10092 passed, 1 failed). It hit the same name_busy panic at queued_names.rs:134 ('free again once the first print installs'). Every other target passed. It passed alone right after (cargo test -p bob-obsidian --lib one_stem_is_named_by_one_print_at_a_time). Five bob-cli-z1 phases (z1.1, z1.2, z1.3, z1.5, z1.7) reported the same fail/pass pair on unrelated req birth-minute work. Still consistent with note #2: the Duration::ZERO re-lock after drop(held) races a concurrent fork-before-exec. A bounded wait on that final re-lock would settle it.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -43,7 +53,7 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.5](bob-cli-z0.5.md) | Kept-universe album loader and album-family subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
 ## Lineage
@@ -65,7 +75,7 @@ flowchart TD
     n12["bob-cli-z0.5: Kept-universe album loader and album-family subjects [closed]"]
     n13["bob-cli-z0.6: Eligibility, derived history, and the read-only bob snapshots commands [closed]"]
     n14["bob-cli-z0.7: Reading copies printed from any kept version, deduplicated per target [closed]"]
-    n15["bob-cli-z0.8: bob snapshots keep [in_progress]"]
+    n15["bob-cli-z0.8: bob snapshots keep [closed]"]
     n16["bob-cli-z0.9: bob ref create keeps a version first for every eligible kind [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -112,7 +122,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-z0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md) | [bob-cli-z0.1](bob-cli-z0.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
@@ -124,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md) | [bob-cli-z0.5](bob-cli-z0.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 0 |
 
@@ -140,6 +150,8 @@ flowchart TD
 | bob-cli | [`6a4dbb6`](https://github.com/bobs-org/bob-cli/commit/6a4dbb6764055ba8fd9a5375ae19737d487da157) | feat(snapshots): add eligibility, derived history, live drift, and read-only bob snapshots list/show/check | [bob-cli-z0.6](bob-cli-z0.6.md) | 2026-12-15 15:50:32 EST |
 | bob-cli | [`4e446ee`](https://github.com/bobs-org/bob-cli/commit/4e446ee20764b9967a9afac32b604f9e6c3bf610) | feat(snapshots): add kind-aware bob snapshots diff with snapshot\_diff\_v1 JSON | [bob-cli-z0.10](bob-cli-z0.10.md) | 2026-12-15 17:26:48 EST |
 | bob-cli | [`9afe5a6`](https://github.com/bobs-org/bob-cli/commit/9afe5a6ba499f93f5c58d16e288f4c5d646e2cba) | feat(snapshots): print reading copies from any kept version, one per (version, target, options) | [bob-cli-z0.7](bob-cli-z0.7.md) | 2026-12-15 18:16:24 EST |
+| bob-cli | [`d2f0984`](https://github.com/bobs-org/bob-cli/commit/d2f0984c6205aefa45fed1477a79bca19a006ece) | feat(snapshots): add bob snapshots recover for exact vault-Git backfill of reading copies | [bob-cli-z0.11](bob-cli-z0.11.md) | 2026-12-15 18:46:45 EST |
+| bob-cli | [`c8a1ebc`](https://github.com/bobs-org/bob-cli/commit/c8a1ebc92af4f3b1cf88f562c1c289e39d7bfa23) | feat(snapshots): add bob snapshots keep to freeze, publish, commit, and print a note version | [bob-cli-z0.8](bob-cli-z0.8.md) | 2026-12-15 22:14:27 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -147,16 +159,26 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 2 |
-| read-by | [agent:bob-cli-z0.3][2] | Epic context and sibling phase statuses | 1 |
-| read-by | [agent:bob-cli-z0.4][3] | Check sibling phase status for epic | 1 |
-| read-by | [agent:bob-cli-z0.5][4] | see sibling phase statuses to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.6][5] | Check sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-yz.3][1] | Need the epic scope to judge whether the queued_names flake belongs to it | 1 |
+| read-by | [agent:bob-cli-z0.11][2] | Confirm the snapshots epic owns the queued_names lock test before adding a DISCOVERED ISSUE note | 2 |
+| read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 2 |
+| read-by | [agent:bob-cli-z0.3][4] | Epic context and sibling phase statuses | 1 |
+| read-by | [agent:bob-cli-z0.4][5] | Check sibling phase status for epic | 1 |
+| read-by | [agent:bob-cli-z0.5][6] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.6][7] | Check sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.7][8] | Check sibling phase statuses and notes | 1 |
+| read-by | [agent:bob-cli-z1.5][9] | conflict-repair gate failure: check whether one_stem_is_named_by_one_print_at_a_time is a known pre-existing failure | 1 |
+| read-by | [agent:bob-cli-z1.7][10] | Check existing notes for queued_names flake | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
+[9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.5/README.md
+[10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->

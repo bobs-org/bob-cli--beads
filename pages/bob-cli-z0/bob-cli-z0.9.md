@@ -14,7 +14,7 @@ ref_create_keeps: add the two vault Git rules for the new store. Per the ref_cre
 ## Dependencies
 
 - **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

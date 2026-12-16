@@ -15,7 +15,7 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 
 - **Blocks:** [bob-cli-z0.13](bob-cli-z0.13.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.14](bob-cli-z0.14.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

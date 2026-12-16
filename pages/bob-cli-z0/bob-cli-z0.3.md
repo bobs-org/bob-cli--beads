@@ -20,7 +20,7 @@ queued_names: implement and close bead bob-cli-y5 using the report's choice. Sna
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.1](bob-cli-z0.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -42,8 +42,10 @@ queued_names: implement and close bead bob-cli-y5 using the report's choice. Sna
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.7][3] | Learn what earlier phases built for reading_copy | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
 
 <!-- sase:referenced-by:end -->
