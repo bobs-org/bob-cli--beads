@@ -15,3 +15,9 @@ same-note-split: strip the staged task line's line ending with taskSplitStripEnd
 
 - **Depends on:** [bob-cli-104.5](bob-cli-104.5.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.7](bob-cli-104.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-104.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.6/README.md) | [bob-cli-104.6](bob-cli-104.6.md) | 0 |

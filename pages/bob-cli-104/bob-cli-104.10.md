@@ -14,3 +14,9 @@ rust-test-isolation: move highlights_ref test temp dirs to unique tempdirs, make
 ## Dependencies
 
 - **Depends on:** [bob-cli-104.9](bob-cli-104.9.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-104.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.10/README.md) | [bob-cli-104.10](bob-cli-104.10.md) | 0 |

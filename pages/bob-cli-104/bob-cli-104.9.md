@@ -15,3 +15,9 @@ plugin-perf-gates: add one shared warm-up and best-of-N measurement policy to th
 
 - **Blocks:** [bob-cli-104.10](bob-cli-104.10.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-104.8](bob-cli-104.8.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.9/README.md) | [bob-cli-104.9](bob-cli-104.9.md) | 0 |

@@ -15,3 +15,9 @@ cancel-keeps-notes: stop remove_token_and_normalize_gap from trimming into the l
 
 - **Depends on:** [bob-cli-104.3](bob-cli-104.3.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.5](bob-cli-104.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.4/README.md) | [bob-cli-104.4](bob-cli-104.4.md) | 0 |

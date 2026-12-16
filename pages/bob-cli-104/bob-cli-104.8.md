@@ -15,3 +15,9 @@ json-outputs-split: move the capture and protocol helper family to its own refer
 
 - **Depends on:** [bob-cli-104.7](bob-cli-104.7.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.9](bob-cli-104.9.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-104.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.8/README.md) | [bob-cli-104.8](bob-cli-104.8.md) | 0 |
