@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.md) | [bob-cli-109.1](bob-cli-109.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.3/README.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.2/README.md) | [bob-cli-109.2](bob-cli-109.2.md) | 0 |
@@ -95,3 +95,4 @@ flowchart TD
 | bob-cli | [`039b70a`](https://github.com/bobs-org/bob-cli/commit/039b70a9cc961ccac761b81f2ddcc406de6c81c9) | feat(capture): add Took task eligibility planner | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:45:23 EST |
 | bob-cli | [`055ff47`](https://github.com/bobs-org/bob-cli/commit/055ff47cc616240001c39c3533f4d335d943db90) | feat(took): give one completed identity a separate retirement destination | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 16:55:53 EST |
 | bob-cli | [`0d219e4`](https://github.com/bobs-org/bob-cli/commit/0d219e49b6215e559d6a358d3d78aedf09bb2406) | fix(took): preserve identity fixtures during vector setup | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:59:18 EST |
+| bob-cli | [`db7e061`](https://github.com/bobs-org/bob-cli/commit/db7e061e86013323c70c7e0d8b0467f65f471ab4) | feat(capture): share past placement planner, trims, and chronological insert | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 2026-12-16 17:47:52 EST |

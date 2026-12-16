@@ -19,4 +19,10 @@ placement: share past preflight, overlap checks, trims and filing for one parsed
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.3/README.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`db7e061`](https://github.com/bobs-org/bob-cli/commit/db7e061e86013323c70c7e0d8b0467f65f471ab4) | feat(capture): share past placement planner, trims, and chronological insert | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 2026-12-16 17:47:52 EST |
