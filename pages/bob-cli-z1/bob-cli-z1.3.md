@@ -48,7 +48,9 @@ req-birth-readers: optional created_at on req JSON surfaces, semantic text on ev
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-z1.5][2] | Check sibling phase notes and status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
 
 <!-- sase:referenced-by:end -->

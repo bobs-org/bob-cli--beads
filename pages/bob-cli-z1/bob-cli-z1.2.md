@@ -46,9 +46,11 @@ req-birth-contract: add the req birth-minute resolver, placer, gate, and effecti
 | read-by | [agent:bob-cli-z1.1][1] | Check sibling phase status since it shows in progress | 1 |
 | read-by | [agent:bob-cli-z1.2][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-z1.3][3] | check notes for prior work and predecessor phase notes | 1 |
+| read-by | [agent:bob-cli-z1.5][4] | Check sibling phase notes and status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
 
 <!-- sase:referenced-by:end -->

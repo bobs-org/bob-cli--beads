@@ -37,3 +37,15 @@ req-birth-capture: gate inserted req roots in capture (both insert and same-line
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3fe8332`](https://github.com/bobs-org/bob-cli/commit/3fe83329a306b25fdb249adb94c16d386b767097) | feat(capture): stamp requirement roots added to existing tasks and merge heads with their birth minute | [bob-cli-z1.5](bob-cli-z1.5.md) | 2026-12-15 20:04:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-z1.5][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
+
+<!-- sase:referenced-by:end -->

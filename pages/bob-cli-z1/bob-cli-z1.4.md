@@ -31,7 +31,13 @@ req-birth-marks: twin the resolver and vectors in bob-plugins and render the req
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@0e453ee`](https://github.com/bobs-org/bob-plugins/commit/0e453ee738465bc9f1f90f42bcca62388ad4c616) | feat(reqs): render the req birth-minute date mark and twin its resolver in every plugin | [bob-cli-z1.4](bob-cli-z1.4.md) | 2026-12-15 16:14:27 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -40,9 +46,11 @@ req-birth-marks: twin the resolver and vectors in bob-plugins and render the req
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.4][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-z1.6][2] | See what renderer phase did in bob-plugins (resolver twin names) | 1 |
+| read-by | [agent:bob-cli-z1.5][2] | Check sibling phase notes and status | 1 |
+| read-by | [agent:bob-cli-z1.6][3] | See what renderer phase did in bob-plugins (resolver twin names) | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md
 
 <!-- sase:referenced-by:end -->
