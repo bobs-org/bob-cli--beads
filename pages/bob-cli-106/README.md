@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_card_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_tags.md
 
@@ -33,7 +33,7 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 | [bob-cli-106.2](bob-cli-106.2.md) | task\_line\_tags Rust line contract and shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-106.8](bob-cli-106.8.md) | Point capture's existing-task tag refusals at the card | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
@@ -47,7 +47,7 @@ flowchart TD
     n2["bob-cli-106.2: task_line_tags Rust line contract and shared vectors [closed]"]
     n3["bob-cli-106.3: Ledger Tools api.taskTags catalog cache and clock resolver [closed]"]
     n4["bob-cli-106.4: JS twin of the line contract in navigation hotkeys [closed]"]
-    n5["bob-cli-106.5: Pure Tags stage model [in_progress]"]
+    n5["bob-cli-106.5: Pure Tags stage model [closed]"]
     n6["bob-cli-106.6: Guarded tag commit and walk settlement [in_progress]"]
     n7["bob-cli-106.7: Tags row, key, stage UI, and plugin docs [in_progress]"]
     n8["bob-cli-106.8: Point capture's existing-task tag refusals at the card [in_progress]"]
@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-106.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md) | [bob-cli-106.2](bob-cli-106.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.7/README.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 0 |
@@ -91,6 +91,7 @@ flowchart TD
 | bob-cli | [`c7e8859`](https://github.com/bobs-org/bob-cli/commit/c7e885915b399f802a624f6cde9355250933d3c3) | feat(tags): add bob tags catalog report | [bob-cli-106.1](bob-cli-106.1.md) | 2026-12-16 13:36:29 EST |
 | bob-plugins | [`bob-plugins@e0a4ba5`](https://github.com/bobs-org/bob-plugins/commit/e0a4ba5ed47cda7c8387090a75c1097d2e794915) | feat(bob-navigation-hotkeys): add JS twin of task\_line\_tags with copy-parity tests | [bob-cli-106.4](bob-cli-106.4.md) | 2026-12-16 13:42:11 EST |
 | bob-plugins | [`bob-plugins@89983f4`](https://github.com/bobs-org/bob-plugins/commit/89983f4113a603150e80238657da885d90801373) | feat(ledger-tools): add api.taskTags catalog cache and clock resolver | [bob-cli-106.3](bob-cli-106.3.md) | 2026-12-16 14:11:32 EST |
+| bob-cli | [`702041d`](https://github.com/bobs-org/bob-cli/commit/702041dc0cfde4fa409d5c2382c82b3c4c39a38d) | docs(decisions): publish task card tags decision | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:39:55 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -98,8 +99,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-106.4][1] | epic context for phase 106.4 | 1 |
+| read-by | [agent:bob-cli-106.3][1] | epic scope | 1 |
+| read-by | [agent:bob-cli-106.4][2] | epic context for phase 106.4 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md
 
 <!-- sase:referenced-by:end -->

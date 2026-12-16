@@ -13,7 +13,7 @@ tags-commit: Commit a staged draft as one guarded write per note, with a commit-
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-106.5](bob-cli-106.5.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-106.5](bob-cli-106.5.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

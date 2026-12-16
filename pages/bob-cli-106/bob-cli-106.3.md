@@ -33,3 +33,15 @@ ledger-tags-api: Add the additive `api.taskTags` v1 in bob-ledger-tools. It fetc
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@89983f4`](https://github.com/bobs-org/bob-plugins/commit/89983f4113a603150e80238657da885d90801373) | feat(ledger-tools): add api.taskTags catalog cache and clock resolver | [bob-cli-106.3](bob-cli-106.3.md) | 2026-12-16 14:11:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-106.3][1] | check notes and attachments for earlier work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -18,7 +18,7 @@ tags-catalog-cli: Add a read-only top-level `bob tags` command (bare runs `list`
 ## Dependencies
 
 - **Blocks:** [bob-cli-106.3](bob-cli-106.3.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-106.5](bob-cli-106.5.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.5](bob-cli-106.5.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

@@ -37,8 +37,10 @@ line-contract: Add a pure Rust contract for catalog tags on one task line: read,
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-106.2][1] | Need the phase scope, design, notes, and governing decisions before completing this assigned phase | 1 |
+| read-by | [agent:bob-cli-104.5][1] | Identify any task or existing follow-up for the decisions.md drift on the clean tag-contract base before recording the 104.5 check result | 1 |
+| read-by | [agent:bob-cli-106.2][2] | Need the phase scope, design, notes, and governing decisions before completing this assigned phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md
 
 <!-- sase:referenced-by:end -->
