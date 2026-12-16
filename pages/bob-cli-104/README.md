@@ -1,0 +1,63 @@
+# Bead: bob-cli-104 — Fix the seventeen highest-impact task beads, one phase at a time
+
+[Bead Pages](../README.md) / bob-cli-104
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.61.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.61.plan.md) · **Assignee:** `bob-cli-104.land`
+**Created:** 2026-12-16 09:14:40 EST
+**Plan:** [202612/ranked\_beads\_fix\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ranked_beads_fix_train.md)
+
+## Description
+
+Seventeen verified task beads are fixed in ranked order by one agent at a time: the docs-check and proptest gates stop lying, unattended reconcile and direct cancel stop deleting authored text, the brief panic and the broken same-note Task Split are gone, close writers stop losing fields, the json-outputs page has headroom, and the most corroborated test flakes are fixed. The land agent alone verifies every fix on the integrated tree and closes each task bead with failing-before and passing-after evidence, plus the re-checked stale beads.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-104.1](bob-cli-104.1.md) | Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.10](bob-cli-104.10.md) | Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.2](bob-cli-104.2.md) | Fix the albums prose\_rules proptest on both saved seeds | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.3](bob-cli-104.3.md) | Stop unattended reconcile from deleting prose lines and continuation paragraphs | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.4](bob-cli-104.4.md) | Fix the cancel prune list-marker bug and make direct cancel keep notes | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.5](bob-cli-104.5.md) | Stop bob periods brief from panicking on multi-byte Work Log leads | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.6](bob-cli-104.6.md) | Make same-note Task Split resolve its anchor instead of rolling back | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.7](bob-cli-104.7.md) | Stop close writers from losing fields on unclosed or stale close fields | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.8](bob-cli-104.8.md) | Split the capture and protocol contracts out of the json-outputs reference page | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-104.9](bob-cli-104.9.md) | Make the ranker CPU seam and dependency-stage growth gates deterministic | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-104: Fix the seventeen highest-impact task beads, one phase at a time [in_progress]"]
+    n1["bob-cli-104.1: Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs [in_progress]"]
+    n2["bob-cli-104.10: Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline [in_progress]"]
+    n3["bob-cli-104.2: Fix the albums prose_rules proptest on both saved seeds [in_progress]"]
+    n4["bob-cli-104.3: Stop unattended reconcile from deleting prose lines and continuation paragraphs [in_progress]"]
+    n5["bob-cli-104.4: Fix the cancel prune list-marker bug and make direct cancel keep notes [in_progress]"]
+    n6["bob-cli-104.5: Stop bob periods brief from panicking on multi-byte Work Log leads [in_progress]"]
+    n7["bob-cli-104.6: Make same-note Task Split resolve its anchor instead of rolling back [in_progress]"]
+    n8["bob-cli-104.7: Stop close writers from losing fields on unclosed or stale close fields [in_progress]"]
+    n9["bob-cli-104.8: Split the capture and protocol contracts out of the json-outputs reference page [in_progress]"]
+    n10["bob-cli-104.9: Make the ranker CPU seam and dependency-stage growth gates deterministic [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
+    n9 -.-> n10
+    n10 -.-> n2
+```
