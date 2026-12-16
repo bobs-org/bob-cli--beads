@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/percent_o_tag_family.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/percent_o_tag_family.md
 
@@ -34,7 +34,7 @@ Replace the per-tag %o (#off) and %a (#agent) capture directives with one line-o
 | [bob-cli-yz.3](bob-cli-yz.3.md) | capture.tags configures the tag catalog | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-yz.4](bob-cli-yz.4.md) | The TAGS completion menu, %o; alias, and zsh group | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-yz.5](bob-cli-yz.5.md) | Tags expand as soon as one is unique | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-yz.6](bob-cli-yz.6.md) | Seed capture.tags in the chezmoi bob config | ◐ in_progress | xsmall | 2026-12-15 | 1 | 0 |
+| [bob-cli-yz.6](bob-cli-yz.6.md) | Seed capture.tags in the chezmoi bob config | ✓ closed | xsmall | 2026-12-15 | 1 | 1 |
 | [bob-cli-yz.7](bob-cli-yz.7.md) | Bob Mac Capture presents tags (grammar ≥ 50) | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 
 ## Lineage
@@ -52,7 +52,7 @@ flowchart TD
     n8["bob-cli-yz.3: capture.tags configures the tag catalog [closed]"]
     n9["bob-cli-yz.4: The TAGS completion menu, %o; alias, and zsh group [closed]"]
     n10["bob-cli-yz.5: Tags expand as soon as one is unique [in_progress]"]
-    n11["bob-cli-yz.6: Seed capture.tags in the chezmoi bob config [in_progress]"]
+    n11["bob-cli-yz.6: Seed capture.tags in the chezmoi bob config [closed]"]
     n12["bob-cli-yz.7: Bob Mac Capture presents tags (grammar ≥ 50) [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -92,7 +92,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-yz.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md) | [bob-cli-yz.3](bob-cli-yz.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md) | [bob-cli-yz.4](bob-cli-yz.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.5/README.md) | [bob-cli-yz.5](bob-cli-yz.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-yz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.6/README.md) | [bob-cli-yz.6](bob-cli-yz.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-yz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.6/README.md) | [bob-cli-yz.6](bob-cli-yz.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.7/README.md) | [bob-cli-yz.7](bob-cli-yz.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-yz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.land/README.md) | [bob-cli-yz](README.md) | 0 |
 
@@ -109,6 +109,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@211f71e`](https://github.com/bobs-org/bob-cli--plans/commit/211f71e32e7657dbd5f2f5ebff97240d8eb35f7d) | chore(plans): mark percent\_o\_grammar\_50 done after bob-cli-yz.2.1 landed | [bob-cli-yz.2.1](bob-cli-yz.2.1.md) | 2026-12-15 15:55:21 EST |
 | bob-cli | [`6b7906e`](https://github.com/bobs-org/bob-cli/commit/6b7906e937666ebe1823ded082e2a4ee468cfafa) | feat(capture): open a TAGS completion menu on %o and alias %o; to %o: | [bob-cli-yz.4](bob-cli-yz.4.md) | 2026-12-15 17:59:30 EST |
 | bob-cli | [`4361614`](https://github.com/bobs-org/bob-cli/commit/4361614135cdf5c5f0c815c3db330c969e20ae65) | feat(capture): load the %o:\<tag\> catalog from capture.tags | [bob-cli-yz.3](bob-cli-yz.3.md) | 2026-12-15 18:33:25 EST |
+| chezmoi | [`chezmoi@07d0b72`](https://github.com/bbugyi200/dotfiles/commit/07d0b721e1a3ae5b9c2a9a58630abc7a8f5e33d6) | feat(bob): seed capture.tags with the six-tag %o: catalog | [bob-cli-yz.6](bob-cli-yz.6.md) | 2026-12-15 19:50:19 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -117,9 +118,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.land][1] | Need the parent link of the phase (stop at the epic, which its own lander closes) | 1 |
-| read-by | [agent:bob-cli-yz.4][2] | Check sibling phase states and notes | 1 |
+| read-by | [agent:bob-cli-yz.3][2] | Check epic phase states to avoid conflicting with concurrent phases | 1 |
+| read-by | [agent:bob-cli-yz.4][3] | Check sibling phase states and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md
 
 <!-- sase:referenced-by:end -->

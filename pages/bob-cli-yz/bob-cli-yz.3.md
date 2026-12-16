@@ -33,7 +33,7 @@ tag-catalog-config: feat(capture). A lenient per-entry capture.tags loader that 
 
 - **Depends on:** [bob-cli-yz.2](bob-cli-yz.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-yz.5](bob-cli-yz.5.md) ◐ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.6](bob-cli-yz.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.6](bob-cli-yz.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -54,7 +54,9 @@ tag-catalog-config: feat(capture). A lenient per-entry capture.tags loader that 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-yz.2.1.land][1] | Check yz.3 state to route catalog-loader construction-line guidance | 2 |
+| read-by | [agent:bob-cli-yz.3][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.2.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md
 
 <!-- sase:referenced-by:end -->
