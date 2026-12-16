@@ -25,17 +25,21 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 From any Task Card, Bryan can add and remove one or more tags from the same closed catalog `%o:` uses. He stages the toggles and commits them with one Enter, which makes one write, one undo, and one notice. Group swaps behave like radio buttons, and tags owned by other writers refuse. The stage shows a byte-exact preview of the line, and shared vectors pin its bytes to capture's.
 
+## Notes
+
+[2026-12-16T21:39:45Z · bob-cli-106.land] Land triage (bob-cli-106.land): (1) bob-cli-106.3 PROPOSED FOLLOW-UP decisions.md generated drift: declined, no task. Already resolved by 702041dc0 (106.5 republished docs/develop/decisions.md after 106.2 added the decision strand); just docs-check passes. (2) bob-cli-106.5 PROPOSED FOLLOW-UP Next [*]/Blocked [?] markers: CAUSED BY THE EPIC, not a task. Both twins (Rust checkbox_prefix, JS taskTagsCheckboxPrefix) accept only ' ' x X / - !, so apply returns unfamiliar_layout on Next/Blocked lines. That breaks hide_on_next=yes, and the new recurring close planner (8f8412d15) spawns future occurrences as [?]. Planned as a lander tale. (3) bob-cli-106.7 PROPOSED FOLLOW-UP decision record: declined, already done. decisions:task-card-tags-toggle-catalog landed in 1a8d76150 and was published in 702041dc0. (4) 106.7 deferred vault sync: DONE by the lander. 104.7 landed as a46941fc but was rebased, so no commit held the stamped WS-12 bundle. Verified the deployed main.js/styles.css were a strict subset of origin/master (only the 4 lines cb4c3d13 replaced differ, and 104.7's twin delta is on master), then ran bob plugins sync -p bob-navigation-hotkeys -F per deployment.md (deployed bytes in no commit; clean commit contains their work). Stamp is now clean 62d37d52; backup in plugin-backups/20261216-162521. (5) Lander fix: a1b3c963c pushed docs/reference/configuration.md to 6003 words (cap 6000), failing docs-check. Trimmed 4 prose words; docs-check passes. No NO COMMIT notes; no epic-symbols.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-106.1](bob-cli-106.1.md) | bob tags catalog report and capture placement doc fix | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.2](bob-cli-106.2.md) | task\_line\_tags Rust line contract and shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ✓ closed | small | 2026-12-16 | 1 | 0 |
-| [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ✓ closed | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ✓ closed | medium | 2026-12-16 | 1 | 0 |
-| [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ✓ closed | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ✓ closed | small | 2026-12-16 | 1 | 1 |
+| [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ✓ closed | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ✓ closed | medium | 2026-12-16 | 1 | 2 |
+| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ✓ closed | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.8](bob-cli-106.8.md) | Point capture's existing-task tag refusals at the card | ✓ closed | small | 2026-12-16 | 1 | 1 |
 
 ## Lineage
@@ -75,13 +79,13 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md) | [bob-cli-106.2](bob-cli-106.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 2 |
+| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md) | [bob-cli-106.7](bob-cli-106.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.land/README.md) | [bob-cli-106](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.land/README.md) | [bob-cli-106](README.md) | 1 |
 
 ## Commits
 
@@ -89,8 +93,14 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`1a8d761`](https://github.com/bobs-org/bob-cli/commit/1a8d76150e3b2c1ae0dc2b90e899039498e5c149) | feat(tasks): add task-line tag contract | [bob-cli-106.2](bob-cli-106.2.md) | 2026-12-16 13:17:39 EST |
 | bob-cli | [`c7e8859`](https://github.com/bobs-org/bob-cli/commit/c7e885915b399f802a624f6cde9355250933d3c3) | feat(tags): add bob tags catalog report | [bob-cli-106.1](bob-cli-106.1.md) | 2026-12-16 13:36:29 EST |
+| bob-plugins | [`bob-plugins@e0a4ba5`](https://github.com/bobs-org/bob-plugins/commit/e0a4ba5ed47cda7c8387090a75c1097d2e794915) | feat(bob-navigation-hotkeys): add JS twin of task\_line\_tags with copy-parity tests | [bob-cli-106.4](bob-cli-106.4.md) | 2026-12-16 13:42:11 EST |
+| bob-plugins | [`bob-plugins@89983f4`](https://github.com/bobs-org/bob-plugins/commit/89983f4113a603150e80238657da885d90801373) | feat(ledger-tools): add api.taskTags catalog cache and clock resolver | [bob-cli-106.3](bob-cli-106.3.md) | 2026-12-16 14:11:32 EST |
 | bob-cli | [`702041d`](https://github.com/bobs-org/bob-cli/commit/702041dc0cfde4fa409d5c2382c82b3c4c39a38d) | docs(decisions): publish task card tags decision | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:39:55 EST |
+| bob-plugins | [`bob-plugins@cd47102`](https://github.com/bobs-org/bob-plugins/commit/cd4710202fe27352a3a21de2124ca3a5aaef9194) | feat(navigation): add task card tags stage model | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:40:35 EST |
+| bob-plugins | [`bob-plugins@e98c393`](https://github.com/bobs-org/bob-plugins/commit/e98c3931be6f086afe0b1bb73fd055b54631ea54) | feat(navigation): guard Task Card Tags commits and settle the walk | [bob-cli-106.6](bob-cli-106.6.md) | 2026-12-16 15:02:07 EST |
+| bob-plugins | [`bob-plugins@cb4c3d1`](https://github.com/bobs-org/bob-plugins/commit/cb4c3d134f92dc5073da15c8f651e46beef61035) | feat(navigation): add Task Card Tags row, key, stage UI, and docs | [bob-cli-106.7](bob-cli-106.7.md) | 2026-12-16 15:45:12 EST |
 | bob-cli | [`a1b3c96`](https://github.com/bobs-org/bob-cli/commit/a1b3c963c598a97f23d6a6707bfbabf60b98cc0d) | fix(capture): point existing-task tag refusals at Task Card | [bob-cli-106.8](bob-cli-106.8.md) | 2026-12-16 16:18:28 EST |
+| bob-cli | [`fa73a6e`](https://github.com/bobs-org/bob-cli/commit/fa73a6eddc99b2c3c5eadc1ada6a8ddb38546ca4) | docs(config): trim capture rows back under the reference word budget | [bob-cli-106](README.md) | 2026-12-16 16:42:37 EST |
 
 <!-- sase:referenced-by:start -->
 

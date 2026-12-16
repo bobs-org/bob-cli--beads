@@ -29,7 +29,13 @@ tags-stage-ui: Add the Tags card row and header line, the card key, and the stag
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md) | [bob-cli-106.7](bob-cli-106.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@cb4c3d1`](https://github.com/bobs-org/bob-plugins/commit/cb4c3d134f92dc5073da15c8f651e46beef61035) | feat(navigation): add Task Card Tags row, key, stage UI, and docs | [bob-cli-106.7](bob-cli-106.7.md) | 2026-12-16 15:45:12 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -40,7 +40,9 @@ teach-copy: Once the card ships, change capture's existing-task `%o:` refusal co
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.7][1] | Check who owns the blocked follow-up phase | 1 |
+| read-by | [agent:bob-cli-106.8][2] | Check prior phase notes before planning remaining work | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md
 
 <!-- sase:referenced-by:end -->
