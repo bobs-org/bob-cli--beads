@@ -39,7 +39,9 @@ nav-twin: Port task_line_tags into a pure JS twin fragment in bob-navigation-hot
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-106.5][2] | Check whether the earlier JavaScript twin phase explicitly covers Next and Blocked checkbox markers needed by this stage | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md
 
 <!-- sase:referenced-by:end -->

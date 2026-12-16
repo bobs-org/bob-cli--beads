@@ -21,7 +21,7 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 
 - **Depends on:** [bob-cli-106.1](bob-cli-106.1.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-106.4](bob-cli-106.4.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-106.6](bob-cli-106.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.6](bob-cli-106.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -35,3 +35,15 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 |---|---|---|---|---|
 | bob-cli | [`702041d`](https://github.com/bobs-org/bob-cli/commit/702041dc0cfde4fa409d5c2382c82b3c4c39a38d) | docs(decisions): publish task card tags decision | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:39:55 EST |
 | bob-plugins | [`bob-plugins@cd47102`](https://github.com/bobs-org/bob-plugins/commit/cd4710202fe27352a3a21de2124ca3a5aaef9194) | feat(navigation): add task card tags stage model | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:40:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-106.5][1] | Need the phase scope, design file, prior notes, and governing decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md
+
+<!-- sase:referenced-by:end -->

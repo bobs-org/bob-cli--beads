@@ -34,7 +34,7 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 | [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ✓ closed | medium | 2026-12-16 | 1 | 2 |
-| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-106.8](bob-cli-106.8.md) | Point capture's existing-task tag refusals at the card | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 
@@ -48,7 +48,7 @@ flowchart TD
     n3["bob-cli-106.3: Ledger Tools api.taskTags catalog cache and clock resolver [closed]"]
     n4["bob-cli-106.4: JS twin of the line contract in navigation hotkeys [closed]"]
     n5["bob-cli-106.5: Pure Tags stage model [closed]"]
-    n6["bob-cli-106.6: Guarded tag commit and walk settlement [in_progress]"]
+    n6["bob-cli-106.6: Guarded tag commit and walk settlement [closed]"]
     n7["bob-cli-106.7: Tags row, key, stage UI, and plugin docs [in_progress]"]
     n8["bob-cli-106.8: Point capture's existing-task tag refusals at the card [in_progress]"]
     n0 --> n1
@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 2 |
-| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.7/README.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.land/README.md) | [bob-cli-106](README.md) | 0 |
@@ -93,6 +93,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@89983f4`](https://github.com/bobs-org/bob-plugins/commit/89983f4113a603150e80238657da885d90801373) | feat(ledger-tools): add api.taskTags catalog cache and clock resolver | [bob-cli-106.3](bob-cli-106.3.md) | 2026-12-16 14:11:32 EST |
 | bob-cli | [`702041d`](https://github.com/bobs-org/bob-cli/commit/702041dc0cfde4fa409d5c2382c82b3c4c39a38d) | docs(decisions): publish task card tags decision | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:39:55 EST |
 | bob-plugins | [`bob-plugins@cd47102`](https://github.com/bobs-org/bob-plugins/commit/cd4710202fe27352a3a21de2124ca3a5aaef9194) | feat(navigation): add task card tags stage model | [bob-cli-106.5](bob-cli-106.5.md) | 2026-12-16 14:40:35 EST |
+| bob-plugins | [`bob-plugins@e98c393`](https://github.com/bobs-org/bob-plugins/commit/e98c3931be6f086afe0b1bb73fd055b54631ea54) | feat(navigation): guard Task Card Tags commits and settle the walk | [bob-cli-106.6](bob-cli-106.6.md) | 2026-12-16 15:02:07 EST |
 
 <!-- sase:referenced-by:start -->
 
