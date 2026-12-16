@@ -33,3 +33,15 @@ reconcile-keeps-prose: in task_status_hooks/structure.rs, delete duplicate compl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1c06907`](https://github.com/bobs-org/bob-cli/commit/1c0690796b6e3e606b659e890efe85bdef59f935) | fix(reconcile): keep prose lines and continuation paragraphs on unattended reconcile | [bob-cli-104.3](bob-cli-104.3.md) | 2026-12-16 10:56:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.3/README.md
+
+<!-- sase:referenced-by:end -->
