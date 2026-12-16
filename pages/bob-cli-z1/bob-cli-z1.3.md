@@ -26,7 +26,7 @@ req-birth-readers: optional created_at on req JSON surfaces, semantic text on ev
 ## Dependencies
 
 - **Depends on:** [bob-cli-z1.2](bob-cli-z1.2.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z1.5](bob-cli-z1.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z1.5](bob-cli-z1.5.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z1.6](bob-cli-z1.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
