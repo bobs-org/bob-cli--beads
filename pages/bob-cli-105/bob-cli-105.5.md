@@ -15,3 +15,9 @@ rust_surfaces: route capture `!` and the completable picker, Pomodoro `x`/`=x` l
 
 - **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-105.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md) | [bob-cli-105.5](bob-cli-105.5.md) | 0 |

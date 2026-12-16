@@ -16,3 +16,9 @@ close_transaction: add api.taskRecur.commitClose, which composes the plan, close
 - **Blocks:** [bob-cli-105.10](bob-cli-105.10.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.7](bob-cli-105.7.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.9](bob-cli-105.9.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 0 |

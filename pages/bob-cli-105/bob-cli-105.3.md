@@ -17,3 +17,9 @@ spawn_planner: add a pure plan_recurring_close for Done over task_block_layout a
 - **Depends on:** [bob-cli-105.2](bob-cli-105.2.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.6](bob-cli-105.6.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-105.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.3/README.md) | [bob-cli-105.3](bob-cli-105.3.md) | 0 |

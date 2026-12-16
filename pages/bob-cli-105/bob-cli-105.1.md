@@ -14,3 +14,9 @@ rule_engine: add src/native/task_recur/ with rule parsing for Tasks' English gra
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-105.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.1/README.md) | [bob-cli-105.1](bob-cli-105.1.md) | 0 |
