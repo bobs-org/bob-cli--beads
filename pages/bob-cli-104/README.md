@@ -34,7 +34,7 @@ Seventeen verified task beads are fixed in ranked order by one agent at a time: 
 | [bob-cli-104.4](bob-cli-104.4.md) | Fix the cancel prune list-marker bug and make direct cancel keep notes | ✓ closed | medium | 2026-12-16 | 1 | 2 |
 | [bob-cli-104.5](bob-cli-104.5.md) | Stop bob periods brief from panicking on multi-byte Work Log leads | ✓ closed | small | 2026-12-16 | 1 | 2 |
 | [bob-cli-104.6](bob-cli-104.6.md) | Make same-note Task Split resolve its anchor instead of rolling back | ✓ closed | small | 2026-12-16 | 1 | 1 |
-| [bob-cli-104.7](bob-cli-104.7.md) | Stop close writers from losing fields on unclosed or stale close fields | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-104.7](bob-cli-104.7.md) | Stop close writers from losing fields on unclosed or stale close fields | ◐ in_progress | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-104.8](bob-cli-104.8.md) | Split the capture and protocol contracts out of the json-outputs reference page | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.9](bob-cli-104.9.md) | Make the ranker CPU seam and dependency-stage growth gates deterministic | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 
@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.4.md) | [bob-cli-104.4](bob-cli-104.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-104.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md) | [bob-cli-104.5](bob-cli-104.5.md) | 2 |
 | [bbugyi200.athena.bob-cli-104.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.6/README.md) | [bob-cli-104.6](bob-cli-104.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.7/README.md) | [bob-cli-104.7](bob-cli-104.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.7.md) | [bob-cli-104.7](bob-cli-104.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-104.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.8/README.md) | [bob-cli-104.8](bob-cli-104.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.9/README.md) | [bob-cli-104.9](bob-cli-104.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.land/README.md) | [bob-cli-104](README.md) | 0 |
@@ -102,3 +102,4 @@ flowchart TD
 | bob-cli | [`2dd84f0`](https://github.com/bobs-org/bob-cli/commit/2dd84f06df339cb69460b763162222431479713d) | fix(periods): parse brief entry stamps safely | [bob-cli-104.5](bob-cli-104.5.md) | 2026-12-16 13:16:17 EST |
 | bob-cli | [`fe96412`](https://github.com/bobs-org/bob-cli/commit/fe964125388516ce9edf42498a0aaf803456cb08) | fix(periods): validate log stamps and handle Unicode note names | [bob-cli-104.5](bob-cli-104.5.md) | 2026-12-16 14:15:09 EST |
 | bob-plugins | [`bob-plugins@1d551c9`](https://github.com/bobs-org/bob-plugins/commit/1d551c94ebdffd545d5e2cac9392934aba063b27) | fix(bob-navigation-hotkeys): resolve same-note Task Split after a settled write | [bob-cli-104.6](bob-cli-104.6.md) | 2026-12-16 14:28:20 EST |
+| bob-cli | [`5fdee30`](https://github.com/bobs-org/bob-cli/commit/5fdee300a10cf95a18cb4e83f91bf01e45ef80d2) | fix(tasks): keep unclosed close fields and strip the opposite date | [bob-cli-104.7](bob-cli-104.7.md) | 2026-12-16 16:08:19 EST |

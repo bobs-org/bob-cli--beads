@@ -35,3 +35,15 @@ same-note-split: strip the staged task line's line ending with taskSplitStripEnd
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@1d551c9`](https://github.com/bobs-org/bob-plugins/commit/1d551c94ebdffd545d5e2cac9392934aba063b27) | fix(bob-navigation-hotkeys): resolve same-note Task Split after a settled write | [bob-cli-104.6](bob-cli-104.6.md) | 2026-12-16 14:28:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.6][1] | Need notes, remaining work, and whether earlier agent already landed this phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.6/README.md
+
+<!-- sase:referenced-by:end -->
