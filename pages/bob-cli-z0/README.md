@@ -154,7 +154,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md) | [bob-cli-z0](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md) | [bob-cli-z0](README.md) | 3 |
 
 ## Commits
 
@@ -179,6 +179,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@6f216e0`](https://github.com/bobs-org/bob-plugins/commit/6f216e074a2eb4a9e4178c6fe9da94492cc82303) | docs(ledger-tools): explain the Snapshots cabinet and reading copies | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:53:13 EST |
 | bob-cli | [`93eeda0`](https://github.com/bobs-org/bob-cli/commit/93eeda0d476d91865db4b1c70b149a6a32cc60a1) | fix(snapshots): steady the queued-names lock test and retire stale phase allowances | [bob-cli-z0](README.md) | 2026-12-16 08:33:58 EST |
 | bob-cli | [`f029624`](https://github.com/bobs-org/bob-cli/commit/f029624b3f22ec54d145a957ffb1bdd9fed9aed2) | feat(snapshots): land universal note snapshots tale (section options, per-target drift) | [bob-cli-z0](README.md) | 2026-12-16 09:42:30 EST |
+| bob-plugins | [`bob-plugins@aa9b042`](https://github.com/bobs-org/bob-plugins/commit/aa9b04214c9c27005fb85f938aa74c2c6b51a421) | feat(ledger-tools): land universal snapshots tale (chips, headers, retry, species, prints) | [bob-cli-z0](README.md) | 2026-12-16 09:43:21 EST |
 
 <!-- sase:referenced-by:start -->
 
