@@ -35,6 +35,8 @@ _Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [2026-12-16T02:39:56Z · bob-cli-z1.land] DISCOVERED ISSUE (corroboration from the bob-cli-z1 land agent): native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time failed again in a full just check on bob-cli master b425618d (RUST_TEST_THREADS=16; bob-obsidian lib 10092 passed, 1 failed). It hit the same name_busy panic at queued_names.rs:134 ('free again once the first print installs'). Every other target passed. It passed alone right after (cargo test -p bob-obsidian --lib one_stem_is_named_by_one_print_at_a_time). Five bob-cli-z1 phases (z1.1, z1.2, z1.3, z1.5, z1.7) reported the same fail/pass pair on unrelated req birth-minute work. Still consistent with note #2: the Duration::ZERO re-lock after drop(held) races a concurrent fork-before-exec. A bounded wait on that final re-lock would settle it.
 
+[2026-12-16T04:28:54Z · bob-cli-yz.land] DISCOVERED ISSUE: flaky native::highlights_ref::queued_names::tests::one_stem_is_named_by_one_print_at_a_time (added by this epic's 5b33adc46, bob-cli-z0.3) failed with name_busy ('another print of post_261213 is still running on this host') once each in full just check/just test runs of three independent bob-cli-yz phases (bob-cli-yz.3 note #4, bob-cli-yz.4 note #3, bob-cli-yz.5 note #2) on 2026-12-15, then passed 3/3 alone on the unchanged tree each time. Same failure your own phases proposed (bob-cli-z0.6, bob-cli-z1.1/.5/.7 notes). Likely cause: host-wide print lock shared across parallel tests or concurrent agents. Reported by the bob-cli-yz land agent; no separate task filed.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -44,7 +46,7 @@ _Plus 10 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.15](bob-cli-z0.15.md) | Contents-first version sheet and the Ref Card Printed-from strip | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.2](bob-cli-z0.2.md) | Shared write-once version store with a legacy prose union reader | ✓ closed | medium | 2026-12-15 | 1 | 1 |
@@ -66,7 +68,7 @@ flowchart TD
     n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [closed]"]
     n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [closed]"]
     n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
-    n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [in_progress]"]
+    n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [closed]"]
     n7["bob-cli-z0.15: Contents-first version sheet and the Ref Card Printed-from strip [in_progress]"]
     n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [in_progress]"]
     n9["bob-cli-z0.2: Shared write-once version store with a legacy prose union reader [closed]"]
@@ -125,7 +127,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
-| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md) | [bob-cli-z0.15](bob-cli-z0.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md) | [bob-cli-z0.2](bob-cli-z0.2.md) | 1 |
@@ -153,6 +155,7 @@ flowchart TD
 | bob-cli | [`d2f0984`](https://github.com/bobs-org/bob-cli/commit/d2f0984c6205aefa45fed1477a79bca19a006ece) | feat(snapshots): add bob snapshots recover for exact vault-Git backfill of reading copies | [bob-cli-z0.11](bob-cli-z0.11.md) | 2026-12-15 18:46:45 EST |
 | bob-cli | [`c8a1ebc`](https://github.com/bobs-org/bob-cli/commit/c8a1ebc92af4f3b1cf88f562c1c289e39d7bfa23) | feat(snapshots): add bob snapshots keep to freeze, publish, commit, and print a note version | [bob-cli-z0.8](bob-cli-z0.8.md) | 2026-12-15 22:14:27 EST |
 | bob-plugins | [`bob-plugins@d7234c0`](https://github.com/bobs-org/bob-plugins/commit/d7234c00767bac11e7c3d0223e41855e4b3c9231) | feat(snapshots): share one SnapshotService in Ledger Tools for every note | [bob-cli-z0.12](bob-cli-z0.12.md) | 2026-12-15 22:57:34 EST |
+| bob-plugins | [`bob-plugins@671e634`](https://github.com/bobs-org/bob-plugins/commit/671e6343919c3ac9ea5b06c2ad3ef8b232815cb6) | feat(snapshots): show the Snapshots cabinet on every eligible card | [bob-cli-z0.14](bob-cli-z0.14.md) | 2026-12-15 23:33:12 EST |
 
 <!-- sase:referenced-by:start -->
 

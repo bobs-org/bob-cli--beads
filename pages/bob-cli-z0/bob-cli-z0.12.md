@@ -22,7 +22,7 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 ## Dependencies
 
 - **Blocks:** [bob-cli-z0.13](bob-cli-z0.13.md) ◐ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.14](bob-cli-z0.14.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.14](bob-cli-z0.14.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
@@ -43,8 +43,10 @@ snapshot_service: move the write service out of bob-articles into a shared Snaps
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.12][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.2][2] | see sibling phase statuses to avoid conflicting edits | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->
