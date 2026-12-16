@@ -24,7 +24,7 @@ keep_command: add `bob snapshots keep NOTE` with preview, -w, and the prose-snap
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.1](bob-cli-z0.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.12](bob-cli-z0.12.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.3](bob-cli-z0.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.7](bob-cli-z0.7.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.9](bob-cli-z0.9.md) ◐ · ⧖ 2026-12-15
@@ -48,7 +48,9 @@ keep_command: add `bob snapshots keep NOTE` with preview, -w, and the prose-snap
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z0.2][1] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.8][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
 
 <!-- sase:referenced-by:end -->

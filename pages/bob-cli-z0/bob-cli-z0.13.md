@@ -13,7 +13,7 @@ snapshot_sheet: gs and the open-prose-snapshot command work on every eligible no
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

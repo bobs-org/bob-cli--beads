@@ -13,7 +13,7 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [bob-cli-z0.15](bob-cli-z0.15.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

@@ -42,7 +42,7 @@ _Plus 10 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.1](bob-cli-z0.1.md) | Vault Git writes never escape to an enclosing repository | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.10](bob-cli-z0.10.md) | Kind-aware bob snapshots diff | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.11](bob-cli-z0.11.md) | Exact-match vault-Git backfill with bob snapshots recover | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.12](bob-cli-z0.12.md) | Shared SnapshotService in bob-ledger-tools | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [bob-cli-z0.15](bob-cli-z0.15.md) | Contents-first version sheet and the Ref Card Printed-from strip | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -64,7 +64,7 @@ flowchart TD
     n1["bob-cli-z0.1: Vault Git writes never escape to an enclosing repository [closed]"]
     n2["bob-cli-z0.10: Kind-aware bob snapshots diff [closed]"]
     n3["bob-cli-z0.11: Exact-match vault-Git backfill with bob snapshots recover [closed]"]
-    n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [in_progress]"]
+    n4["bob-cli-z0.12: Shared SnapshotService in bob-ledger-tools [closed]"]
     n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [in_progress]"]
     n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [in_progress]"]
     n7["bob-cli-z0.15: Contents-first version sheet and the Ref Card Printed-from strip [in_progress]"]
@@ -123,7 +123,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md) | [bob-cli-z0.1](bob-cli-z0.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.10/README.md) | [bob-cli-z0.10](bob-cli-z0.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.11/README.md) | [bob-cli-z0.11](bob-cli-z0.11.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md) | [bob-cli-z0.12](bob-cli-z0.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-z0.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md) | [bob-cli-z0.15](bob-cli-z0.15.md) | 0 |
@@ -152,6 +152,7 @@ flowchart TD
 | bob-cli | [`9afe5a6`](https://github.com/bobs-org/bob-cli/commit/9afe5a6ba499f93f5c58d16e288f4c5d646e2cba) | feat(snapshots): print reading copies from any kept version, one per (version, target, options) | [bob-cli-z0.7](bob-cli-z0.7.md) | 2026-12-15 18:16:24 EST |
 | bob-cli | [`d2f0984`](https://github.com/bobs-org/bob-cli/commit/d2f0984c6205aefa45fed1477a79bca19a006ece) | feat(snapshots): add bob snapshots recover for exact vault-Git backfill of reading copies | [bob-cli-z0.11](bob-cli-z0.11.md) | 2026-12-15 18:46:45 EST |
 | bob-cli | [`c8a1ebc`](https://github.com/bobs-org/bob-cli/commit/c8a1ebc92af4f3b1cf88f562c1c289e39d7bfa23) | feat(snapshots): add bob snapshots keep to freeze, publish, commit, and print a note version | [bob-cli-z0.8](bob-cli-z0.8.md) | 2026-12-15 22:14:27 EST |
+| bob-plugins | [`bob-plugins@d7234c0`](https://github.com/bobs-org/bob-plugins/commit/d7234c00767bac11e7c3d0223e41855e4b3c9231) | feat(snapshots): share one SnapshotService in Ledger Tools for every note | [bob-cli-z0.12](bob-cli-z0.12.md) | 2026-12-15 22:57:34 EST |
 
 <!-- sase:referenced-by:start -->
 
