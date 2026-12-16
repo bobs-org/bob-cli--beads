@@ -17,7 +17,7 @@ line-contract: Add a pure Rust contract for catalog tags on one task line: read,
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-106.4](bob-cli-106.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-106.4](bob-cli-106.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

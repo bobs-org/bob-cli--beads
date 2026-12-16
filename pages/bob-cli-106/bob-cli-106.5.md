@@ -14,7 +14,7 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 ## Dependencies
 
 - **Depends on:** [bob-cli-106.1](bob-cli-106.1.md) ✓ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-106.4](bob-cli-106.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-106.4](bob-cli-106.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.6](bob-cli-106.6.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
