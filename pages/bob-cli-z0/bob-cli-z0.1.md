@@ -45,10 +45,12 @@ git_root_guard: implement and close bead bob-cli-yx. Require the canonical vault
 | read-by | [agent:bob-cli-z0.16][2] | Extract exact timing figures for each phase from the untruncated notes | 2 |
 | read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.3][4] | Precedent: how z0.1 closed and handled bob-cli-yx | 1 |
+| read-by | [agent:bob-cli-z0.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
 
 <!-- sase:referenced-by:end -->

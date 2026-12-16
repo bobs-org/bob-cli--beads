@@ -48,10 +48,12 @@ ref_create_keeps: add the two vault Git rules for the new store. Per the ref_cre
 | read-by | [agent:bob-cli-z0.16][2] | Collect closing-note measurements and verification for the finish budget table | 3 |
 | read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.9][4] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z0.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
 
 <!-- sase:referenced-by:end -->

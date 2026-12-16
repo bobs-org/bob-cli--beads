@@ -59,6 +59,7 @@ snapshot_history: add eligibility with teaching refusals and derived per-subject
 | read-by | [agent:bob-cli-z0.7][4] | Learn what earlier phases built for reading_copy | 2 |
 | read-by | [agent:bob-cli-z0.8][5] | See how sibling phases recorded budgets and closing notes | 1 |
 | read-by | [agent:bob-cli-z0.9][6] | See how the earlier phase recorded the known queued_names flake | 1 |
+| read-by | [agent:bob-cli-z0.land][7] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
@@ -66,5 +67,6 @@ snapshot_history: add eligibility with teaching refusals and derived per-subject
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
 
 <!-- sase:referenced-by:end -->

@@ -93,9 +93,11 @@ Replayed the destructive parts in real desktop Obsidian against a private scratc
 | read-by | [agent:bob-cli-z0.15][1] | Sibling phase notes: cabinet details and finish-phase scope | 2 |
 | read-by | [agent:bob-cli-z0.16][2] | Collect closing-note measurements and verification for the finish budget table | 3 |
 | read-by | [agent:bob-cli-z0.2][3] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
 
 <!-- sase:referenced-by:end -->

@@ -49,6 +49,7 @@ source_sets: tag SourceStore reads as content or lookup. Capture a note's source
 | read-by | [agent:bob-cli-z0.5][4] | see what source_sets phase delivered | 2 |
 | read-by | [agent:bob-cli-z0.7][5] | Learn what earlier phases built for reading_copy | 2 |
 | read-by | [agent:bob-cli-z0.8][6] | Check how earlier phases measured source-set capture timing against keep budgets | 1 |
+| read-by | [agent:bob-cli-z0.land][7] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
@@ -56,5 +57,6 @@ source_sets: tag SourceStore reads as content or lookup. Capture a note's source
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
 
 <!-- sase:referenced-by:end -->

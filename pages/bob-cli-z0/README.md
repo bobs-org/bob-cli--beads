@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/universal_note_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/universal_note_snapshots.md
 
@@ -154,7 +154,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md) | [bob-cli-z0](README.md) | 2 |
 
 ## Commits
 
@@ -178,6 +178,7 @@ flowchart TD
 | bob-cli | [`edd11bf`](https://github.com/bobs-org/bob-cli/commit/edd11bf3c9857b94e0bf9082533e54e71f4b0c02) | docs(snapshots): distinguish kept versions from reading copies across Bob | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:52:38 EST |
 | bob-plugins | [`bob-plugins@6f216e0`](https://github.com/bobs-org/bob-plugins/commit/6f216e074a2eb4a9e4178c6fe9da94492cc82303) | docs(ledger-tools): explain the Snapshots cabinet and reading copies | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:53:13 EST |
 | bob-cli | [`93eeda0`](https://github.com/bobs-org/bob-cli/commit/93eeda0d476d91865db4b1c70b149a6a32cc60a1) | fix(snapshots): steady the queued-names lock test and retire stale phase allowances | [bob-cli-z0](README.md) | 2026-12-16 08:33:58 EST |
+| bob-cli | [`f029624`](https://github.com/bobs-org/bob-cli/commit/f029624b3f22ec54d145a957ffb1bdd9fed9aed2) | feat(snapshots): land universal note snapshots tale (section options, per-target drift) | [bob-cli-z0](README.md) | 2026-12-16 09:42:30 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -196,8 +197,11 @@ flowchart TD
 | read-by | [agent:bob-cli-z0.5][9] | see sibling phase statuses to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.6][10] | Check sibling phase statuses to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.7][11] | Check sibling phase statuses and notes | 1 |
-| read-by | [agent:bob-cli-z1.5][12] | conflict-repair gate failure: check whether one_stem_is_named_by_one_print_at_a_time is a known pre-existing failure | 1 |
-| read-by | [agent:bob-cli-z1.7][13] | Check existing notes for queued_names flake | 3 |
+| read-by | [agent:bob-cli-z0.land][12] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-z1.5][13] | conflict-repair gate failure: check whether one_stem_is_named_by_one_print_at_a_time is a known pre-existing failure | 1 |
+| read-by | [agent:bob-cli-z1.7][14] | Check existing notes for queued_names flake | 3 |
+| read-by | [agent:research.61.gem][15] | Verify full evidence, notes, and reproducibility for impact ranking | 1 |
+| read-by | [agent:research.61.mus][16] | Check overlap with y4 save-race scope for ranking | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.land/README.md
@@ -210,7 +214,10 @@ flowchart TD
 [9]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.5/README.md
 [10]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md
 [11]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md
-[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.5/README.md
-[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.7/README.md
+[12]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-z0.land.md
+[13]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.5/README.md
+[14]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z1.7/README.md
+[15]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.61.gem/README.md
+[16]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.61.mus/README.md
 
 <!-- sase:referenced-by:end -->
