@@ -17,7 +17,7 @@ rule_engine: add src/native/task_recur/ with rule parsing for Tasks' English gra
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

@@ -13,7 +13,7 @@ lifecycle_planner: add the Skip (cancel plus spawn) and Stop (cancel plus series
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.3](bob-cli-105.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.5](bob-cli-105.5.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.7](bob-cli-105.7.md) ◐ · ⧖ 2026-12-16
 

@@ -14,7 +14,7 @@ recurring_lints: add the recurring_invalid_rule, recurring_stale_fields, and rep
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.3](bob-cli-105.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

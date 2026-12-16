@@ -21,7 +21,7 @@ chain_primitives: add the `recurred from`/`recurred to` named inverse pair with 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.3](bob-cli-105.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -42,7 +42,7 @@ chain_primitives: add the `recurred from`/`recurred to` named inverse pair with 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-105.2][1] | Need prior phase notes and design scope before implementation | 2 |
+| read-by | [agent:bob-cli-105.2][1] | Need prior phase notes and design scope before implementation | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md
 
