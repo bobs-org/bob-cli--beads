@@ -30,13 +30,14 @@ cancel-keeps-notes: stop remove_token_and_normalize_gap from trimming into the l
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.4.md) | [bob-cli-104.4](bob-cli-104.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.4.md) | [bob-cli-104.4](bob-cli-104.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ba1d325`](https://github.com/bobs-org/bob-cli/commit/ba1d325f504beb2bc6c9a6a824ba1c42b3054986) | fix(task-cancel): preserve notes and list markers | [bob-cli-104.4](bob-cli-104.4.md) | 2026-12-16 11:44:33 EST |
+| bob-plugins | [`bob-plugins@debfa1a`](https://github.com/bobs-org/bob-plugins/commit/debfa1a2887336782df6232d2c173250beb5557c) | fix(pomodoro): preserve cancel notes | [bob-cli-104.4](bob-cli-104.4.md) | 2026-12-16 11:45:07 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,7 +46,9 @@ cancel-keeps-notes: stop remove_token_and_normalize_gap from trimming into the l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.5][1] | Check prior evidence and planned ownership for the two task_status_hooks assertions found while verifying 104.5 | 1 |
+| read-by | [agent:bob-cli-105.4][2] | Need to know if cancel prune landed so lifecycle_planner can rebase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-105.4/README.md
 
 <!-- sase:referenced-by:end -->

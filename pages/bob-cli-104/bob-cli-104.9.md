@@ -20,4 +20,10 @@ plugin-perf-gates: add one shared warm-up and best-of-N measurement policy to th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.9/README.md) | [bob-cli-104.9](bob-cli-104.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.9.md) | [bob-cli-104.9](bob-cli-104.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@4416145`](https://github.com/bobs-org/bob-plugins/commit/4416145710717e5eb5e062a150e5e068628de39b) | test(perf): stabilize dependency-stage timing gates | [bob-cli-104.9](bob-cli-104.9.md) | 2026-12-16 16:56:19 EST |

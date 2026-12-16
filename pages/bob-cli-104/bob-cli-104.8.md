@@ -33,3 +33,15 @@ json-outputs-split: move the capture and protocol helper family to its own refer
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`09bcf91`](https://github.com/bobs-org/bob-cli/commit/09bcf91d56db6677740dc5c0f8334de713bbc3ee) | docs(reference): split capture JSON outputs into json-capture page | [bob-cli-104.8](bob-cli-104.8.md) | 2026-12-16 16:31:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.8][1] | Need phase notes and remaining work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.8/README.md
+
+<!-- sase:referenced-by:end -->
