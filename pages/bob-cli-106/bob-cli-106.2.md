@@ -30,3 +30,15 @@ line-contract: Add a pure Rust contract for catalog tags on one task line: read,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1a8d761`](https://github.com/bobs-org/bob-cli/commit/1a8d76150e3b2c1ae0dc2b90e899039498e5c149) | feat(tasks): add task-line tag contract | [bob-cli-106.2](bob-cli-106.2.md) | 2026-12-16 13:17:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-106.2][1] | Need the phase scope, design, notes, and governing decisions before completing this assigned phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md
+
+<!-- sase:referenced-by:end -->

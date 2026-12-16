@@ -7,6 +7,18 @@
 **Created:** 2026-12-16 12:30:30 EST
 **Plan:** [202612/task\_card\_tags.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_tags.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_card_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_tags.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 From any Task Card, Bryan can add and remove one or more tags from the same closed catalog `%o:` uses. He stages the toggles and commits them with one Enter, which makes one write, one undo, and one notice. Group swaps behave like radio buttons, and tags owned by other writers refuse. The stage shows a byte-exact preview of the line, and shared vectors pin its bytes to capture's.
@@ -15,7 +27,7 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-106.1](bob-cli-106.1.md) | bob tags catalog report and capture placement doc fix | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.1](bob-cli-106.1.md) | bob tags catalog report and capture placement doc fix | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.2](bob-cli-106.2.md) | task\_line\_tags Rust line contract and shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -29,7 +41,7 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 ```mermaid
 flowchart TD
     n0["bob-cli-106: Task Card Tags stage for the %o tag catalog [in_progress]"]
-    n1["bob-cli-106.1: bob tags catalog report and capture placement doc fix [in_progress]"]
+    n1["bob-cli-106.1: bob tags catalog report and capture placement doc fix [closed]"]
     n2["bob-cli-106.2: task_line_tags Rust line contract and shared vectors [closed]"]
     n3["bob-cli-106.3: Ledger Tools api.taskTags catalog cache and clock resolver [in_progress]"]
     n4["bob-cli-106.4: JS twin of the line contract in navigation hotkeys [in_progress]"]
@@ -59,7 +71,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md) | [bob-cli-106.2](bob-cli-106.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 0 |
@@ -74,3 +86,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1a8d761`](https://github.com/bobs-org/bob-cli/commit/1a8d76150e3b2c1ae0dc2b90e899039498e5c149) | feat(tasks): add task-line tag contract | [bob-cli-106.2](bob-cli-106.2.md) | 2026-12-16 13:17:39 EST |
+| bob-cli | [`c7e8859`](https://github.com/bobs-org/bob-cli/commit/c7e885915b399f802a624f6cde9355250933d3c3) | feat(tags): add bob tags catalog report | [bob-cli-106.1](bob-cli-106.1.md) | 2026-12-16 13:36:29 EST |
