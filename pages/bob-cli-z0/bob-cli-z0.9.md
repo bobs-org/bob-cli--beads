@@ -23,14 +23,20 @@ ref_create_keeps: add the two vault Git rules for the new store. Per the ref_cre
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.8](bob-cli-z0.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`02f9dc3`](https://github.com/bobs-org/bob-cli/commit/02f9dc3625b90c33de42eb025ec54a9ae4a52e7d) | feat(ref): keep a snapshot version before bob ref create prints any eligible note | [bob-cli-z0.9](bob-cli-z0.9.md) | 2026-12-15 23:35:13 EST |
 
 <!-- sase:referenced-by:start -->
 

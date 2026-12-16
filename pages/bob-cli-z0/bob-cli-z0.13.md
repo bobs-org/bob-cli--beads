@@ -18,7 +18,7 @@ snapshot_sheet: gs and the open-prose-snapshot command work on every eligible no
 ## Dependencies
 
 - **Depends on:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.16](bob-cli-z0.16.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -41,11 +41,13 @@ snapshot_sheet: gs and the open-prose-snapshot command work on every eligible no
 | read-by | [agent:bob-cli-z0.12][1] | see sibling phase status to avoid conflicting edits | 1 |
 | read-by | [agent:bob-cli-z0.13][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-z0.14][3] | See sibling phase status, notes, and what the SnapshotService provides to avoid conflicting edits | 1 |
-| read-by | [agent:bob-cli-z0.2][4] | see sibling phase statuses to avoid conflicting edits | 1 |
+| read-by | [agent:bob-cli-z0.15][4] | Sibling phase notes: what SnapshotService, cabinet, sheet, and diff provide, to build version_sheet on top | 1 |
+| read-by | [agent:bob-cli-z0.2][5] | see sibling phase statuses to avoid conflicting edits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.12/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md
 
 <!-- sase:referenced-by:end -->

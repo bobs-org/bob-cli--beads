@@ -48,7 +48,7 @@ _Plus 12 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.13](bob-cli-z0.13.md) | Universal gs and the species-aware Snapshot sheet | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.14](bob-cli-z0.14.md) | Snapshots cabinet on every eligible card | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.15](bob-cli-z0.15.md) | Contents-first version sheet and the Ref Card Printed-from strip | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.16](bob-cli-z0.16.md) | Docs, live recovery, live acceptance, and memory | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.2](bob-cli-z0.2.md) | Shared write-once version store with a legacy prose union reader | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.3](bob-cli-z0.3.md) | A second same-day print never silently replaces a queued PDF | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.4](bob-cli-z0.4.md) | Source-set capture and kept-source rendering for single-note subjects | ✓ closed | medium | 2026-12-15 | 1 | 1 |
@@ -56,7 +56,7 @@ _Plus 12 automatic references — see [Referenced By](#referenced-by)._
 | [bob-cli-z0.6](bob-cli-z0.6.md) | Eligibility, derived history, and the read-only bob snapshots commands | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.7](bob-cli-z0.7.md) | Reading copies printed from any kept version, deduplicated per target | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z0.8](bob-cli-z0.8.md) | bob snapshots keep | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ✓ closed | small | 2026-12-15 | 1 | 0 |
+| [bob-cli-z0.9](bob-cli-z0.9.md) | bob ref create keeps a version first for every eligible kind | ✓ closed | small | 2026-12-15 | 1 | 1 |
 
 ## Lineage
 
@@ -70,7 +70,7 @@ flowchart TD
     n5["bob-cli-z0.13: Universal gs and the species-aware Snapshot sheet [closed]"]
     n6["bob-cli-z0.14: Snapshots cabinet on every eligible card [closed]"]
     n7["bob-cli-z0.15: Contents-first version sheet and the Ref Card Printed-from strip [closed]"]
-    n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [in_progress]"]
+    n8["bob-cli-z0.16: Docs, live recovery, live acceptance, and memory [closed]"]
     n9["bob-cli-z0.2: Shared write-once version store with a legacy prose union reader [closed]"]
     n10["bob-cli-z0.3: A second same-day print never silently replaces a queued PDF [closed]"]
     n11["bob-cli-z0.4: Source-set capture and kept-source rendering for single-note subjects [closed]"]
@@ -129,7 +129,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.13/README.md) | [bob-cli-z0.13](bob-cli-z0.13.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.15/README.md) | [bob-cli-z0.15](bob-cli-z0.15.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.2/README.md) | [bob-cli-z0.2](bob-cli-z0.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.3/README.md) | [bob-cli-z0.3](bob-cli-z0.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.4/README.md) | [bob-cli-z0.4](bob-cli-z0.4.md) | 1 |
@@ -137,7 +137,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-z0.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.6/README.md) | [bob-cli-z0.6](bob-cli-z0.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.7/README.md) | [bob-cli-z0.7](bob-cli-z0.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.8/README.md) | [bob-cli-z0.8](bob-cli-z0.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-z0.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.9/README.md) | [bob-cli-z0.9](bob-cli-z0.9.md) | 1 |
 | [bbugyi200.athena.bob-cli-z0.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.land/README.md) | [bob-cli-z0](README.md) | 0 |
 
 ## Commits
@@ -156,8 +156,10 @@ flowchart TD
 | bob-cli | [`c8a1ebc`](https://github.com/bobs-org/bob-cli/commit/c8a1ebc92af4f3b1cf88f562c1c289e39d7bfa23) | feat(snapshots): add bob snapshots keep to freeze, publish, commit, and print a note version | [bob-cli-z0.8](bob-cli-z0.8.md) | 2026-12-15 22:14:27 EST |
 | bob-plugins | [`bob-plugins@d7234c0`](https://github.com/bobs-org/bob-plugins/commit/d7234c00767bac11e7c3d0223e41855e4b3c9231) | feat(snapshots): share one SnapshotService in Ledger Tools for every note | [bob-cli-z0.12](bob-cli-z0.12.md) | 2026-12-15 22:57:34 EST |
 | bob-plugins | [`bob-plugins@671e634`](https://github.com/bobs-org/bob-plugins/commit/671e6343919c3ac9ea5b06c2ad3ef8b232815cb6) | feat(snapshots): show the Snapshots cabinet on every eligible card | [bob-cli-z0.14](bob-cli-z0.14.md) | 2026-12-15 23:33:12 EST |
+| bob-cli | [`02f9dc3`](https://github.com/bobs-org/bob-cli/commit/02f9dc3625b90c33de42eb025ec54a9ae4a52e7d) | feat(ref): keep a snapshot version before bob ref create prints any eligible note | [bob-cli-z0.9](bob-cli-z0.9.md) | 2026-12-15 23:35:13 EST |
 | bob-plugins | [`bob-plugins@3b532cd`](https://github.com/bobs-org/bob-plugins/commit/3b532cd4a4dba01e713cff2b4151815c54c0741e) | feat(snapshots): open the species-aware Snapshot sheet on every eligible note | [bob-cli-z0.13](bob-cli-z0.13.md) | 2026-12-15 23:45:48 EST |
 | bob-plugins | [`bob-plugins@dc00557`](https://github.com/bobs-org/bob-plugins/commit/dc0055726a3440a70f25e80f4ea91a4b552887e1) | feat(snapshots): open every kind's kept version in an inert, Contents-first version sheet and add the Ref Card Printed-from strip | [bob-cli-z0.15](bob-cli-z0.15.md) | 2026-12-16 00:13:48 EST |
+| bob-cli | [`edd11bf`](https://github.com/bobs-org/bob-cli/commit/edd11bf3c9857b94e0bf9082533e54e71f4b0c02) | docs(snapshots): distinguish kept versions from reading copies across Bob | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:52:38 EST |
 
 <!-- sase:referenced-by:start -->
 
