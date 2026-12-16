@@ -31,7 +31,7 @@ Seventeen verified task beads are fixed in ranked order by one agent at a time: 
 | [bob-cli-104.10](bob-cli-104.10.md) | Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.2](bob-cli-104.2.md) | Fix the albums prose\_rules proptest on both saved seeds | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-104.3](bob-cli-104.3.md) | Stop unattended reconcile from deleting prose lines and continuation paragraphs | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-104.4](bob-cli-104.4.md) | Fix the cancel prune list-marker bug and make direct cancel keep notes | ◐ in_progress | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-104.4](bob-cli-104.4.md) | Fix the cancel prune list-marker bug and make direct cancel keep notes | ◐ in_progress | medium | 2026-12-16 | 1 | 2 |
 | [bob-cli-104.5](bob-cli-104.5.md) | Stop bob periods brief from panicking on multi-byte Work Log leads | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.6](bob-cli-104.6.md) | Make same-note Task Split resolve its anchor instead of rolling back | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-104.7](bob-cli-104.7.md) | Stop close writers from losing fields on unclosed or stale close fields | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-104.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.10/README.md) | [bob-cli-104.10](bob-cli-104.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.2/README.md) | [bob-cli-104.2](bob-cli-104.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-104.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.3/README.md) | [bob-cli-104.3](bob-cli-104.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.4.md) | [bob-cli-104.4](bob-cli-104.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-104.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.4.md) | [bob-cli-104.4](bob-cli-104.4.md) | 2 |
 | [bbugyi200.athena.bob-cli-104.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md) | [bob-cli-104.5](bob-cli-104.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.6/README.md) | [bob-cli-104.6](bob-cli-104.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.7/README.md) | [bob-cli-104.7](bob-cli-104.7.md) | 0 |
@@ -98,3 +98,4 @@ flowchart TD
 | bob-cli | [`af20675`](https://github.com/bobs-org/bob-cli/commit/af20675c27b0a8a8082b335fc25b9b2ff6bea48e) | fix(albums): keep prose\_rules seeds from failing an accepted write | [bob-cli-104.2](bob-cli-104.2.md) | 2026-12-16 10:07:15 EST |
 | bob-cli | [`1c06907`](https://github.com/bobs-org/bob-cli/commit/1c0690796b6e3e606b659e890efe85bdef59f935) | fix(reconcile): keep prose lines and continuation paragraphs on unattended reconcile | [bob-cli-104.3](bob-cli-104.3.md) | 2026-12-16 10:56:29 EST |
 | bob-cli | [`ba1d325`](https://github.com/bobs-org/bob-cli/commit/ba1d325f504beb2bc6c9a6a824ba1c42b3054986) | fix(task-cancel): preserve notes and list markers | [bob-cli-104.4](bob-cli-104.4.md) | 2026-12-16 11:44:33 EST |
+| bob-plugins | [`bob-plugins@debfa1a`](https://github.com/bobs-org/bob-plugins/commit/debfa1a2887336782df6232d2c173250beb5557c) | fix(pomodoro): preserve cancel notes | [bob-cli-104.4](bob-cli-104.4.md) | 2026-12-16 11:45:07 EST |
