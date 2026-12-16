@@ -43,7 +43,9 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.5][1] | Need the phase scope, design file, prior notes, and governing decisions | 1 |
+| read-by | [agent:bob-cli-106.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md
 
 <!-- sase:referenced-by:end -->

@@ -41,7 +41,9 @@ ledger-tags-api: Add the additive `api.taskTags` v1 in bob-ledger-tools. It fetc
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.3][1] | check notes and attachments for earlier work | 2 |
+| read-by | [agent:bob-cli-106.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md
 
 <!-- sase:referenced-by:end -->

@@ -44,7 +44,9 @@ tags-stage-ui: Add the Tags card row and header line, the card key, and the stag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.7][1] | Need full phase details and notes | 3 |
+| read-by | [agent:bob-cli-106.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.7.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md
 
 <!-- sase:referenced-by:end -->

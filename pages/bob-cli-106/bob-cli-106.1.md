@@ -39,7 +39,9 @@ tags-catalog-cli: Add a read-only top-level `bob tags` command (bare runs `list`
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-106.1][1] | Need the phase scope, design file, notes, and DECISIONS | 4 |
+| read-by | [agent:bob-cli-106.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-106.land.md
 
 <!-- sase:referenced-by:end -->
