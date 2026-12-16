@@ -14,7 +14,7 @@ chain_display: render `↗ recurred from [✓ Dec 1]` and `↙ recurred to [? Ja
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-105.7](bob-cli-105.7.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.7](bob-cli-105.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

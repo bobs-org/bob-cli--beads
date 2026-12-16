@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-105](README.md) / bob-cli-105.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9h.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9h.plan.md) · **Assignee:** `bob-cli-105.7` · **Size:** medium
-**Created:** 2026-12-16 10:42:06 EST
+**Created:** 2026-12-16 10:42:06 EST · **Closed:** 2026-12-16 18:26:22 EST
 **Plan:** [202612/recurring\_task\_continuity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md)
 
 ## Description
 
 js_twin: twin the rule engine, shorthand, labels, ID mint, and spawn/lifecycle planners in bob-ledger-tools. Expose them as api.taskRecur v1 with archive-ID and config readers, add vectors and copy-check tests, add the inverse pair to both JS inverse tables, and keep the reserved label out of suggestion rows.
+
+## Notes
+
+[2026-12-16T23:26:22Z · bob-cli-105.7] Ported api.taskRecur v1 and the JavaScript recurrence twin, copied shared vectors, added inverse/suggestion handling, docs, and authorized memory records; verified build, 37 focused tests, docs:check, and plugin sync. epic-symbols reported none.
 
 ## Dependencies
 
@@ -21,4 +25,10 @@ js_twin: twin the rule engine, shorthand, labels, ID mint, and spawn/lifecycle p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`7b59f48`](https://github.com/bobs-org/bob-cli/commit/7b59f485fab93a7ad96a8559759958efb694ac22) | docs(memory): record Bob-owned recurring task semantics | [bob-cli-105.7](bob-cli-105.7.md) | 2026-12-16 18:29:24 EST |

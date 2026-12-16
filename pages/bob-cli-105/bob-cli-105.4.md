@@ -23,7 +23,7 @@ lifecycle_planner: add the Skip (cancel plus spawn) and Stop (cancel plus series
 
 - **Depends on:** [bob-cli-105.3](bob-cli-105.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.5](bob-cli-105.5.md) ◐ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.7](bob-cli-105.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.7](bob-cli-105.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -36,3 +36,15 @@ lifecycle_planner: add the Skip (cancel plus spawn) and Stop (cancel plus series
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2afb218`](https://github.com/bobs-org/bob-cli/commit/2afb2184fee00e191a5578d36139a98ee847cda4) | feat(task\_recur): add Skip, Stop, and pristine reopen reversal | [bob-cli-105.4](bob-cli-105.4.md) | 2026-12-16 16:25:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.4][1] | Need notes, design file, and whether earlier work already landed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.4/README.md
+
+<!-- sase:referenced-by:end -->
