@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/req_birth_minutes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/req_birth_minutes.md
 
@@ -35,7 +35,7 @@ A requirement added to a task after the task's own creation session stores one t
 | [bob-cli-z1.4](bob-cli-z1.4.md) | The Obsidian renderer | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z1.5](bob-cli-z1.5.md) | Rust writers for capture and merge | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-z1.6](bob-cli-z1.6.md) | o/O scaffold and dash-bracket assist | ✓ closed | medium | 2026-12-15 | 1 | 2 |
-| [bob-cli-z1.7](bob-cli-z1.7.md) | Ctrl+\] translation and promotion strip | ✓ closed | small | 2026-12-15 | 1 | 1 |
+| [bob-cli-z1.7](bob-cli-z1.7.md) | Ctrl+\] translation and promotion strip | ✓ closed | small | 2026-12-15 | 1 | 2 |
 
 ## Lineage
 
@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-z1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.4/README.md) | [bob-cli-z1.4](bob-cli-z1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md) | [bob-cli-z1.5](bob-cli-z1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-z1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md) | [bob-cli-z1.6](bob-cli-z1.6.md) | 2 |
-| [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-z1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.land/README.md) | [bob-cli-z1](README.md) | 0 |
 
 ## Commits
@@ -92,6 +92,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@4d3394b`](https://github.com/bobs-org/bob-plugins/commit/4d3394bd6a862b1e9f7e76b4aa37be14b531debc) | feat(reqs): stamp req birth minutes from o/O scaffolds and the - \[ assist | [bob-cli-z1.6](bob-cli-z1.6.md) | 2026-12-15 18:08:17 EST |
 | bob-cli | [`3fe8332`](https://github.com/bobs-org/bob-cli/commit/3fe83329a306b25fdb249adb94c16d386b767097) | feat(capture): stamp requirement roots added to existing tasks and merge heads with their birth minute | [bob-cli-z1.5](bob-cli-z1.5.md) | 2026-12-15 20:04:36 EST |
 | bob-cli | [`b425618`](https://github.com/bobs-org/bob-cli/commit/b425618d91ba98b8695ff92eec208e955f873108) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:09:27 EST |
+| bob-plugins | [`bob-plugins@b115090`](https://github.com/bobs-org/bob-plugins/commit/b1150904f87414ad3f228d7a54c1fb848a5cb8dc) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:13:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -104,11 +105,13 @@ flowchart TD
 | read-by | [agent:bob-cli-z1.3][3] | Need epic notes and phase list | 1 |
 | read-by | [agent:bob-cli-z1.5][4] | Epic context and notes | 2 |
 | read-by | [agent:bob-cli-z1.6][5] | epic context and notes | 1 |
+| read-by | [agent:bob-cli-z1.7][6] | Check sibling phase status and notes for epic | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->

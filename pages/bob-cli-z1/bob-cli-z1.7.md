@@ -29,13 +29,14 @@ req-birth-toggle-promote: translate note stamps to and from the req field in tog
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-z1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md) | [bob-cli-z1.7](bob-cli-z1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b425618`](https://github.com/bobs-org/bob-cli/commit/b425618d91ba98b8695ff92eec208e955f873108) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:09:27 EST |
+| bob-plugins | [`bob-plugins@b115090`](https://github.com/bobs-org/bob-plugins/commit/b1150904f87414ad3f228d7a54c1fb848a5cb8dc) | feat(reqs): translate note leads to req birth minutes on Ctrl+\] and keep them on carry stubs | [bob-cli-z1.7](bob-cli-z1.7.md) | 2026-12-15 21:13:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -44,7 +45,9 @@ req-birth-toggle-promote: translate note stamps to and from the req field in tog
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.5][1] | Check sibling phase notes and status | 1 |
+| read-by | [agent:bob-cli-z1.7][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->

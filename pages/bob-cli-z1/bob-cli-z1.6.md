@@ -50,8 +50,10 @@ req-birth-obsidian-writers: gate o/O req scaffolds on flush with the O-chain cre
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.5][1] | Check sibling phase notes and status | 1 |
 | read-by | [agent:bob-cli-z1.6][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-z1.7][3] | Check sibling phase notes for context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->

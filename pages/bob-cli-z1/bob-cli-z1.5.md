@@ -45,7 +45,9 @@ req-birth-capture: gate inserted req roots in capture (both insert and same-line
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-z1.5][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:bob-cli-z1.7][2] | Check whether z1.5 has landed to decide who writes the epic memory record | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-z1.7/README.md
 
 <!-- sase:referenced-by:end -->
