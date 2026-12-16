@@ -16,3 +16,9 @@ tags-stage-ui: Add the Tags card row and header line, the card key, and the stag
 - **Depends on:** [bob-cli-106.3](bob-cli-106.3.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-106.6](bob-cli-106.6.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.8](bob-cli-106.8.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.7/README.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |

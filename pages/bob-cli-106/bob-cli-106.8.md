@@ -14,3 +14,9 @@ teach-copy: Once the card ships, change capture's existing-task `%o:` refusal co
 ## Dependencies
 
 - **Depends on:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 0 |

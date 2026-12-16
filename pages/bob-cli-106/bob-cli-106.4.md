@@ -13,5 +13,11 @@ nav-twin: Port task_line_tags into a pure JS twin fragment in bob-navigation-hot
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-106.2](bob-cli-106.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-106.2](bob-cli-106.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.5](bob-cli-106.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 0 |

@@ -15,3 +15,9 @@ tags-commit: Commit a staged draft as one guarded write per note, with a commit-
 
 - **Depends on:** [bob-cli-106.5](bob-cli-106.5.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |

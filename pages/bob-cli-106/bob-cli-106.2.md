@@ -2,15 +2,31 @@
 
 [Bead Pages](../README.md) / [bob-cli-106](README.md) / bob-cli-106.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6z.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.6z.plan.md) · **Assignee:** `bob-cli-106.2` · **Size:** medium
-**Created:** 2026-12-16 12:30:30 EST
+**Created:** 2026-12-16 12:30:30 EST · **Closed:** 2026-12-16 13:16:15 EST
 **Plan:** [202612/task\_card\_tags.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_tags.md)
 
 ## Description
 
 line-contract: Add a pure Rust contract for catalog tags on one task line: read, apply, and refuse, plus a hide-ownership reader. It comes with tests/fixtures/task_line_tags/vectors.json, including a capture-parity class generated from the real capture writer.
 
+## Notes
+
+[2026-12-16T18:16:15Z · bob-cli-106.2] Implemented the Rust task-line tag reader/editor, project hide-ownership reader, and shared read/apply/refuse/hide_owner/capture_parity vectors. Verified cargo test task_line_tags --lib (7 passed), cargo fmt --all -- --check, git diff --check, and no epic-symbol leftovers.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-106.4](bob-cli-106.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md) | [bob-cli-106.2](bob-cli-106.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`1a8d761`](https://github.com/bobs-org/bob-cli/commit/1a8d76150e3b2c1ae0dc2b90e899039498e5c149) | feat(tasks): add task-line tag contract | [bob-cli-106.2](bob-cli-106.2.md) | 2026-12-16 13:17:39 EST |

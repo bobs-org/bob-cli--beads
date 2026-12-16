@@ -16,3 +16,9 @@ tags-stage-model: Build the DOM-free model. It covers rows, draft toggles, radio
 - **Depends on:** [bob-cli-106.1](bob-cli-106.1.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-106.4](bob-cli-106.4.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.6](bob-cli-106.6.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 0 |

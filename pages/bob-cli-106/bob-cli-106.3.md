@@ -15,3 +15,9 @@ ledger-tags-api: Add the additive `api.taskTags` v1 in bob-ledger-tools. It fetc
 
 - **Depends on:** [bob-cli-106.1](bob-cli-106.1.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-106.7](bob-cli-106.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 0 |

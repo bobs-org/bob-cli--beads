@@ -15,14 +15,14 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-106.1](bob-cli-106.1.md) | bob tags catalog report and capture placement doc fix | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.2](bob-cli-106.2.md) | task\_line\_tags Rust line contract and shared vectors | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [bob-cli-106.8](bob-cli-106.8.md) | Point capture's existing-task tag refusals at the card | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-106.1](bob-cli-106.1.md) | bob tags catalog report and capture placement doc fix | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.2](bob-cli-106.2.md) | task\_line\_tags Rust line contract and shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-106.3](bob-cli-106.3.md) | Ledger Tools api.taskTags catalog cache and clock resolver | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.4](bob-cli-106.4.md) | JS twin of the line contract in navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.5](bob-cli-106.5.md) | Pure Tags stage model | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.6](bob-cli-106.6.md) | Guarded tag commit and walk settlement | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.7](bob-cli-106.7.md) | Tags row, key, stage UI, and plugin docs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-106.8](bob-cli-106.8.md) | Point capture's existing-task tag refusals at the card | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 
 ## Lineage
 
@@ -30,7 +30,7 @@ From any Task Card, Bryan can add and remove one or more tags from the same clos
 flowchart TD
     n0["bob-cli-106: Task Card Tags stage for the %o tag catalog [in_progress]"]
     n1["bob-cli-106.1: bob tags catalog report and capture placement doc fix [in_progress]"]
-    n2["bob-cli-106.2: task_line_tags Rust line contract and shared vectors [in_progress]"]
+    n2["bob-cli-106.2: task_line_tags Rust line contract and shared vectors [closed]"]
     n3["bob-cli-106.3: Ledger Tools api.taskTags catalog cache and clock resolver [in_progress]"]
     n4["bob-cli-106.4: JS twin of the line contract in navigation hotkeys [in_progress]"]
     n5["bob-cli-106.5: Pure Tags stage model [in_progress]"]
@@ -54,3 +54,23 @@ flowchart TD
     n6 -.-> n7
     n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-106.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.1/README.md) | [bob-cli-106.1](bob-cli-106.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.2/README.md) | [bob-cli-106.2](bob-cli-106.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-106.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.3/README.md) | [bob-cli-106.3](bob-cli-106.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.4/README.md) | [bob-cli-106.4](bob-cli-106.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.5/README.md) | [bob-cli-106.5](bob-cli-106.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.6/README.md) | [bob-cli-106.6](bob-cli-106.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.7/README.md) | [bob-cli-106.7](bob-cli-106.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.8/README.md) | [bob-cli-106.8](bob-cli-106.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-106.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-106.land/README.md) | [bob-cli-106](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`1a8d761`](https://github.com/bobs-org/bob-cli/commit/1a8d76150e3b2c1ae0dc2b90e899039498e5c149) | feat(tasks): add task-line tag contract | [bob-cli-106.2](bob-cli-106.2.md) | 2026-12-16 13:17:39 EST |
