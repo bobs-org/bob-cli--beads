@@ -1,0 +1,19 @@
+# Bead: bob-cli-105.3 — The recurring close planner, where the recipe travels and the record stays
+
+[Bead Pages](../README.md) / [bob-cli-105](README.md) / bob-cli-105.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9h.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9h.plan.md) · **Assignee:** `bob-cli-105.3` · **Size:** medium
+**Created:** 2026-12-16 10:42:04 EST
+**Plan:** [202612/recurring\_task\_continuity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md)
+
+## Description
+
+spawn_planner: add a pure plan_recurring_close for Done over task_block_layout and task_anatomy. It routes child rows by role, applies the spawn line rules, places the spawn above, mints dated IDs, and writes the chain LINKS line and its LINKED FROM mirror in reconcile's canonical form per `recur.auto_link`. Pin it with spawn vectors that bob-plugins copies.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-105.1](bob-cli-105.1.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.2](bob-cli-105.2.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.6](bob-cli-105.6.md) ◐ · ⧖ 2026-12-16

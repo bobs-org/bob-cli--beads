@@ -1,0 +1,80 @@
+# Bead: bob-cli-105 — Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away
+
+[Bead Pages](../README.md) / bob-cli-105
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9h.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9h.plan.md) · **Assignee:** `bob-cli-105.land`
+**Created:** 2026-12-16 10:42:03 EST
+**Plan:** [202612/recurring\_task\_continuity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md)
+
+## Description
+
+Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomodoro and link-based closes, capture `!`, Mac Capture, relation complete labels, and the Task Card) goes through one Bob recurrence planner. In one write with one undo, it closes the occurrence and writes the next one, with Tasks' date math and Tasks syntax on disk. It moves the recipe (reqs, named drawers, open subtasks) forward and keeps the record (notes, logs, wires, relations) on the closed row. Where the chain scope applies, it links the new occurrence back with `recurred from`. No close path ends a series or loses its steps silently. Cancel becomes an honest Skip or Stop. The Task Card gains a Repeat stage.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-105.1](bob-cli-105.1.md) | A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.10](bob-cli-105.10.md) | Task Card Skip and Stop and honest recurring copy across navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.11](bob-cli-105.11.md) | Date-anchored chain chips, traveling-drawer marks, and the recurrence header | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.12](bob-cli-105.12.md) | Task Card \`r\` Repeat stage with live preview and skip missed runs | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.13](bob-cli-105.13.md) | Cross-surface acceptance, docs, and memory as answered | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.2](bob-cli-105.2.md) | The \`recurred from\` relation pair and occurrence-dated, archive-aware IDs | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.3](bob-cli-105.3.md) | The recurring close planner, where the recipe travels and the record stays | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.4](bob-cli-105.4.md) | Skip, Stop, and the pristine reopen reversal in the same planner | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.5](bob-cli-105.5.md) | Capture \`!\`, Pomodoro \`x\`, and relation complete labels spawn through the planner | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.6](bob-cli-105.6.md) | Recurring lints and tidy stripping of leaked per-occurrence fields | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.7](bob-cli-105.7.md) | ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.8](bob-cli-105.8.md) | One-write, one-undo recurring Done in the active editor | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+| [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-105: Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away [in_progress]"]
+    n1["bob-cli-105.1: A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors [in_progress]"]
+    n2["bob-cli-105.10: Task Card Skip and Stop and honest recurring copy across navigation hotkeys [in_progress]"]
+    n3["bob-cli-105.11: Date-anchored chain chips, traveling-drawer marks, and the recurrence header [in_progress]"]
+    n4["bob-cli-105.12: Task Card `r` Repeat stage with live preview and skip missed runs [in_progress]"]
+    n5["bob-cli-105.13: Cross-surface acceptance, docs, and memory as answered [in_progress]"]
+    n6["bob-cli-105.2: The `recurred from` relation pair and occurrence-dated, archive-aware IDs [in_progress]"]
+    n7["bob-cli-105.3: The recurring close planner, where the recipe travels and the record stays [in_progress]"]
+    n8["bob-cli-105.4: Skip, Stop, and the pristine reopen reversal in the same planner [in_progress]"]
+    n9["bob-cli-105.5: Capture `!`, Pomodoro `x`, and relation complete labels spawn through the planner [in_progress]"]
+    n10["bob-cli-105.6: Recurring lints and tidy stripping of leaked per-occurrence fields [in_progress]"]
+    n11["bob-cli-105.7: ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors [in_progress]"]
+    n12["bob-cli-105.8: One-write, one-undo recurring Done in the active editor [in_progress]"]
+    n13["bob-cli-105.9: Link-based, transcluded, Pomodoro, and counted closes never end a series [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n1 -.-> n7
+    n2 -.-> n4
+    n2 -.-> n5
+    n3 -.-> n5
+    n4 -.-> n5
+    n6 -.-> n7
+    n7 -.-> n8
+    n7 -.-> n10
+    n8 -.-> n9
+    n8 -.-> n11
+    n9 -.-> n5
+    n10 -.-> n5
+    n11 -.-> n3
+    n11 -.-> n12
+    n12 -.-> n2
+    n12 -.-> n13
+    n13 -.-> n5
+```
