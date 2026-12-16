@@ -13,11 +13,17 @@ brief-char-boundary: replace the byte slices in periods/brief.rs dated_entry_tex
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-104.4](bob-cli-104.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-104.4](bob-cli-104.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-104.6](bob-cli-104.6.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md) | [bob-cli-104.5](bob-cli-104.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-104.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md) | [bob-cli-104.5](bob-cli-104.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`2dd84f0`](https://github.com/bobs-org/bob-cli/commit/2dd84f06df339cb69460b763162222431479713d) | fix(periods): parse brief entry stamps safely | [bob-cli-104.5](bob-cli-104.5.md) | 2026-12-16 13:16:17 EST |
