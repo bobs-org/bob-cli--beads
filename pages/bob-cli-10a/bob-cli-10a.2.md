@@ -14,3 +14,9 @@ ladder: collect, resolve-in-Rust, and swap local links before code_catalog (rung
 ## Dependencies
 
 - **Blocks:** [bob-cli-10a.3](bob-cli-10a.3.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.2/README.md) | [bob-cli-10a.2](bob-cli-10a.2.md) | 0 |
