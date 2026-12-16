@@ -20,7 +20,7 @@ spawn_planner: add a pure plan_recurring_close for Done over task_block_layout a
 - **Depends on:** [bob-cli-105.1](bob-cli-105.1.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.2](bob-cli-105.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.4](bob-cli-105.4.md) ◐ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.6](bob-cli-105.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.6](bob-cli-105.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -33,3 +33,15 @@ spawn_planner: add a pure plan_recurring_close for Done over task_block_layout a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8f8412d`](https://github.com/bobs-org/bob-cli/commit/8f8412d15b427cff3e8c7955035323cf42662b57) | feat(task-recur): add recurring close planner | [bob-cli-105.3](bob-cli-105.3.md) | 2026-12-16 14:07:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.3][1] | Reconfirm remaining phase scope and earlier work notes before finishing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.3/README.md
+
+<!-- sase:referenced-by:end -->
