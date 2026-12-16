@@ -19,4 +19,10 @@ retirement: extend scoped retirement and its structural planner to return one ma
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.2/README.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`055ff47`](https://github.com/bobs-org/bob-cli/commit/055ff47cc616240001c39c3533f4d335d943db90) | feat(took): give one completed identity a separate retirement destination | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 16:55:53 EST |

@@ -77,7 +77,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-109.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.md) | [bob-cli-109.1](bob-cli-109.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.2/README.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.3/README.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 0 |
@@ -93,3 +93,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`039b70a`](https://github.com/bobs-org/bob-cli/commit/039b70a9cc961ccac761b81f2ddcc406de6c81c9) | feat(capture): add Took task eligibility planner | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:45:23 EST |
+| bob-cli | [`055ff47`](https://github.com/bobs-org/bob-cli/commit/055ff47cc616240001c39c3533f4d335d943db90) | feat(took): give one completed identity a separate retirement destination | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 16:55:53 EST |
