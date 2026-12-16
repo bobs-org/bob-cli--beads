@@ -75,13 +75,14 @@ Replayed the destructive parts in real desktop Obsidian against a private scratc
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 1 |
+| [bbugyi200.athena.bob-cli-z0.16](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.16/README.md) | [bob-cli-z0.16](bob-cli-z0.16.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`edd11bf`](https://github.com/bobs-org/bob-cli/commit/edd11bf3c9857b94e0bf9082533e54e71f4b0c02) | docs(snapshots): distinguish kept versions from reading copies across Bob | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:52:38 EST |
+| bob-plugins | [`bob-plugins@6f216e0`](https://github.com/bobs-org/bob-plugins/commit/6f216e074a2eb4a9e4178c6fe9da94492cc82303) | docs(ledger-tools): explain the Snapshots cabinet and reading copies | [bob-cli-z0.16](bob-cli-z0.16.md) | 2026-12-16 07:53:13 EST |
 
 <!-- sase:referenced-by:start -->
 
