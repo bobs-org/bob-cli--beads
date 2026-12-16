@@ -20,7 +20,7 @@ json-outputs-split: move the capture and protocol helper family to its own refer
 ## Dependencies
 
 - **Depends on:** [bob-cli-104.7](bob-cli-104.7.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-104.9](bob-cli-104.9.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-104.9](bob-cli-104.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

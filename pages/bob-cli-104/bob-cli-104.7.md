@@ -31,14 +31,13 @@ PROPOSED FOLLOW-UP: just docs-check fails on clean HEAD fe9641253 with generated
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.7.md) | [bob-cli-104.7](bob-cli-104.7.md) | 2 |
+| [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.7.md) | [bob-cli-104.7](bob-cli-104.7.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5fdee30`](https://github.com/bobs-org/bob-cli/commit/5fdee300a10cf95a18cb4e83f91bf01e45ef80d2) | fix(tasks): keep unclosed close fields and strip the opposite date | [bob-cli-104.7](bob-cli-104.7.md) | 2026-12-16 16:08:19 EST |
-| bob-plugins | [`bob-plugins@a46941f`](https://github.com/bobs-org/bob-plugins/commit/a46941fc90c67c437a71bd57e592bf4380cb5235) | fix(tasks): keep unclosed close fields and strip the opposite date | [bob-cli-104.7](bob-cli-104.7.md) | 2026-12-16 16:09:16 EST |
 
 <!-- sase:referenced-by:start -->
 
