@@ -19,7 +19,7 @@ eligibility: implement the Took predicate, effective type and clock lookup, and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 3 |
 
 ## Commits
 
@@ -27,6 +27,7 @@ eligibility: implement the Took predicate, effective type and clock lookup, and 
 |---|---|---|---|---|
 | bob-cli | [`039b70a`](https://github.com/bobs-org/bob-cli/commit/039b70a9cc961ccac761b81f2ddcc406de6c81c9) | feat(capture): add Took task eligibility planner | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:45:23 EST |
 | bob-cli | [`0d219e4`](https://github.com/bobs-org/bob-cli/commit/0d219e49b6215e559d6a358d3d78aedf09bb2406) | fix(took): preserve identity fixtures during vector setup | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:59:18 EST |
+| bob-cli | [`fde437e`](https://github.com/bobs-org/bob-cli/commit/fde437e6f71884d1eb3f79f353c37e8fd610a064) | test(took): correct eligibility vector source line | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 18:00:28 EST |
 
 <!-- sase:referenced-by:start -->
 
