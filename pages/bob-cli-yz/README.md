@@ -35,7 +35,7 @@ Replace the per-tag %o (#off) and %a (#agent) capture directives with one line-o
 | [bob-cli-yz.4](bob-cli-yz.4.md) | The TAGS completion menu, %o; alias, and zsh group | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-yz.5](bob-cli-yz.5.md) | Tags expand as soon as one is unique | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [bob-cli-yz.6](bob-cli-yz.6.md) | Seed capture.tags in the chezmoi bob config | ✓ closed | xsmall | 2026-12-15 | 1 | 0 |
-| [bob-cli-yz.7](bob-cli-yz.7.md) | Bob Mac Capture presents tags (grammar ≥ 50) | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [bob-cli-yz.7](bob-cli-yz.7.md) | Bob Mac Capture presents tags (grammar ≥ 50) | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 
 ## Lineage
 
@@ -53,7 +53,7 @@ flowchart TD
     n9["bob-cli-yz.4: The TAGS completion menu, %o; alias, and zsh group [closed]"]
     n10["bob-cli-yz.5: Tags expand as soon as one is unique [closed]"]
     n11["bob-cli-yz.6: Seed capture.tags in the chezmoi bob config [closed]"]
-    n12["bob-cli-yz.7: Bob Mac Capture presents tags (grammar ≥ 50) [in_progress]"]
+    n12["bob-cli-yz.7: Bob Mac Capture presents tags (grammar ≥ 50) [closed]"]
     n0 --> n1
     n0 --> n2
     n2 --> n3
@@ -93,7 +93,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-yz.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.4/README.md) | [bob-cli-yz.4](bob-cli-yz.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.5/README.md) | [bob-cli-yz.5](bob-cli-yz.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.6/README.md) | [bob-cli-yz.6](bob-cli-yz.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-yz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.7/README.md) | [bob-cli-yz.7](bob-cli-yz.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-yz.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-yz.7.md) | [bob-cli-yz.7](bob-cli-yz.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-yz.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.land/README.md) | [bob-cli-yz](README.md) | 0 |
 
 ## Commits
@@ -110,6 +110,7 @@ flowchart TD
 | bob-cli | [`6b7906e`](https://github.com/bobs-org/bob-cli/commit/6b7906e937666ebe1823ded082e2a4ee468cfafa) | feat(capture): open a TAGS completion menu on %o and alias %o; to %o: | [bob-cli-yz.4](bob-cli-yz.4.md) | 2026-12-15 17:59:30 EST |
 | bob-cli | [`4361614`](https://github.com/bobs-org/bob-cli/commit/4361614135cdf5c5f0c815c3db330c969e20ae65) | feat(capture): load the %o:\<tag\> catalog from capture.tags | [bob-cli-yz.3](bob-cli-yz.3.md) | 2026-12-15 18:33:25 EST |
 | bob-cli | [`b995d3e`](https://github.com/bobs-org/bob-cli/commit/b995d3e1312034f8d868c9eb0e5b2cdde431467b) | feat(capture): expand %o: tags as soon as one is unique | [bob-cli-yz.5](bob-cli-yz.5.md) | 2026-12-15 20:34:17 EST |
+| bob-mac-capture | [`bob-mac-capture@5248f31`](https://github.com/bobs-org/bob-mac-capture/commit/5248f317aa475d4df3ac65f1cea4456796d48c9f) | feat(capture): present the %o:\<tag\> TAGS menu and expand tags (grammar 50) | [bob-cli-yz.7](bob-cli-yz.7.md) | 2026-12-15 22:36:41 EST |
 
 <!-- sase:referenced-by:start -->
 

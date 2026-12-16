@@ -23,7 +23,7 @@ tag-expansion: feat(capture). An additive auto_apply on the task_tag context, pr
 
 - **Depends on:** [bob-cli-yz.3](bob-cli-yz.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-yz.4](bob-cli-yz.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-yz.7](bob-cli-yz.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-yz.7](bob-cli-yz.7.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -36,3 +36,15 @@ tag-expansion: feat(capture). An additive auto_apply on the task_tag context, pr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b995d3e`](https://github.com/bobs-org/bob-cli/commit/b995d3e1312034f8d868c9eb0e5b2cdde431467b) | feat(capture): expand %o: tags as soon as one is unique | [bob-cli-yz.5](bob-cli-yz.5.md) | 2026-12-15 20:34:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-yz.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-yz.5/README.md
+
+<!-- sase:referenced-by:end -->
