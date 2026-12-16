@@ -27,7 +27,7 @@ keep_command: add `bob snapshots keep NOTE` with preview, -w, and the prose-snap
 - **Blocks:** [bob-cli-z0.12](bob-cli-z0.12.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.3](bob-cli-z0.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [bob-cli-z0.7](bob-cli-z0.7.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [bob-cli-z0.9](bob-cli-z0.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [bob-cli-z0.9](bob-cli-z0.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

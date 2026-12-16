@@ -30,13 +30,7 @@ snapshots_cabinet: mount the derived cabinet on Prose, Album, Track, Record, Pro
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@671e634`](https://github.com/bobs-org/bob-plugins/commit/671e6343919c3ac9ea5b06c2ad3ef8b232815cb6) | feat(snapshots): show the Snapshots cabinet on every eligible card | [bob-cli-z0.14](bob-cli-z0.14.md) | 2026-12-15 23:33:12 EST |
+| [bbugyi200.athena.bob-cli-z0.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-z0.14/README.md) | [bob-cli-z0.14](bob-cli-z0.14.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
