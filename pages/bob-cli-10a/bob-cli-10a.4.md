@@ -20,7 +20,7 @@ carry: rung 5 write-once copies of linked outside-vault files plus one hop of im
 ## Dependencies
 
 - **Depends on:** [bob-cli-10a.3](bob-cli-10a.3.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-10a.5](bob-cli-10a.5.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-10a.5](bob-cli-10a.5.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -33,3 +33,15 @@ carry: rung 5 write-once copies of linked outside-vault files plus one hop of im
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`fce3c56`](https://github.com/bobs-org/bob-cli/commit/fce3c56bfdc7f0f0aa2142070b12181c3a2e8b0a) | feat(highlights): carry linked files into reference storage | [bob-cli-10a.4](bob-cli-10a.4.md) | 2026-12-16 23:02:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.4][1] | Need the phase scope, design file, epic decisions, and prior work notes before completing assigned phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.4/README.md
+
+<!-- sase:referenced-by:end -->

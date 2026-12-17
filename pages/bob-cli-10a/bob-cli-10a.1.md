@@ -17,7 +17,7 @@ bob-ref-uri: add a read-only bob-ref protocol handler in bob-plugins that resolv
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10a.5](bob-cli-10a.5.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-10a.5](bob-cli-10a.5.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
