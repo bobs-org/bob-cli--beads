@@ -18,7 +18,7 @@ producer: Own Bob's validated producer model, marker and note projection, derive
 ## Dependencies
 
 - **Blocks:** [bob-cli-10k.3](bob-cli-10k.3.md) ◐ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10k.4](bob-cli-10k.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.4](bob-cli-10k.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -31,3 +31,15 @@ producer: Own Bob's validated producer model, marker and note projection, derive
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8b9c7ed`](https://github.com/bobs-org/bob-cli/commit/8b9c7ede7a736718d691c07db848b9cb966f42b3) | feat(refs): sync producer attribution and expose it in reads | [bob-cli-10k.1](bob-cli-10k.1.md) | 2026-12-17 11:23:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.1][1] | Need the phase scope, notes, and design file before continuing assigned work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.1/README.md
+
+<!-- sase:referenced-by:end -->
