@@ -23,7 +23,13 @@ eligibility: add a synchronous ledger-tools snapshot, a cycler predicate and tes
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@101f5e4`](https://github.com/bobs-org/bob-plugins/commit/101f5e434686f78cc5a2649662e678c765c4f7de) | feat(took): snapshot Today and mirror check\_eligibility in the cycler | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 2026-12-17 11:25:32 EST |
 
 <!-- sase:referenced-by:start -->
 

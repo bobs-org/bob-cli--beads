@@ -30,13 +30,7 @@ protocol: record the Mac preview baseline, generate real fixtures, decode per-it
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@98cc6e0`](https://github.com/bobs-org/bob-mac-capture/commit/98cc6e061455dc7abaf7ff76c521792c0139d9b2) | feat(capture): decode Took offers and guard -T arguments | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 2026-12-17 10:50:44 EST |
+| [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
