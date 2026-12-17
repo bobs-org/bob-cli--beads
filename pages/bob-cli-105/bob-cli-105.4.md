@@ -44,7 +44,9 @@ lifecycle_planner: add the Skip (cancel plus spawn) and Stop (cancel plus series
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-105.4][1] | Need notes, design file, and whether earlier work already landed | 3 |
+| read-by | [agent:bob-cli-105.5][2] | Need prior phase scope to avoid redo | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md
 
 <!-- sase:referenced-by:end -->

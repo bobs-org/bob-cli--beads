@@ -17,7 +17,7 @@ js_twin: twin the rule engine, shorthand, labels, ID mint, and spawn/lifecycle p
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-105.11](bob-cli-105.11.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.11](bob-cli-105.11.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.4](bob-cli-105.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.8](bob-cli-105.8.md) ◐ · ⧖ 2026-12-16
 
@@ -25,13 +25,14 @@ js_twin: twin the rule engine, shorthand, labels, ID mint, and spawn/lifecycle p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7b59f48`](https://github.com/bobs-org/bob-cli/commit/7b59f485fab93a7ad96a8559759958efb694ac22) | docs(memory): record Bob-owned recurring task semantics | [bob-cli-105.7](bob-cli-105.7.md) | 2026-12-16 18:29:24 EST |
+| bob-plugins | [`bob-plugins@104d39d`](https://github.com/bobs-org/bob-plugins/commit/104d39dd3f5bdafe11433f2e8c9acea8a323c556) | feat(ledger-tools): add taskRecur v1 recurrence planner | [bob-cli-105.7](bob-cli-105.7.md) | 2026-12-16 18:30:27 EST |
 
 <!-- sase:referenced-by:start -->
 
