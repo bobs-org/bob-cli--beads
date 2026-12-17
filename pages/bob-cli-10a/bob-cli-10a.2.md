@@ -40,9 +40,11 @@ ladder: collect, resolve-in-Rust, and swap local links before code_catalog (rung
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10a.2--2][1] | Confirm bead completeness before host commit and close | 1 |
-| read-by | [agent:bob-cli-10a.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-10a.7.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-10a.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-10a
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9j.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9j.plan.md) · **Assignee:** `bob-cli-10a.land`
-**Created:** 2026-12-16 16:03:04 EST
+**Created:** 2026-12-16 16:03:04 EST · **Closed:** 2026-12-17 06:27:11 EST
 **Plan:** [202612/ref\_pdf\_local\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_local_links.md)
 
 <!-- sase:links:start -->
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/ref_pdf_local_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-10g][2] | Parent epic whose bob-ref rung and handler this follow-up extends with &page= |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_local_links.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10g/README.md
@@ -37,6 +37,8 @@ Every clickable link in a PDF that bob renders opens something useful (a vault f
 
 [2026-12-17T05:34:19Z · bob-cli-10a.land] LANDING BLOCKED ON REMAINING WORK (bob-cli-10a.land): proposed child epic 'Finish links in bob-rendered PDFs' (parent_bead bob-cli-10a). Phases: bob-ref-handler (10a.1 shipped a handler that matches src against source_pdf instead of source_markdown --<hash12>/, has no validation or page pass-through, shows a Notice instead of opening the note when there is no PDF, and shipped no tests or docs/bob-ref-uri.md; epic note #1 test failures); gate-fixes (the gate strips the listen Play link because the audio installs after the gate, gates and re-saves direct third-party PDF captures (R2), strips hand-written obsidian://open links Obsidian would open, filters the catalog by exact string, never gates web collections or ingest captures, and is off in most render tests); ladder-carry-fixes (carry stale-index panic when a refused embedded image is also linked directly, reference-style links skip the prescan, silent collect failure, dotfile disagreement between rung 3 and the gate, non-ASCII check-ignore, UnsupportedFileType never constructed, dry-run copies into scratch, missing planned tests); audit-and-docs (the doctor cache hides vault-dependent changes, missing fixtures, no real-library measurement or backfill PROPOSED FOLLOW-UP, no link to the plugin doc). The landing commit fixes the 10a.4 clippy errors; just check passed. Integration: the six non-epic commits since 20636e2c (d09e0c54, 3d963a30, 316a4f84, cd7d3a9b, b928fa33, d7a2059d) are recurring/took/docs work touching no highlights_ref, link, or PDF code, so nothing to integrate. epic-symbols: none.
 
+[2026-12-17T11:27:11Z · bob-cli-10a.7.land] Parent landing complete. Rechecked bob-cli-10a.1 through 10a.6, child epic 10a.7, and 10a.7.1 through 10a.7.4: all closed with resolution done. Linked child plan 202612/ref_pdf_links_finish.md is status done. Reviewer decisions still hold (image_links=file_open, reference_landing=pdf, carry_non_markdown=all_carriable, carried_md_indexing=accept, decision_record=no). Parent note 3 triage stands; note 4 remaining-work blockers are the now-closed child epic. Note 1 protocol tests were fixed in 10a.7.1 (bob-plugins 334b6dde). Note 2 clippy errors were fixed in the first parent landing. Follow-ups remain outside this epic: bob-cli-cd (bob-emoji), bob-cli-10j (approval-gated relink backfill of 890 dead links in 167 of 704 PDFs), bob-cli-10g/10h/10i, bob-cli-zb (docs budgets). This landing: intake skip-untracked so carried files and the write-once store join the ingest commit; apply_gate on every render; vault-path classification; hidden-path warnings; overwrite dry-run JSON; docs order. just check passed; just docs-check passed. epic-symbols bob-cli-10a is clear. No ancestor. No force.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -52,14 +54,14 @@ Every clickable link in a PDF that bob renders opens something useful (a vault f
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-10a: Links in bob-rendered PDFs land or print as text [in_progress]"]
+    n0["bob-cli-10a: Links in bob-rendered PDFs land or print as text [closed]"]
     n1["bob-cli-10a.1: obsidian://bob-ref handler in bob-navigation-hotkeys [closed]"]
     n2["bob-cli-10a.2: Render-time link ladder for vault paths and plain-text fallbacks [closed]"]
     n3["bob-cli-10a.3: Post-render link gate on every bob-rendered PDF [closed]"]
     n4["bob-cli-10a.4: Carry linked files into _generated/ref-files [closed]"]
     n5["bob-cli-10a.5: Bake obsidian://bob-ref links for references [closed]"]
     n6["bob-cli-10a.6: Link audit row in bob ref doctor [closed]"]
-    n7["bob-cli-10a.7: Finish links in bob-rendered PDFs — bob-ref handler contract and link-gate, ladder, carry, and audit fixes [in_progress]"]
+    n7["bob-cli-10a.7: Finish links in bob-rendered PDFs — bob-ref handler contract and link-gate, ladder, carry, and audit fixes [closed]"]
     n8["bob-cli-10a.7.1: bob-ref protocol handler honors its contract (bob-plugins) [closed]"]
     n9["bob-cli-10a.7.2: Link gate keeps working links and covers every bob-rendered route [closed]"]
     n10["bob-cli-10a.7.3: Ladder and carry correctness and their missing tests [closed]"]
@@ -100,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.4.md) | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.land/README.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-10a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md) | [bob-cli-10a](README.md) | 1 |
 
 ## Commits
@@ -119,6 +121,7 @@ flowchart TD
 | bob-cli | [`ccb5f6d`](https://github.com/bobs-org/bob-cli/commit/ccb5f6d1d24727decf97b06f2cf3f06fb69b33ec) | fix(highlights-ref): close ladder and carry correctness gaps | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 2026-12-17 02:43:56 EST |
 | bob-cli | [`a680456`](https://github.com/bobs-org/bob-cli/commit/a680456ef8e537064363ea3cf3f278c5950ea008) | fix(highlights-ref): reclassify vault-dependent doctor PDF links live | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 2026-12-17 04:20:13 EST |
 | bob-cli | [`cfd8810`](https://github.com/bobs-org/bob-cli/commit/cfd8810bc51c83b57d05e9c1e6bccf6d81c5e9f2) | refactor(highlights): remove the reintroduced unused link preview wrapper | [bob-cli-10a.7](bob-cli-10a.7.md) | 2026-12-17 04:44:48 EST |
+| bob-cli | [`80b66db`](https://github.com/bobs-org/bob-cli/commit/80b66db86477d5be4d04a1269ef76f6054882052) | fix(highlights): keep carried files in the ingest commit | [bob-cli-10a.7](bob-cli-10a.7.md) | 2026-12-17 06:28:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -130,12 +133,14 @@ flowchart TD
 | read-by | [agent:bob-cli-105.land][2] | Check whether the highlights epic already knows its clippy gate errors and the bob-ref protocol test failures | 1 |
 | read-by | [agent:bob-cli-10a.3][3] | Need epic scope for phase 10a.3 | 1 |
 | read-by | [agent:bob-cli-10a.6][4] | need epic status and phase list | 1 |
-| read-by | [agent:bob-cli-10a.land][5] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-10a.7.land][5] | Need the original plan and previous landing findings for child verification | 1 |
+| read-by | [agent:bob-cli-10a.land][6] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md
 
 <!-- sase:referenced-by:end -->

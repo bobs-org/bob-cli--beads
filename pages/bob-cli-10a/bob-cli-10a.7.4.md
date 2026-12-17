@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-10j][1] | Audit counts, cold and warm timing and proposal for this separate repair |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10j/README.md
 
@@ -58,7 +58,9 @@ audit-and-docs: re-classify vault-dependent link classes on every doctor run, ad
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10a.7.4--1][1] | Confirm phase status before host-completion recovery submit | 1 |
+| read-by | [agent:bob-cli-10a.7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md
 
 <!-- sase:referenced-by:end -->
