@@ -47,3 +47,15 @@ finish: run the end-to-end acceptance on a scratch vault across capture, Pomodor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d7a2059`](https://github.com/bobs-org/bob-cli/commit/d7a2059d9774dd075f27e5f7d55803e914fd850c) | feat(recurring): finish recurring task completion phase | [bob-cli-105.13](bob-cli-105.13.md) | 2026-12-16 23:06:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.13][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.13/README.md
+
+<!-- sase:referenced-by:end -->

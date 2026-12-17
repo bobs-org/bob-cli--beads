@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-105
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9h.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9h.plan.md) · **Assignee:** `bob-cli-105.land`
-**Created:** 2026-12-16 10:42:03 EST
+**Created:** 2026-12-16 10:42:03 EST · **Closed:** 2026-12-17 00:12:34 EST
 **Plan:** [202612/recurring\_task\_continuity.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/recurring_task_continuity.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recurring_task_continuity.md
 
@@ -28,6 +28,37 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 ## Notes
 
 [2026-12-17T00:45:53Z · bob-cli-104.land] DISCOVERED ISSUE (resolved in passing by the bob-cli-104 landing): 7b59f485f (docs(memory): record Bob-owned recurring task semantics) changed decisions/glossary memory without regenerating docs, so just docs-check on master e9a7bb4dd failed generated drift (docs/develop/decisions.md, docs/reference/glossary.md). The bob-cli-104 landing commit includes the just docs-gen output: the 'Bob Owns Recurring Occurrence Spawn' record, the superseded-in-part status on 'Recurring Occurrences Walk When Due', and the Recipe, Record, and Occurrence Chain glossary entries. After it, just docs-check passes. If a 105 agent regenerates the same pages, the output is identical.
+
+[2026-12-17T05:12:34Z · bob-cli-105.land] LANDED. Verified all 13 phases against plan:202612/recurring_task_continuity.md and the reviewer decisions (move_roles, smart chain scope, recurred from, decision and glossary memory only). Read every child note and the epic commits: bob-cli 5f8d0271 c2679e5d 004d8253 8f8412d1 7909f7d2 2afb2184 d09e0c54 7b59f485 3d963a30 316a4f84 b928fa33 d7a2059d, and bob-plugins 104d39dd 945ae687 d24453f9 390e02f4 d6788673 bff5d71e. Checked the source: task_recur rule/shorthand/spawn with Skip, Stop, and the reversal; rule, id, spawn, and lifecycle vectors are byte-identical in bob-plugins; recur.auto_link; occurrence IDs; capture !, Pomodoro x/=x, and complete labels go through the planner, with C2 descendants left open and the A8 merge_target_recurring refusal; lints and tidy; api.taskRecur v1 with commitClose; the cycler and linked closes never call Tasks on recurring rows; Task Card x Skip/Stop and r Repeat; chain chips; the header. No NO COMMIT notes.
+
+Landing fixes (epic-caused or epic integration):
+(1) Three bob-plugins tests still pinned pre-epic behavior, so I updated them to assert the shipped behavior: test-navigation-task-card-model (a lone recurring x now opens Skip or stop, and a batch still refuses), test-task-instant-close-writers (local writers refuse recurring Done and Cancel), and test-task-status-cycler-blocked-schedule (counted ranges never call Tasks on a recurring row; spawn line mapping is pinned in task-recur-close).
+(2) The nav bundle ceiling, already breached by cb4c3d13 and grown about 55 KB by the epic, re-baselined per policy (ceil(bytes*1.05)); this closes bob-cli-10b.
+(3) docs/reference/plugins/task-status-cycler.md was 6044/6000 (lint ERROR; the epic added 20 words). I trimmed fixture-evidence prose and fixed stale recurring copy ('completeTaskAtCursor ... through the Tasks command so recurrence fires'; 'a recurring line writes the date alone'), leaving it at about 5975.
+(4) docs/task-instants.md still said no Rust writer spawns and that the cycler hands recurring rows to Tasks; corrected.
+(5) close_transaction said the refusal should name Task Card r once repeat_stage shipped. commitClose's unsupported and undated refusals now say 'fix the rule with Task Card r (Ctrl+Shift+P r)'; ledger-tools 1.187.42, and the test and plugin-apis doc are updated.
+(6) Rust capture emitted usage_code recurring_invalid_rule where the plan contract and the JS API say recurring_rule_unsupported; renamed it before the code reaches a release (v0.10.0 predates d09e0c54), and updated docs/capture.md, docs/recurring-tasks.md, and the relations_complete test. The freshness lint keeps recurring_invalid_rule. This is a usage_code contract change, so the landing commit carries !; d09e0c54's A8 and picker contract changes were also unmarked.
+(7) Replaced stale 'Consumed by later epic phases' dead_code allows in task_recur and config/recur. next_dates and load_recur_config are live; upcoming, first_on_or_after, describe, and normalize_shorthand are cfg_attr(not(test)) Rust halves of the JS twin.
+
+Gates on the final tree: cargo fmt clean; cargo test --workspace passed (lib 10260 plus cli 5196 plus the rest, exit 0); touched suites rerun green; bob-docs lint has 0 errors (one plugin-apis develop warning, bob-cli-zb); bob-docs gen -c clean; bob-plugins build:check, docs:inventory:check, and test:perf 53/53 pass. test:unit is 12776 pass with 2 failures, the bob-ref protocol tests already recorded on bob-cli-10a. bob plugins sync deployed ledger-tools. just check still fails clippy on two highlights_ref errors from bob-cli-10a.4 (fce3c56b), which also turn master CI run 49973031792 red; recorded as a DISCOVERED ISSUE on bob-cli-10a and not touched here. just symvision is not defined in this repo; epic-symbols reports none.
+
+Integration since the epic started: 104.7 close fields (set_recurring_close strips the opposite date) and the 104.4 cancel writers are already under the planner. The Took epic (bob-cli-109) exempts recurring tasks by design; I noted the commitClose Ctrl+Enter path on bob-cli-109.5. The Task Card Tags stage coexists. bob-cli-107's keymap migration was noted with every 'Ctrl+Shift+P x/r' copy site. Mac Capture needs no protocol change.
+
+Follow-up triage:
+- 105.2 #1: resolved in phase (note #3).
+- 105.2 #2, 105.4 #2, 105.6 #1 (capture_language, editor_lead_wire, deadline_override, task_status_hooks sync) and 105.5 #1 (took retirement): declined, resolved upstream; the full workspace suite passes.
+- 105.4 #1 decisions.md drift: declined, resolved upstream (gen -c clean).
+- 105.5 #2 tutorial SIGTERM: declined as environmental (OOM).
+- 105.8 #1: fixed here; closed bob-cli-10b.
+- 105.8 #2 and 105.12 #2 (protocol tests): declined, already a DISCOVERED ISSUE on bob-cli-10a.
+- 105.8 #3 taskLinks p95: declined, duplicate of bob-cli-pg (bob-cli-z7 superseded); test:perf passed here.
+- 105.10 #1: fixed by 105.13.
+- 105.10 #2, 105.11 #1, 105.12 #3, 105.13 #4 (docs budgets): +1 on bob-cli-zb; the cycler page is back under cap.
+- 105.11 #2 task-tags cargo timeout: reproduced under build contention; filed flake bob-cli-10f.
+- 105.12 #1 and the 105.12 #2 close-writers test: fixed here (epic-caused).
+- 105.12 #2 task-type-identity: declined, not reproduced in two full runs.
+- 105.13 #5 title unpack: filed bob-cli-10e.
+- Landing discovery, Mac ! picker still sinking recurring rows last: filed bob-cli-10d.
 
 ## Phases
 
@@ -51,7 +82,7 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-105: Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away [in_progress]"]
+    n0["bob-cli-105: Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away [closed]"]
     n1["bob-cli-105.1: A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors [closed]"]
     n2["bob-cli-105.10: Task Card Skip and Stop and honest recurring copy across navigation hotkeys [closed]"]
     n3["bob-cli-105.11: Date-anchored chain chips, traveling-drawer marks, and the recurrence header [closed]"]
@@ -114,7 +145,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 1 |
 
 ## Commits
 
@@ -137,6 +168,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d678867`](https://github.com/bobs-org/bob-plugins/commit/d67886737828742c672c2e1b3d4508242520d3ed) | feat(nav): add Task Card Skip/Stop for recurring tasks | [bob-cli-105.10](bob-cli-105.10.md) | 2026-12-16 21:19:52 EST |
 | bob-plugins | [`bob-plugins@bff5d71`](https://github.com/bobs-org/bob-plugins/commit/bff5d71ed0483672d675754872fc39b56bdefc94) | feat(nav): add Task Card Repeat stage with live preview and skip missed runs | [bob-cli-105.12](bob-cli-105.12.md) | 2026-12-16 22:05:31 EST |
 | bob-cli | [`d7a2059`](https://github.com/bobs-org/bob-cli/commit/d7a2059d9774dd075f27e5f7d55803e914fd850c) | feat(recurring): finish recurring task completion phase | [bob-cli-105.13](bob-cli-105.13.md) | 2026-12-16 23:06:42 EST |
+| bob-cli | [`45f4f4f`](https://github.com/bobs-org/bob-cli/commit/45f4f4f3c717f94b956f141b8e6d5bf17242356a) | fix(recurring)!: land the recurring task epic and align its refusal code | [bob-cli-105](README.md) | 2026-12-17 00:14:05 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -148,12 +180,14 @@ flowchart TD
 | read-by | [agent:bob-cli-105.10][2] | Need parent epic notes and phase list | 1 |
 | read-by | [agent:bob-cli-105.11][3] | check epic status | 1 |
 | read-by | [agent:bob-cli-105.12][4] | need epic plan context | 1 |
-| read-by | [agent:bob-cli-105.5][5] | Need epic plan and children status | 1 |
+| read-by | [agent:bob-cli-105.13][5] | epic scope for finish phase | 1 |
+| read-by | [agent:bob-cli-105.5][6] | Need epic plan and children status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.12/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.13/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md
 
 <!-- sase:referenced-by:end -->
