@@ -18,7 +18,7 @@ pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and c
 ## Dependencies
 
 - **Depends on:** [bob-cli-10k.3](bob-cli-10k.3.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10k.6](bob-cli-10k.6.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.6](bob-cli-10k.6.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -31,3 +31,15 @@ pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`81c0336`](https://github.com/bobs-org/bob-cli/commit/81c03362722be26304e5b2f04d50ca292b8df957) | feat(highlights): render linked page-one agent credits | [bob-cli-10k.5](bob-cli-10k.5.md) | 2026-12-17 15:05:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.5][1] | Need the phase scope, prior work notes, and design file before continuing. | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -129,7 +129,7 @@ Close event: bob-cli-10k:000029:issue_closed:bob-cli-10k.2:f10257b73a152bc1b49ce
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10k.6](bob-cli-10k.6.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.6](bob-cli-10k.6.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
