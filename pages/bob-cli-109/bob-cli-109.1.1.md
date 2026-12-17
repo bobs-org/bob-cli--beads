@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_record_engine.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_record_engine.md
 
@@ -61,14 +61,13 @@ Close event: bob-cli-109.1.1:000038:issue_closed:bob-cli-109.1.1:64dea63e5018079
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`81fe199`](https://github.com/bobs-org/bob-cli/commit/81fe1996cb816d1a580e5b855f3a8408fdfccf4b) | fix(native): repair took capture and record flows | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 04:00:11 EST |
-| bob-cli--plans | [`bob-cli--plans@a02a161`](https://github.com/bobs-org/bob-cli--plans/commit/a02a161218508d060f2925f447e837b6d83573cc) | chore(plans): mark took\_record\_engine done after epic bob-cli-109.1.1 landed | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 05:17:26 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -76,8 +75,10 @@ Close event: bob-cli-109.1.1:000038:issue_closed:bob-cli-109.1.1:64dea63e5018079
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-109.1.1.land--5][1] | Verify the closed child epic landing note and parent link | 2 |
+| read-by | [agent:bob-cli-109.1.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:bob-cli-109.1.1.land--5][2] | Verify the closed child epic landing note and parent link | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
 
 <!-- sase:referenced-by:end -->

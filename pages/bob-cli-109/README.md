@@ -30,7 +30,7 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-109.1](bob-cli-109.1.md) | bob-cli identity-scoped past record engine | ✓ closed | large | 2026-12-16 | 1 | 0 |
-| [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ✓ closed | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.5](bob-cli-109.5.md) | task-status-cycler Ctrl+Enter integration | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
@@ -82,8 +82,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md) | [bob-cli-109.3](bob-cli-109.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5/README.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
@@ -102,7 +102,7 @@ flowchart TD
 | bob-cli | [`cd7d3a9`](https://github.com/bobs-org/bob-cli/commit/cd7d3a9bb0a38078b8ac72c4217e5388b6423258) | fix(took): repair gate-blocking errors and fail-closed retirement gaps | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 20:29:33 EST |
 | bob-cli | [`5afc85a`](https://github.com/bobs-org/bob-cli/commit/5afc85ac608f25fd08cf75188879de7d188fc410) | feat(took): compose side-effect-free settle\_took for task completion | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 2026-12-17 00:11:55 EST |
 | bob-cli | [`81fe199`](https://github.com/bobs-org/bob-cli/commit/81fe1996cb816d1a580e5b855f3a8408fdfccf4b) | fix(native): repair took capture and record flows | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 04:00:11 EST |
-| bob-cli--plans | [`bob-cli--plans@a02a161`](https://github.com/bobs-org/bob-cli--plans/commit/a02a161218508d060f2925f447e837b6d83573cc) | chore(plans): mark took\_record\_engine done after epic bob-cli-109.1.1 landed | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 05:17:26 EST |
+| bob-cli | [`a0d333e`](https://github.com/bobs-org/bob-cli/commit/a0d333ee7da7ce632f6d0b13894dd1db7c417e5a) | feat(capture): add -T/--took to record a past Pomodoro on one !note:id close | [bob-cli-109.2](bob-cli-109.2.md) | 2026-12-17 06:13:31 EST |
 
 <!-- sase:referenced-by:start -->
 

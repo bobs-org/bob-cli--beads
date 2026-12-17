@@ -15,6 +15,8 @@ took-flag: expose the engine as the additive -T/--took answer on one whole-item 
 
 [2026-12-17T09:48:58Z · bob-cli-109.2] Wired additive bob capture -T/--took on one whole-item !note:id. Verified: 11 CLI tests (open, already-done ledger-only, zero consume, dry-run, expect-windows, refusals, not_applicable reasons, flag-guard, assemble golden vs x=1read=!1 except identity tomato), rollback lib test, capture_flag_guard spec match, help_options alpha, just docs-gen and docs-check, cargo fmt, unused as_str now used in CLI error mapping. Epic-symbols: none leftover. Did not close parent bob-cli-109.
 
+[2026-12-17T10:23:48Z · bob-cli-109.2--1] Recovery: added capture:took FreeText completion kinds decision so every_value_arg_has_a_decision passes. just check had failed on -p bob-obsidian --lib.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.1](bob-cli-109.1.md) ✓ · ⧖ 2026-12-16
@@ -24,4 +26,22 @@ took-flag: expose the engine as the additive -T/--took answer on one whole-item 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`a0d333e`](https://github.com/bobs-org/bob-cli/commit/a0d333ee7da7ce632f6d0b13894dd1db7c417e5a) | feat(capture): add -T/--took to record a past Pomodoro on one !note:id close | [bob-cli-109.2](bob-cli-109.2.md) | 2026-12-17 06:13:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.1.1.land][1] | Check whether the -T flag phase commit has landed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md
+
+<!-- sase:referenced-by:end -->
