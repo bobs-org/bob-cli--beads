@@ -36,3 +36,15 @@ rust-test-isolation: move highlights_ref test temp dirs to unique tempdirs, make
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e9a7bb4`](https://github.com/bobs-org/bob-cli/commit/e9a7bb4ddd671237040f8dddcdad5633bc421e98) | test(isolation): isolate highlights\_ref tempdirs and unpinned completions | [bob-cli-104.10](bob-cli-104.10.md) | 2026-12-16 18:56:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.10--3][1] | Confirm phase bead status and whether bead_action close is still correct before host completion | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.10.md
+
+<!-- sase:referenced-by:end -->
