@@ -112,7 +112,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.7.md) | [bob-cli-104.7](bob-cli-104.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-104.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.8/README.md) | [bob-cli-104.8](bob-cli-104.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.9.md) | [bob-cli-104.9](bob-cli-104.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-104.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md) | [bob-cli-104](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-104.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md) | [bob-cli-104](README.md) | 3 |
 
 ## Commits
 
@@ -133,6 +133,7 @@ flowchart TD
 | bob-cli | [`e9a7bb4`](https://github.com/bobs-org/bob-cli/commit/e9a7bb4ddd671237040f8dddcdad5633bc421e98) | test(isolation): isolate highlights\_ref tempdirs and unpinned completions | [bob-cli-104.10](bob-cli-104.10.md) | 2026-12-16 18:56:26 EST |
 | bob-cli | [`3d963a3`](https://github.com/bobs-org/bob-cli/commit/3d963a30adc14ac0b609ed97dcc746998b65a130) | docs(generated): regenerate decisions and glossary after recurring-spawn memory | [bob-cli-104](README.md) | 2026-12-16 19:50:21 EST |
 | bob-plugins | [`bob-plugins@1a01273`](https://github.com/bobs-org/bob-plugins/commit/1a01273b7fe9aa9a34d42428448d94e3c6d17fcd) | fix(docs-check): isolate cache clone CARGO\_BUILD\_BUILD\_DIR | [bob-cli-104](README.md) | 2026-12-16 20:04:05 EST |
+| bob-cli--plans | [`bob-cli--plans@fa90292`](https://github.com/bobs-org/bob-cli--plans/commit/fa902925525e7aa9ee34fde9c7091cb06e92761b) | chore(plans): mark ranked\_beads\_fix\_train done | [bob-cli-104](README.md) | 2026-12-16 20:04:40 EST |
 
 <!-- sase:referenced-by:start -->
 
