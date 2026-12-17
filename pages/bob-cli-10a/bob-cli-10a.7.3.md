@@ -18,7 +18,7 @@ ladder-carry-fixes: fix the carry index panic, reference-style link prescan, sil
 ## Dependencies
 
 - **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -31,3 +31,15 @@ ladder-carry-fixes: fix the carry index panic, reference-style link prescan, sil
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ccb5f6d`](https://github.com/bobs-org/bob-cli/commit/ccb5f6d1d24727decf97b06f2cf3f06fb69b33ec) | fix(highlights-ref): close ladder and carry correctness gaps | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 2026-12-17 02:43:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.7.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md
+
+<!-- sase:referenced-by:end -->

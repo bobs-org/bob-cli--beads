@@ -19,7 +19,7 @@ bob-ref-handler: rewrite openBobRefUri to resolve src through source_markdown, v
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
