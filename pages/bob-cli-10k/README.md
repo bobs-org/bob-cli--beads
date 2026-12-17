@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10k.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.6/README.md) | [bob-cli-10k.6](bob-cli-10k.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10k.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md) | [bob-cli-10k.7](bob-cli-10k.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10k.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10k.8.md) | [bob-cli-10k.8](bob-cli-10k.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10k.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10k.land.md) | [bob-cli-10k](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-10k.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10k.land.md) | [bob-cli-10k](README.md) | 3 |
 
 ## Commits
 
@@ -111,6 +111,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@9362f2b`](https://github.com/bobs-org/bob-mac-capture/commit/9362f2b9a7e83126df7638dd76257a66a1902f44) | feat(refs): surface synthesis-agent attribution from bob ref list | [bob-cli-10k.8](bob-cli-10k.8.md) | 2026-12-17 16:46:26 EST |
 | bob-plugins | [`bob-plugins@e2a882f`](https://github.com/bobs-org/bob-plugins/commit/e2a882f184cdc3d145c5a87313a117708ce07975) | fix(bob-ledger-tools): middle-elide Ref Card agent byline on narrow cards | [bob-cli-10k](README.md) | 2026-12-17 18:22:41 EST |
 | chezmoi | [`chezmoi@3301232`](https://github.com/bbugyi200/dotfiles/commit/330123250fc8393ab35eb84a2a7df89c260b9a8d) | fix(bob-research-capture): tighten help probe, URL validation, and bashunit tests | [bob-cli-10k](README.md) | 2026-12-17 18:23:31 EST |
+| bob-cli--plans | [`bob-cli--plans@e7490a4`](https://github.com/bobs-org/bob-cli--plans/commit/e7490a4cf93ab9289b3d384373ddc38c7e6ed004) | docs(plans): mark ref\_agent\_sidecar\_links epic plan done | [bob-cli-10k](README.md) | 2026-12-17 18:24:10 EST |
 
 <!-- sase:referenced-by:start -->
 
