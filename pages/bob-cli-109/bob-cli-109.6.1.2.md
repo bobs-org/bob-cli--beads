@@ -71,6 +71,7 @@ PROPOSED FOLLOW-UP: separated-suffix hosted tests fail on hosted macos-26 — Ca
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.6.1.2--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-109.6.1.2--6][1] | Inspect phase state after macos-ci-check Test failure on snapshot cb31d1fd | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md
