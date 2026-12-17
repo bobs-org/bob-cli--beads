@@ -13,6 +13,12 @@ hook: Unify the chezmoi adapter's create arguments and handle missing metadata a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10k.2](bob-cli-10k.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10k.2](bob-cli-10k.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-10k.5](bob-cli-10k.5.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10k.7](bob-cli-10k.7.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10k.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.6/README.md) | [bob-cli-10k.6](bob-cli-10k.6.md) | 0 |

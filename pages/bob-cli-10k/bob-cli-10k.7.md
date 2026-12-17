@@ -16,3 +16,9 @@ acceptance: Add a repeatable scratch-vault acceptance case and verify the integr
 - **Depends on:** [bob-cli-10k.4](bob-cli-10k.4.md) ◐ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-10k.6](bob-cli-10k.6.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10k.8](bob-cli-10k.8.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10k.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md) | [bob-cli-10k.7](bob-cli-10k.7.md) | 0 |

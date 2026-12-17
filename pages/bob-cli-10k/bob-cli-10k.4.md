@@ -13,5 +13,11 @@ card: Update the bob-plugins model, DOM, styles, Managed drawer, fixtures and mo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10k.1](bob-cli-10k.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10k.1](bob-cli-10k.1.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10k.7](bob-cli-10k.7.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10k.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.4/README.md) | [bob-cli-10k.4](bob-cli-10k.4.md) | 0 |

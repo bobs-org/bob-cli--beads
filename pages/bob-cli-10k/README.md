@@ -15,22 +15,22 @@ One click in Obsidian or Highlights opens the synthesis agent's hosted page, wit
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10k.1](bob-cli-10k.1.md) | Preserve the producer pair through sync and expose it to readers | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.2](bob-cli-10k.2.md) | Resolve hosted agent pages in SASE and export them to hooks | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.3](bob-cli-10k.3.md) | Carry the effective producer through every reference creation route | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.4](bob-cli-10k.4.md) | Make the producer a readable, accessible Ref Card byline | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.5](bob-cli-10k.5.md) | Render the page-one credit and preserve authored link positions | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.6](bob-cli-10k.6.md) | Credit the synthesis lead when the research hook publishes a report | ◐ in_progress | small | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.7](bob-cli-10k.7.md) | Verify publication through capture and both reading surfaces | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [bob-cli-10k.8](bob-cli-10k.8.md) | Finish the Bob Refs compatibility check and optional Mac interface | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
+| [bob-cli-10k.1](bob-cli-10k.1.md) | Preserve the producer pair through sync and expose it to readers | ✓ closed | medium | 2026-12-17 | 1 | 1 |
+| [bob-cli-10k.2](bob-cli-10k.2.md) | Resolve hosted agent pages in SASE and export them to hooks | ✓ closed | medium | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.3](bob-cli-10k.3.md) | Carry the effective producer through every reference creation route | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.4](bob-cli-10k.4.md) | Make the producer a readable, accessible Ref Card byline | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.5](bob-cli-10k.5.md) | Render the page-one credit and preserve authored link positions | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.6](bob-cli-10k.6.md) | Credit the synthesis lead when the research hook publishes a report | ◐ in_progress | small | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.7](bob-cli-10k.7.md) | Verify publication through capture and both reading surfaces | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [bob-cli-10k.8](bob-cli-10k.8.md) | Finish the Bob Refs compatibility check and optional Mac interface | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-10k: Open the producing agent from a Bob reference and its PDF [in_progress]"]
-    n1["bob-cli-10k.1: Preserve the producer pair through sync and expose it to readers [in_progress]"]
-    n2["bob-cli-10k.2: Resolve hosted agent pages in SASE and export them to hooks [in_progress]"]
+    n1["bob-cli-10k.1: Preserve the producer pair through sync and expose it to readers [closed]"]
+    n2["bob-cli-10k.2: Resolve hosted agent pages in SASE and export them to hooks [closed]"]
     n3["bob-cli-10k.3: Carry the effective producer through every reference creation route [in_progress]"]
     n4["bob-cli-10k.4: Make the producer a readable, accessible Ref Card byline [in_progress]"]
     n5["bob-cli-10k.5: Render the page-one credit and preserve authored link positions [in_progress]"]
@@ -54,3 +54,23 @@ flowchart TD
     n6 -.-> n7
     n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10k.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.1/README.md) | [bob-cli-10k.1](bob-cli-10k.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10k.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.2/README.md) | [bob-cli-10k.2](bob-cli-10k.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.3/README.md) | [bob-cli-10k.3](bob-cli-10k.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.4/README.md) | [bob-cli-10k.4](bob-cli-10k.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.5/README.md) | [bob-cli-10k.5](bob-cli-10k.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.6/README.md) | [bob-cli-10k.6](bob-cli-10k.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md) | [bob-cli-10k.7](bob-cli-10k.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.8/README.md) | [bob-cli-10k.8](bob-cli-10k.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.land/README.md) | [bob-cli-10k](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`8b9c7ed`](https://github.com/bobs-org/bob-cli/commit/8b9c7ede7a736718d691c07db848b9cb966f42b3) | feat(refs): sync producer attribution and expose it in reads | [bob-cli-10k.1](bob-cli-10k.1.md) | 2026-12-17 11:23:09 EST |
