@@ -20,7 +20,7 @@ gate: shared lopdf link classifier run on each fresh render before cataloging or
 ## Dependencies
 
 - **Depends on:** [bob-cli-10a.2](bob-cli-10a.2.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-10a.4](bob-cli-10a.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-10a.4](bob-cli-10a.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-10a.6](bob-cli-10a.6.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
@@ -34,3 +34,15 @@ gate: shared lopdf link classifier run on each fresh render before cataloging or
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d3c35da`](https://github.com/bobs-org/bob-cli/commit/d3c35da9abf581ba7c4b5d35169686d970446e1e) | feat(highlights): post-render link gate on every bob-rendered PDF | [bob-cli-10a.3](bob-cli-10a.3.md) | 2026-12-16 22:07:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -14,7 +14,7 @@ reference: rung 4 unambiguous matching of reference sources by digest, origin/re
 ## Dependencies
 
 - **Depends on:** [bob-cli-10a.1](bob-cli-10a.1.md) ✓ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-10a.4](bob-cli-10a.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-10a.4](bob-cli-10a.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
