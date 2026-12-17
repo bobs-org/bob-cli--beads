@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-109.6.1](bob-cli-109.6.1.md) / bob-cli-109.6.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) · **Assignee:** `bob-cli-109.6.1.3` · **Size:** medium
-**Created:** 2026-12-17 10:05:50 EST
+**Created:** 2026-12-17 10:05:50 EST · **Closed:** 2026-12-17 15:06:35 EST
 **Plan:** [202612/mac\_took\_step.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md)
 
 ## Description
@@ -21,6 +21,10 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 [2026-12-17T19:13:39Z · bob-cli-109.6.1.3] Recovered the existing 04bcfa73 submission plus 441d8812 build fixes. Found and fixed missing Took in refusal contexts, stale request and raw callback checks, dropped mixed-item receipts and guards, and duplicate write risks. Added model tests for Pull-In, requirement, jump, routing, mail, replacement, raw and refusal behavior. Focused Mac model and XCTest-stub type-checks and Athena portable type-checks passed. All six final files parse on Mac and git diff --check is clean. Preparing portable, scratch Mac and exact-SHA verification. Panel integration can call beginTook(moveInSelection:) and pass onRawAccepted to acceptTookIntent for async continuation. No UI activation here.
 
+[2026-12-17T20:06:12Z · bob-cli-109.6.1.3--1] PROPOSED FOLLOW-UP: Repair the two separated-suffix editor tests from note 3 — Compared clean base 441d88122f5db2349bef86097967987016fa8310 https://github.com/bobs-org/bob-mac-capture/actions/runs/50119161365 with snapshot f0743565430a88cc04c545fa11ae272d8e532830 https://github.com/bobs-org/bob-mac-capture/actions/runs/50138130764. Both logs show exactly the same six failures. CaptureHashAliasTests.testItemStartBackslashPreservesSeparatedTitleSuffix (327, 329, 330, 332) times out, keeps the backslash instead of # and loses the marker. CaptureTypeExpansionHostedTests.testSeparatedSuffixBackspaceRestoresParkedMarkerCaret (316–317) returns # instead of #f and caret 1 instead of 2. No matching task bead found. Both macOS 26 SwiftPM jobs passed setup, checkout, script checks, toolchain display, Swift format lint and Build. Only Test failed. Upload render fixtures, upload test hang samples, post checkout and job completion passed. Bundle, plist and signature verification, launch smoke test, launch diagnostics upload and install/reinstall were skipped. The snapshot added nine tests with no new failures (6,508 vs 6,499 tests, one skipped in each).
+
+[2026-12-17T20:06:35Z · bob-cli-109.6.1.3--1] Verified the six-file Mac submission change against snapshot f0743565430a88cc04c545fa11ae272d8e532830 (git diff --exit-code against the snapshot and git diff --check passed). Took stays bound to the preview through choices, routes and confirmations. Raw validation checks the matching receipt and ordered guards, and stale answers cannot trigger a fallback write. Panel activation remains with phase 4. Monitor q04s50qdtvc2 passed Athena just portable-check (3,447 tests, 1 skipped, 0 failures), disposable Mac Scripts/bundle.sh and just typecheck-tests (all four test targets against the stub). Both scratch copies were removed. Exact-SHA macOS CI https://github.com/bobs-org/bob-mac-capture/actions/runs/50138130764 passed lint, Build and all 15 CaptureTookSubmissionTests. Test failed only on the two editor cases reproduced identically on clean base run 50119161365, as recorded in the follow-up. No outstanding epic symbols.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
@@ -30,10 +34,11 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@04bcfa7`](https://github.com/bobs-org/bob-mac-capture/commit/04bcfa73b16bd43697e00bfbcfdf3f33b3a6cab2) | feat(capture): preserve Took answer through every capture choice | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 11:27:31 EST |
+| bob-mac-capture | [`bob-mac-capture@cc180b8`](https://github.com/bobs-org/bob-mac-capture/commit/cc180b8fe3a768c4523fe5738071ff751308d154) | fix(capture): keep Took bound to one preview through routing and refusals | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 15:07:22 EST |

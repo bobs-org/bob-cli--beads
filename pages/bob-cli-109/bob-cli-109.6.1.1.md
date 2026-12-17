@@ -24,7 +24,7 @@ protocol: record the Mac preview baseline, generate real fixtures, decode per-it
 ## Dependencies
 
 - **Blocks:** [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) ◐ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
