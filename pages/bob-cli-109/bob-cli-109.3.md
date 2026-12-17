@@ -13,7 +13,7 @@ took-offer: add the additive past_record object to !note:id dry runs (capability
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.2](bob-cli-109.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.2](bob-cli-109.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.4](bob-cli-109.4.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.6](bob-cli-109.6.md) ◐ · ⧖ 2026-12-16
 

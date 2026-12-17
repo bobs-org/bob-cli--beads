@@ -42,7 +42,9 @@ assemble: compose the staged ledger planner for both task states and both dispos
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.1.1.4][1] | Need full bead incl decisions and notes | 3 |
+| read-by | [agent:bob-cli-109.1.1.land--5][2] | Recheck closed assembly phase and recorded stale assertion repair | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
 
 <!-- sase:referenced-by:end -->
