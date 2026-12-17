@@ -24,13 +24,7 @@ ask: build the desktop capture bridge, read-only buffer checks, preview, cancell
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ccff897`](https://github.com/bobs-org/bob-plugins/commit/ccff8977da1e771daac43d8123b8e5ab932ce896) | feat(took): add capability-checked capture preview bridge | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 2026-12-17 12:07:55 EST |
+| [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

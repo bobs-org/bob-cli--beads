@@ -17,6 +17,10 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 [2026-12-17T17:20:16Z · bob-cli-109.6.1.3--2] PROPOSED FOLLOW-UP: Fix exact-SHA macOS Build failure before closing Took submission phase — run https://github.com/bobs-org/bob-mac-capture/actions/runs/50110835712 for snapshot SHA 96fe765a5d1cd7f01817bf3666359c8286b79b29 (base 04bcfa73b16bd43697e00bfbcfdf3f33b3a6cab2, branch ci/precommit/e61c94e41530e2dd3a8603d7b496a06e deleted) is red: Lint Swift formatting ok, Build failed in CapturePanelModel.swift with argument 'tookAnswer' must precede 'expectClipSHA256' at 7280:25, BobProcessClient has no member 'flatMap' at 7686:36, and 'acceptDirect' inaccessible due to internal protection at 24217:69, 24287:71, 24330:69; Test/Bundle/Verify plist/Launch/Install skipped so no code verdict beyond Build; bead stays open per macOS gate.
 
+[2026-12-17T19:09:08Z · bob-cli-109.6.1.3] PROPOSED FOLLOW-UP: Investigate two separated-suffix editor failures on the clean Mac base — 441d88122f5db2349bef86097967987016fa8310 fixed the build errors in note 2. Push run https://github.com/bobs-org/bob-mac-capture/actions/runs/50119161365 passed Lint, Build and all 9 CaptureTookSubmissionTests. Test failed only in CaptureHashAliasTests.testItemStartBackslashPreservesSeparatedTitleSuffix (327–332, timeout, backslash stranded instead of # stranded, nil marker) and CaptureTypeExpansionHostedTests.testSeparatedSuffixBackspaceRestoresParkedMarkerCaret (316–317, # stranded instead of #f stranded, caret 1 instead of 2). Bundle, plist, launch and install skipped. No matching open task found.
+
+[2026-12-17T19:13:39Z · bob-cli-109.6.1.3] Recovered the existing 04bcfa73 submission plus 441d8812 build fixes. Found and fixed missing Took in refusal contexts, stale request and raw callback checks, dropped mixed-item receipts and guards, and duplicate write risks. Added model tests for Pull-In, requirement, jump, routing, mail, replacement, raw and refusal behavior. Focused Mac model and XCTest-stub type-checks and Athena portable type-checks passed. All six final files parse on Mac and git diff --check is clean. Preparing portable, scratch Mac and exact-SHA verification. Panel integration can call beginTook(moveInSelection:) and pass onRawAccepted to acceptTookIntent for async continuation. No UI activation here.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
@@ -26,4 +30,10 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.3/README.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@04bcfa7`](https://github.com/bobs-org/bob-mac-capture/commit/04bcfa73b16bd43697e00bfbcfdf3f33b3a6cab2) | feat(capture): preserve Took answer through every capture choice | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 11:27:31 EST |

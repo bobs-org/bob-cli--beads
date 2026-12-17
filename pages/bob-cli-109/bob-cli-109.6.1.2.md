@@ -25,6 +25,16 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 [2026-12-17T18:37:15Z · bob-cli-109.6.1.2--5] macos-ci-check retry 50124302643 (snapshot ab4c4ce8) failed the same way: hosted macos-26 runner not acquired, job cancelled with empty logs, required Lint/Build/Test/Bundle/plist/launch/install steps never ran. Annotation: 'The job was not acquired by Runner of type hosted even after multiple attempts'. Nine Took card files remain uncommitted on origin/master 441d8812; CapturePanelModel still untouched by this phase. Concurrent snapshot 50124713876 (SHA 820d6100) is a different tree (CapturePanelModel + Took submission WIP, likely bob-cli-109.6.1.4); it acquired a runner, passed Lint and Build, and was in Test, so the next retry waits for that job to release capacity before Scripts/macos-ci-check. Master run 50119161365 (441d8812) acquired a runner, passed Lint and Build, then failed Test on that other-phase tree — do not treat as this phase's failure.
 
+[2026-12-17T19:20:29Z · bob-cli-109.6.1.2--6] macos-ci-check retry 50129965349 (snapshot cb31d1fda658b3a2b49601cbcafc3e5d2db7efc9) acquired a hosted macos-26 runner. Lint Swift formatting and Build passed. Test failed after 6534 tests / 6 assertions. All CaptureTook* suites on this snapshot passed (CardDesign, KeyMapper, RibbonLayout, Selection, plus already-landed Submission/Took). Required later steps (Bundle, plist/signature, launch smoke, install/reinstall) were skipped because Test failed.
+
+Failed tests are hosted CapturePanelModel/Controller cases from f9e0fe51, not the nine Took card files:
+- CaptureHashAliasTests.testItemStartBackslashPreservesSeparatedTitleSuffix: waitUntil timeout; draft stayed "\ stranded" instead of "# stranded" (fake-bob fixture capture-rewrite-backslash-alias-item-start-separated-suffix.json exists).
+- CaptureTypeExpansionHostedTests.testSeparatedSuffixBackspaceRestoresParkedMarkerCaret: after peeling the lead, second Backspace produced "# stranded" caret 1 instead of "#f stranded" caret 2.
+
+This phase did not edit CapturePanelModel. Nine Took card files remain staged on origin/master 441d8812. Not retrying the same tree: both failures look deterministic. Bead stays in_progress until macos-ci-check is green.
+
+PROPOSED FOLLOW-UP: separated-suffix hosted tests fail on hosted macos-26 — CaptureHashAliasTests.testItemStartBackslashPreservesSeparatedTitleSuffix never applies Bob's `\ stranded` → `# stranded` rewrite; CaptureTypeExpansionHostedTests.testSeparatedSuffixBackspaceRestoresParkedMarkerCaret peels `#fix stranded` to `# stranded` instead of `#f stranded`. Live in CapturePanelModel/CapturePanelController from f9e0fe51; card phase must not edit them. Evidence: https://github.com/bobs-org/bob-mac-capture/actions/runs/50129965349 SHA cb31d1fd. Blocks landing the standalone Took card until master Test is green.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
@@ -34,4 +44,10 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@db82e77`](https://github.com/bobs-org/bob-mac-capture/commit/db82e77f51d650649d56f4fcc48df2781b7390f9) | feat(capture): add standalone Took card and keyboard interaction | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 14:22:35 EST |

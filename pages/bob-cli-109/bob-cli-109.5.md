@@ -36,7 +36,9 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-105.land][1] | Check whether the Took Ctrl+Enter phase knows recurring Ctrl+Enter now routes through api.taskRecur.commitClose | 1 |
+| read-by | [agent:bob-cli-109.5.1.4][2] | Need governing epic decisions and phase context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md
 
 <!-- sase:referenced-by:end -->
