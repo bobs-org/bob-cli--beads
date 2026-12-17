@@ -20,7 +20,7 @@ create: Wire both CLI inputs, inheritance, replacement, previews, marker composi
 ## Dependencies
 
 - **Depends on:** [bob-cli-10k.1](bob-cli-10k.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10k.5](bob-cli-10k.5.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.5](bob-cli-10k.5.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -33,3 +33,15 @@ create: Wire both CLI inputs, inheritance, replacement, previews, marker composi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`63aef12`](https://github.com/bobs-org/bob-cli/commit/63aef12f4636075e76aa03874930d13896213c21) | feat(ref): credit synthesis agents on bob ref create | [bob-cli-10k.3](bob-cli-10k.3.md) | 2026-12-17 13:43:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.3--2][1] | Choose bead_action for host commit of the create-route wiring after just check passed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10k.3.md
+
+<!-- sase:referenced-by:end -->

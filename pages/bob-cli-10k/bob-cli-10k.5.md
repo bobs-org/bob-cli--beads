@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-10k](README.md) / bob-cli-10k.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9n.plan.md) · **Assignee:** `bob-cli-10k.5` · **Size:** medium
-**Created:** 2026-12-17 10:21:31 EST
+**Created:** 2026-12-17 10:21:31 EST · **Closed:** 2026-12-17 15:03:50 EST
 **Plan:** [202612/ref\_agent\_sidecar\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_agent_sidecar_links.md)
 
 ## Description
 
 pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and catalog fallback.
+
+## Notes
+
+[2026-12-17T20:03:50Z · bob-cli-10k.5] Rendered the page-one linked producer pill in eligible Markdown PDFs; catalog excludes only the tagged generated annotation while preserving authored links. Focused PDF regression tests (4 passed), just docs-check, rustfmt, and git diff --check passed. Full just check did not finish: its Clippy lib-test process received SIGTERM after the useless-format finding was fixed.
 
 ## Dependencies
 
@@ -20,4 +24,10 @@ pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10k.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.5/README.md) | [bob-cli-10k.5](bob-cli-10k.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10k.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.5/README.md) | [bob-cli-10k.5](bob-cli-10k.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`81c0336`](https://github.com/bobs-org/bob-cli/commit/81c03362722be26304e5b2f04d50ca292b8df957) | feat(highlights): render linked page-one agent credits | [bob-cli-10k.5](bob-cli-10k.5.md) | 2026-12-17 15:05:43 EST |
