@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.4.md) | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 2 |
+| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.land.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 3 |
 | [bbugyi200.apollo.bob-cli-10a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md) | [bob-cli-10a](README.md) | 1 |
 
 ## Commits
@@ -122,6 +122,7 @@ flowchart TD
 | bob-cli | [`a680456`](https://github.com/bobs-org/bob-cli/commit/a680456ef8e537064363ea3cf3f278c5950ea008) | fix(highlights-ref): reclassify vault-dependent doctor PDF links live | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 2026-12-17 04:20:13 EST |
 | bob-cli | [`cfd8810`](https://github.com/bobs-org/bob-cli/commit/cfd8810bc51c83b57d05e9c1e6bccf6d81c5e9f2) | refactor(highlights): remove the reintroduced unused link preview wrapper | [bob-cli-10a.7](bob-cli-10a.7.md) | 2026-12-17 04:44:48 EST |
 | bob-cli | [`80b66db`](https://github.com/bobs-org/bob-cli/commit/80b66db86477d5be4d04a1269ef76f6054882052) | fix(highlights): keep carried files in the ingest commit | [bob-cli-10a.7](bob-cli-10a.7.md) | 2026-12-17 06:28:34 EST |
+| bob-cli--plans | [`bob-cli--plans@e192f01`](https://github.com/bobs-org/bob-cli--plans/commit/e192f0173dc8cccb65ed38333292b9bbd9abc32d) | docs(plans): mark the ref PDF link epics done | [bob-cli-10a.7](bob-cli-10a.7.md) | 2026-12-17 06:29:38 EST |
 
 <!-- sase:referenced-by:start -->
 
