@@ -136,3 +136,15 @@ Close event: bob-cli-10k:000029:issue_closed:bob-cli-10k.2:f10257b73a152bc1b49ce
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10k.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.2/README.md) | [bob-cli-10k.2](bob-cli-10k.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.2/README.md
+
+<!-- sase:referenced-by:end -->
