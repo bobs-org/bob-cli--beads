@@ -34,7 +34,7 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-105.1](bob-cli-105.1.md) | A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-105.10](bob-cli-105.10.md) | Task Card Skip and Stop and honest recurring copy across navigation hotkeys | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-105.10](bob-cli-105.10.md) | Task Card Skip and Stop and honest recurring copy across navigation hotkeys | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.11](bob-cli-105.11.md) | Date-anchored chain chips, traveling-drawer marks, and the recurrence header | ✓ closed | medium | 2026-12-16 | 1 | 2 |
 | [bob-cli-105.12](bob-cli-105.12.md) | Task Card \`r\` Repeat stage with live preview and skip missed runs | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.13](bob-cli-105.13.md) | Cross-surface acceptance, docs, and memory as answered | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
@@ -45,7 +45,7 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 | [bob-cli-105.6](bob-cli-105.6.md) | Recurring lints and tidy stripping of leaked per-occurrence fields | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.7](bob-cli-105.7.md) | ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 2 |
 | [bob-cli-105.8](bob-cli-105.8.md) | One-write, one-undo recurring Done in the active editor | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ✓ closed | medium | 2026-12-16 | 1 | 1 |
+| [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ✓ closed | medium | 2026-12-16 | 1 | 0 |
 
 ## Lineage
 
@@ -53,7 +53,7 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 flowchart TD
     n0["bob-cli-105: Recurring tasks that keep their recipe: Bob writes the next occurrence, the steps travel, last time is one hop away [in_progress]"]
     n1["bob-cli-105.1: A pure recurrence rule engine pinned to Tasks 8.7.0 by golden vectors [closed]"]
-    n2["bob-cli-105.10: Task Card Skip and Stop and honest recurring copy across navigation hotkeys [in_progress]"]
+    n2["bob-cli-105.10: Task Card Skip and Stop and honest recurring copy across navigation hotkeys [closed]"]
     n3["bob-cli-105.11: Date-anchored chain chips, traveling-drawer marks, and the recurrence header [closed]"]
     n4["bob-cli-105.12: Task Card `r` Repeat stage with live preview and skip missed runs [in_progress]"]
     n5["bob-cli-105.13: Cross-surface acceptance, docs, and memory as answered [in_progress]"]
@@ -102,7 +102,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-105.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.1/README.md) | [bob-cli-105.1](bob-cli-105.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md) | [bob-cli-105.10](bob-cli-105.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md) | [bob-cli-105.10](bob-cli-105.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md) | [bob-cli-105.11](bob-cli-105.11.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.12/README.md) | [bob-cli-105.12](bob-cli-105.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.13/README.md) | [bob-cli-105.13](bob-cli-105.13.md) | 0 |
@@ -113,7 +113,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.6/README.md) | [bob-cli-105.6](bob-cli-105.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 0 |
 
 ## Commits
@@ -132,7 +132,7 @@ flowchart TD
 | bob-cli | [`316a4f8`](https://github.com/bobs-org/bob-cli/commit/316a4f8437bd29364018c0189ccb401b5ad9dde5) | docs(blocked-marks): record the recurrence header line | [bob-cli-105.11](bob-cli-105.11.md) | 2026-12-16 20:16:53 EST |
 | bob-plugins | [`bob-plugins@945ae68`](https://github.com/bobs-org/bob-plugins/commit/945ae687a85508bed3fbba0966ad25e92b539fb7) | feat(chain-display): date-anchored chain chips, drawer repeat notch, once pill, recurrence header | [bob-cli-105.11](bob-cli-105.11.md) | 2026-12-16 20:17:49 EST |
 | bob-plugins | [`bob-plugins@d24453f`](https://github.com/bobs-org/bob-plugins/commit/d24453f9b68d743328492e722ced9d68da94aa2d) | feat(task-recur): close recurring tasks in one undo | [bob-cli-105.8](bob-cli-105.8.md) | 2026-12-16 20:27:13 EST |
-| bob-plugins | [`bob-plugins@390e02f`](https://github.com/bobs-org/bob-plugins/commit/390e02f4e7d15e9654f3e785b7ca942e42440ff4) | feat(recurrence): route linked closes through taskRecur | [bob-cli-105.9](bob-cli-105.9.md) | 2026-12-16 21:07:07 EST |
+| bob-cli | [`b928fa3`](https://github.com/bobs-org/bob-cli/commit/b928fa33885273ac8597799c1ebcd6e45e3577a8) | docs(recurring): name Task Card Skip/Stop in walk and cancel copy | [bob-cli-105.10](bob-cli-105.10.md) | 2026-12-16 21:19:10 EST |
 
 <!-- sase:referenced-by:start -->
 

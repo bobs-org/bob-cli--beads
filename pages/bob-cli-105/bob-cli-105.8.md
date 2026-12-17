@@ -23,7 +23,7 @@ close_transaction: add api.taskRecur.commitClose, which composes the plan, close
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-105.10](bob-cli-105.10.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.10](bob-cli-105.10.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.7](bob-cli-105.7.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.9](bob-cli-105.9.md) ✓ · ⧖ 2026-12-16
 

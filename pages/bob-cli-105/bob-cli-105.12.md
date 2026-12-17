@@ -13,7 +13,7 @@ repeat_stage: bind Task Card `r` to a stage with presets, shorthand and full Tas
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-105.10](bob-cli-105.10.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.10](bob-cli-105.10.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

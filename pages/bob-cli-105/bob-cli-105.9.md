@@ -24,10 +24,16 @@ linked_closes: route every rewriteTaskLineForLocalFallback caller and the counte
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@390e02f`](https://github.com/bobs-org/bob-plugins/commit/390e02f4e7d15e9654f3e785b7ca942e42440ff4) | feat(recurrence): route linked closes through taskRecur | [bob-cli-105.9](bob-cli-105.9.md) | 2026-12-16 21:07:07 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.9][1] | Need the phase scope, notes, design file, and governing epic decisions before completing assigned work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md
+
+<!-- sase:referenced-by:end -->
