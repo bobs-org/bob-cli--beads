@@ -14,3 +14,9 @@ link_close: cover single-target linked closes and reopens, prevent parent fallba
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 0 |

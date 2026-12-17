@@ -15,6 +15,10 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 
 [2026-12-17T04:41:34Z · bob-cli-105.land] RELATED (bob-cli-105 landing, cross-epic heads-up): task-status-cycler Ctrl+Enter, completeTaskAtCursor, single-row Alt+] to x, counted ranges, and transcluded/Task Link closes no longer run obsidian-tasks-plugin:set-status-symbol-to-x on recurring rows. They call bob-ledger-tools api.taskRecur.commitClose (src/181-plugin-task-recur-close.js), which writes close, spawn, recipe carry, chain, closed_at, and settle as one undo; a refusal is a handled failure that must never fall through to Tasks or a local writer. The Took plan exempts recurring tasks (R1), and bob capture took.rs refuses them (TookRefusal::Recurring), so the Took card's eligibility check must run before, or stay out of, that recurring branch, and any 'existing pipeline' fallback must not re-route a recurring close through the Tasks command.
 
+[2026-12-17T15:49:25Z · bob-cli-109.5] PROPOSED FOLLOW-UP: Restore standalone Took Gap Note offers in bob-cli (same issue as bob-cli-109.6 note 1) — at 6b290975 task_complete.rs builds already_done with took but no pomodoro_start/close/past, so gap_note.rs::gestures_from_items skips it. Test a Done-today -T record after a noteworthy gap and silent -T 0. Obsidian must use only the returned gap_note.offer.
+
+[2026-12-17T15:54:06Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent bob-cli-109.5--plan)
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.4](bob-cli-109.4.md) ✓ · ⧖ 2026-12-16
@@ -23,7 +27,7 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5/README.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

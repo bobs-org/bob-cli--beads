@@ -15,3 +15,9 @@ settle: implement guarded saves, the ledger-only commit, strike-in-place fallbac
 
 - **Depends on:** [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 0 |

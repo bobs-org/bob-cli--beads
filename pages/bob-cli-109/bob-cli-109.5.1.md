@@ -10,3 +10,9 @@
 ## Description
 
 Closing one eligible planned task asks for time before writing, records only that task after successors, and lets a same-day reopen undo an untouched record. Cancel leaves everything open.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.land/README.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 0 |
