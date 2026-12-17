@@ -18,7 +18,7 @@ ask: build the desktop capture bridge, read-only buffer checks, preview, cancell
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -31,3 +31,15 @@ ask: build the desktop capture bridge, read-only buffer checks, preview, cancell
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ccff897`](https://github.com/bobs-org/bob-plugins/commit/ccff8977da1e771daac43d8123b8e5ab932ce896) | feat(took): add capability-checked capture preview bridge | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 2026-12-17 12:07:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.5.1.2][1] | Need the phase scope, notes, decisions, and design file before completing assigned work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -58,7 +58,7 @@ flowchart TD
     n11["bob-cli-109.5.1: Wire the Took card into Obsidian Ctrl+Enter [in_progress]"]
     n12["bob-cli-109.5.1.1: Expose a lossless Today snapshot and mirror Took eligibility [closed]"]
     n13["bob-cli-109.5.1.2: Connect the Took card to a capability-checked capture preview [closed]"]
-    n14["bob-cli-109.5.1.3: Settle one closed identity safely and support same-day take-back [in_progress]"]
+    n14["bob-cli-109.5.1.3: Settle one closed identity safely and support same-day take-back [closed]"]
     n15["bob-cli-109.5.1.4: Integrate Ctrl+Enter on task rows with walk and successor ordering [in_progress]"]
     n16["bob-cli-109.5.1.5: Handle selected Task Links and verify the complete gesture [in_progress]"]
     n17["bob-cli-109.6: Bob Mac Capture Took step [in_progress]"]
@@ -123,7 +123,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.land/README.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 0 |
@@ -153,6 +153,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@33dd1c6`](https://github.com/bobs-org/bob-plugins/commit/33dd1c6d9d3227451e2a256122b82e16d5140787) | feat(bob-ledger-tools): add Took card answer API | [bob-cli-109.4](bob-cli-109.4.md) | 2026-12-17 10:43:51 EST |
 | bob-plugins | [`bob-plugins@101f5e4`](https://github.com/bobs-org/bob-plugins/commit/101f5e434686f78cc5a2649662e678c765c4f7de) | feat(took): snapshot Today and mirror check\_eligibility in the cycler | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 2026-12-17 11:25:32 EST |
 | bob-plugins | [`bob-plugins@ccff897`](https://github.com/bobs-org/bob-plugins/commit/ccff8977da1e771daac43d8123b8e5ab932ce896) | feat(took): add capability-checked capture preview bridge | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 2026-12-17 12:07:55 EST |
+| bob-plugins | [`bob-plugins@2f10bcf`](https://github.com/bobs-org/bob-plugins/commit/2f10bcfe3ced03689ad1c38803a122c510a18220) | feat(task-status-cycler): settle completed tasks into Took ledger | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 2026-12-17 13:25:32 EST |
 
 <!-- sase:referenced-by:start -->
 

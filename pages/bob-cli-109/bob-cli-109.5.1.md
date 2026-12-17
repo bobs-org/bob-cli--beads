@@ -7,6 +7,20 @@
 **Created:** 2026-12-17 10:54:10 EST
 **Plan:** [202612/took\_ctrl\_enter.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_ctrl_enter.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/took_ctrl_enter.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_ctrl_enter.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Closing one eligible planned task asks for time before writing, records only that task after successors, and lets a same-day reopen undo an untouched record. Cancel leaves everything open.
@@ -16,3 +30,15 @@ Closing one eligible planned task asks for time before writing, records only tha
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.land/README.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.5.1.2][1] | Need parent epic decisions and phase notes before implementing the capture bridge | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->

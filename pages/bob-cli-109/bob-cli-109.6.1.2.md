@@ -17,6 +17,12 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 [2026-12-17T16:49:24Z · bob-cli-109.6.1.2--1] macos-ci-check run 50101346625 (snapshot d707d97d) failed: GitHub hosted macOS runner was not acquired — job cancelled with empty logs and no Lint/Build/Test steps. Fast-forwarded onto origin/master 04bcfa73 (submission landed). Retrying Scripts/macos-ci-check; 9 Took card files remain uncommitted.
 
+[2026-12-17T17:11:22Z · bob-cli-109.6.1.2--2] macos-ci-check retry 50106033231 (snapshot 09f8edd2) failed the same way: hosted macos-26 runner not acquired, job cancelled with empty logs, required Lint/Build/Test/Bundle/plist/launch/install steps never ran. Annotation: 'The job was not acquired by Runner of type hosted even after multiple attempts'. Took files still uncommitted on 04bcfa73. Retrying Scripts/macos-ci-check again.
+
+[2026-12-17T17:35:00Z · bob-cli-109.6.1.2--3] macos-ci-check retry 50111110209 (snapshot d13d0111) failed the same way: hosted macos-26 runner not acquired, job cancelled with empty logs, required Lint/Build/Test/Bundle/plist/launch/install steps never ran. Annotation: 'The job was not acquired by Runner of type hosted even after multiple attempts'. Concurrent run 50110835712 (snapshot 96fe765a) is a different tree: it acquired a runner and failed Build in CapturePanelModel.swift (later-phase live-model WIP); our 9 Took card files are still uncommitted on 04bcfa73 with CapturePanelModel unchanged. Retrying Scripts/macos-ci-check again.
+
+[2026-12-17T17:58:02Z · bob-cli-109.6.1.2--4] macos-ci-check retry 50116052104 (snapshot faade208) failed the same way: hosted macos-26 runner not acquired, job cancelled with empty logs, required Lint/Build/Test/Bundle/plist/launch/install steps never ran. Annotation: 'The job was not acquired by Runner of type hosted even after multiple attempts'. Fast-forwarded onto origin/master 441d8812 (install-build fix from another phase; CapturePanelModel still untouched by this phase). Nine Took card files remain uncommitted. Concurrent snapshot 50116457807 acquired a runner then cancelled during Build on a different tree. Master run 50119161365 (441d8812) had acquired a runner and was in Build, so the next retry waits for that job to release capacity before Scripts/macos-ci-check.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
