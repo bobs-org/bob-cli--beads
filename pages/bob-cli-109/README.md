@@ -128,7 +128,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.land/README.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 1 |
@@ -162,6 +162,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@4f18f0a`](https://github.com/bobs-org/bob-plugins/commit/4f18f0a7324aaa7c6cc29caa8bc20dcc20eda8c1) | feat(task-status-cycler): route Ctrl+Enter through Took lifecycle | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 2026-12-17 14:10:14 EST |
 | bob-mac-capture | [`bob-mac-capture@db82e77`](https://github.com/bobs-org/bob-mac-capture/commit/db82e77f51d650649d56f4fcc48df2781b7390f9) | feat(capture): add standalone Took card and keyboard interaction | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 14:22:35 EST |
 | bob-cli | [`cf0d0b1`](https://github.com/bobs-org/bob-cli/commit/cf0d0b16542cc9b159ac9f563c51ba865843dd0d) | fix(capture): track the new Took block when moving child notes | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:01 EST |
+| bob-plugins | [`bob-plugins@92f3a5e`](https://github.com/bobs-org/bob-plugins/commit/92f3a5e89284aea32895085533e61003c84fc58e) | feat(task-status-cycler): handle Took on selected Task Links | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:55 EST |
 
 <!-- sase:referenced-by:start -->
 
