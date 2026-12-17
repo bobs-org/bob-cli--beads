@@ -35,9 +35,9 @@ Every managed close of a recurring task (Obsidian Ctrl+Enter and the walk, Pomod
 | [bob-cli-105.2](bob-cli-105.2.md) | The \`recurred from\` relation pair and occurrence-dated, archive-aware IDs | ✓ closed | small | 2026-12-16 | 1 | 2 |
 | [bob-cli-105.3](bob-cli-105.3.md) | The recurring close planner, where the recipe travels and the record stays | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.4](bob-cli-105.4.md) | Skip, Stop, and the pristine reopen reversal in the same planner | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-105.5](bob-cli-105.5.md) | Capture \`!\`, Pomodoro \`x\`, and relation complete labels spawn through the planner | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-105.5](bob-cli-105.5.md) | Capture \`!\`, Pomodoro \`x\`, and relation complete labels spawn through the planner | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.6](bob-cli-105.6.md) | Recurring lints and tidy stripping of leaked per-occurrence fields | ✓ closed | small | 2026-12-16 | 1 | 1 |
-| [bob-cli-105.7](bob-cli-105.7.md) | ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 2 |
+| [bob-cli-105.7](bob-cli-105.7.md) | ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-105.8](bob-cli-105.8.md) | One-write, one-undo recurring Done in the active editor | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-105.9](bob-cli-105.9.md) | Link-based, transcluded, Pomodoro, and counted closes never end a series | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 
@@ -54,7 +54,7 @@ flowchart TD
     n6["bob-cli-105.2: The `recurred from` relation pair and occurrence-dated, archive-aware IDs [closed]"]
     n7["bob-cli-105.3: The recurring close planner, where the recipe travels and the record stays [closed]"]
     n8["bob-cli-105.4: Skip, Stop, and the pristine reopen reversal in the same planner [closed]"]
-    n9["bob-cli-105.5: Capture `!`, Pomodoro `x`, and relation complete labels spawn through the planner [in_progress]"]
+    n9["bob-cli-105.5: Capture `!`, Pomodoro `x`, and relation complete labels spawn through the planner [closed]"]
     n10["bob-cli-105.6: Recurring lints and tidy stripping of leaked per-occurrence fields [closed]"]
     n11["bob-cli-105.7: ledger-tools api.taskRecur v1, a byte-for-byte JS twin on the shared vectors [closed]"]
     n12["bob-cli-105.8: One-write, one-undo recurring Done in the active editor [in_progress]"]
@@ -103,9 +103,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.2/README.md) | [bob-cli-105.2](bob-cli-105.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.3/README.md) | [bob-cli-105.3](bob-cli-105.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.4/README.md) | [bob-cli-105.4](bob-cli-105.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md) | [bob-cli-105.5](bob-cli-105.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-105.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md) | [bob-cli-105.5](bob-cli-105.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.6/README.md) | [bob-cli-105.6](bob-cli-105.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 2 |
+| [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 0 |
@@ -121,4 +121,4 @@ flowchart TD
 | bob-cli | [`7909f7d`](https://github.com/bobs-org/bob-cli/commit/7909f7d258be0998b981fc2be5e540d9698b87c7) | feat(freshness): add recurring lints and strip leaked occurrence fields | [bob-cli-105.6](bob-cli-105.6.md) | 2026-12-16 15:27:02 EST |
 | bob-cli | [`2afb218`](https://github.com/bobs-org/bob-cli/commit/2afb2184fee00e191a5578d36139a98ee847cda4) | feat(task\_recur): add Skip, Stop, and pristine reopen reversal | [bob-cli-105.4](bob-cli-105.4.md) | 2026-12-16 16:25:36 EST |
 | bob-cli | [`7b59f48`](https://github.com/bobs-org/bob-cli/commit/7b59f485fab93a7ad96a8559759958efb694ac22) | docs(memory): record Bob-owned recurring task semantics | [bob-cli-105.7](bob-cli-105.7.md) | 2026-12-16 18:29:24 EST |
-| bob-plugins | [`bob-plugins@104d39d`](https://github.com/bobs-org/bob-plugins/commit/104d39dd3f5bdafe11433f2e8c9acea8a323c556) | feat(ledger-tools): add taskRecur v1 recurrence planner | [bob-cli-105.7](bob-cli-105.7.md) | 2026-12-16 18:30:27 EST |
+| bob-cli | [`d09e0c5`](https://github.com/bobs-org/bob-cli/commit/d09e0c54adbbe18323d236451fde6ffcd88a6cca) | feat(recurring): route capture, pomodoro and merge close through recurring planner | [bob-cli-105.5](bob-cli-105.5.md) | 2026-12-16 19:47:29 EST |
