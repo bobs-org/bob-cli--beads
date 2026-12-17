@@ -24,7 +24,7 @@ repeat_stage: bind Task Card `r` to a stage with presets, shorthand and full Tas
 ## Dependencies
 
 - **Depends on:** [bob-cli-105.10](bob-cli-105.10.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -45,7 +45,9 @@ repeat_stage: bind Task Card `r` to a stage with presets, shorthand and full Tas
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-105.10][1] | Need sibling phase status before implementing honest_cancel | 1 |
+| read-by | [agent:bob-cli-105.12][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.12/README.md
 
 <!-- sase:referenced-by:end -->

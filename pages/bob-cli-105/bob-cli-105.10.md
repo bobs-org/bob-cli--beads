@@ -22,7 +22,7 @@ honest_cancel: add the Task Card `x` two-mode stage (Skip this occurrence or Sto
 ## Dependencies
 
 - **Blocks:** [bob-cli-105.12](bob-cli-105.12.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.8](bob-cli-105.8.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
