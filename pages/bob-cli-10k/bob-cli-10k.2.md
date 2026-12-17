@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-10k](README.md) / bob-cli-10k.2
 
-**Status:** ◎ claimed · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9n.plan.md) · **Assignee:** `bob-cli-10k.2` · **Size:** medium
-**Created:** 2026-12-17 10:21:30 EST
+**Created:** 2026-12-17 10:21:30 EST · **Closed:** 2026-12-17 12:30:55 EST
 **Plan:** [202612/ref\_agent\_sidecar\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_agent_sidecar_links.md)
 
 ## Previously Closed
@@ -122,6 +122,10 @@ ModuleNotFoundError: No module named 'sase'
 Evidence locations: /home/bryan/.sase/projects/gh_bobs-org__bob-cli/artifacts/ace-run/202612/17/20261217102443; /home/bryan/.sase/projects/gh_bobs-org__bob-cli/artifacts/ace-run/202612/17/20261217102443/final_declaration_recovery_evidence.md; /home/bryan/.sase/projects/gh_bobs-org__bob-cli/rescue/202612/20261217T163133Z-ws14-sase-72f668562c4c/manifest.json.
 Bead: bob-cli-10k.2
 Close event: bob-cli-10k:000029:issue_closed:bob-cli-10k.2:f10257b73a152bc1b49ceaa8e5b16d30774c3bf4f944fac57eb57ed04d43d795
+
+[2026-12-17T17:11:42Z · bob-cli-10k.2] PROPOSED FOLLOW-U
+
+… and 1194 more characters
 
 ## Dependencies
 

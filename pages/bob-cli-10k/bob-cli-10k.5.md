@@ -13,7 +13,7 @@ pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and c
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10k.3](bob-cli-10k.3.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10k.3](bob-cli-10k.3.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10k.6](bob-cli-10k.6.md) ◐ · ⧖ 2026-12-17
 
 ## Agents

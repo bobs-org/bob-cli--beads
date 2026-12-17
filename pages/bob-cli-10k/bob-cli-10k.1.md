@@ -17,7 +17,7 @@ producer: Own Bob's validated producer model, marker and note projection, derive
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10k.3](bob-cli-10k.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.3](bob-cli-10k.3.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10k.4](bob-cli-10k.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
