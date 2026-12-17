@@ -28,12 +28,13 @@ chain_display: render `↗ recurred from [✓ Dec 1]` and `↙ recurred to [? Ja
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-105.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md) | [bob-cli-105.11](bob-cli-105.11.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.11/README.md) | [bob-cli-105.11](bob-cli-105.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-cli | [`316a4f8`](https://github.com/bobs-org/bob-cli/commit/316a4f8437bd29364018c0189ccb401b5ad9dde5) | docs(blocked-marks): record the recurrence header line | [bob-cli-105.11](bob-cli-105.11.md) | 2026-12-16 20:16:53 EST |
 | bob-plugins | [`bob-plugins@945ae68`](https://github.com/bobs-org/bob-plugins/commit/945ae687a85508bed3fbba0966ad25e92b539fb7) | feat(chain-display): date-anchored chain chips, drawer repeat notch, once pill, recurrence header | [bob-cli-105.11](bob-cli-105.11.md) | 2026-12-16 20:17:49 EST |
 
 <!-- sase:referenced-by:start -->

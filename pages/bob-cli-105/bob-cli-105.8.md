@@ -25,7 +25,7 @@ close_transaction: add api.taskRecur.commitClose, which composes the plan, close
 
 - **Blocks:** [bob-cli-105.10](bob-cli-105.10.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.7](bob-cli-105.7.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-105.9](bob-cli-105.9.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.9](bob-cli-105.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -38,3 +38,15 @@ close_transaction: add api.taskRecur.commitClose, which composes the plan, close
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d24453f`](https://github.com/bobs-org/bob-plugins/commit/d24453f9b68d743328492e722ced9d68da94aa2d) | feat(task-recur): close recurring tasks in one undo | [bob-cli-105.8](bob-cli-105.8.md) | 2026-12-16 20:27:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.8][1] | Need the phase scope and current notes before rebuild | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md
+
+<!-- sase:referenced-by:end -->
