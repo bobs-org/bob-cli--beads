@@ -15,7 +15,7 @@ finish: run the end-to-end acceptance on a scratch vault across capture, Pomodor
 
 - **Depends on:** [bob-cli-105.10](bob-cli-105.10.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.11](bob-cli-105.11.md) ✓ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-105.12](bob-cli-105.12.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-105.12](bob-cli-105.12.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.5](bob-cli-105.5.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.6](bob-cli-105.6.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.9](bob-cli-105.9.md) ✓ · ⧖ 2026-12-16

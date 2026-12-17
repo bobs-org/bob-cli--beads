@@ -21,7 +21,7 @@ honest_cancel: add the Task Card `x` two-mode stage (Skip this occurrence or Sto
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-105.12](bob-cli-105.12.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-105.12](bob-cli-105.12.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-105.13](bob-cli-105.13.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-105.8](bob-cli-105.8.md) ✓ · ⧖ 2026-12-16
 
@@ -37,3 +37,15 @@ honest_cancel: add the Task Card `x` two-mode stage (Skip this occurrence or Sto
 |---|---|---|---|---|
 | bob-cli | [`b928fa3`](https://github.com/bobs-org/bob-cli/commit/b928fa33885273ac8597799c1ebcd6e45e3577a8) | docs(recurring): name Task Card Skip/Stop in walk and cancel copy | [bob-cli-105.10](bob-cli-105.10.md) | 2026-12-16 21:19:10 EST |
 | bob-plugins | [`bob-plugins@d678867`](https://github.com/bobs-org/bob-plugins/commit/d67886737828742c672c2e1b3d4508242520d3ed) | feat(nav): add Task Card Skip/Stop for recurring tasks | [bob-cli-105.10](bob-cli-105.10.md) | 2026-12-16 21:19:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-105.10][1] | Need notes, remaining work, and design file path | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md
+
+<!-- sase:referenced-by:end -->

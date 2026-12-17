@@ -42,8 +42,10 @@ rust_surfaces: route capture `!` and the completable picker, Pomodoro `x`/`=x` l
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-105.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-105.10][1] | Need rust_surfaces status for remaining Obsidian Tasks copy | 1 |
+| read-by | [agent:bob-cli-105.5][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.5/README.md
 
 <!-- sase:referenced-by:end -->
