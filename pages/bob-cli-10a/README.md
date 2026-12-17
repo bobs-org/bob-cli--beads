@@ -62,7 +62,7 @@ flowchart TD
     n7["bob-cli-10a.7: Finish links in bob-rendered PDFs — bob-ref handler contract and link-gate, ladder, carry, and audit fixes [in_progress]"]
     n8["bob-cli-10a.7.1: bob-ref protocol handler honors its contract (bob-plugins) [closed]"]
     n9["bob-cli-10a.7.2: Link gate keeps working links and covers every bob-rendered route [closed]"]
-    n10["bob-cli-10a.7.3: Ladder and carry correctness and their missing tests [in_progress]"]
+    n10["bob-cli-10a.7.3: Ladder and carry correctness and their missing tests [closed]"]
     n11["bob-cli-10a.7.4: Live doctor link audit, audit tests, measured backfill proposal, and docs links [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10a.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md) | [bob-cli-10a.6](bob-cli-10a.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.4/README.md) | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.land/README.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md) | [bob-cli-10a](README.md) | 1 |
@@ -114,6 +114,7 @@ flowchart TD
 | bob-cli | [`78f810d`](https://github.com/bobs-org/bob-cli/commit/78f810dc2d10ab88a365203dce37fffc5fe45f4e) | feat(highlights): bake obsidian://bob-ref links for references | [bob-cli-10a.5](bob-cli-10a.5.md) | 2026-12-16 23:47:21 EST |
 | bob-cli | [`39a923f`](https://github.com/bobs-org/bob-cli/commit/39a923f37d9ce7dff9620e918c2e77d80bc5531e) | fix(highlights): clear clippy-gate errors in local-links carry | [bob-cli-10a](README.md) | 2026-12-17 00:35:06 EST |
 | bob-cli | [`d470fed`](https://github.com/bobs-org/bob-cli/commit/d470fed8dd3bee2b05ea7a10c618e49a7fc13c4c) | fix(highlights): keep working PDF links and gate every bob-rendered route | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 2026-12-17 01:38:16 EST |
+| bob-cli | [`ccb5f6d`](https://github.com/bobs-org/bob-cli/commit/ccb5f6d1d24727decf97b06f2cf3f06fb69b33ec) | fix(highlights-ref): close ladder and carry correctness gaps | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 2026-12-17 02:43:56 EST |
 
 <!-- sase:referenced-by:start -->
 

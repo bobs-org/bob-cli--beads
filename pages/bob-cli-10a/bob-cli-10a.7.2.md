@@ -19,7 +19,7 @@ gate-fixes: expect the listen Play link, skip direct third-party PDFs, resolve h
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10a.7.3](bob-cli-10a.7.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10a.7.3](bob-cli-10a.7.3.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
@@ -33,3 +33,15 @@ gate-fixes: expect the listen Play link, skip direct third-party PDFs, resolve h
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d470fed`](https://github.com/bobs-org/bob-cli/commit/d470fed8dd3bee2b05ea7a10c618e49a7fc13c4c) | fix(highlights): keep working PDF links and gate every bob-rendered route | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 2026-12-17 01:38:16 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.7.2][1] | Need the phase scope, design file, notes, and DECISIONS | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md
+
+<!-- sase:referenced-by:end -->
