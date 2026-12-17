@@ -35,3 +35,15 @@ reference: rung 4 unambiguous matching of reference sources by digest, origin/re
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`78f810d`](https://github.com/bobs-org/bob-cli/commit/78f810dc2d10ab88a365203dce37fffc5fe45f4e) | feat(highlights): bake obsidian://bob-ref links for references | [bob-cli-10a.5](bob-cli-10a.5.md) | 2026-12-16 23:47:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.5][1] | Need the phase scope, design file, notes, and DECISIONS before starting work | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.5/README.md
+
+<!-- sase:referenced-by:end -->
