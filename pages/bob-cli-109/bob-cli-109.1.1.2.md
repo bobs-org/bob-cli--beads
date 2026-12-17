@@ -17,7 +17,7 @@ retirement: extend scoped retirement and its structural planner to return one ma
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -31,3 +31,15 @@ retirement: extend scoped retirement and its structural planner to return one ma
 |---|---|---|---|---|
 | bob-cli | [`055ff47`](https://github.com/bobs-org/bob-cli/commit/055ff47cc616240001c39c3533f4d335d943db90) | feat(took): give one completed identity a separate retirement destination | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 16:55:53 EST |
 | bob-cli | [`cd7d3a9`](https://github.com/bobs-org/bob-cli/commit/cd7d3a9bb0a38078b8ac72c4217e5388b6423258) | fix(took): repair gate-blocking errors and fail-closed retirement gaps | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 20:29:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.1.1.2--1][1] | Need phase scope and design file for verify/close | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md
+
+<!-- sase:referenced-by:end -->

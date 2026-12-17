@@ -2,18 +2,22 @@
 
 [Bead Pages](../README.md) / [bob-cli-109.1.1](bob-cli-109.1.1.md) / bob-cli-109.1.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-109.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.md) · **Assignee:** `bob-cli-109.1.1.1` · **Size:** medium
-**Created:** 2026-12-16 16:06:57 EST
+**Created:** 2026-12-16 16:06:57 EST · **Closed:** 2026-12-16 20:02:55 EST
 **Plan:** [202612/took\_record\_engine.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_record_engine.md)
 
 ## Description
 
 eligibility: implement the Took predicate, effective type and clock lookup, and the shared Rust and Obsidian eligibility vectors.
 
+## Notes
+
+[2026-12-17T01:02:55Z · bob-cli-109.1.1.1--5] Focused verification passed: CARGO_TARGET_DIR retained build cargo test --lib native::capture::took::tests::eligibility_vectors_match_the_rust_resolver (1 passed, 0 failed). epic-symbols reported no remaining entries.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
