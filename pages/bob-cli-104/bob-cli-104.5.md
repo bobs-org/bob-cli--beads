@@ -54,7 +54,9 @@ brief-char-boundary: replace the byte slices in periods/brief.rs dated_entry_tex
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.5][1] | Need the phase scope, notes, and design file before completing reserved work | 4 |
+| read-by | [agent:bob-cli-104.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md
 
 <!-- sase:referenced-by:end -->

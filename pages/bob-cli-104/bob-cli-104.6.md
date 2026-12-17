@@ -43,7 +43,9 @@ same-note-split: strip the staged task line's line ending with taskSplitStripEnd
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.6][1] | Need notes, remaining work, and whether earlier agent already landed this phase | 2 |
+| read-by | [agent:bob-cli-104.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md
 
 <!-- sase:referenced-by:end -->

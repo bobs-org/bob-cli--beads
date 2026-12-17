@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-104
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.61.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.61.plan.md) · **Assignee:** `bob-cli-104.land`
-**Created:** 2026-12-16 09:14:40 EST
+**Created:** 2026-12-16 09:14:40 EST · **Closed:** 2026-12-16 20:02:58 EST
 **Plan:** [202612/ranked\_beads\_fix\_train.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ranked_beads_fix_train.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/ranked_beads_fix_train.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ranked_beads_fix_train.md
 
@@ -26,6 +28,24 @@ Seventeen verified task beads are fixed in ranked order by one agent at a time: 
 ## Notes
 
 [2026-12-17T00:46:20Z · bob-cli-104.land] LANDING TRIAGE of phase PROPOSED FOLLOW-UP notes (bob-cli-104.land): (1) 104.4 #1, deferral prune keep-notes: genuine and distinct; filed bob-cli-10c (bug, medium; planDeferredPomodoroLinkCleanup callers in 250/219/560 omit keepNotes, against decisions:consumption-keeps-notes-and-recorded-time). (2) 104.4 #2 and 104.5 #7, task_status_hooks CLI sync tests (sync.rs:258/1414): caused by this epic's 1c0690796, which changed the expectations without updating those CLI fixtures; a6d34cfe6 has since updated them, and just check on e9a7bb4dd passes. Declined: resolved. (3) 104.5 #3, 104.6 #2, 104.7 #1, decisions.md generated drift: the Task Card tags drift was fixed by 702041dc0; the newer drift from bob-cli-105's 7b59f485f is regenerated in this landing (note on bob-cli-105). Declined: resolved. (4) 104.5 #5, xo flake: owned by 104.10 and verified 20/20; bob-cli-xo closed. Declined: no new task. (5) 104.5 #6, capture backslash-alias tests (rewrite.rs:2422/2475, complete_task_types.rs:680): pass in just check on e9a7bb4dd. Declined: resolved upstream. (6) 104.9 #1, bob-plugins unit failures: two protocol-registration tests come from active epic bob-cli-10a.1 (62d37d52), recorded as a DISCOVERED ISSUE on bob-cli-10a; the nav-hotkeys bundle-ceiling breach (cb4c3d13, closed epic bob-cli-106) is filed as bob-cli-10b (ci, small).
+
+[2026-12-17T01:02:58Z · bob-cli-104.land] Landing complete on bob-cli 3d963a30 / bob-plugins 843cf5e6 plus this tale's uncommitted scripts and docs.
+
+Integrated gates (lander): bob-cli e9a7bb4dd plus the landing docs-gen commit: just check passed 16,361 / 0 failed, and just docs-check passed all gates. bob-plugins 104d39dd: npm run build:check passed. Three consecutive npm test runs each had test:perf 53/53 and 12,710 unit passes. The only unit failures were three non-epic tests: two bob-ref protocol tests (recorded on bob-cli-10a) and the nav-hotkeys bundle ceiling (filed as bob-cli-10b). npm run docs:check with BOB_CLI_DIR on the integrated tree passed.
+
+This tale: node --test scripts/test-docs-check.mjs 11/11 after CARGO_BUILD_BUILD_DIR isolation (failed 10/11 before the script change). npm run build:check passed. Cache-mode and BOB_CLI_DIR=<workspace> npm run docs:check both failed on pre-existing lint budgets introduced on newer master 3d963a3 (plugin-apis.md 9755/8000, task-status-cycler.md 6024/6000), not on this tale's deployment.md addition. Isolation proof: cache-owned cargo build populated ~/.cache/bob-plugins-docs/target/debug/deps (563) and .fingerprint (231); grep -l bob-plugins-docs/bob-cli "$CARGO_BUILD_BUILD_DIR"/debug/deps/*.d found nothing; caller $CARGO_TARGET_DIR/debug/bob sha256 and mtime unchanged. Real-Obsidian Task Split e2e passed (new block ids upgrade,ping-alice-about). bob plugins sync --dry-run: 0 to copy. sase bead epic-symbols bob-cli-104: no entries. just symvision: unavailable.
+
+Failing-before: every Rust regression for xd, xc, xb, xa, xe, yk, and yl failed on a tree with the product fixes reverted. The JS cancel vectors, close-field twins, docs-check, and split-gesture tests also failed with their fixes reverted. This tale added a CARGO_BUILD_BUILD_DIR sentinel failure before exporting that var in run_just_in_cache.
+
+A combined day file (cancellation, blocked consumption, completed prose duplicate, closed timed row) through bob task reconcile behaved correctly: dry-run equals live, the second run is byte-stable, notes and recorded time are kept, and there are no duplicate live identities.
+
+17 of 17 epic beads closed individually, including wx and ye from this tale.
+
+Stale beads closed on re-check: hs, tf, fo, vh, rq, s4 (superseded), s7, sc, x6, ss, t0, u1, l6, and z7 (superseded as a duplicate of pg). Left open with notes: vc (apollo only), ej, and rh.
+
+Follow-up triage recorded on the epic: bob-cli-10b and bob-cli-10c filed, a DISCOVERED ISSUE recorded on bob-cli-10a, and the rest declined as resolved.
+
+The Took fail-closed override that 104.10 changed in task_status_hooks/structure.rs matches the bob-cli-109 plan ("never the last-completed dump") and is left to that epic's lander.
 
 ## Phases
 
@@ -46,7 +66,7 @@ Seventeen verified task beads are fixed in ranked order by one agent at a time: 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-104: Fix the seventeen highest-impact task beads, one phase at a time [in_progress]"]
+    n0["bob-cli-104: Fix the seventeen highest-impact task beads, one phase at a time [closed]"]
     n1["bob-cli-104.1: Isolate bob-plugins docs-check from the caller's cargo target and from concurrent runs [closed]"]
     n2["bob-cli-104.10: Isolate the flaky bob-cli tests from parallel siblings, ctime ticks, and the production deadline [closed]"]
     n3["bob-cli-104.2: Fix the albums prose_rules proptest on both saved seeds [closed]"]
@@ -92,7 +112,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-104.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.7.md) | [bob-cli-104.7](bob-cli-104.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-104.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.8/README.md) | [bob-cli-104.8](bob-cli-104.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-104.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.9.md) | [bob-cli-104.9](bob-cli-104.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-104.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.land/README.md) | [bob-cli-104](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-104.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md) | [bob-cli-104](README.md) | 2 |
 
 ## Commits
 
@@ -112,3 +132,16 @@ flowchart TD
 | bob-plugins | [`bob-plugins@4416145`](https://github.com/bobs-org/bob-plugins/commit/4416145710717e5eb5e062a150e5e068628de39b) | test(perf): stabilize dependency-stage timing gates | [bob-cli-104.9](bob-cli-104.9.md) | 2026-12-16 16:56:19 EST |
 | bob-cli | [`e9a7bb4`](https://github.com/bobs-org/bob-cli/commit/e9a7bb4ddd671237040f8dddcdad5633bc421e98) | test(isolation): isolate highlights\_ref tempdirs and unpinned completions | [bob-cli-104.10](bob-cli-104.10.md) | 2026-12-16 18:56:26 EST |
 | bob-cli | [`3d963a3`](https://github.com/bobs-org/bob-cli/commit/3d963a30adc14ac0b609ed97dcc746998b65a130) | docs(generated): regenerate decisions and glossary after recurring-spawn memory | [bob-cli-104](README.md) | 2026-12-16 19:50:21 EST |
+| bob-plugins | [`bob-plugins@1a01273`](https://github.com/bobs-org/bob-plugins/commit/1a01273b7fe9aa9a34d42428448d94e3c6d17fcd) | fix(docs-check): isolate cache clone CARGO\_BUILD\_BUILD\_DIR | [bob-cli-104](README.md) | 2026-12-16 20:04:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md
+
+<!-- sase:referenced-by:end -->

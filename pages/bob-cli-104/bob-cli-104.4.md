@@ -46,9 +46,11 @@ cancel-keeps-notes: stop remove_token_and_normalize_gap from trimming into the l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.5][1] | Check prior evidence and planned ownership for the two task_status_hooks assertions found while verifying 104.5 | 1 |
-| read-by | [agent:bob-cli-105.4][2] | Need to know if cancel prune landed so lifecycle_planner can rebase | 1 |
+| read-by | [agent:bob-cli-104.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-105.4][3] | Need to know if cancel prune landed so lifecycle_planner can rebase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-104.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-105.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-104.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-105.4/README.md
 
 <!-- sase:referenced-by:end -->
