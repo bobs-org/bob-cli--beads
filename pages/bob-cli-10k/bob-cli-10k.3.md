@@ -41,7 +41,9 @@ create: Wire both CLI inputs, inheritance, replacement, previews, marker composi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10k.3--2][1] | Choose bead_action for host commit of the create-route wiring after just check passed | 1 |
+| read-by | [agent:bob-cli-10k.7][2] | Review completed earlier phases and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10k.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md
 
 <!-- sase:referenced-by:end -->

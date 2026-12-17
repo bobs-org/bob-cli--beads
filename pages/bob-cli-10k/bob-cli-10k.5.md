@@ -39,7 +39,9 @@ pdf: Use the resolved pair in both Markdown render paths. Verify real PDFs and c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10k.5][1] | Need the phase scope, prior work notes, and design file before continuing. | 1 |
+| read-by | [agent:bob-cli-10k.7][2] | Review completed earlier phases and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md
 
 <!-- sase:referenced-by:end -->

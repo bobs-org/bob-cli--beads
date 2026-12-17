@@ -38,3 +38,15 @@ acceptance: Add a repeatable scratch-vault acceptance case and verify the integr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7fc57ce`](https://github.com/bobs-org/bob-cli/commit/7fc57ce0a903671cba7d60e9c16ea091c852e85e) | test(ref): add producer attribution acceptance harness and docs | [bob-cli-10k.7](bob-cli-10k.7.md) | 2026-12-17 16:15:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.7][1] | Verify current notes and bead state before closing | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md
+
+<!-- sase:referenced-by:end -->

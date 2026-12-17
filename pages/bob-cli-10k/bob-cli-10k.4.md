@@ -26,13 +26,7 @@ card: Update the bob-plugins model, DOM, styles, Managed drawer, fixtures and mo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10k.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.4/README.md) | [bob-cli-10k.4](bob-cli-10k.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@36cff79`](https://github.com/bobs-org/bob-plugins/commit/36cff7906f581327a2afcb8dd178ec3933294c74) | feat(ref-card): render producer as readable accessible byline | [bob-cli-10k.4](bob-cli-10k.4.md) | 2026-12-17 11:56:10 EST |
+| [bbugyi200.apollo.bob-cli-10k.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.4/README.md) | [bob-cli-10k.4](bob-cli-10k.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,7 +35,9 @@ card: Update the bob-plugins model, DOM, styles, Managed drawer, fixtures and mo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10k.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-10k.7][2] | Review completed earlier phases and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.7/README.md
 
 <!-- sase:referenced-by:end -->
