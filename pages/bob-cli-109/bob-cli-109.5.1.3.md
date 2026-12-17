@@ -13,7 +13,7 @@ settle: implement guarded saves, the ledger-only commit, strike-in-place fallbac
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents

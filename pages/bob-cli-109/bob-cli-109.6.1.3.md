@@ -20,10 +20,4 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@04bcfa7`](https://github.com/bobs-org/bob-mac-capture/commit/04bcfa73b16bd43697e00bfbcfdf3f33b3a6cab2) | feat(capture): preserve Took answer through every capture choice | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 11:27:31 EST |
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |

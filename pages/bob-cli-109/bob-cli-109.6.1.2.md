@@ -15,6 +15,8 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 [2026-12-17T16:27:19Z · bob-cli-109.6.1.2] Athena CaptureTook* 45/45 green; Mac scratch bundle + typecheck-tests PASS (BobMacCaptureTests, BobMacCaptureInstallHelperTests, CaptureCoreTests, RefsCoreTests). epic-symbols clean. Starting Scripts/macos-ci-check before close.
 
+[2026-12-17T16:49:24Z · bob-cli-109.6.1.2--1] macos-ci-check run 50101346625 (snapshot d707d97d) failed: GitHub hosted macOS runner was not acquired — job cancelled with empty logs and no Lint/Build/Test steps. Fast-forwarded onto origin/master 04bcfa73 (submission landed). Retrying Scripts/macos-ci-check; 9 Took card files remain uncommitted.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
