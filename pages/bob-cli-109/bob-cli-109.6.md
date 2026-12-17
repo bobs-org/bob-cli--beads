@@ -13,7 +13,7 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

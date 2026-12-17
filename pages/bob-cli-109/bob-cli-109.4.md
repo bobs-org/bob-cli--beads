@@ -13,7 +13,7 @@ took-card: build the Took card in bob-plugins' bob-ledger-tools as a cross-plugi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.5](bob-cli-109.5.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -25,13 +25,17 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 Closing a task whose Task Link is planned under one of today's untimed Pomodoro placeholders (Obsidian Ctrl+Enter, or `!note:id` + Return in Mac capture) asks "How long did it take?" before anything is written, and one keystroke records a correctly typed, correctly timed past Pomodoro holding only that task's link. The link never again lands in an unrelated closed session, and every other close behaves exactly as it does today.
 
+## Notes
+
+[2026-12-17T11:36:21Z · jh] DISCOVERED ISSUE: During bob-cli-10a report verification on clean 80b66db8, CARGO_PROFILE_DEV_DEBUG=0 cargo build --locked --offline --bin bob fails with E0560 at src/native/capture/task_complete.rs:2696–2697. The caller from a0d333ee (109.2) passes completed and link_statuses separately. TookSettleInput in src/native/capture/took/assemble.rs:107 from 81fe1996 now takes capture: &TookCaptureState. Please integrate the caller with the staged state API. This blocks even unrelated PDF renders from a fresh build.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-109.1](bob-cli-109.1.md) | bob-cli identity-scoped past record engine | ✓ closed | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.5](bob-cli-109.5.md) | task-status-cycler Ctrl+Enter integration | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.6](bob-cli-109.6.md) | Bob Mac Capture Took step | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
@@ -48,7 +52,7 @@ flowchart TD
     n5["bob-cli-109.1.1.3: Share past placement and chronological insertion with the new row [closed]"]
     n6["bob-cli-109.1.1.4: Compose and verify the identity-scoped Took planner [closed]"]
     n7["bob-cli-109.2: bob capture -T/--took answer flag [closed]"]
-    n8["bob-cli-109.3: past_record dry-run offer table [in_progress]"]
+    n8["bob-cli-109.3: past_record dry-run offer table [closed]"]
     n9["bob-cli-109.4: bob-ledger-tools Took card component [in_progress]"]
     n10["bob-cli-109.5: task-status-cycler Ctrl+Enter integration [in_progress]"]
     n11["bob-cli-109.6: Bob Mac Capture Took step [in_progress]"]
@@ -82,9 +86,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md) | [bob-cli-109.3](bob-cli-109.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md) | [bob-cli-109.3](bob-cli-109.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5/README.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6/README.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
@@ -102,7 +106,9 @@ flowchart TD
 | bob-cli | [`cd7d3a9`](https://github.com/bobs-org/bob-cli/commit/cd7d3a9bb0a38078b8ac72c4217e5388b6423258) | fix(took): repair gate-blocking errors and fail-closed retirement gaps | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 20:29:33 EST |
 | bob-cli | [`5afc85a`](https://github.com/bobs-org/bob-cli/commit/5afc85ac608f25fd08cf75188879de7d188fc410) | feat(took): compose side-effect-free settle\_took for task completion | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 2026-12-17 00:11:55 EST |
 | bob-cli | [`81fe199`](https://github.com/bobs-org/bob-cli/commit/81fe1996cb816d1a580e5b855f3a8408fdfccf4b) | fix(native): repair took capture and record flows | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 04:00:11 EST |
+| bob-cli--plans | [`bob-cli--plans@a02a161`](https://github.com/bobs-org/bob-cli--plans/commit/a02a161218508d060f2925f447e837b6d83573cc) | chore(plans): mark took\_record\_engine done after epic bob-cli-109.1.1 landed | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 05:17:26 EST |
 | bob-cli | [`a0d333e`](https://github.com/bobs-org/bob-cli/commit/a0d333ee7da7ce632f6d0b13894dd1db7c417e5a) | feat(capture): add -T/--took to record a past Pomodoro on one !note:id close | [bob-cli-109.2](bob-cli-109.2.md) | 2026-12-17 06:13:31 EST |
+| bob-cli | [`6b29097`](https://github.com/bobs-org/bob-cli/commit/6b290975028ed385a898778498b9b2692cb880e9) | feat(capture): add past\_record offer for dry-run whole-item closes | [bob-cli-109.3](bob-cli-109.3.md) | 2026-12-17 09:54:25 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -113,9 +119,11 @@ flowchart TD
 | read-by | [agent:bob-cli-104.land][1] | Check whether the Took epic owns the fail-closed override change that bob-cli-104.10 made in structure.rs | 1 |
 | read-by | [agent:bob-cli-105.land][2] | Check whether the Took epic's recurring refusal should integrate with the bob-cli-105 recurrence planner | 1 |
 | read-by | [agent:bob-cli-109.1.1.land--5][3] | Final check that the outer Took epic remains open | 3 |
+| read-by | [agent:jh][4] | Check active responsibility for the TookSettleInput build failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
 
 <!-- sase:referenced-by:end -->
