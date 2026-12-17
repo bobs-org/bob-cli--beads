@@ -34,3 +34,15 @@ assemble: compose the staged ledger planner for both task states and both dispos
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5afc85a`](https://github.com/bobs-org/bob-cli/commit/5afc85ac608f25fd08cf75188879de7d188fc410) | feat(took): compose side-effect-free settle\_took for task completion | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 2026-12-17 00:11:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.1.1.4][1] | Need full bead incl decisions and notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md
+
+<!-- sase:referenced-by:end -->

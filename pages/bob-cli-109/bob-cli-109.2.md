@@ -13,7 +13,7 @@ took-flag: expose the engine as the additive -T/--took answer on one whole-item 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.1](bob-cli-109.1.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.1](bob-cli-109.1.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.3](bob-cli-109.3.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

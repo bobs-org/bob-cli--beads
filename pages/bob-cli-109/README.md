@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -29,7 +29,7 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-109.1](bob-cli-109.1.md) | bob-cli identity-scoped past record engine | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
+| [bob-cli-109.1](bob-cli-109.1.md) | bob-cli identity-scoped past record engine | ✓ closed | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -41,8 +41,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 ```mermaid
 flowchart TD
     n0["bob-cli-109: Took card: closing a planned task records its past Pomodoro [in_progress]"]
-    n1["bob-cli-109.1: bob-cli identity-scoped past record engine [in_progress]"]
-    n2["bob-cli-109.1.1: Record past Pomodoros by task identity in bob-cli [in_progress]"]
+    n1["bob-cli-109.1: bob-cli identity-scoped past record engine [closed]"]
+    n2["bob-cli-109.1.1: Record past Pomodoros by task identity in bob-cli [closed]"]
     n3["bob-cli-109.1.1.1: Recognize a single eligible planned task in staged notes [closed]"]
     n4["bob-cli-109.1.1.2: Give one completed identity a separate retirement destination [closed]"]
     n5["bob-cli-109.1.1.3: Share past placement and chronological insertion with the new row [closed]"]
@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.2/README.md) | [bob-cli-109.2](bob-cli-109.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md) | [bob-cli-109.3](bob-cli-109.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |
@@ -101,6 +101,7 @@ flowchart TD
 | bob-cli | [`fde437e`](https://github.com/bobs-org/bob-cli/commit/fde437e6f71884d1eb3f79f353c37e8fd610a064) | test(took): correct eligibility vector source line | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 18:00:28 EST |
 | bob-cli | [`cd7d3a9`](https://github.com/bobs-org/bob-cli/commit/cd7d3a9bb0a38078b8ac72c4217e5388b6423258) | fix(took): repair gate-blocking errors and fail-closed retirement gaps | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 20:29:33 EST |
 | bob-cli | [`5afc85a`](https://github.com/bobs-org/bob-cli/commit/5afc85ac608f25fd08cf75188879de7d188fc410) | feat(took): compose side-effect-free settle\_took for task completion | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 2026-12-17 00:11:55 EST |
+| bob-cli | [`81fe199`](https://github.com/bobs-org/bob-cli/commit/81fe1996cb816d1a580e5b855f3a8408fdfccf4b) | fix(native): repair took capture and record flows | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 04:00:11 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -109,7 +110,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-104.land][1] | Check whether the Took epic owns the fail-closed override change that bob-cli-104.10 made in structure.rs | 1 |
+| read-by | [agent:bob-cli-105.land][2] | Check whether the Took epic's recurring refusal should integrate with the bob-cli-105 recurrence planner | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 
 <!-- sase:referenced-by:end -->
