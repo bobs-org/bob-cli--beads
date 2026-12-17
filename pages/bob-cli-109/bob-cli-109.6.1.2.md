@@ -13,7 +13,7 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents

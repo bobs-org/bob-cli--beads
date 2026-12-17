@@ -24,10 +24,16 @@ took-card: build the Took card in bob-plugins' bob-ledger-tools as a cross-plugi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@33dd1c6`](https://github.com/bobs-org/bob-plugins/commit/33dd1c6d9d3227451e2a256122b82e16d5140787) | feat(bob-ledger-tools): add Took card answer API | [bob-cli-109.4](bob-cli-109.4.md) | 2026-12-17 10:43:51 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.4][1] | Need the phase scope, prior work notes, and design file before continuing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md
+
+<!-- sase:referenced-by:end -->
