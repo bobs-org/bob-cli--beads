@@ -15,3 +15,9 @@ gate-fixes: expect the listen Play link, skip direct third-party PDFs, resolve h
 
 - **Blocks:** [bob-cli-10a.7.3](bob-cli-10a.7.3.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 0 |

@@ -15,3 +15,9 @@ ladder-carry-fixes: fix the carry index panic, reference-style link prescan, sil
 
 - **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 0 |

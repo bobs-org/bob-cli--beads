@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/ref_pdf_local_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-10g][2] | Parent epic whose bob-ref rung and handler this follow-up extends with &page= |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_local_links.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10g/README.md
@@ -59,17 +59,31 @@ flowchart TD
     n4["bob-cli-10a.4: Carry linked files into _generated/ref-files [closed]"]
     n5["bob-cli-10a.5: Bake obsidian://bob-ref links for references [closed]"]
     n6["bob-cli-10a.6: Link audit row in bob ref doctor [closed]"]
+    n7["bob-cli-10a.7: Finish links in bob-rendered PDFs — bob-ref handler contract and link-gate, ladder, carry, and audit fixes [in_progress]"]
+    n8["bob-cli-10a.7.1: bob-ref protocol handler honors its contract (bob-plugins) [in_progress]"]
+    n9["bob-cli-10a.7.2: Link gate keeps working links and covers every bob-rendered route [in_progress]"]
+    n10["bob-cli-10a.7.3: Ladder and carry correctness and their missing tests [in_progress]"]
+    n11["bob-cli-10a.7.4: Live doctor link audit, audit tests, measured backfill proposal, and docs links [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
     n0 --> n4
     n0 --> n5
     n0 --> n6
+    n0 --> n7
+    n7 --> n8
+    n7 --> n9
+    n7 --> n10
+    n7 --> n11
     n1 -.-> n5
     n2 -.-> n3
     n3 -.-> n4
     n3 -.-> n6
     n4 -.-> n5
+    n8 -.-> n11
+    n9 -.-> n10
+    n9 -.-> n11
+    n10 -.-> n11
 ```
 
 ## Agents
@@ -82,7 +96,12 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10a.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.4/README.md) | [bob-cli-10a.4](bob-cli-10a.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.5/README.md) | [bob-cli-10a.5](bob-cli-10a.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md) | [bob-cli-10a.6](bob-cli-10a.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.land/README.md) | [bob-cli-10a](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.4/README.md) | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.land/README.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md) | [bob-cli-10a](README.md) | 1 |
 
 ## Commits
 
@@ -95,6 +114,7 @@ flowchart TD
 | bob-cli | [`cf97d27`](https://github.com/bobs-org/bob-cli/commit/cf97d27573a7a905d59bd046afc2eb0fda10c6d9) | feat(highlights): add bob-rendered PDF link audit row to bob ref doctor | [bob-cli-10a.6](bob-cli-10a.6.md) | 2026-12-16 23:04:25 EST |
 | bob-cli | [`78f810d`](https://github.com/bobs-org/bob-cli/commit/78f810dc2d10ab88a365203dce37fffc5fe45f4e) | feat(highlights): bake obsidian://bob-ref links for references | [bob-cli-10a.5](bob-cli-10a.5.md) | 2026-12-16 23:47:21 EST |
 | bob-cli | [`39a923f`](https://github.com/bobs-org/bob-cli/commit/39a923f37d9ce7dff9620e918c2e77d80bc5531e) | fix(highlights): clear clippy-gate errors in local-links carry | [bob-cli-10a](README.md) | 2026-12-17 00:35:06 EST |
+| bob-plugins | [`bob-plugins@334b6dd`](https://github.com/bobs-org/bob-plugins/commit/334b6dde1e11867c1bd48d09a1a0fc36a13972ae) | fix(navigation): honor bob-ref URI contract | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 2026-12-17 01:05:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -106,10 +126,12 @@ flowchart TD
 | read-by | [agent:bob-cli-105.land][2] | Check whether the highlights epic already knows its clippy gate errors and the bob-ref protocol test failures | 1 |
 | read-by | [agent:bob-cli-10a.3][3] | Need epic scope for phase 10a.3 | 1 |
 | read-by | [agent:bob-cli-10a.6][4] | need epic status and phase list | 1 |
+| read-by | [agent:bob-cli-10a.land][5] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.land.md
 
 <!-- sase:referenced-by:end -->

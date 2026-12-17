@@ -7,6 +7,24 @@
 **Created:** 2026-12-17 00:36:38 EST
 **Plan:** [202612/ref\_pdf\_links\_finish.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_links_finish.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/ref_pdf_links_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_links_finish.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The remaining bob-cli-10a work is done. obsidian://bob-ref links open the right reference PDF on the Mac through a handler that honors its documented contract. The post-render gate stops stripping links that work (the listen Play link, hand-written Obsidian links) and stops touching third-party PDFs, while it covers every bob-rendered route. Carry and the ladder have no panics or silent under-matches. The doctor audit reports live, uncached link health. Every bob-cli-10a phase's planned tests and docs exist.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.land/README.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 0 |
