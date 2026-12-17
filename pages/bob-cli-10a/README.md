@@ -23,12 +23,16 @@
 
 Every clickable link in a PDF that bob renders opens something useful (a vault file, a reference's PDF, a carried copy, or a web URL), anything bob cannot make open prints as plain text with a create-time warning, and bob ref doctor reports the dead links still in the existing library.
 
+## Notes
+
+[2026-12-17T00:31:17Z · bob-cli-104.land] DISCOVERED ISSUE (from bob-cli-104 landing, proposed by bob-cli-104.9 note #1): bob-plugins 62d37d52 (bob-cli-10a.1, obsidian://bob-ref handler) left two protocol-registration unit tests pinned to the old two-protocol set. On bob-plugins 104d39dd, three consecutive full npm test runs each fail scripts/test-navigation-goto-task-uri.cjs:831 'onload registers both read-only navigation protocols when available' and scripts/test-navigation-open-notes-uri.cjs:691 'onload registers bob-open-notes beside bob-goto-task': actual registration also includes 'bob-ref'. bob-cli-104.9 reproduced the same two failures on clean bob-plugins 44161457. Fix: update both assertions to the three-protocol set (or assert bob-ref separately) and rerun npm test.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10a.1](bob-cli-10a.1.md) | obsidian://bob-ref handler in bob-navigation-hotkeys | ✓ closed | small | 2026-12-16 | 1 | 1 |
-| [bob-cli-10a.2](bob-cli-10a.2.md) | Render-time link ladder for vault paths and plain-text fallbacks | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-10a.1](bob-cli-10a.1.md) | obsidian://bob-ref handler in bob-navigation-hotkeys | ✓ closed | small | 2026-12-16 | 1 | 0 |
+| [bob-cli-10a.2](bob-cli-10a.2.md) | Render-time link ladder for vault paths and plain-text fallbacks | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-10a.3](bob-cli-10a.3.md) | Post-render link gate on every bob-rendered PDF | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.4](bob-cli-10a.4.md) | Carry linked files into \_generated/ref-files | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.5](bob-cli-10a.5.md) | Bake obsidian://bob-ref links for references | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -40,7 +44,7 @@ Every clickable link in a PDF that bob renders opens something useful (a vault f
 flowchart TD
     n0["bob-cli-10a: Links in bob-rendered PDFs land or print as text [in_progress]"]
     n1["bob-cli-10a.1: obsidian://bob-ref handler in bob-navigation-hotkeys [closed]"]
-    n2["bob-cli-10a.2: Render-time link ladder for vault paths and plain-text fallbacks [in_progress]"]
+    n2["bob-cli-10a.2: Render-time link ladder for vault paths and plain-text fallbacks [closed]"]
     n3["bob-cli-10a.3: Post-render link gate on every bob-rendered PDF [in_progress]"]
     n4["bob-cli-10a.4: Carry linked files into _generated/ref-files [in_progress]"]
     n5["bob-cli-10a.5: Bake obsidian://bob-ref links for references [in_progress]"]
@@ -62,8 +66,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.2/README.md) | [bob-cli-10a.2](bob-cli-10a.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.2.md) | [bob-cli-10a.2](bob-cli-10a.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md) | [bob-cli-10a.3](bob-cli-10a.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.4/README.md) | [bob-cli-10a.4](bob-cli-10a.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.5/README.md) | [bob-cli-10a.5](bob-cli-10a.5.md) | 0 |
@@ -74,4 +78,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@62d37d5`](https://github.com/bobs-org/bob-plugins/commit/62d37d52ffa8ca64e14477fa78d0b11420c00e8c) | feat(refs): add bob-ref PDF protocol handler | [bob-cli-10a.1](bob-cli-10a.1.md) | 2026-12-16 16:15:10 EST |
+| bob-cli | [`20636e2`](https://github.com/bobs-org/bob-cli/commit/20636e2c9837cb31d1111e31d2d4151246481a96) | feat(highlights): land local file links in bob-rendered PDFs | [bob-cli-10a.2](bob-cli-10a.2.md) | 2026-12-16 19:39:42 EST |

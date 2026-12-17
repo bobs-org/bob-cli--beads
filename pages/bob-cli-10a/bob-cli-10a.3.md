@@ -13,7 +13,7 @@ gate: shared lopdf link classifier run on each fresh render before cataloging or
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10a.2](bob-cli-10a.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-10a.2](bob-cli-10a.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-10a.4](bob-cli-10a.4.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-10a.6](bob-cli-10a.6.md) ◐ · ⧖ 2026-12-16
 
