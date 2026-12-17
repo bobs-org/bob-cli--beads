@@ -13,7 +13,7 @@ link_close: cover single-target linked closes and reopens, prevent parent fallba
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

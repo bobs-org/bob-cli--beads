@@ -26,4 +26,4 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.3/README.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |

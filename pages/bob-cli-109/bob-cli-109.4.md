@@ -39,7 +39,9 @@ took-card: build the Took card in bob-plugins' bob-ledger-tools as a cross-plugi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.4][1] | Need the phase scope, prior work notes, and design file before continuing | 3 |
+| read-by | [agent:bob-cli-109.5.1.3][2] | Compare this task with the reproduced prose-field-roles failure found during Took card verification | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->

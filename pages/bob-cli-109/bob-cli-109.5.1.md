@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_ctrl_enter.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_ctrl_enter.md
 
@@ -38,7 +38,9 @@ Closing one eligible planned task asks for time before writing, records only tha
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.5.1.2][1] | Need parent epic decisions and phase notes before implementing the capture bridge | 1 |
+| read-by | [agent:bob-cli-109.5.1.3][2] | Compare this task with the reproduced prose-field-roles failure found during Took card verification | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->

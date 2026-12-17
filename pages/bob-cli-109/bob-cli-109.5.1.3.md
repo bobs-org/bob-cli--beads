@@ -20,7 +20,7 @@ settle: implement guarded saves, the ledger-only commit, strike-in-place fallbac
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -33,3 +33,15 @@ settle: implement guarded saves, the ledger-only commit, strike-in-place fallbac
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@2f10bcf`](https://github.com/bobs-org/bob-plugins/commit/2f10bcfe3ced03689ad1c38803a122c510a18220) | feat(task-status-cycler): settle completed tasks into Took ledger | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 2026-12-17 13:25:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.5.1.3][1] | Confirm phase scope and current notes before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
+
+<!-- sase:referenced-by:end -->

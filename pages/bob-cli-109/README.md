@@ -14,8 +14,9 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:f3f63ebc14ed80190c39d8fe | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -28,6 +29,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 ## Notes
 
 [2026-12-17T11:36:21Z · jh] DISCOVERED ISSUE: During bob-cli-10a report verification on clean 80b66db8, CARGO_PROFILE_DEV_DEBUG=0 cargo build --locked --offline --bin bob fails with E0560 at src/native/capture/task_complete.rs:2696–2697. The caller from a0d333ee (109.2) passes completed and link_statuses separately. TookSettleInput in src/native/capture/took/assemble.rs:107 from 81fe1996 now takes capture: &TookCaptureState. Please integrate the caller with the staged state API. This blocks even unrelated PDF renders from a fresh build.
+
+[2026-12-17T18:33:40Z · bob-cli-109.5.1.3] DISCOVERED ISSUE: On bob-plugins HEAD 2f10bcfe3ced03689ad1c38803a122c510a18220, npm test fails scripts/test-prose-field-roles.cjs. The isolated command node --test --require ./scripts/hermetic-bob-env.cjs scripts/test-prose-field-roles.cjs reproduced the same assertion twice, before and after rebase: plugins/bob-ledger-tools/src/249zc-plugin-took-card-modal.js:260 requires a bob-text role within 3 preceding lines. This file came from Took card phase bob-cli-109.4; it is not in the task-status-cycler diff and is distinct from closed Snooze report bob-cli-qu, which concerned 744-snooze-card-modal.js. Artifact: file:explicit:f3f63ebc14ed80190c39d8fe. Please add the bob-text role and rerun the isolated test plus npm test.
 
 ## Phases
 
@@ -59,7 +62,7 @@ flowchart TD
     n12["bob-cli-109.5.1.1: Expose a lossless Today snapshot and mirror Took eligibility [closed]"]
     n13["bob-cli-109.5.1.2: Connect the Took card to a capability-checked capture preview [closed]"]
     n14["bob-cli-109.5.1.3: Settle one closed identity safely and support same-day take-back [closed]"]
-    n15["bob-cli-109.5.1.4: Integrate Ctrl+Enter on task rows with walk and successor ordering [in_progress]"]
+    n15["bob-cli-109.5.1.4: Integrate Ctrl+Enter on task rows with walk and successor ordering [closed]"]
     n16["bob-cli-109.5.1.5: Handle selected Task Links and verify the complete gesture [in_progress]"]
     n17["bob-cli-109.6: Bob Mac Capture Took step [in_progress]"]
     n18["bob-cli-109.6.1: Ask how long a planned task took in Bob Mac Capture [in_progress]"]
@@ -124,13 +127,13 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.land/README.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.3/README.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.4/README.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 0 |
@@ -154,6 +157,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@101f5e4`](https://github.com/bobs-org/bob-plugins/commit/101f5e434686f78cc5a2649662e678c765c4f7de) | feat(took): snapshot Today and mirror check\_eligibility in the cycler | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 2026-12-17 11:25:32 EST |
 | bob-plugins | [`bob-plugins@ccff897`](https://github.com/bobs-org/bob-plugins/commit/ccff8977da1e771daac43d8123b8e5ab932ce896) | feat(took): add capability-checked capture preview bridge | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 2026-12-17 12:07:55 EST |
 | bob-plugins | [`bob-plugins@2f10bcf`](https://github.com/bobs-org/bob-plugins/commit/2f10bcfe3ced03689ad1c38803a122c510a18220) | feat(task-status-cycler): settle completed tasks into Took ledger | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 2026-12-17 13:25:32 EST |
+| bob-plugins | [`bob-plugins@4f18f0a`](https://github.com/bobs-org/bob-plugins/commit/4f18f0a7324aaa7c6cc29caa8bc20dcc20eda8c1) | feat(task-status-cycler): route Ctrl+Enter through Took lifecycle | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 2026-12-17 14:10:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -164,11 +168,13 @@ flowchart TD
 | read-by | [agent:bob-cli-104.land][1] | Check whether the Took epic owns the fail-closed override change that bob-cli-104.10 made in structure.rs | 1 |
 | read-by | [agent:bob-cli-105.land][2] | Check whether the Took epic's recurring refusal should integrate with the bob-cli-105 recurrence planner | 1 |
 | read-by | [agent:bob-cli-109.1.1.land--5][3] | Final check that the outer Took epic remains open | 3 |
-| read-by | [agent:jh][4] | Check active responsibility for the TookSettleInput build failure | 1 |
+| read-by | [agent:bob-cli-109.5.1.3][4] | Compare this task with the reproduced prose-field-roles failure found during Took card verification | 1 |
+| read-by | [agent:jh][5] | Check active responsibility for the TookSettleInput build failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
 
 <!-- sase:referenced-by:end -->
