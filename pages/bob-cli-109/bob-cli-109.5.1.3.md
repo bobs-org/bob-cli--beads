@@ -26,13 +26,7 @@ settle: implement guarded saves, the ledger-only commit, strike-in-place fallbac
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@2f10bcf`](https://github.com/bobs-org/bob-plugins/commit/2f10bcfe3ced03689ad1c38803a122c510a18220) | feat(task-status-cycler): settle completed tasks into Took ledger | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 2026-12-17 13:25:32 EST |
+| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

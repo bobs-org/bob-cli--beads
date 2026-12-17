@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-109.6.1](bob-cli-109.6.1.md) / bob-cli-109.6.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) · **Assignee:** `bob-cli-109.6.1.2` · **Size:** medium
-**Created:** 2026-12-17 10:05:49 EST
+**Created:** 2026-12-17 10:05:49 EST · **Closed:** 2026-12-17 15:48:08 EST
 **Plan:** [202612/mac\_took\_step.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md)
 
 ## Description
@@ -43,6 +43,10 @@ PROPOSED FOLLOW-UP: separated-suffix hosted tests fail on hosted macos-26 — Ca
 
 [2026-12-17T20:01:06Z · bob-cli-109.6.1.2] Reviewed landed db82e77f and corrected same-digit confirmation, native editing and hardware arrows, fixed-height layout, accessibility radio groups/announcement, and actual ghost animation with neighbour colours. git diff --check and strict swift format lint + parse on all nine changed files passed on both hosts. Athena just portable-check PASSED (3473 tests, 1 unrelated skip, 0 failures, all 47 CaptureTook* passed). Mac Swift 6.3.2 type-checked the changed app and test files using swiftc with testable modules and Scripts/typecheck/XCTest.swift. Removed both scratch copies. Full Mac scratch bundle, just typecheck-tests and linked Scripts/macos-ci-check to follow.
 
+[2026-12-17T20:47:51Z · bob-cli-109.6.1.2--1] PROPOSED FOLLOW-UP: Fix the two existing macOS editor failures for separated title suffixes — snapshot 26e17addda53d09fe90d7f149fe5cee385e81ced https://github.com/bobs-org/bob-mac-capture/actions/runs/50147962729 reproduced all six XCTest assertion messages exactly after removing runner paths and timestamps. Compared with clean db82e77f https://github.com/bobs-org/bob-mac-capture/actions/runs/50137324501 and 441d8812 https://github.com/bobs-org/bob-mac-capture/actions/runs/50119161365. CaptureHashAliasTests.swift:327/329/330/332 times out and leaves the backslash unchanged. CaptureTypeExpansionHostedTests.swift:316/317 removes the f from #f stranded and puts the caret at 1 instead of 2. No other failures or matching task bead found. No retry or live model changes.
+
+[2026-12-17T20:48:08Z · bob-cli-109.6.1.2--1] Verified the nine standalone Took files on db82e77f. Return cannot bypass digit warnings for trims or annotated gaps. Covered native editing, hardware arrows, fixed height, accessibility and ribbon motion. git diff --check, strict formatting, parsing and portable-check passed (3,473 tests, one unrelated skip, 47 Took tests passed). Scratch Mac Scripts/bundle.sh and just typecheck-tests passed for BobMacCaptureTests, BobMacCaptureInstallHelperTests, CaptureCoreTests and RefsCoreTests. Scratch removed. Linked tree matches Scripts/macos-ci-check snapshot 26e17addda53d09fe90d7f149fe5cee385e81ced https://github.com/bobs-org/bob-mac-capture/actions/runs/50147962729. Setup, checkout, script checks, toolchain, formatting and Build passed. All six Took suites passed. Test ran 6,537 tests with one skip and only the six known assertion failures in two editor tests, identical to clean runs 50137324501 and 50119161365, recorded for follow-up. Render fixture and hang sample uploads, post-checkout and completion passed. Bundle, plist/signature, launch smoke, launch diagnostics upload and install/reinstall skipped after Test. No epic symbols remain.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
@@ -52,7 +56,14 @@ PROPOSED FOLLOW-UP: separated-suffix hosted tests fail on hosted macos-26 — Ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@db82e77`](https://github.com/bobs-org/bob-mac-capture/commit/db82e77f51d650649d56f4fcc48df2781b7390f9) | feat(capture): add standalone Took card and keyboard interaction | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 14:22:35 EST |
+| bob-mac-capture | [`bob-mac-capture@f5d357d`](https://github.com/bobs-org/bob-mac-capture/commit/f5d357d01923d0a5be2584b0a58d3ca343c27d38) | fix(capture): require the same digit to confirm Took warnings | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 15:48:50 EST |
 
 <!-- sase:referenced-by:start -->
 

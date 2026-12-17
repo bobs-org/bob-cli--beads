@@ -13,7 +13,7 @@ panel: activate the preview and modal step together, test through the hosted pan
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
