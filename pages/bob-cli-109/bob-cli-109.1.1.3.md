@@ -11,6 +11,10 @@
 
 placement: share past preflight, overlap checks, trims and filing for one parsed member. Pin ordinary x= behavior and clock boundaries in tests.
 
+## Notes
+
+[2026-12-17T00:19:18Z · bob-cli-109.1.1.3--1] Lib tests still unverified: bob_cli(test) SIGTERM by earlyoom while sibling rustc ran. Deps are cached in this workspace CARGO_TARGET_DIR. Retry waits for rustc=0 and MemAvailable>16Gi, then CARGO_BUILD_JOBS=1 cargo test --lib native::capture::pomodoro_past.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) ◐ · ⧖ 2026-12-16
