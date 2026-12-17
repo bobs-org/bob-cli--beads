@@ -25,7 +25,7 @@ acceptance: Add a repeatable scratch-vault acceptance case and verify the integr
 
 - **Depends on:** [bob-cli-10k.4](bob-cli-10k.4.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-10k.6](bob-cli-10k.6.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10k.8](bob-cli-10k.8.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.8](bob-cli-10k.8.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
