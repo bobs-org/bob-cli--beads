@@ -23,13 +23,7 @@ bob-ref-uri: add a read-only bob-ref protocol handler in bob-plugins that resolv
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@62d37d5`](https://github.com/bobs-org/bob-plugins/commit/62d37d52ffa8ca64e14477fa78d0b11420c00e8c) | feat(refs): add bob-ref PDF protocol handler | [bob-cli-10a.1](bob-cli-10a.1.md) | 2026-12-16 16:15:10 EST |
+| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

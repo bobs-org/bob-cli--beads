@@ -13,8 +13,8 @@ audit-and-docs: re-classify vault-dependent link classes on every doctor run, ad
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10a.7.1](bob-cli-10a.7.1.md) ◐ · ⧖ 2026-12-17
-- **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10a.7.1](bob-cli-10a.7.1.md) ✓ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-10a.7.3](bob-cli-10a.7.3.md) ◐ · ⧖ 2026-12-17
 
 ## Agents

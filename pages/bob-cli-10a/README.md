@@ -41,7 +41,7 @@ Every clickable link in a PDF that bob renders opens something useful (a vault f
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10a.1](bob-cli-10a.1.md) | obsidian://bob-ref handler in bob-navigation-hotkeys | ✓ closed | small | 2026-12-16 | 1 | 1 |
+| [bob-cli-10a.1](bob-cli-10a.1.md) | obsidian://bob-ref handler in bob-navigation-hotkeys | ✓ closed | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.2](bob-cli-10a.2.md) | Render-time link ladder for vault paths and plain-text fallbacks | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-10a.3](bob-cli-10a.3.md) | Post-render link gate on every bob-rendered PDF | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-10a.4](bob-cli-10a.4.md) | Carry linked files into \_generated/ref-files | ✓ closed | medium | 2026-12-16 | 1 | 1 |
@@ -60,8 +60,8 @@ flowchart TD
     n5["bob-cli-10a.5: Bake obsidian://bob-ref links for references [closed]"]
     n6["bob-cli-10a.6: Link audit row in bob ref doctor [closed]"]
     n7["bob-cli-10a.7: Finish links in bob-rendered PDFs — bob-ref handler contract and link-gate, ladder, carry, and audit fixes [in_progress]"]
-    n8["bob-cli-10a.7.1: bob-ref protocol handler honors its contract (bob-plugins) [in_progress]"]
-    n9["bob-cli-10a.7.2: Link gate keeps working links and covers every bob-rendered route [in_progress]"]
+    n8["bob-cli-10a.7.1: bob-ref protocol handler honors its contract (bob-plugins) [closed]"]
+    n9["bob-cli-10a.7.2: Link gate keeps working links and covers every bob-rendered route [closed]"]
     n10["bob-cli-10a.7.3: Ladder and carry correctness and their missing tests [in_progress]"]
     n11["bob-cli-10a.7.4: Live doctor link audit, audit tests, measured backfill proposal, and docs links [in_progress]"]
     n0 --> n1
@@ -90,14 +90,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.2.md) | [bob-cli-10a.2](bob-cli-10a.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md) | [bob-cli-10a.3](bob-cli-10a.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.4/README.md) | [bob-cli-10a.4](bob-cli-10a.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.5/README.md) | [bob-cli-10a.5](bob-cli-10a.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md) | [bob-cli-10a.6](bob-cli-10a.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.2/README.md) | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.7.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.3/README.md) | [bob-cli-10a.7.3](bob-cli-10a.7.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.7.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.4/README.md) | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.7.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.land/README.md) | [bob-cli-10a.7](bob-cli-10a.7.md) | 0 |
@@ -107,14 +107,13 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@62d37d5`](https://github.com/bobs-org/bob-plugins/commit/62d37d52ffa8ca64e14477fa78d0b11420c00e8c) | feat(refs): add bob-ref PDF protocol handler | [bob-cli-10a.1](bob-cli-10a.1.md) | 2026-12-16 16:15:10 EST |
 | bob-cli | [`20636e2`](https://github.com/bobs-org/bob-cli/commit/20636e2c9837cb31d1111e31d2d4151246481a96) | feat(highlights): land local file links in bob-rendered PDFs | [bob-cli-10a.2](bob-cli-10a.2.md) | 2026-12-16 19:39:42 EST |
 | bob-cli | [`d3c35da`](https://github.com/bobs-org/bob-cli/commit/d3c35da9abf581ba7c4b5d35169686d970446e1e) | feat(highlights): post-render link gate on every bob-rendered PDF | [bob-cli-10a.3](bob-cli-10a.3.md) | 2026-12-16 22:07:51 EST |
 | bob-cli | [`fce3c56`](https://github.com/bobs-org/bob-cli/commit/fce3c56bfdc7f0f0aa2142070b12181c3a2e8b0a) | feat(highlights): carry linked files into reference storage | [bob-cli-10a.4](bob-cli-10a.4.md) | 2026-12-16 23:02:43 EST |
 | bob-cli | [`cf97d27`](https://github.com/bobs-org/bob-cli/commit/cf97d27573a7a905d59bd046afc2eb0fda10c6d9) | feat(highlights): add bob-rendered PDF link audit row to bob ref doctor | [bob-cli-10a.6](bob-cli-10a.6.md) | 2026-12-16 23:04:25 EST |
 | bob-cli | [`78f810d`](https://github.com/bobs-org/bob-cli/commit/78f810dc2d10ab88a365203dce37fffc5fe45f4e) | feat(highlights): bake obsidian://bob-ref links for references | [bob-cli-10a.5](bob-cli-10a.5.md) | 2026-12-16 23:47:21 EST |
 | bob-cli | [`39a923f`](https://github.com/bobs-org/bob-cli/commit/39a923f37d9ce7dff9620e918c2e77d80bc5531e) | fix(highlights): clear clippy-gate errors in local-links carry | [bob-cli-10a](README.md) | 2026-12-17 00:35:06 EST |
-| bob-plugins | [`bob-plugins@334b6dd`](https://github.com/bobs-org/bob-plugins/commit/334b6dde1e11867c1bd48d09a1a0fc36a13972ae) | fix(navigation): honor bob-ref URI contract | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 2026-12-17 01:05:31 EST |
+| bob-cli | [`d470fed`](https://github.com/bobs-org/bob-cli/commit/d470fed8dd3bee2b05ea7a10c618e49a7fc13c4c) | fix(highlights): keep working PDF links and gate every bob-rendered route | [bob-cli-10a.7.2](bob-cli-10a.7.2.md) | 2026-12-17 01:38:16 EST |
 
 <!-- sase:referenced-by:start -->
 

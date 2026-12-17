@@ -13,7 +13,7 @@ ladder-carry-fixes: fix the carry index panic, reference-style link prescan, sil
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10a.7.2](bob-cli-10a.7.2.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-10a.7.4](bob-cli-10a.7.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
