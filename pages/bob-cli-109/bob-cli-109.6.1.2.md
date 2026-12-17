@@ -11,6 +11,10 @@
 
 card: implement the standalone selection state, key mapping, raw editor, accessible card and reusable ribbon with fixture and interaction tests. Run the shared Swift and exact-SHA gates.
 
+## Notes
+
+[2026-12-17T16:27:19Z · bob-cli-109.6.1.2] Athena CaptureTook* 45/45 green; Mac scratch bundle + typecheck-tests PASS (BobMacCaptureTests, BobMacCaptureInstallHelperTests, CaptureCoreTests, RefsCoreTests). epic-symbols clean. Starting Scripts/macos-ci-check before close.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
@@ -20,4 +24,4 @@ card: implement the standalone selection state, key mapping, raw editor, accessi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.2/README.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
