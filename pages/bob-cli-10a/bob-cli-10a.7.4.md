@@ -7,6 +7,20 @@
 **Created:** 2026-12-17 00:36:40 EST · **Closed:** 2026-12-17 03:48:38 EST
 **Plan:** [202612/ref\_pdf\_links\_finish.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_links_finish.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-10j][1] | Audit counts, cold and warm timing and proposal for this separate repair |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10j/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 audit-and-docs: re-classify vault-dependent link classes on every doctor run, add the missing audit fixtures, measure the real library read-only, propose the relink backfill with counts, and link the plugin bob-ref-uri doc.
@@ -36,3 +50,15 @@ audit-and-docs: re-classify vault-dependent link classes on every doctor run, ad
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a680456`](https://github.com/bobs-org/bob-cli/commit/a680456ef8e537064363ea3cf3f278c5950ea008) | fix(highlights-ref): reclassify vault-dependent doctor PDF links live | [bob-cli-10a.7.4](bob-cli-10a.7.4.md) | 2026-12-17 04:20:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.7.4--1][1] | Confirm phase status before host-completion recovery submit | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.7.4.md
+
+<!-- sase:referenced-by:end -->

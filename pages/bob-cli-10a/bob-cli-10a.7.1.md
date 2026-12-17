@@ -25,7 +25,13 @@ bob-ref-handler: rewrite openBobRefUri to resolve src through source_markdown, v
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.7.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.7.1/README.md) | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@334b6dd`](https://github.com/bobs-org/bob-plugins/commit/334b6dde1e11867c1bd48d09a1a0fc36a13972ae) | fix(navigation): honor bob-ref URI contract | [bob-cli-10a.7.1](bob-cli-10a.7.1.md) | 2026-12-17 01:05:31 EST |
 
 <!-- sase:referenced-by:start -->
 
