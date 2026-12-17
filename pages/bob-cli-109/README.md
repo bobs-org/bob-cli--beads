@@ -131,7 +131,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
@@ -164,6 +164,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@92f3a5e`](https://github.com/bobs-org/bob-plugins/commit/92f3a5e89284aea32895085533e61003c84fc58e) | feat(task-status-cycler): handle Took on selected Task Links | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:55 EST |
 | bob-plugins | [`bob-plugins@b44661e`](https://github.com/bobs-org/bob-plugins/commit/b44661ec945db389c91e0107d18701e0e7b8d96f) | fix(task-status-cycler): accept unnamed Took receipts | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:10:42 EST |
 | bob-plugins | [`bob-plugins@e916023`](https://github.com/bobs-org/bob-plugins/commit/e91602321613e7e1eea8a2da589e8ef7318ea03e) | fix(task-status-cycler): resolve desktop bob for Took previews and commits | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:27:43 EST |
+| bob-cli--plans | [`bob-cli--plans@1ae5a04`](https://github.com/bobs-org/bob-cli--plans/commit/1ae5a0473c37fdc0ea6007ce947bcf87aaa12eab) | docs(plans): mark the Took Ctrl+Enter epic done | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:28:21 EST |
 
 <!-- sase:referenced-by:start -->
 

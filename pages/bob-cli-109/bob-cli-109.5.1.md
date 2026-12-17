@@ -35,7 +35,7 @@ Closing one eligible planned task asks for time before writing, records only tha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 3 |
 
 ## Commits
 
@@ -43,6 +43,7 @@ Closing one eligible planned task asks for time before writing, records only tha
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b44661e`](https://github.com/bobs-org/bob-plugins/commit/b44661ec945db389c91e0107d18701e0e7b8d96f) | fix(task-status-cycler): accept unnamed Took receipts | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:10:42 EST |
 | bob-plugins | [`bob-plugins@e916023`](https://github.com/bobs-org/bob-plugins/commit/e91602321613e7e1eea8a2da589e8ef7318ea03e) | fix(task-status-cycler): resolve desktop bob for Took previews and commits | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:27:43 EST |
+| bob-cli--plans | [`bob-cli--plans@1ae5a04`](https://github.com/bobs-org/bob-cli--plans/commit/1ae5a0473c37fdc0ea6007ce947bcf87aaa12eab) | docs(plans): mark the Took Ctrl+Enter epic done | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:28:21 EST |
 
 <!-- sase:referenced-by:start -->
 
