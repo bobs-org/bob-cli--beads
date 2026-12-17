@@ -145,7 +145,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-105.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.7/README.md) | [bob-cli-105.7](bob-cli-105.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-105.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.8/README.md) | [bob-cli-105.8](bob-cli-105.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-105.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.9/README.md) | [bob-cli-105.9](bob-cli-105.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-105.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md) | [bob-cli-105](README.md) | 2 |
 
 ## Commits
 
@@ -169,6 +169,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@bff5d71`](https://github.com/bobs-org/bob-plugins/commit/bff5d71ed0483672d675754872fc39b56bdefc94) | feat(nav): add Task Card Repeat stage with live preview and skip missed runs | [bob-cli-105.12](bob-cli-105.12.md) | 2026-12-16 22:05:31 EST |
 | bob-cli | [`d7a2059`](https://github.com/bobs-org/bob-cli/commit/d7a2059d9774dd075f27e5f7d55803e914fd850c) | feat(recurring): finish recurring task completion phase | [bob-cli-105.13](bob-cli-105.13.md) | 2026-12-16 23:06:42 EST |
 | bob-cli | [`45f4f4f`](https://github.com/bobs-org/bob-cli/commit/45f4f4f3c717f94b956f141b8e6d5bf17242356a) | fix(recurring)!: land the recurring task epic and align its refusal code | [bob-cli-105](README.md) | 2026-12-17 00:14:05 EST |
+| bob-plugins | [`bob-plugins@3574237`](https://github.com/bobs-org/bob-plugins/commit/357423763de2d0d624e78fe8ccdca2c8fb7dbc68) | fix(recurring): land recurring task tests, nav budget, and refusal copy | [bob-cli-105](README.md) | 2026-12-17 00:14:43 EST |
 
 <!-- sase:referenced-by:start -->
 
