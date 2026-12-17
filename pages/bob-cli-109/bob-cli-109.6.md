@@ -11,6 +11,12 @@
 
 took-mac: add the preview row, the in-panel Took step before successor offers, the past_record capability gate, and the single -T submit to bob-mac-capture, with protocol docs, a preview-lane bench, and the exact-SHA macOS CI run watched to green.
 
+## Notes
+
+[2026-12-17T15:04:00Z · bob-cli-109.6] PROPOSED FOLLOW-UP: Restore Gap Note offers after a standalone Took record — at bob-cli 6b290975, src/native/capture/task_complete.rs sets took and leaves pomodoro_start, pomodoro_close and pomodoro_past empty. Those are the only fields gap_note.rs::gestures_from_items reads, so offer_from_batch exits before checking the bracketed gap. Cover an eligible -T record after a noteworthy gap and ensure -T 0 stays silent per the parent design §§5.4 and 6.2.
+
+[2026-12-17T15:05:47Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent bob-cli-109.6--plan)
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ✓ · ⧖ 2026-12-16
@@ -19,4 +25,4 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6/README.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |

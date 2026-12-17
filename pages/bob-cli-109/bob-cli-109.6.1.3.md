@@ -15,3 +15,9 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.3/README.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 0 |

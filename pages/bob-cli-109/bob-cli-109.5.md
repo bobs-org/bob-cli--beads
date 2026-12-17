@@ -17,7 +17,7 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-109.4](bob-cli-109.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.4](bob-cli-109.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

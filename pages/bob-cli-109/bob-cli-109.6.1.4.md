@@ -15,3 +15,9 @@ panel: activate the preview and modal step together, test through the hosted pan
 
 - **Depends on:** [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) ◐ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.4/README.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 0 |

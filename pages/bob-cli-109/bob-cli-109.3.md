@@ -18,7 +18,7 @@ took-offer: add the additive past_record object to !note:id dry runs (capability
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.2](bob-cli-109.2.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [bob-cli-109.4](bob-cli-109.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-109.4](bob-cli-109.4.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-109.6](bob-cli-109.6.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
@@ -32,3 +32,15 @@ took-offer: add the additive past_record object to !note:id dry runs (capability
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6b29097`](https://github.com/bobs-org/bob-cli/commit/6b290975028ed385a898778498b9b2692cb880e9) | feat(capture): add past\_record offer for dry-run whole-item closes | [bob-cli-109.3](bob-cli-109.3.md) | 2026-12-17 09:54:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.3][1] | Need phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md
+
+<!-- sase:referenced-by:end -->
