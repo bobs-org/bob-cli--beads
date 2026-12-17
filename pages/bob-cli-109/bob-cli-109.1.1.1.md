@@ -37,6 +37,7 @@ eligibility: implement the Took predicate, effective type and clock lookup, and 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.1.1.1--1][1] | Need the phase scope, notes, and design file before resuming the monitored verification | 1 |
 | read-by | [agent:bob-cli-109.1.1.1--2][1] | Review the assigned phase scope and lifecycle details before finishing its verification | 1 |
+| read-by | [agent:bob-cli-109.1.1.1--4][1] | Confirm the epic contract and remaining symbol entries before phase closure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md
 

@@ -14,7 +14,7 @@ assemble: compose the staged ledger planner for both task states and both dispos
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) ◐ · ⧖ 2026-12-16
-- **Depends on:** [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

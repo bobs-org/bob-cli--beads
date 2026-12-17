@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
 <!-- sase:links:end -->
@@ -42,7 +44,7 @@ flowchart TD
     n1["bob-cli-109.1: bob-cli identity-scoped past record engine [in_progress]"]
     n2["bob-cli-109.1.1: Record past Pomodoros by task identity in bob-cli [in_progress]"]
     n3["bob-cli-109.1.1.1: Recognize a single eligible planned task in staged notes [in_progress]"]
-    n4["bob-cli-109.1.1.2: Give one completed identity a separate retirement destination [in_progress]"]
+    n4["bob-cli-109.1.1.2: Give one completed identity a separate retirement destination [closed]"]
     n5["bob-cli-109.1.1.3: Share past placement and chronological insertion with the new row [in_progress]"]
     n6["bob-cli-109.1.1.4: Compose and verify the identity-scoped Took planner [in_progress]"]
     n7["bob-cli-109.2: bob capture -T/--took answer flag [in_progress]"]
@@ -77,7 +79,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-109.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.md) | [bob-cli-109.1](bob-cli-109.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.1.md) | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 3 |
-| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.1.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.2.md) | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.1.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.3.md) | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.1.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.4/README.md) | [bob-cli-109.1.1.4](bob-cli-109.1.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 0 |
@@ -97,3 +99,16 @@ flowchart TD
 | bob-cli | [`0d219e4`](https://github.com/bobs-org/bob-cli/commit/0d219e49b6215e559d6a358d3d78aedf09bb2406) | fix(took): preserve identity fixtures during vector setup | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 16:59:18 EST |
 | bob-cli | [`db7e061`](https://github.com/bobs-org/bob-cli/commit/db7e061e86013323c70c7e0d8b0467f65f471ab4) | feat(capture): share past placement planner, trims, and chronological insert | [bob-cli-109.1.1.3](bob-cli-109.1.1.3.md) | 2026-12-16 17:47:52 EST |
 | bob-cli | [`fde437e`](https://github.com/bobs-org/bob-cli/commit/fde437e6f71884d1eb3f79f353c37e8fd610a064) | test(took): correct eligibility vector source line | [bob-cli-109.1.1.1](bob-cli-109.1.1.1.md) | 2026-12-16 18:00:28 EST |
+| bob-cli | [`cd7d3a9`](https://github.com/bobs-org/bob-cli/commit/cd7d3a9bb0a38078b8ac72c4217e5388b6423258) | fix(took): repair gate-blocking errors and fail-closed retirement gaps | [bob-cli-109.1.1.2](bob-cli-109.1.1.2.md) | 2026-12-16 20:29:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.land][1] | Check whether the Took epic owns the fail-closed override change that bob-cli-104.10 made in structure.rs | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
+
+<!-- sase:referenced-by:end -->
