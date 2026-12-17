@@ -13,7 +13,7 @@ carry: rung 5 write-once copies of linked outside-vault files plus one hop of im
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10a.3](bob-cli-10a.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-10a.3](bob-cli-10a.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [bob-cli-10a.5](bob-cli-10a.5.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

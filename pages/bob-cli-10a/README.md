@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ref_pdf_local_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ref_pdf_local_links.md
 
 <!-- sase:links:end -->
@@ -33,7 +35,7 @@ Every clickable link in a PDF that bob renders opens something useful (a vault f
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10a.1](bob-cli-10a.1.md) | obsidian://bob-ref handler in bob-navigation-hotkeys | ✓ closed | small | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.2](bob-cli-10a.2.md) | Render-time link ladder for vault paths and plain-text fallbacks | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-10a.3](bob-cli-10a.3.md) | Post-render link gate on every bob-rendered PDF | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-10a.3](bob-cli-10a.3.md) | Post-render link gate on every bob-rendered PDF | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-10a.4](bob-cli-10a.4.md) | Carry linked files into \_generated/ref-files | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.5](bob-cli-10a.5.md) | Bake obsidian://bob-ref links for references | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [bob-cli-10a.6](bob-cli-10a.6.md) | Link audit row in bob ref doctor | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
@@ -45,7 +47,7 @@ flowchart TD
     n0["bob-cli-10a: Links in bob-rendered PDFs land or print as text [in_progress]"]
     n1["bob-cli-10a.1: obsidian://bob-ref handler in bob-navigation-hotkeys [closed]"]
     n2["bob-cli-10a.2: Render-time link ladder for vault paths and plain-text fallbacks [closed]"]
-    n3["bob-cli-10a.3: Post-render link gate on every bob-rendered PDF [in_progress]"]
+    n3["bob-cli-10a.3: Post-render link gate on every bob-rendered PDF [closed]"]
     n4["bob-cli-10a.4: Carry linked files into _generated/ref-files [in_progress]"]
     n5["bob-cli-10a.5: Bake obsidian://bob-ref links for references [in_progress]"]
     n6["bob-cli-10a.6: Link audit row in bob ref doctor [in_progress]"]
@@ -68,7 +70,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10a.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.1/README.md) | [bob-cli-10a.1](bob-cli-10a.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.2.md) | [bob-cli-10a.2](bob-cli-10a.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md) | [bob-cli-10a.3](bob-cli-10a.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10a.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.3/README.md) | [bob-cli-10a.3](bob-cli-10a.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10a.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.4/README.md) | [bob-cli-10a.4](bob-cli-10a.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.5/README.md) | [bob-cli-10a.5](bob-cli-10a.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10a.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10a.6/README.md) | [bob-cli-10a.6](bob-cli-10a.6.md) | 0 |
@@ -79,3 +81,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`20636e2`](https://github.com/bobs-org/bob-cli/commit/20636e2c9837cb31d1111e31d2d4151246481a96) | feat(highlights): land local file links in bob-rendered PDFs | [bob-cli-10a.2](bob-cli-10a.2.md) | 2026-12-16 19:39:42 EST |
+| bob-cli | [`d3c35da`](https://github.com/bobs-org/bob-cli/commit/d3c35da9abf581ba7c4b5d35169686d970446e1e) | feat(highlights): post-render link gate on every bob-rendered PDF | [bob-cli-10a.3](bob-cli-10a.3.md) | 2026-12-16 22:07:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-104.land][1] | Protocol-registration test failures trace to bob-cli-10a.1 commit 62d37d52; confirm epic scope before recording a DISCOVERED ISSUE | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
+
+<!-- sase:referenced-by:end -->

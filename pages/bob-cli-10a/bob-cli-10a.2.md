@@ -19,7 +19,7 @@ ladder: collect, resolve-in-Rust, and swap local links before code_catalog (rung
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10a.3](bob-cli-10a.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [bob-cli-10a.3](bob-cli-10a.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -32,3 +32,15 @@ ladder: collect, resolve-in-Rust, and swap local links before code_catalog (rung
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`20636e2`](https://github.com/bobs-org/bob-cli/commit/20636e2c9837cb31d1111e31d2d4151246481a96) | feat(highlights): land local file links in bob-rendered PDFs | [bob-cli-10a.2](bob-cli-10a.2.md) | 2026-12-16 19:39:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10a.2--2][1] | Confirm bead completeness before host commit and close | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10a.2.md
+
+<!-- sase:referenced-by:end -->

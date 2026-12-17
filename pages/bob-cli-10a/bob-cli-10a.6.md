@@ -13,7 +13,7 @@ audit: read-only pdf links doctor row classifying every bob-rendered reference P
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10a.3](bob-cli-10a.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [bob-cli-10a.3](bob-cli-10a.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
