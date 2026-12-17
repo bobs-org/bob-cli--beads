@@ -19,7 +19,7 @@ hook: Unify the chezmoi adapter's create arguments and handle missing metadata a
 
 - **Depends on:** [bob-cli-10k.2](bob-cli-10k.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [bob-cli-10k.5](bob-cli-10k.5.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-10k.7](bob-cli-10k.7.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-10k.7](bob-cli-10k.7.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -32,3 +32,15 @@ hook: Unify the chezmoi adapter's create arguments and handle missing metadata a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@3e4c193`](https://github.com/bbugyi200/dotfiles/commit/3e4c193f8eae3968dadcbf084aa58b9cddb14552) | feat(capture): credit synthesis lead in research hook | [bob-cli-10k.6](bob-cli-10k.6.md) | 2026-12-17 15:13:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10k.6][1] | Need bead notes and prior work state | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10k.6/README.md
+
+<!-- sase:referenced-by:end -->

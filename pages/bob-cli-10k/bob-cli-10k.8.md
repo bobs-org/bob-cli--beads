@@ -13,7 +13,7 @@ mac: Add JSON compatibility fixtures and, by default, implement and test the Mac
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10k.7](bob-cli-10k.7.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [bob-cli-10k.7](bob-cli-10k.7.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
