@@ -42,7 +42,7 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 | [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-109.5](bob-cli-109.5.md) | task-status-cycler Ctrl+Enter integration | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
+| [bob-cli-109.5](bob-cli-109.5.md) | task-status-cycler Ctrl+Enter integration | ✓ closed | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.6](bob-cli-109.6.md) | Bob Mac Capture Took step | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 
 ## Lineage
@@ -59,8 +59,8 @@ flowchart TD
     n7["bob-cli-109.2: bob capture -T/--took answer flag [closed]"]
     n8["bob-cli-109.3: past_record dry-run offer table [closed]"]
     n9["bob-cli-109.4: bob-ledger-tools Took card component [closed]"]
-    n10["bob-cli-109.5: task-status-cycler Ctrl+Enter integration [in_progress]"]
-    n11["bob-cli-109.5.1: Wire the Took card into Obsidian Ctrl+Enter [in_progress]"]
+    n10["bob-cli-109.5: task-status-cycler Ctrl+Enter integration [closed]"]
+    n11["bob-cli-109.5.1: Wire the Took card into Obsidian Ctrl+Enter [closed]"]
     n12["bob-cli-109.5.1.1: Expose a lossless Today snapshot and mirror Took eligibility [closed]"]
     n13["bob-cli-109.5.1.2: Connect the Took card to a capability-checked capture preview [closed]"]
     n14["bob-cli-109.5.1.3: Settle one closed identity safely and support same-day take-back [closed]"]
@@ -131,7 +131,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 0 |
@@ -163,6 +163,7 @@ flowchart TD
 | bob-cli | [`cf0d0b1`](https://github.com/bobs-org/bob-cli/commit/cf0d0b16542cc9b159ac9f563c51ba865843dd0d) | fix(capture): track the new Took block when moving child notes | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:01 EST |
 | bob-plugins | [`bob-plugins@92f3a5e`](https://github.com/bobs-org/bob-plugins/commit/92f3a5e89284aea32895085533e61003c84fc58e) | feat(task-status-cycler): handle Took on selected Task Links | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:55 EST |
 | bob-plugins | [`bob-plugins@b44661e`](https://github.com/bobs-org/bob-plugins/commit/b44661ec945db389c91e0107d18701e0e7b8d96f) | fix(task-status-cycler): accept unnamed Took receipts | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:10:42 EST |
+| bob-plugins | [`bob-plugins@e916023`](https://github.com/bobs-org/bob-plugins/commit/e91602321613e7e1eea8a2da589e8ef7318ea03e) | fix(task-status-cycler): resolve desktop bob for Took previews and commits | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:27:43 EST |
 
 <!-- sase:referenced-by:start -->
 

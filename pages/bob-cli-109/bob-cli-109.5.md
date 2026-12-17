@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-109](README.md) / bob-cli-109.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9k.plan.md) · **Assignee:** `bob-cli-109.5` · **Size:** large
-**Created:** 2026-12-16 15:56:07 EST
+**Created:** 2026-12-16 15:56:07 EST · **Closed:** 2026-12-17 15:26:03 EST
 **Plan:** [202612/took\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md)
 
 ## Description
@@ -18,6 +18,8 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 [2026-12-17T15:49:25Z · bob-cli-109.5] PROPOSED FOLLOW-UP: Restore standalone Took Gap Note offers in bob-cli (same issue as bob-cli-109.6 note 1) — at 6b290975 task_complete.rs builds already_done with took but no pomodoro_start/close/past, so gap_note.rs::gestures_from_items skips it. Test a Done-today -T record after a noteworthy gap and silent -T 0. Obsidian must use only the returned gap_note.offer.
 
 [2026-12-17T15:54:06Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent bob-cli-109.5--plan)
+
+[2026-12-17T20:26:45Z · bob-cli-109.5.1.land--esc_abae2c0b] Verified took_card §§5, 6.1, 6.3 and 7.5 through the five children of 109.5.1 and closeout. Eligibility vectors match bob-cli. Tests cover desktop capability and binary replacement, Mail and cancellation before writing, recurring bypass, successor ordering, scoped retirement, guarded -T including zero, failure and retry, walk and returned Gap Note ordering, and same-day take-back with edited and untouched ledgers including unnamed rows. CLI generation of standalone gap offers remains separately tracked in note 2. Plugin and hotkey docs checked. Full npm test, docs:check, local bob link tests 19/19 and vault sync verified. No epic symbols.
 
 ## Dependencies
 
