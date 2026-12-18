@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-109.6](bob-cli-109.6.md) / bob-cli-109.6.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) · **Assignee:** `bob-cli-109.6.1.land`
-**Created:** 2026-12-17 10:05:49 EST
+**Created:** 2026-12-17 10:05:49 EST · **Closed:** 2026-12-18 01:38:34 EST
 **Plan:** [202612/mac\_took\_step.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_took_step.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md
 
@@ -35,11 +35,13 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 
 [2026-12-18T03:36:01Z · bob-cli-109.6.1.land] LAND VERIFICATION — just check passed on 0523ef49 (SASE run 37d13e1d1e248cb3327a38793d8fdf03, 16,520 passed, 6 ignored, 0 failed). Mac just check-scripts passed 79 tests including docs-test, and git diff --check passed. Using the new HEAD binary, all nine generator fixtures matched byte-for-byte on two runs after the recorded role update. Both 0 and 1 gave took_ambiguous for each of the three two-close cases. For RICH_DAY and x=fix1~1230 with !dev:task, both item orders succeeded with correct guards for 1 and 0. All four stale-window attempts refused without changing the notes. The standalone READ record still returned null gap_note. Keep the epic and parent phase open until the remaining tale is implemented and verified.
 
+[2026-12-18T06:38:34Z · bob-cli-109.6.1.land--4] LANDED & VERIFIED — bob-mac-capture 25a0677aa43c3570ea5ecc62c461650a783828a6 (tree b8baebf3de6b9a95c411f467322055f8148f8261). Exact-SHA green master CI run https://github.com/bobs-org/bob-mac-capture/actions/runs/50235263129 (job 154934642466): Check scripts, Lint Swift formatting, Build, Test (6582 executed, 1 pre-existing skip ProjectTaskMovePickerPresentationTests.testResponseDecodesMoveHeader tracked on bob-cli-10q, 0 failures; all 97 CaptureTook* tests passed: CardDesign 4, HostedPanel 15, KeyMapper 6, RibbonLayout 7, Selection 22, Submission 18, Took 25; testTookRechecksExecutableIdentityBeforeProcessLaunch 0.054s and testBackgroundCompletionLaneDoesNotKillKeystrokeCompletion 2.657s passed), Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall all concluded success. Precommit snapshot 45e7938f91cb62b3b9dd0cc0d453eefc0f453527 (identical tree b8baebf3de6b9a95c411f467322055f8148f8261) run https://github.com/bobs-org/bob-mac-capture/actions/runs/50235353534 passed all 97 CaptureTook* tests, testTookRechecksExecutableIdentityBeforeProcessLaunch (0.057s), and both bob-cli-10o tests, failing only pre-existing bob-cli-v4 flake testBackgroundCompletionLaneDoesNotKillKeystrokeCompletion (8.516s; +1 corroboration recorded on bob-cli-v4). Baseline green runs: 50218506109 (f8287adfcfb670b101a9abbbb05fda726e48fa69, 6575 tests) and 50214590326 (b97b543c8e0eb3b101e0471d022457776a9ee93d, 6575 tests); repaired hosted-panel failures in runs 50223632967 (96957a81) / 50223736752 (01263c67) and 50229569108 (40626ad4) / 50229659773 (271530be). Local checks on 25a0677a & bob-cli 0523ef4958bad7190b477ff44a96cf2e8eb61490: bob-mac-capture git diff --check 67e35cf0..25a0677a clean, just check-scripts passed (bash -n on 19 scripts + 79 Python unit tests: 9+43+9+18), fake-bob capture-parse relation_grammar:1 probe passed, CaptureTookHostedPanelTests has 0 lines >100 chars; bob-cli cargo fmt --check clean; bob-cli just check-scripts passed all prior script suites and 151/152 install_ui tests (1 pre-existing bob-cli-rf live PTY timing flake passed 1/1 in 1.992s on immediate rerun, +1 recorded on bob-cli-rf; bob-cli-109.6.1.land--2 passed 152/152); isolated ~/.cargo/bin/bob (0.10.0+51.gb9bcc02, b9bcc029..0523ef49 docs-only across 18 docs/*.md files) passed all 6 took_ambiguous cases (-T 1/-T 0), all 4 RICH_DAY x=fix1~1230 + !dev:task orders (-T 1/-T 0), and stale pomodoro_past_windows_changed refusal without modifying dev.md. Per bob-cli-109.6.1.land--2 on identical 25a0677a tree: athena just portable-check (3490 executed, 1 skipped on bob-cli-10q, 0 failed) + 0 swift-format lint warnings in CaptureTookHostedPanelTests.swift; Mac scratch Scripts/bundle.sh (304.16s Release signed Bob Mac Capture.app) & Scripts/typecheck-tests.sh (124.26s, PASS 4 targets, scratch cleaned); bob-mac-capture just docs-check (449 passed, 1 skipped in 70.49s, 296 pages, 0 lychee errors). All 13 follow-up triage outcomes in note #3 covered (bob-cli-109.6.1.1 #2 & .4 #1 -> bob-cli-10r; .2 #10 -> bob-cli-10q; .2 #7/#8/#12, .3 #3/#5, .4 #2 -> +1 on bob-cli-10o fixed by 58798b94; .1 #3 & .3 #1 -> superseded capacity misses; .3 #2 -> fixed by 441d8812; bob-cli-109.6 #1 -> bob-cli-109 note #5) plus bob-cli-v4 +1 and bob-cli-rf +1. plan:202612/mac_took_step.md updated to status: done.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 4 |
+| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 5 |
 
 ## Commits
 
@@ -49,6 +51,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 | bob-mac-capture | [`bob-mac-capture@96957a8`](https://github.com/bobs-org/bob-mac-capture/commit/96957a81cf0255dd4213edde08a04e78d990b674) | fix(took): guard multi-close batches, mixed previews, and pre-launch identity | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 23:18:06 EST |
 | bob-mac-capture | [`bob-mac-capture@40626ad`](https://github.com/bobs-org/bob-mac-capture/commit/40626ad4c8f01a92ba9c9cb179baa1278a0f6b53) | fix(took): repair deferred badge AX, stale check, and hosted tests | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:05:51 EST |
 | bob-mac-capture | [`bob-mac-capture@25a0677`](https://github.com/bobs-org/bob-mac-capture/commit/25a0677aa43c3570ea5ecc62c461650a783828a6) | test(took): check held batch preview and declare fake relation grammar | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:50:18 EST |
+| bob-cli--plans | [`bob-cli--plans@051d12b`](https://github.com/bobs-org/bob-cli--plans/commit/051d12bf9191b9a0731884252362030666e370b9) | docs(plans): mark 202612/mac\_took\_step.md done | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 01:40:13 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -59,6 +62,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 | read-by | [agent:bob-cli-109.6.1.1][1] | Need parent epic DECISIONS, notes, and phase context | 1 |
 | read-by | [agent:bob-cli-109.6.1.land][2] | Recheck landed reviews and all triage outcomes before proposing the remaining work | 2 |
 | read-by | [agent:bob-cli-109.6.1.land--1][2] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
+| read-by | [agent:bob-cli-109.6.1.land--2][2] | Verify landing requirements and notes for bob-cli-109.6.1 and bob-cli-109.6 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md

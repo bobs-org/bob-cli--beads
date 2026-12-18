@@ -46,6 +46,7 @@ protocol: record the Mac preview baseline, generate real fixtures, decode per-it
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.6.1.1][1] | Need the phase scope, notes, and design file | 4 |
 | read-by | [agent:bob-cli-109.6.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:bob-cli-109.6.1.land--2][2] | Review full child notes and follow-ups | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
