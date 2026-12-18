@@ -20,7 +20,7 @@ core-engine: implement the OS-independent Highlights link-hints coding, cropBox/
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 3 |
 
 ## Commits
 
@@ -28,3 +28,16 @@ core-engine: implement the OS-independent Highlights link-hints coding, cropBox/
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@c51f289`](https://github.com/bobs-org/bob-mac-capture/commit/c51f2893ff783d9e0b85d29a13e4907e05faf528) | feat(refs): add portable Highlights link hints engine | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:15:07 EST |
 | bob-mac-capture | [`bob-mac-capture@1ef17c8`](https://github.com/bobs-org/bob-mac-capture/commit/1ef17c823cc66ddc92cfc6b432d82c246e9f6c64) | test(refs): correct Highlights link hint expectations | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:26:45 EST |
+| bob-mac-capture | [`bob-mac-capture@5d659a7`](https://github.com/bobs-org/bob-mac-capture/commit/5d659a7b48088e73f22d7dc40d29bdc8df8640da) | test(refs): correct reset-mode hint count | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:35:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10s.1--1][1] | Need phase scope, prior notes, and final verification requirements | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md
+
+<!-- sase:referenced-by:end -->
