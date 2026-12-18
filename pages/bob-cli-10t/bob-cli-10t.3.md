@@ -40,7 +40,9 @@ nav-task-card-type-expansion: wire the Type-stage expansion state machine, singl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10t.2][1] | Verify Phase 3 dependencies on Phase 2 api.themes helpers | 2 |
+| read-by | [agent:bob-cli-10t.3][2] | Need phase scope, notes, and remaining work before close-out | 7 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.3/README.md
 
 <!-- sase:referenced-by:end -->
