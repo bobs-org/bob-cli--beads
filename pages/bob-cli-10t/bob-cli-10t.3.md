@@ -13,7 +13,7 @@ nav-task-card-type-expansion: wire the Type-stage expansion state machine, singl
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10t.2](bob-cli-10t.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10t.2](bob-cli-10t.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

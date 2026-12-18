@@ -17,7 +17,7 @@ cli-type-expand-vectors: extract pure configured-type expansion and accelerator 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10t.2](bob-cli-10t.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10t.2](bob-cli-10t.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -30,3 +30,15 @@ cli-type-expand-vectors: extract pure configured-type expansion and accelerator 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1766b7f`](https://github.com/bobs-org/bob-cli/commit/1766b7f74086fb77930432de940d4a136b20c18b) | refactor(capture): share configured type expansion helpers | [bob-cli-10t.1](bob-cli-10t.1.md) | 2026-12-18 14:24:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10t.1][1] | Need the phase scope, design file, and prior work notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.1/README.md
+
+<!-- sase:referenced-by:end -->
