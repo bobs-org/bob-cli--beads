@@ -26,7 +26,7 @@ overlay-dispatch: build HighlightsLinkHintsPanel (Accessibility first responder,
 - **Depends on:** [bob-cli-10s.1](bob-cli-10s.1.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10s.2](bob-cli-10s.2.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10s.3](bob-cli-10s.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10s.5](bob-cli-10s.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10s.5](bob-cli-10s.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
