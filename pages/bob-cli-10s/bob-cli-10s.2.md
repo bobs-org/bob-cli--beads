@@ -36,6 +36,8 @@ BLOCKER: Per plan:202612/highlights_link_hints.md Phase 2 (mac-spike-packaging),
 
 Code & verification status (bob-mac-capture): fixed compile error (internal showBottomCenter + fadeOut default arg), fixed Reduce Motion bug (preserving holdDuration while setting fadeIn/fadeOut=0 and rises=false), cleaned empty-value toast layout/accessibilityLabel, clamped GlassPanelHost.bottomCenter, formatted entitlements/ci.yml check, and added RefsCopyComponentsTests + SettingsWindowControllerTests. Verified locally/remotely: just check-scripts (79/79), just portable-check on athena (3490 tests, 0 failures, 0 format warnings on touched lines), Mac scratch Scripts/bundle.sh + plutil + PlistBuddy + codesign entitlements + typecheck-tests.sh (all 4 targets PASS). Staging Scripts/macos-ci-check via /sase_monitor to repair and land green master.
 
+[2026-12-18T14:58:34Z · bob-cli-10s.2--3] macOS 26 CI passed via ./Scripts/macos-ci-check (GitHub Actions run 50314354321: https://github.com/bobs-org/bob-mac-capture/actions/runs/50314354321, snapshot SHA 4b960cc863adde9b3c62d0b3251d79d8c20aa569). All required macOS 26 SwiftPM steps succeeded: Check scripts, Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall. Keeping bob-cli-10s.2 open because Probe B hit an unfixable Chrome 159 focus-activation blocker (gating bob-cli-10s.4 until Bryan decides on the MV3 extension contingency).
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
@@ -44,13 +46,14 @@ Code & verification status (bob-mac-capture): fixed compile error (internal show
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.2.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.2.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@8ba15de`](https://github.com/bobs-org/bob-mac-capture/commit/8ba15de4e2ea361d7a6362baef9f4cc4d2c11ae8) | feat(refs): add background tab toast and Apple Events packaging | [bob-cli-10s.2](bob-cli-10s.2.md) | 2026-12-18 08:04:07 EST |
+| bob-mac-capture | [`bob-mac-capture@5f10a25`](https://github.com/bobs-org/bob-mac-capture/commit/5f10a25b12e6a3edba3db188ea30c167d70465fb) | fix(refs): repair bottom-center toast primitives, entitlements check, and add unit tests | [bob-cli-10s.2](bob-cli-10s.2.md) | 2026-12-18 09:59:36 EST |
 
 <!-- sase:referenced-by:start -->
 
