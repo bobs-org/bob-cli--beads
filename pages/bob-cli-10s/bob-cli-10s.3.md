@@ -13,11 +13,17 @@ reader-tap: build HighlightsLinkHintsReader (fail-closed two-layer focus guard, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10s.1](bob-cli-10s.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10s.1](bob-cli-10s.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.3/README.md) | [bob-cli-10s.3](bob-cli-10s.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.3.md) | [bob-cli-10s.3](bob-cli-10s.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@d0f46d7`](https://github.com/bobs-org/bob-mac-capture/commit/d0f46d7269c7857da8edb9b55c2f40a2e1dac7a8) | feat(refs): add Highlights AX/PDFKit reader and link-hints key monitor | [bob-cli-10s.3](bob-cli-10s.3.md) | 2026-12-18 11:52:43 EST |
