@@ -39,3 +39,15 @@ overlay-dispatch: build HighlightsLinkHintsPanel (Accessibility first responder,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@2551fef`](https://github.com/bobs-org/bob-mac-capture/commit/2551fef0798e7239d04b31d56177cfa7e3533b37) | feat(refs): add Highlights link-hints overlay, dispatcher, and Settings toggle | [bob-cli-10s.4](bob-cli-10s.4.md) | 2026-12-18 15:18:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10s.4--3][1] | Confirm phase status, notes, and parent before close | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.4.md
+
+<!-- sase:referenced-by:end -->
