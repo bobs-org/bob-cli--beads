@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_ctrl_enter.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_ctrl_enter.md
 
@@ -55,10 +55,12 @@ Closing one eligible planned task asks for time before writing, records only tha
 | read-by | [agent:bob-cli-109.5.1.3][2] | Compare this task with the reproduced prose-field-roles failure found during Took card verification | 1 |
 | read-by | [agent:bob-cli-109.5.1.4][3] | Need governing epic decisions and phase context | 1 |
 | read-by | [agent:bob-cli-109.5.1.land--esc_abae2c0b][4] | Recover stranded phase notes and completion criteria | 1 |
+| read-by | [agent:bob-cli-109.land][5] | Audit child epic 109.5.1 completion and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

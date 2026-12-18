@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/took_record_engine.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_record_engine.md
 
@@ -78,8 +78,10 @@ Close event: bob-cli-109.1.1:000038:issue_closed:bob-cli-109.1.1:64dea63e5018079
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.1.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
 | read-by | [agent:bob-cli-109.1.1.land--5][2] | Verify the closed child epic landing note and parent link | 2 |
+| read-by | [agent:bob-cli-109.land][3] | Audit child epic 109.1.1 completion and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

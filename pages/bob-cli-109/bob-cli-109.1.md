@@ -59,8 +59,10 @@ Close event: bob-cli-109:000027:issue_closed:bob-cli-109.1:1d3639599a3bdff029e7e
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.1.1.land][1] | Need the parent link status to decide parent phase handling | 1 |
 | read-by | [agent:bob-cli-109.1.1.land--5][2] | Verify the parent phase closure evidence after the child epic landed | 3 |
+| read-by | [agent:bob-cli-109.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

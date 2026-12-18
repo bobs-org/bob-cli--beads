@@ -42,10 +42,12 @@ took-flag: expose the engine as the additive -T/--took answer on one whole-item 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.1.1.land][1] | Check whether the -T flag phase commit has landed | 2 |
 | read-by | [agent:bob-cli-109.2--2][2] | Confirm phase bead status before submitting host completion | 1 |
-| read-by | [agent:jh][3] | Determine if the task_complete.rs integration break is already known | 1 |
+| read-by | [agent:bob-cli-109.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:jh][4] | Determine if the task_complete.rs integration break is already known | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
 
 <!-- sase:referenced-by:end -->

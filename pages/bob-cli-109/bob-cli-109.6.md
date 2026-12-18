@@ -42,8 +42,10 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 | read-by | [agent:bob-cli-109.6.1.land--1][2] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--2][2] | Verify landing requirements and notes for bob-cli-109.6.1 and bob-cli-109.6 | 2 |
 | read-by | [agent:bob-cli-109.6.1.land--4][2] | Audit bob-cli-109.6.1, bob-cli-109.6, outer epic bob-cli-109, and follow-up/blocker beads before closing bob-cli-109.6.1 and bob-cli-109.6 | 3 |
+| read-by | [agent:bob-cli-109.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

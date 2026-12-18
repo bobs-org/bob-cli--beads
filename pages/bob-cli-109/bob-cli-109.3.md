@@ -41,8 +41,10 @@ took-offer: add the additive past_record object to !note:id dry runs (capability
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.3][1] | Need phase scope and design file | 2 |
 | read-by | [agent:bob-cli-109.6.1.land][2] | Check whether the CLI dry-run offer promises to withhold per-item past_record in a mixed batch | 1 |
+| read-by | [agent:bob-cli-109.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

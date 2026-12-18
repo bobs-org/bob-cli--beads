@@ -41,10 +41,12 @@ took-close: wire the card into task-status-cycler's Ctrl+Enter close (ask first,
 | read-by | [agent:bob-cli-109.5.1.4][2] | Need governing epic decisions and phase context | 1 |
 | read-by | [agent:bob-cli-109.5.1.5][3] | Check for coordinated fixes to missing Took block tracking before fixing the observed capture -T panic | 2 |
 | read-by | [agent:bob-cli-109.5.1.land--esc_abae2c0b][4] | Check automatic phase close and verify the landing note after closing child epic | 3 |
+| read-by | [agent:bob-cli-109.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
 
 <!-- sase:referenced-by:end -->

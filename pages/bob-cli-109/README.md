@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-109
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9k.plan.md) · **Assignee:** `bob-cli-109.land`
-**Created:** 2026-12-16 15:56:06 EST
+**Created:** 2026-12-16 15:56:06 EST · **Closed:** 2026-12-18 02:33:33 EST
 **Plan:** [202612/took\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md)
 
 <!-- sase:links:start -->
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:f3f63ebc14ed80190c39d8fe | attached via sase artifact create --bead |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -40,6 +40,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 [2026-12-18T06:48:34Z · bob-cli-109.land] LAND AUDIT, FOLLOW-UP TRIAGE, AND DECISION RECORDS (bob-cli-109.land, before closeout tale): Verified all 6 closed child phases (bob-cli-109.1..6) and nested child epics (109.1.1, 109.5.1, 109.6.1), all 3 planning NO COMMIT notes (109.1 #1 -> 109.1.1 commits 039b70a9..81fe1996; 109.5 #3 -> 109.5.1 commits bob-cli cf0d0b16 & bob-plugins 101f5e43..e9160232; 109.6 #2 -> 109.6.1 commits bob-mac-capture 98cc6e06..25a0677a), epic notes #1-#5 (note #1 resolved in 8fa4f09c/6b290975; note #2 resolved in bob-plugins 92f3a5e8 per note #3 and re-verified on bob-plugins HEAD 7e6e494b with build:check and 66/66 prose-field-roles/Took tests), cargo test --lib took 41/41 (which also confirmed note #4 writing recovery copies under host ~/.local/state/bob-cli), byte-identical tests/fixtures/took/eligibility.json parity across bob-cli and bob-plugins, and post-start integration across bob-cli (fa73a6ed..0523ef49: recurring tasks 105 share is_recurring_task_line, existing-task tags d2d5da21/a495608b use distinct TaskTag kind, extended-by dc558537 & task-reqs 54415bc0 run unchanged in open-close pipeline, zero stale Ctrl+Shift+P in Took code/docs, docs refresh 0523ef49 preserved Took docs), bob-plugins (33dd1c6d..7e6e494b: task-status-cycler up to date in vault), and bob-mac-capture (HEAD 25a0677a verified green on macOS CI; all 9 Took fixtures are --dry-run so commit-only gap_note.offer breaks zero fixtures). Published the two decision records authorized by accepted memory_took_decisions=yes (sase/memory/decisions/closing-a-planned-task-asks-how-long-it-took.md and took-record-carries-only-closed-task-links.md), ran sase memory init and bob-docs gen, and verified just docs-check (449 passed, 1 skipped, 0 lychee errors, 296 pages). Follow-up triage via /sase_new_task: (1) bob-cli-109.5 #2 & bob-cli-109.6 #1 (standalone -T Gap Note offers in bob-cli) declined as separate task beads because caused by this epic (same as epic note #5) and moved into the closeout tale; (2) bob-cli-109.6 #3 (paired Mac timing exception relayed from 109.6.1.1 #2 and 109.6.1.4 #1, plus 109.3 #1 Mac p95 owed) corroborated existing READY task bead bob-cli-10r (+1) instead of creating a duplicate; (3) grandchild proposals on 109.1.1, 109.5.1, and 109.6.1 were already triaged by their child landers. Proposing closeout tale (tier: tale, size: small) for remaining epic defects: (a) restore Gap Note offers on unplaced -T/--took records per epic note #5 & took_card §§5.4/8 (keeping -T 0, placed -T ~, and --dry-run silent); (b) isolate XDG_STATE_HOME in settled_day_survives_production_reconcile_twice per epic note #4 (src/native/capture/took/assemble.rs:1640-1649); (c) close bob-cli-109 (no parent_bead; epic-symbols clean) and set plan:202612/took_card.md status: done.
 
+[2026-12-18T07:33:33Z · bob-cli-109.land] Land standalone -T Gap Note offers with x= parity (TookJson.tail_recorded, gestures_from_items TailRecorded, 6 CLI tests) plus docs/gap-notes.md and docs/capture.md parity notes; isolate XDG_STATE_HOME/XDG_CONFIG_HOME/XDG_CACHE_HOME+BOB_CONFIG_FILE in settled_day_survives_production_reconcile_twice. Gates: cargo test --lib took (41 pass), cargo test --test cli took (25 pass), just docs-check pass, cargo fmt check pass, cargo clippy pass. No epic-symbols. Prior bob-cli-109.land audit, follow-up triage (bob-cli-10r +1), and published Took decision records carry over.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -55,7 +57,7 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-109: Took card: closing a planned task records its past Pomodoro [in_progress]"]
+    n0["bob-cli-109: Took card: closing a planned task records its past Pomodoro [closed]"]
     n1["bob-cli-109.1: bob-cli identity-scoped past record engine [closed]"]
     n2["bob-cli-109.1.1: Record past Pomodoros by task identity in bob-cli [closed]"]
     n3["bob-cli-109.1.1.1: Recognize a single eligible planned task in staged notes [closed]"]
@@ -144,7 +146,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 5 |
-| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md) | [bob-cli-109](README.md) | 2 |
 
 ## Commits
 
@@ -184,6 +186,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@25a0677`](https://github.com/bobs-org/bob-mac-capture/commit/25a0677aa43c3570ea5ecc62c461650a783828a6) | test(took): check held batch preview and declare fake relation grammar | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:50:18 EST |
 | bob-cli--plans | [`bob-cli--plans@051d12b`](https://github.com/bobs-org/bob-cli--plans/commit/051d12bf9191b9a0731884252362030666e370b9) | docs(plans): mark 202612/mac\_took\_step.md done | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 01:40:13 EST |
 | bob-cli | [`6db87be`](https://github.com/bobs-org/bob-cli/commit/6db87bebdf76fcc3ddec4b11042d2dd6b33549c1) | docs(decisions): publish Took card and identity-scoped record decisions | [bob-cli-109](README.md) | 2026-12-18 01:59:17 EST |
+| bob-cli | [`e4fcad5`](https://github.com/bobs-org/bob-cli/commit/e4fcad51d36e2c4e694cd61ab0b10a84efcc799d) | feat(capture): land standalone took gap-note offers with x parity | [bob-cli-109](README.md) | 2026-12-18 02:37:09 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -200,7 +203,8 @@ flowchart TD
 | read-by | [agent:bob-cli-109.6.1.land--1][6] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--2][6] | Verify open companion beads before staging macos-ci-check | 2 |
 | read-by | [agent:bob-cli-109.6.1.land--4][6] | Audit bob-cli-109.6.1, bob-cli-109.6, outer epic bob-cli-109, and follow-up/blocker beads before closing bob-cli-109.6.1 and bob-cli-109.6 | 3 |
-| read-by | [agent:jh][7] | Check active responsibility for the TookSettleInput build failure | 1 |
+| read-by | [agent:bob-cli-109.land][7] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:jh][8] | Check active responsibility for the TookSettleInput build failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
@@ -208,6 +212,7 @@ flowchart TD
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
-[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md
+[8]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
 
 <!-- sase:referenced-by:end -->
