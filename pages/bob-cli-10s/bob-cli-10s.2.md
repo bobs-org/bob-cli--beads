@@ -52,7 +52,7 @@ Per the design stop condition, do not use this AppleScript as a successful backg
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

@@ -13,7 +13,7 @@ docs-and-accept: update keyboard, refs, permissions, and settings docs in bob-ma
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10s.4](bob-cli-10s.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

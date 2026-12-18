@@ -31,8 +31,8 @@ Pressing f or F while reading a PDF in Highlights displays high-contrast dark ke
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10s.1](bob-cli-10s.1.md) | Build portable RefsCore link-hints engine and Linux test suite | ✓ closed | medium | 2026-12-18 | 1 | 6 |
 | [bob-cli-10s.2](bob-cli-10s.2.md) | Run Mac coexistence/Chrome spike, add Apple Events entitlements, and extend glass toast primitives | ✓ closed | small | 2026-12-18 | 1 | 2 |
-| [bob-cli-10s.3](bob-cli-10s.3.md) | Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10s.4](bob-cli-10s.4.md) | Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10s.3](bob-cli-10s.3.md) | Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [bob-cli-10s.4](bob-cli-10s.4.md) | Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10s.5](bob-cli-10s.5.md) | Update Mac Capture reference docs and run final docs, CI, and live Mac acceptance verification | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
@@ -42,8 +42,8 @@ flowchart TD
     n0["bob-cli-10s: Link hints (f / F) and background Chrome tabs for Highlights [in_progress]"]
     n1["bob-cli-10s.1: Build portable RefsCore link-hints engine and Linux test suite [closed]"]
     n2["bob-cli-10s.2: Run Mac coexistence/Chrome spike, add Apple Events entitlements, and extend glass toast primitives [closed]"]
-    n3["bob-cli-10s.3: Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor [in_progress]"]
-    n4["bob-cli-10s.4: Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring [in_progress]"]
+    n3["bob-cli-10s.3: Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor [closed]"]
+    n4["bob-cli-10s.4: Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring [closed]"]
     n5["bob-cli-10s.5: Update Mac Capture reference docs and run final docs, CI, and live Mac acceptance verification [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -64,7 +64,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 6 |
 | [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.2/README.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-10s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.3.md) | [bob-cli-10s.3](bob-cli-10s.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10s.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.4/README.md) | [bob-cli-10s.4](bob-cli-10s.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.4.md) | [bob-cli-10s.4](bob-cli-10s.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10s.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.5/README.md) | [bob-cli-10s.5](bob-cli-10s.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10s.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.land/README.md) | [bob-cli-10s](README.md) | 0 |
 
@@ -81,6 +81,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@5f10a25`](https://github.com/bobs-org/bob-mac-capture/commit/5f10a25b12e6a3edba3db188ea30c167d70465fb) | fix(refs): repair bottom-center toast primitives, entitlements check, and add unit tests | [bob-cli-10s.2](bob-cli-10s.2.md) | 2026-12-18 09:59:36 EST |
 | bob-mac-capture | [`bob-mac-capture@a9551d7`](https://github.com/bobs-org/bob-mac-capture/commit/a9551d7d712a8d550fd749df5a138c79002d3c74) | test: stabilize item-start alias tip ordering | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 10:15:03 EST |
 | bob-mac-capture | [`bob-mac-capture@d0f46d7`](https://github.com/bobs-org/bob-mac-capture/commit/d0f46d7269c7857da8edb9b55c2f40a2e1dac7a8) | feat(refs): add Highlights AX/PDFKit reader and link-hints key monitor | [bob-cli-10s.3](bob-cli-10s.3.md) | 2026-12-18 11:52:43 EST |
+| bob-mac-capture | [`bob-mac-capture@2551fef`](https://github.com/bobs-org/bob-mac-capture/commit/2551fef0798e7239d04b31d56177cfa7e3533b37) | feat(refs): add Highlights link-hints overlay, dispatcher, and Settings toggle | [bob-cli-10s.4](bob-cli-10s.4.md) | 2026-12-18 15:18:47 EST |
 
 <!-- sase:referenced-by:start -->
 

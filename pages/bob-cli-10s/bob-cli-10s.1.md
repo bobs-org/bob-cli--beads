@@ -17,8 +17,8 @@ core-engine: implement the OS-independent Highlights link-hints coding, cropBox/
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10s.3](bob-cli-10s.3.md) ◐ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10s.3](bob-cli-10s.3.md) ✓ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
