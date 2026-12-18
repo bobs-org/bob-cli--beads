@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_took_step.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md
 
@@ -39,7 +39,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 3 |
+| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 4 |
 
 ## Commits
 
@@ -48,6 +48,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 | bob-mac-capture | [`bob-mac-capture@f8287ad`](https://github.com/bobs-org/bob-mac-capture/commit/f8287adfcfb670b101a9abbbb05fda726e48fa69) | test(capture): sync the Took receipt fixture with Bob’s recorded block role | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 22:36:59 EST |
 | bob-mac-capture | [`bob-mac-capture@96957a8`](https://github.com/bobs-org/bob-mac-capture/commit/96957a81cf0255dd4213edde08a04e78d990b674) | fix(took): guard multi-close batches, mixed previews, and pre-launch identity | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 23:18:06 EST |
 | bob-mac-capture | [`bob-mac-capture@40626ad`](https://github.com/bobs-org/bob-mac-capture/commit/40626ad4c8f01a92ba9c9cb179baa1278a0f6b53) | fix(took): repair deferred badge AX, stale check, and hosted tests | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:05:51 EST |
+| bob-mac-capture | [`bob-mac-capture@25a0677`](https://github.com/bobs-org/bob-mac-capture/commit/25a0677aa43c3570ea5ecc62c461650a783828a6) | test(took): check held batch preview and declare fake relation grammar | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:50:18 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -57,6 +58,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.6.1.1][1] | Need parent epic DECISIONS, notes, and phase context | 1 |
 | read-by | [agent:bob-cli-109.6.1.land][2] | Recheck landed reviews and all triage outcomes before proposing the remaining work | 2 |
+| read-by | [agent:bob-cli-109.6.1.land--1][2] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
