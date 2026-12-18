@@ -62,6 +62,7 @@ Code & verification status (bob-mac-capture): fixed compile error (internal show
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10s.2][1] | Need prior phase notes and design details | 2 |
+| read-by | [agent:bob-cli-10s.2--3][1] | Inspect existing notes on bob-cli-10s.2 before appending CI verification note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.2.md
 
