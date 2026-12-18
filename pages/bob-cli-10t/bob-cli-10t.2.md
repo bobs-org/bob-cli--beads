@@ -13,5 +13,11 @@ ledger-tools-type-expand-api: decode accelerator in bob-ledger-tools, persist th
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10t.1](bob-cli-10t.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10t.1](bob-cli-10t.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10t.3](bob-cli-10t.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10t.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md) | [bob-cli-10t.2](bob-cli-10t.2.md) | 0 |

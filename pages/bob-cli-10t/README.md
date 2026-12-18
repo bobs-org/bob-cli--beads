@@ -15,16 +15,16 @@ Obsidian's Task Card Type stage expands configured task-type accelerators and un
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10t.1](bob-cli-10t.1.md) | Shared Rust type-expansion helpers and vectors | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
-| [bob-cli-10t.2](bob-cli-10t.2.md) | Ledger Tools JS mirror, persisted cache, and api.themes helpers | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10t.3](bob-cli-10t.3.md) | Task Card Type-stage expansion, ranking, polish, and docs | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [bob-cli-10t.1](bob-cli-10t.1.md) | Shared Rust type-expansion helpers and vectors | ✓ closed | small | 2026-12-18 | 1 | 1 |
+| [bob-cli-10t.2](bob-cli-10t.2.md) | Ledger Tools JS mirror, persisted cache, and api.themes helpers | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10t.3](bob-cli-10t.3.md) | Task Card Type-stage expansion, ranking, polish, and docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-10t: Automatic task type expansion in Obsidian Task Card Type stage [in_progress]"]
-    n1["bob-cli-10t.1: Shared Rust type-expansion helpers and vectors [in_progress]"]
+    n1["bob-cli-10t.1: Shared Rust type-expansion helpers and vectors [closed]"]
     n2["bob-cli-10t.2: Ledger Tools JS mirror, persisted cache, and api.themes helpers [in_progress]"]
     n3["bob-cli-10t.3: Task Card Type-stage expansion, ranking, polish, and docs [in_progress]"]
     n0 --> n1
@@ -33,3 +33,18 @@ flowchart TD
     n1 -.-> n2
     n2 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10t.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.1/README.md) | [bob-cli-10t.1](bob-cli-10t.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10t.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md) | [bob-cli-10t.2](bob-cli-10t.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10t.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.3/README.md) | [bob-cli-10t.3](bob-cli-10t.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.land/README.md) | [bob-cli-10t](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`1766b7f`](https://github.com/bobs-org/bob-cli/commit/1766b7f74086fb77930432de940d4a136b20c18b) | refactor(capture): share configured type expansion helpers | [bob-cli-10t.1](bob-cli-10t.1.md) | 2026-12-18 14:24:52 EST |
