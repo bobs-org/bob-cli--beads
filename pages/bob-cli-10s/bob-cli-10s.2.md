@@ -11,6 +11,22 @@
 
 mac-spike-packaging: execute the live Mac verification spike for non-activating panel Hammerspoon AX coexistence and Chrome AppleScript background tabs, add Hardened Runtime Apple Events packaging/CI checks, expose SettingsWindowController.isVisible, and add bottom-center backgroundTab toast support to GlassPanelHost and RefsGlassToastController.
 
+## Notes
+
+[2026-12-18T13:02:58Z · bob-cli-10s.2] Live spike status: ssh mac was reachable and Chrome processes were present, but the required AX coexistence and background-tab interaction probes were not completed; no behavior results are claimed. Verification remains incomplete: this host has no Swift toolchain (just portable-check fails with swift: command not found), and macOS CI must pass before this phase can close.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.2/README.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8ba15de`](https://github.com/bobs-org/bob-mac-capture/commit/8ba15de4e2ea361d7a6362baef9f4cc4d2c11ae8) | feat(refs): add background tab toast and Apple Events packaging | [bob-cli-10s.2](bob-cli-10s.2.md) | 2026-12-18 08:04:07 EST |

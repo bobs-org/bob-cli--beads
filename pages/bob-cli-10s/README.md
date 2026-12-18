@@ -15,11 +15,11 @@ Pressing f or F while reading a PDF in Highlights displays high-contrast dark ke
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10s.1](bob-cli-10s.1.md) | Build portable RefsCore link-hints engine and Linux test suite | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10s.2](bob-cli-10s.2.md) | Run Mac coexistence/Chrome spike, add Apple Events entitlements, and extend glass toast primitives | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
-| [bob-cli-10s.3](bob-cli-10s.3.md) | Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10s.4](bob-cli-10s.4.md) | Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10s.5](bob-cli-10s.5.md) | Update Mac Capture reference docs and run final docs, CI, and live Mac acceptance verification | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+| [bob-cli-10s.1](bob-cli-10s.1.md) | Build portable RefsCore link-hints engine and Linux test suite | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10s.2](bob-cli-10s.2.md) | Run Mac coexistence/Chrome spike, add Apple Events entitlements, and extend glass toast primitives | ◐ in_progress | small | 2026-12-18 | 1 | 1 |
+| [bob-cli-10s.3](bob-cli-10s.3.md) | Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10s.4](bob-cli-10s.4.md) | Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10s.5](bob-cli-10s.5.md) | Update Mac Capture reference docs and run final docs, CI, and live Mac acceptance verification | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
@@ -42,3 +42,20 @@ flowchart TD
     n3 -.-> n4
     n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.1/README.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.2/README.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.3/README.md) | [bob-cli-10s.3](bob-cli-10s.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.4/README.md) | [bob-cli-10s.4](bob-cli-10s.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.5/README.md) | [bob-cli-10s.5](bob-cli-10s.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.land/README.md) | [bob-cli-10s](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@8ba15de`](https://github.com/bobs-org/bob-mac-capture/commit/8ba15de4e2ea361d7a6362baef9f4cc4d2c11ae8) | feat(refs): add background tab toast and Apple Events packaging | [bob-cli-10s.2](bob-cli-10s.2.md) | 2026-12-18 08:04:07 EST |

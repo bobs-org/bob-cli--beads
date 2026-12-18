@@ -14,3 +14,9 @@ docs-and-accept: update keyboard, refs, permissions, and settings docs in bob-ma
 ## Dependencies
 
 - **Depends on:** [bob-cli-10s.4](bob-cli-10s.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10s.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.5/README.md) | [bob-cli-10s.5](bob-cli-10s.5.md) | 0 |
