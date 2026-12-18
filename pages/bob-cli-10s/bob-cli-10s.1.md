@@ -20,4 +20,10 @@ core-engine: implement the OS-independent Highlights link-hints coding, cropBox/
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.1/README.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@c51f289`](https://github.com/bobs-org/bob-mac-capture/commit/c51f2893ff783d9e0b85d29a13e4907e05faf528) | feat(refs): add portable Highlights link hints engine | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:15:07 EST |
