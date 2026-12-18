@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_took_step.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_took_step.md
 
@@ -63,6 +63,7 @@ Preview Bob's offer, let the user choose a duration or skip, and carry that choi
 | read-by | [agent:bob-cli-109.6.1.land][2] | Recheck landed reviews and all triage outcomes before proposing the remaining work | 2 |
 | read-by | [agent:bob-cli-109.6.1.land--1][2] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--2][2] | Verify landing requirements and notes for bob-cli-109.6.1 and bob-cli-109.6 | 2 |
+| read-by | [agent:bob-cli-109.6.1.land--4][2] | Final verification of closed and open bead states before sase_final submit | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md

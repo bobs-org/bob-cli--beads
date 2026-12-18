@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:f3f63ebc14ed80190c39d8fe | attached via sase artifact create --bead |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -38,6 +38,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 [2026-12-18T03:18:26Z · bob-cli-109.6.1.land] DISCOVERED ISSUE: Confirming bob-cli-109.6 #1 during bob-cli-109.6.1 landing. In a disposable vault using bob b9bcc029 (same Rust as 0523ef49), the SIMPLE_DAY case from Mac Scripts/generate-took-fixtures.sh at 14:53 UTC and capture -T 1 --expect-past-windows 1450-1455 -- "!dev:task" recorded READ and produced an empty 1355 gap bullet after FIX ended at 13:55. The 55-minute bracketed gap returned gap_note: null. src/native/capture/gap_note.rs::gestures_from_items only considers pomodoro_start, pomodoro_close and pomodoro_past. Please cover standalone recorded Took at the outer landing per took_card §8 and keep zero silent. The Mac handles an injected offer using presentGapNoteOffer and must not fabricate one.
 
+[2026-12-18T06:48:34Z · bob-cli-109.land] LAND AUDIT, FOLLOW-UP TRIAGE, AND DECISION RECORDS (bob-cli-109.land, before closeout tale): Verified all 6 closed child phases (bob-cli-109.1..6) and nested child epics (109.1.1, 109.5.1, 109.6.1), all 3 planning NO COMMIT notes (109.1 #1 -> 109.1.1 commits 039b70a9..81fe1996; 109.5 #3 -> 109.5.1 commits bob-cli cf0d0b16 & bob-plugins 101f5e43..e9160232; 109.6 #2 -> 109.6.1 commits bob-mac-capture 98cc6e06..25a0677a), epic notes #1-#5 (note #1 resolved in 8fa4f09c/6b290975; note #2 resolved in bob-plugins 92f3a5e8 per note #3 and re-verified on bob-plugins HEAD 7e6e494b with build:check and 66/66 prose-field-roles/Took tests), cargo test --lib took 41/41 (which also confirmed note #4 writing recovery copies under host ~/.local/state/bob-cli), byte-identical tests/fixtures/took/eligibility.json parity across bob-cli and bob-plugins, and post-start integration across bob-cli (fa73a6ed..0523ef49: recurring tasks 105 share is_recurring_task_line, existing-task tags d2d5da21/a495608b use distinct TaskTag kind, extended-by dc558537 & task-reqs 54415bc0 run unchanged in open-close pipeline, zero stale Ctrl+Shift+P in Took code/docs, docs refresh 0523ef49 preserved Took docs), bob-plugins (33dd1c6d..7e6e494b: task-status-cycler up to date in vault), and bob-mac-capture (HEAD 25a0677a verified green on macOS CI; all 9 Took fixtures are --dry-run so commit-only gap_note.offer breaks zero fixtures). Published the two decision records authorized by accepted memory_took_decisions=yes (sase/memory/decisions/closing-a-planned-task-asks-how-long-it-took.md and took-record-carries-only-closed-task-links.md), ran sase memory init and bob-docs gen, and verified just docs-check (449 passed, 1 skipped, 0 lychee errors, 296 pages). Follow-up triage via /sase_new_task: (1) bob-cli-109.5 #2 & bob-cli-109.6 #1 (standalone -T Gap Note offers in bob-cli) declined as separate task beads because caused by this epic (same as epic note #5) and moved into the closeout tale; (2) bob-cli-109.6 #3 (paired Mac timing exception relayed from 109.6.1.1 #2 and 109.6.1.4 #1, plus 109.3 #1 Mac p95 owed) corroborated existing READY task bead bob-cli-10r (+1) instead of creating a duplicate; (3) grandchild proposals on 109.1.1, 109.5.1, and 109.6.1 were already triaged by their child landers. Proposing closeout tale (tier: tale, size: small) for remaining epic defects: (a) restore Gap Note offers on unplaced -T/--took records per epic note #5 & took_card §§5.4/8 (keeping -T 0, placed -T ~, and --dry-run silent); (b) isolate XDG_STATE_HOME in settled_day_survives_production_reconcile_twice per epic note #4 (src/native/capture/took/assemble.rs:1640-1649); (c) close bob-cli-109 (no parent_bead; epic-symbols clean) and set plan:202612/took_card.md status: done.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -45,7 +47,7 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 | [bob-cli-109.1](bob-cli-109.1.md) | bob-cli identity-scoped past record engine | ✓ closed | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.2](bob-cli-109.2.md) | bob capture -T/--took answer flag | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.3](bob-cli-109.3.md) | past\_record dry-run offer table | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ✓ closed | medium | 2026-12-16 | 1 | 0 |
+| [bob-cli-109.4](bob-cli-109.4.md) | bob-ledger-tools Took card component | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [bob-cli-109.5](bob-cli-109.5.md) | task-status-cycler Ctrl+Enter integration | ✓ closed | large | 2026-12-16 | 1 | 0 |
 | [bob-cli-109.6](bob-cli-109.6.md) | Bob Mac Capture Took step | ✓ closed | large | 2026-12-16 | 1 | 0 |
 
@@ -128,21 +130,21 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.1.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.1.1.land/README.md) | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.2.md) | [bob-cli-109.2](bob-cli-109.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.3/README.md) | [bob-cli-109.3](bob-cli-109.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.4/README.md) | [bob-cli-109.4](bob-cli-109.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.md) | [bob-cli-109.5](bob-cli-109.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.1/README.md) | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.2/README.md) | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md) | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.5.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.5/README.md) | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.5.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md) | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 5 |
-| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 1 |
 
 ## Commits
 
@@ -159,11 +161,19 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@a02a161`](https://github.com/bobs-org/bob-cli--plans/commit/a02a161218508d060f2925f447e837b6d83573cc) | chore(plans): mark took\_record\_engine done after epic bob-cli-109.1.1 landed | [bob-cli-109.1.1](bob-cli-109.1.1.md) | 2026-12-17 05:17:26 EST |
 | bob-cli | [`a0d333e`](https://github.com/bobs-org/bob-cli/commit/a0d333ee7da7ce632f6d0b13894dd1db7c417e5a) | feat(capture): add -T/--took to record a past Pomodoro on one !note:id close | [bob-cli-109.2](bob-cli-109.2.md) | 2026-12-17 06:13:31 EST |
 | bob-cli | [`6b29097`](https://github.com/bobs-org/bob-cli/commit/6b290975028ed385a898778498b9b2692cb880e9) | feat(capture): add past\_record offer for dry-run whole-item closes | [bob-cli-109.3](bob-cli-109.3.md) | 2026-12-17 09:54:25 EST |
+| bob-plugins | [`bob-plugins@33dd1c6`](https://github.com/bobs-org/bob-plugins/commit/33dd1c6d9d3227451e2a256122b82e16d5140787) | feat(bob-ledger-tools): add Took card answer API | [bob-cli-109.4](bob-cli-109.4.md) | 2026-12-17 10:43:51 EST |
 | bob-mac-capture | [`bob-mac-capture@98cc6e0`](https://github.com/bobs-org/bob-mac-capture/commit/98cc6e061455dc7abaf7ff76c521792c0139d9b2) | feat(capture): decode Took offers and guard -T arguments | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 2026-12-17 10:50:44 EST |
+| bob-plugins | [`bob-plugins@101f5e4`](https://github.com/bobs-org/bob-plugins/commit/101f5e434686f78cc5a2649662e678c765c4f7de) | feat(took): snapshot Today and mirror check\_eligibility in the cycler | [bob-cli-109.5.1.1](bob-cli-109.5.1.1.md) | 2026-12-17 11:25:32 EST |
 | bob-mac-capture | [`bob-mac-capture@04bcfa7`](https://github.com/bobs-org/bob-mac-capture/commit/04bcfa73b16bd43697e00bfbcfdf3f33b3a6cab2) | feat(capture): preserve Took answer through every capture choice | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 11:27:31 EST |
+| bob-plugins | [`bob-plugins@ccff897`](https://github.com/bobs-org/bob-plugins/commit/ccff8977da1e771daac43d8123b8e5ab932ce896) | feat(took): add capability-checked capture preview bridge | [bob-cli-109.5.1.2](bob-cli-109.5.1.2.md) | 2026-12-17 12:07:55 EST |
+| bob-plugins | [`bob-plugins@2f10bcf`](https://github.com/bobs-org/bob-plugins/commit/2f10bcfe3ced03689ad1c38803a122c510a18220) | feat(task-status-cycler): settle completed tasks into Took ledger | [bob-cli-109.5.1.3](bob-cli-109.5.1.3.md) | 2026-12-17 13:25:32 EST |
+| bob-plugins | [`bob-plugins@4f18f0a`](https://github.com/bobs-org/bob-plugins/commit/4f18f0a7324aaa7c6cc29caa8bc20dcc20eda8c1) | feat(task-status-cycler): route Ctrl+Enter through Took lifecycle | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 2026-12-17 14:10:14 EST |
 | bob-mac-capture | [`bob-mac-capture@db82e77`](https://github.com/bobs-org/bob-mac-capture/commit/db82e77f51d650649d56f4fcc48df2781b7390f9) | feat(capture): add standalone Took card and keyboard interaction | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 14:22:35 EST |
 | bob-cli | [`cf0d0b1`](https://github.com/bobs-org/bob-cli/commit/cf0d0b16542cc9b159ac9f563c51ba865843dd0d) | fix(capture): track the new Took block when moving child notes | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:01 EST |
+| bob-plugins | [`bob-plugins@92f3a5e`](https://github.com/bobs-org/bob-plugins/commit/92f3a5e89284aea32895085533e61003c84fc58e) | feat(task-status-cycler): handle Took on selected Task Links | [bob-cli-109.5.1.5](bob-cli-109.5.1.5.md) | 2026-12-17 14:47:55 EST |
 | bob-mac-capture | [`bob-mac-capture@cc180b8`](https://github.com/bobs-org/bob-mac-capture/commit/cc180b8fe3a768c4523fe5738071ff751308d154) | fix(capture): keep Took bound to one preview through routing and refusals | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2026-12-17 15:07:22 EST |
+| bob-plugins | [`bob-plugins@b44661e`](https://github.com/bobs-org/bob-plugins/commit/b44661ec945db389c91e0107d18701e0e7b8d96f) | fix(task-status-cycler): accept unnamed Took receipts | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:10:42 EST |
+| bob-plugins | [`bob-plugins@e916023`](https://github.com/bobs-org/bob-plugins/commit/e91602321613e7e1eea8a2da589e8ef7318ea03e) | fix(task-status-cycler): resolve desktop bob for Took previews and commits | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:27:43 EST |
 | bob-cli--plans | [`bob-cli--plans@1ae5a04`](https://github.com/bobs-org/bob-cli--plans/commit/1ae5a0473c37fdc0ea6007ce947bcf87aaa12eab) | docs(plans): mark the Took Ctrl+Enter epic done | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:28:21 EST |
 | bob-mac-capture | [`bob-mac-capture@f5d357d`](https://github.com/bobs-org/bob-mac-capture/commit/f5d357d01923d0a5be2584b0a58d3ca343c27d38) | fix(capture): require the same digit to confirm Took warnings | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 15:48:50 EST |
 | bob-mac-capture | [`bob-mac-capture@17e4914`](https://github.com/bobs-org/bob-mac-capture/commit/17e4914500ba70c7c7308de34f361ede30a2e17e) | feat(mac-capture): connect Took preview to guarded submit | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 16:46:56 EST |
@@ -173,6 +183,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@40626ad`](https://github.com/bobs-org/bob-mac-capture/commit/40626ad4c8f01a92ba9c9cb179baa1278a0f6b53) | fix(took): repair deferred badge AX, stale check, and hosted tests | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:05:51 EST |
 | bob-mac-capture | [`bob-mac-capture@25a0677`](https://github.com/bobs-org/bob-mac-capture/commit/25a0677aa43c3570ea5ecc62c461650a783828a6) | test(took): check held batch preview and declare fake relation grammar | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 00:50:18 EST |
 | bob-cli--plans | [`bob-cli--plans@051d12b`](https://github.com/bobs-org/bob-cli--plans/commit/051d12bf9191b9a0731884252362030666e370b9) | docs(plans): mark 202612/mac\_took\_step.md done | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 01:40:13 EST |
+| bob-cli | [`6db87be`](https://github.com/bobs-org/bob-cli/commit/6db87bebdf76fcc3ddec4b11042d2dd6b33549c1) | docs(decisions): publish Took card and identity-scoped record decisions | [bob-cli-109](README.md) | 2026-12-18 01:59:17 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -188,6 +199,7 @@ flowchart TD
 | read-by | [agent:bob-cli-109.6.1.land][6] | Check outer scope for missing CLI offer and the measurements | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--1][6] | Inspect epic, phase, and known CI issues after macos-ci-check failure | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--2][6] | Verify open companion beads before staging macos-ci-check | 2 |
+| read-by | [agent:bob-cli-109.6.1.land--4][6] | Audit bob-cli-109.6.1, bob-cli-109.6, outer epic bob-cli-109, and follow-up/blocker beads before closing bob-cli-109.6.1 and bob-cli-109.6 | 3 |
 | read-by | [agent:jh][7] | Check active responsibility for the TookSettleInput build failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md

@@ -46,6 +46,7 @@ panel: activate the preview and modal step together, test through the hosted pan
 | read-by | [agent:bob-cli-109.6.1.4--2][1] | Verify note #1 preserved, note #2 PROPOSED FOLLOW-UP recorded, and bob-cli-109.6.1.4 closed | 2 |
 | read-by | [agent:bob-cli-109.6.1.land][2] | Need the child scope and notes | 1 |
 | read-by | [agent:bob-cli-109.6.1.land--2][2] | Verify all four child phases of bob-cli-109.6.1 are closed before preparing final landing | 2 |
+| read-by | [agent:bob-cli-109.6.1.land--4][2] | Verify all four child phase details and close evidence for bob-cli-109.6.1 and bob-cli-109.6 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md

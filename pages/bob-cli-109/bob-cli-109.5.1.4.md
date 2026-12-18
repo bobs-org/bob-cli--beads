@@ -24,7 +24,13 @@ task_close: wire command and Vim entry points, scope retirement, consume receipt
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.5.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.4/README.md) | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@4f18f0a`](https://github.com/bobs-org/bob-plugins/commit/4f18f0a7324aaa7c6cc29caa8bc20dcc20eda8c1) | feat(task-status-cycler): route Ctrl+Enter through Took lifecycle | [bob-cli-109.5.1.4](bob-cli-109.5.1.4.md) | 2026-12-17 14:10:14 EST |
 
 <!-- sase:referenced-by:start -->
 
