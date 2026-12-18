@@ -38,7 +38,9 @@ cli-type-expand-vectors: extract pure configured-type expansion and accelerator 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10t.1][1] | Need the phase scope, design file, and prior work notes | 1 |
+| read-by | [agent:bob-cli-10t.2][2] | Verify Phase 1 landing and commits | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md
 
 <!-- sase:referenced-by:end -->

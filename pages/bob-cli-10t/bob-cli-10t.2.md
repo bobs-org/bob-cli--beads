@@ -20,7 +20,7 @@ ledger-tools-type-expand-api: decode accelerator in bob-ledger-tools, persist th
 ## Dependencies
 
 - **Depends on:** [bob-cli-10t.1](bob-cli-10t.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10t.3](bob-cli-10t.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10t.3](bob-cli-10t.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -33,3 +33,15 @@ ledger-tools-type-expand-api: decode accelerator in bob-ledger-tools, persist th
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@7ec3d31`](https://github.com/bobs-org/bob-plugins/commit/7ec3d3112e2cf51569603a419b7368649ce0fbbe) | feat(ledger-tools): mirror type expansion, persist themes report, and expose api.themes helpers | [bob-cli-10t.2](bob-cli-10t.2.md) | 2026-12-18 14:47:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10t.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md
+
+<!-- sase:referenced-by:end -->
