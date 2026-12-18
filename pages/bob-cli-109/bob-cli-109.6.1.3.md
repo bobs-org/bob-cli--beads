@@ -50,7 +50,9 @@ submission: bind a Took answer to a fresh preview, validate raw edits with Bob a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.6.1.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-109.6.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
 
 <!-- sase:referenced-by:end -->

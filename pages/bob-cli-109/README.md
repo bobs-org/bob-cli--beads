@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/took_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:f3f63ebc14ed80190c39d8fe | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/took_card.md
 
@@ -141,7 +141,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 0 |
 
 ## Commits
@@ -169,6 +169,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@17e4914`](https://github.com/bobs-org/bob-mac-capture/commit/17e4914500ba70c7c7308de34f361ede30a2e17e) | feat(mac-capture): connect Took preview to guarded submit | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 16:46:56 EST |
 | bob-mac-capture | [`bob-mac-capture@b97b543`](https://github.com/bobs-org/bob-mac-capture/commit/b97b543c8e0eb3b101e0471d022457776a9ee93d) | fix(mac-capture): replace Took preview ledger row and add hosted panel tests | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 22:06:33 EST |
 | bob-mac-capture | [`bob-mac-capture@f8287ad`](https://github.com/bobs-org/bob-mac-capture/commit/f8287adfcfb670b101a9abbbb05fda726e48fa69) | test(capture): sync the Took receipt fixture with Bob’s recorded block role | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 22:36:59 EST |
+| bob-mac-capture | [`bob-mac-capture@96957a8`](https://github.com/bobs-org/bob-mac-capture/commit/96957a81cf0255dd4213edde08a04e78d990b674) | fix(took): guard multi-close batches, mixed previews, and pre-launch identity | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 23:18:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -181,13 +182,15 @@ flowchart TD
 | read-by | [agent:bob-cli-109.1.1.land--5][3] | Final check that the outer Took epic remains open | 3 |
 | read-by | [agent:bob-cli-109.5.1.3][4] | Compare this task with the reproduced prose-field-roles failure found during Took card verification | 2 |
 | read-by | [agent:bob-cli-109.5.1.land--esc_abae2c0b][5] | Confirm outer epic was left open for its land agent | 2 |
-| read-by | [agent:jh][6] | Check active responsibility for the TookSettleInput build failure | 1 |
+| read-by | [agent:bob-cli-109.6.1.land][6] | Check outer scope for missing CLI offer and the measurements | 1 |
+| read-by | [agent:jh][7] | Check active responsibility for the TookSettleInput build failure | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-104.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-105.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.1.1.land.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.5.1.3/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.5.1.land.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.jh/README.md
 
 <!-- sase:referenced-by:end -->

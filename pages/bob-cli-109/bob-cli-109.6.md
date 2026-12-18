@@ -36,7 +36,9 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.6.1.4--2][1] | Verify existing notes, parent context, and bob-cli-10o pre-existing test failure tracking before closing bob-cli-109.6.1.4 | 1 |
+| read-by | [agent:bob-cli-109.6.1.land][2] | Check the containing phase acceptance criteria and previous notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
 
 <!-- sase:referenced-by:end -->

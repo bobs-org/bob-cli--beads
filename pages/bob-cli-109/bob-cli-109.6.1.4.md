@@ -44,7 +44,9 @@ panel: activate the preview and modal step together, test through the hosted pan
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-109.6.1.4--2][1] | Verify note #1 preserved, note #2 PROPOSED FOLLOW-UP recorded, and bob-cli-109.6.1.4 closed | 2 |
+| read-by | [agent:bob-cli-109.6.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md
 
 <!-- sase:referenced-by:end -->
