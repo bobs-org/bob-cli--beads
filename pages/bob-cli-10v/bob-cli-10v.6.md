@@ -15,3 +15,9 @@ plugins-area-cabinet-and-docs: mount render-time ROOT slice rows in Area Card Al
 
 - **Depends on:** [bob-cli-10v.5](bob-cli-10v.5.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |

@@ -15,3 +15,9 @@ root-albums-area-field-and-identity: implement values: area validation, root.md 
 
 - **Depends on:** [bob-cli-10v.2](bob-cli-10v.2.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.4](bob-cli-10v.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.3/README.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 0 |

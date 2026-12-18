@@ -7,6 +7,18 @@
 **Created:** 2026-12-18 16:14:03 EST
 **Plan:** [202612/choice\_field\_rules\_and\_root\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/choice_field_rules_and_root_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_area_field_v1`), and root albums (`root_albums_v1`) across `bob-cli`, `bob-plugins`, `bob-mac-capture`, documentation, host-currency probes, and approved glossary strands.
@@ -15,21 +27,21 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10v.1](bob-cli-10v.1.md) | Parse, validate, and evaluate choice-field rules in bob-cli | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10v.8](bob-cli-10v.8.md) | Update bob-cli documentation and approved memory notes | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+| [bob-cli-10v.1](bob-cli-10v.1.md) | Parse, validate, and evaluate choice-field rules in bob-cli | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.8](bob-cli-10v.8.md) | Update bob-cli documentation and approved memory notes | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-10v: Choice-Field Rules and Root Albums [in_progress]"]
-    n1["bob-cli-10v.1: Parse, validate, and evaluate choice-field rules in bob-cli [in_progress]"]
+    n1["bob-cli-10v.1: Parse, validate, and evaluate choice-field rules in bob-cli [closed]"]
     n2["bob-cli-10v.2: Wire choice rules into capture, completion, and album update ops [in_progress]"]
     n3["bob-cli-10v.3: Add FieldKind::Area, root-album identity, create, and completion [in_progress]"]
     n4["bob-cli-10v.4: Add automatic area walks, slice reports, CLI filters, and currency probes [in_progress]"]
@@ -55,3 +67,23 @@ flowchart TD
     n6 -.-> n8
     n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10v.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md) | [bob-cli-10v.1](bob-cli-10v.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.2/README.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.3/README.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.land/README.md) | [bob-cli-10v](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`51a4ee7`](https://github.com/bobs-org/bob-cli/commit/51a4ee76bbbf6007cbc7e244e4d435c6ea0d0402) | feat(records): parse, validate, and evaluate choice-field rules | [bob-cli-10v.1](bob-cli-10v.1.md) | 2026-12-18 18:38:25 EST |
