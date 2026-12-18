@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.land.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 5 |
-| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md) | [bob-cli-109](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.land.md) | [bob-cli-109](README.md) | 3 |
 
 ## Commits
 
@@ -187,6 +187,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@051d12b`](https://github.com/bobs-org/bob-cli--plans/commit/051d12bf9191b9a0731884252362030666e370b9) | docs(plans): mark 202612/mac\_took\_step.md done | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-18 01:40:13 EST |
 | bob-cli | [`6db87be`](https://github.com/bobs-org/bob-cli/commit/6db87bebdf76fcc3ddec4b11042d2dd6b33549c1) | docs(decisions): publish Took card and identity-scoped record decisions | [bob-cli-109](README.md) | 2026-12-18 01:59:17 EST |
 | bob-cli | [`e4fcad5`](https://github.com/bobs-org/bob-cli/commit/e4fcad51d36e2c4e694cd61ab0b10a84efcc799d) | feat(capture): land standalone took gap-note offers with x parity | [bob-cli-109](README.md) | 2026-12-18 02:37:09 EST |
+| bob-cli--plans | [`bob-cli--plans@9a1e348`](https://github.com/bobs-org/bob-cli--plans/commit/9a1e34841a3e54fe903ff26c9380d07e2cf58bf6) | docs(plans): mark took\_card plan done | [bob-cli-109](README.md) | 2026-12-18 02:38:44 EST |
 
 <!-- sase:referenced-by:start -->
 
