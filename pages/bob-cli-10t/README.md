@@ -61,7 +61,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10t.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.1/README.md) | [bob-cli-10t.1](bob-cli-10t.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10t.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.2/README.md) | [bob-cli-10t.2](bob-cli-10t.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10t.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10t.3/README.md) | [bob-cli-10t.3](bob-cli-10t.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10t.land.md) | [bob-cli-10t](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10t.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10t.land.md) | [bob-cli-10t](README.md) | 2 |
 
 ## Commits
 
@@ -71,6 +71,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@7ec3d31`](https://github.com/bobs-org/bob-plugins/commit/7ec3d3112e2cf51569603a419b7368649ce0fbbe) | feat(ledger-tools): mirror type expansion, persist themes report, and expose api.themes helpers | [bob-cli-10t.2](bob-cli-10t.2.md) | 2026-12-18 14:47:17 EST |
 | bob-plugins | [`bob-plugins@37abe68`](https://github.com/bobs-org/bob-plugins/commit/37abe688d26188e58fed7628d413459fc6056947) | feat(navigation-hotkeys): expand Task Card Type-stage with rewrite ranking | [bob-cli-10t.3](bob-cli-10t.3.md) | 2026-12-18 15:43:39 EST |
 | bob-cli | [`e6c9a30`](https://github.com/bobs-org/bob-cli/commit/e6c9a303f4a7c2348d68e202d03b8cbb6c59c4a5) | feat(pomodoro-themes): finish configured type expansion with shared vectors | [bob-cli-10t](README.md) | 2026-12-18 17:48:19 EST |
+| bob-plugins | [`bob-plugins@6564c6b`](https://github.com/bobs-org/bob-plugins/commit/6564c6bc1efe75cbb1024e753f7f3b292d2e75a9) | feat(navigation-hotkeys): land Type-stage expansion with invalidation guard | [bob-cli-10t](README.md) | 2026-12-18 17:49:22 EST |
 
 <!-- sase:referenced-by:start -->
 
