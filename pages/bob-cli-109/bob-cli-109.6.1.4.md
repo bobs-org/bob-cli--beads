@@ -36,3 +36,15 @@ panel: activate the preview and modal step together, test through the hosted pan
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@17e4914`](https://github.com/bobs-org/bob-mac-capture/commit/17e4914500ba70c7c7308de34f361ede30a2e17e) | feat(mac-capture): connect Took preview to guarded submit | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 16:46:56 EST |
 | bob-mac-capture | [`bob-mac-capture@b97b543`](https://github.com/bobs-org/bob-mac-capture/commit/b97b543c8e0eb3b101e0471d022457776a9ee93d) | fix(mac-capture): replace Took preview ledger row and add hosted panel tests | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 22:06:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.6.1.4--2][1] | Verify note #1 preserved, note #2 PROPOSED FOLLOW-UP recorded, and bob-cli-109.6.1.4 closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
+
+<!-- sase:referenced-by:end -->

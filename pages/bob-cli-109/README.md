@@ -36,6 +36,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 [2026-12-17T22:48:45Z · bob-cli-10k.land] DISCOVERED ISSUE: Triaged from bob-cli-10k.7 (note #3). native::capture::took::assemble::tests::settled_day_survives_production_reconcile_twice (introduced in 81fe1996 for bob-cli-109.1.1) sets BOB_NOW and BOB_DAY_FILE with --retry-timeout 0 at src/native/capture/took/assemble.rs:1640-1649 without isolating XDG_STATE_HOME, so full-suite cargo test --lib runs can exit 1 with 'another Bob vault maintenance run is already active' against the shared maintenance.lock.
 
+[2026-12-18T03:18:26Z · bob-cli-109.6.1.land] DISCOVERED ISSUE: Confirming bob-cli-109.6 #1 during bob-cli-109.6.1 landing. In a disposable vault using bob b9bcc029 (same Rust as 0523ef49), the SIMPLE_DAY case from Mac Scripts/generate-took-fixtures.sh at 14:53 UTC and capture -T 1 --expect-past-windows 1450-1455 -- "!dev:task" recorded READ and produced an empty 1355 gap bullet after FIX ended at 13:55. The 55-minute bracketed gap returned gap_note: null. src/native/capture/gap_note.rs::gestures_from_items only considers pomodoro_start, pomodoro_close and pomodoro_past. Please cover standalone recorded Took at the outer landing per took_card §8 and keep zero silent. The Mac handles an injected offer using presentGapNoteOffer and must not fabricate one.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -139,7 +141,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 0 |
 
 ## Commits
@@ -166,6 +168,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@f5d357d`](https://github.com/bobs-org/bob-mac-capture/commit/f5d357d01923d0a5be2584b0a58d3ca343c27d38) | fix(capture): require the same digit to confirm Took warnings | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 15:48:50 EST |
 | bob-mac-capture | [`bob-mac-capture@17e4914`](https://github.com/bobs-org/bob-mac-capture/commit/17e4914500ba70c7c7308de34f361ede30a2e17e) | feat(mac-capture): connect Took preview to guarded submit | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 16:46:56 EST |
 | bob-mac-capture | [`bob-mac-capture@b97b543`](https://github.com/bobs-org/bob-mac-capture/commit/b97b543c8e0eb3b101e0471d022457776a9ee93d) | fix(mac-capture): replace Took preview ledger row and add hosted panel tests | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 22:06:33 EST |
+| bob-mac-capture | [`bob-mac-capture@f8287ad`](https://github.com/bobs-org/bob-mac-capture/commit/f8287adfcfb670b101a9abbbb05fda726e48fa69) | test(capture): sync the Took receipt fixture with Bob’s recorded block role | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 22:36:59 EST |
 
 <!-- sase:referenced-by:start -->
 

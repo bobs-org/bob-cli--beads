@@ -17,6 +17,8 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 
 [2026-12-17T15:05:47Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent bob-cli-109.6--plan)
 
+[2026-12-18T03:18:15Z · bob-cli-109.6.1.land] PROPOSED FOLLOW-UP: Mac timing exception relayed from bob-cli-109.6.1.1 #2 and bob-cli-109.6.1.4 #1. No live Mac session was available. Track paired eligible and control preview-settled p50/p95 on bob-cli-10r. The 24h unpaired n=4 sample is not acceptance. The NO COMMIT (unexplained) from the planning agent in #2 is accounted for by plan:202612/mac_took_step.md, its four completed implementation phases and the linked Mac commits starting at 98cc6e06. Landing is pending the mixed-close correction.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.3](bob-cli-109.3.md) ✓ · ⧖ 2026-12-16
@@ -26,3 +28,15 @@ took-mac: add the preview row, the in-panel Took step before successor offers, t
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-109.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.md) | [bob-cli-109.6](bob-cli-109.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-109.6.1.4--2][1] | Verify existing notes, parent context, and bob-cli-10o pre-existing test failure tracking before closing bob-cli-109.6.1.4 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md
+
+<!-- sase:referenced-by:end -->

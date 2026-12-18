@@ -25,11 +25,27 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 Preview Bob's offer, let the user choose a duration or skip, and carry that choice through successor and route decisions into one guarded capture. An old Bob keeps its current behavior and canceling leaves the task open.
 
+## Notes
+
+[2026-12-18T03:19:22Z · bob-cli-109.6.1.land] LAND REVIEW — all four phases closed done, no NO COMMIT notes on children, no previous epic note, no epic symbols here or on bob-cli-109.6. Read plan:202612/mac_took_step.md, the enclosing plan and final choices, all 26 child notes and Mac history 67e35cf0..b97b543c. Verified protocol 98cc6e06, selection db82e77f/f5d357d0, continuation 04bcfa73/cc180b8f and panel 17e49145/b97b543c against source, tests and docs. Default five, instant clean digits, confirmed warnings, explicit zero, no running-session prompt, Bob-owned timing, explicit successor, jump, fresh guards and cancellation are represented. Mac 441d8812 fixed build, 9362f2b9 is independent refs work, 58798b94 repaired the editor test harness. Reviewed bob-cli 6b290975..0523ef49. Only cf0d0b16 changed Took output. Regenerated all nine fixtures twice against bob b9bcc029 (HEAD differs only in docs), refreshed the created block role from changed to recorded and confirmed byte parity. Real isolated guarded close yielded READ 1450-1455, no Gap Note for a 55-minute gap. Confirmed missing CLI gesture to bob-cli-109 per enclosing phase #1. Parent phase #2 was plan-only delegation, evidenced by the linked plan and seven Mac bead commits. No Rust, plugin, release or memory work here.
+
+[2026-12-18T03:19:29Z · bob-cli-109.6.1.land] REMAINING WORK — Keep this epic open for a tale. With the generator SIMPLE_DAY and a done task, a plain dry run on !dev:task plus !dev:done, reversed order, or duplicate !dev:task returns one completed eligible and one already_done item. Adding -T 1 returns took_ambiguous. CaptureTookOffer.availability currently counts only completed actions instead of whole task_complete items. The mixed Buy milk fixture also draws the unchosen fallback move into FIX because the batch block suppression is single-only. BobProcessClient checks -T before awaiting the lane but does not compare its proven identity again at launch. Tests cover replacement before capture only. Address the batch gate, preview and launch guard with regressions and accurate compatibility docs before closing.
+
+[2026-12-18T03:21:12Z · bob-cli-109.6.1.land] FOLLOW-UP TRIAGE — 13 entries, all covered. bob-cli-109.6.1.1 #2 and bob-cli-109.6.1.4 #1 → ready small bob-cli-10r, paired Mac timing, relayed to bob-cli-109.6 under the approved no-session exception. No valid A/B yet. bob-cli-109.6.1.2 #10 → ready small bob-cli-10q, restore the skipped move-header test from c0dd1e22, confirmed in runs 50207344791 and 50211179855. bob-cli-109.6.1.2 #7/#8/#12, bob-cli-109.6.1.3 #3/#5 and bob-cli-109.6.1.4 #2 → one +1 on bob-cli-10o. Verified all six assertions in job 154855836812 and the subsequent 58798b94 repair in job 154842996869 (run 50207344791, both tests passed, 6562 tests, one skipped, bundle through install green). Declined duplicate tasks. bob-cli-109.6.1.1 #3 and bob-cli-109.6.1.3 #1 → no outstanding retry task. Hosted capacity misses produced no code verdict and were superseded by actual builds and later tests, including all seven Took suites passing in run 50211179855. bob-cli-109.6.1.3 #2 → no new task, 441d8812 corrected argument order, nonoptional client use and visibility. Later Mac builds passed including b97b543c run 50214590326 Build. Verify the integrated snapshot before closing.
+
+[2026-12-18T03:36:01Z · bob-cli-109.6.1.land] LAND VERIFICATION — just check passed on 0523ef49 (SASE run 37d13e1d1e248cb3327a38793d8fdf03, 16,520 passed, 6 ignored, 0 failed). Mac just check-scripts passed 79 tests including docs-test, and git diff --check passed. Using the new HEAD binary, all nine generator fixtures matched byte-for-byte on two runs after the recorded role update. Both 0 and 1 gave took_ambiguous for each of the three two-close cases. For RICH_DAY and x=fix1~1230 with !dev:task, both item orders succeeded with correct guards for 1 and 0. All four stale-window attempts refused without changing the notes. The standalone READ record still returned null gap_note. Keep the epic and parent phase open until the remaining tale is implemented and verified.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@f8287ad`](https://github.com/bobs-org/bob-mac-capture/commit/f8287adfcfb670b101a9abbbb05fda726e48fa69) | test(capture): sync the Took receipt fixture with Bob’s recorded block role | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 2026-12-17 22:36:59 EST |
 
 <!-- sase:referenced-by:start -->
 
