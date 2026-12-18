@@ -34,6 +34,8 @@ Closing a task whose Task Link is planned under one of today's untimed Pomodoro 
 
 [2026-12-17T20:00:40Z · bob-cli-109.5.1.land] RESOLVED (bob-cli-109.5.1.land): Note #2 (scripts/test-prose-field-roles.cjs at plugins/bob-ledger-tools/src/249zc-plugin-took-card-modal.js:260, also proposed on bob-cli-109.5.1.3 note #1 and bob-cli-109.5.1.5 note #1) was fixed in bob-plugins 92f3a5e8 (bob-cli-109.5.1.5) by adding '// bob-text: literal Took duration token' and verified passing 3/3 on 92f3a5e8.
 
+[2026-12-17T22:48:45Z · bob-cli-10k.land] DISCOVERED ISSUE: Triaged from bob-cli-10k.7 (note #3). native::capture::took::assemble::tests::settled_day_survives_production_reconcile_twice (introduced in 81fe1996 for bob-cli-109.1.1) sets BOB_NOW and BOB_DAY_FILE with --retry-timeout 0 at src/native/capture/took/assemble.rs:1640-1649 without isolating XDG_STATE_HOME, so full-suite cargo test --lib runs can exit 1 with 'another Bob vault maintenance run is already active' against the shared maintenance.lock.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -71,7 +73,7 @@ flowchart TD
     n19["bob-cli-109.6.1.1: Decode Took offers and protect the capture arguments [closed]"]
     n20["bob-cli-109.6.1.2: Build the Took card and its keyboard interaction [closed]"]
     n21["bob-cli-109.6.1.3: Preserve Took through every capture choice [closed]"]
-    n22["bob-cli-109.6.1.4: Connect the preview and live panel and verify the full close [in_progress]"]
+    n22["bob-cli-109.6.1.4: Connect the preview and live panel and verify the full close [closed]"]
     n0 --> n1
     n1 --> n2
     n2 --> n3
@@ -136,7 +138,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-109.6.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.1/README.md) | [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-109.6.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.2.md) | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.3.md) | [bob-cli-109.6.1.3](bob-cli-109.6.1.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-109.6.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-109.6.1.4.md) | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-109.6.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.6.1.land/README.md) | [bob-cli-109.6.1](bob-cli-109.6.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-109.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-109.land/README.md) | [bob-cli-109](README.md) | 0 |
 
@@ -163,6 +165,7 @@ flowchart TD
 | bob-cli--plans | [`bob-cli--plans@1ae5a04`](https://github.com/bobs-org/bob-cli--plans/commit/1ae5a0473c37fdc0ea6007ce947bcf87aaa12eab) | docs(plans): mark the Took Ctrl+Enter epic done | [bob-cli-109.5.1](bob-cli-109.5.1.md) | 2026-12-17 15:28:21 EST |
 | bob-mac-capture | [`bob-mac-capture@f5d357d`](https://github.com/bobs-org/bob-mac-capture/commit/f5d357d01923d0a5be2584b0a58d3ca343c27d38) | fix(capture): require the same digit to confirm Took warnings | [bob-cli-109.6.1.2](bob-cli-109.6.1.2.md) | 2026-12-17 15:48:50 EST |
 | bob-mac-capture | [`bob-mac-capture@17e4914`](https://github.com/bobs-org/bob-mac-capture/commit/17e4914500ba70c7c7308de34f361ede30a2e17e) | feat(mac-capture): connect Took preview to guarded submit | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 16:46:56 EST |
+| bob-mac-capture | [`bob-mac-capture@b97b543`](https://github.com/bobs-org/bob-mac-capture/commit/b97b543c8e0eb3b101e0471d022457776a9ee93d) | fix(mac-capture): replace Took preview ledger row and add hosted panel tests | [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) | 2026-12-17 22:06:33 EST |
 
 <!-- sase:referenced-by:start -->
 

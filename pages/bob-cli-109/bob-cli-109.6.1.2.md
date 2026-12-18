@@ -50,7 +50,7 @@ PROPOSED FOLLOW-UP: separated-suffix hosted tests fail on hosted macos-26 — Ca
 ## Dependencies
 
 - **Depends on:** [bob-cli-109.6.1.1](bob-cli-109.6.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [bob-cli-109.6.1.4](bob-cli-109.6.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
