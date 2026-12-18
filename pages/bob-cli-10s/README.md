@@ -29,7 +29,7 @@ Pressing f or F while reading a PDF in Highlights displays high-contrast dark ke
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10s.1](bob-cli-10s.1.md) | Build portable RefsCore link-hints engine and Linux test suite | ◐ in_progress | medium | 2026-12-18 | 1 | 4 |
+| [bob-cli-10s.1](bob-cli-10s.1.md) | Build portable RefsCore link-hints engine and Linux test suite | ◐ in_progress | medium | 2026-12-18 | 1 | 5 |
 | [bob-cli-10s.2](bob-cli-10s.2.md) | Run Mac coexistence/Chrome spike, add Apple Events entitlements, and extend glass toast primitives | ◐ in_progress | small | 2026-12-18 | 1 | 1 |
 | [bob-cli-10s.3](bob-cli-10s.3.md) | Implement Highlights AX/PDFKit viewport reader and tail-append CGEventTap monitor | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10s.4](bob-cli-10s.4.md) | Build link-hints keycap overlay, multi-transport dispatcher, Settings toggle, and AppDelegate wiring | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -61,7 +61,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 4 |
+| [bbugyi200.apollo.bob-cli-10s.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.1.md) | [bob-cli-10s.1](bob-cli-10s.1.md) | 5 |
 | [bbugyi200.apollo.bob-cli-10s.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10s.2.md) | [bob-cli-10s.2](bob-cli-10s.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10s.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.3/README.md) | [bob-cli-10s.3](bob-cli-10s.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10s.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10s.4/README.md) | [bob-cli-10s.4](bob-cli-10s.4.md) | 0 |
@@ -77,6 +77,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@1ef17c8`](https://github.com/bobs-org/bob-mac-capture/commit/1ef17c823cc66ddc92cfc6b432d82c246e9f6c64) | test(refs): correct Highlights link hint expectations | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:26:45 EST |
 | bob-mac-capture | [`bob-mac-capture@5d659a7`](https://github.com/bobs-org/bob-mac-capture/commit/5d659a7b48088e73f22d7dc40d29bdc8df8640da) | test(refs): correct reset-mode hint count | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:35:40 EST |
 | bob-mac-capture | [`bob-mac-capture@5b15439`](https://github.com/bobs-org/bob-mac-capture/commit/5b154396f2b939c34273796d7820bb1c8e5da1f7) | fix(refs): keep toast helper within internal API | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 08:54:05 EST |
+| bob-mac-capture | [`bob-mac-capture@d9d8b0e`](https://github.com/bobs-org/bob-mac-capture/commit/d9d8b0e065d8aca2ab020a04b3dbe907a9c44f2f) | test: retire capture alias tip on submit | [bob-cli-10s.1](bob-cli-10s.1.md) | 2026-12-18 09:35:17 EST |
 
 <!-- sase:referenced-by:start -->
 
