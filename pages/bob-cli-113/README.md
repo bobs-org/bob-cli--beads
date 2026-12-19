@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/youtube_ref_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/youtube_ref_notes.md
 
@@ -40,7 +40,7 @@ Support YouTube single-video links as first-class, PDF-backed ref_type: videos d
 | [bob-cli-113.1](bob-cli-113.1.md) | YouTube URL grammar, policy, identity, and capture lane | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-113.2](bob-cli-113.2.md) | Bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-113.3](bob-cli-113.3.md) | Ref create, background ingest, Google Keep verification, and docs | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-113.4](bob-cli-113.4.md) | Obsidian videos Ref Card, Reading Board, and Copy Moment modal | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [bob-cli-113.4](bob-cli-113.4.md) | Obsidian videos Ref Card, Reading Board, and Copy Moment modal | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-113.5](bob-cli-113.5.md) | Bob Mac Capture preview fix and Bob Refs video support | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
 | [bob-cli-113.6](bob-cli-113.6.md) | Update refs.base and migrate the two 2026-12-18 Keep video shares | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
 
@@ -52,7 +52,7 @@ flowchart TD
     n1["bob-cli-113.1: YouTube URL grammar, policy, identity, and capture lane [closed]"]
     n2["bob-cli-113.2: Bot-gate-resilient metadata ladder, PDF dossiers, and video.json store [closed]"]
     n3["bob-cli-113.3: Ref create, background ingest, Google Keep verification, and docs [closed]"]
-    n4["bob-cli-113.4: Obsidian videos Ref Card, Reading Board, and Copy Moment modal [in_progress]"]
+    n4["bob-cli-113.4: Obsidian videos Ref Card, Reading Board, and Copy Moment modal [closed]"]
     n5["bob-cli-113.5: Bob Mac Capture preview fix and Bob Refs video support [in_progress]"]
     n6["bob-cli-113.6: Update refs.base and migrate the two 2026-12-18 Keep video shares [in_progress]"]
     n0 --> n1
@@ -76,8 +76,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-113.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.1/README.md) | [bob-cli-113.1](bob-cli-113.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-113.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.2/README.md) | [bob-cli-113.2](bob-cli-113.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-113.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md) | [bob-cli-113.3](bob-cli-113.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.5/README.md) | [bob-cli-113.5](bob-cli-113.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.5.md) | [bob-cli-113.5](bob-cli-113.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-113.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.6/README.md) | [bob-cli-113.6](bob-cli-113.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-113.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.land/README.md) | [bob-cli-113](README.md) | 0 |
 
@@ -88,6 +88,7 @@ flowchart TD
 | bob-cli | [`e4d3547`](https://github.com/bobs-org/bob-cli/commit/e4d354796b38b175083ace460d6aaa037811611f) | feat!: add YouTube URL identity and capture routing | [bob-cli-113.1](bob-cli-113.1.md) | 2026-12-19 08:38:07 EST |
 | bob-cli | [`ae07da5`](https://github.com/bobs-org/bob-cli/commit/ae07da57b8cc55ef2c62b17c357792d6b51b2c6a) | feat(youtube): bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | [bob-cli-113.2](bob-cli-113.2.md) | 2026-12-19 10:33:38 EST |
 | bob-cli | [`b6e0dd7`](https://github.com/bobs-org/bob-cli/commit/b6e0dd7ca2c99cdc31a6f03a73e566ec6eee27ce) | feat!: add YouTube ref create, ingest, gkeep verification, and docs | [bob-cli-113.3](bob-cli-113.3.md) | 2026-12-19 14:37:37 EST |
+| bob-plugins | [`bob-plugins@76ba357`](https://github.com/bobs-org/bob-plugins/commit/76ba357e09a85aa2eb6a3abcd4a7572c78342bd7) | feat(bob-ledger-tools): add videos Ref Card, Watch chips, and Copy Moment | [bob-cli-113.4](bob-cli-113.4.md) | 2026-12-19 15:17:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -96,7 +97,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-112.land--code][1] | Verify the strict Clippy discovery note was recorded on its owning active epic. | 2 |
+| read-by | [agent:bob-cli-113.3][2] | Check notes on parent epic bob-cli-113 | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-112.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md
 
 <!-- sase:referenced-by:end -->

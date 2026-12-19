@@ -13,7 +13,7 @@ vault-refs-base-and-migration: add videos to ~/bob/refs.base and migrate CikQosc
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-113.4](bob-cli-113.4.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-113.4](bob-cli-113.4.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [bob-cli-113.5](bob-cli-113.5.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -21,3 +21,15 @@ vault-refs-base-and-migration: add videos to ~/bob/refs.base and migrate CikQosc
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-113.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.6/README.md) | [bob-cli-113.6](bob-cli-113.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-113.3][1] | Check phase 6 dependency tree | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md
+
+<!-- sase:referenced-by:end -->
