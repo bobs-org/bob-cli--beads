@@ -33,7 +33,7 @@ Mark one or more bank rows across the bank month editor and Category Card, flag 
 | [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ✓ closed | medium | 2026-12-18 | 1 | 3 |
 | [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10y.4](bob-cli-10y.4.md) | Category Card marking, api.bank v3 Alt+F delegation, and bank cards | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ✓ closed | small | 2026-12-18 | 1 | 1 |
+| [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ✓ closed | small | 2026-12-18 | 1 | 2 |
 
 ## Lineage
 
@@ -65,7 +65,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.2.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 3 |
 | [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.land/README.md) | [bob-cli-10y](README.md) | 0 |
 
 ## Commits
@@ -79,6 +79,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@608784a`](https://github.com/bobs-org/bob-plugins/commit/608784a7802aef7b9dc0a16911a32e43dd1249fa) | feat(bank): add session mark basket, Bank Flag Card, and live flag chips | [bob-cli-10y.3](bob-cli-10y.3.md) | 2026-12-19 02:23:18 EST |
 | bob-plugins | [`bob-plugins@302886f`](https://github.com/bobs-org/bob-plugins/commit/302886fd18d71d0db38123db16b1fe29e85875cf) | feat(bank): wire Category Card marks, Alt+F flag, and bank cards | [bob-cli-10y.4](bob-cli-10y.4.md) | 2026-12-19 03:10:02 EST |
 | bob-cli | [`12b6028`](https://github.com/bobs-org/bob-cli/commit/12b6028de07806b81713d6cc326b4ddc50cff19f) | docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:52:58 EST |
+| bob-plugins | [`bob-plugins@e1ca51c`](https://github.com/bobs-org/bob-plugins/commit/e1ca51cacce7e16dbf87bc9aa0ee004afeaca3c0) | docs(ledger-tools): document flagged bank row groups and Alt+F delegation | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:53:34 EST |
 
 <!-- sase:referenced-by:start -->
 

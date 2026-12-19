@@ -24,13 +24,14 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`12b6028`](https://github.com/bobs-org/bob-cli/commit/12b6028de07806b81713d6cc326b4ddc50cff19f) | docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:52:58 EST |
+| bob-plugins | [`bob-plugins@e1ca51c`](https://github.com/bobs-org/bob-plugins/commit/e1ca51cacce7e16dbf87bc9aa0ee004afeaca3c0) | docs(ledger-tools): document flagged bank row groups and Alt+F delegation | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:53:34 EST |
 
 <!-- sase:referenced-by:start -->
 
