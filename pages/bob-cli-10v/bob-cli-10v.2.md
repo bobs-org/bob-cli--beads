@@ -43,6 +43,7 @@ choice-rules-capture-and-album-ops: emit backward-compatible rule metadata in ca
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.2--1][1] | Need the phase scope, design file, decisions, and prior notes before fixing the monitored check failure | 1 |
 | read-by | [agent:bob-cli-10v.2--2][1] | Need current phase scope and status before recording verification and closing | 1 |
+| read-by | [agent:bob-cli-10v.2--7][1] | Confirm the assigned phase closed with the successful verification note before final declaration | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md
 

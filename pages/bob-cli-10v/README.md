@@ -31,7 +31,7 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10v.1](bob-cli-10v.1.md) | Parse, validate, and evaluate choice-field rules in bob-cli | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ✓ closed | medium | 2026-12-18 | 1 | 4 |
-| [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -76,7 +76,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10v.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md) | [bob-cli-10v.1](bob-cli-10v.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 4 |
-| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.3/README.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.3.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
@@ -93,6 +93,7 @@ flowchart TD
 | bob-cli | [`7ad6be7`](https://github.com/bobs-org/bob-cli/commit/7ad6be7d2d3550ad41b2c003a0e779dd2fab87b8) | fix(albums): remove duplicate rule inverse field | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 19:27:40 EST |
 | bob-cli | [`771b861`](https://github.com/bobs-org/bob-cli/commit/771b86107705c82cac685d662cca71d815f13493) | fix(albums): restore choice rule unset parsing | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 19:57:56 EST |
 | bob-cli | [`2cefa49`](https://github.com/bobs-org/bob-cli/commit/2cefa49504e66e36c782577b2fb244a4905ca572) | test(capture): assert missing fields in dry-run output | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 22:25:53 EST |
+| bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | [bob-cli-10v.3](bob-cli-10v.3.md) | 2026-12-19 00:30:27 EST |
 
 <!-- sase:referenced-by:start -->
 

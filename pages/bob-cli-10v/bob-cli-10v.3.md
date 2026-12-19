@@ -20,4 +20,10 @@ root-albums-area-field-and-identity: implement values: area validation, root.md 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.3/README.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.3.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | [bob-cli-10v.3](bob-cli-10v.3.md) | 2026-12-19 00:30:27 EST |
