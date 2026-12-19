@@ -19,7 +19,7 @@ today-walk-queue-api: enrich todayCache metadata, build pure todayWalkQueueFromT
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-112.2](bob-cli-112.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-112.2](bob-cli-112.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -33,3 +33,15 @@ today-walk-queue-api: enrich todayCache metadata, build pure todayWalkQueueFromT
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ed9e496`](https://github.com/bobs-org/bob-plugins/commit/ed9e496b0bcf62f34e257d39f2e56d1d18fb9534) | feat(ledger-tools): add api.todayWalk v1 queue engine | [bob-cli-112.1](bob-cli-112.1.md) | 2026-12-19 07:19:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.1][1] | Need the phase scope, design file, notes, and DECISIONS before planning | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.1/README.md
+
+<!-- sase:referenced-by:end -->
