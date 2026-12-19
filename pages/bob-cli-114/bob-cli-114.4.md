@@ -1,0 +1,17 @@
+# Bead: bob-cli-114.4 — Headless Obsidian CDP E2E and startup smoke verification
+
+[Bead Pages](../README.md) / [bob-cli-114](README.md) / bob-cli-114.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7a.plan.md) · **Assignee:** `bob-cli-114.4` · **Size:** medium
+**Created:** 2026-12-19 10:25:36 EST
+**Plan:** [202612/bob\_snippets\_obsidian.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_snippets_obsidian.md)
+
+## Description
+
+obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Live Preview, vimMode true/false, CM-Vim ranged default selection, bob-ledger-tools & bob-emoji coexistence, Ctrl+G S Picker) and startup smoke verification, fixing any real-Obsidian integration issues found.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-114.3](bob-cli-114.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-114.5](bob-cli-114.5.md) ◐ · ⧖ 2026-12-19
