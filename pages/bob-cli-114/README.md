@@ -32,7 +32,7 @@ Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picke
 | [bob-cli-114.1](bob-cli-114.1.md) | Core catalog, session, Prose Guard, and snapshot store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.2](bob-cli-114.2.md) | CodeMirror 6 Tab/Vim extension, decorations, and status pill | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.3](bob-cli-114.3.md) | Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 3 |
+| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 4 |
 | [bob-cli-114.5](bob-cli-114.5.md) | Documentation, chezmoi sync config, and vault rollout | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
 
 ## Lineage
@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-114.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.1/README.md) | [bob-cli-114.1](bob-cli-114.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md) | [bob-cli-114.2](bob-cli-114.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 3 |
+| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 4 |
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.land/README.md) | [bob-cli-114](README.md) | 0 |
 
@@ -77,6 +77,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@fef8827`](https://github.com/bobs-org/bob-plugins/commit/fef88273f9b25d2ad979bec607bc43bd48f7f139) | feat(bob-snippets): add isolated real-Obsidian E2E harness | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:13:55 EST |
 | bob-plugins | [`bob-plugins@c110948`](https://github.com/bobs-org/bob-plugins/commit/c1109480fcda3af85f52fd255f1031ca74cbb21f) | fix(bob-snippets): shorten Electron temp socket path | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:36:01 EST |
 | bob-plugins | [`bob-plugins@fafade2`](https://github.com/bobs-org/bob-plugins/commit/fafade2ef55f7499957cb3f7d3227af6d3794ece) | test(bob-snippets): assert status pill visibility in e2e | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:49:04 EST |
+| bob-plugins | [`bob-plugins@6867efb`](https://github.com/bobs-org/bob-plugins/commit/6867efbc2ac29bdb973b009dfd8fac3f956ba2a8) | fix(bob-snippets): preserve continuation indentation and picker shortcut | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:21:57 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -20,7 +20,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 3 |
+| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 4 |
 
 ## Commits
 
@@ -29,6 +29,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 | bob-plugins | [`bob-plugins@fef8827`](https://github.com/bobs-org/bob-plugins/commit/fef88273f9b25d2ad979bec607bc43bd48f7f139) | feat(bob-snippets): add isolated real-Obsidian E2E harness | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:13:55 EST |
 | bob-plugins | [`bob-plugins@c110948`](https://github.com/bobs-org/bob-plugins/commit/c1109480fcda3af85f52fd255f1031ca74cbb21f) | fix(bob-snippets): shorten Electron temp socket path | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:36:01 EST |
 | bob-plugins | [`bob-plugins@fafade2`](https://github.com/bobs-org/bob-plugins/commit/fafade2ef55f7499957cb3f7d3227af6d3794ece) | test(bob-snippets): assert status pill visibility in e2e | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:49:04 EST |
+| bob-plugins | [`bob-plugins@6867efb`](https://github.com/bobs-org/bob-plugins/commit/6867efbc2ac29bdb973b009dfd8fac3f956ba2a8) | fix(bob-snippets): preserve continuation indentation and picker shortcut | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:21:57 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -37,7 +38,9 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-114.2][1] | Verify phase 2 CM6 extension matches phase 4 E2E expectations | 1 |
+| read-by | [agent:bob-cli-114.4--3][2] | Review assigned phase scope and prior verification notes before final recovery | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md
 
 <!-- sase:referenced-by:end -->
