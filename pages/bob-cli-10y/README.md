@@ -7,6 +7,18 @@
 **Created:** 2026-12-18 20:44:18 EST
 **Plan:** [202612/flagged\_bank\_row\_groups.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/flagged_bank_row_groups.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/flagged_bank_row_groups.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/flagged_bank_row_groups.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Mark one or more bank rows across the bank month editor and Category Card, flag them in one atomic guarded `bob bank flag` write into an unstamped `NEW` morning-review task with bidirectional `|⚑` wikilinks, and derive resolved flag state at read time with zero rewrites back to `bank/YYYY-MM.md`.
@@ -15,18 +27,18 @@ Mark one or more bank rows across the bank month editor and Category Card, flag 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-10y.1](bob-cli-10y.1.md) | Bank flag grammar, read-time task resolution, and import guard | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10y.4](bob-cli-10y.4.md) | Category Card marking, api.bank v3 Alt+F delegation, and bank cards | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+| [bob-cli-10y.1](bob-cli-10y.1.md) | Bank flag grammar, read-time task resolution, and import guard | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10y.4](bob-cli-10y.4.md) | Category Card marking, api.bank v3 Alt+F delegation, and bank cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-10y: Flagged bank row groups [in_progress]"]
-    n1["bob-cli-10y.1: Bank flag grammar, read-time task resolution, and import guard [in_progress]"]
+    n1["bob-cli-10y.1: Bank flag grammar, read-time task resolution, and import guard [closed]"]
     n2["bob-cli-10y.2: Atomic bob bank flag writer and CLI command [in_progress]"]
     n3["bob-cli-10y.3: Session mark basket, Bank Flag Card, and live flag chips [in_progress]"]
     n4["bob-cli-10y.4: Category Card marking, api.bank v3 Alt+F delegation, and bank cards [in_progress]"]
@@ -42,3 +54,20 @@ flowchart TD
     n3 -.-> n4
     n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.1/README.md) | [bob-cli-10y.1](bob-cli-10y.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.2/README.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.land/README.md) | [bob-cli-10y](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`16d9ad3`](https://github.com/bobs-org/bob-cli/commit/16d9ad3679c3619c9af341b143982eeb5c64310b) | feat(bank)!: read-side flagged task resolution with bounded status | [bob-cli-10y.1](bob-cli-10y.1.md) | 2026-12-18 22:56:29 EST |

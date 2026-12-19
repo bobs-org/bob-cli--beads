@@ -15,3 +15,9 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 
 - **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10y.4](bob-cli-10y.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |

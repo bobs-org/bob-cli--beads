@@ -15,3 +15,9 @@ plugin-basket-card-chips: add bob-ledger-tools session basket, Alt+M marking, cu
 
 - **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10y.4](bob-cli-10y.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 0 |
