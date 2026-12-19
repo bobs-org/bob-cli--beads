@@ -19,7 +19,7 @@ today-walk-nav-and-selector: implement 5-tier origin and anchor-gap planning, Po
 
 - **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [bob-cli-112.2](bob-cli-112.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-112.4](bob-cli-112.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-112.4](bob-cli-112.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -32,3 +32,15 @@ today-walk-nav-and-selector: implement 5-tier origin and anchor-gap planning, Po
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ef7b447`](https://github.com/bobs-org/bob-plugins/commit/ef7b44721d260f168da404bb1afc9ad7884c4b64) | feat(nav-hotkeys): add \]t/\]T Today walk, Pomodoro-hue toast, and 5-family selector | [bob-cli-112.3](bob-cli-112.3.md) | 2026-12-19 09:03:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.3/README.md
+
+<!-- sase:referenced-by:end -->
