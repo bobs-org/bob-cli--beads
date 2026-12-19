@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/flagged_bank_row_groups.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/flagged_bank_row_groups.md
 
@@ -24,6 +24,12 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Mark one or more bank rows across the bank month editor and Category Card, flag them in one atomic guarded `bob bank flag` write into an unstamped `NEW` morning-review task with bidirectional `|⚑` wikilinks, and derive resolved flag state at read time with zero rewrites back to `bank/YYYY-MM.md`.
+
+## Notes
+
+[2026-12-19T09:04:04Z · bob-cli-10y.land] Follow-up triage (bob-cli-10y.4 note #1 PROPOSED FOLLOW-UP on bob-plugins load-sensitive perf gates): corroborated bob-cli-pg (+1, api.taskLinks typed-keystroke p95 under apollo load 9-24) and bob-cli-w5 (+1, synthetic editor CPU typing/cursor and expanded editor typing under apollo load 9-24); declined bob-cli-vq as a separate feature bead for host-normalizing athena headroom rather than a duplicate of the apollo load flake. No new task beads created. Authoring a follow-up lander tale to resolve remaining epic defects discovered during land verification (Alt+F non-bank delegation hijack, flag.rs append_to_task UTF-8/context-note bug + missing Phase 2 acceptance tests, Category Card summary text duplication and handoff/repaint gaps, b Walker Footer mark-change refresh, flag_resolve idempotency, and list -F zero-waiting footer).
+
+[2026-12-19T10:11:40Z · bob-cli-10y.land--code] Landed code/test/doc fixes verified for bob-cli-10y (finish_flagged_bank_row_groups.md), but leaving epic open: bob plugins sync --repo bob-plugins --no-pull deployed bob-navigation-hotkeys (+4 -2) and refused bob-ledger-tools without -F because ~/bob/.obsidian/plugins/bob-ledger-tools holds bob-cli-10v.6's pre-rebase dirty deploy (ef6e46bd, sha256 b4036348, 09:21:45Z) before it landed rebased over fe40ea3d as 66f8c395 (sha256 9673e8c3, 09:23:52Z). Verification passed: cargo test --lib native::bank::flag (18/18), cargo test --test cli bank:: (42/42), just check (10409 lib + 5269 cli + all standalone suites), just docs-check (449/449 pytest + 1 skipped font-dep), bob-plugins npm run validate (12/12), npm test unit (12981 pass, 7 skipped env, 0 fail), isolated perf rerun for bob-cli-pg & bob-cli-w5 (16/16 pass under load 5.3-6.87 after load-26 perf timeout in full suite), bob-plugins npm run docs:check. Next after commits land on origin/master: pull bob-plugins cleanly, run bob plugins sync -p bob-ledger-tools -F (or confirm 66f8c395 superseded b4036348), close bob-cli-10y, and mark plans/202612/flagged_bank_row_groups.md status: done.
 
 ## Phases
 
@@ -66,7 +72,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.land/README.md) | [bob-cli-10y](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md) | [bob-cli-10y](README.md) | 1 |
 
 ## Commits
 
@@ -80,6 +86,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@302886f`](https://github.com/bobs-org/bob-plugins/commit/302886fd18d71d0db38123db16b1fe29e85875cf) | feat(bank): wire Category Card marks, Alt+F flag, and bank cards | [bob-cli-10y.4](bob-cli-10y.4.md) | 2026-12-19 03:10:02 EST |
 | bob-cli | [`12b6028`](https://github.com/bobs-org/bob-cli/commit/12b6028de07806b81713d6cc326b4ddc50cff19f) | docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:52:58 EST |
 | bob-plugins | [`bob-plugins@e1ca51c`](https://github.com/bobs-org/bob-plugins/commit/e1ca51cacce7e16dbf87bc9aa0ee004afeaca3c0) | docs(ledger-tools): document flagged bank row groups and Alt+F delegation | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:53:34 EST |
+| bob-cli | [`472cc17`](https://github.com/bobs-org/bob-cli/commit/472cc17f732fd85426fcca946810cf36197ba7f7) | fix(bank): harden bank flag append, route checks, and acceptance coverage | [bob-cli-10y](README.md) | 2026-12-19 05:13:05 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -90,9 +97,11 @@ flowchart TD
 | read-by | [agent:bob-cli-10v.4][1] | Check whether pre-existing bank docs_reference and docs-check failures are tracked on bob-cli-10y phases | 1 |
 | read-by | [agent:bob-cli-10y.3][2] | Check epic parent state and any notes | 1 |
 | read-by | [agent:bob-cli-10y.4][3] | Need epic phase list, prior phase notes, and plan path | 1 |
+| read-by | [agent:bob-cli-10y.5][4] | Check parent epic notes and phase statuses | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md
 
 <!-- sase:referenced-by:end -->

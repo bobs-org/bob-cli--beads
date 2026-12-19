@@ -40,7 +40,9 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.4][1] | Check if pre-existing bank.md docs_reference drift is already tracked by bob-cli-10y.5 | 2 |
+| read-by | [agent:bob-cli-10y.5][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md
 
 <!-- sase:referenced-by:end -->
