@@ -32,7 +32,7 @@ Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picke
 | [bob-cli-114.1](bob-cli-114.1.md) | Core catalog, session, Prose Guard, and snapshot store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.2](bob-cli-114.2.md) | CodeMirror 6 Tab/Vim extension, decorations, and status pill | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.3](bob-cli-114.3.md) | Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 5 |
+| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 6 |
 | [bob-cli-114.5](bob-cli-114.5.md) | Documentation, chezmoi sync config, and vault rollout | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
 
 ## Lineage
@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-114.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.1/README.md) | [bob-cli-114.1](bob-cli-114.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md) | [bob-cli-114.2](bob-cli-114.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 5 |
+| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 6 |
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.land/README.md) | [bob-cli-114](README.md) | 0 |
 
@@ -79,6 +79,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@fafade2`](https://github.com/bobs-org/bob-plugins/commit/fafade2ef55f7499957cb3f7d3227af6d3794ece) | test(bob-snippets): assert status pill visibility in e2e | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 12:49:04 EST |
 | bob-plugins | [`bob-plugins@6867efb`](https://github.com/bobs-org/bob-plugins/commit/6867efbc2ac29bdb973b009dfd8fac3f956ba2a8) | fix(bob-snippets): preserve continuation indentation and picker shortcut | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:21:57 EST |
 | bob-plugins | [`bob-plugins@59763fd`](https://github.com/bobs-org/bob-plugins/commit/59763fdad21bfa5993cfc1ed6f48c5d623c6c994) | test(bob-snippets): type emoji trigger in Obsidian E2E | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:34:44 EST |
+| bob-plugins | [`bob-plugins@293dcd4`](https://github.com/bobs-org/bob-plugins/commit/293dcd46588bec4cbbfefe77c3a701d85acbc758) | test(bob-snippets): assert emoji popup blocks snippet expansion | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:50:51 EST |
 
 <!-- sase:referenced-by:start -->
 
