@@ -13,7 +13,7 @@ root-albums-area-field-and-identity: implement values: area validation, root.md 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10v.2](bob-cli-10v.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10v.2](bob-cli-10v.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.4](bob-cli-10v.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

@@ -17,7 +17,7 @@ choice-rules-schema-eval: add schema keys, static invariants, pure rules evaluat
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10v.2](bob-cli-10v.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.2](bob-cli-10v.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
