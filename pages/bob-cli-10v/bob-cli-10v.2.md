@@ -18,7 +18,7 @@ choice-rules-capture-and-album-ops: emit backward-compatible rule metadata in ca
 ## Dependencies
 
 - **Depends on:** [bob-cli-10v.1](bob-cli-10v.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.3](bob-cli-10v.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.3](bob-cli-10v.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

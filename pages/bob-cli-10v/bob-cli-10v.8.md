@@ -13,7 +13,7 @@ cli-docs-and-memory: update docs/records.md, docs/capture.md, and docs/areas.md,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10v.6](bob-cli-10v.6.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10v.7](bob-cli-10v.7.md) ◐ · ⧖ 2026-12-18
 

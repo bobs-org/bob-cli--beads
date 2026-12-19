@@ -13,7 +13,7 @@ plugins-schema-and-record-cards: add Schema Card rule builder and always_sets co
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.6](bob-cli-10v.6.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
