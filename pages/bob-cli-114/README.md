@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 8 |
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 3 |
-| [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.land.md) | [bob-cli-114](README.md) | 2 |
+| [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.land.md) | [bob-cli-114](README.md) | 3 |
 
 ## Commits
 
@@ -93,6 +93,7 @@ flowchart TD
 | chezmoi | [`chezmoi@3e3ceda`](https://github.com/bbugyi200/dotfiles/commit/3e3ceda91dba343acac3004832bab640d25e6e20) | feat(config): add bob-snippets to plugins.sync | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:38:55 EST |
 | bob-cli | [`8dd9c34`](https://github.com/bobs-org/bob-cli/commit/8dd9c34d2d9e4ddc2fcd740bd6190d22044ee0f0) | fix: refresh the snippets decision index and register agent image argument completions | [bob-cli-114](README.md) | 2026-12-19 16:43:15 EST |
 | bob-plugins | [`bob-plugins@89167da`](https://github.com/bobs-org/bob-plugins/commit/89167da4fa8884ddab2fb6d22ba1f5a141fa64b0) | fix(bob-snippets): restore picker typing, full navigation and live settings updates | [bob-cli-114](README.md) | 2026-12-19 16:44:31 EST |
+| bob-cli--plans | [`bob-cli--plans@dc4bc82`](https://github.com/bobs-org/bob-cli--plans/commit/dc4bc821632663ee66353275379546670b2055a6) | docs(plans): mark the Obsidian snippets epic done | [bob-cli-114](README.md) | 2026-12-19 16:45:12 EST |
 
 <!-- sase:referenced-by:start -->
 
