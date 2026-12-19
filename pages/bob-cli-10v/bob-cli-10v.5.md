@@ -24,13 +24,7 @@ plugins-schema-and-record-cards: add Schema Card rule builder and always_sets co
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ef6e46b`](https://github.com/bobs-org/bob-plugins/commit/ef6e46bd698a264d29f2dab80dd711f210536d8c) | feat(albums): add choice rules and root area cards | [bob-cli-10v.5](bob-cli-10v.5.md) | 2026-12-19 03:40:27 EST |
+| [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

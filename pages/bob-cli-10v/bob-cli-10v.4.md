@@ -22,7 +22,7 @@ root-albums-walk-slices-and-probes: support walk_by: false and AreaGraph default
 - **Depends on:** [bob-cli-10v.3](bob-cli-10v.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.5](bob-cli-10v.5.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.7](bob-cli-10v.7.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

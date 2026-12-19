@@ -18,19 +18,13 @@ plugins-area-cabinet-and-docs: mount render-time ROOT slice rows in Area Card Al
 ## Dependencies
 
 - **Depends on:** [bob-cli-10v.5](bob-cli-10v.5.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@66f8c39`](https://github.com/bobs-org/bob-plugins/commit/66f8c395a15f973dfb69139cab15cce505ff0f64) | feat(albums): paint render-time ROOT slices on Area Cards | [bob-cli-10v.6](bob-cli-10v.6.md) | 2026-12-19 04:23:52 EST |
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -39,7 +33,9 @@ plugins-area-cabinet-and-docs: mount render-time ROOT slice rows in Area Card Al
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.4][1] | Verify slice JSON contract expected by downstream phase bob-cli-10v.6 | 1 |
+| read-by | [agent:bob-cli-10v.6][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -20,7 +20,7 @@ mac-capture-rules-and-area-ui: tolerantly decode rule_by and area candidate meta
 ## Dependencies
 
 - **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
