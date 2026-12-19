@@ -27,13 +27,14 @@ docs-and-rollout: finish bob-plugins reference and developer docs, pass npm run 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0fd86da`](https://github.com/bobs-org/bob-cli/commit/0fd86da8633da10448d47af08a77d29f45919b2a) | docs(memory): record Obsidian warm snipstop snapshot decision for bob-snippets | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:37:34 EST |
+| bob-plugins | [`bob-plugins@9c9f9a5`](https://github.com/bobs-org/bob-plugins/commit/9c9f9a502c526b1b4033d8337bad73e0dace5386) | docs(snippets): finish bob-snippets reference, nav, inventory, and bundle baseline for docs-and-rollout | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:38:18 EST |
 
 <!-- sase:referenced-by:start -->
 
