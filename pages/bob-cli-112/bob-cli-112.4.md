@@ -29,10 +29,23 @@ today-walk-preview-docs-and-rollout: verify TW16 Chromium light/dark contrast, u
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`397ad04`](https://github.com/bobs-org/bob-cli/commit/397ad0450b5223adbd281aaaf56c23df9bf911b9) | docs(walks): document today walk and update glossary memory | [bob-cli-112.4](bob-cli-112.4.md) | 2026-12-19 09:29:45 EST |
+| bob-plugins | [`bob-plugins@507c573`](https://github.com/bobs-org/bob-plugins/commit/507c57368882912d7e7e49867fecdbed68cb03ba) | docs(plugins): verify previews, bump manifests, and document today walk | [bob-cli-112.4](bob-cli-112.4.md) | 2026-12-19 09:32:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.4][1] | Verify recorded follow-up notes before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
+
+<!-- sase:referenced-by:end -->

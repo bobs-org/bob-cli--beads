@@ -39,7 +39,9 @@ today-walker-footer: add todayWalkerFooterView, wire the walker-footer host and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-112.2][1] | Check any phase notes for prior work or remaining tasks before implementing | 2 |
+| read-by | [agent:bob-cli-112.4][2] | Check notes from Phase 2 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
 
 <!-- sase:referenced-by:end -->

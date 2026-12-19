@@ -41,7 +41,9 @@ today-walk-queue-api: enrich todayCache metadata, build pure todayWalkQueueFromT
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-112.1][1] | Need the phase scope, design file, notes, and DECISIONS before planning | 4 |
+| read-by | [agent:bob-cli-112.4][2] | Check notes from Phase 1 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
 
 <!-- sase:referenced-by:end -->

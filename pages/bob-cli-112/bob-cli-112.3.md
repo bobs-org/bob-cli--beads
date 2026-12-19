@@ -40,7 +40,9 @@ today-walk-nav-and-selector: implement 5-tier origin and anchor-gap planning, Po
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-112.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-112.4][2] | Check notes from Phase 3 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
 
 <!-- sase:referenced-by:end -->

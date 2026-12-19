@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/today_walk.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk.md
 
 <!-- sase:links:end -->
@@ -30,7 +32,7 @@ Add Today Walk (t) as a first-class, read-only, attention-free fifth bracket-wal
 | [bob-cli-112.1](bob-cli-112.1.md) | bob-ledger-tools Today Walk queue engine and api.todayWalk v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-112.2](bob-cli-112.2.md) | bob-ledger-tools t walker footer panel and OKLCH hue styling | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-112.3](bob-cli-112.3.md) | bob-navigation-hotkeys \]t/\]T walk, toast, and 5-family selector | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-112.4](bob-cli-112.4.md) | Chromium preview, docs, bundle budgets, sync, vimrc, and memory | ✓ closed | medium | 2026-12-19 | 1 | 1 |
+| [bob-cli-112.4](bob-cli-112.4.md) | Chromium preview, docs, bundle budgets, sync, vimrc, and memory | ✓ closed | medium | 2026-12-19 | 1 | 2 |
 
 ## Lineage
 
@@ -58,7 +60,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-112.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.1/README.md) | [bob-cli-112.1](bob-cli-112.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-112.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.2/README.md) | [bob-cli-112.2](bob-cli-112.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-112.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.3/README.md) | [bob-cli-112.3](bob-cli-112.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-112.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.land/README.md) | [bob-cli-112](README.md) | 0 |
 
 ## Commits
@@ -69,3 +71,16 @@ flowchart TD
 | bob-plugins | [`bob-plugins@1909931`](https://github.com/bobs-org/bob-plugins/commit/190993173b4f523634c22757fa067037a9377f05) | feat(ledger-tools): add Today Walk footer panel | [bob-cli-112.2](bob-cli-112.2.md) | 2026-12-19 08:18:56 EST |
 | bob-plugins | [`bob-plugins@ef7b447`](https://github.com/bobs-org/bob-plugins/commit/ef7b44721d260f168da404bb1afc9ad7884c4b64) | feat(nav-hotkeys): add \]t/\]T Today walk, Pomodoro-hue toast, and 5-family selector | [bob-cli-112.3](bob-cli-112.3.md) | 2026-12-19 09:03:46 EST |
 | bob-cli | [`397ad04`](https://github.com/bobs-org/bob-cli/commit/397ad0450b5223adbd281aaaf56c23df9bf911b9) | docs(walks): document today walk and update glossary memory | [bob-cli-112.4](bob-cli-112.4.md) | 2026-12-19 09:29:45 EST |
+| bob-plugins | [`bob-plugins@507c573`](https://github.com/bobs-org/bob-plugins/commit/507c57368882912d7e7e49867fecdbed68cb03ba) | docs(plugins): verify previews, bump manifests, and document today walk | [bob-cli-112.4](bob-cli-112.4.md) | 2026-12-19 09:32:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.4][1] | Verify parent epic title and decisions before closing child bob-cli-112.4 | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
+
+<!-- sase:referenced-by:end -->
