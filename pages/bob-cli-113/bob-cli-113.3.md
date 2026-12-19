@@ -13,7 +13,7 @@ youtube-create-ingest-gkeep: wire bob ref create, ingest_url, Keep titled-video 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-113.2](bob-cli-113.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-113.2](bob-cli-113.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.4](bob-cli-113.4.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.5](bob-cli-113.5.md) ◐ · ⧖ 2026-12-19
 
@@ -22,3 +22,15 @@ youtube-create-ingest-gkeep: wire bob ref create, ingest_url, Keep titled-video 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-113.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md) | [bob-cli-113.3](bob-cli-113.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.4][1] | Check whether bob-cli-113.3 already plans BOB_YOUTUBE_API_KEY configuration docs | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
+
+<!-- sase:referenced-by:end -->

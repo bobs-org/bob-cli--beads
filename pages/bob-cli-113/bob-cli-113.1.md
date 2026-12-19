@@ -17,7 +17,7 @@ youtube-url-identity-routing: implement synchronous YouTubeLink parsing, exclusi
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-113.2](bob-cli-113.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-113.2](bob-cli-113.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -30,3 +30,17 @@ youtube-url-identity-routing: implement synchronous YouTubeLink parsing, exclusi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e4d3547`](https://github.com/bobs-org/bob-cli/commit/e4d354796b38b175083ace460d6aaa037811611f) | feat!: add YouTube URL identity and capture routing | [bob-cli-113.1](bob-cli-113.1.md) | 2026-12-19 08:38:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.4][1] | Check if bob-cli-113.1 already filed a PROPOSED FOLLOW-UP for BOB_YOUTUBE_API_KEY | 1 |
+| read-by | [agent:bob-cli-113.1][2] | Confirm phase remainder and closeout requirements before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.1/README.md
+
+<!-- sase:referenced-by:end -->
