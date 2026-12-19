@@ -20,3 +20,15 @@ docs-and-rollout: finish bob-plugins reference and developer docs, pass npm run 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-113.3][1] | Verify tracking bead for bob-snippets.md bob-docs lint error | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-113.3/README.md
+
+<!-- sase:referenced-by:end -->

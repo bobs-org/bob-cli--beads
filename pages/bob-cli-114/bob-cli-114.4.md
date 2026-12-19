@@ -11,6 +11,10 @@
 
 obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Live Preview, vimMode true/false, CM-Vim ranged default selection, bob-ledger-tools & bob-emoji coexistence, Ctrl+G S Picker) and startup smoke verification, fixing any real-Obsidian integration issues found.
 
+## Notes
+
+[2026-12-19T19:18:17Z · bob-cli-114.4--8] PROPOSED FOLLOW-UP: Investigate the unrelated bob-ledger-tools 8,000-file tree-index CPU performance gate. It exceeded the 30 ms best-of-5 threshold at 35.75 ms in the clean 2026-12-19 full npm test run (monitor bykakv2vxhs6); an isolated rerun of scripts/test-ledger-tools-nav-groups-tree-performance.cjs passed on the same clean checkout.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-114.3](bob-cli-114.3.md) ✓ · ⧖ 2026-12-19
@@ -20,7 +24,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 7 |
+| [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 8 |
 
 ## Commits
 
@@ -33,6 +37,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 | bob-plugins | [`bob-plugins@59763fd`](https://github.com/bobs-org/bob-plugins/commit/59763fdad21bfa5993cfc1ed6f48c5d623c6c994) | test(bob-snippets): type emoji trigger in Obsidian E2E | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:34:44 EST |
 | bob-plugins | [`bob-plugins@293dcd4`](https://github.com/bobs-org/bob-plugins/commit/293dcd46588bec4cbbfefe77c3a701d85acbc758) | test(bob-snippets): assert emoji popup blocks snippet expansion | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:50:51 EST |
 | bob-plugins | [`bob-plugins@a1d34a6`](https://github.com/bobs-org/bob-plugins/commit/a1d34a67bc5ad1ff5843030d17c4f24359319ed1) | test(bob-snippets): dismiss suggestions between e2e cases | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 14:07:52 EST |
+| bob-plugins | [`bob-plugins@92bf1dd`](https://github.com/bobs-org/bob-plugins/commit/92bf1dde2c8812b448c92fa3561755eaf65632fd) | test(obsidian): isolate startup smoke temp files | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 15:02:09 EST |
 
 <!-- sase:referenced-by:start -->
 
