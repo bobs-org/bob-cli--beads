@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_snippets_obsidian.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_snippets_obsidian.md
 
 <!-- sase:links:end -->
@@ -29,7 +31,7 @@ Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picke
 |---|---|---|---|---|---:|---:|
 | [bob-cli-114.1](bob-cli-114.1.md) | Core catalog, session, Prose Guard, and snapshot store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.2](bob-cli-114.2.md) | CodeMirror 6 Tab/Vim extension, decorations, and status pill | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-114.3](bob-cli-114.3.md) | Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [bob-cli-114.3](bob-cli-114.3.md) | Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
 | [bob-cli-114.5](bob-cli-114.5.md) | Documentation, chezmoi sync config, and vault rollout | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
 
@@ -40,7 +42,7 @@ flowchart TD
     n0["bob-cli-114: Ship bob-snippets for Snipstop snippets in Obsidian [in_progress]"]
     n1["bob-cli-114.1: Core catalog, session, Prose Guard, and snapshot store [closed]"]
     n2["bob-cli-114.2: CodeMirror 6 Tab/Vim extension, decorations, and status pill [closed]"]
-    n3["bob-cli-114.3: Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 [in_progress]"]
+    n3["bob-cli-114.3: Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 [closed]"]
     n4["bob-cli-114.4: Headless Obsidian CDP E2E and startup smoke verification [in_progress]"]
     n5["bob-cli-114.5: Documentation, chezmoi sync config, and vault rollout [in_progress]"]
     n0 --> n1
@@ -60,7 +62,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-114.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.1/README.md) | [bob-cli-114.1](bob-cli-114.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md) | [bob-cli-114.2](bob-cli-114.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.4/README.md) | [bob-cli-114.4](bob-cli-114.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.land/README.md) | [bob-cli-114](README.md) | 0 |
@@ -71,3 +73,16 @@ flowchart TD
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@71dad31`](https://github.com/bobs-org/bob-plugins/commit/71dad31d43c71526da98603453568f730d42f9f4) | feat(snippets): add catalog, session, Prose Guard, and snapshot store | [bob-cli-114.1](bob-cli-114.1.md) | 2026-12-19 11:05:28 EST |
 | bob-plugins | [`bob-plugins@ff0db7e`](https://github.com/bobs-org/bob-plugins/commit/ff0db7e54533ba7df72a1aaf44305c812f556a4b) | feat(bob-snippets): add CM6 Tab/Vim extension and status pill | [bob-cli-114.2](bob-cli-114.2.md) | 2026-12-19 11:25:47 EST |
+| bob-plugins | [`bob-plugins@6ea5832`](https://github.com/bobs-org/bob-plugins/commit/6ea58325194dca969ead5736a8a5785dc339de02) | feat(bob-snippets): add Snippet Picker modal, Ctrl+G leader, Settings tab, and api.snippets v1 | [bob-cli-114.3](bob-cli-114.3.md) | 2026-12-19 11:56:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-114.2][1] | Need parent epic context and plan details | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md
+
+<!-- sase:referenced-by:end -->

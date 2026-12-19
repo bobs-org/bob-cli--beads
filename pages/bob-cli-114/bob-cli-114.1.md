@@ -38,7 +38,9 @@ core-engine: scaffold plugins/bob-snippets in bob-plugins and build the pure cat
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-114.1][1] | Need remaining notes, design file path, and prior agent work | 4 |
+| read-by | [agent:bob-cli-114.2][2] | Check phase 1 deliverables and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-114.3](bob-cli-114.3.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-114.3](bob-cli-114.3.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-114.5](bob-cli-114.5.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -21,3 +21,15 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.4/README.md) | [bob-cli-114.4](bob-cli-114.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-114.2][1] | Verify phase 2 CM6 extension matches phase 4 E2E expectations | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md
+
+<!-- sase:referenced-by:end -->
