@@ -18,7 +18,7 @@ plugin-basket-card-chips: add bob-ledger-tools session basket, Alt+M marking, cu
 ## Dependencies
 
 - **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10y.4](bob-cli-10y.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10y.4](bob-cli-10y.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -31,3 +31,15 @@ plugin-basket-card-chips: add bob-ledger-tools session basket, Alt+M marking, cu
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@608784a`](https://github.com/bobs-org/bob-plugins/commit/608784a7802aef7b9dc0a16911a32e43dd1249fa) | feat(bank): add session mark basket, Bank Flag Card, and live flag chips | [bob-cli-10y.3](bob-cli-10y.3.md) | 2026-12-19 02:23:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10y.3][1] | Double check acceptance criteria and recorded notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md
+
+<!-- sase:referenced-by:end -->

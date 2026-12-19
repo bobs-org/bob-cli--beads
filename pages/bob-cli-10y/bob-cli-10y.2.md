@@ -45,8 +45,10 @@ cli-flag-writer: implement bob bank flag with new-task and -a append planning, d
 | read-by | [agent:bob-cli-10y.2--1][2] | Need the phase scope, prior notes, and design file before fixing the verification failure | 1 |
 | read-by | [agent:bob-cli-10y.2--2][2] | Need phase scope and history before recording verification outcome | 1 |
 | read-by | [agent:bob-cli-10y.2--3][2] | Need current phase scope, notes, and status before resolving its test failures | 1 |
+| read-by | [agent:bob-cli-10y.3][3] | Check phase 2 completion notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md
 
 <!-- sase:referenced-by:end -->

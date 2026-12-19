@@ -14,7 +14,7 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 ## Dependencies
 
 - **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ✓ · ⧖ 2026-12-18
-- **Depends on:** [bob-cli-10y.4](bob-cli-10y.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10y.4](bob-cli-10y.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
