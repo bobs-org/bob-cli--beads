@@ -20,7 +20,7 @@ plugin-card-nav-and-cards: wire Category Card ! marking and Alt+F handoff, api.b
 ## Dependencies
 
 - **Depends on:** [bob-cli-10y.3](bob-cli-10y.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10y.5](bob-cli-10y.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10y.5](bob-cli-10y.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -33,3 +33,15 @@ plugin-card-nav-and-cards: wire Category Card ! marking and Alt+F handoff, api.b
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@302886f`](https://github.com/bobs-org/bob-plugins/commit/302886fd18d71d0db38123db16b1fe29e85875cf) | feat(bank): wire Category Card marks, Alt+F flag, and bank cards | [bob-cli-10y.4](bob-cli-10y.4.md) | 2026-12-19 03:10:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10y.4][1] | Need remaining notes and whether earlier work left remainder | 7 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md
+
+<!-- sase:referenced-by:end -->

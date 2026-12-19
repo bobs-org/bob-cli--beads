@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-10y](README.md) / bob-cli-10y.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9s.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9s.plan.md) · **Assignee:** `bob-cli-10y.5` · **Size:** small
-**Created:** 2026-12-18 20:44:22 EST
+**Created:** 2026-12-18 20:44:22 EST · **Closed:** 2026-12-19 03:51:45 EST
 **Plan:** [202612/flagged\_bank\_row\_groups.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/flagged_bank_row_groups.md)
 
 ## Description
 
 docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory decisions, and run all cross-repo end-to-end acceptance gates.
+
+## Notes
+
+[2026-12-19T08:51:45Z · bob-cli-10y.5] Updated bob-cli and bob-plugins docs, applied accepted glossary:bank-row and decisions:flagged-bank-rows-link-to-flag-tasks memory updates, fixed pre-existing bank flag --help docs/tasks.md reference and bank_parent_route YAML-quote unwrapping, and verified E2E gates 1-3, docs:check, bob-plugins tests/sync, and full just check (10403 lib + 5263 CLI + standalone integration tests).
 
 ## Dependencies
 
@@ -20,7 +24,13 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`12b6028`](https://github.com/bobs-org/bob-cli/commit/12b6028de07806b81713d6cc326b4ddc50cff19f) | docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:52:58 EST |
 
 <!-- sase:referenced-by:start -->
 

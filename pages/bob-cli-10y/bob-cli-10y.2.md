@@ -19,7 +19,7 @@ cli-flag-writer: implement bob bank flag with new-task and -a append planning, d
 
 - **Depends on:** [bob-cli-10y.1](bob-cli-10y.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10y.3](bob-cli-10y.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10y.5](bob-cli-10y.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10y.5](bob-cli-10y.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
