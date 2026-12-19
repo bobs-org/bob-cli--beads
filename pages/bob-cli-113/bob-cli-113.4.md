@@ -37,13 +37,7 @@ obsidian-video-ref-card: add videos vocabulary, sub-minute durations, Watch chip
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@76ba357`](https://github.com/bobs-org/bob-plugins/commit/76ba357e09a85aa2eb6a3abcd4a7572c78342bd7) | feat(bob-ledger-tools): add videos Ref Card, Watch chips, and Copy Moment | [bob-cli-113.4](bob-cli-113.4.md) | 2026-12-19 15:17:31 EST |
+| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -52,7 +46,9 @@ obsidian-video-ref-card: add videos vocabulary, sub-minute durations, Watch chip
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-113.3][1] | Check phase 4 dependency on phase 3 | 1 |
+| read-by | [agent:bob-cli-113.4][2] | Need the phase scope, design file, notes, and DECISIONS before implementing videos Ref Card | 6 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md
 
 <!-- sase:referenced-by:end -->
