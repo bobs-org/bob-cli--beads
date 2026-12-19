@@ -20,10 +20,11 @@ choice-rules-capture-and-album-ops: emit backward-compatible rule metadata in ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1e6abe9`](https://github.com/bobs-org/bob-cli/commit/1e6abe9120242a958ba87bc576529f91b4cdca69) | feat(records): wire choice rules through capture and album updates | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 19:17:14 EST |
+| bob-cli | [`7ad6be7`](https://github.com/bobs-org/bob-cli/commit/7ad6be7d2d3550ad41b2c003a0e779dd2fab87b8) | fix(albums): remove duplicate rule inverse field | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 19:27:40 EST |
