@@ -13,5 +13,11 @@ cm6-editor-and-pill: implement the CodeMirror 6 Prec.high Tab/Shift-Tab extensio
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-114.1](bob-cli-114.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-114.1](bob-cli-114.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-114.3](bob-cli-114.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-114.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md) | [bob-cli-114.2](bob-cli-114.2.md) | 0 |

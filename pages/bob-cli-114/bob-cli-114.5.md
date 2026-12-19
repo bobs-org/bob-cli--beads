@@ -14,3 +14,9 @@ docs-and-rollout: finish bob-plugins reference and developer docs, pass npm run 
 ## Dependencies
 
 - **Depends on:** [bob-cli-114.4](bob-cli-114.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |

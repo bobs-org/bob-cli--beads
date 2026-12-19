@@ -15,3 +15,9 @@ picker-settings-api: build the fixed 5-row Snippet Picker modal with plain-DOM p
 
 - **Depends on:** [bob-cli-114.2](bob-cli-114.2.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-114.4](bob-cli-114.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 0 |
