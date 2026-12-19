@@ -34,7 +34,7 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 | [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.8](bob-cli-10v.8.md) | Update bob-cli documentation and approved memory notes | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
@@ -48,7 +48,7 @@ flowchart TD
     n3["bob-cli-10v.3: Add FieldKind::Area, root-album identity, create, and completion [closed]"]
     n4["bob-cli-10v.4: Add automatic area walks, slice reports, CLI filters, and currency probes [closed]"]
     n5["bob-cli-10v.5: Add choice rules, area picker, and area walks to Schema and Record Cards [closed]"]
-    n6["bob-cli-10v.6: Add render-time ROOT album slices to Area Cards, marker, and plugin docs [in_progress]"]
+    n6["bob-cli-10v.6: Add render-time ROOT album slices to Area Cards, marker, and plugin docs [closed]"]
     n7["bob-cli-10v.7: Render rule-set fields and area candidates in Bob Mac Capture [closed]"]
     n8["bob-cli-10v.8: Update bob-cli documentation and approved memory notes [in_progress]"]
     n0 --> n1
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.3.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.land/README.md) | [bob-cli-10v](README.md) | 0 |
@@ -96,6 +96,7 @@ flowchart TD
 | bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | [bob-cli-10v.3](bob-cli-10v.3.md) | 2026-12-19 00:30:27 EST |
 | bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | [bob-cli-10v.4](bob-cli-10v.4.md) | 2026-12-19 01:44:40 EST |
 | bob-plugins | [`bob-plugins@ef6e46b`](https://github.com/bobs-org/bob-plugins/commit/ef6e46bd698a264d29f2dab80dd711f210536d8c) | feat(albums): add choice rules and root area cards | [bob-cli-10v.5](bob-cli-10v.5.md) | 2026-12-19 03:40:27 EST |
+| bob-plugins | [`bob-plugins@66f8c39`](https://github.com/bobs-org/bob-plugins/commit/66f8c395a15f973dfb69139cab15cce505ff0f64) | feat(albums): paint render-time ROOT slices on Area Cards | [bob-cli-10v.6](bob-cli-10v.6.md) | 2026-12-19 04:23:52 EST |
 
 <!-- sase:referenced-by:start -->
 

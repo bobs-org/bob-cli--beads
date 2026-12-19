@@ -18,7 +18,7 @@ plugins-schema-and-record-cards: add Schema Card rule builder and always_sets co
 ## Dependencies
 
 - **Depends on:** [bob-cli-10v.4](bob-cli-10v.4.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.6](bob-cli-10v.6.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.6](bob-cli-10v.6.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -39,7 +39,9 @@ plugins-schema-and-record-cards: add Schema Card rule builder and always_sets co
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.4][1] | Confirm downstream contract alignment before closing phase 4 | 1 |
+| read-by | [agent:bob-cli-10v.5][2] | Need the phase scope, notes, parent decisions, and design file before checking prior work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md
 
 <!-- sase:referenced-by:end -->
