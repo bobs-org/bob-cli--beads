@@ -92,7 +92,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.land.md) | [bob-cli-10v](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.land.md) | [bob-cli-10v](README.md) | 2 |
 
 ## Commits
 
@@ -110,6 +110,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@66f8c39`](https://github.com/bobs-org/bob-plugins/commit/66f8c395a15f973dfb69139cab15cce505ff0f64) | feat(albums): paint render-time ROOT slices on Area Cards | [bob-cli-10v.6](bob-cli-10v.6.md) | 2026-12-19 04:23:52 EST |
 | bob-cli | [`dc8d44b`](https://github.com/bobs-org/bob-cli/commit/dc8d44ba1fd0853b045d4d579261d7de9c8afc51) | docs(albums): document choice-field rules and root albums | [bob-cli-10v.8](bob-cli-10v.8.md) | 2026-12-19 05:08:35 EST |
 | bob-mac-capture | [`bob-mac-capture@8b00f3a`](https://github.com/bobs-org/bob-mac-capture/commit/8b00f3aa2bb6bf78d9fef67c1be90c367c20592d) | fix(record-card): require-pill only missing rule-filled fields | [bob-cli-10v](README.md) | 2026-12-19 06:17:05 EST |
+| bob-plugins | [`bob-plugins@4bc50ed`](https://github.com/bobs-org/bob-plugins/commit/4bc50ed518b5e7367c2fccc8f6b40bc606f18a21) | fix(ledger-tools): omit empty choice-rule ops and match real areas JSON | [bob-cli-10v](README.md) | 2026-12-19 06:17:50 EST |
 
 <!-- sase:referenced-by:start -->
 
