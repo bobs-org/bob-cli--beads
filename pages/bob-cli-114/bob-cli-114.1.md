@@ -17,7 +17,7 @@ core-engine: scaffold plugins/bob-snippets in bob-plugins and build the pure cat
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-114.2](bob-cli-114.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-114.2](bob-cli-114.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -30,3 +30,15 @@ core-engine: scaffold plugins/bob-snippets in bob-plugins and build the pure cat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@71dad31`](https://github.com/bobs-org/bob-plugins/commit/71dad31d43c71526da98603453568f730d42f9f4) | feat(snippets): add catalog, session, Prose Guard, and snapshot store | [bob-cli-114.1](bob-cli-114.1.md) | 2026-12-19 11:05:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-114.1][1] | Need remaining notes, design file path, and prior agent work | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.1/README.md
+
+<!-- sase:referenced-by:end -->
