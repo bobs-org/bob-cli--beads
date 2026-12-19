@@ -41,7 +41,7 @@ Support YouTube single-video links as first-class, PDF-backed ref_type: videos d
 | [bob-cli-113.2](bob-cli-113.2.md) | Bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-113.3](bob-cli-113.3.md) | Ref create, background ingest, Google Keep verification, and docs | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-113.4](bob-cli-113.4.md) | Obsidian videos Ref Card, Reading Board, and Copy Moment modal | ✓ closed | medium | 2026-12-19 | 1 | 0 |
-| [bob-cli-113.5](bob-cli-113.5.md) | Bob Mac Capture preview fix and Bob Refs video support | ◐ in_progress | medium | 2026-12-19 | 1 | 1 |
+| [bob-cli-113.5](bob-cli-113.5.md) | Bob Mac Capture preview fix and Bob Refs video support | ◐ in_progress | medium | 2026-12-19 | 1 | 2 |
 | [bob-cli-113.6](bob-cli-113.6.md) | Update refs.base and migrate the two 2026-12-18 Keep video shares | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
 
 ## Lineage
@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-113.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.2/README.md) | [bob-cli-113.2](bob-cli-113.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-113.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md) | [bob-cli-113.3](bob-cli-113.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.5.md) | [bob-cli-113.5](bob-cli-113.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.5.md) | [bob-cli-113.5](bob-cli-113.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-113.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.6/README.md) | [bob-cli-113.6](bob-cli-113.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-113.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.land/README.md) | [bob-cli-113](README.md) | 0 |
 
@@ -89,6 +89,7 @@ flowchart TD
 | bob-cli | [`ae07da5`](https://github.com/bobs-org/bob-cli/commit/ae07da57b8cc55ef2c62b17c357792d6b51b2c6a) | feat(youtube): bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | [bob-cli-113.2](bob-cli-113.2.md) | 2026-12-19 10:33:38 EST |
 | bob-cli | [`b6e0dd7`](https://github.com/bobs-org/bob-cli/commit/b6e0dd7ca2c99cdc31a6f03a73e566ec6eee27ce) | feat!: add YouTube ref create, ingest, gkeep verification, and docs | [bob-cli-113.3](bob-cli-113.3.md) | 2026-12-19 14:37:37 EST |
 | bob-mac-capture | [`bob-mac-capture@7157796`](https://github.com/bobs-org/bob-mac-capture/commit/7157796c49fa76f8abb343b7651668f99211f2bf) | feat(refs): video references with Shift-Return watch and Copy Moment | [bob-cli-113.5](bob-cli-113.5.md) | 2026-12-19 15:53:51 EST |
+| bob-mac-capture | [`bob-mac-capture@44d257a`](https://github.com/bobs-org/bob-mac-capture/commit/44d257aae3c8770a9ae4bc04f735034e044b6443) | fix(refs): support Cmd-V paste in Copy Moment and add video UI tests | [bob-cli-113.5](bob-cli-113.5.md) | 2026-12-19 17:14:03 EST |
 
 <!-- sase:referenced-by:start -->
 
