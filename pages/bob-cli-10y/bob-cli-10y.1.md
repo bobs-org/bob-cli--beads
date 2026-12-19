@@ -30,3 +30,15 @@ cli-read-and-import-guard: exclude block and flag links from import learning, pa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`16d9ad3`](https://github.com/bobs-org/bob-cli/commit/16d9ad3679c3619c9af341b143982eeb5c64310b) | feat(bank)!: read-side flagged task resolution with bounded status | [bob-cli-10y.1](bob-cli-10y.1.md) | 2026-12-18 22:56:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10y.1][1] | check notes for earlier work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.1/README.md
+
+<!-- sase:referenced-by:end -->

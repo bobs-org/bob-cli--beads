@@ -28,7 +28,7 @@ Mark one or more bank rows across the bank month editor and Category Card, flag 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10y.1](bob-cli-10y.1.md) | Bank flag grammar, read-time task resolution, and import guard | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10y.4](bob-cli-10y.4.md) | Category Card marking, api.bank v3 Alt+F delegation, and bank cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
@@ -60,7 +60,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.1/README.md) | [bob-cli-10y.1](bob-cli-10y.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.2/README.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.2.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |
@@ -71,3 +71,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`16d9ad3`](https://github.com/bobs-org/bob-cli/commit/16d9ad3679c3619c9af341b143982eeb5c64310b) | feat(bank)!: read-side flagged task resolution with bounded status | [bob-cli-10y.1](bob-cli-10y.1.md) | 2026-12-18 22:56:29 EST |
+| bob-cli | [`e66c779`](https://github.com/bobs-org/bob-cli/commit/e66c7791314d4921b3487e3fdb28cc6fb8f7dded) | fix(bank): correct flag planning error handling | [bob-cli-10y.2](bob-cli-10y.2.md) | 2026-12-19 00:09:24 EST |

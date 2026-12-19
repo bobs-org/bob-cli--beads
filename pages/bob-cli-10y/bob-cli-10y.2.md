@@ -21,4 +21,10 @@ cli-flag-writer: implement bob bank flag with new-task and -a append planning, d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.2/README.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.2.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e66c779`](https://github.com/bobs-org/bob-cli/commit/e66c7791314d4921b3487e3fdb28cc6fb8f7dded) | fix(bank): correct flag planning error handling | [bob-cli-10y.2](bob-cli-10y.2.md) | 2026-12-19 00:09:24 EST |
