@@ -22,7 +22,7 @@ picker-settings-api: build the fixed 5-row Snippet Picker modal with plain-DOM p
 ## Dependencies
 
 - **Depends on:** [bob-cli-114.2](bob-cli-114.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-114.4](bob-cli-114.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-114.4](bob-cli-114.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

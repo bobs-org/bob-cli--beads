@@ -32,8 +32,8 @@ Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picke
 | [bob-cli-114.1](bob-cli-114.1.md) | Core catalog, session, Prose Guard, and snapshot store | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.2](bob-cli-114.2.md) | CodeMirror 6 Tab/Vim extension, decorations, and status pill | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [bob-cli-114.3](bob-cli-114.3.md) | Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ◐ in_progress | medium | 2026-12-19 | 1 | 8 |
-| [bob-cli-114.5](bob-cli-114.5.md) | Documentation, chezmoi sync config, and vault rollout | ◐ in_progress | small | 2026-12-19 | 1 | 0 |
+| [bob-cli-114.4](bob-cli-114.4.md) | Headless Obsidian CDP E2E and startup smoke verification | ✓ closed | medium | 2026-12-19 | 1 | 8 |
+| [bob-cli-114.5](bob-cli-114.5.md) | Documentation, chezmoi sync config, and vault rollout | ✓ closed | small | 2026-12-19 | 1 | 1 |
 
 ## Lineage
 
@@ -43,8 +43,8 @@ flowchart TD
     n1["bob-cli-114.1: Core catalog, session, Prose Guard, and snapshot store [closed]"]
     n2["bob-cli-114.2: CodeMirror 6 Tab/Vim extension, decorations, and status pill [closed]"]
     n3["bob-cli-114.3: Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 [closed]"]
-    n4["bob-cli-114.4: Headless Obsidian CDP E2E and startup smoke verification [in_progress]"]
-    n5["bob-cli-114.5: Documentation, chezmoi sync config, and vault rollout [in_progress]"]
+    n4["bob-cli-114.4: Headless Obsidian CDP E2E and startup smoke verification [closed]"]
+    n5["bob-cli-114.5: Documentation, chezmoi sync config, and vault rollout [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -64,7 +64,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-114.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md) | [bob-cli-114.2](bob-cli-114.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 8 |
-| [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.land/README.md) | [bob-cli-114](README.md) | 0 |
 
 ## Commits
@@ -82,6 +82,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@293dcd4`](https://github.com/bobs-org/bob-plugins/commit/293dcd46588bec4cbbfefe77c3a701d85acbc758) | test(bob-snippets): assert emoji popup blocks snippet expansion | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 13:50:51 EST |
 | bob-plugins | [`bob-plugins@a1d34a6`](https://github.com/bobs-org/bob-plugins/commit/a1d34a67bc5ad1ff5843030d17c4f24359319ed1) | test(bob-snippets): dismiss suggestions between e2e cases | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 14:07:52 EST |
 | bob-plugins | [`bob-plugins@92bf1dd`](https://github.com/bobs-org/bob-plugins/commit/92bf1dde2c8812b448c92fa3561755eaf65632fd) | test(obsidian): isolate startup smoke temp files | [bob-cli-114.4](bob-cli-114.4.md) | 2026-12-19 15:02:09 EST |
+| bob-cli | [`0fd86da`](https://github.com/bobs-org/bob-cli/commit/0fd86da8633da10448d47af08a77d29f45919b2a) | docs(memory): record Obsidian warm snipstop snapshot decision for bob-snippets | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:37:34 EST |
 
 <!-- sase:referenced-by:start -->
 

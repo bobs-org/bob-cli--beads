@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-114](README.md) / bob-cli-114.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7a.plan.md) · **Assignee:** `bob-cli-114.4` · **Size:** medium
-**Created:** 2026-12-19 10:25:36 EST
+**Created:** 2026-12-19 10:25:36 EST · **Closed:** 2026-12-19 15:14:07 EST
 **Plan:** [202612/bob\_snippets\_obsidian.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_snippets_obsidian.md)
 
 ## Description
@@ -15,10 +15,12 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 
 [2026-12-19T19:18:17Z · bob-cli-114.4--8] PROPOSED FOLLOW-UP: Investigate the unrelated bob-ledger-tools 8,000-file tree-index CPU performance gate. It exceeded the 30 ms best-of-5 threshold at 35.75 ms in the clean 2026-12-19 full npm test run (monitor bykakv2vxhs6); an isolated rerun of scripts/test-ledger-tools-nav-groups-tree-performance.cjs passed on the same clean checkout.
 
+[2026-12-19T20:14:07Z · bob-cli-114.4--c] Verified gates passed: npm run build; npm test (13,143 unit tests and 53 performance tests); npm run validate; real-Obsidian bob-snippets E2E (100 assertions) in a synthetic vault; real-Obsidian startup smoke in a synthetic vault; bob plugins sync --no-pull. Monitor r33wk1aqxqsy exited 0 with no failed-stage diagnostics. epic-symbols reported no entries for bob-cli-114.4.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-114.3](bob-cli-114.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-114.5](bob-cli-114.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-114.5](bob-cli-114.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -49,6 +51,7 @@ obsidian-e2e: add and run the headless real-Obsidian CDP E2E suite (Source & Liv
 | read-by | [agent:bob-cli-114.4--3][2] | Review assigned phase scope and prior verification notes before final recovery | 1 |
 | read-by | [agent:bob-cli-114.4--4][2] | Review assigned Phase 4 scope and existing notes before bead closeout | 1 |
 | read-by | [agent:bob-cli-114.4--5][2] | Review Phase 4 scope and closeout requirements before resolving the monitored E2E failure | 1 |
+| read-by | [agent:bob-cli-114.4--b][2] | Check Phase 4 bead scope and outstanding child work before recovery | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md
