@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-10v
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9r.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9r.plan.md) · **Assignee:** `bob-cli-10v.land`
-**Created:** 2026-12-18 16:14:03 EST
+**Created:** 2026-12-18 16:14:03 EST · **Closed:** 2026-12-19 08:00:32 EST
 **Plan:** [202612/choice\_field\_rules\_and\_root\_albums.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md)
 
 <!-- sase:links:start -->
@@ -31,6 +31,8 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 
 [2026-12-19T10:23:18Z · bob-cli-10v.land] Follow-up triage (land verification): (1) Declined bob-cli-10v.4 note #1 (pre-existing bob bank flag test/catalog/runner/docs failures from e66c7791) — already resolved on master by bob-cli-10y.2 (ba7af268, b7290999) and bob-cli-10y.5 (12b6028d). (2) Created bob-cli-10z (bug, small, ready) for bob-cli-10v.7 note #1 (stale committed bob-mac-capture record fixtures: record-capture-mixed.json [created_at:: ...] and category suggestion order drift). (3) Created bob-cli-110 (memory, small, ready) for bob-cli-10v.8 note #1 (update glossary:record-note walk_by sentence for scalar Area walks and optional glossary:area-card ROOT-slice note, outside bob-cli-10v's authorized memory list). (4) Created bob-cli-111 (feature, large, ready, depends on bob-cli-10v) for the post-rollout live vault migrations deferred by plan:202612/choice_field_rules_and_root_albums.md (sase_blog_zettel, question, podcasts behind bob-host-currency probes). Authoring a lander closeout tale for remaining epic bugs uncovered during cross-repo land verification in bob-plugins and bob-mac-capture.
 
+[2026-12-19T13:00:32Z · bob-cli-10v.land--2] Verified phases 1-8 plus cross-repo closeout: Schema Card omits empty set/require, area pickers match real bob areas list JSON, Record Card lock/crumbs and area-walk hue, Mac missing-only required pill, bob plugins sync, pre-commit macOS CI pass. Follow-ups bob-cli-10z / bob-cli-110 / bob-cli-111 already triaged.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -48,7 +50,7 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-10v: Choice-Field Rules and Root Albums [in_progress]"]
+    n0["bob-cli-10v: Choice-Field Rules and Root Albums [closed]"]
     n1["bob-cli-10v.1: Parse, validate, and evaluate choice-field rules in bob-cli [closed]"]
     n2["bob-cli-10v.2: Wire choice rules into capture, completion, and album update ops [closed]"]
     n3["bob-cli-10v.3: Add FieldKind::Area, root-album identity, create, and completion [closed]"]
@@ -92,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.land.md) | [bob-cli-10v](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.land.md) | [bob-cli-10v](README.md) | 4 |
 
 ## Commits
 
@@ -112,6 +114,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@8b00f3a`](https://github.com/bobs-org/bob-mac-capture/commit/8b00f3aa2bb6bf78d9fef67c1be90c367c20592d) | fix(record-card): require-pill only missing rule-filled fields | [bob-cli-10v](README.md) | 2026-12-19 06:17:05 EST |
 | bob-plugins | [`bob-plugins@4bc50ed`](https://github.com/bobs-org/bob-plugins/commit/4bc50ed518b5e7367c2fccc8f6b40bc606f18a21) | fix(ledger-tools): omit empty choice-rule ops and match real areas JSON | [bob-cli-10v](README.md) | 2026-12-19 06:17:50 EST |
 | bob-mac-capture | [`bob-mac-capture@2571e66`](https://github.com/bobs-org/bob-mac-capture/commit/2571e66a49d0a4915a1fc7959b81cacab6ae2f55) | test(snippets): record only write captures in picker submit-marker | [bob-cli-10v](README.md) | 2026-12-19 07:00:41 EST |
+| bob-cli--plans | [`bob-cli--plans@ee0408a`](https://github.com/bobs-org/bob-cli--plans/commit/ee0408a5616b1b70e030851351885650934fdb45) | docs(plan): mark choice-field rules and root albums epic done | [bob-cli-10v](README.md) | 2026-12-19 08:02:58 EST |
 
 <!-- sase:referenced-by:start -->
 
