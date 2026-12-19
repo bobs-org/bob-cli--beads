@@ -41,8 +41,10 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.4][1] | Check if pre-existing bank.md docs_reference drift is already tracked by bob-cli-10y.5 | 2 |
 | read-by | [agent:bob-cli-10y.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-10y.land--code][3] | Check phase 5 verification details for accurate epic closing note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md
 
 <!-- sase:referenced-by:end -->
