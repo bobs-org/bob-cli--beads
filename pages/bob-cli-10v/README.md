@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/choice_field_rules_and_root_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md
 
 <!-- sase:links:end -->
@@ -28,7 +30,7 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10v.1](bob-cli-10v.1.md) | Parse, validate, and evaluate choice-field rules in bob-cli | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -73,7 +75,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10v.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md) | [bob-cli-10v.1](bob-cli-10v.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.2/README.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.3/README.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
@@ -87,3 +89,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`51a4ee7`](https://github.com/bobs-org/bob-cli/commit/51a4ee76bbbf6007cbc7e244e4d435c6ea0d0402) | feat(records): parse, validate, and evaluate choice-field rules | [bob-cli-10v.1](bob-cli-10v.1.md) | 2026-12-18 18:38:25 EST |
+| bob-cli | [`1e6abe9`](https://github.com/bobs-org/bob-cli/commit/1e6abe9120242a958ba87bc576529f91b4cdca69) | feat(records): wire choice rules through capture and album updates | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 19:17:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.1][1] | Verify epic context before closing bob-cli-10v.1 | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md
+
+<!-- sase:referenced-by:end -->

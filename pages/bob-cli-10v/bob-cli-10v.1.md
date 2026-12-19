@@ -30,3 +30,15 @@ choice-rules-schema-eval: add schema keys, static invariants, pure rules evaluat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`51a4ee7`](https://github.com/bobs-org/bob-cli/commit/51a4ee76bbbf6007cbc7e244e4d435c6ea0d0402) | feat(records): parse, validate, and evaluate choice-field rules | [bob-cli-10v.1](bob-cli-10v.1.md) | 2026-12-18 18:38:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md
+
+<!-- sase:referenced-by:end -->
