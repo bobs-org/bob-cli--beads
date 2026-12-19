@@ -72,7 +72,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md) | [bob-cli-10y](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md) | [bob-cli-10y](README.md) | 2 |
 
 ## Commits
 
@@ -87,6 +87,7 @@ flowchart TD
 | bob-cli | [`12b6028`](https://github.com/bobs-org/bob-cli/commit/12b6028de07806b81713d6cc326b4ddc50cff19f) | docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:52:58 EST |
 | bob-plugins | [`bob-plugins@e1ca51c`](https://github.com/bobs-org/bob-plugins/commit/e1ca51cacce7e16dbf87bc9aa0ee004afeaca3c0) | docs(ledger-tools): document flagged bank row groups and Alt+F delegation | [bob-cli-10y.5](bob-cli-10y.5.md) | 2026-12-19 03:53:34 EST |
 | bob-cli | [`472cc17`](https://github.com/bobs-org/bob-cli/commit/472cc17f732fd85426fcca946810cf36197ba7f7) | fix(bank): harden bank flag append, route checks, and acceptance coverage | [bob-cli-10y](README.md) | 2026-12-19 05:13:05 EST |
+| bob-plugins | [`bob-plugins@345dbd2`](https://github.com/bobs-org/bob-plugins/commit/345dbd24f442ac615c76465aff08eb7a8f85f395) | fix(ledger-tools): guard Alt+F bank claims, Category Card repaint, and footer refresh | [bob-cli-10y](README.md) | 2026-12-19 05:13:59 EST |
 
 <!-- sase:referenced-by:start -->
 
