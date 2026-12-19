@@ -18,7 +18,7 @@ youtube-metadata-dossier-render: build 4-tier metadata/chapter/poster extraction
 ## Dependencies
 
 - **Depends on:** [bob-cli-113.1](bob-cli-113.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-113.3](bob-cli-113.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-113.3](bob-cli-113.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -31,3 +31,15 @@ youtube-metadata-dossier-render: build 4-tier metadata/chapter/poster extraction
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ae07da5`](https://github.com/bobs-org/bob-cli/commit/ae07da57b8cc55ef2c62b17c357792d6b51b2c6a) | feat(youtube): bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | [bob-cli-113.2](bob-cli-113.2.md) | 2026-12-19 10:33:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-113.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ mac-refs-video-support: fix CaptureRefPresentation %l ordering, add RefKind.vide
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-113.3](bob-cli-113.3.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-113.3](bob-cli-113.3.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ◐ · ⧖ 2026-12-19
 
 ## Agents

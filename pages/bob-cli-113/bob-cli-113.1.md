@@ -39,8 +39,10 @@ youtube-url-identity-routing: implement synchronous YouTubeLink parsing, exclusi
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-112.4][1] | Check if bob-cli-113.1 already filed a PROPOSED FOLLOW-UP for BOB_YOUTUBE_API_KEY | 1 |
 | read-by | [agent:bob-cli-113.1][2] | Confirm phase remainder and closeout requirements before closing | 3 |
+| read-by | [agent:bob-cli-113.2][3] | Check phase 1 completed work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.2/README.md
 
 <!-- sase:referenced-by:end -->
