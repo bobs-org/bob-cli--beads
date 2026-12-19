@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-114
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7a.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7a.plan.md) · **Assignee:** `bob-cli-114.land`
-**Created:** 2026-12-19 10:25:32 EST
+**Created:** 2026-12-19 10:25:32 EST · **Closed:** 2026-12-19 16:41:13 EST
 **Plan:** [202612/bob\_snippets\_obsidian.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_snippets_obsidian.md)
 
 <!-- sase:links:start -->
@@ -25,6 +25,12 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picker, and zero-I/O Tab lookup in desktop Obsidian via a standalone bob-snippets plugin.
 
+## Notes
+
+[2026-12-19T20:57:44Z · bob-cli-114.land] FOLLOW-UP TRIAGE (bob-cli-114.land): (1) bob-cli-114.4 note #1 (nav-groups 8,000-file tree-index 30 ms CPU gate at 35.75 ms in full npm test, passed isolated rerun) -> corroborated semantic duplicate bob-cli-vi (+1 recorded, now +6). (2) bob-cli-114.3 note #2, bob-cli-114.5 note #1, and bob-cli-114.5 note #2 (sase-rustc-wrapper/sccache SUN_LEN socket-path error failing rustc -vV during bob-plugins test-ledger-tools-task-tags.cjs and docs:check tutorial under affected muse workspaces) -> consolidated into new ready task(bug) bob-cli-116 (size: large), linked related to bob-cli-10f and bob-cli-np; verified test-ledger-tools-task-tags.cjs passes 15/15 in bob-cli_11.
+
+[2026-12-19T21:41:13Z · bob-cli-114.land--code] Verified all five phases. Fixed Picker typing, close keys, focus restoration and navigation through the full catalog. Fixed Settings path reloads, banner and hint refresh, the Ctrl+G pending Vim guard, failed export retention and redacted reload notices. Corrected plugin API docs and regenerated the decisions page. Expanded real Obsidian coverage to 168 assertions including typing, q outside the modal, Shift-Tab, two-stage Vim Escape and single-step Undo. Plugin validate, unit, performance, E2E, startup smoke and docs checks passed. The six optional tests passed on rerun with BOB_BIN. Registered the existing free-text behavior of agents requests --expect and --image-index after reproducing the missing completion decisions on 0fd86da8. The full just check rerun passed with 16,657 tests and just docs-check passed. Synced bob-snippets and verified zero warnings after the earlier chezmoi update. Prior triage on bob-cli-114 covered bob-cli-114.4 #1 via bob-cli-vi (+1) and bob-cli-114.3 #2 and bob-cli-114.5 #1–2 via bob-cli-116.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -39,7 +45,7 @@ Expand Snipstop snippets with nested tabstops, a Prose Guard, a searchable Picke
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-114: Ship bob-snippets for Snipstop snippets in Obsidian [in_progress]"]
+    n0["bob-cli-114: Ship bob-snippets for Snipstop snippets in Obsidian [closed]"]
     n1["bob-cli-114.1: Core catalog, session, Prose Guard, and snapshot store [closed]"]
     n2["bob-cli-114.2: CodeMirror 6 Tab/Vim extension, decorations, and status pill [closed]"]
     n3["bob-cli-114.3: Snippet Picker modal, Ctrl+G leader, Settings, and api.snippets v1 [closed]"]
@@ -65,7 +71,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-114.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.3/README.md) | [bob-cli-114.3](bob-cli-114.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-114.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.4.md) | [bob-cli-114.4](bob-cli-114.4.md) | 8 |
 | [bbugyi200.athena.bob-cli-114.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md) | [bob-cli-114.5](bob-cli-114.5.md) | 3 |
-| [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.land/README.md) | [bob-cli-114](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-114.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-114.land.md) | [bob-cli-114](README.md) | 1 |
 
 ## Commits
 
@@ -85,6 +91,7 @@ flowchart TD
 | bob-cli | [`0fd86da`](https://github.com/bobs-org/bob-cli/commit/0fd86da8633da10448d47af08a77d29f45919b2a) | docs(memory): record Obsidian warm snipstop snapshot decision for bob-snippets | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:37:34 EST |
 | bob-plugins | [`bob-plugins@9c9f9a5`](https://github.com/bobs-org/bob-plugins/commit/9c9f9a502c526b1b4033d8337bad73e0dace5386) | docs(snippets): finish bob-snippets reference, nav, inventory, and bundle baseline for docs-and-rollout | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:38:18 EST |
 | chezmoi | [`chezmoi@3e3ceda`](https://github.com/bbugyi200/dotfiles/commit/3e3ceda91dba343acac3004832bab640d25e6e20) | feat(config): add bob-snippets to plugins.sync | [bob-cli-114.5](bob-cli-114.5.md) | 2026-12-19 15:38:55 EST |
+| bob-cli | [`8dd9c34`](https://github.com/bobs-org/bob-cli/commit/8dd9c34d2d9e4ddc2fcd740bd6190d22044ee0f0) | fix: refresh the snippets decision index and register agent image argument completions | [bob-cli-114](README.md) | 2026-12-19 16:43:15 EST |
 
 <!-- sase:referenced-by:start -->
 

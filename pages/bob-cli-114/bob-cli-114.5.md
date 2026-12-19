@@ -45,8 +45,10 @@ docs-and-rollout: finish bob-plugins reference and developer docs, pass npm run 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-113.3][1] | Verify tracking bead for bob-snippets.md bob-docs lint error | 3 |
 | read-by | [agent:bob-cli-113.4][2] | Check whether snippets nav.yml docs-check gap is already in this phase | 1 |
+| read-by | [agent:bob-cli-114.5][3] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-113.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-113.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-114.5/README.md
 
 <!-- sase:referenced-by:end -->
