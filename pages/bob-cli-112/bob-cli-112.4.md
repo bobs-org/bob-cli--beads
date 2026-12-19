@@ -21,6 +21,14 @@ today-walk-preview-docs-and-rollout: verify TW16 Chromium light/dark contrast, u
 
 [2026-12-19T14:28:16Z · bob-cli-112.4] Verified TW16 Chromium previews (all t-* fixtures and 5-mode s/t/w/n/b checks pass; 12 pre-existing n-create failures tracked by bob-cli-sh) and bracket-mode preview (3 screenshots exit 0). Bumped manifests (bob-ledger-tools 1.187.43, bob-navigation-hotkeys 2.118.0), verified bundle budgets (2/2) and npm run validate (12/12 valid), synced to vault, mapped ]t/[t and ]T/[T in ~/bob/obsidian_vimrc.md. Ran bob-plugins targeted tests (256/256 pass), test:perf (53/53 pass), and full test:unit (13062/13070 pass, 7 skipped, sole failure test-ledger-tools-task-tags.cjs cargo timeout tracked by bob-cli-10f). Updated bob-plugins docs, bob-cli docs (walks.md, today-marks.md, regenerated glossary.md), and authorized memory strands (glossary:today-walk, glossary:walker-footer via sase memory init; left decisions untouched). Verified bob-docs gen/build/urls/links (0 errors) and non-cargo tools/docs/tests pytest (420 pass, 1 skip, 2 pre-existing test_lint.py failures on clean-base BOB_YOUTUBE_API_KEY from bob-cli-113.1; test_tutorial.py/test_media.py excluded due to external apollo-rustc-queue contention with no Rust changes in bob-cli-112.4).
 
+[2026-12-19T14:44:08Z · bob-cli-112.4] CLOSED-BEAD LAUNCH: agent bob-cli-112.4 launched against this closed bead; status left closed.
+Launch submitted 2026-12-19T14:42:53.346056Z; run 20261219094255.
+Prior close: 2026-12-19T14:28:16Z · done.
+
+[2026-12-19T14:48:01Z · bob-cli-112.4] PROPOSED FOLLOW-UP: Refresh the older bracket-repeat and bank wording in bob-plugins/plugins/bob-navigation-hotkeys/manifest.json — the inherited bank sentence still advertises [[ s w n b ]] and walkMode v7 alongside the new [[ s t w n b ]] v8 text in 507c5736. Regenerate the inventory so the manifest description and the Today walk reference agree.
+
+[2026-12-19T14:48:22Z · bob-cli-112.4] Verified landed 397ad045 and bob-plugins 507c5736, 189 passing tests including budgets, plugin validation, vault sync state, 66 Today fixture renders and current glossary. Same pre-existing n-create and docs lint failures as already recorded.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-112.3](bob-cli-112.3.md) ✓ · ⧖ 2026-12-19
