@@ -13,7 +13,7 @@ today-walk-preview-docs-and-rollout: verify TW16 Chromium light/dark contrast, u
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-112.3](bob-cli-112.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

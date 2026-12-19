@@ -18,7 +18,7 @@ today-walker-footer: add todayWalkerFooterView, wire the walker-footer host and 
 ## Dependencies
 
 - **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -31,3 +31,15 @@ today-walker-footer: add todayWalkerFooterView, wire the walker-footer host and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@1909931`](https://github.com/bobs-org/bob-plugins/commit/190993173b4f523634c22757fa067037a9377f05) | feat(ledger-tools): add Today Walk footer panel | [bob-cli-112.2](bob-cli-112.2.md) | 2026-12-19 08:18:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-112.2][1] | Check any phase notes for prior work or remaining tasks before implementing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.2/README.md
+
+<!-- sase:referenced-by:end -->

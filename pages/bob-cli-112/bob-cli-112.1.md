@@ -20,7 +20,7 @@ today-walk-queue-api: enrich todayCache metadata, build pure todayWalkQueueFromT
 ## Dependencies
 
 - **Blocks:** [bob-cli-112.2](bob-cli-112.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
