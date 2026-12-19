@@ -24,7 +24,13 @@ plugins-area-cabinet-and-docs: mount render-time ROOT slice rows in Area Card Al
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@66f8c39`](https://github.com/bobs-org/bob-plugins/commit/66f8c395a15f973dfb69139cab15cce505ff0f64) | feat(albums): paint render-time ROOT slices on Area Cards | [bob-cli-10v.6](bob-cli-10v.6.md) | 2026-12-19 04:23:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -34,8 +40,11 @@ plugins-area-cabinet-and-docs: mount render-time ROOT slice rows in Area Card Al
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.4][1] | Verify slice JSON contract expected by downstream phase bob-cli-10v.6 | 1 |
 | read-by | [agent:bob-cli-10v.6][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-10y.land--code][3] | Verify bob-cli-10v.6 landed 66f8c395 after deploying bob-ledger-tools at 09:21:45Z | 1 |
+| read-by | [agent:bob-cli-10y.land--esc_7c385287][3] | Verify whether the pre-rebase dirty bob-ledger-tools deploy (ef6e46bd, b4036348) was landed by bob-cli-10v.6 as 66f8c395 | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md
 
 <!-- sase:referenced-by:end -->

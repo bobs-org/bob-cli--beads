@@ -14,16 +14,22 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/choice_field_rules_and_root_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-110][2] | Proposed by bob-cli-10v.8 note #1 for glossary strands outside bob-cli-10v's authorized memory list |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-110/README.md
 
 <!-- sase:links:end -->
 
 ## Description
 
 Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_area_field_v1`), and root albums (`root_albums_v1`) across `bob-cli`, `bob-plugins`, `bob-mac-capture`, documentation, host-currency probes, and approved glossary strands.
+
+## Notes
+
+[2026-12-19T10:23:18Z · bob-cli-10v.land] Follow-up triage (land verification): (1) Declined bob-cli-10v.4 note #1 (pre-existing bob bank flag test/catalog/runner/docs failures from e66c7791) — already resolved on master by bob-cli-10y.2 (ba7af268, b7290999) and bob-cli-10y.5 (12b6028d). (2) Created bob-cli-10z (bug, small, ready) for bob-cli-10v.7 note #1 (stale committed bob-mac-capture record fixtures: record-capture-mixed.json [created_at:: ...] and category suggestion order drift). (3) Created bob-cli-110 (memory, small, ready) for bob-cli-10v.8 note #1 (update glossary:record-note walk_by sentence for scalar Area walks and optional glossary:area-card ROOT-slice note, outside bob-cli-10v's authorized memory list). (4) Created bob-cli-111 (feature, large, ready, depends on bob-cli-10v) for the post-rollout live vault migrations deferred by plan:202612/choice_field_rules_and_root_albums.md (sase_blog_zettel, question, podcasts behind bob-host-currency probes). Authoring a lander closeout tale for remaining epic bugs uncovered during cross-repo land verification in bob-plugins and bob-mac-capture.
 
 ## Phases
 
@@ -33,9 +39,9 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 | [bob-cli-10v.2](bob-cli-10v.2.md) | Wire choice rules into capture, completion, and album update ops | ✓ closed | medium | 2026-12-18 | 1 | 4 |
 | [bob-cli-10v.3](bob-cli-10v.3.md) | Add FieldKind::Area, root-album identity, create, and completion | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ✓ closed | medium | 2026-12-18 | 1 | 0 |
-| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ✓ closed | medium | 2026-12-18 | 1 | 0 |
-| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ✓ closed | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.8](bob-cli-10v.8.md) | Update bob-cli documentation and approved memory notes | ✓ closed | small | 2026-12-18 | 1 | 1 |
 
 ## Lineage
@@ -70,6 +76,10 @@ flowchart TD
     n7 -.-> n8
 ```
 
+## Dependencies
+
+- **Blocks:** [bob-cli-111](../bob-cli-111/README.md) ◇ · ⧖ 2026-12-19
+
 ## Agents
 
 | Agent | Bead | Commits |
@@ -78,11 +88,11 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10v.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.2.md) | [bob-cli-10v.2](bob-cli-10v.2.md) | 4 |
 | [bbugyi200.apollo.bob-cli-10v.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.3.md) | [bob-cli-10v.3](bob-cli-10v.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.land/README.md) | [bob-cli-10v](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10v.land.md) | [bob-cli-10v](README.md) | 1 |
 
 ## Commits
 
@@ -95,7 +105,11 @@ flowchart TD
 | bob-cli | [`2cefa49`](https://github.com/bobs-org/bob-cli/commit/2cefa49504e66e36c782577b2fb244a4905ca572) | test(capture): assert missing fields in dry-run output | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 22:25:53 EST |
 | bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | [bob-cli-10v.3](bob-cli-10v.3.md) | 2026-12-19 00:30:27 EST |
 | bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | [bob-cli-10v.4](bob-cli-10v.4.md) | 2026-12-19 01:44:40 EST |
+| bob-mac-capture | [`bob-mac-capture@40ae09f`](https://github.com/bobs-org/bob-mac-capture/commit/40ae09f992c0ad2646a465b061cc408db3098e18) | feat(capture): render rule-set fields and area candidates on the Record Card | [bob-cli-10v.7](bob-cli-10v.7.md) | 2026-12-19 03:03:00 EST |
+| bob-plugins | [`bob-plugins@ef6e46b`](https://github.com/bobs-org/bob-plugins/commit/ef6e46bd698a264d29f2dab80dd711f210536d8c) | feat(albums): add choice rules and root area cards | [bob-cli-10v.5](bob-cli-10v.5.md) | 2026-12-19 03:40:27 EST |
+| bob-plugins | [`bob-plugins@66f8c39`](https://github.com/bobs-org/bob-plugins/commit/66f8c395a15f973dfb69139cab15cce505ff0f64) | feat(albums): paint render-time ROOT slices on Area Cards | [bob-cli-10v.6](bob-cli-10v.6.md) | 2026-12-19 04:23:52 EST |
 | bob-cli | [`dc8d44b`](https://github.com/bobs-org/bob-cli/commit/dc8d44ba1fd0853b045d4d579261d7de9c8afc51) | docs(albums): document choice-field rules and root albums | [bob-cli-10v.8](bob-cli-10v.8.md) | 2026-12-19 05:08:35 EST |
+| bob-mac-capture | [`bob-mac-capture@8b00f3a`](https://github.com/bobs-org/bob-mac-capture/commit/8b00f3aa2bb6bf78d9fef67c1be90c367c20592d) | fix(record-card): require-pill only missing rule-filled fields | [bob-cli-10v](README.md) | 2026-12-19 06:17:05 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -106,9 +120,12 @@ flowchart TD
 | read-by | [agent:bob-cli-10v.1][1] | Verify epic context before closing bob-cli-10v.1 | 3 |
 | read-by | [agent:bob-cli-10v.4][2] | Check parent epic notes/context before finalizing phase 4 | 2 |
 | read-by | [agent:bob-cli-10v.6][3] | Need parent epic scope and phase list | 1 |
+| read-by | [agent:bob-cli-10y.land--code][4] | Verify whether bob-cli_11 uncommitted bob-ledger-tools deploy from 09:21:45Z already landed or was superseded | 1 |
+| read-by | [agent:bob-cli-10y.land--esc_7c385287][4] | Check whether bob-cli-10v.land is actively modifying bob-ledger-tools or already done with it | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md
 
 <!-- sase:referenced-by:end -->

@@ -26,7 +26,13 @@ mac-capture-rules-and-area-ui: tolerantly decode rule_by and area candidate meta
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@40ae09f`](https://github.com/bobs-org/bob-mac-capture/commit/40ae09f992c0ad2646a465b061cc408db3098e18) | feat(capture): render rule-set fields and area candidates on the Record Card | [bob-cli-10v.7](bob-cli-10v.7.md) | 2026-12-19 03:03:00 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -35,7 +41,9 @@ mac-capture-rules-and-area-ui: tolerantly decode rule_by and area candidate meta
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.7][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-10y.land--code][2] | Verify whether bob-cli_11 uncommitted bob-ledger-tools deploy from 09:21:45Z already landed or was superseded | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.land.md
 
 <!-- sase:referenced-by:end -->
