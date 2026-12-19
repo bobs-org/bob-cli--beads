@@ -13,7 +13,7 @@ plugin-card-nav-and-cards: wire Category Card ! marking and Alt+F handoff, api.b
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10y.3](bob-cli-10y.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10y.3](bob-cli-10y.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10y.5](bob-cli-10y.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

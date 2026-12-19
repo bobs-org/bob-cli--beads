@@ -13,7 +13,7 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [bob-cli-10y.2](bob-cli-10y.2.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [bob-cli-10y.4](bob-cli-10y.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
@@ -21,3 +21,15 @@ docs-memory-e2e: update bob-cli and bob-plugins docs, apply any accepted memory 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.4][1] | Check if pre-existing bank.md docs_reference drift is already tracked by bob-cli-10y.5 | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+
+<!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@ cli-read-and-import-guard: exclude block and flag links from import learning, pa
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-10y.2](bob-cli-10y.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10y.2](bob-cli-10y.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

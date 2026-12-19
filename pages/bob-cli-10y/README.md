@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/flagged_bank_row_groups.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/flagged_bank_row_groups.md
 
 <!-- sase:links:end -->
@@ -28,8 +30,8 @@ Mark one or more bank rows across the bank month editor and Category Card, flag 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-10y.1](bob-cli-10y.1.md) | Bank flag grammar, read-time task resolution, and import guard | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ◐ in_progress | medium | 2026-12-18 | 1 | 3 |
-| [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10y.2](bob-cli-10y.2.md) | Atomic bob bank flag writer and CLI command | ✓ closed | medium | 2026-12-18 | 1 | 3 |
+| [bob-cli-10y.3](bob-cli-10y.3.md) | Session mark basket, Bank Flag Card, and live flag chips | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10y.4](bob-cli-10y.4.md) | Category Card marking, api.bank v3 Alt+F delegation, and bank cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10y.5](bob-cli-10y.5.md) | Documentation, accepted memory updates, and end-to-end verification | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
@@ -39,8 +41,8 @@ Mark one or more bank rows across the bank month editor and Category Card, flag 
 flowchart TD
     n0["bob-cli-10y: Flagged bank row groups [in_progress]"]
     n1["bob-cli-10y.1: Bank flag grammar, read-time task resolution, and import guard [closed]"]
-    n2["bob-cli-10y.2: Atomic bob bank flag writer and CLI command [in_progress]"]
-    n3["bob-cli-10y.3: Session mark basket, Bank Flag Card, and live flag chips [in_progress]"]
+    n2["bob-cli-10y.2: Atomic bob bank flag writer and CLI command [closed]"]
+    n3["bob-cli-10y.3: Session mark basket, Bank Flag Card, and live flag chips [closed]"]
     n4["bob-cli-10y.4: Category Card marking, api.bank v3 Alt+F delegation, and bank cards [in_progress]"]
     n5["bob-cli-10y.5: Documentation, accepted memory updates, and end-to-end verification [in_progress]"]
     n0 --> n1
@@ -61,7 +63,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.1/README.md) | [bob-cli-10y.1](bob-cli-10y.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-10y.2.md) | [bob-cli-10y.2](bob-cli-10y.2.md) | 3 |
-| [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.3/README.md) | [bob-cli-10y.3](bob-cli-10y.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | [bob-cli-10y.4](bob-cli-10y.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | [bob-cli-10y.5](bob-cli-10y.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10y.land/README.md) | [bob-cli-10y](README.md) | 0 |
@@ -74,3 +76,16 @@ flowchart TD
 | bob-cli | [`e66c779`](https://github.com/bobs-org/bob-cli/commit/e66c7791314d4921b3487e3fdb28cc6fb8f7dded) | fix(bank): correct flag planning error handling | [bob-cli-10y.2](bob-cli-10y.2.md) | 2026-12-19 00:09:24 EST |
 | bob-cli | [`ba7af26`](https://github.com/bobs-org/bob-cli/commit/ba7af26860a1e54c1126d2a476dbbbaed92ac03a) | fix(bank): correct flag row rendering and catalog | [bob-cli-10y.2](bob-cli-10y.2.md) | 2026-12-19 00:44:43 EST |
 | bob-cli | [`b729099`](https://github.com/bobs-org/bob-cli/commit/b72909997d2e13fa817b7635b6a09d35d9faf0e5) | test(catalog): update command count assertions | [bob-cli-10y.2](bob-cli-10y.2.md) | 2026-12-19 01:10:34 EST |
+| bob-plugins | [`bob-plugins@608784a`](https://github.com/bobs-org/bob-plugins/commit/608784a7802aef7b9dc0a16911a32e43dd1249fa) | feat(bank): add session mark basket, Bank Flag Card, and live flag chips | [bob-cli-10y.3](bob-cli-10y.3.md) | 2026-12-19 02:23:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.4][1] | Check whether pre-existing bank docs_reference and docs-check failures are tracked on bob-cli-10y phases | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+
+<!-- sase:referenced-by:end -->
