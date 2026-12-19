@@ -15,3 +15,9 @@ vault-refs-base-and-migration: add videos to ~/bob/refs.base and migrate CikQosc
 
 - **Depends on:** [bob-cli-113.4](bob-cli-113.4.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [bob-cli-113.5](bob-cli-113.5.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-113.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.6/README.md) | [bob-cli-113.6](bob-cli-113.6.md) | 0 |

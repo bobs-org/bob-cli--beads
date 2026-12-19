@@ -15,3 +15,9 @@ mac-refs-video-support: fix CaptureRefPresentation %l ordering, add RefKind.vide
 
 - **Depends on:** [bob-cli-113.3](bob-cli-113.3.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.5/README.md) | [bob-cli-113.5](bob-cli-113.5.md) | 0 |

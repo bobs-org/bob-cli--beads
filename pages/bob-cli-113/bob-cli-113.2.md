@@ -13,5 +13,11 @@ youtube-metadata-dossier-render: build 4-tier metadata/chapter/poster extraction
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-113.1](bob-cli-113.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-113.1](bob-cli-113.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.3](bob-cli-113.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-113.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.2/README.md) | [bob-cli-113.2](bob-cli-113.2.md) | 0 |
