@@ -21,3 +21,15 @@ plugins-schema-and-record-cards: add Schema Card rule builder and always_sets co
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.4][1] | Confirm downstream contract alignment before closing phase 4 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+
+<!-- sase:referenced-by:end -->

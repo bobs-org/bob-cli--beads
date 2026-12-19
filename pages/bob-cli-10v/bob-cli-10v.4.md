@@ -21,7 +21,7 @@ root-albums-walk-slices-and-probes: support walk_by: false and AreaGraph default
 
 - **Depends on:** [bob-cli-10v.3](bob-cli-10v.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.5](bob-cli-10v.5.md) ◐ · ⧖ 2026-12-18
-- **Blocks:** [bob-cli-10v.7](bob-cli-10v.7.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [bob-cli-10v.7](bob-cli-10v.7.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [bob-cli-10v.8](bob-cli-10v.8.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
@@ -35,3 +35,15 @@ root-albums-walk-slices-and-probes: support walk_by: false and AreaGraph default
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | [bob-cli-10v.4](bob-cli-10v.4.md) | 2026-12-19 01:44:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-10v.4][1] | Verify acceptance checklist and any notes before running full checks | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
+
+<!-- sase:referenced-by:end -->

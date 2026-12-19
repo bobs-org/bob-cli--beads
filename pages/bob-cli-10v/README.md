@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/choice_field_rules_and_root_albums.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/choice_field_rules_and_root_albums.md
 
@@ -35,7 +35,7 @@ Ship choice-field rules (`album_choice_rules_v1`), `FieldKind::Area` (`album_are
 | [bob-cli-10v.4](bob-cli-10v.4.md) | Add automatic area walks, slice reports, CLI filters, and currency probes | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.5](bob-cli-10v.5.md) | Add choice rules, area picker, and area walks to Schema and Record Cards | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [bob-cli-10v.6](bob-cli-10v.6.md) | Add render-time ROOT album slices to Area Cards, marker, and plugin docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
-| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [bob-cli-10v.7](bob-cli-10v.7.md) | Render rule-set fields and area candidates in Bob Mac Capture | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [bob-cli-10v.8](bob-cli-10v.8.md) | Update bob-cli documentation and approved memory notes | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
@@ -49,7 +49,7 @@ flowchart TD
     n4["bob-cli-10v.4: Add automatic area walks, slice reports, CLI filters, and currency probes [closed]"]
     n5["bob-cli-10v.5: Add choice rules, area picker, and area walks to Schema and Record Cards [in_progress]"]
     n6["bob-cli-10v.6: Add render-time ROOT album slices to Area Cards, marker, and plugin docs [in_progress]"]
-    n7["bob-cli-10v.7: Render rule-set fields and area candidates in Bob Mac Capture [in_progress]"]
+    n7["bob-cli-10v.7: Render rule-set fields and area candidates in Bob Mac Capture [closed]"]
     n8["bob-cli-10v.8: Update bob-cli documentation and approved memory notes [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-10v.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | [bob-cli-10v.4](bob-cli-10v.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | [bob-cli-10v.5](bob-cli-10v.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | [bob-cli-10v.6](bob-cli-10v.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-10v.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | [bob-cli-10v.7](bob-cli-10v.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-10v.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | [bob-cli-10v.8](bob-cli-10v.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-10v.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.land/README.md) | [bob-cli-10v](README.md) | 0 |
 
@@ -95,6 +95,7 @@ flowchart TD
 | bob-cli | [`2cefa49`](https://github.com/bobs-org/bob-cli/commit/2cefa49504e66e36c782577b2fb244a4905ca572) | test(capture): assert missing fields in dry-run output | [bob-cli-10v.2](bob-cli-10v.2.md) | 2026-12-18 22:25:53 EST |
 | bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | [bob-cli-10v.3](bob-cli-10v.3.md) | 2026-12-19 00:30:27 EST |
 | bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | [bob-cli-10v.4](bob-cli-10v.4.md) | 2026-12-19 01:44:40 EST |
+| bob-mac-capture | [`bob-mac-capture@40ae09f`](https://github.com/bobs-org/bob-mac-capture/commit/40ae09f992c0ad2646a465b061cc408db3098e18) | feat(capture): render rule-set fields and area candidates on the Record Card | [bob-cli-10v.7](bob-cli-10v.7.md) | 2026-12-19 03:03:00 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -103,7 +104,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-10v.1][1] | Verify epic context before closing bob-cli-10v.1 | 3 |
+| read-by | [agent:bob-cli-10v.4][2] | Check parent epic notes/context before finalizing phase 4 | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-10v.4/README.md
 
 <!-- sase:referenced-by:end -->
