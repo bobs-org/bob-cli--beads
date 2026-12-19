@@ -13,5 +13,11 @@ today-walker-footer: add todayWalkerFooterView, wire the walker-footer host and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-112.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.2/README.md) | [bob-cli-112.2](bob-cli-112.2.md) | 0 |

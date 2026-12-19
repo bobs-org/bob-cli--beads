@@ -13,6 +13,12 @@ today-walk-nav-and-selector: implement 5-tier origin and anchor-gap planning, Po
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [bob-cli-112.1](bob-cli-112.1.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [bob-cli-112.2](bob-cli-112.2.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-112.4](bob-cli-112.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-112.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.3/README.md) | [bob-cli-112.3](bob-cli-112.3.md) | 0 |

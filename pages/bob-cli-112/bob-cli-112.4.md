@@ -14,3 +14,9 @@ today-walk-preview-docs-and-rollout: verify TW16 Chromium light/dark contrast, u
 ## Dependencies
 
 - **Depends on:** [bob-cli-112.3](bob-cli-112.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 0 |

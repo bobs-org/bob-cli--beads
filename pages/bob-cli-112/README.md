@@ -7,6 +7,18 @@
 **Created:** 2026-12-19 06:49:47 EST
 **Plan:** [202612/today\_walk.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/today_walk.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Add Today Walk (t) as a first-class, read-only, attention-free fifth bracket-walk family in Obsidian across bob-ledger-tools and bob-navigation-hotkeys, complete with api.todayWalk v1, the t walker footer, Pomodoro-hue landing toasts, [[ s t w n b ]] selector (walkMode v8), TW1-TW16 verification, docs, vimrc bindings, and authorized SASE memory updates.
@@ -15,17 +27,17 @@ Add Today Walk (t) as a first-class, read-only, attention-free fifth bracket-wal
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-112.1](bob-cli-112.1.md) | bob-ledger-tools Today Walk queue engine and api.todayWalk v1 | ◐ in_progress | medium | 2026-12-19 | 0 | 0 |
-| [bob-cli-112.2](bob-cli-112.2.md) | bob-ledger-tools t walker footer panel and OKLCH hue styling | ◐ in_progress | medium | 2026-12-19 | 0 | 0 |
-| [bob-cli-112.3](bob-cli-112.3.md) | bob-navigation-hotkeys \]t/\]T walk, toast, and 5-family selector | ◐ in_progress | medium | 2026-12-19 | 0 | 0 |
-| [bob-cli-112.4](bob-cli-112.4.md) | Chromium preview, docs, bundle budgets, sync, vimrc, and memory | ◐ in_progress | medium | 2026-12-19 | 0 | 0 |
+| [bob-cli-112.1](bob-cli-112.1.md) | bob-ledger-tools Today Walk queue engine and api.todayWalk v1 | ✓ closed | medium | 2026-12-19 | 1 | 1 |
+| [bob-cli-112.2](bob-cli-112.2.md) | bob-ledger-tools t walker footer panel and OKLCH hue styling | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [bob-cli-112.3](bob-cli-112.3.md) | bob-navigation-hotkeys \]t/\]T walk, toast, and 5-family selector | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [bob-cli-112.4](bob-cli-112.4.md) | Chromium preview, docs, bundle budgets, sync, vimrc, and memory | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-112: Today Walk (]t) in Obsidian [in_progress]"]
-    n1["bob-cli-112.1: bob-ledger-tools Today Walk queue engine and api.todayWalk v1 [in_progress]"]
+    n1["bob-cli-112.1: bob-ledger-tools Today Walk queue engine and api.todayWalk v1 [closed]"]
     n2["bob-cli-112.2: bob-ledger-tools t walker footer panel and OKLCH hue styling [in_progress]"]
     n3["bob-cli-112.3: bob-navigation-hotkeys ]t/]T walk, toast, and 5-family selector [in_progress]"]
     n4["bob-cli-112.4: Chromium preview, docs, bundle budgets, sync, vimrc, and memory [in_progress]"]
@@ -38,3 +50,19 @@ flowchart TD
     n2 -.-> n3
     n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-112.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.1/README.md) | [bob-cli-112.1](bob-cli-112.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-112.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.2/README.md) | [bob-cli-112.2](bob-cli-112.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-112.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.3/README.md) | [bob-cli-112.3](bob-cli-112.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-112.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.4/README.md) | [bob-cli-112.4](bob-cli-112.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-112.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-112.land/README.md) | [bob-cli-112](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ed9e496`](https://github.com/bobs-org/bob-plugins/commit/ed9e496b0bcf62f34e257d39f2e56d1d18fb9534) | feat(ledger-tools): add api.todayWalk v1 queue engine | [bob-cli-112.1](bob-cli-112.1.md) | 2026-12-19 07:19:20 EST |
