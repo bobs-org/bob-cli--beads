@@ -13,5 +13,11 @@ sase-attachment-import: add host and agent prepare_task_attachment_import entryp
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11d.1](bob-cli-11d.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11d.1](bob-cli-11d.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.6](bob-cli-11d.6.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11d.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.3/README.md) | [bob-cli-11d.3](bob-cli-11d.3.md) | 0 |

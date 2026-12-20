@@ -15,3 +15,9 @@ bob-sase-renderer: parse the new bob fields and add one render_task_mirror(reque
 
 - **Depends on:** [bob-cli-11d.2](bob-cli-11d.2.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.6](bob-cli-11d.6.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11d.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.5/README.md) | [bob-cli-11d.5](bob-cli-11d.5.md) | 0 |
