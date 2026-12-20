@@ -7,6 +7,24 @@
 **Created:** 2026-12-20 08:37:20 EST
 **Plan:** [202612/claim\_private\_image\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/claim_private_image_mirror.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/claim_private_image_mirror.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/claim_private_image_mirror.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase bob claim` on a Bob task that embeds images attaches a bead that carries every image (as private attachments) instead of refusing with `image_refused`.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-117.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.land/README.md) | [bob-cli-117.1](bob-cli-117.1.md) | 0 |

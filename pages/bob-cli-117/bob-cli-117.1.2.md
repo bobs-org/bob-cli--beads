@@ -13,4 +13,10 @@ claim-private-mirror: In the sase-bob repo, make every `sase bob claim` image mi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-117.1.1](bob-cli-117.1.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-117.1.1](bob-cli-117.1.1.md) ✓ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-117.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.2/README.md) | [bob-cli-117.1.2](bob-cli-117.1.2.md) | 0 |
