@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-113.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.5.md) | [bob-cli-113.5](bob-cli-113.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-113.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.6/README.md) | [bob-cli-113.6](bob-cli-113.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-113.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.land.md) | [bob-cli-113](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-113.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.land.md) | [bob-cli-113](README.md) | 2 |
 
 ## Commits
 
@@ -96,6 +96,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@7157796`](https://github.com/bobs-org/bob-mac-capture/commit/7157796c49fa76f8abb343b7651668f99211f2bf) | feat(refs): video references with Shift-Return watch and Copy Moment | [bob-cli-113.5](bob-cli-113.5.md) | 2026-12-19 15:53:51 EST |
 | bob-mac-capture | [`bob-mac-capture@44d257a`](https://github.com/bobs-org/bob-mac-capture/commit/44d257aae3c8770a9ae4bc04f735034e044b6443) | fix(refs): support Cmd-V paste in Copy Moment and add video UI tests | [bob-cli-113.5](bob-cli-113.5.md) | 2026-12-19 17:14:03 EST |
 | bob-cli | [`fd2daf4`](https://github.com/bobs-org/bob-cli/commit/fd2daf4fed8e66a8d64b20ea02dadd527b932957) | fix(youtube): landing repairs for Shorts probe, chapters, hashtags, poster CSS, video\_format | [bob-cli-113](README.md) | 2026-12-19 21:02:08 EST |
+| bob-cli--plans | [`bob-cli--plans@aacd347`](https://github.com/bobs-org/bob-cli--plans/commit/aacd3472998201110b74358c98facdb2d1969255) | docs(plans): mark youtube\_ref\_notes and landing fixes done for bob-cli-113 | [bob-cli-113](README.md) | 2026-12-19 21:02:58 EST |
 
 <!-- sase:referenced-by:start -->
 
