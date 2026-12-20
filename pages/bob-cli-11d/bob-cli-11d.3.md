@@ -11,6 +11,10 @@
 
 sase-attachment-import: add host and agent prepare_task_attachment_import entrypoints with per-class content verification (no new runtime dependency), core-decided audience, and synchronous remote confirmation. Move the sase-core CI pin. Existing image entrypoints stay strict and unchanged.
 
+## Notes
+
+[2026-12-20T17:06:04Z · bob-cli-11d.3] Integration for bob-cli-11d.6 — sase.bead.attachments.task_import exports prepare_task_attachment_import and prepare_agent_task_attachment_import with keyword-only expected_kind, plus upload_prepared_task_attachment and confirm_prepared_task_attachment. TaskImageSourceProvenance (alias TaskAttachmentSourceProvenance) accepts purpose="task_mirror". Pass explicit destination and candidate_name including extension for text, SVG and AAC. Continue catching TaskImageImportError and subclasses. Read prepared.mime_type and prepared.wire directly. Only decoded rasters carry dimensions. Public cap refusal uses over_cap. Real Git tests verify host and agent public/private MP4 bytes.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11d.1](bob-cli-11d.1.md) ✓ · ⧖ 2026-12-20

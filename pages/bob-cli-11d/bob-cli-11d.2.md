@@ -20,7 +20,7 @@ bob-requests-rows: add additive schema-2 fields to `bob agents requests` (snapsh
 ## Dependencies
 
 - **Blocks:** [bob-cli-11d.4](bob-cli-11d.4.md) ◐ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11d.5](bob-cli-11d.5.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11d.5](bob-cli-11d.5.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -33,3 +33,15 @@ bob-requests-rows: add additive schema-2 fields to `bob agents requests` (snapsh
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`430bab8`](https://github.com/bobs-org/bob-cli/commit/430bab8bbc108860a1dd26825371e88613f1290f) | feat(agents): include ordered task rows, inline parts, attachments and metadata in request snapshots | [bob-cli-11d.2](bob-cli-11d.2.md) | 2026-12-20 11:48:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11d.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.2/README.md
+
+<!-- sase:referenced-by:end -->
