@@ -21,7 +21,7 @@ browse-walk: turn the -e picker list into a browse walk whose raw-key card layer
 
 - **Depends on:** [bob-cli-11c.5](bob-cli-11c.5.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11c.6](bob-cli-11c.6.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11c.8](bob-cli-11c.8.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.8](bob-cli-11c.8.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -34,3 +34,15 @@ browse-walk: turn the -e picker list into a browse walk whose raw-key card layer
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b32cd7c`](https://github.com/bobs-org/bob-cli/commit/b32cd7cc9bc1766948a5e6b230d47df9644bfd37) | feat(gcal): browse and edit private notes on event cards | [bob-cli-11c.7](bob-cli-11c.7.md) | 2026-12-20 16:08:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md
+
+<!-- sase:referenced-by:end -->

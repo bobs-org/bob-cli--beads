@@ -39,7 +39,9 @@ ack-keys: parse escape sequences so arrows no longer quit bob gcal ack, add b to
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11c.4][1] | Need the phase scope, design file, and prior notes before completing assigned work | 3 |
+| read-by | [agent:bob-cli-11c.7][2] | Check whether ack back-key and teaching hint deviations were already tracked before suggesting follow-up from shared session work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md
 
 <!-- sase:referenced-by:end -->

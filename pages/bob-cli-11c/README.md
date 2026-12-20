@@ -36,7 +36,7 @@ Fixing or adding a private event note from `bob gcal` takes seconds on any eligi
 | [bob-cli-11c.5](bob-cli-11c.5.md) | Shared session module, behavior-frozen | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.6](bob-cli-11c.6.md) | Stale-write guard, enriched scissors, truthful receipts | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.7](bob-cli-11c.7.md) | One card, two walks | ✓ closed | medium | 2026-12-20 | 1 | 1 |
-| [bob-cli-11c.8](bob-cli-11c.8.md) | Undo and orphan cards | ◐ in_progress | small | 2026-12-20 | 1 | 0 |
+| [bob-cli-11c.8](bob-cli-11c.8.md) | Undo and orphan cards | ✓ closed | small | 2026-12-20 | 1 | 1 |
 
 ## Lineage
 
@@ -50,7 +50,7 @@ flowchart TD
     n5["bob-cli-11c.5: Shared session module, behavior-frozen [closed]"]
     n6["bob-cli-11c.6: Stale-write guard, enriched scissors, truthful receipts [closed]"]
     n7["bob-cli-11c.7: One card, two walks [closed]"]
-    n8["bob-cli-11c.8: Undo and orphan cards [in_progress]"]
+    n8["bob-cli-11c.8: Undo and orphan cards [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11c.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.5/README.md) | [bob-cli-11c.5](bob-cli-11c.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.6/README.md) | [bob-cli-11c.6](bob-cli-11c.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md) | [bob-cli-11c.7](bob-cli-11c.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11c.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.8/README.md) | [bob-cli-11c.8](bob-cli-11c.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11c.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.8/README.md) | [bob-cli-11c.8](bob-cli-11c.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.land/README.md) | [bob-cli-11c](README.md) | 0 |
 
 ## Commits
@@ -95,6 +95,7 @@ flowchart TD
 | bob-cli | [`d1cc9b8`](https://github.com/bobs-org/bob-cli/commit/d1cc9b86f79d9050137fe43230c03b5147f1aec6) | feat(gcal): open a TTY picker for bob gcal note -e | [bob-cli-11c.3](bob-cli-11c.3.md) | 2026-12-20 14:45:41 EST |
 | bob-cli | [`959327b`](https://github.com/bobs-org/bob-cli/commit/959327b3bf3e504a8b70d233ad5c5a32c0438b8d) | fix(gcal): guard private note drafts and report what sync kept | [bob-cli-11c.6](bob-cli-11c.6.md) | 2026-12-20 15:28:15 EST |
 | bob-cli | [`b32cd7c`](https://github.com/bobs-org/bob-cli/commit/b32cd7cc9bc1766948a5e6b230d47df9644bfd37) | feat(gcal): browse and edit private notes on event cards | [bob-cli-11c.7](bob-cli-11c.7.md) | 2026-12-20 16:08:55 EST |
+| bob-cli | [`15cde8c`](https://github.com/bobs-org/bob-cli/commit/15cde8c110d9b038c02c7daa306ab6489ddbd292) | feat(gcal): undo private note changes and browse orphan notes | [bob-cli-11c.8](bob-cli-11c.8.md) | 2026-12-20 16:57:58 EST |
 
 <!-- sase:referenced-by:start -->
 
