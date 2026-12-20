@@ -35,7 +35,9 @@ bob-sase-renderer: parse the new bob fields and add one render_task_mirror(reque
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11d.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-11d.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11d.land.md
 
 <!-- sase:referenced-by:end -->

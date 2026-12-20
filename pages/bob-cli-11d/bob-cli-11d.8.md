@@ -40,7 +40,9 @@ mirror-tooling-proofs: add the read-only `sase bob mirror <locator>` preview wit
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11d.8][1] | Need full bead JSON | 6 |
+| read-by | [agent:bob-cli-11d.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11d.land.md
 
 <!-- sase:referenced-by:end -->
