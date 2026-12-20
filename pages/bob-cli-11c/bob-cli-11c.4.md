@@ -13,7 +13,7 @@ ack-keys: parse escape sequences so arrows no longer quit bob gcal ack, add b to
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.5](bob-cli-11c.5.md) ◐ · ⧖ 2026-12-20
 
 ## Agents

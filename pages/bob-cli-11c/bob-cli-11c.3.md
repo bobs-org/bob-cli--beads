@@ -13,7 +13,7 @@ edit-picker: on a TTY, -e without QUERY/-i/URL opens a day-grouped numbered pick
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11c.2](bob-cli-11c.2.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.6](bob-cli-11c.6.md) ◐ · ⧖ 2026-12-20
 

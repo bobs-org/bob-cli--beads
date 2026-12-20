@@ -27,7 +27,7 @@ Fixing or adding a private event note from `bob gcal` takes seconds on any eligi
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-11c.1](bob-cli-11c.1.md) | Route-lookalike guard and the effect line | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [bob-cli-11c.1](bob-cli-11c.1.md) | Route-lookalike guard and the effect line | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.2](bob-cli-11c.2.md) | Honest seeds, honest lists, honest orphans | ✓ closed | small | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.3](bob-cli-11c.3.md) | bob gcal note -e with no selector opens a picker | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11c.4](bob-cli-11c.4.md) | Ack session repairs | ◐ in_progress | small | 2026-12-20 | 1 | 0 |
@@ -41,7 +41,7 @@ Fixing or adding a private event note from `bob gcal` takes seconds on any eligi
 ```mermaid
 flowchart TD
     n0["bob-cli-11c: Edit private event notes from bob gcal — slip guard, -e picker, browse walk [in_progress]"]
-    n1["bob-cli-11c.1: Route-lookalike guard and the effect line [in_progress]"]
+    n1["bob-cli-11c.1: Route-lookalike guard and the effect line [closed]"]
     n2["bob-cli-11c.2: Honest seeds, honest lists, honest orphans [closed]"]
     n3["bob-cli-11c.3: bob gcal note -e with no selector opens a picker [in_progress]"]
     n4["bob-cli-11c.4: Ack session repairs [in_progress]"]
@@ -72,7 +72,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-11c.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.1/README.md) | [bob-cli-11c.1](bob-cli-11c.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11c.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.1/README.md) | [bob-cli-11c.1](bob-cli-11c.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.2/README.md) | [bob-cli-11c.2](bob-cli-11c.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.3/README.md) | [bob-cli-11c.3](bob-cli-11c.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11c.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.4/README.md) | [bob-cli-11c.4](bob-cli-11c.4.md) | 0 |
@@ -87,3 +87,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`12d8797`](https://github.com/bobs-org/bob-cli/commit/12d879743071a3ce1a467aa5f70682ccb8294a30) | feat(gcal-notes): enforce note-truth read/write semantics and noted-event counts | [bob-cli-11c.2](bob-cli-11c.2.md) | 2026-12-20 12:14:36 EST |
+| bob-cli | [`65791d4`](https://github.com/bobs-org/bob-cli/commit/65791d448a95b130f829089fe161d80967d309e8) | feat(gcal): guard route-like private note text | [bob-cli-11c.1](bob-cli-11c.1.md) | 2026-12-20 12:30:42 EST |
