@@ -13,7 +13,7 @@ bob-sase-links: implement the link_policy decision across inline link parts and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11d.6](bob-cli-11d.6.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.8](bob-cli-11d.8.md) ◐ · ⧖ 2026-12-20
 

@@ -14,7 +14,7 @@ bob-sase-media: export every attachment through `--attachment-index` and import 
 ## Dependencies
 
 - **Depends on:** [bob-cli-11d.3](bob-cli-11d.3.md) ◐ · ⧖ 2026-12-20
-- **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11d.5](bob-cli-11d.5.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.7](bob-cli-11d.7.md) ◐ · ⧖ 2026-12-20
 

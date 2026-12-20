@@ -30,7 +30,7 @@ A bead drafted from a Bob task by dispatch, redo, or claim carries all of the ta
 | [bob-cli-11d.1](bob-cli-11d.1.md) | sase-core: ISOBMFF/MP3 classification and the task-attachment import decision | ✓ closed | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11d.2](bob-cli-11d.2.md) | bob-cli: ordered rows, inline parts, attachments, and metadata in agents requests | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11d.3](bob-cli-11d.3.md) | sase: generalized task-attachment import entrypoints | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
-| [bob-cli-11d.4](bob-cli-11d.4.md) | bob-cli: managed relations and guarded --attachment-index export | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [bob-cli-11d.4](bob-cli-11d.4.md) | bob-cli: managed relations and guarded --attachment-index export | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11d.5](bob-cli-11d.5.md) | sase-bob: one canonical fail-closed renderer for every task projection | ✓ closed | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11d.6](bob-cli-11d.6.md) | sase-bob: attachment lane through the generalized import, audience = bead store | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11d.7](bob-cli-11d.7.md) | sase-bob: link policy, Related section, locator header, and harvest leak trip | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
@@ -44,7 +44,7 @@ flowchart TD
     n1["bob-cli-11d.1: sase-core: ISOBMFF/MP3 classification and the task-attachment import decision [closed]"]
     n2["bob-cli-11d.2: bob-cli: ordered rows, inline parts, attachments, and metadata in agents requests [closed]"]
     n3["bob-cli-11d.3: sase: generalized task-attachment import entrypoints [in_progress]"]
-    n4["bob-cli-11d.4: bob-cli: managed relations and guarded --attachment-index export [in_progress]"]
+    n4["bob-cli-11d.4: bob-cli: managed relations and guarded --attachment-index export [closed]"]
     n5["bob-cli-11d.5: sase-bob: one canonical fail-closed renderer for every task projection [closed]"]
     n6["bob-cli-11d.6: sase-bob: attachment lane through the generalized import, audience = bead store [in_progress]"]
     n7["bob-cli-11d.7: sase-bob: link policy, Related section, locator header, and harvest leak trip [in_progress]"]
@@ -75,7 +75,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11d.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.1/README.md) | [bob-cli-11d.1](bob-cli-11d.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-11d.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.2/README.md) | [bob-cli-11d.2](bob-cli-11d.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-11d.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.3/README.md) | [bob-cli-11d.3](bob-cli-11d.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-11d.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.4/README.md) | [bob-cli-11d.4](bob-cli-11d.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-11d.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.4/README.md) | [bob-cli-11d.4](bob-cli-11d.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11d.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.5/README.md) | [bob-cli-11d.5](bob-cli-11d.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-11d.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.6/README.md) | [bob-cli-11d.6](bob-cli-11d.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-11d.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.7/README.md) | [bob-cli-11d.7](bob-cli-11d.7.md) | 0 |
@@ -87,3 +87,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`430bab8`](https://github.com/bobs-org/bob-cli/commit/430bab8bbc108860a1dd26825371e88613f1290f) | feat(agents): include ordered task rows, inline parts, attachments and metadata in request snapshots | [bob-cli-11d.2](bob-cli-11d.2.md) | 2026-12-20 11:48:35 EST |
+| bob-cli | [`7b267c7`](https://github.com/bobs-org/bob-cli/commit/7b267c781df61e1484c7aa8355056772c42ff187) | feat(agents): report managed task relations and export guarded request attachments | [bob-cli-11d.4](bob-cli-11d.4.md) | 2026-12-20 12:24:52 EST |

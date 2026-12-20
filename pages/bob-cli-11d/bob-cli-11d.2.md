@@ -19,7 +19,7 @@ bob-requests-rows: add additive schema-2 fields to `bob agents requests` (snapsh
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11d.4](bob-cli-11d.4.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11d.4](bob-cli-11d.4.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.5](bob-cli-11d.5.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
