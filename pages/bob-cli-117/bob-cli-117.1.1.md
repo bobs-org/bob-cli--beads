@@ -23,10 +23,24 @@ agent-private-import: In the sase repo, add a supported `prepare_agent_task_imag
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-117.1.2](bob-cli-117.1.2.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-117.1.2](bob-cli-117.1.2.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-117.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.1/README.md) | [bob-cli-117.1.1](bob-cli-117.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-117.1.1][1] | Need notes and remaining work on this phase | 2 |
+| read-by | [agent:research.7d.cdx][2] | Confirm dependency status immediately before snapshotting the independent report | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.cdx/README.md
+
+<!-- sase:referenced-by:end -->

@@ -46,7 +46,7 @@ flowchart TD
     n0["bob-cli-117: Fix issue with `bob claim` revealed by the `1oz` sase agent! [open]"]
     n1["bob-cli-117.1: Let `sase bob claim` mirror task images as private bead attachments [in_progress]"]
     n2["bob-cli-117.1.1: sase: agent-safe private task-image import [closed]"]
-    n3["bob-cli-117.1.2: sase-bob: claim mirrors images through the agent-private import [in_progress]"]
+    n3["bob-cli-117.1.2: sase-bob: claim mirrors images through the agent-private import [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
