@@ -13,7 +13,7 @@ session-extract: move the raw-key guards, input/key parsing, card renderer, prom
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11c.4](bob-cli-11c.4.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.4](bob-cli-11c.4.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.6](bob-cli-11c.6.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.7](bob-cli-11c.7.md) ◐ · ⧖ 2026-12-20
 

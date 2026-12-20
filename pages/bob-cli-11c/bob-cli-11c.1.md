@@ -20,7 +20,7 @@ lookalike-guard: add the route_lookalike warning and shared [Y/n/e] TTY confirm 
 ## Dependencies
 
 - **Blocks:** [bob-cli-11c.3](bob-cli-11c.3.md) ◐ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11c.4](bob-cli-11c.4.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.4](bob-cli-11c.4.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -33,3 +33,15 @@ lookalike-guard: add the route_lookalike warning and shared [Y/n/e] TTY confirm 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`65791d4`](https://github.com/bobs-org/bob-cli/commit/65791d448a95b130f829089fe161d80967d309e8) | feat(gcal): guard route-like private note text | [bob-cli-11c.1](bob-cli-11c.1.md) | 2026-12-20 12:30:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.1][1] | Confirm the phase is closed after successful checks | 6 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.1/README.md
+
+<!-- sase:referenced-by:end -->
