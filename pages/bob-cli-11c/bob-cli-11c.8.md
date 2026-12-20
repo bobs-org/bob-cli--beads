@@ -13,7 +13,7 @@ browse-undo-orphans: add single-step u undo through the guarded write path, a fi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11c.7](bob-cli-11c.7.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.7](bob-cli-11c.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

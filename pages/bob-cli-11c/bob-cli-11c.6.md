@@ -19,7 +19,7 @@ edit-guards: refuse stale appends by comparing the seed snapshot before append, 
 
 - **Depends on:** [bob-cli-11c.3](bob-cli-11c.3.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11c.5](bob-cli-11c.5.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11c.7](bob-cli-11c.7.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.7](bob-cli-11c.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -32,3 +32,15 @@ edit-guards: refuse stale appends by comparing the seed snapshot before append, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`959327b`](https://github.com/bobs-org/bob-cli/commit/959327b3bf3e504a8b70d233ad5c5a32c0438b8d) | fix(gcal): guard private note drafts and report what sync kept | [bob-cli-11c.6](bob-cli-11c.6.md) | 2026-12-20 15:28:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.6/README.md
+
+<!-- sase:referenced-by:end -->
