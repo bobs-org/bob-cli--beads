@@ -32,3 +32,15 @@ session-extract: move the raw-key guards, input/key parsing, card renderer, prom
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3cdda7c`](https://github.com/bobs-org/bob-cli/commit/3cdda7cd4be99459cdd97fa642f52d5ada417867) | refactor(gcal): extract shared session module from ack | [bob-cli-11c.5](bob-cli-11c.5.md) | 2026-12-20 14:05:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.5][1] | check notes and remaining work | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.5/README.md
+
+<!-- sase:referenced-by:end -->
