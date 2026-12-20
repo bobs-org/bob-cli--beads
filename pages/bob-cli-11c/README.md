@@ -88,7 +88,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11c.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.6/README.md) | [bob-cli-11c.6](bob-cli-11c.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md) | [bob-cli-11c.7](bob-cli-11c.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.8/README.md) | [bob-cli-11c.8](bob-cli-11c.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11c.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11c.land.md) | [bob-cli-11c](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-11c.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11c.land.md) | [bob-cli-11c](README.md) | 2 |
 
 ## Commits
 
@@ -103,6 +103,7 @@ flowchart TD
 | bob-cli | [`b32cd7c`](https://github.com/bobs-org/bob-cli/commit/b32cd7cc9bc1766948a5e6b230d47df9644bfd37) | feat(gcal): browse and edit private notes on event cards | [bob-cli-11c.7](bob-cli-11c.7.md) | 2026-12-20 16:08:55 EST |
 | bob-cli | [`15cde8c`](https://github.com/bobs-org/bob-cli/commit/15cde8c110d9b038c02c7daa306ab6489ddbd292) | feat(gcal): undo private note changes and browse orphan notes | [bob-cli-11c.8](bob-cli-11c.8.md) | 2026-12-20 16:57:58 EST |
 | bob-cli | [`12682e3`](https://github.com/bobs-org/bob-cli/commit/12682e39a40b907fd6a17181406385dbde64318b) | fix(gcal): let b reopen an answered ack card to fix its note | [bob-cli-11c](README.md) | 2026-12-20 17:45:38 EST |
+| bob-cli--plans | [`bob-cli--plans@1e5d02c`](https://github.com/bobs-org/bob-cli--plans/commit/1e5d02cefeb064109a6d2b7ae4b220f37216ac93) | docs(plans): mark the private event note editing epic done | [bob-cli-11c](README.md) | 2026-12-20 17:46:28 EST |
 
 <!-- sase:referenced-by:start -->
 
