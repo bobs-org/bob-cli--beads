@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-117
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-20 08:16:46 EST
+**Created:** 2026-12-20 08:16:46 EST · **Closed:** 2026-12-20 11:03:49 EST
 
 <!-- sase:links:start -->
 
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:bob-cli-118][1] | Claim of this bead exposed the unpublished transition |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-118/README.md
 
@@ -43,8 +45,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-117: Fix issue with `bob claim` revealed by the `1oz` sase agent! [open]"]
-    n1["bob-cli-117.1: Let `sase bob claim` mirror task images as private bead attachments [in_progress]"]
+    n0["bob-cli-117: Fix issue with `bob claim` revealed by the `1oz` sase agent! [closed]"]
+    n1["bob-cli-117.1: Let `sase bob claim` mirror task images as private bead attachments [closed]"]
     n2["bob-cli-117.1.1: sase: agent-safe private task-image import [closed]"]
     n3["bob-cli-117.1.2: sase-bob: claim mirrors images through the agent-private import [closed]"]
     n0 --> n1
@@ -59,4 +61,18 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-117.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.1/README.md) | [bob-cli-117.1.1](bob-cli-117.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-117.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.2/README.md) | [bob-cli-117.1.2](bob-cli-117.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-117.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.land/README.md) | [bob-cli-117.1](bob-cli-117.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-117.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-117.1.land.md) | [bob-cli-117.1](bob-cli-117.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.7d.cld][1] | Research fix-sase-bob: avoid conflicting with bob-cli-117 epic | 1 |
+| read-by | [agent:research.7d.gem][2] | Understand active bob-cli-117 task and avoid conflicts per ^fix-sase-bob | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.gem/README.md
+
+<!-- sase:referenced-by:end -->

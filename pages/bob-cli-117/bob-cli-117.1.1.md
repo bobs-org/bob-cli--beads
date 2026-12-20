@@ -7,6 +7,22 @@
 **Created:** 2026-12-20 08:37:21 EST · **Closed:** 2026-12-20 09:45:01 EST
 **Plan:** [202612/claim\_private\_image\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/claim_private_image_mirror.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-119][1] | Phase note 3 reported the generated size index drift during SASE validation. |
+| related | [bead:bob-cli-11b][2] | Resolving the external references in phase note 2 exposed these unrelated stopwatch symbols. |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-119/README.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11b/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 agent-private-import: In the sase repo, add a supported `prepare_agent_task_image_import` entrypoint that imports one verified task image into the destination's private attachment stores only, gated by the existing core attachment audience decision, so an agent process can mirror task images without the trusted-host table.
@@ -38,9 +54,13 @@ agent-private-import: In the sase repo, add a supported `prepare_agent_task_imag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-117.1.1][1] | Need notes and remaining work on this phase | 2 |
-| read-by | [agent:research.7d.cdx][2] | Confirm dependency status immediately before snapshotting the independent report | 1 |
+| read-by | [agent:bob-cli-117.1.2][2] | Need predecessor phase outcome so we do not redo landed work | 1 |
+| read-by | [agent:research.7d.cdx][3] | Confirm dependency status immediately before snapshotting the independent report | 1 |
+| read-by | [agent:research.7d.gem][4] | Inspect completed phase 1 of bob-cli-117.1 to avoid conflicts | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-117.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.7d.gem/README.md
 
 <!-- sase:referenced-by:end -->
