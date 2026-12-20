@@ -35,7 +35,9 @@ bob-sase-media: export every attachment through `--attachment-index` and import 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11d.6][1] | Need the phase scope, design file, and prior notes before completing the bead | 2 |
+| read-by | [agent:bob-cli-11d.7][2] | Need prior media-phase notes for remaining link work and BeadDraft link support | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.7/README.md
 
 <!-- sase:referenced-by:end -->

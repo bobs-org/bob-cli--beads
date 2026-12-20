@@ -23,10 +23,22 @@ bob-sase-links: implement the link_policy decision across inline link parts and 
 
 - **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11d.6](bob-cli-11d.6.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11d.8](bob-cli-11d.8.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11d.8](bob-cli-11d.8.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-11d.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.7/README.md) | [bob-cli-11d.7](bob-cli-11d.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11d.7][1] | Need the phase scope, design file, notes, and DECISIONS | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.7/README.md
+
+<!-- sase:referenced-by:end -->
