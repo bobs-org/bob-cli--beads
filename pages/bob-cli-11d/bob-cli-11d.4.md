@@ -13,7 +13,7 @@ bob-requests-export: add snapshot.relations (managed link lines with resolved ta
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11d.2](bob-cli-11d.2.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11d.2](bob-cli-11d.2.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.6](bob-cli-11d.6.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11d.7](bob-cli-11d.7.md) ◐ · ⧖ 2026-12-20
 
