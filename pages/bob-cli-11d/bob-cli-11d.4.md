@@ -25,10 +25,16 @@ bob-requests-export: add snapshot.relations (managed link lines with resolved ta
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-11d.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.4/README.md) | [bob-cli-11d.4](bob-cli-11d.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-11d.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.4/README.md) | [bob-cli-11d.4](bob-cli-11d.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`7b267c7`](https://github.com/bobs-org/bob-cli/commit/7b267c781df61e1484c7aa8355056772c42ff187) | feat(agents): report managed task relations and export guarded request attachments | [bob-cli-11d.4](bob-cli-11d.4.md) | 2026-12-20 12:24:52 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11d.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.4/README.md
+
+<!-- sase:referenced-by:end -->

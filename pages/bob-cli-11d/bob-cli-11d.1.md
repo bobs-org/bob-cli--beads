@@ -25,7 +25,7 @@ core-media-policy: in sase-core, route HEIC/HEIF/AVIF/M4A brands correctly in cl
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11d.3](bob-cli-11d.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11d.3](bob-cli-11d.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
