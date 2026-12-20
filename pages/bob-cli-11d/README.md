@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-11d
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7d.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7d.plan.md) · **Assignee:** `bob-cli-11d.land`
-**Created:** 2026-12-20 11:01:38 EST
+**Created:** 2026-12-20 11:01:38 EST · **Closed:** 2026-12-20 15:55:09 EST
 **Plan:** [202612/bob\_bead\_task\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_bead_task_mirror.md)
 
 <!-- sase:links:start -->
@@ -35,6 +35,14 @@ A bead drafted from a Bob task by dispatch, redo, or claim carries all of the ta
 
 [2026-12-20T20:24:55Z · bob-cli-11d.land] LAND AUDIT (bob-cli-11d.land). Source-backed sase-bob venv: source sase 76a9dce932 (=master, pins core 50ef7144) + source sase-core 8263c2a2 (master, contains 50ef7144) + sase-research-artifacts, with a debug bob from bob-cli master 3cdda7cd (contains 430bab8b and 7b267c78). Unit suite on sase-bob main 15ad1bf: 42 failed / 1564 passed / 80 skipped, all epic-caused. 31 in test_store, 9 test_claim, 1 test_config, 1 test_reactions: ProjectedAttachment(mime_type=), image_capability/agent_task_image_import_available probes, the agent_uploader_for(project, visibility, config) signature, the retired claim publish-gate reminder, public agent audience, video no longer attachment_unsupported, and the public_ok schema description. 11d.6 changed no tests. sase-bob CI run 50668207839 shows those 42 plus 5 pre-epic CI-only nodes (3 = bob-cli-11a; new bob-cli-11p, bob-cli-11q). Real-binary E2E: 15 failed / 59 passed / 6 skipped. Fake-sase crash suite (5) + privacy_timing (4): sentinel expectations predate link_policy=surgical and A8. ZX9Q_AncestorPrivate now appears in the Task: locator header and the vetted https URL zx9q.example.invalid is kept; the title keeps link display 'secret'; the video-only note now drafts instead of holding. Real: test_real_sase_mirror never ran because 11d.8 handled the mirror_proofs driver mode but never registered it, and its mp4/m4a fixtures declared a 24-byte ftyp holding 20 bytes. Lander fixed both, so flicker now drafts, and the next stop is a bead read of gh_e2e-org__sase-lab-1 without a store refresh. test_real_privacy_sentinels is the snapshot-leaf input allowance (epic note #1) still unfixed. test_real_privacy_mirror_acceptance flags 'areas/sase-two-notes.md' from the decided Task: <locator> header. 3 capture nodes need BOB_E2E_RESEARCH_CAPTURE (env only). Integration since the epic start: bob-cli 12d87974/65791d44/f7a3798d/d26dbba6/3cdda7cd (gcal/vault-sync) and sase-core 8263c2a2 (git-object-sharing) do not touch requests or mirrors. sase-bob f9051cb (dev-z.3.1 sase_block landing) predates 11d.8, which was built on it. sase is unchanged since 76a9dce932. No epic-symbol entries. No parent bead.
 
+[2026-12-20T20:55:09Z · bob-cli-11d.land--code] Verified the landing in sase-bob 490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb on top of 6a43247, preserving the lander's driver and media fixture fixes. The source-backed unit check went from 42 failed / 1564 passed / 80 skipped to 0 failed / 1616 passed / 85 skipped with 90.27% coverage. Ruff, formatting and strict mypy passed. Real-binary E2E went from 15 failed / 59 passed / 6 skipped to 0 failed / 79 passed / 6 skipped with debug bob 959327b3 and the research capture script. Only the six gateway cases skipped because SASE_GATEWAY_BIN was unset.
+
+Rewrote stale importer fakes, capability checks, claims, redo and schema expectations for verified public or private attachments, retirement of the publish reminder and supported video. Updated fake and real privacy proofs for exact task headers, vetted links and matched schema-2 inputs. Verified byte-identical public media for dispatch and marked-agent claim, and refusals for secrets, unsupported files and oversized media.
+
+Product fixes in 490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb reject missing writers, number attachment labels by kind, bind preview and ledger digests to the same bytes, and require the original note's mirror files and MIME types to match the current roster on recovery while allowing unrelated later additions.
+
+The lander's integration review found nothing to integrate. The lander filed bob-cli-11i through bob-cli-11q and the bob-cli-jn +1. There are no epic-symbol entries for bob-cli-11d.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -52,7 +60,7 @@ A bead drafted from a Bob task by dispatch, redo, or claim carries all of the ta
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-11d: Bob beads become intent-complete, fail-closed mirrors of their Obsidian task [in_progress]"]
+    n0["bob-cli-11d: Bob beads become intent-complete, fail-closed mirrors of their Obsidian task [closed]"]
     n1["bob-cli-11d.1: sase-core: ISOBMFF/MP3 classification and the task-attachment import decision [closed]"]
     n2["bob-cli-11d.2: bob-cli: ordered rows, inline parts, attachments, and metadata in agents requests [closed]"]
     n3["bob-cli-11d.3: sase: generalized task-attachment import entrypoints [closed]"]
@@ -92,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11d.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.6/README.md) | [bob-cli-11d.6](bob-cli-11d.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-11d.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.7/README.md) | [bob-cli-11d.7](bob-cli-11d.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-11d.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.8/README.md) | [bob-cli-11d.8](bob-cli-11d.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-11d.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11d.land.md) | [bob-cli-11d](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-11d.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11d.land.md) | [bob-cli-11d](README.md) | 1 |
 
 ## Commits
 
@@ -100,6 +108,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`430bab8`](https://github.com/bobs-org/bob-cli/commit/430bab8bbc108860a1dd26825371e88613f1290f) | feat(agents): include ordered task rows, inline parts, attachments and metadata in request snapshots | [bob-cli-11d.2](bob-cli-11d.2.md) | 2026-12-20 11:48:35 EST |
 | bob-cli | [`7b267c7`](https://github.com/bobs-org/bob-cli/commit/7b267c781df61e1484c7aa8355056772c42ff187) | feat(agents): report managed task relations and export guarded request attachments | [bob-cli-11d.4](bob-cli-11d.4.md) | 2026-12-20 12:24:52 EST |
+| bob-cli--plans | [`bob-cli--plans@f61013d`](https://github.com/bobs-org/bob-cli--plans/commit/f61013d96f572383ec50b8647b926ce0c11c5b4b) | docs(plans): mark the Bob task mirror epic done | [bob-cli-11d](README.md) | 2026-12-20 15:56:32 EST |
 
 <!-- sase:referenced-by:start -->
 
