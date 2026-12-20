@@ -19,7 +19,7 @@ edit-picker: on a TTY, -e without QUERY/-i/URL opens a day-grouped numbered pick
 
 - **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11c.2](bob-cli-11c.2.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11c.6](bob-cli-11c.6.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.6](bob-cli-11c.6.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -32,3 +32,15 @@ edit-picker: on a TTY, -e without QUERY/-i/URL opens a day-grouped numbered pick
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d1cc9b8`](https://github.com/bobs-org/bob-cli/commit/d1cc9b86f79d9050137fe43230c03b5147f1aec6) | feat(gcal): open a TTY picker for bob gcal note -e | [bob-cli-11c.3](bob-cli-11c.3.md) | 2026-12-20 14:45:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.3--2][1] | Need status and close-policy before submitting host completion for this assigned bead | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11c.3.md
+
+<!-- sase:referenced-by:end -->
