@@ -16,3 +16,9 @@ browse-walk: turn the -e picker list into a browse walk whose raw-key card layer
 - **Depends on:** [bob-cli-11c.5](bob-cli-11c.5.md) ◐ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11c.6](bob-cli-11c.6.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.8](bob-cli-11c.8.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11c.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md) | [bob-cli-11c.7](bob-cli-11c.7.md) | 0 |

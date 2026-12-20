@@ -16,3 +16,9 @@ session-extract: move the raw-key guards, input/key parsing, card renderer, prom
 - **Depends on:** [bob-cli-11c.4](bob-cli-11c.4.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.6](bob-cli-11c.6.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.7](bob-cli-11c.7.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11c.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.5/README.md) | [bob-cli-11c.5](bob-cli-11c.5.md) | 0 |
