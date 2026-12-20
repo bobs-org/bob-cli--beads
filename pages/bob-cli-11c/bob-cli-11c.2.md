@@ -17,7 +17,7 @@ note-truth: propagate journal read errors on every seed/compare/write path (warn
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11c.3](bob-cli-11c.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.3](bob-cli-11c.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -30,3 +30,15 @@ note-truth: propagate journal read errors on every seed/compare/write path (warn
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`12d8797`](https://github.com/bobs-org/bob-cli/commit/12d879743071a3ce1a467aa5f70682ccb8294a30) | feat(gcal-notes): enforce note-truth read/write semantics and noted-event counts | [bob-cli-11c.2](bob-cli-11c.2.md) | 2026-12-20 12:14:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.2][1] | final check before close | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.2/README.md
+
+<!-- sase:referenced-by:end -->

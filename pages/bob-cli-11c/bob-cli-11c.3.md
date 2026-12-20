@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [bob-cli-11c](README.md) / bob-cli-11c.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9v.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9v.plan.md) · **Assignee:** `bob-cli-11c.3` · **Size:** medium
-**Created:** 2026-12-20 10:56:39 EST
+**Created:** 2026-12-20 10:56:39 EST · **Closed:** 2026-12-20 13:30:35 EST
 **Plan:** [202612/gcal\_private\_note\_editing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gcal_private_note_editing.md)
 
 ## Description
 
 edit-picker: on a TTY, -e without QUERY/-i/URL opens a day-grouped numbered picker (cooked input, identity carried to the writer, scope ruling 5), fixes the wrong-occurrence and EOF-chooses-row-1 bugs, adds unchanged/emptied-note editor guards, and adds discovery hints, help, and docs.
+
+## Notes
+
+[2026-12-20T18:30:35Z · bob-cli-11c.3] TTY bob gcal note -e with no selector opens a day-grouped cooked picker (today + next 6 days, Later notes, -D/-a/-C); identity and ruling-5 scope go to present_candidate; QUERY -e prefers query-matching occurrences; picker q/EOF exit 0; group/scope EOF cancels; unchanged/empty editor guards; off-TTY picker hint; -e -l usage; catalog and empty-ack discovery; help and docs. Verified cargo test --test gcal_note_cli (55) --test gcal_ack (40) --lib (10537); just docs-gen; just docs-check; cargo fmt; cargo clippy with the just check gates.
 
 ## Dependencies
 
@@ -21,4 +25,4 @@ edit-picker: on a TTY, -e without QUERY/-i/URL opens a day-grouped numbered pick
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-11c.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.3/README.md) | [bob-cli-11c.3](bob-cli-11c.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11c.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11c.3.md) | [bob-cli-11c.3](bob-cli-11c.3.md) | 0 |

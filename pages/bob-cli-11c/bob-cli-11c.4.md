@@ -18,7 +18,7 @@ ack-keys: parse escape sequences so arrows no longer quit bob gcal ack, add b to
 ## Dependencies
 
 - **Depends on:** [bob-cli-11c.1](bob-cli-11c.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11c.5](bob-cli-11c.5.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.5](bob-cli-11c.5.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -31,3 +31,15 @@ ack-keys: parse escape sequences so arrows no longer quit bob gcal ack, add b to
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f7a3798`](https://github.com/bobs-org/bob-cli/commit/f7a3798dc2059bf289e59219b3eaf7a7909e52f7) | fix(gcal): repair ack session navigation keys | [bob-cli-11c.4](bob-cli-11c.4.md) | 2026-12-20 12:40:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.4][1] | Need the phase scope, design file, and prior notes before completing assigned work | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.4/README.md
+
+<!-- sase:referenced-by:end -->

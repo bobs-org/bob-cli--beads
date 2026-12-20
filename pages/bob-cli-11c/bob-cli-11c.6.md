@@ -13,8 +13,8 @@ edit-guards: refuse stale appends by comparing the seed snapshot before append, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11c.3](bob-cli-11c.3.md) ◐ · ⧖ 2026-12-20
-- **Depends on:** [bob-cli-11c.5](bob-cli-11c.5.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.3](bob-cli-11c.3.md) ✓ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11c.5](bob-cli-11c.5.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.7](bob-cli-11c.7.md) ◐ · ⧖ 2026-12-20
 
 ## Agents

@@ -19,7 +19,7 @@ lookalike-guard: add the route_lookalike warning and shared [Y/n/e] TTY confirm 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11c.3](bob-cli-11c.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11c.3](bob-cli-11c.3.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [bob-cli-11c.4](bob-cli-11c.4.md) ✓ · ⧖ 2026-12-20
 
 ## Agents

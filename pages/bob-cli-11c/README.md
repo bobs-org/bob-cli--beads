@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gcal_private_note_editing.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gcal_private_note_editing.md
 
 <!-- sase:links:end -->
@@ -29,9 +31,9 @@ Fixing or adding a private event note from `bob gcal` takes seconds on any eligi
 |---|---|---|---|---|---:|---:|
 | [bob-cli-11c.1](bob-cli-11c.1.md) | Route-lookalike guard and the effect line | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.2](bob-cli-11c.2.md) | Honest seeds, honest lists, honest orphans | ✓ closed | small | 2026-12-20 | 1 | 1 |
-| [bob-cli-11c.3](bob-cli-11c.3.md) | bob gcal note -e with no selector opens a picker | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [bob-cli-11c.3](bob-cli-11c.3.md) | bob gcal note -e with no selector opens a picker | ✓ closed | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11c.4](bob-cli-11c.4.md) | Ack session repairs | ✓ closed | small | 2026-12-20 | 1 | 1 |
-| [bob-cli-11c.5](bob-cli-11c.5.md) | Shared session module, behavior-frozen | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [bob-cli-11c.5](bob-cli-11c.5.md) | Shared session module, behavior-frozen | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11c.6](bob-cli-11c.6.md) | Stale-write guard, enriched scissors, truthful receipts | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11c.7](bob-cli-11c.7.md) | One card, two walks | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11c.8](bob-cli-11c.8.md) | Undo and orphan cards | ◐ in_progress | small | 2026-12-20 | 1 | 0 |
@@ -43,9 +45,9 @@ flowchart TD
     n0["bob-cli-11c: Edit private event notes from bob gcal — slip guard, -e picker, browse walk [in_progress]"]
     n1["bob-cli-11c.1: Route-lookalike guard and the effect line [closed]"]
     n2["bob-cli-11c.2: Honest seeds, honest lists, honest orphans [closed]"]
-    n3["bob-cli-11c.3: bob gcal note -e with no selector opens a picker [in_progress]"]
+    n3["bob-cli-11c.3: bob gcal note -e with no selector opens a picker [closed]"]
     n4["bob-cli-11c.4: Ack session repairs [closed]"]
-    n5["bob-cli-11c.5: Shared session module, behavior-frozen [in_progress]"]
+    n5["bob-cli-11c.5: Shared session module, behavior-frozen [closed]"]
     n6["bob-cli-11c.6: Stale-write guard, enriched scissors, truthful receipts [in_progress]"]
     n7["bob-cli-11c.7: One card, two walks [in_progress]"]
     n8["bob-cli-11c.8: Undo and orphan cards [in_progress]"]
@@ -74,9 +76,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-11c.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.1/README.md) | [bob-cli-11c.1](bob-cli-11c.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.2/README.md) | [bob-cli-11c.2](bob-cli-11c.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11c.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.3/README.md) | [bob-cli-11c.3](bob-cli-11c.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11c.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11c.3.md) | [bob-cli-11c.3](bob-cli-11c.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11c.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.4/README.md) | [bob-cli-11c.4](bob-cli-11c.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11c.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.5/README.md) | [bob-cli-11c.5](bob-cli-11c.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11c.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.5/README.md) | [bob-cli-11c.5](bob-cli-11c.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11c.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.6/README.md) | [bob-cli-11c.6](bob-cli-11c.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11c.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.7/README.md) | [bob-cli-11c.7](bob-cli-11c.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11c.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.8/README.md) | [bob-cli-11c.8](bob-cli-11c.8.md) | 0 |
@@ -89,3 +91,16 @@ flowchart TD
 | bob-cli | [`12d8797`](https://github.com/bobs-org/bob-cli/commit/12d879743071a3ce1a467aa5f70682ccb8294a30) | feat(gcal-notes): enforce note-truth read/write semantics and noted-event counts | [bob-cli-11c.2](bob-cli-11c.2.md) | 2026-12-20 12:14:36 EST |
 | bob-cli | [`65791d4`](https://github.com/bobs-org/bob-cli/commit/65791d448a95b130f829089fe161d80967d309e8) | feat(gcal): guard route-like private note text | [bob-cli-11c.1](bob-cli-11c.1.md) | 2026-12-20 12:30:42 EST |
 | bob-cli | [`f7a3798`](https://github.com/bobs-org/bob-cli/commit/f7a3798dc2059bf289e59219b3eaf7a7909e52f7) | fix(gcal): repair ack session navigation keys | [bob-cli-11c.4](bob-cli-11c.4.md) | 2026-12-20 12:40:41 EST |
+| bob-cli | [`3cdda7c`](https://github.com/bobs-org/bob-cli/commit/3cdda7cd4be99459cdd97fa642f52d5ada417867) | refactor(gcal): extract shared session module from ack | [bob-cli-11c.5](bob-cli-11c.5.md) | 2026-12-20 14:05:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.2][1] | parent epic scope | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.2/README.md
+
+<!-- sase:referenced-by:end -->
