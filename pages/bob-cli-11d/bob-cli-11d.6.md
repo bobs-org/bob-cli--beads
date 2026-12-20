@@ -20,10 +20,22 @@ bob-sase-media: export every attachment through `--attachment-index` and import 
 - **Depends on:** [bob-cli-11d.3](bob-cli-11d.3.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11d.4](bob-cli-11d.4.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [bob-cli-11d.5](bob-cli-11d.5.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [bob-cli-11d.7](bob-cli-11d.7.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [bob-cli-11d.7](bob-cli-11d.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-11d.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.6/README.md) | [bob-cli-11d.6](bob-cli-11d.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11d.6][1] | Need the phase scope, design file, and prior notes before completing the bead | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11d.6/README.md
+
+<!-- sase:referenced-by:end -->

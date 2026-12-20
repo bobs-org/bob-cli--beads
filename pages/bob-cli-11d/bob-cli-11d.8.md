@@ -13,7 +13,7 @@ mirror-tooling-proofs: add the read-only `sase bob mirror <locator>` preview wit
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11d.7](bob-cli-11d.7.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [bob-cli-11d.7](bob-cli-11d.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

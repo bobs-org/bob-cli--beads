@@ -33,7 +33,7 @@ A bead drafted from a Bob task by dispatch, redo, or claim carries all of the ta
 | [bob-cli-11d.4](bob-cli-11d.4.md) | bob-cli: managed relations and guarded --attachment-index export | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [bob-cli-11d.5](bob-cli-11d.5.md) | sase-bob: one canonical fail-closed renderer for every task projection | ✓ closed | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11d.6](bob-cli-11d.6.md) | sase-bob: attachment lane through the generalized import, audience = bead store | ✓ closed | medium | 2026-12-20 | 1 | 0 |
-| [bob-cli-11d.7](bob-cli-11d.7.md) | sase-bob: link policy, Related section, locator header, and harvest leak trip | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [bob-cli-11d.7](bob-cli-11d.7.md) | sase-bob: link policy, Related section, locator header, and harvest leak trip | ✓ closed | medium | 2026-12-20 | 1 | 0 |
 | [bob-cli-11d.8](bob-cli-11d.8.md) | sase-bob: sase bob mirror preview, persisted mirror digest, E2E proofs, and docs | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 
 ## Lineage
@@ -47,7 +47,7 @@ flowchart TD
     n4["bob-cli-11d.4: bob-cli: managed relations and guarded --attachment-index export [closed]"]
     n5["bob-cli-11d.5: sase-bob: one canonical fail-closed renderer for every task projection [closed]"]
     n6["bob-cli-11d.6: sase-bob: attachment lane through the generalized import, audience = bead store [closed]"]
-    n7["bob-cli-11d.7: sase-bob: link policy, Related section, locator header, and harvest leak trip [in_progress]"]
+    n7["bob-cli-11d.7: sase-bob: link policy, Related section, locator header, and harvest leak trip [closed]"]
     n8["bob-cli-11d.8: sase-bob: sase bob mirror preview, persisted mirror digest, E2E proofs, and docs [in_progress]"]
     n0 --> n1
     n0 --> n2
