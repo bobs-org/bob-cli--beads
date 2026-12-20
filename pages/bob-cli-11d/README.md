@@ -1,0 +1,57 @@
+# Bead: bob-cli-11d — Bob beads become intent-complete, fail-closed mirrors of their Obsidian task
+
+[Bead Pages](../README.md) / bob-cli-11d
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7d.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7d.plan.md) · **Assignee:** `bob-cli-11d.land`
+**Created:** 2026-12-20 11:01:38 EST
+**Plan:** [202612/bob\_bead\_task\_mirror.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_bead_task_mirror.md)
+
+## Description
+
+A bead drafted from a Bob task by dispatch, redo, or claim carries all of the task's authored content: structure, requirements, notes, drawers, checklists, code, links, relations, metadata, and every embedded attachment, video included. Each item is rendered by meaning or shown as a labelled placeholder. Anything the bridge cannot mirror safely holds the request with a typed reason instead of shipping a silent `·`.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-11d.1](bob-cli-11d.1.md) | sase-core: ISOBMFF/MP3 classification and the task-attachment import decision | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.2](bob-cli-11d.2.md) | bob-cli: ordered rows, inline parts, attachments, and metadata in agents requests | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.3](bob-cli-11d.3.md) | sase: generalized task-attachment import entrypoints | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.4](bob-cli-11d.4.md) | bob-cli: managed relations and guarded --attachment-index export | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.5](bob-cli-11d.5.md) | sase-bob: one canonical fail-closed renderer for every task projection | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.6](bob-cli-11d.6.md) | sase-bob: attachment lane through the generalized import, audience = bead store | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.7](bob-cli-11d.7.md) | sase-bob: link policy, Related section, locator header, and harvest leak trip | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [bob-cli-11d.8](bob-cli-11d.8.md) | sase-bob: sase bob mirror preview, persisted mirror digest, E2E proofs, and docs | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-11d: Bob beads become intent-complete, fail-closed mirrors of their Obsidian task [in_progress]"]
+    n1["bob-cli-11d.1: sase-core: ISOBMFF/MP3 classification and the task-attachment import decision [in_progress]"]
+    n2["bob-cli-11d.2: bob-cli: ordered rows, inline parts, attachments, and metadata in agents requests [in_progress]"]
+    n3["bob-cli-11d.3: sase: generalized task-attachment import entrypoints [in_progress]"]
+    n4["bob-cli-11d.4: bob-cli: managed relations and guarded --attachment-index export [in_progress]"]
+    n5["bob-cli-11d.5: sase-bob: one canonical fail-closed renderer for every task projection [in_progress]"]
+    n6["bob-cli-11d.6: sase-bob: attachment lane through the generalized import, audience = bead store [in_progress]"]
+    n7["bob-cli-11d.7: sase-bob: link policy, Related section, locator header, and harvest leak trip [in_progress]"]
+    n8["bob-cli-11d.8: sase-bob: sase bob mirror preview, persisted mirror digest, E2E proofs, and docs [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n1 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n6
+    n4 -.-> n7
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+```
