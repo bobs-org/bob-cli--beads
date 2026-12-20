@@ -34,3 +34,15 @@ browse-undo-orphans: add single-step u undo through the guarded write path, a fi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`15cde8c`](https://github.com/bobs-org/bob-cli/commit/15cde8c110d9b038c02c7daa306ab6489ddbd292) | feat(gcal): undo private note changes and browse orphan notes | [bob-cli-11c.8](bob-cli-11c.8.md) | 2026-12-20 16:57:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11c.8][1] | Confirm phase-only follow-up notes and closure scope after manually checking the series orphan key | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11c.8/README.md
+
+<!-- sase:referenced-by:end -->
