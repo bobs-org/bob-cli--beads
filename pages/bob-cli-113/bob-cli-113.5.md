@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-113](README.md) / bob-cli-113.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9t.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9t.plan.md) · **Assignee:** `bob-cli-113.5` · **Size:** medium
-**Created:** 2026-12-19 06:52:26 EST
+**Created:** 2026-12-19 06:52:26 EST · **Closed:** 2026-12-19 17:50:04 EST
 **Plan:** [202612/youtube\_ref\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/youtube_ref_notes.md)
 
 ## Description
@@ -17,10 +17,12 @@ mac-refs-video-support: fix CaptureRefPresentation %l ordering, add RefKind.vide
 
 [2026-12-19T21:37:53Z · bob-cli-113.5--esc_0cfcc62d] PROPOSED FOLLOW-UP: Regenerate docs/develop/decisions.md (just docs-gen) for bob-cli@0fd86da8 (from active epic bob-cli-114 / bob-cli-114.5) — bob-mac-capture just docs-check passed assemble/lint and direct bob-docs build/urls/links all passed with bob-mac-capture mounted, failing only in generated drift on unrelated docs/develop/decisions.md.
 
+[2026-12-19T22:50:04Z · bob-cli-113.5--4] Verified phase mac-refs-video-support on bob-mac-capture master (7157796c + 44d257aae3c8770a9ae4bc04f735034e044b6443): portable-check 3587 passing; Mac scratch bundle.sh + typecheck-tests passing; check-scripts passing; bob-docs assemble/lint/build/urls/links passing with bob-mac-capture mounted (unrelated docs/develop/decisions.md drift noted in PROPOSED FOLLOW-UP #2); precommit Scripts/macos-ci-check run 50543494065 green; exact-SHA master CI run 50546498675 (https://github.com/bobs-org/bob-mac-capture/actions/runs/50546498675, macOS 26 SwiftPM job 155965749428) on 44d257aae3c8770a9ae4bc04f735034e044b6443 green across all steps (Check scripts, Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall); sase bead epic-symbols bob-cli-113.5 confirmed clean.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-113.3](bob-cli-113.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -43,6 +45,7 @@ mac-refs-video-support: fix CaptureRefPresentation %l ordering, add RefKind.vide
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-113.3][1] | Check phase 5 dependency on phase 3 | 1 |
 | read-by | [agent:bob-cli-113.5--1][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-113.5--3][2] | Verify phase status and notes before staging master CI monitor and committing fix | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-113.5.md

@@ -31,13 +31,19 @@ obsidian-video-ref-card: add videos vocabulary, sub-minute durations, Watch chip
 ## Dependencies
 
 - **Depends on:** [bob-cli-113.3](bob-cli-113.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-113.6](bob-cli-113.6.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-113.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-113.4/README.md) | [bob-cli-113.4](bob-cli-113.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@76ba357`](https://github.com/bobs-org/bob-plugins/commit/76ba357e09a85aa2eb6a3abcd4a7572c78342bd7) | feat(bob-ledger-tools): add videos Ref Card, Watch chips, and Copy Moment | [bob-cli-113.4](bob-cli-113.4.md) | 2026-12-19 15:17:31 EST |
 
 <!-- sase:referenced-by:start -->
 

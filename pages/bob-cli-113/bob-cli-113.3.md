@@ -23,7 +23,7 @@ youtube-create-ingest-gkeep: wire bob ref create, ingest_url, Keep titled-video 
 
 - **Depends on:** [bob-cli-113.2](bob-cli-113.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [bob-cli-113.4](bob-cli-113.4.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [bob-cli-113.5](bob-cli-113.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [bob-cli-113.5](bob-cli-113.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
