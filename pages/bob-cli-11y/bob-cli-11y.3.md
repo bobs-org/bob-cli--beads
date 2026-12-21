@@ -20,7 +20,7 @@ obsidian-links-stage: add Open ⇄ Closed scope to `l` / `⇧L` with invariant C
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.2](bob-cli-11y.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11y.4](bob-cli-11y.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.4](bob-cli-11y.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -34,3 +34,15 @@ obsidian-links-stage: add Open ⇄ Closed scope to `l` / `⇧L` with invariant C
 |---|---|---|---|---|
 | bob-cli | [`10e312a`](https://github.com/bobs-org/bob-cli/commit/10e312a5a9b5a81de1d9b3b01b69eb61ed6d6f49) | docs: document Open and Closed relation picker scope | [bob-cli-11y.3](bob-cli-11y.3.md) | 2026-12-21 13:05:28 EST |
 | bob-plugins | [`bob-plugins@36acd18`](https://github.com/bobs-org/bob-plugins/commit/36acd181e31a218b3dadb72b1f0d1240ab2b9cff) | feat(navigation): add Open and Closed relation picker scope | [bob-cli-11y.3](bob-cli-11y.3.md) | 2026-12-21 13:06:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.3][1] | Need the complete phase fields, especially prior implementation notes and attachment/design references | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.3/README.md
+
+<!-- sase:referenced-by:end -->

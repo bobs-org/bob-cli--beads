@@ -30,7 +30,7 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 | [bob-cli-11y.1](bob-cli-11y.1.md) | bob-cli relation closed scope, vectors, and contract docs | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.2](bob-cli-11y.2.md) | Shared JS scope helpers, the (( modal, and api.taskLinks v2 | ✓ closed | medium | 2026-12-21 | 1 | 2 |
 | [bob-cli-11y.3](bob-cli-11y.3.md) | Task Card Links to / Linked from scope | ✓ closed | medium | 2026-12-21 | 1 | 2 |
-| [bob-cli-11y.4](bob-cli-11y.4.md) | (( LINK band scope for every proseField host | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-11y.4](bob-cli-11y.4.md) | (( LINK band scope for every proseField host | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.5](bob-cli-11y.5.md) | Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.6](bob-cli-11y.6.md) | Unified copy, Closed capsule, and the session snapshot cache | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.7](bob-cli-11y.7.md) | Pull-In reason (( band: Open by default, ⌘X for Closed | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
@@ -44,7 +44,7 @@ flowchart TD
     n1["bob-cli-11y.1: bob-cli relation closed scope, vectors, and contract docs [closed]"]
     n2["bob-cli-11y.2: Shared JS scope helpers, the (( modal, and api.taskLinks v2 [closed]"]
     n3["bob-cli-11y.3: Task Card Links to / Linked from scope [closed]"]
-    n4["bob-cli-11y.4: (( LINK band scope for every proseField host [in_progress]"]
+    n4["bob-cli-11y.4: (( LINK band scope for every proseField host [closed]"]
     n5["bob-cli-11y.5: Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed [closed]"]
     n6["bob-cli-11y.6: Unified copy, Closed capsule, and the session snapshot cache [in_progress]"]
     n7["bob-cli-11y.7: Pull-In reason (( band: Open by default, ⌘X for Closed [in_progress]"]
@@ -74,9 +74,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.1/README.md) | [bob-cli-11y.1](bob-cli-11y.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.2/README.md) | [bob-cli-11y.2](bob-cli-11y.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-11y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.3/README.md) | [bob-cli-11y.3](bob-cli-11y.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-11y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.4/README.md) | [bob-cli-11y.4](bob-cli-11y.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.4/README.md) | [bob-cli-11y.4](bob-cli-11y.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.6/README.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.7/README.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 0 |
@@ -90,3 +90,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@6ff32a9`](https://github.com/bobs-org/bob-plugins/commit/6ff32a9010edbd898973b7cc3c998f91ba7cc4fd) | feat(task-picker)!: add closed scope and taskLinks API v2 | [bob-cli-11y.2](bob-cli-11y.2.md) | 2026-12-21 12:14:20 EST |
 | bob-cli | [`10e312a`](https://github.com/bobs-org/bob-cli/commit/10e312a5a9b5a81de1d9b3b01b69eb61ed6d6f49) | docs: document Open and Closed relation picker scope | [bob-cli-11y.3](bob-cli-11y.3.md) | 2026-12-21 13:05:28 EST |
 | bob-plugins | [`bob-plugins@36acd18`](https://github.com/bobs-org/bob-plugins/commit/36acd181e31a218b3dadb72b1f0d1240ab2b9cff) | feat(navigation): add Open and Closed relation picker scope | [bob-cli-11y.3](bob-cli-11y.3.md) | 2026-12-21 13:06:04 EST |
+| bob-plugins | [`bob-plugins@f146a96`](https://github.com/bobs-org/bob-plugins/commit/f146a96bcc95d00dcc3736610d1fd66dcd1b9ff1) | feat(prose-tasks): add per-token Open/Closed scope to (( LINK band | [bob-cli-11y.4](bob-cli-11y.4.md) | 2026-12-21 13:29:17 EST |

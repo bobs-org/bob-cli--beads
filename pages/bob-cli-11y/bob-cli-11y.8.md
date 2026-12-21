@@ -13,7 +13,7 @@ scope-contract-sweep: walk CS1–CS10 against the shipped docs in all three repo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11y.4](bob-cli-11y.4.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11y.4](bob-cli-11y.4.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-11y.7](bob-cli-11y.7.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
