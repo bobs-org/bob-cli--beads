@@ -17,7 +17,7 @@ envelope: add the agents.machines config, one shared parser for the sase fence o
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-122.2](bob-cli-122.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.4](bob-cli-122.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.5](bob-cli-122.5.md) ◐ · ⧖ 2026-12-21
 
@@ -32,3 +32,15 @@ envelope: add the agents.machines config, one shared parser for the sase fence o
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f32d54b`](https://github.com/bobs-org/bob-cli/commit/f32d54b74c8842dbf7ee6ef928a7f78f5660d796) | feat(agents): parse and write named machines on SASE fences | [bob-cli-122.1](bob-cli-122.1.md) | 2026-12-21 17:22:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-122.1][1] | Need full notes, design file path, and remaining work from prior agents | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.1/README.md
+
+<!-- sase:referenced-by:end -->

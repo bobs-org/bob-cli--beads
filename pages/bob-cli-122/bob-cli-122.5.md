@@ -11,6 +11,10 @@
 
 grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-addressing, teaching refusals, a sase_machine span, and dry-run facts.
 
+## Notes
+
+[2026-12-21T22:58:58Z · bob-cli-122.5] PROPOSED FOLLOW-UP: Restore docs-check after its baseline budget lint: docs/develop/plugins/plugin-apis.md is 10,737/8,000 words, docs/reference/mac-capture/capture-panel.md is 6,022/6,000, and docs/reference/plugins/bob-navigation-hotkeys.md is 6,026/6,000; none is changed in this phase.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-122.1](bob-cli-122.1.md) ✓ · ⧖ 2026-12-21

@@ -13,7 +13,7 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.3](bob-cli-122.3.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.8](bob-cli-122.8.md) ◐ · ⧖ 2026-12-21

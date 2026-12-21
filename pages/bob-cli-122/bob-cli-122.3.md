@@ -13,7 +13,7 @@ bridge: require schema 3, skip other machines' requests at intake, drop requests
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.7](bob-cli-122.7.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
