@@ -13,7 +13,7 @@ obsidian-links-stage: add Open ⇄ Closed scope to `l` / `⇧L` with invariant C
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11y.2](bob-cli-11y.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11y.2](bob-cli-11y.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.4](bob-cli-11y.4.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
