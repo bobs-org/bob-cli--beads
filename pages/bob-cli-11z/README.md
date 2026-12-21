@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-11z
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-11z` · **Size:** large
 **Created:** 2026-12-21 11:35:47 EST
 
 ## Description
@@ -38,5 +38,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-11z: Change `&lt;cmd+]&gt;` keymap (triggers ref panel) to `&lt;cmd+/&gt;`! [open]"]
+    n0["bob-cli-11z: Change `&lt;cmd+]&gt;` keymap (triggers ref panel) to `&lt;cmd+/&gt;`! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11z](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11z.md) | [bob-cli-11z](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`8683af7`](https://github.com/bobs-org/bob-cli/commit/8683af735629652259a2c736228df129f64e32a3) | docs(refs): show Command-/? for Ref Panel shortcut | [bob-cli-11z](README.md) | 2026-12-21 12:49:47 EST |
