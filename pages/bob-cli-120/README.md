@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-120
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-21 13:58:10 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-120` · **Size:** large
+**Created:** 2026-12-21 13:58:10 EST · **Closed:** 2026-12-21 14:41:18 EST
 
 ## Description
 
@@ -31,9 +31,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-21T19:41:18Z · bob-cli-120--code] Verified that only two YAML leads were removed. #c and #l still select CHORE and CLEAN without leads, and #f retains Fix.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-120: Remove clean/chore type lead expansion configuration from my chezmoi repo! [open]"]
+    n0["bob-cli-120: Remove clean/chore type lead expansion configuration from my chezmoi repo! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-120](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-120.md) | [bob-cli-120](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@148a2b0`](https://github.com/bbugyi200/dotfiles/commit/148a2b02191114bb9b1a3bbbe00ef4f95de60cf3) | feat(bob): drop CHORE and CLEAN capture type leads | [bob-cli-120](README.md) | 2026-12-21 14:42:21 EST |
