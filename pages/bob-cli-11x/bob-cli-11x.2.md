@@ -30,3 +30,15 @@ born-together: make three fixes that need no new grammar. Newborn tasks are neve
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c3725ff`](https://github.com/bobs-org/bob-cli/commit/c3725ff3d95e9ff334f655c4475e779476d210b4) | fix(capture): settle same-capture dependency state | [bob-cli-11x.2](bob-cli-11x.2.md) | 2026-12-21 08:55:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.2][1] | Need the phase scope, design file, and prior notes before continuing assigned work | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.2/README.md
+
+<!-- sase:referenced-by:end -->
