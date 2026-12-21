@@ -1,0 +1,17 @@
+# Bead: bob-cli-122.6 — Offer the machine menu while typing
+
+[Bead Pages](../README.md) / [bob-cli-122](README.md) / bob-cli-122.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.a1.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.a1.plan.md) · **Assignee:** `bob-cli-122.6` · **Size:** medium
+**Created:** 2026-12-21 16:10:19 EST
+**Plan:** [202612/agent\_machine\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md)
+
+## Description
+
+completion: add the MACHINE menu with one-key names, stop %sa at the colon, and chain %o:a into the menu, all inside the capture latency budgets.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.5](bob-cli-122.5.md) ◐ · ⧖ 2026-12-21
