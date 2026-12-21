@@ -18,8 +18,8 @@ envelope: add the agents.machines config, one shared parser for the sase fence o
 ## Dependencies
 
 - **Blocks:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-122.4](bob-cli-122.4.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-122.5](bob-cli-122.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.4](bob-cli-122.4.md) ✓ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.5](bob-cli-122.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
