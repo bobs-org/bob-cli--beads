@@ -13,7 +13,7 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11y.5](bob-cli-11y.5.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11y.5](bob-cli-11y.5.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.7](bob-cli-11y.7.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

@@ -20,7 +20,7 @@ cli-relation-closed: `~` / `~~` `-C` order newest close first with additive `clo
 ## Dependencies
 
 - **Blocks:** [bob-cli-11y.2](bob-cli-11y.2.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11y.5](bob-cli-11y.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.5](bob-cli-11y.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -33,3 +33,15 @@ cli-relation-closed: `~` / `~~` `-C` order newest close first with additive `clo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c06fb5b`](https://github.com/bobs-org/bob-cli/commit/c06fb5b2e7037703bce80f2e7e9340f0dcb83007) | feat(capture): order ~ / ~~ -C newest close first with closed fields | [bob-cli-11y.1](bob-cli-11y.1.md) | 2026-12-21 11:26:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.1][1] | Need the phase scope, design file, notes, and DECISIONS before implementing | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.1/README.md
+
+<!-- sase:referenced-by:end -->

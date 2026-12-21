@@ -31,7 +31,7 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 | [bob-cli-11y.2](bob-cli-11y.2.md) | Shared JS scope helpers, the (( modal, and api.taskLinks v2 | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.3](bob-cli-11y.3.md) | Task Card Links to / Linked from scope | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.4](bob-cli-11y.4.md) | (( LINK band scope for every proseField host | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
-| [bob-cli-11y.5](bob-cli-11y.5.md) | Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11y.5](bob-cli-11y.5.md) | Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.6](bob-cli-11y.6.md) | Unified copy, Closed capsule, and the session snapshot cache | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.7](bob-cli-11y.7.md) | Pull-In reason (( band: Open by default, ⌘X for Closed | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [bob-cli-11y.8](bob-cli-11y.8.md) | Cross-surface copy and docs reconciliation | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
@@ -45,7 +45,7 @@ flowchart TD
     n2["bob-cli-11y.2: Shared JS scope helpers, the (( modal, and api.taskLinks v2 [in_progress]"]
     n3["bob-cli-11y.3: Task Card Links to / Linked from scope [in_progress]"]
     n4["bob-cli-11y.4: (( LINK band scope for every proseField host [in_progress]"]
-    n5["bob-cli-11y.5: Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed [in_progress]"]
+    n5["bob-cli-11y.5: Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed [closed]"]
     n6["bob-cli-11y.6: Unified copy, Closed capsule, and the session snapshot cache [in_progress]"]
     n7["bob-cli-11y.7: Pull-In reason (( band: Open by default, ⌘X for Closed [in_progress]"]
     n8["bob-cli-11y.8: Cross-surface copy and docs reconciliation [in_progress]"]
@@ -75,7 +75,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.2/README.md) | [bob-cli-11y.2](bob-cli-11y.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.3/README.md) | [bob-cli-11y.3](bob-cli-11y.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.4/README.md) | [bob-cli-11y.4](bob-cli-11y.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.6/README.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.7/README.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 0 |
@@ -86,3 +86,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c06fb5b`](https://github.com/bobs-org/bob-cli/commit/c06fb5b2e7037703bce80f2e7e9340f0dcb83007) | feat(capture): order ~ / ~~ -C newest close first with closed fields | [bob-cli-11y.1](bob-cli-11y.1.md) | 2026-12-21 11:26:36 EST |
+| bob-mac-capture | [`bob-mac-capture@febc9e0`](https://github.com/bobs-org/bob-mac-capture/commit/febc9e01be09696ede3a5bb2ef0a5cd89b14b978) | feat(capture): share strict Cmd+X scope contract across ~ and ~~ pickers | [bob-cli-11y.5](bob-cli-11y.5.md) | 2026-12-21 12:11:59 EST |
