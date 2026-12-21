@@ -13,5 +13,11 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-122.1](bob-cli-122.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.1](bob-cli-122.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.6](bob-cli-122.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 0 |

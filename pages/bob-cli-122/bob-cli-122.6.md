@@ -15,3 +15,9 @@ completion: add the MACHINE menu with one-key names, stop %sa at the colon, and 
 
 - **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.5](bob-cli-122.5.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md) | [bob-cli-122.6](bob-cli-122.6.md) | 0 |

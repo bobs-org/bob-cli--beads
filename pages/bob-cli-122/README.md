@@ -7,6 +7,18 @@
 **Created:** 2026-12-21 16:10:17 EST
 **Plan:** [202612/agent\_machine\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/agent_machine_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Bryan can address a Bob `#agent` task to athena or apollo while capturing it, exactly that machine claims and runs it, and every surface shows where it will run.
@@ -15,24 +27,24 @@ Bryan can address a Bob `#agent` task to athena or apollo while capturing it, ex
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-122.1](bob-cli-122.1.md) | Read and write a machine on the recipe fence | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.10](bob-cli-122.10.md) | Bring the machine menu to Bob Mac Capture | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.11](bob-cli-122.11.md) | Check the whole flow on both machines | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.2](bob-cli-122.2.md) | Give every request one owning machine | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.3](bob-cli-122.3.md) | Make sase-bob work only on its own machine's tasks | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.4](bob-cli-122.4.md) | Keep and show the machine in Obsidian | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.5](bob-cli-122.5.md) | Accept a machine in the capture recipe marker | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.6](bob-cli-122.6.md) | Offer the machine menu while typing | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.7](bob-cli-122.7.md) | Install everywhere and turn on routing | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.8](bob-cli-122.8.md) | Prove one task runs on apollo | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [bob-cli-122.9](bob-cli-122.9.md) | Follow and answer apollo runs from Obsidian | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [bob-cli-122.1](bob-cli-122.1.md) | Read and write a machine on the recipe fence | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-122.10](bob-cli-122.10.md) | Bring the machine menu to Bob Mac Capture | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.11](bob-cli-122.11.md) | Check the whole flow on both machines | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.2](bob-cli-122.2.md) | Give every request one owning machine | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.3](bob-cli-122.3.md) | Make sase-bob work only on its own machine's tasks | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.4](bob-cli-122.4.md) | Keep and show the machine in Obsidian | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.5](bob-cli-122.5.md) | Accept a machine in the capture recipe marker | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.6](bob-cli-122.6.md) | Offer the machine menu while typing | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.7](bob-cli-122.7.md) | Install everywhere and turn on routing | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.8](bob-cli-122.8.md) | Prove one task runs on apollo | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.9](bob-cli-122.9.md) | Follow and answer apollo runs from Obsidian | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-122: Send Bob agent tasks to a chosen machine [in_progress]"]
-    n1["bob-cli-122.1: Read and write a machine on the recipe fence [in_progress]"]
+    n1["bob-cli-122.1: Read and write a machine on the recipe fence [closed]"]
     n2["bob-cli-122.10: Bring the machine menu to Bob Mac Capture [in_progress]"]
     n3["bob-cli-122.11: Check the whole flow on both machines [in_progress]"]
     n4["bob-cli-122.2: Give every request one owning machine [in_progress]"]
@@ -70,3 +82,26 @@ flowchart TD
     n10 -.-> n2
     n11 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.1/README.md) | [bob-cli-122.1](bob-cli-122.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.10/README.md) | [bob-cli-122.10](bob-cli-122.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.11/README.md) | [bob-cli-122.11](bob-cli-122.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md) | [bob-cli-122.2](bob-cli-122.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md) | [bob-cli-122.3](bob-cli-122.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.4/README.md) | [bob-cli-122.4](bob-cli-122.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md) | [bob-cli-122.6](bob-cli-122.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.8/README.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.land/README.md) | [bob-cli-122](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`f32d54b`](https://github.com/bobs-org/bob-cli/commit/f32d54b74c8842dbf7ee6ef928a7f78f5660d796) | feat(agents): parse and write named machines on SASE fences | [bob-cli-122.1](bob-cli-122.1.md) | 2026-12-21 17:22:37 EST |

@@ -15,3 +15,9 @@ smoke: apply the config in order and follow a hand-typed apollo task from tag to
 
 - **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.7](bob-cli-122.7.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.8/README.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |

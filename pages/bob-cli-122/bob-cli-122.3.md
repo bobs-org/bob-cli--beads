@@ -15,3 +15,9 @@ bridge: require schema 3, skip other machines' requests at intake, drop requests
 
 - **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.7](bob-cli-122.7.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md) | [bob-cli-122.3](bob-cli-122.3.md) | 0 |

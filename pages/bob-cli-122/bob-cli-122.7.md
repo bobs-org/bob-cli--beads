@@ -17,3 +17,9 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 - **Depends on:** [bob-cli-122.3](bob-cli-122.3.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.8](bob-cli-122.8.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 0 |

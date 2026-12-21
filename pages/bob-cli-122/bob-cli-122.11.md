@@ -15,3 +15,9 @@ acceptance: run the capture, re-address, swarm, gate, and sync-failure drills wi
 
 - **Depends on:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.9](bob-cli-122.9.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.11/README.md) | [bob-cli-122.11](bob-cli-122.11.md) | 0 |

@@ -16,3 +16,9 @@ agent_card: name the machine on agent chips and the Agent Card, and send gate an
 - **Blocks:** [bob-cli-122.11](bob-cli-122.11.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 0 |
