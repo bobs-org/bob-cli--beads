@@ -20,7 +20,7 @@ draft-grammar: lex &- / &^id (plus *, ~, ~~ forms), allow a trailing ^id on stan
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.1](bob-cli-11x.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.5](bob-cli-11x.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

@@ -34,3 +34,15 @@ draft-complete: add --draft-candidates. In this capture rows come first, with &-
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | [bob-cli-11x.5](bob-cli-11x.5.md) | 2026-12-21 16:13:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.5][1] | Need the phase scope, design file, notes, and governing decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md
+
+<!-- sase:referenced-by:end -->

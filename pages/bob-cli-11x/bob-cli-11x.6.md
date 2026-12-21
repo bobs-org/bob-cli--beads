@@ -13,7 +13,7 @@ forward-edges: add Pass 2 for forward edges, defer Pomodoro links for forward-bl
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.4](bob-cli-11x.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.7](bob-cli-11x.7.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8](bob-cli-11x.8.md) ◐ · ⧖ 2026-12-21
 

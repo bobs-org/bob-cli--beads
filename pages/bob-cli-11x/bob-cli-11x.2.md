@@ -17,7 +17,7 @@ born-together: make three fixes that need no new grammar. Newborn tasks are neve
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
