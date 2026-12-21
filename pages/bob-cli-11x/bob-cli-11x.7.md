@@ -14,7 +14,7 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.5](bob-cli-11x.5.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-11x.6](bob-cli-11x.6.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.6](bob-cli-11x.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

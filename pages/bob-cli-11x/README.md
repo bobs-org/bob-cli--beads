@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/same_capture_dependencies.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md
 
@@ -34,7 +34,7 @@ One bulk capture can wire dependencies and relations between the tasks it create
 | [bob-cli-11x.3](bob-cli-11x.3.md) | Draft-local tokens, blank-line ^id, and draft diagnostics | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.4](bob-cli-11x.4.md) | Execute backward draft edges | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ◐ in_progress | large | 2026-12-21 | 1 | 0 |
 
@@ -48,7 +48,7 @@ flowchart TD
     n3["bob-cli-11x.3: Draft-local tokens, blank-line ^id, and draft diagnostics [closed]"]
     n4["bob-cli-11x.4: Execute backward draft edges [closed]"]
     n5["bob-cli-11x.5: Draft-aware capture-complete [closed]"]
-    n6["bob-cli-11x.6: Forward draft edges, link deferral, and user docs [in_progress]"]
+    n6["bob-cli-11x.6: Forward draft edges, link deferral, and user docs [closed]"]
     n7["bob-cli-11x.7: Mac In this capture picker, single-undo splice, spans, previews [in_progress]"]
     n8["bob-cli-11x.8: Project-note bullet dependency parity [in_progress]"]
     n0 --> n1
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md) | [bob-cli-11x.3](bob-cli-11x.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md) | [bob-cli-11x.4](bob-cli-11x.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.6/README.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.6.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.7/README.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8/README.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.land/README.md) | [bob-cli-11x](README.md) | 0 |
@@ -93,6 +93,7 @@ flowchart TD
 | bob-cli | [`3a27186`](https://github.com/bobs-org/bob-cli/commit/3a27186673ec27e73a64b63aafb8eff03806a7af) | feat(capture): add draft-grammar refs with DraftRef targets and local\_ref diagnostics | [bob-cli-11x.3](bob-cli-11x.3.md) | 2026-12-21 14:18:59 EST |
 | bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | [bob-cli-11x.5](bob-cli-11x.5.md) | 2026-12-21 16:13:17 EST |
 | bob-cli | [`9921b5d`](https://github.com/bobs-org/bob-cli/commit/9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86) | feat(capture)!: resolve backward draft edges in batch planner | [bob-cli-11x.4](bob-cli-11x.4.md) | 2026-12-21 17:13:18 EST |
+| bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | [bob-cli-11x.6](bob-cli-11x.6.md) | 2026-12-21 18:40:04 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -101,7 +102,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.3][1] | Need parent epic phases, decisions, and what earlier phases landed | 1 |
+| read-by | [agent:bob-cli-11x.4][2] | epic context for backward edges | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md
 
 <!-- sase:referenced-by:end -->

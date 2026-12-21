@@ -23,7 +23,7 @@ backward-edges: wire the DraftTargetTable into the batch planner. Reserve explic
 
 - **Depends on:** [bob-cli-11x.2](bob-cli-11x.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.6](bob-cli-11x.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.6](bob-cli-11x.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -36,3 +36,15 @@ backward-edges: wire the DraftTargetTable into the batch planner. Reserve explic
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9921b5d`](https://github.com/bobs-org/bob-cli/commit/9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86) | feat(capture)!: resolve backward draft edges in batch planner | [bob-cli-11x.4](bob-cli-11x.4.md) | 2026-12-21 17:13:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.4][1] | final scope check before closing backward-edges phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md
+
+<!-- sase:referenced-by:end -->
