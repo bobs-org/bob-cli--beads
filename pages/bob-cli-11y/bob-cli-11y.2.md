@@ -24,14 +24,7 @@ obsidian-scope-core: add a twin fragment of pure scope, date, and Mod+X helpers,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-11y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.2/README.md) | [bob-cli-11y.2](bob-cli-11y.2.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`77ebab7`](https://github.com/bobs-org/bob-cli/commit/77ebab70cf10c1b7f29c26e57c6ced8ce73ee96e) | docs(decisions): record closed task picker scope | [bob-cli-11y.2](bob-cli-11y.2.md) | 2026-12-21 12:13:44 EST |
-| bob-plugins | [`bob-plugins@6ff32a9`](https://github.com/bobs-org/bob-plugins/commit/6ff32a9010edbd898973b7cc3c998f91ba7cc4fd) | feat(task-picker)!: add closed scope and taskLinks API v2 | [bob-cli-11y.2](bob-cli-11y.2.md) | 2026-12-21 12:14:20 EST |
+| [bbugyi200.apollo.bob-cli-11y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.2/README.md) | [bob-cli-11y.2](bob-cli-11y.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

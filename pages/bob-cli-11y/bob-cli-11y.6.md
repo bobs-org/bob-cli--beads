@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-11y](README.md) / bob-cli-11y.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9y.plan.md) · **Assignee:** `bob-cli-11y.6` · **Size:** medium
-**Created:** 2026-12-21 10:35:46 EST
+**Created:** 2026-12-21 10:35:46 EST · **Closed:** 2026-12-21 14:49:58 EST
 **Plan:** [202612/task\_picker\_closed\_scope.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md)
 
 ## Description
@@ -15,6 +15,8 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 
 [2026-12-21T18:06:31Z · bob-cli-11y.6] PROPOSED FOLLOW-UP: Run Scripts/capture-perf-report on a live Mac session of the new cache — return toggle ≤16 ms local-filter; first Closed fetch ≤100 ms picker-open p95. Cache contract is unit-tested (return toggle 0 subprocess); this phase had no live signpost session.
 
+[2026-12-21T19:49:58Z · bob-cli-11y.6--2] Closed/Open picker chrome, amber archivebox capsule, and session snapshot cache landed in bob-mac-capture. Command-X and the capsule toggle Closed ⇄ Open on /, ((, ~, and ~~. Return toggles restore the cached snapshot with no subprocess; the first Closed fetch is latest-wins while rows stay visible. VoiceOver announces Showing closed/open tasks. Verified: just docs-check passed; athena just portable-check 3653 tests 0 failures; Mac scratch just bundle && just typecheck-tests passed; Scripts/macos-ci-check green on snapshot SHA 3ce168730f3c23285c3acff2326f9fc38a89ba95 (run 50878082386) with Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall all ok.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.5](bob-cli-11y.5.md) ✓ · ⧖ 2026-12-21
@@ -24,4 +26,10 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@a830ce4`](https://github.com/bobs-org/bob-mac-capture/commit/a830ce43a1b5d5e62e4b67fc8cfb5534c72cf4d8) | feat(capture): present Closed/Open picker chrome with a session snapshot cache | [bob-cli-11y.6](bob-cli-11y.6.md) | 2026-12-21 14:54:48 EST |

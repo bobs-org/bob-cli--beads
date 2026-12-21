@@ -22,13 +22,19 @@ mac-relation-scope: delete the silent zero-match merge, extend ⌘X to `~` / `~~
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.1](bob-cli-11y.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11y.6](bob-cli-11y.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.6](bob-cli-11y.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@febc9e0`](https://github.com/bobs-org/bob-mac-capture/commit/febc9e01be09696ede3a5bb2ef0a5cd89b14b978) | feat(capture): share strict Cmd+X scope contract across ~ and ~~ pickers | [bob-cli-11y.5](bob-cli-11y.5.md) | 2026-12-21 12:11:59 EST |
 
 <!-- sase:referenced-by:start -->
 

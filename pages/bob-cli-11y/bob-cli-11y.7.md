@@ -13,7 +13,7 @@ mac-pullin-scope: the Pull-In `((` band fetches `-O` by default and toggles `-C`
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11y.6](bob-cli-11y.6.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11y.6](bob-cli-11y.6.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
