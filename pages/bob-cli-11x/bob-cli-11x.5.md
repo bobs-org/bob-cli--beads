@@ -16,3 +16,9 @@ draft-complete: add --draft-candidates. In this capture rows come first, with &-
 - **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.7](bob-cli-11x.7.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8](bob-cli-11x.8.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 0 |

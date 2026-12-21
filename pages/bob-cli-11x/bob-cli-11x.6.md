@@ -16,3 +16,9 @@ forward-edges: add Pass 2 for forward edges, defer Pomodoro links for forward-bl
 - **Depends on:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.7](bob-cli-11x.7.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8](bob-cli-11x.8.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.6/README.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 0 |

@@ -16,3 +16,9 @@ draft-grammar: lex &- / &^id (plus *, ~, ~~ forms), allow a trailing ^id on stan
 - **Depends on:** [bob-cli-11x.1](bob-cli-11x.1.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.5](bob-cli-11x.5.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md) | [bob-cli-11x.3](bob-cli-11x.3.md) | 0 |

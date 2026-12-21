@@ -15,14 +15,14 @@ One bulk capture can wire dependencies and relations between the tasks it create
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-11x.1](bob-cli-11x.1.md) | Fail closed on list-bullet directive errors | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.2](bob-cli-11x.2.md) | Born-together correctness and graph caching | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.3](bob-cli-11x.3.md) | Draft-local tokens, blank-line ^id, and draft diagnostics | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.4](bob-cli-11x.4.md) | Execute backward draft edges | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ◐ in_progress | large | 2026-12-21 | 0 | 0 |
+| [bob-cli-11x.1](bob-cli-11x.1.md) | Fail closed on list-bullet directive errors | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.2](bob-cli-11x.2.md) | Born-together correctness and graph caching | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-11x.3](bob-cli-11x.3.md) | Draft-local tokens, blank-line ^id, and draft diagnostics | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.4](bob-cli-11x.4.md) | Execute backward draft edges | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ◐ in_progress | large | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -30,7 +30,7 @@ One bulk capture can wire dependencies and relations between the tasks it create
 flowchart TD
     n0["bob-cli-11x: Same-capture dependencies with &- and &^id [in_progress]"]
     n1["bob-cli-11x.1: Fail closed on list-bullet directive errors [in_progress]"]
-    n2["bob-cli-11x.2: Born-together correctness and graph caching [in_progress]"]
+    n2["bob-cli-11x.2: Born-together correctness and graph caching [closed]"]
     n3["bob-cli-11x.3: Draft-local tokens, blank-line ^id, and draft diagnostics [in_progress]"]
     n4["bob-cli-11x.4: Execute backward draft edges [in_progress]"]
     n5["bob-cli-11x.5: Draft-aware capture-complete [in_progress]"]
@@ -55,3 +55,23 @@ flowchart TD
     n6 -.-> n7
     n6 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.1/README.md) | [bob-cli-11x.1](bob-cli-11x.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.2/README.md) | [bob-cli-11x.2](bob-cli-11x.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md) | [bob-cli-11x.3](bob-cli-11x.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md) | [bob-cli-11x.4](bob-cli-11x.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.6/README.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.7/README.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8/README.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.land/README.md) | [bob-cli-11x](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c3725ff`](https://github.com/bobs-org/bob-cli/commit/c3725ff3d95e9ff334f655c4475e779476d210b4) | fix(capture): settle same-capture dependency state | [bob-cli-11x.2](bob-cli-11x.2.md) | 2026-12-21 08:55:50 EST |

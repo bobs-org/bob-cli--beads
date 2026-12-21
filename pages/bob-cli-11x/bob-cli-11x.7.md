@@ -15,3 +15,9 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 
 - **Depends on:** [bob-cli-11x.5](bob-cli-11x.5.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-11x.6](bob-cli-11x.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.7/README.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |

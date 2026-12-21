@@ -14,3 +14,9 @@ list-directives: fix bead bob-cli-11u. Unknown, unfinished, and repeated item di
 ## Dependencies
 
 - **Blocks:** [bob-cli-11x.3](bob-cli-11x.3.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.1/README.md) | [bob-cli-11x.1](bob-cli-11x.1.md) | 0 |

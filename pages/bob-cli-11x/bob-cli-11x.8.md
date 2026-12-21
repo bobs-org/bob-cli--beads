@@ -15,3 +15,9 @@ project-bullets: plan, then implement, &, *, ~, and ~~ on @area^slug@ project-no
 
 - **Depends on:** [bob-cli-11x.5](bob-cli-11x.5.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-11x.6](bob-cli-11x.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8/README.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
