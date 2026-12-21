@@ -21,7 +21,7 @@ draft-grammar: lex &- / &^id (plus *, ~, ~~ forms), allow a trailing ^id on stan
 
 - **Depends on:** [bob-cli-11x.1](bob-cli-11x.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.4](bob-cli-11x.4.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.5](bob-cli-11x.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.5](bob-cli-11x.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -34,3 +34,15 @@ draft-grammar: lex &- / &^id (plus *, ~, ~~ forms), allow a trailing ^id on stan
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3a27186`](https://github.com/bobs-org/bob-cli/commit/3a27186673ec27e73a64b63aafb8eff03806a7af) | feat(capture): add draft-grammar refs with DraftRef targets and local\_ref diagnostics | [bob-cli-11x.3](bob-cli-11x.3.md) | 2026-12-21 14:18:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.3][1] | Check phase notes for bench evidence and remaining work | 10 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md
+
+<!-- sase:referenced-by:end -->
