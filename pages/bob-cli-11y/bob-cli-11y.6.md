@@ -15,3 +15,9 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 
 - **Depends on:** [bob-cli-11y.5](bob-cli-11y.5.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.7](bob-cli-11y.7.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.6/README.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 0 |

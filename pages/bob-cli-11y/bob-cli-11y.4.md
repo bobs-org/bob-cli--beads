@@ -15,3 +15,9 @@ obsidian-prose-band: give each prose `((` token its own Open ⇄ Closed scope th
 
 - **Depends on:** [bob-cli-11y.3](bob-cli-11y.3.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11y.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.4/README.md) | [bob-cli-11y.4](bob-cli-11y.4.md) | 0 |

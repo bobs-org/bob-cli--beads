@@ -13,5 +13,11 @@ obsidian-scope-core: add a twin fragment of pure scope, date, and Mod+X helpers,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11y.1](bob-cli-11y.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11y.1](bob-cli-11y.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.3](bob-cli-11y.3.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11y.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.2/README.md) | [bob-cli-11y.2](bob-cli-11y.2.md) | 0 |

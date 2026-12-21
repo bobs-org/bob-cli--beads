@@ -15,3 +15,9 @@ scope-contract-sweep: walk CS1–CS10 against the shipped docs in all three repo
 
 - **Depends on:** [bob-cli-11y.4](bob-cli-11y.4.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-11y.7](bob-cli-11y.7.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 0 |
