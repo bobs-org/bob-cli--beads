@@ -14,3 +14,9 @@ peek: In bob-mac-capture, add a pure CapturePeekPolicy state machine in CaptureC
 ## Dependencies
 
 - **Depends on:** [bob-cli-121.1](bob-cli-121.1.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-121.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-121.2/README.md) | [bob-cli-121.2](bob-cli-121.2.md) | 0 |
