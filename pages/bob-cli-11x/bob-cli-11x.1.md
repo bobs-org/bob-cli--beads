@@ -17,7 +17,7 @@ list-directives: fix bead bob-cli-11u. Unknown, unfinished, and repeated item di
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11x.3](bob-cli-11x.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.3](bob-cli-11x.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -30,3 +30,15 @@ list-directives: fix bead bob-cli-11u. Unknown, unfinished, and repeated item di
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`caaddf0`](https://github.com/bobs-org/bob-cli/commit/caaddf0b722c85177737bb80ddf8e276cbbf5c29) | fix(capture): refuse unknown, unfinished, and repeated item directives on list bullets | [bob-cli-11x.1](bob-cli-11x.1.md) | 2026-12-21 09:09:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.1][1] | Need full page and notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.1/README.md
+
+<!-- sase:referenced-by:end -->

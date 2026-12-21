@@ -14,7 +14,7 @@ backward-edges: wire the DraftTargetTable into the batch planner. Reserve explic
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.2](bob-cli-11x.2.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.6](bob-cli-11x.6.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

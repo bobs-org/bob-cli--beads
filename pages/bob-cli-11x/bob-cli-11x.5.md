@@ -13,7 +13,7 @@ draft-complete: add --draft-candidates. In this capture rows come first, with &-
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.3](bob-cli-11x.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.7](bob-cli-11x.7.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8](bob-cli-11x.8.md) ◐ · ⧖ 2026-12-21
 

@@ -7,6 +7,18 @@
 **Created:** 2026-12-21 08:39:34 EST
 **Plan:** [202612/same\_capture\_dependencies.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/same_capture_dependencies.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 One bulk capture can wire dependencies and relations between the tasks it creates: `&-` for the previous task and `&^id` for a named task in either direction. Mac Capture gets a draft-aware `In this capture` picker. Errors fail closed with teaching messages, previews show the final state, and the vault format stays unchanged.
@@ -17,7 +29,7 @@ One bulk capture can wire dependencies and relations between the tasks it create
 |---|---|---|---|---|---:|---:|
 | [bob-cli-11x.1](bob-cli-11x.1.md) | Fail closed on list-bullet directive errors | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.2](bob-cli-11x.2.md) | Born-together correctness and graph caching | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-11x.3](bob-cli-11x.3.md) | Draft-local tokens, blank-line ^id, and draft diagnostics | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.3](bob-cli-11x.3.md) | Draft-local tokens, blank-line ^id, and draft diagnostics | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.4](bob-cli-11x.4.md) | Execute backward draft edges | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
@@ -31,7 +43,7 @@ flowchart TD
     n0["bob-cli-11x: Same-capture dependencies with &- and &^id [in_progress]"]
     n1["bob-cli-11x.1: Fail closed on list-bullet directive errors [closed]"]
     n2["bob-cli-11x.2: Born-together correctness and graph caching [closed]"]
-    n3["bob-cli-11x.3: Draft-local tokens, blank-line ^id, and draft diagnostics [in_progress]"]
+    n3["bob-cli-11x.3: Draft-local tokens, blank-line ^id, and draft diagnostics [closed]"]
     n4["bob-cli-11x.4: Execute backward draft edges [in_progress]"]
     n5["bob-cli-11x.5: Draft-aware capture-complete [in_progress]"]
     n6["bob-cli-11x.6: Forward draft edges, link deferral, and user docs [in_progress]"]
@@ -62,7 +74,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-11x.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.1/README.md) | [bob-cli-11x.1](bob-cli-11x.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.2/README.md) | [bob-cli-11x.2](bob-cli-11x.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md) | [bob-cli-11x.3](bob-cli-11x.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md) | [bob-cli-11x.3](bob-cli-11x.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md) | [bob-cli-11x.4](bob-cli-11x.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.6/README.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 0 |
@@ -76,3 +88,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`c3725ff`](https://github.com/bobs-org/bob-cli/commit/c3725ff3d95e9ff334f655c4475e779476d210b4) | fix(capture): settle same-capture dependency state | [bob-cli-11x.2](bob-cli-11x.2.md) | 2026-12-21 08:55:50 EST |
 | bob-cli | [`caaddf0`](https://github.com/bobs-org/bob-cli/commit/caaddf0b722c85177737bb80ddf8e276cbbf5c29) | fix(capture): refuse unknown, unfinished, and repeated item directives on list bullets | [bob-cli-11x.1](bob-cli-11x.1.md) | 2026-12-21 09:09:10 EST |
+| bob-cli | [`3a27186`](https://github.com/bobs-org/bob-cli/commit/3a27186673ec27e73a64b63aafb8eff03806a7af) | feat(capture): add draft-grammar refs with DraftRef targets and local\_ref diagnostics | [bob-cli-11x.3](bob-cli-11x.3.md) | 2026-12-21 14:18:59 EST |
