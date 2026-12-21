@@ -19,7 +19,7 @@ cli-relation-closed: `~` / `~~` `-C` order newest close first with additive `clo
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-11y.2](bob-cli-11y.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.2](bob-cli-11y.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11y.5](bob-cli-11y.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
