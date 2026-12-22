@@ -13,7 +13,7 @@ reference: Check the landed clients against one shared example, reconcile the bo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-12d.1.3](bob-cli-12d.1.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-12d.1.3](bob-cli-12d.1.3.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-12d.1.4](bob-cli-12d.1.4.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

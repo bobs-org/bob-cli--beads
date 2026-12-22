@@ -42,7 +42,7 @@ flowchart TD
     n1["bob-cli-12d.1: Walk the tasks whose agents need you with ]a [in_progress]"]
     n2["bob-cli-12d.1.1: Make Bob report the tasks whose agents need Bryan [closed]"]
     n3["bob-cli-12d.1.2: Build the live agent queue and its footer panel [closed]"]
-    n4["bob-cli-12d.1.3: Add the ]a keys, the lit a selector and the landing toast [in_progress]"]
+    n4["bob-cli-12d.1.3: Add the ]a keys, the lit a selector and the landing toast [closed]"]
     n5["bob-cli-12d.1.4: Show a and its count in the Mac idle agenda [in_progress]"]
     n6["bob-cli-12d.1.5: Prove the clients agree and publish the terminology [in_progress]"]
     n0 --> n1
@@ -64,9 +64,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-12d](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.md) | [bob-cli-12d](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-12d.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.1/README.md) | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-12d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md) | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-12d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md) | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-12d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 0 |
 
@@ -75,5 +75,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3768826`](https://github.com/bobs-org/bob-cli/commit/376882628f4d00a4125b5addd13573217fa809b1) | feat(walks): report tasks whose agents need Bryan | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 2026-12-22 02:59:26 EST |
-| bob-plugins | [`bob-plugins@b8c710d`](https://github.com/bobs-org/bob-plugins/commit/b8c710d07af28655649b01dd26e4433f17985466) | feat(walks): queue the tasks whose agents need Bryan | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 2026-12-22 04:04:46 EST |
-| bob-plugins | [`bob-plugins@589d091`](https://github.com/bobs-org/bob-plugins/commit/589d09128455ff8893b739670f8409f76dac4b06) | feat(walks): step through the tasks whose agents need Bryan with \]a | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 2026-12-22 05:01:37 EST |
+| bob-mac-capture | [`bob-mac-capture@96bdece`](https://github.com/bobs-org/bob-mac-capture/commit/96bdece6e697ba3c8453f405fdc05bee33efbf87) | feat(agenda): show tasks whose agents need you beside the walk marks | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 2026-12-22 11:34:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-122.11][1] | Check whether this live apollo-addressed task counts as acceptance evidence | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.11.md
+
+<!-- sase:referenced-by:end -->
