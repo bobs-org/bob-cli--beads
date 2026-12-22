@@ -23,7 +23,7 @@ file-clips: share the clip parser and add the file modifier, menu row and snippe
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13m.1.2](bob-cli-13m.1.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13m.1.2](bob-cli-13m.1.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -36,3 +36,15 @@ file-clips: share the clip parser and add the file modifier, menu row and snippe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`57785aa`](https://github.com/bobs-org/bob-cli/commit/57785aaea8cf697d4e4d23c81cf11fd395e2427a) | feat(capture): save clipboard text as a file with \`%c!\` | [bob-cli-13m.1.1](bob-cli-13m.1.1.md) | 2026-12-22 16:04:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13m.1.1][1] | Check phase notes and state before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.1/README.md
+
+<!-- sase:referenced-by:end -->

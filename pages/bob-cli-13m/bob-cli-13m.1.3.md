@@ -13,7 +13,7 @@ pinned-clips: resolve pins across capture writers, preview, mixed drafts and tem
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13m.1.2](bob-cli-13m.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13m.1.2](bob-cli-13m.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.4](bob-cli-13m.1.4.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
