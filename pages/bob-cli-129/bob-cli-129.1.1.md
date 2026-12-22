@@ -21,7 +21,7 @@ report: Share the saved TODAY budget projection across the walk report and idle 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-129.1.2](bob-cli-129.1.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-129.1.2](bob-cli-129.1.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-129.1.3](bob-cli-129.1.3.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
@@ -35,3 +35,17 @@ report: Share the saved TODAY budget projection across the walk report and idle 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`55bf149`](https://github.com/bobs-org/bob-cli/commit/55bf1493ee4c767cce0453f3bdd04b0b703325f5) | feat(walks): report Today link excess to both walk clients | [bob-cli-129.1.1](bob-cli-129.1.1.md) | 2026-12-21 22:50:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-129.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-12c.1.1][2] | Check its docs-check follow-up note | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md
+
+<!-- sase:referenced-by:end -->

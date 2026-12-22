@@ -13,7 +13,7 @@ reference: Reconcile the final cross-client examples in bob-cli docs, verify fix
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-129.1.2](bob-cli-129.1.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-129.1.2](bob-cli-129.1.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-129.1.3](bob-cli-129.1.3.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
