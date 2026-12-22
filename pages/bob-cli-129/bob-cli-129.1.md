@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/today_walk_attention.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk_attention.md
 
@@ -38,7 +38,9 @@ Obsidian and idle Mac Capture flag an over-limit Today plan, show the link exces
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.1][1] | Need parent epic context and decisions | 1 |
+| read-by | [agent:bob-cli-12d.1.2][2] | Check the in-flight Today-walk plugin work this phase must integrate with | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
 
 <!-- sase:referenced-by:end -->

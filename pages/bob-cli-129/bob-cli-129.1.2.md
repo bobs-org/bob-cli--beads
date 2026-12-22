@@ -34,10 +34,18 @@ selector: Implement walkMode v9 and the cached red-only Today push in bob-plugin
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@d4fd1e0`](https://github.com/bobs-org/bob-plugins/commit/d4fd1e04cfe1f2e4ae518c0bbe16cc7b466c0cff) | feat(walks): light the Today walk while the TODAY badge is red | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 2026-12-21 23:35:06 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-129.1.2][1] | Confirm the phase closed with its notes | 3 |
+| read-by | [agent:bob-cli-12d.1.2][2] | Check its follow-up about an unfinished plugin deploy before syncing bob-ledger-tools | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
+
+<!-- sase:referenced-by:end -->
