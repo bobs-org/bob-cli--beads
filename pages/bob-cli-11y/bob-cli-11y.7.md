@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-11y](README.md) / bob-cli-11y.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9y.plan.md) · **Assignee:** `bob-cli-11y.7` · **Size:** small
-**Created:** 2026-12-21 10:35:46 EST
+**Created:** 2026-12-21 10:35:46 EST · **Closed:** 2026-12-21 22:43:45 EST
 **Plan:** [202612/task\_picker\_closed\_scope.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md)
 
 ## Description
@@ -33,10 +33,14 @@ mac-pullin-scope: the Pull-In `((` band fetches `-O` by default and toggles `-C`
 
 [2026-12-22T01:58:18Z · bob-cli-11y.7--5] Combined gate jdckj5mwpmbj passed on 9700d631ebc3c053110f163ee1f439140a69e5c3. Athena portable-check ran 3,665 tests with two skips and no failures, including testFirstReplyInsideAWordDoesNotLimitScopeToThatWord. Mac scratch ad-hoc bundle and all four test-target typechecks passed. Verified precommit snapshot 292506c308dee70856c1bfc927533b6b75ab9ca0 (tree a11b7debe1d6e4212511cfd75568738f36e0ae21) matches all 14 working changes. GitHub run 50943256428 passed Swift lint, Build, Test, Bundle, plist and signature, smoke launch and install/reinstall. Mac master still matches base. Plugin master 58aabc22 leaves both previously reported over-budget pages unchanged. Exact master push CI still required before closing.
 
+[2026-12-22T03:06:20Z · bob-cli-11y.7--6] PROPOSED FOLLOW-UP: Investigate intermittent SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix menu timeout. Exact master push afc004b1a9ee7aacface52b496518b5bbbc3a25b on base 9700d631 matches snapshot 292506c3 (tree a11b7debe1d6e4212511cfd75568738f36e0ae21, patch 178876c44fdd43c115be87a4efed3d6aa9476c3b). In https://github.com/bobs-org/bob-mac-capture/actions/runs/50949703964/attempts/1 Build and both Pull-In suites passed. XCTest finished 6,862 tests with 2 skips and one failure waiting six seconds for three SASE menu rows after the CRLF fixture document opened. The same test took 0.288s on the identical precommit tree in run 50943256428. Consider capturing menu labels, peer state and fake server trace on timeout. No changes to the SASE path in this phase. Exact master attempt 2 job 157319667142 queued, still required before close. Plugin master unchanged at 58aabc22.
+
+[2026-12-22T03:43:45Z · bob-cli-11y.7--7] Verified CS9 on bob-mac-capture master push afc004b1a9ee7aacface52b496518b5bbbc3a25b. Its 14-file change has the same tree a11b7debe1d6e4212511cfd75568738f36e0ae21 as precommit snapshot 292506c308dee70856c1bfc927533b6b75ab9ca0 (run 50943256428). Combined gate jdckj5mwpmbj passed Athena portable-check, the scratch Mac bundle and all four typechecks. Monitor fpvk3k0s7tp7 and gh run view confirmed CI attempt 2 at https://github.com/bobs-org/bob-mac-capture/actions/runs/50949703964/attempts/2 (macOS 26 SwiftPM job 157319667142). Checkout, script checks, toolchain, Swift lint, Build, Test, render fixture upload, Bundle, plist and signature verification, launch smoke test, install and reinstall all passed. XCTest ran 6,862 tests with 2 skips and 0 failures. All 29 CapturePullInLinkTests and 42 PullInLinkStateTests passed, including the multiword opener. The CRLF fence test from attempt 1 passed in 0.208 s with no Swift changes. Direct Mac app-argument payloads from note 4 were 3,385,174 bytes mixed, 317,473 Open (90.6% smaller) and 3,207,651 Closed. Plugin master remains at 58aabc22, so both mounted page budget issues are unchanged and remain proposed for bob-cli-11y.8. No epic symbols.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.6](bob-cli-11y.6.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -49,3 +53,15 @@ mac-pullin-scope: the Pull-In `((` band fetches `-O` by default and toggles `-C`
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@afc004b`](https://github.com/bobs-org/bob-mac-capture/commit/afc004b1a9ee7aacface52b496518b5bbbc3a25b) | feat(capture): scope Pull-In task links per token | [bob-cli-11y.7](bob-cli-11y.7.md) | 2026-12-21 20:59:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.7--5][1] | Recover exact phase scope, tests and known docs issues before committing the verified tree | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md
+
+<!-- sase:referenced-by:end -->

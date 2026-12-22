@@ -20,7 +20,7 @@ obsidian-prose-band: give each prose `((` token its own Open ⇄ Closed scope th
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.3](bob-cli-11y.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11y.8](bob-cli-11y.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

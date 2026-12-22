@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_picker_closed_scope.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md
 
@@ -33,6 +33,12 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 
 [2026-12-21T21:49:30Z · dev-1d.1.land] DISCOVERED ISSUE: dev-1d.1.1 #2 and dev-1d.1.3 #2 reported a blocked deployed-vault smoke precheck. On athena with bob-plugins 0afb53a1, bob plugins list --no-pull shows exactly two drifts. Per-plugin sync --dry-run shows only main.js: block-id-prompt +481/-167 including taskPickerCloseFields, matching the 6ff32a90^..HEAD delta (11y.2/.3), and bob-navigation-hotkeys +150/-4 starting with proseTaskScopeKeyLabel, matching f146a96b (11y.4). Please reconcile these picker bundles on rollout and recheck deployed smoke. Verified the ledger plugin itself has all three files unchanged. Did not deploy other plugins.
 
+[2026-12-22T04:18:32Z · bob-cli-121.land] DISCOVERED ISSUE: Additional repro for #2 from bob-cli-121.1 #1, .1 #4 and .2 #4. bob-cli 59e2e9850 just docs-check on bob-plugins 58aabc22 still fails at 6026/6000 on bob-navigation-hotkeys.md. Confirmed 5996 at e24aa2d0 and 6026 at 36acd181 (11y.3). Preserve the scope guidance while restoring headroom. Corroborated bob-cli-rs.
+
+[2026-12-22T04:21:48Z · bob-cli-12a--code] DISCOVERED ISSUE: just docs-check fails its published-URLs gate on master 59e2e985: docs/develop/decisions.md:7054 mentions docs/block-id-prompt.md -> /block-id-prompt/, 'no built page'. The text comes from sase/memory/decisions/task-pickers-toggle-closed-with-cmd-x.md:57 (77ebab70, bob-cli-11y.2). The published page is /reference/plugins/block-id-prompt/. Not a flake: the mention resolves to a page the build never makes. Found while finishing bob-cli-12a, which may not edit that note. The other docs-check stages pass past it, apart from the word-budget lint in notes #2 and #4.
+
+[2026-12-22T04:28:33Z · dev-1e.1.land] DISCOVERED ISSUE: dev-1e.1.1 #1 corroborates notes #2 and #4. bob-cli 7195231d count_words/check_budget on bob-plugins 58aabc22 still shows docs/bob-navigation-hotkeys.md at 6026/6000, blocking the Mac Capture docs gate. I confirmed 5996 at e24aa2d0 and 6026 at bob-cli-11y.3 commit 36acd181. Please retain the picker instructions while bringing the page under cap in the docs pass. plugin-apis.md is a separate pre-existing warning. Also corroborated dev-b.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -43,8 +49,8 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 | [bob-cli-11y.4](bob-cli-11y.4.md) | (( LINK band scope for every proseField host | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.5](bob-cli-11y.5.md) | Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.6](bob-cli-11y.6.md) | Unified copy, Closed capsule, and the session snapshot cache | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-11y.7](bob-cli-11y.7.md) | Pull-In reason (( band: Open by default, ⌘X for Closed | ◐ in_progress | small | 2026-12-21 | 1 | 1 |
-| [bob-cli-11y.8](bob-cli-11y.8.md) | Cross-surface copy and docs reconciliation | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-11y.7](bob-cli-11y.7.md) | Pull-In reason (( band: Open by default, ⌘X for Closed | ✓ closed | small | 2026-12-21 | 1 | 1 |
+| [bob-cli-11y.8](bob-cli-11y.8.md) | Cross-surface copy and docs reconciliation | ✓ closed | small | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
@@ -57,8 +63,8 @@ flowchart TD
     n4["bob-cli-11y.4: (( LINK band scope for every proseField host [closed]"]
     n5["bob-cli-11y.5: Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed [closed]"]
     n6["bob-cli-11y.6: Unified copy, Closed capsule, and the session snapshot cache [closed]"]
-    n7["bob-cli-11y.7: Pull-In reason (( band: Open by default, ⌘X for Closed [in_progress]"]
-    n8["bob-cli-11y.8: Cross-surface copy and docs reconciliation [in_progress]"]
+    n7["bob-cli-11y.7: Pull-In reason (( band: Open by default, ⌘X for Closed [closed]"]
+    n8["bob-cli-11y.8: Cross-surface copy and docs reconciliation [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -88,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 0 |
 
 ## Commits
@@ -104,6 +110,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@f146a96`](https://github.com/bobs-org/bob-plugins/commit/f146a96bcc95d00dcc3736610d1fd66dcd1b9ff1) | feat(prose-tasks): add per-token Open/Closed scope to (( LINK band | [bob-cli-11y.4](bob-cli-11y.4.md) | 2026-12-21 13:29:17 EST |
 | bob-mac-capture | [`bob-mac-capture@a830ce4`](https://github.com/bobs-org/bob-mac-capture/commit/a830ce43a1b5d5e62e4b67fc8cfb5534c72cf4d8) | feat(capture): present Closed/Open picker chrome with a session snapshot cache | [bob-cli-11y.6](bob-cli-11y.6.md) | 2026-12-21 14:54:48 EST |
 | bob-mac-capture | [`bob-mac-capture@afc004b`](https://github.com/bobs-org/bob-mac-capture/commit/afc004b1a9ee7aacface52b496518b5bbbc3a25b) | feat(capture): scope Pull-In task links per token | [bob-cli-11y.7](bob-cli-11y.7.md) | 2026-12-21 20:59:39 EST |
+| bob-cli | [`9edcd7e`](https://github.com/bobs-org/bob-cli/commit/9edcd7e5e5bd79e7d06f8970afc630461db4ce65) | docs(capture): reconcile the task picker scope contract | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:11 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -112,7 +119,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.6--2][1] | Confirm parent epic bob-cli-11y was not closed | 1 |
+| read-by | [agent:bob-cli-12a--code][2] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12a.md
 
 <!-- sase:referenced-by:end -->
