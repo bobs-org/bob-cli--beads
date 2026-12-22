@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_picker_closed_scope.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md
 
@@ -38,6 +38,13 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 [2026-12-22T04:21:48Z · bob-cli-12a--code] DISCOVERED ISSUE: just docs-check fails its published-URLs gate on master 59e2e985: docs/develop/decisions.md:7054 mentions docs/block-id-prompt.md -> /block-id-prompt/, 'no built page'. The text comes from sase/memory/decisions/task-pickers-toggle-closed-with-cmd-x.md:57 (77ebab70, bob-cli-11y.2). The published page is /reference/plugins/block-id-prompt/. Not a flake: the mention resolves to a page the build never makes. Found while finishing bob-cli-12a, which may not edit that note. The other docs-check stages pass past it, apart from the word-budget lint in notes #2 and #4.
 
 [2026-12-22T04:28:33Z · dev-1e.1.land] DISCOVERED ISSUE: dev-1e.1.1 #1 corroborates notes #2 and #4. bob-cli 7195231d count_words/check_budget on bob-plugins 58aabc22 still shows docs/bob-navigation-hotkeys.md at 6026/6000, blocking the Mac Capture docs gate. I confirmed 5996 at e24aa2d0 and 6026 at bob-cli-11y.3 commit 36acd181. Please retain the picker instructions while bringing the page under cap in the docs pass. plugin-apis.md is a separate pre-existing warning. Also corroborated dev-b.
+
+[2026-12-22T06:25:23Z · bob-cli-11y.land] Landing audit (bob-cli-11y.land): not closed yet; four small gaps go to the tale sase_plan_task_picker_scope_closeout.
+VERIFIED: all 8 phases against code, commits, and DECISIONS. No epic-symbol entries and no parent bead. 11y.7's NO COMMIT (incomplete) was finished by its later turns (bob-mac-capture afc004b1, green). Epic note #1 is fixed (7d2ea54a, later master runs green). Notes #2, #4, #6: hotkeys page is 5,984/6,000. Note #5: published-URL gate passes. 11y.8's unwatched docs push ddd17efb is green (run 50973989495).
+INTEGRATED: bob-cli capture-complete -D (bob-cli-11x.5) put open draft tasks at the top of the Closed list for &, ~, ~~. With -C they are now left out; a typed ^ still lists them. bob-mac-capture 5fbaf5fe already withholds -D in Closed. Gates: cargo fmt, clippy, full cargo test (10,725 lib tests plus CLI suites) and just docs-check passed; after merging f79ac433e, the 366 capture_complete tests passed again.
+REMAINING (tale): Linked from Closed miss copy (11y.8 #1); (( modal pill and footer hint are not clickable, and its announcement ignores the filter (found in this audit); Mac 'Completed history' wording (11y.8 #2).
+FOLLOW-UPS: 11y.1 #1 payload budget -> new bob-cli-12i. 11y.7 #11 SASE menu flake -> new bob-cli-12h. 11y.3 #1 and 11y.4 #1 page budgets -> +1 bob-cli-zb and bob-cli-rs. 11y.5 #2 and 11y.6 #1 live Mac timing -> +1 bob-cli-tq. 11y.6 #3 cancelled runners -> +1 bob-cli-wf; the retry landed in bob-cli-125.1.2.
+DECLINED: 11y.5 #1 (Mac CI has since run green on later trees), 11y.7 #1 (done in afc004b1), 11y.7 #5 and #8 (done in 11y.8). Note #3 and 11y.8 #3 deploy drift: no bead. The tale syncs apollo; athena still shows drift for 7 plugins, mostly from other agents' uncommitted builds, and was not touched.
 
 ## Phases
 
@@ -95,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 3 |
-| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 1 |
 
 ## Commits
 
@@ -113,6 +120,7 @@ flowchart TD
 | bob-cli | [`9edcd7e`](https://github.com/bobs-org/bob-cli/commit/9edcd7e5e5bd79e7d06f8970afc630461db4ce65) | docs(capture): reconcile the task picker scope contract | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:11 EST |
 | bob-mac-capture | [`bob-mac-capture@ddd17ef`](https://github.com/bobs-org/bob-mac-capture/commit/ddd17efbf0d6f3ccd7e610b008cdeb41d1bcfbab) | docs(pickers): match the shipped Open and Closed task scope | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:55 EST |
 | bob-plugins | [`bob-plugins@5b6fb99`](https://github.com/bobs-org/bob-plugins/commit/5b6fb996d7e6745b23820d9690f4b3679d13de74) | docs(task-picker): reconcile scope docs and restore page budgets | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:40:34 EST |
+| bob-cli | [`71bbc36`](https://github.com/bobs-org/bob-cli/commit/71bbc36b27a6feebc6663f7d2c423fce9b6b80c8) | fix(capture-complete): keep draft tasks out of Closed task lists | [bob-cli-11y](README.md) | 2026-12-22 01:26:21 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -121,9 +129,12 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.6--2][1] | Confirm parent epic bob-cli-11y was not closed | 1 |
-| read-by | [agent:bob-cli-12a--code][2] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
+| read-by | [agent:bob-cli-11y.8][2] | Epic context, notes, and siblings | 1 |
+| read-by | [agent:bob-cli-12a--1][3] | Check whether the docs-check failures are resolved before reporting | 1 |
+| read-by | [agent:bob-cli-12a--code][3] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12a.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12a.md
 
 <!-- sase:referenced-by:end -->

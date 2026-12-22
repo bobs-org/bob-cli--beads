@@ -39,3 +39,15 @@ scope-contract-sweep: walk CS1–CS10 against the shipped docs in all three repo
 | bob-cli | [`9edcd7e`](https://github.com/bobs-org/bob-cli/commit/9edcd7e5e5bd79e7d06f8970afc630461db4ce65) | docs(capture): reconcile the task picker scope contract | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:11 EST |
 | bob-mac-capture | [`bob-mac-capture@ddd17ef`](https://github.com/bobs-org/bob-mac-capture/commit/ddd17efbf0d6f3ccd7e610b008cdeb41d1bcfbab) | docs(pickers): match the shipped Open and Closed task scope | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:55 EST |
 | bob-plugins | [`bob-plugins@5b6fb99`](https://github.com/bobs-org/bob-plugins/commit/5b6fb996d7e6745b23820d9690f4b3679d13de74) | docs(task-picker): reconcile scope docs and restore page budgets | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:40:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.8][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
+
+<!-- sase:referenced-by:end -->

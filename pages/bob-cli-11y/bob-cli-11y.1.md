@@ -41,7 +41,9 @@ cli-relation-closed: `~` / `~~` `-C` order newest close first with additive `clo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.1][1] | Need the phase scope, design file, notes, and DECISIONS before implementing | 4 |
+| read-by | [agent:bob-cli-11y.8][2] | Sibling phase outcomes for the docs sweep | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
 
 <!-- sase:referenced-by:end -->

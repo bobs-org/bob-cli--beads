@@ -42,7 +42,9 @@ obsidian-links-stage: add Open ⇄ Closed scope to `l` / `⇧L` with invariant C
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.3][1] | Need the complete phase fields, especially prior implementation notes and attachment/design references | 3 |
+| read-by | [agent:bob-cli-11y.8][2] | Sibling phase outcomes for the docs sweep | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
 
 <!-- sase:referenced-by:end -->

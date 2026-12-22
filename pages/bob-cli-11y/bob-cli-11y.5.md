@@ -44,8 +44,10 @@ mac-relation-scope: delete the silent zero-match merge, extend ⌘X to `~` / `~~
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.5][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-11y.6--2][2] | Match close-note style from the previous phase | 1 |
+| read-by | [agent:bob-cli-11y.8][3] | Sibling phase outcomes for the docs sweep | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
 
 <!-- sase:referenced-by:end -->
