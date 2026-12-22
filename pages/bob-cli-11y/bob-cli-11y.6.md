@@ -17,6 +17,8 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 
 [2026-12-21T19:49:58Z · bob-cli-11y.6--2] Closed/Open picker chrome, amber archivebox capsule, and session snapshot cache landed in bob-mac-capture. Command-X and the capsule toggle Closed ⇄ Open on /, ((, ~, and ~~. Return toggles restore the cached snapshot with no subprocess; the first Closed fetch is latest-wins while rows stay visible. VoiceOver announces Showing closed/open tasks. Verified: just docs-check passed; athena just portable-check 3653 tests 0 failures; Mac scratch just bundle && just typecheck-tests passed; Scripts/macos-ci-check green on snapshot SHA 3ce168730f3c23285c3acff2326f9fc38a89ba95 (run 50878082386) with Lint Swift formatting, Build, Test, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall all ok.
 
+[2026-12-21T20:16:47Z · bob-cli-11y.6--3] PROPOSED FOLLOW-UP: Queued macos-26 GitHub Actions jobs on bobs-org/bob-mac-capture are cancelled after ~15 minutes with no runner, 0 billable time, and no logs. Post-push exact-SHA run 50885618106 for a830ce43 was cancelled this way while leftover macos-ci-check snapshot 50884362793 occupied the runner. Teach Scripts/macos-ci-check and post-push exact-SHA watches to wait until no macos-26 job is in_progress before pushing or watching a new run.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11y.5](bob-cli-11y.5.md) ✓ · ⧖ 2026-12-21
@@ -33,3 +35,15 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@a830ce4`](https://github.com/bobs-org/bob-mac-capture/commit/a830ce43a1b5d5e62e4b67fc8cfb5534c72cf4d8) | feat(capture): present Closed/Open picker chrome with a session snapshot cache | [bob-cli-11y.6](bob-cli-11y.6.md) | 2026-12-21 14:54:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.6--2][1] | Confirm bob-cli-11y.6 closed and parent epic still open | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
+
+<!-- sase:referenced-by:end -->
