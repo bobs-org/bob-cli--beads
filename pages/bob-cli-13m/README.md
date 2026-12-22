@@ -43,7 +43,7 @@ flowchart TD
     n1["bob-cli-13m.1: Capture clip modifiers: `%c!` files the clip, `%c*` expands it now [in_progress]"]
     n2["bob-cli-13m.1.1: `%c!` saves clipboard text as a file [closed]"]
     n3["bob-cli-13m.1.2: Save immutable clips outside the vault [closed]"]
-    n4["bob-cli-13m.1.3: `%c:&lt;name&gt;` reads a saved clip [in_progress]"]
+    n4["bob-cli-13m.1.3: `%c:&lt;name&gt;` reads a saved clip [closed]"]
     n5["bob-cli-13m.1.4: `%c*` expands in the draft through capture-rewrite [in_progress]"]
     n6["bob-cli-13m.1.5: Show saved clips and snippet contents in Mac Capture [in_progress]"]
     n7["bob-cli-13m.1.6: Expand clips from the keyboard and menu [in_progress]"]
@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13m](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.md) | [bob-cli-13m](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-13m.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.1/README.md) | [bob-cli-13m.1.1](bob-cli-13m.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md) | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-13m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md) | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md) | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md) | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.5/README.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.6/README.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 0 |
@@ -84,6 +84,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`57785aa`](https://github.com/bobs-org/bob-cli/commit/57785aaea8cf697d4e4d23c81cf11fd395e2427a) | feat(capture): save clipboard text as a file with \`%c!\` | [bob-cli-13m.1.1](bob-cli-13m.1.1.md) | 2026-12-22 16:04:53 EST |
 | bob-cli | [`07495a3`](https://github.com/bobs-org/bob-cli/commit/07495a37ef5bb1303dd000535bb7ae6ac06f0b8c) | feat(capture): add a private store for saved clips | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 2026-12-22 16:45:21 EST |
+| bob-cli | [`fe577bd`](https://github.com/bobs-org/bob-cli/commit/fe577bdf0a5766c478b8ed3aa52d36d62f92e1a6) | feat(capture): file a saved clip with \`%c:\<name\>\` | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 2026-12-22 17:54:25 EST |
 
 <!-- sase:referenced-by:start -->
 

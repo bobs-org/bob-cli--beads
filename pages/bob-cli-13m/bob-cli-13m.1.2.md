@@ -20,7 +20,7 @@ pin-store: share clip classification and build the private store with attachment
 ## Dependencies
 
 - **Depends on:** [bob-cli-13m.1.1](bob-cli-13m.1.1.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -33,3 +33,15 @@ pin-store: share clip classification and build the private store with attachment
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`07495a3`](https://github.com/bobs-org/bob-cli/commit/07495a37ef5bb1303dd000535bb7ae6ac06f0b8c) | feat(capture): add a private store for saved clips | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 2026-12-22 16:45:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13m.1.2][1] | Check phase notes and state before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md
+
+<!-- sase:referenced-by:end -->

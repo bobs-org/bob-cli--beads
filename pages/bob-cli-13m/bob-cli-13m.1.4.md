@@ -13,7 +13,7 @@ expand-now: add the opt-in rewrite, bullet checks, menu row, timing tests and do
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
