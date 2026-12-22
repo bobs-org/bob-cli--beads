@@ -23,7 +23,7 @@ frost: In bob-mac-capture, replace the capture panel's opaque window background 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-121.2](bob-cli-121.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-121.2](bob-cli-121.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

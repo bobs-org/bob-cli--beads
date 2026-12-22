@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-121](README.md) / bob-cli-121.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9z.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9z.plan.md) · **Assignee:** `bob-cli-121.2` · **Size:** medium
-**Created:** 2026-12-21 15:29:52 EST
+**Created:** 2026-12-21 15:29:52 EST · **Closed:** 2026-12-21 23:08:18 EST
 **Plan:** [202612/capture\_panel\_see\_through\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_see_through_1.md)
 
 ## Description
@@ -20,6 +20,8 @@ peek: In bob-mac-capture, add a pure CapturePeekPolicy state machine in CaptureC
 [2026-12-22T03:10:09Z · bob-cli-121.2] PROPOSED FOLLOW-UP: Decide whether to record the frosted-panel decision — the reviewer chose record_frosted_decision = no, so no memory was changed. Proposed strand, drafted from the epic plan; the research report could not be opened here because SASE refused to clone the research sidecar (20.76 GB free, 21.47 GB required), so check it against the report section "Afterwards, record the decision". Title: The Capture Panel Is Frosted, And See-Through Is A Quasimode. Applies to: Bob Mac Capture. Claim: the panel rests at full window alpha over a behind-window frost; holding Option alone (Peek) is the only see-through, it reverts itself and is never persisted; there is no opacity slider; Reduce Transparency makes the panel opaque and Increase Contrast strengthens the well outlines. Why: static window alpha dims every glyph, and text over text is the worst case for transparency (Harrison et al. CHI 95, Harrison and Kurtenbach UIST 95, Ishak and Feiner UIST 04); contrast modeling put the agenda link blue under 4.5:1 at 90 percent alpha. Rejected: uniform translucency at rest, an opacity slider, click-through while peeking. Cost: CI cannot photograph the frost, and there is no ambient read-through. Reopens when: Apple fixes or deprecates the backdrop APIs, or Peek goes unused while Bryan still asks for ambient see-through. Evidence: plan:202612/capture_panel_see_through_1.md and research:202612/capture_panel_see_through/capture_panel_see_through__final.md.
 
 [2026-12-22T03:10:18Z · bob-cli-121.2] Peek is implemented in bob-mac-capture on base afc004b1 and gated before landing: Scripts/macos-ci-check run 50954605600 passed Lint, Build, Test, Bundle, smoke and install (6886 tests, 0 failures, 2 skipped), including CapturePanelPeekTests 8/8, CapturePanelTranslucencyTests 5/5 and CapturePeekPolicyTests. Athena portable-check: 3681 tests, 0 failures. Mac scratch bundle and all four test-target typechecks passed. Docs: strict build and link check pass; docs-check lint still fails only on bob-ledger-tools.md and bob-navigation-hotkeys.md, both in bob-plugins (bob-cli-zb, bob-cli-rs). keyboard.md is at 5990 of 6000 words after trimming repeated prose, and capture-panel.md at 5984, so the next edit to either needs headroom first. The base master run failed only on the SaseLspStoreTests sase-menu timeout already noted on bob-cli-11y.7 and bob-cli-11x.7; that test passed in this gate. Remaining: green CI on the exact pushed SHA, then close this phase.
+
+[2026-12-22T04:08:18Z · bob-cli-121.2--1] Verified green CI on the exact pushed SHA: bob-mac-capture 39541229a9072f3c8f73c6925feb337e6d0a48aa is the tip of origin/master, and its master push run 50960960780 passed Lint, Build, Test, Bundle, signature, launch smoke test and install/reinstall. 6886 tests, 0 failures, 2 skipped, including CapturePanelPeekTests 8/8, CapturePeekPolicyTests 16/16 and CapturePanelTranslucencyTests 5/5. No epic-symbol entries. Not measured: after-install hotkey-to-panel latency (note 2) and how Peek looks on the Mac (note 1).
 
 ## Dependencies
 
