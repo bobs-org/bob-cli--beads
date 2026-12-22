@@ -18,6 +18,19 @@ Left: the before and after numbers in both docs/develop/ci.md pages. The plan as
 
 [2026-12-22T12:09:35Z · bob-cli-125.1.6] PROPOSED FOLLOW-UP: macos-ci-check's 90-minute total deadline is shorter than a Mac Capture check now takes when runners are short. The two green runs on the new layout needed 133 minutes (50996405169) and 130 minutes (51023408894) from push to green, almost all of it queueing, and passed only because their gate ran with BOB_MACOS_CI_TOTAL_SECONDS=13800. With the default they would have exited 2. Same problem as note 3 on bob-cli-125.1; it also affects --landed when no run of the same files exists.
 
+[2026-12-22T17:26:53Z · bob-cli-125.1.6--1] Before and after numbers, 2026-12-22 06:00 to 17:20 UTC. Both docs/develop/ci.md pages now have them.
+bob-cli Linux: target of about 12 min met. Push to green on master is a median 10m05s (8m21s to 11m13s, 9 runs). 0 of 9 master pushes cancelled; before, 152 of 200 ci.yml runs were. Slowest step: the cli job's tests, 9m35s.
+bob-cli macOS: unit 30m45s (6 jobs), integration 27m10s (8 jobs), down from one job of 48 to 88 min. Push to green 65m41s (5 runs). Of 9 master pushes, 3 got a result, 3 were dropped by a newer push as designed, 3 failed because a job got no runner. Misses: unit 5 of 11, integration 3 of 11.
+Mac Capture: target of about 17 min MISSED. Green precommit took a median 133m22s (3 runs: 51065017264, 51023408894, 50996405169), against 76m23s for the old single job the same day (8 runs) and 33.9 min in the plan's earlier sample. The one green master run took 69m13s. Only 4 green runs exist, not the 5 the plan asks for, after a five-hour wait; the docs say so. Without waiting, the longest job plus check is 17m45s. Median wait for a runner 28 to 44 min per job. Misses confirmed by GitHub's annotation: test (1/2) 11 of 24, test (2/2) 14 of 27, package 19 of 28; old job 13 of 31. Jobs cancelled by a gate or person while queued are not counted as misses.
+The five-job account limit was not the cause: the two repos averaged 2.7 running Mac jobs and reached five in 2 percent of minutes.
+Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0 from its own master run 51054118440. docs-check, sase memory init --check, 80 gate tests in each repo and the Mac script checks pass. No epic symbols left.
+
+[2026-12-22T17:27:00Z · bob-cli-125.1.6--1] PROPOSED FOLLOW-UP: Mac Capture's three-job layout is slower than the old single job when macOS runners are short, which the land agent should weigh against the epic goal. A run is green only if all three jobs get a runner, and 44 of 79 queued jobs did not on 2026-12-22 (old layout 13 of 31, though earlier in the day). One gate (51052317445) had both test shards green and was cancelled while package still waited. Options: fold package into a shard so a run needs two runners, or pay for macOS runners. Remeasure once runners are normal before changing anything.
+
+[2026-12-22T17:27:06Z · bob-cli-125.1.6--1] PROPOSED FOLLOW-UP: bob-cli macos.yml does not retry a job that got no runner on master, so 3 of 9 master pushes on 2026-12-22 ended red without testing anything (51029130133, 51060897052, 51092541101). mac-build.yml already has a retry job that could be copied.
+
+[2026-12-22T17:27:11Z · bob-cli-125.1.6--1] PROPOSED FOLLOW-UP: today's scheduled release train run 51101403344 (5d634999) failed only because its macos / unit job got no runner; every other CI job passed. The latest release is still v0.10.0 from 2026-12-16. docs/develop/releases/recover-a-failed-release.md says to rerun it with gh run rerun 51101403344 --failed. Not done here, because a green rerun can publish a release.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ✓ · ⧖ 2026-12-21
@@ -27,7 +40,7 @@ Left: the before and after numbers in both docs/develop/ci.md pages. The plan as
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2 |
+| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 3 |
 
 ## Commits
 
@@ -35,3 +48,4 @@ Left: the before and after numbers in both docs/develop/ci.md pages. The plan as
 |---|---|---|---|---|
 | bob-cli | [`cc1d06c`](https://github.com/bobs-org/bob-cli/commit/cc1d06c3a520e8969951cf4bc1a07d4199ffc53d) | docs(memory): point Mac changes at the macos-ci-check landed check | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:10:51 EST |
 | bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
+| bob-cli | [`3505ed0`](https://github.com/bobs-org/bob-cli/commit/3505ed0691e68a55a5f0525df049001585b11106) | docs(ci): record CI times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:28:30 EST |

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/shorter_ci_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/shorter_ci_waits.md
 
@@ -33,6 +33,12 @@ A Bob Mac Capture gate answers in about 17 minutes instead of 35, bob-cli pushes
 
 [2026-12-22T09:52:39Z · bob-cli-11y.land--1] DISCOVERED ISSUE: macos-ci-check's 5400 s total deadline includes the time a job waits for a hosted runner, so a busy queue cancels healthy runs. In bob-mac-capture, run 51004333362 was pushed at 07:51:25 UTC on 2026-12-22, its only job got a runner at 08:50:00 (59 minutes queued), and the check hit its deadline and cancelled it at 09:21:39, 32 minutes into the job. Successful runs of the same job that morning took 35 to 37 minutes, so it was about 5 minutes short. The check exited 2, which costs a full rerun and another agent turn. Other runs queued for 15 to 86 minutes before starting. The workaround is BOB_MACOS_CI_TOTAL_SECONDS=14400. Possible fix: count the total deadline from when the required jobs start, with a separate and longer cap on queue time. The parallel jobs in bob-cli-125.1.3 shorten the job but not the queue wait.
 
+[2026-12-22T12:54:14Z · bob-cli-129.1.land] DISCOVERED ISSUE: bob-cli-129.1.3 #3 adds a third affected run to #1 here and 125.1.3 #2. At 06:48 UTC the new macos-ci-check monitoring/retry path abandoned run 50989214950, reported a login problem and could not cancel it. I reproduced classify_gh_error(CompletedProcess("gh",1,"","HTTP 403: API rate limit exceeded")) returning auth in the identical bob-cli scripts/dev/macos-ci-check and Mac Scripts/macos-ci-check. The broad 403 match predates the rewrite. The new polling, reuse and cancellation paths still treat shared quota exhaustion as terminal. Handle explicit primary/secondary rate limits first with bounded wait/backoff and leave genuine authorization failures terminal.
+
+[2026-12-22T17:11:02Z · sase-21t.3--8] DISCOVERED ISSUE: the shard collection test added by 44d8f40fdc (phase bob-cli-125.1.5) has a coverage data race. tests/test_run_pytest_shards.py::test_full_ci_shards_collect_exactly_the_unsharded_tests in sase failed three times on 2026-12-22: Full CI https://github.com/sase-org/sase/actions/runs/51102059476 job 157811725514, and Master Gate runs 51063185593 and 51081579977. Each is a pytest INTERNALERROR with a coverage DataError ("no such table: meta" or "isn't a coverage data file") on a file in the test's own temp repo. The test runs its collection commands in a 4-thread pool with one shared cwd, and the coverage-lane commands pass --cov=src/sase with no private COVERAGE_FILE. Cause read from source and tracebacks, not reproduced locally. Suggested fix: a separate COVERAGE_FILE per _collected_nodes subprocess, or no coverage for these collect-only runs. The earlier merge failure in note 2 is fixed by sase 1ff351e809. Also a PROPOSED FOLLOW-UP on sase-21t.3, so check there before starting a second fix.
+
+[2026-12-22T17:20:27Z · sase-21t.land] DISCOVERED ISSUE: Confirming sase-21t.3 #13 for phase bob-cli-125.1.5 during landing. Reviewed SASE Full CI 51102059476 job 157811725514 at 79afbf2898. The nested collection exited 3 in coverage.save with SQLITE_ERROR no such table meta on repo/.coverage.runnervmee2he.pid55865.XNRQx4Tx. On 03b6b8beb7 tests/test_run_pytest_shards.py:368–450 still sends the same cwd and inherited coverage location to four concurrent collectors. Please isolate coverage output per collector and verify the original set and partition assertions. 1ff351e809 addressed a different problem and the 3.12 merge now passed. This continues to block qualification on sase-1zz.6.4.2. No duplicate task filed.
+
 ## Agents
 
 | Agent | Bead | Commits |
@@ -45,10 +51,12 @@ A Bob Mac Capture gate answers in about 17 minutes instead of 35, bob-cli pushes
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-121.land--1][1] | Check whether the watcher's rate-limit handling belongs to this active epic | 1 |
-| read-by | [agent:bob-cli-125.1.2--2][2] | Check how the epic treats lost runners and rerun evidence | 1 |
+| read-by | [agent:bob-cli-11y.land--3][1] | See whether CI queue/rate-limit trouble is already recorded | 1 |
+| read-by | [agent:bob-cli-121.land--1][2] | Check whether the watcher's rate-limit handling belongs to this active epic | 1 |
+| read-by | [agent:bob-cli-125.1.2--2][3] | Check how the epic treats lost runners and rerun evidence | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-121.land.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11y.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-121.land.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
 
 <!-- sase:referenced-by:end -->
