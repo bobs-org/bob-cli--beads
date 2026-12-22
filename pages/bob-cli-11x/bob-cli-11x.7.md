@@ -31,6 +31,8 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 
 [2026-12-22T03:06:47Z · bob-cli-11x.7--3] PROPOSED FOLLOW-UP: Mac SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix looks flaky on macOS CI. It was the only failure in bob-mac-capture master run 50949703964 attempt 1 (afc004b1): SaseLspStoreTests.swift:44 timedOut("sase menu") after 6.3 s. It passed in 0.3 s in this phase's gate run 50948720223 (base 9700d631), and afc004b1 only changes Pull-In links. Attempt 2 of the master run was already queued by someone else; its result says whether this is a flake or a regression from afc004b1.
 
+[2026-12-22T04:04:07Z · bob-cli-11x.7--4] Settles note #9: SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix is a flake, not a regression. Master run 50949703964 attempt 2 passed on the unchanged SHA afc004b1, and master run 50960960780 (39541229) is green. It timed out the same way (6.2 s) in this phase's gate run 50960201767.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.5](bob-cli-11x.5.md) ✓ · ⧖ 2026-12-21

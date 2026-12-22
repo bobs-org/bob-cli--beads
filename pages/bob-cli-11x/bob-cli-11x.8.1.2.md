@@ -24,7 +24,7 @@ targets: Give residents stable occurrences alongside top-level items. Resolve ad
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -37,3 +37,15 @@ targets: Give residents stable occurrences alongside top-level items. Resolve ad
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7b06d79`](https://github.com/bobs-org/bob-cli/commit/7b06d795069bcaabc84a9b6ff8fe1c79f5628325) | feat(capture): resolve draft references to and from project tasks | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 2026-12-21 22:28:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.8.1.2][1] | Check current notes and status before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md
+
+<!-- sase:referenced-by:end -->

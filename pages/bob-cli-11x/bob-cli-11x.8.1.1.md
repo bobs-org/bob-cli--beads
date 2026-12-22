@@ -44,7 +44,9 @@ owners: Keep the four relationship families on their first-level project task ro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-11x.8.1.2][2] | Need notes from the preceding phase | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md
 
 <!-- sase:referenced-by:end -->

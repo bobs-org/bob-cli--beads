@@ -13,7 +13,7 @@ links: Integrate resident edges with colon links, both project forms, moves, pro
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

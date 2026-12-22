@@ -54,7 +54,7 @@ flowchart TD
     n9["bob-cli-11x.8.1: Dependencies and relations on project-note task bullets [in_progress]"]
     n10["bob-cli-11x.8.1.1: Identify the project task that owns each modifier [closed]"]
     n11["bob-cli-11x.8.1.2: Resolve project rows in the shared draft graph [closed]"]
-    n12["bob-cli-11x.8.1.3: Stage project residents and write dependency edges [in_progress]"]
+    n12["bob-cli-11x.8.1.3: Stage project residents and write dependency edges [closed]"]
     n13["bob-cli-11x.8.1.4: Settle individual project links, offers and previews [in_progress]"]
     n14["bob-cli-11x.8.1.5: Apply project task relations and their label effects [in_progress]"]
     n15["bob-cli-11x.8.1.6: Complete project relationships and publish the contract [in_progress]"]
@@ -103,7 +103,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 0 |
@@ -122,6 +122,7 @@ flowchart TD
 | bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | [bob-cli-11x.6](bob-cli-11x.6.md) | 2026-12-21 18:40:04 EST |
 | bob-cli | [`e94d406`](https://github.com/bobs-org/bob-cli/commit/e94d406ed2f66b0663afafe7bad1e626d27499a5) | feat(capture): give project task rows their own relationship modifiers | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 2026-12-21 20:24:22 EST |
 | bob-cli | [`7b06d79`](https://github.com/bobs-org/bob-cli/commit/7b06d795069bcaabc84a9b6ff8fe1c79f5628325) | feat(capture): resolve draft references to and from project tasks | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 2026-12-21 22:28:45 EST |
+| bob-cli | [`9e69e91`](https://github.com/bobs-org/bob-cli/commit/9e69e910129d8934d9add11bb39b5d06537cda10) | feat(capture): write dependency edges for project task rows | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 2026-12-22 00:02:51 EST |
 
 <!-- sase:referenced-by:start -->
 
