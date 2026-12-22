@@ -10,3 +10,9 @@
 ## Description
 
 Obsidian and idle Mac Capture flag an over-limit Today plan, show the link excess and clear at the cap without changing navigation.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.land/README.md) | [bob-cli-129.1](bob-cli-129.1.md) | 0 |
