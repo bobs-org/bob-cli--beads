@@ -171,7 +171,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.1.land.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2 |
-| [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.land.md) | [bob-cli-11x](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.land.md) | [bob-cli-11x](README.md) | 2 |
 
 ## Commits
 
@@ -193,6 +193,7 @@ flowchart TD
 | bob-cli | [`2bd48e3`](https://github.com/bobs-org/bob-cli/commit/2bd48e365ecf257849a51ce817e213e47a4e6ee7) | feat(capture): name the task on each relationship line of a project | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2026-12-22 06:09:23 EST |
 | bob-cli--plans | [`bob-cli--plans@49007e4`](https://github.com/bobs-org/bob-cli--plans/commit/49007e489d99375315cc2f3c57f7aa8931ceb00e) | chore(plans): mark the project bullet relationships epic done | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2026-12-22 06:10:19 EST |
 | bob-cli | [`684995b`](https://github.com/bobs-org/bob-cli/commit/684995b7835dffde2ccf8b892f8430c10bdc365b) | fix(capture): close the remaining same-capture dependency gaps | [bob-cli-11x](README.md) | 2026-12-22 08:59:44 EST |
+| bob-mac-capture | [`bob-mac-capture@73bb5e6`](https://github.com/bobs-org/bob-mac-capture/commit/73bb5e6f0bb946e6af78f043ccc6ec8ee51bb463) | feat(capture): name the task that owns each relationship row of a project | [bob-cli-11x](README.md) | 2026-12-22 09:00:35 EST |
 
 <!-- sase:referenced-by:start -->
 
