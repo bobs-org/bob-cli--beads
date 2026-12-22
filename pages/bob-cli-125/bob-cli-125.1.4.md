@@ -42,7 +42,13 @@ Local on the same tree: cargo fmt, just lint and all three Linux lanes passed (1
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`8c433fe`](https://github.com/bobs-org/bob-cli/commit/8c433fe21706fd1b5aa35717a7b7e09be590222b) | ci: split tests by compiler memory and give macOS its own workflow | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 2026-12-22 05:02:56 EST |
 
 <!-- sase:referenced-by:start -->
 

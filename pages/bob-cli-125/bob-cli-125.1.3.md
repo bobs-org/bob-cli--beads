@@ -57,7 +57,9 @@ PROPOSED FOLLOW-UP: when two or more jobs miss a runner, macos-ci-check reruns t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-121.land--1][1] | Its notes mention both macos-ci-check and rate limits | 1 |
+| read-by | [agent:bob-cli-125.1.3--3][2] | Continue the mac-lanes phase: acceptance rule and notes so far | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-121.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md
 
 <!-- sase:referenced-by:end -->
