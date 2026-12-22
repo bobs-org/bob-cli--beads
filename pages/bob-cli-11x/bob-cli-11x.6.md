@@ -34,3 +34,15 @@ forward-edges: add Pass 2 for forward edges, defer Pomodoro links for forward-bl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | [bob-cli-11x.6](bob-cli-11x.6.md) | 2026-12-21 18:40:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.6--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.6.md
+
+<!-- sase:referenced-by:end -->

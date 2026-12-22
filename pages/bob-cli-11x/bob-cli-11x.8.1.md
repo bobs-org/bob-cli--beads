@@ -10,3 +10,9 @@
 ## Description
 
 Project tasks can depend on, block or relate to vault tasks and tasks in the same capture. The picker, parse result, preview and atomic write agree on the exact task, and blocked residents stay out of today's Pomodoros.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 0 |

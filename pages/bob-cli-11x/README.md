@@ -51,6 +51,13 @@ flowchart TD
     n6["bob-cli-11x.6: Forward draft edges, link deferral, and user docs [closed]"]
     n7["bob-cli-11x.7: Mac In this capture picker, single-undo splice, spans, previews [in_progress]"]
     n8["bob-cli-11x.8: Project-note bullet dependency parity [in_progress]"]
+    n9["bob-cli-11x.8.1: Dependencies and relations on project-note task bullets [in_progress]"]
+    n10["bob-cli-11x.8.1.1: Identify the project task that owns each modifier [closed]"]
+    n11["bob-cli-11x.8.1.2: Resolve project rows in the shared draft graph [in_progress]"]
+    n12["bob-cli-11x.8.1.3: Stage project residents and write dependency edges [in_progress]"]
+    n13["bob-cli-11x.8.1.4: Settle individual project links, offers and previews [in_progress]"]
+    n14["bob-cli-11x.8.1.5: Apply project task relations and their label effects [in_progress]"]
+    n15["bob-cli-11x.8.1.6: Complete project relationships and publish the contract [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -59,6 +66,13 @@ flowchart TD
     n0 --> n6
     n0 --> n7
     n0 --> n8
+    n8 --> n9
+    n9 --> n10
+    n9 --> n11
+    n9 --> n12
+    n9 --> n13
+    n9 --> n14
+    n9 --> n15
     n1 -.-> n3
     n2 -.-> n4
     n3 -.-> n4
@@ -68,6 +82,11 @@ flowchart TD
     n5 -.-> n8
     n6 -.-> n7
     n6 -.-> n8
+    n10 -.-> n11
+    n11 -.-> n12
+    n12 -.-> n13
+    n13 -.-> n14
+    n14 -.-> n15
 ```
 
 ## Agents
@@ -80,8 +99,15 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md) | [bob-cli-11x.4](bob-cli-11x.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.6.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.7/README.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8/README.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.7.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.land/README.md) | [bob-cli-11x](README.md) | 0 |
 
 ## Commits
@@ -94,6 +120,7 @@ flowchart TD
 | bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | [bob-cli-11x.5](bob-cli-11x.5.md) | 2026-12-21 16:13:17 EST |
 | bob-cli | [`9921b5d`](https://github.com/bobs-org/bob-cli/commit/9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86) | feat(capture)!: resolve backward draft edges in batch planner | [bob-cli-11x.4](bob-cli-11x.4.md) | 2026-12-21 17:13:18 EST |
 | bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | [bob-cli-11x.6](bob-cli-11x.6.md) | 2026-12-21 18:40:04 EST |
+| bob-cli | [`e94d406`](https://github.com/bobs-org/bob-cli/commit/e94d406ed2f66b0663afafe7bad1e626d27499a5) | feat(capture): give project task rows their own relationship modifiers | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 2026-12-21 20:24:22 EST |
 
 <!-- sase:referenced-by:start -->
 

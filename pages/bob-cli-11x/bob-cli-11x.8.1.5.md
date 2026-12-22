@@ -15,3 +15,9 @@ relations: Apply vault and local ~ and ~~ through the relation pipeline for each
 
 - **Depends on:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 0 |

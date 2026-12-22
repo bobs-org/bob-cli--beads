@@ -15,3 +15,9 @@ dependencies: Reserve and mint resident IDs, register staged identities, and exe
 
 - **Depends on:** [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 0 |
