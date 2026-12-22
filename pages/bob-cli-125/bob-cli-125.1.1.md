@@ -29,7 +29,7 @@ green: get the package under the cap and fix the failing macOS fixtures, agent t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-125.1.4](bob-cli-125.1.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-125.1.4](bob-cli-125.1.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

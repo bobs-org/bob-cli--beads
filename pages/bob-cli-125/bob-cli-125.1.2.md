@@ -36,17 +36,30 @@ After fast-forwarding to bob-cli 9e69e910 and Mac ddd17efb: both file pairs iden
 ## Dependencies
 
 - **Blocks:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-125.1.4](bob-cli-125.1.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-125.1.4](bob-cli-125.1.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a82ee82`](https://github.com/bobs-org/bob-cli/commit/a82ee82e92d4a1ae0f9f7eae9978e09faaf4e011) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:41:52 EST |
-| bob-mac-capture | [`bob-mac-capture@19affd8`](https://github.com/bobs-org/bob-mac-capture/commit/19affd8102d726a61687ee803eec63db3f87ee2a) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:42:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11y.land][1] | Need the child scope: runner cancellation retries | 1 |
+| read-by | [agent:bob-cli-125.1.2--2][2] | Finish this phase: check acceptance criteria and notes before landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11y.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
+
+<!-- sase:referenced-by:end -->
