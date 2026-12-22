@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-12a
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12a` · **Size:** large
 **Created:** 2026-12-21 21:28:14 EST
 
 ## Description
@@ -42,5 +42,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12a: Start downloading bob-cli mac package from CI when the `just install` command is run! [open]"]
+    n0["bob-cli-12a: Start downloading bob-cli mac package from CI when the `just install` command is run! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-12a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12a.md) | [bob-cli-12a](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`7195231`](https://github.com/bobs-org/bob-cli/commit/7195231df05a7171b3b90e52537e526ac7ec73a3) | feat(install): download CI-built bob on Apple silicon Macs | [bob-cli-12a](README.md) | 2026-12-21 23:23:20 EST |
