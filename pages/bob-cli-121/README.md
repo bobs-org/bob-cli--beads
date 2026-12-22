@@ -82,7 +82,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-121.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.1.md) | [bob-cli-121.1](bob-cli-121.1.md) | 3 |
 | [bbugyi200.apollo.bob-cli-121.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.2.md) | [bob-cli-121.2](bob-cli-121.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-121.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.land.md) | [bob-cli-121](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-121.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.land.md) | [bob-cli-121](README.md) | 2 |
 
 ## Commits
 
@@ -93,3 +93,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@7d2ea54`](https://github.com/bobs-org/bob-mac-capture/commit/7d2ea54a59940bdf7c267e17e48388451f1c579b) | test(capture): align closed-scope picker empty states | [bob-cli-121.1](bob-cli-121.1.md) | 2026-12-21 17:44:09 EST |
 | bob-mac-capture | [`bob-mac-capture@3954122`](https://github.com/bobs-org/bob-mac-capture/commit/39541229a9072f3c8f73c6925feb337e6d0a48aa) | feat(capture): hold Option to peek behind the panel | [bob-cli-121.2](bob-cli-121.2.md) | 2026-12-21 22:12:28 EST |
 | bob-mac-capture | [`bob-mac-capture@9b1d49c`](https://github.com/bobs-org/bob-mac-capture/commit/9b1d49c85a0c8a59fb0a59899624743d0ef382fc) | fix(capture): separate the text wells from the frost | [bob-cli-121](README.md) | 2026-12-22 02:27:28 EST |
+| bob-cli--plans | [`bob-cli--plans@e7134ee`](https://github.com/bobs-org/bob-cli--plans/commit/e7134ee489d539b27de760040770ee5c7d90cb91) | chore(plans): mark capture\_panel\_see\_through\_1 done | [bob-cli-121](README.md) | 2026-12-22 02:27:56 EST |
