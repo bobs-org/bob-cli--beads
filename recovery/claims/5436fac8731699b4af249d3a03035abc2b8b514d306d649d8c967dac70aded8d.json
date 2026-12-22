@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "project_id": "gh_bobs-org__bob-cli",
+  "epic_id": "bob-cli-129.1",
+  "close_token": "bob-cli-129.1.4:bob-cli-129.1:000047:issue_closed:bob-cli-129.1.4:8772e24bfe7dafa4ed70b53b0db68aa75e29d6dd0ac565243dbb412170d2f767",
+  "owner_machine": "athena",
+  "proc_id": "epic-recovery-5436fac8731699b4af249d3a03035abc2b8b514d306d649d8c967dac70aded8d",
+  "request_fingerprint": "epic-recovery:5436fac8731699b4af249d3a03035abc2b8b514d306d649d8c967dac70aded8d",
+  "activation_generation": 1,
+  "created_at": "2026-12-22T17:59:17Z"
+}
