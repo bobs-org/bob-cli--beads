@@ -15,12 +15,12 @@ In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [bob-cli-13o.2](bob-cli-13o.2.md) | Add the guarded snipstop publish command | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [bob-cli-13o.3](bob-cli-13o.3.md) | Install the new snipstop on athena, apollo, and the Mac | ◐ in_progress | small | 2026-12-22 | 0 | 0 |
-| [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [bob-cli-13o.5](bob-cli-13o.5.md) | The New snippet card, Control-G T, receipts, and publishing | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [bob-cli-13o.6](bob-cli-13o.6.md) | Edit an existing snippet, create from the picker, docs, and acceptance | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.2](bob-cli-13o.2.md) | Add the guarded snipstop publish command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.3](bob-cli-13o.3.md) | Install the new snipstop on athena, apollo, and the Mac | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.5](bob-cli-13o.5.md) | The New snippet card, Control-G T, receipts, and publishing | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.6](bob-cli-13o.6.md) | Edit an existing snippet, create from the picker, docs, and acceptance | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 
 ## Lineage
 
@@ -46,3 +46,15 @@ flowchart TD
     n4 -.-> n5
     n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13o.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.1.md) | [bob-cli-13o.1](bob-cli-13o.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.2/README.md) | [bob-cli-13o.2](bob-cli-13o.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.3/README.md) | [bob-cli-13o.3](bob-cli-13o.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.4/README.md) | [bob-cli-13o.4](bob-cli-13o.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.5/README.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.6/README.md) | [bob-cli-13o.6](bob-cli-13o.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.land/README.md) | [bob-cli-13o](README.md) | 0 |

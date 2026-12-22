@@ -15,3 +15,9 @@ mac-edit-and-picker: in bob-mac-capture, add Command-E editing, the picker's cre
 
 - **Depends on:** [bob-cli-13o.3](bob-cli-13o.3.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13o.5](bob-cli-13o.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13o.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.6/README.md) | [bob-cli-13o.6](bob-cli-13o.6.md) | 0 |

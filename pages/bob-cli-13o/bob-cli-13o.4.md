@@ -15,3 +15,9 @@ mac-authoring-core: in bob-mac-capture, add the snipstop write client, reply mod
 
 - **Depends on:** [bob-cli-13o.2](bob-cli-13o.2.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13o.5](bob-cli-13o.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13o.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.4/README.md) | [bob-cli-13o.4](bob-cli-13o.4.md) | 0 |

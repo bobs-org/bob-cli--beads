@@ -15,3 +15,9 @@ mac-snippet-card: in bob-mac-capture, build the card and its keys, open it from 
 
 - **Depends on:** [bob-cli-13o.4](bob-cli-13o.4.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13o.6](bob-cli-13o.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.5/README.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 0 |

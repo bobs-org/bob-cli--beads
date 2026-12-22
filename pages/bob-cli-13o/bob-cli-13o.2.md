@@ -16,3 +16,9 @@ snipstop-publish: in the snipstop repo, add an idempotent publish command that c
 - **Depends on:** [bob-cli-13o.1](bob-cli-13o.1.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13o.3](bob-cli-13o.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13o.4](bob-cli-13o.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13o.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.2/README.md) | [bob-cli-13o.2](bob-cli-13o.2.md) | 0 |
