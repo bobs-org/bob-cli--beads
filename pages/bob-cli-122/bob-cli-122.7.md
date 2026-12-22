@@ -28,19 +28,13 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 - **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.3](bob-cli-122.3.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-122.8](bob-cli-122.8.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.8](bob-cli-122.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@659fa3d`](https://github.com/bbugyi200/dotfiles/commit/659fa3d5e0ed58512d8b176db262234f0df5fa66) | feat(bob): route #agent tasks to athena or apollo | [bob-cli-122.7](bob-cli-122.7.md) | 2026-12-21 21:03:32 EST |
+| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -50,10 +44,12 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 | --- | --- | --- | ---: |
 | read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 2 |
 | read-by | [agent:bob-cli-122.7][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.8--1][3] | How sase-bob was installed on each host, to repeat it for the fix | 1 |
+| read-by | [agent:bob-cli-122.9][4] | Check follow-ups already recorded by sibling phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1pl.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

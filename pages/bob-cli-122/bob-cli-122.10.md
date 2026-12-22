@@ -14,8 +14,8 @@ mac: render Bob's MACHINE menu, machine color, and typed chain, and read marker 
 ## Dependencies
 
 - **Blocks:** [bob-cli-122.11](bob-cli-122.11.md) ◐ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-122.6](bob-cli-122.6.md) ◐ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-122.8](bob-cli-122.8.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.6](bob-cli-122.6.md) ✓ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.8](bob-cli-122.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

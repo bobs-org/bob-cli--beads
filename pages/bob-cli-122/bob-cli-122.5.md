@@ -20,7 +20,7 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 ## Dependencies
 
 - **Depends on:** [bob-cli-122.1](bob-cli-122.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-122.6](bob-cli-122.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.6](bob-cli-122.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -43,9 +43,11 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 | read-by | [agent:bob-cli-122.5][1] | Need the phase scope, notes, and design file before continuing prior work | 1 |
 | read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
 | read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-129.1.1][4] | Check whether the docs-check baseline failure is already tracked | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -31,6 +31,8 @@ Bryan can address a Bob `#agent` task to athena or apollo while capturing it, ex
 
 [2026-12-22T01:37:22Z · bob-cli-124--review] DISCOVERED ISSUE: While reviewing current bead bob-cli-124 at e94d406e, I found that docs/capture.md:9211 still says capture-parse and capture-complete report revision 53. Phase bob-cli-122.5 (ebf4c6ef) raised GRAMMAR_REVISION to 54 in src/native/capture_language/mod.rs. Both commands use that constant, and docs/reference/compatibility.md and docs/reference/json-capture.md already say 54. Please align the current-version sentence while retaining the historical explanation of 53.
 
+[2026-12-22T04:18:42Z · bob-cli-121.land] DISCOVERED ISSUE: bob-cli-121.1 #4 and bob-cli-121.2 #4 reproduced at bob-cli 59e2e9850 + bob-plugins 58aabc22. just docs-check fails at 6029/6000 on docs/reference/plugins/bob-ledger-tools.md. bob_docs.markdown.count_words gives 5993 at f2efd950 and 6029 from d838d338 (122.4), unchanged through ab73836a (122.9). Please keep the machine guidance and return the reference below cap during landing. Corroborated broader headroom task bob-cli-zb.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -42,9 +44,9 @@ Bryan can address a Bob `#agent` task to athena or apollo while capturing it, ex
 | [bob-cli-122.3](bob-cli-122.3.md) | Make sase-bob work only on its own machine's tasks | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.4](bob-cli-122.4.md) | Keep and show the machine in Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.5](bob-cli-122.5.md) | Accept a machine in the capture recipe marker | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-122.6](bob-cli-122.6.md) | Offer the machine menu while typing | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
-| [bob-cli-122.7](bob-cli-122.7.md) | Install everywhere and turn on routing | ✓ closed | small | 2026-12-21 | 1 | 1 |
-| [bob-cli-122.8](bob-cli-122.8.md) | Prove one task runs on apollo | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.6](bob-cli-122.6.md) | Offer the machine menu while typing | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-122.7](bob-cli-122.7.md) | Install everywhere and turn on routing | ✓ closed | small | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.8](bob-cli-122.8.md) | Prove one task runs on apollo | ✓ closed | small | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.9](bob-cli-122.9.md) | Follow and answer apollo runs from Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
@@ -59,9 +61,9 @@ flowchart TD
     n5["bob-cli-122.3: Make sase-bob work only on its own machine's tasks [closed]"]
     n6["bob-cli-122.4: Keep and show the machine in Obsidian [closed]"]
     n7["bob-cli-122.5: Accept a machine in the capture recipe marker [closed]"]
-    n8["bob-cli-122.6: Offer the machine menu while typing [in_progress]"]
+    n8["bob-cli-122.6: Offer the machine menu while typing [closed]"]
     n9["bob-cli-122.7: Install everywhere and turn on routing [closed]"]
-    n10["bob-cli-122.8: Prove one task runs on apollo [in_progress]"]
+    n10["bob-cli-122.8: Prove one task runs on apollo [closed]"]
     n11["bob-cli-122.9: Follow and answer apollo runs from Obsidian [closed]"]
     n0 --> n1
     n0 --> n2
@@ -102,8 +104,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-122.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md) | [bob-cli-122.3](bob-cli-122.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.4/README.md) | [bob-cli-122.4](bob-cli-122.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-122.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md) | [bob-cli-122.6](bob-cli-122.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md) | [bob-cli-122.6](bob-cli-122.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.land/README.md) | [bob-cli-122](README.md) | 0 |
@@ -115,7 +117,7 @@ flowchart TD
 | bob-cli | [`f32d54b`](https://github.com/bobs-org/bob-cli/commit/f32d54b74c8842dbf7ee6ef928a7f78f5660d796) | feat(agents): parse and write named machines on SASE fences | [bob-cli-122.1](bob-cli-122.1.md) | 2026-12-21 17:22:37 EST |
 | bob-cli | [`203dbe4`](https://github.com/bobs-org/bob-cli/commit/203dbe4adeec8960dcab0a0b743235ee362c2cdd) | feat(agents)!: route requests by machine owner | [bob-cli-122.2](bob-cli-122.2.md) | 2026-12-21 18:02:41 EST |
 | bob-cli | [`ebf4c6e`](https://github.com/bobs-org/bob-cli/commit/ebf4c6ef6975070d640c4f3590bfd46a8cbe32df) | feat(capture)!: route SASE recipes to configured machines | [bob-cli-122.5](bob-cli-122.5.md) | 2026-12-21 20:00:51 EST |
-| chezmoi | [`chezmoi@659fa3d`](https://github.com/bbugyi200/dotfiles/commit/659fa3d5e0ed58512d8b176db262234f0df5fa66) | feat(bob): route #agent tasks to athena or apollo | [bob-cli-122.7](bob-cli-122.7.md) | 2026-12-21 21:03:32 EST |
+| bob-cli | [`f466f6f`](https://github.com/bobs-org/bob-cli/commit/f466f6f7c65ebf1308b1077c20825c379abed1ad) | feat(capture)!: offer the machine menu while typing | [bob-cli-122.6](bob-cli-122.6.md) | 2026-12-21 23:27:49 EST |
 
 <!-- sase:referenced-by:start -->
 
