@@ -13,7 +13,7 @@ settle: change the wait instructions agents read, measure the new times, and clo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-125.1.4](bob-cli-125.1.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

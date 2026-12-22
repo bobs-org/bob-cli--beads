@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-125.1](bob-cli-125.1.md) / bob-cli-125.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-125--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.md) · **Assignee:** `bob-cli-125.1.3` · **Size:** medium
-**Created:** 2026-12-21 21:02:48 EST
+**Created:** 2026-12-21 21:02:48 EST · **Closed:** 2026-12-22 06:56:22 EST
 **Plan:** [202612/shorter\_ci\_waits.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/shorter_ci_waits.md)
 
 ## Description
@@ -26,6 +26,13 @@ render-fixtures: exactly one artifact, 1,265 files, same names as old-workflow r
 Retries: the gate reran only package in run 50996405169 and kept both shards. In run 50987190319 only shard 2 was rerun; check reading a rerun shard is still to be shown (attempt 4 is queued).
 Rebased onto 7381c60f (no workflow overlap). check-scripts, actionlint and docs-check pass there. Still to do: fresh run 2 of 2 on the rebased files, /tmp/maclanes-bryan/verify3.sh, results in /tmp/maclanes-bryan/v3.
 
+[2026-12-22T11:56:22Z · bob-cli-125.1.3--3] Live check, third round. GREEN fresh run 2 of 2: run 51023408894, snapshot 60c9a556 on base 7381c60f. 6,994 tests discovered, 1,115 + 5,879 finished, each exactly once; 558 s and 625 s of test time (67 s apart, under the two-minute limit, so no rebalancing); the same 2 XCTest skips as run 1, both in shard 2.
+Job time (attempt 2): test (1/2) 16m16s (Build 6m17s, Test 9m35s), test (2/2) 18m39s (Build 7m31s, Test 10m42s), package 12m05s (scripts 1m50s, bundle 8m17s), check 13s. Queue time: 37m30s, 15m28s, 1m16s, 6s. Attempt 1: package had no runner for 36m25s and test (2/2) for 59m11s, both cancelled; test (1/2) queued 59m15s and passed in 15m56s. The gate took about 2h10m in total, nearly all of it waiting for Macs.
+Both shards linked refs-rank, capture-sase-lsp-bench, BobMacCapture and BobMacCaptureInstallHelper. Exactly one render-fixtures artifact, 1,265 files, same names as the old workflow.
+Partial reruns: run 50987190319 attempts 4 to 6 reran only shard 2 and kept shard 1 and package, but none got a Mac, so check never ran there. Instead only the Linux check job of run 51023408894 was rerun (attempt 3): it read both shard artifacts from attempt 2, passed, and replaced render-fixtures, leaving one. After attempt 3 of run 50987190319 the run held shard 1 from attempt 1 beside shard 2 from attempt 3. NOT shown end to end: one check job reading two shards from two different attempts.
+Moved onto 64eb0e17 (new Today-link tests, no CI files). The change is identical to the tested one; check-scripts, actionlint and docs-check pass there. The full Mac suite has not run on 64eb0e17 plus this change; the push to master will do that.
+PROPOSED FOLLOW-UP: when two or more jobs miss a runner, macos-ci-check reruns the whole workflow. In run 51023408894 that repeated the green shard 1 (16 more Mac minutes, and 37 minutes more queueing). `gh run rerun --failed` did select cancelled jobs with no runner and kept green ones in run 50987190319 (attempts 2, 3, 5 and 6), which the plan was unsure about, so the gate could use it for several misses. Same script in bob-cli.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-125.1.2](bob-cli-125.1.2.md) ✓ · ⧖ 2026-12-21
@@ -35,7 +42,13 @@ Rebased onto 7381c60f (no workflow overlap). check-scripts, actionlint and docs-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@4a612e4`](https://github.com/bobs-org/bob-mac-capture/commit/4a612e40b0c7216d780d1412db02f30f7ad7d6d2) | ci: run the Mac tests in two shards beside the package checks | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 2026-12-22 06:56:54 EST |
 
 <!-- sase:referenced-by:start -->
 

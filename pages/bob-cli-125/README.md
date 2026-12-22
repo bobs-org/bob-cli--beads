@@ -53,7 +53,7 @@ flowchart TD
     n1["bob-cli-125.1: Cut the time agents spend waiting on CI [in_progress]"]
     n2["bob-cli-125.1.1: Make bob-cli CI able to pass again [closed]"]
     n3["bob-cli-125.1.2: Teach macos-ci-check to retry dead runners and reuse green trees [closed]"]
-    n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [in_progress]"]
+    n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [closed]"]
     n5["bob-cli-125.1.4: Split bob-cli CI by compiler memory and give macOS its own lane [closed]"]
     n6["bob-cli-125.1.5: Shorten SASE Full CI and clarify when a manual run counts [closed]"]
     n7["bob-cli-125.1.6: Update the agent rules and record before and after times [in_progress]"]
@@ -77,9 +77,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-125](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.md) | [bob-cli-125](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.1.md) | [bob-cli-125.1.1](bob-cli-125.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.5.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.6/README.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 0 |
@@ -90,4 +90,5 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`6ba5590`](https://github.com/bobs-org/bob-cli/commit/6ba5590ddb27f0965583c35277c5eea53cea3e01) | fix: repair CI and report a target's machine in capture dry runs | [bob-cli-125.1.1](bob-cli-125.1.1.md) | 2026-12-21 21:43:03 EST |
 | bob-cli | [`a82ee82`](https://github.com/bobs-org/bob-cli/commit/a82ee82e92d4a1ae0f9f7eae9978e09faaf4e011) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:41:52 EST |
-| bob-cli | [`8c433fe`](https://github.com/bobs-org/bob-cli/commit/8c433fe21706fd1b5aa35717a7b7e09be590222b) | ci: split tests by compiler memory and give macOS its own workflow | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 2026-12-22 05:02:56 EST |
+| bob-mac-capture | [`bob-mac-capture@19affd8`](https://github.com/bobs-org/bob-mac-capture/commit/19affd8102d726a61687ee803eec63db3f87ee2a) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:42:29 EST |
+| bob-mac-capture | [`bob-mac-capture@4a612e4`](https://github.com/bobs-org/bob-mac-capture/commit/4a612e40b0c7216d780d1412db02f30f7ad7d6d2) | ci: run the Mac tests in two shards beside the package checks | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 2026-12-22 06:56:54 EST |
