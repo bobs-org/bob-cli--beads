@@ -13,7 +13,7 @@ relations: Apply vault and local ~ and ~~ through the relation pipeline for each
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

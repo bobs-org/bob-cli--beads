@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/same_capture_dependencies.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md
 
@@ -35,7 +35,7 @@ One bulk capture can wire dependencies and relations between the tasks it create
 | [bob-cli-11x.4](bob-cli-11x.4.md) | Execute backward draft edges | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ◐ in_progress | large | 2026-12-21 | 1 | 0 |
 
 ## Lineage
@@ -55,7 +55,7 @@ flowchart TD
     n10["bob-cli-11x.8.1.1: Identify the project task that owns each modifier [closed]"]
     n11["bob-cli-11x.8.1.2: Resolve project rows in the shared draft graph [closed]"]
     n12["bob-cli-11x.8.1.3: Stage project residents and write dependency edges [closed]"]
-    n13["bob-cli-11x.8.1.4: Settle individual project links, offers and previews [in_progress]"]
+    n13["bob-cli-11x.8.1.4: Settle individual project links, offers and previews [closed]"]
     n14["bob-cli-11x.8.1.5: Apply project task relations and their label effects [in_progress]"]
     n15["bob-cli-11x.8.1.6: Complete project relationships and publish the contract [in_progress]"]
     n0 --> n1
@@ -99,12 +99,12 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md) | [bob-cli-11x.4](bob-cli-11x.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.5/README.md) | [bob-cli-11x.5](bob-cli-11x.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.6.md) | [bob-cli-11x.6](bob-cli-11x.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.7.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.7.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.md) | [bob-cli-11x.8](bob-cli-11x.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-11x.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-11x.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.8.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.8.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 0 |
@@ -120,7 +120,10 @@ flowchart TD
 | bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | [bob-cli-11x.5](bob-cli-11x.5.md) | 2026-12-21 16:13:17 EST |
 | bob-cli | [`9921b5d`](https://github.com/bobs-org/bob-cli/commit/9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86) | feat(capture)!: resolve backward draft edges in batch planner | [bob-cli-11x.4](bob-cli-11x.4.md) | 2026-12-21 17:13:18 EST |
 | bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | [bob-cli-11x.6](bob-cli-11x.6.md) | 2026-12-21 18:40:04 EST |
-| bob-mac-capture | [`bob-mac-capture@5fbaf5f`](https://github.com/bobs-org/bob-mac-capture/commit/5fbaf5fe37e39fdbc462655ebf8260d7f4c6d17a) | feat(capture): add In this capture picker rows for draft dependencies | [bob-cli-11x.7](bob-cli-11x.7.md) | 2026-12-22 00:57:27 EST |
+| bob-cli | [`e94d406`](https://github.com/bobs-org/bob-cli/commit/e94d406ed2f66b0663afafe7bad1e626d27499a5) | feat(capture): give project task rows their own relationship modifiers | [bob-cli-11x.8.1.1](bob-cli-11x.8.1.1.md) | 2026-12-21 20:24:22 EST |
+| bob-cli | [`7b06d79`](https://github.com/bobs-org/bob-cli/commit/7b06d795069bcaabc84a9b6ff8fe1c79f5628325) | feat(capture): resolve draft references to and from project tasks | [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) | 2026-12-21 22:28:45 EST |
+| bob-cli | [`9e69e91`](https://github.com/bobs-org/bob-cli/commit/9e69e910129d8934d9add11bb39b5d06537cda10) | feat(capture): write dependency edges for project task rows | [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) | 2026-12-22 00:02:51 EST |
+| bob-cli | [`d160f5b`](https://github.com/bobs-org/bob-cli/commit/d160f5b6914fc8b73d288a4c9b593a07ce520031) | feat(capture): settle links and offers of project task rows | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 2026-12-22 01:32:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -131,9 +134,11 @@ flowchart TD
 | read-by | [agent:bob-cli-11x.3][1] | Need parent epic phases, decisions, and what earlier phases landed | 1 |
 | read-by | [agent:bob-cli-11x.4][2] | epic context for backward edges | 1 |
 | read-by | [agent:bob-cli-11x.8.1.1][3] | Need epic decisions | 1 |
+| read-by | [agent:bob-cli-11y.land][4] | Check whether draft rows are specified for the Closed scope | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11y.land/README.md
 
 <!-- sase:referenced-by:end -->
