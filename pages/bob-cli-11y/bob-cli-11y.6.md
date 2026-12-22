@@ -44,8 +44,10 @@ mac-scope-presentation: Closed / Open copy and Done / Cancelled badges, the ambe
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.6--2][1] | Confirm bob-cli-11y.6 closed and parent epic still open | 2 |
 | read-by | [agent:bob-cli-11y.8][2] | Sibling phase outcomes for the docs sweep | 1 |
+| read-by | [agent:bob-cli-11y.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md
 
 <!-- sase:referenced-by:end -->

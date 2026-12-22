@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_picker_closed_scope.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md
 
@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 3 |
-| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md) | [bob-cli-11y](README.md) | 2 |
 
 ## Commits
 
@@ -121,6 +121,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@ddd17ef`](https://github.com/bobs-org/bob-mac-capture/commit/ddd17efbf0d6f3ccd7e610b008cdeb41d1bcfbab) | docs(pickers): match the shipped Open and Closed task scope | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:55 EST |
 | bob-plugins | [`bob-plugins@5b6fb99`](https://github.com/bobs-org/bob-plugins/commit/5b6fb996d7e6745b23820d9690f4b3679d13de74) | docs(task-picker): reconcile scope docs and restore page budgets | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:40:34 EST |
 | bob-cli | [`71bbc36`](https://github.com/bobs-org/bob-cli/commit/71bbc36b27a6feebc6663f7d2c423fce9b6b80c8) | fix(capture-complete): keep draft tasks out of Closed task lists | [bob-cli-11y](README.md) | 2026-12-22 01:26:21 EST |
+| bob-plugins | [`bob-plugins@ad1e61d`](https://github.com/bobs-org/bob-plugins/commit/ad1e61d73aa181ce7d454413aa997c50c5087565) | fix(task-picker): make the (( scope chrome clickable and name read-only archives on a Linked from miss | [bob-cli-11y](README.md) | 2026-12-22 09:43:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -130,11 +131,13 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.6--2][1] | Confirm parent epic bob-cli-11y was not closed | 1 |
 | read-by | [agent:bob-cli-11y.8][2] | Epic context, notes, and siblings | 1 |
-| read-by | [agent:bob-cli-12a--1][3] | Check whether the docs-check failures are resolved before reporting | 1 |
-| read-by | [agent:bob-cli-12a--code][3] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
+| read-by | [agent:bob-cli-11y.land][3] | Need the parent link | 2 |
+| read-by | [agent:bob-cli-12a--1][4] | Check whether the docs-check failures are resolved before reporting | 1 |
+| read-by | [agent:bob-cli-12a--code][4] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12a.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12a.md
 
 <!-- sase:referenced-by:end -->
