@@ -28,13 +28,19 @@ selector: Implement walkMode v9 and the cached red-only Today push in bob-plugin
 ## Dependencies
 
 - **Depends on:** [bob-cli-129.1.1](bob-cli-129.1.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-129.1.4](bob-cli-129.1.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-129.1.4](bob-cli-129.1.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@d4fd1e0`](https://github.com/bobs-org/bob-plugins/commit/d4fd1e04cfe1f2e4ae518c0bbe16cc7b466c0cff) | feat(walks): light the Today walk while the TODAY badge is red | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 2026-12-21 23:35:06 EST |
 
 <!-- sase:referenced-by:start -->
 

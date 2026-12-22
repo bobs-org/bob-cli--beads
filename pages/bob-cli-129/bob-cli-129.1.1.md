@@ -22,7 +22,7 @@ report: Share the saved TODAY budget projection across the walk report and idle 
 ## Dependencies
 
 - **Blocks:** [bob-cli-129.1.2](bob-cli-129.1.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-129.1.3](bob-cli-129.1.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-129.1.3](bob-cli-129.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
