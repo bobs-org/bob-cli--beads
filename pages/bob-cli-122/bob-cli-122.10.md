@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-122](README.md) / bob-cli-122.10
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.a1.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.a1.plan.md) · **Assignee:** `bob-cli-122.10` · **Size:** medium
-**Created:** 2026-12-21 16:10:21 EST
+**Created:** 2026-12-21 16:10:21 EST · **Closed:** 2026-12-22 06:23:46 EST
 **Plan:** [202612/agent\_machine\_routing.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md)
 
 ## Description
@@ -31,6 +31,10 @@ mac: render Bob's MACHINE menu, machine color, and typed chain, and read marker 
 
 [2026-12-22T09:03:09Z · bob-cli-122.10--2] Second CI gate GREEN (run 50999520398, tree on 5fbaf5fe): every required step passed, including Test, Bundle, Launch smoke test, Install and reinstall. Master then moved by one commit (9b1d49c8, well materials); merged cleanly, overlapping only CapturePanelView.swift and docs/capture-panel.md. Re-verified on that merged tree: core suite 3724 tests 0 failures and lint exit 0 on athena; Mac debug build, typecheck-tests, 35 hosted tests (SaseMachine, CapturePanelWellSurface, CapturePanelTranslucency) 0 failures; script tests and full docs-check green. Landing now as "feat(capture): choose a SASE machine from the capture panel". Remaining: exact-SHA macOS run green, then close.
 
+[2026-12-22T09:50:48Z · bob-cli-122.10--3] Landed as bob-mac-capture a78a96f8 (on master). Its exact-SHA macOS run 51017730346 got no hosted runner: attempt 1 was cancelled after 42 min queued with zero steps run ("not acquired by Runner of type hosted", macOS capacity). No code was tested, so nothing failed. macos-ci-check would not retry it because master has since moved (7381c60f, 64eb0e17), so attempt 2 was requested by hand with gh run rerun --failed. Remaining: attempt 2 green, then close.
+
+[2026-12-22T11:23:46Z · bob-cli-122.10--4] Exact-SHA macOS CI GREEN for bob-mac-capture a78a96f8f9266580e05a3094f2c71c65115854e8 "feat(capture): choose a SASE machine from the capture panel": ci.yml run 51017730346, attempt 2 (attempt 1 never got a hosted runner). Every required step passed: check scripts, format lint, build, test, bundle, plist and signature, launch smoke test, install and reinstall. Test step: 6968 tests, 0 failures, 2 skipped, including 22 SaseMachineHostedTests and 21 SaseMachineTests; the bob-cli-12h "sase menu" flake passed. The next master commit, 7381c60f (run 51018535496), is green too. The commit is an ancestor of origin/master and no epic symbols are open. The full test run took 1107 s, about 93 s short of the 1200 s CI watchdog already noted on bob-cli-129.1.3. Follow-ups for the land agent are in notes 3-6. Not covered here: the live flow on both machines, which is bob-cli-122.11.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-122.11](bob-cli-122.11.md) ◐ · ⧖ 2026-12-21
@@ -41,13 +45,7 @@ mac: render Bob's MACHINE menu, machine color, and typed chain, and read marker 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-122.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.10.md) | [bob-cli-122.10](bob-cli-122.10.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@a78a96f`](https://github.com/bobs-org/bob-mac-capture/commit/a78a96f8f9266580e05a3094f2c71c65115854e8) | feat(capture): choose a SASE machine from the capture panel | [bob-cli-122.10](bob-cli-122.10.md) | 2026-12-22 04:04:48 EST |
+| [bbugyi200.apollo.bob-cli-122.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.10.md) | [bob-cli-122.10](bob-cli-122.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -55,12 +53,14 @@ mac: render Bob's MACHINE menu, machine color, and typed chain, and read marker 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.6][1] | See what the Mac phase needs from the completion contract | 1 |
-| read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
-| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.10--2][1] | Confirm landing requirements before committing the gated machine-menu work | 1 |
+| read-by | [agent:bob-cli-122.6][2] | See what the Mac phase needs from the completion contract | 1 |
+| read-by | [agent:bob-cli-122.7][3] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][4] | Check follow-ups already recorded by sibling phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.10.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

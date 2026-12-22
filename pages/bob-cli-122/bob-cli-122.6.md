@@ -27,7 +27,7 @@ completion: add the MACHINE menu with one-key names, stop %sa at the colon, and 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.5](bob-cli-122.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

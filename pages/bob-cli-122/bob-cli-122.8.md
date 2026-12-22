@@ -25,7 +25,7 @@ smoke: apply the config in order and follow a hand-typed apollo task from tag to
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.10](bob-cli-122.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.7](bob-cli-122.7.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
