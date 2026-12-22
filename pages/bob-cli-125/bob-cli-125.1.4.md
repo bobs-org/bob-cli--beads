@@ -58,8 +58,10 @@ Local on the same tree: cargo fmt, just lint and all three Linux lanes passed (1
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.2--2][1] | Is the exit 143 Linux shutdown already in this phase's scope and notes? | 1 |
 | read-by | [agent:bob-cli-125.1.4--3][2] | Finish the phase: check acceptance criteria and earlier notes on the release dry run | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][3] | Read phase notes on bob-mac-capture CI speed and prior CI wait beads | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

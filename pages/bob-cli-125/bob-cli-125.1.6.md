@@ -33,6 +33,11 @@ Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0
 
 [2026-12-22T17:28:58Z · bob-cli-125.1.6--1] Closed by explicit `sase stitch create -B close` after create_commit landed 3505ed06 ("docs(ci): record CI times before and after the job split"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-125.1.6` if more work remains.
 
+[2026-12-22T18:02:04Z · bob-cli-125.1.6--2] PROPOSED FOLLOW-UP: macos-ci-check reports a used-up GitHub API quota as a login failure and gives up. AUTH_MARKERS contains "http 403", so classify_gh_error returns "auth" for "HTTP 403: API rate limit exceeded", and gh_json then raises "gh is not authenticated for this repository; run gh auth login" without retrying. The marker dates from b8ca3744, before this epic; the script is identical in bob-cli and bob-mac-capture, and no test covers this case.
+Seen 2026-12-22: the --landed check of 5165cc58 (monitor 0td194q7nn1j) exited 2 after 20 minutes with over 3.5 hours of budget left. The login is valid: GraphQL calls work with the same token. At 18:01 UTC the core REST quota read 5000 of 5000 used, resetting at 18:04:52 UTC. The script hid GitHub's own message, so the rate limit at 17:49 is inferred from that. The bob-cli-125.1.6 monitor hit the same limit at 09:02 EST.
+Suggested fix, in both copies: test for "rate limit" before the auth markers, wait until the reset time within the total deadline, and print GitHub's message. The check also polls about every 10 seconds, so several agents waiting at once share one 5000-call quota; a slower poll would help.
+Result of the check: master CI for 5165cc58 (docs only) is UNVERIFIED. Run 51123375020 was still going at 18:01 UTC: test (1/2) running since 17:49, test (2/2) and package waiting for a runner. No failure reported. No new run was started.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ✓ · ⧖ 2026-12-21
@@ -52,3 +57,21 @@ Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0
 | bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
 | bob-cli | [`3505ed0`](https://github.com/bobs-org/bob-cli/commit/3505ed0691e68a55a5f0525df049001585b11106) | docs(ci): record CI times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:28:30 EST |
 | bob-mac-capture | [`bob-mac-capture@5165cc5`](https://github.com/bobs-org/bob-mac-capture/commit/5165cc580da9baff5f3447a3d9a9b3e063effe30) | docs(ci): record gate times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:29:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-125.1.6--1][1] | Need phase scope, notes and decisions to finish the numbers step | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][2] | Determine reasons for repeated Mac checks and the sampling window | 1 |
+| read-by | [agent:research.bob-cli-13a.cld][3] | Prior/ongoing CI wait work for bob-cli-13a | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][4] | Inspect exact notes #1-#4 on bob-cli-125.1 and stall details on bob-cli-12c.1.2 and bob-cli-125.1.6 | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
+
+<!-- sase:referenced-by:end -->

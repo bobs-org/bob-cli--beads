@@ -50,7 +50,9 @@ green: get the package under the cap and fix the failing macOS fixtures, agent t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-124--code][1] | Check that it already covers the CI failures seen on master | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][2] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-124.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

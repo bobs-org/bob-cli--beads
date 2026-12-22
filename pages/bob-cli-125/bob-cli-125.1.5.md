@@ -42,7 +42,9 @@ For the land agent (hosted verification still to do): after the SASE commit is o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.5--code][1] | Confirm the close and notes landed | 3 |
+| read-by | [agent:research.bob-cli-13a.gem][2] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

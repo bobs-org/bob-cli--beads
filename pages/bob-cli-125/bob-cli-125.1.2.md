@@ -59,8 +59,10 @@ After fast-forwarding to bob-cli 9e69e910 and Mac ddd17efb: both file pairs iden
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.land][1] | Need the child scope: runner cancellation retries | 1 |
 | read-by | [agent:bob-cli-125.1.2--2][2] | Finish this phase: check acceptance criteria and notes before landing | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][3] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11y.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

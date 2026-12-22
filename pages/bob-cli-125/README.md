@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-125
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-125` · **Size:** large
-**Created:** 2026-12-21 20:17:23 EST
+**Created:** 2026-12-21 20:17:23 EST · **Closed:** 2026-12-22 14:16:29 EST
 
 ## Description
 
@@ -49,8 +49,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-125: Fix CI somehow so these agents stop waiting so long! [in_progress]"]
-    n1["bob-cli-125.1: Cut the time agents spend waiting on CI [in_progress]"]
+    n0["bob-cli-125: Fix CI somehow so these agents stop waiting so long! [closed]"]
+    n1["bob-cli-125.1: Cut the time agents spend waiting on CI [closed]"]
     n2["bob-cli-125.1.1: Make bob-cli CI able to pass again [closed]"]
     n3["bob-cli-125.1.2: Teach macos-ci-check to retry dead runners and reuse green trees [closed]"]
     n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [closed]"]
@@ -97,3 +97,15 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
 | bob-cli | [`3505ed0`](https://github.com/bobs-org/bob-cli/commit/3505ed0691e68a55a5f0525df049001585b11106) | docs(ci): record CI times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:28:30 EST |
 | bob-mac-capture | [`bob-mac-capture@5165cc5`](https://github.com/bobs-org/bob-mac-capture/commit/5165cc580da9baff5f3447a3d9a9b3e063effe30) | docs(ci): record gate times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:29:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-13a.cld][1] | Prior/ongoing CI wait work for bob-cli-13a | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+
+<!-- sase:referenced-by:end -->

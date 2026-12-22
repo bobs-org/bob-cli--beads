@@ -58,8 +58,14 @@ PROPOSED FOLLOW-UP: when two or more jobs miss a runner, macos-ci-check reruns t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-121.land--1][1] | Its notes mention both macos-ci-check and rate limits | 1 |
 | read-by | [agent:bob-cli-125.1.3--3][2] | Continue the mac-lanes phase: acceptance rule and notes so far | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][3] | Verify original CI changes, earlier test failures, and conflicts without relying on swarm reports | 1 |
+| read-by | [agent:research.bob-cli-13a.cld][4] | Prior/ongoing CI wait work for bob-cli-13a | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][5] | Read phase notes on bob-mac-capture CI speed and prior CI wait beads | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-121.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->
