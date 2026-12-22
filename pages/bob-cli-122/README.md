@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-122.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.land.md) | [bob-cli-122](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.land.md) | [bob-cli-122](README.md) | 2 |
 
 ## Commits
 
@@ -162,6 +162,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@a78a96f`](https://github.com/bobs-org/bob-mac-capture/commit/a78a96f8f9266580e05a3094f2c71c65115854e8) | feat(capture): choose a SASE machine from the capture panel | [bob-cli-122.10](bob-cli-122.10.md) | 2026-12-22 04:04:48 EST |
 | bob-cli | [`c633921`](https://github.com/bobs-org/bob-cli/commit/c6339215dc832482b0ffa163c7ce27a6b3c615c8) | docs(memory): define Agent Machine and retire part of the SASE capture record | [bob-cli-122.11](bob-cli-122.11.md) | 2026-12-22 06:43:08 EST |
 | bob-plugins | [`bob-plugins@38ee9ba`](https://github.com/bobs-org/bob-plugins/commit/38ee9bab7fcade890ae6659e62a6fdad7bb89a8c) | fix(bob-ledger-tools): restore line marks on every task anatomy row | [bob-cli-122](README.md) | 2026-12-22 13:48:16 EST |
+| bob-cli--plans | [`bob-cli--plans@6dc12af`](https://github.com/bobs-org/bob-cli--plans/commit/6dc12afe9b190b4a86f8023ed93540a5f02a3b6d) | chore(plans): mark the agent machine routing plan done | [bob-cli-122](README.md) | 2026-12-22 13:50:02 EST |
 
 <!-- sase:referenced-by:start -->
 
