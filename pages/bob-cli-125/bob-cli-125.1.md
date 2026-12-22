@@ -70,7 +70,13 @@ Workaround in use: BOB_MACOS_CI_POLL_SECONDS=60, which cuts status polling to a 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--plans | [`bob-cli--plans@b50ec43`](https://github.com/bobs-org/bob-cli--plans/commit/b50ec43ba59da1f9a919acee658c34c30ff79137) | docs(plans): mark shorter\_ci\_waits done | [bob-cli-125.1](bob-cli-125.1.md) | 2026-12-22 14:23:23 EST |
 
 <!-- sase:referenced-by:start -->
 
