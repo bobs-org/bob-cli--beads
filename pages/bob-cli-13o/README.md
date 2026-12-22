@@ -1,0 +1,48 @@
+# Bead: bob-cli-13o — Save a new Snipstop snippet from the capture panel
+
+[Bead Pages](../README.md) / bob-cli-13o
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-13n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-13n.plan.md) · **Assignee:** `bob-cli-13o.land`
+**Created:** 2026-12-22 15:37:31 EST
+**Plan:** [202612/capture\_new\_snippet\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_new_snippet_card.md)
+
+## Description
+
+In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and Return saves it as a Snipstop snippet that works on the next Tab. The chezmoi source is applied, committed, and pushed automatically, and nothing the card did not show is ever published.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.2](bob-cli-13o.2.md) | Add the guarded snipstop publish command | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.3](bob-cli-13o.3.md) | Install the new snipstop on athena, apollo, and the Mac | ◐ in_progress | small | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.5](bob-cli-13o.5.md) | The New snippet card, Control-G T, receipts, and publishing | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [bob-cli-13o.6](bob-cli-13o.6.md) | Edit an existing snippet, create from the picker, docs, and acceptance | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["bob-cli-13o: Save a new Snipstop snippet from the capture panel [in_progress]"]
+    n1["bob-cli-13o.1: Make snipstop add and edit safe for a GUI caller [in_progress]"]
+    n2["bob-cli-13o.2: Add the guarded snipstop publish command [in_progress]"]
+    n3["bob-cli-13o.3: Install the new snipstop on athena, apollo, and the Mac [in_progress]"]
+    n4["bob-cli-13o.4: Capture-side snipstop client, card state, and verified refresh [in_progress]"]
+    n5["bob-cli-13o.5: The New snippet card, Control-G T, receipts, and publishing [in_progress]"]
+    n6["bob-cli-13o.6: Edit an existing snippet, create from the picker, docs, and acceptance [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n1 -.-> n2
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n6
+    n4 -.-> n5
+    n5 -.-> n6
+```
