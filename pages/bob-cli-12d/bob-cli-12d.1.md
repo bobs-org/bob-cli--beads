@@ -1,0 +1,12 @@
+# Bead: bob-cli-12d.1 — Walk the tasks whose agents need you with \]a
+
+[Bead Pages](../README.md) / [bob-cli-12d](README.md) / bob-cli-12d.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-12d--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.md) · **Assignee:** `bob-cli-12d.1.land`
+**Created:** 2026-12-22 00:06:35 EST
+**Plan:** [202612/agent\_walk.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_walk.md)
+
+## Description
+
+Bryan sees how many agent-assigned tasks need an answer beside `a` in Obsidian and in idle Mac Capture, and steps through exactly those tasks with ]a / [a, most urgent first.
