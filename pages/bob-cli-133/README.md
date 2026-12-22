@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-133
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-133` · **Size:** large
 **Created:** 2026-12-22 11:20:20 EST
 
 ## Bob Task
@@ -39,5 +39,41 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-133: Add LSP completion for sase in the capture panel and in Obsidian. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a29e35ec0c.86ffadd26442f2a0&gt; [open]"]
+    n0["bob-cli-133: Add LSP completion for sase in the capture panel and in Obsidian. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a29e35ec0c.86ffadd26442f2a0&gt; [in_progress]"]
+    n1["bob-cli-133.1: Make SASE completion appear, hold still and accept correctly in Obsidian and Capture [in_progress]"]
+    n2["bob-cli-133.1.1: Fix sase-core completion after a directive value and quiet recipe prose [closed]"]
+    n3["bob-cli-133.1.2: Implement the shared completion contract in the Bob SASE plugin [in_progress]"]
+    n4["bob-cli-133.1.3: Redesign and verify the Obsidian recipe menu [in_progress]"]
+    n5["bob-cli-133.1.4: Open new task recipes ready to type [in_progress]"]
+    n6["bob-cli-133.1.5: Make CaptureCore completion decisions and edits reliable [in_progress]"]
+    n7["bob-cli-133.1.6: Connect Capture panel typing, key routing and menu to CaptureCore [in_progress]"]
+    n8["bob-cli-133.1.7: Prove both surfaces against the fixed server and reconcile docs [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n8
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n8
+    n6 -.-> n7
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-133](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.md) | [bob-cli-133](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.1/README.md) | [bob-cli-133.1.1](bob-cli-133.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md) | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.3/README.md) | [bob-cli-133.1.3](bob-cli-133.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.5/README.md) | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.6/README.md) | [bob-cli-133.1.6](bob-cli-133.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md) | [bob-cli-133.1.7](bob-cli-133.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.land/README.md) | [bob-cli-133.1](bob-cli-133.1.md) | 0 |

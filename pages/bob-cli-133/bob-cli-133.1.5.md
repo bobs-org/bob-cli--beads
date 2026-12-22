@@ -14,3 +14,9 @@ mac-core: In bob-mac-capture, add the shared fixture and pure decisions, edit va
 ## Dependencies
 
 - **Blocks:** [bob-cli-133.1.6](bob-cli-133.1.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-133.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.5/README.md) | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 0 |
