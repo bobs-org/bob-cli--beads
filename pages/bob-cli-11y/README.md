@@ -50,7 +50,7 @@ Every closed-capable Bob task picker in Obsidian and Mac Capture opens on open t
 | [bob-cli-11y.5](bob-cli-11y.5.md) | Strict ⌘X for ((, ~, ~~; silent merge deleted; scope bugs fixed | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.6](bob-cli-11y.6.md) | Unified copy, Closed capsule, and the session snapshot cache | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11y.7](bob-cli-11y.7.md) | Pull-In reason (( band: Open by default, ⌘X for Closed | ✓ closed | small | 2026-12-21 | 1 | 1 |
-| [bob-cli-11y.8](bob-cli-11y.8.md) | Cross-surface copy and docs reconciliation | ✓ closed | small | 2026-12-21 | 1 | 2 |
+| [bob-cli-11y.8](bob-cli-11y.8.md) | Cross-surface copy and docs reconciliation | ✓ closed | small | 2026-12-21 | 1 | 3 |
 
 ## Lineage
 
@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | [bob-cli-11y.5](bob-cli-11y.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 2 |
+| [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 3 |
 | [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | [bob-cli-11y](README.md) | 0 |
 
 ## Commits
@@ -112,6 +112,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@afc004b`](https://github.com/bobs-org/bob-mac-capture/commit/afc004b1a9ee7aacface52b496518b5bbbc3a25b) | feat(capture): scope Pull-In task links per token | [bob-cli-11y.7](bob-cli-11y.7.md) | 2026-12-21 20:59:39 EST |
 | bob-cli | [`9edcd7e`](https://github.com/bobs-org/bob-cli/commit/9edcd7e5e5bd79e7d06f8970afc630461db4ce65) | docs(capture): reconcile the task picker scope contract | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:11 EST |
 | bob-mac-capture | [`bob-mac-capture@ddd17ef`](https://github.com/bobs-org/bob-mac-capture/commit/ddd17efbf0d6f3ccd7e610b008cdeb41d1bcfbab) | docs(pickers): match the shipped Open and Closed task scope | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:39:55 EST |
+| bob-plugins | [`bob-plugins@5b6fb99`](https://github.com/bobs-org/bob-plugins/commit/5b6fb996d7e6745b23820d9690f4b3679d13de74) | docs(task-picker): reconcile scope docs and restore page budgets | [bob-cli-11y.8](bob-cli-11y.8.md) | 2026-12-21 23:40:34 EST |
 
 <!-- sase:referenced-by:start -->
 
