@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gmail_review_group.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gmail_review_group.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Email tasks that are due for review walk together in a GMAIL group, right after 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13d.1.1][1] | Need the parent epic notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -23,7 +23,7 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13d.1.2](bob-cli-13d.1.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13d.1.2](bob-cli-13d.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.3](bob-cli-13d.1.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ◐ · ⧖ 2026-12-22
 
@@ -38,3 +38,15 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`78ffda2`](https://github.com/bobs-org/bob-cli/commit/78ffda25fd1d548aa6214475d60ef2026c3049a3) | feat(freshness)!: walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.1](bob-cli-13d.1.1.md) | 2026-12-22 15:46:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13d.1.1][1] | Re-check phase notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+
+<!-- sase:referenced-by:end -->
