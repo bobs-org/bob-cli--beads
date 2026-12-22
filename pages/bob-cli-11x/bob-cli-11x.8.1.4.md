@@ -48,8 +48,10 @@ Not covered by CLI tests: the new JSON and human guard lines, because the public
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.3][1] | Need the boundary with the next phase | 1 |
 | read-by | [agent:bob-cli-11x.8.1.4][2] | Confirm the close | 3 |
+| read-by | [agent:bob-cli-11x.8.1.5][3] | Check the previous phase's handover notes before writing tests | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

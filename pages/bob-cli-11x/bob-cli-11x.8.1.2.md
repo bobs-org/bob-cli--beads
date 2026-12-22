@@ -46,8 +46,10 @@ targets: Give residents stable occurrences alongside top-level items. Resolve ad
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.2][1] | Check current notes and status before closing | 3 |
 | read-by | [agent:bob-cli-11x.8.1.3][2] | Confirm the docs drift is already tracked | 2 |
+| read-by | [agent:bob-cli-11x.8.1.5][3] | Sibling phase notes and boundaries for relations phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

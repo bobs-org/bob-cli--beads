@@ -30,7 +30,7 @@ relations: Apply vault and local ~ and ~~ through the relation pipeline for each
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -51,7 +51,9 @@ relations: Apply vault and local ~ and ~~ through the relation pipeline for each
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.4][1] | Next phase boundary | 1 |
+| read-by | [agent:bob-cli-11x.8.1.5][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -44,7 +44,13 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.7.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.7.md) | [bob-cli-11x.7](bob-cli-11x.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@5fbaf5f`](https://github.com/bobs-org/bob-mac-capture/commit/5fbaf5fe37e39fdbc462655ebf8260d7f4c6d17a) | feat(capture): add In this capture picker rows for draft dependencies | [bob-cli-11x.7](bob-cli-11x.7.md) | 2026-12-22 00:57:27 EST |
 
 <!-- sase:referenced-by:start -->
 
