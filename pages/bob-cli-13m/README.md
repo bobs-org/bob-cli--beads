@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13m` · **Size:** large
 **Created:** 2026-12-22 14:18:45 EST
 
 ## Bob Task
@@ -39,5 +39,47 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13m: Add support for `%c*` and `%c!` capture syntaxes! [open]"]
+    n0["bob-cli-13m: Add support for `%c*` and `%c!` capture syntaxes! [in_progress]"]
+    n1["bob-cli-13m.1: Capture clip modifiers: `%c!` files the clip, `%c*` expands it now [in_progress]"]
+    n2["bob-cli-13m.1.1: `%c!` saves clipboard text as a file [closed]"]
+    n3["bob-cli-13m.1.2: Save immutable clips outside the vault [in_progress]"]
+    n4["bob-cli-13m.1.3: `%c:&lt;name&gt;` reads a saved clip [in_progress]"]
+    n5["bob-cli-13m.1.4: `%c*` expands in the draft through capture-rewrite [in_progress]"]
+    n6["bob-cli-13m.1.5: Show saved clips and snippet contents in Mac Capture [in_progress]"]
+    n7["bob-cli-13m.1.6: Expand clips from the keyboard and menu [in_progress]"]
+    n8["bob-cli-13m.1.7: Record the clip modifier decision [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13m](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.md) | [bob-cli-13m](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.1/README.md) | [bob-cli-13m.1.1](bob-cli-13m.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md) | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md) | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md) | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.5/README.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.6/README.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md) | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`57785aa`](https://github.com/bobs-org/bob-cli/commit/57785aaea8cf697d4e4d23c81cf11fd395e2427a) | feat(capture): save clipboard text as a file with \`%c!\` | [bob-cli-13m.1.1](bob-cli-13m.1.1.md) | 2026-12-22 16:04:53 EST |

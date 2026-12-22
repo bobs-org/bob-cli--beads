@@ -15,3 +15,9 @@ expand-now: add the opt-in rewrite, bullet checks, menu row, timing tests and do
 
 - **Depends on:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md) | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 0 |

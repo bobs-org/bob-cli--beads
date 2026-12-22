@@ -15,3 +15,9 @@ mac-clips: handle star typing and menu picks, undo, queued keys and submit.
 
 - **Depends on:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.7](bob-cli-13m.1.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.6/README.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 0 |

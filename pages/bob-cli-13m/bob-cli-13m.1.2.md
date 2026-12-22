@@ -13,5 +13,11 @@ pin-store: share clip classification and build the private store with attachment
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13m.1.1](bob-cli-13m.1.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13m.1.1](bob-cli-13m.1.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md) | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 0 |
