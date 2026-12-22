@@ -7,6 +7,18 @@
 **Created:** 2026-12-22 15:37:31 EST
 **Plan:** [202612/capture\_new\_snippet\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_new_snippet_card.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_new_snippet_card.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_new_snippet_card.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and Return saves it as a Snipstop snippet that works on the next Tab. The chezmoi source is applied, committed, and pushed automatically, and nothing the card did not show is ever published.
@@ -15,7 +27,7 @@ In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ✓ closed | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13o.2](bob-cli-13o.2.md) | Add the guarded snipstop publish command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13o.3](bob-cli-13o.3.md) | Install the new snipstop on athena, apollo, and the Mac | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
 | [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -27,7 +39,7 @@ In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and
 ```mermaid
 flowchart TD
     n0["bob-cli-13o: Save a new Snipstop snippet from the capture panel [in_progress]"]
-    n1["bob-cli-13o.1: Make snipstop add and edit safe for a GUI caller [in_progress]"]
+    n1["bob-cli-13o.1: Make snipstop add and edit safe for a GUI caller [closed]"]
     n2["bob-cli-13o.2: Add the guarded snipstop publish command [in_progress]"]
     n3["bob-cli-13o.3: Install the new snipstop on athena, apollo, and the Mac [in_progress]"]
     n4["bob-cli-13o.4: Capture-side snipstop client, card state, and verified refresh [in_progress]"]
@@ -52,7 +64,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13o.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.1.md) | [bob-cli-13o.1](bob-cli-13o.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-13o.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.2/README.md) | [bob-cli-13o.2](bob-cli-13o.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.2.md) | [bob-cli-13o.2](bob-cli-13o.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.3/README.md) | [bob-cli-13o.3](bob-cli-13o.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.4/README.md) | [bob-cli-13o.4](bob-cli-13o.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.5/README.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 0 |
