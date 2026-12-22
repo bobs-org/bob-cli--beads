@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-123
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◎ claimed · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `1pl--code` · **Size:** large
 **Created:** 2026-12-21 19:00:43 EST
 
 ## Description
@@ -55,5 +55,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-123: Remove agent capacity constraint (configured to 12) in sase-bob! [open]"]
+    n0["bob-cli-123: Remove agent capacity constraint (configured to 12) in sase-bob! [claimed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.1pl](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1pl.md) | [bob-cli-123](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@eb8dc99`](https://github.com/bbugyi200/dotfiles/commit/eb8dc99a9220d1735151bf52650c8e6410490a4c) | feat(sase): stop holding approved launches for a daily cap or review backlog | [bob-cli-123](README.md) | 2026-12-21 19:30:38 EST |
