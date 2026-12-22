@@ -23,3 +23,15 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1pl.md
+
+<!-- sase:referenced-by:end -->

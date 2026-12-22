@@ -26,10 +26,4 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`ebf4c6e`](https://github.com/bobs-org/bob-cli/commit/ebf4c6ef6975070d640c4f3590bfd46a8cbe32df) | feat(capture)!: route SASE recipes to configured machines | [bob-cli-122.5](bob-cli-122.5.md) | 2026-12-21 20:00:51 EST |
+| [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 0 |

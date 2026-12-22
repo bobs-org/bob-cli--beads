@@ -22,13 +22,19 @@ ownership: report each request's owner in bob agents requests schema 3, limit di
 - **Depends on:** [bob-cli-122.1](bob-cli-122.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.3](bob-cli-122.3.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.7](bob-cli-122.7.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-122.9](bob-cli-122.9.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.9](bob-cli-122.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-122.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md) | [bob-cli-122.2](bob-cli-122.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md) | [bob-cli-122.2](bob-cli-122.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`203dbe4`](https://github.com/bobs-org/bob-cli/commit/203dbe4adeec8960dcab0a0b743235ee362c2cdd) | feat(agents)!: route requests by machine owner | [bob-cli-122.2](bob-cli-122.2.md) | 2026-12-21 18:02:41 EST |
 
 <!-- sase:referenced-by:start -->
 

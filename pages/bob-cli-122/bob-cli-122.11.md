@@ -14,7 +14,7 @@ acceptance: run the capture, re-address, swarm, gate, and sync-failure drills wi
 ## Dependencies
 
 - **Depends on:** [bob-cli-122.10](bob-cli-122.10.md) ◐ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-122.9](bob-cli-122.9.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.9](bob-cli-122.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
