@@ -38,3 +38,15 @@ Note: block_ids_in_markdown skips quote lines, so the check uses its own ID scan
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`083ec00`](https://github.com/bobs-org/bob-cli/commit/083ec0079dcb01c8d721cc7339a82701f1d67128) | feat(capture): warn when a typed block link finds nothing | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 2026-12-22 13:21:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-134.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md
+
+<!-- sase:referenced-by:end -->

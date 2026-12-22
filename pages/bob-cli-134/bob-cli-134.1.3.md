@@ -13,7 +13,7 @@ mac-picker: request draft rows for (( in Bob Mac Capture and render them as the 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-134.1.1](bob-cli-134.1.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-134.1.1](bob-cli-134.1.1.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-134.1.2](bob-cli-134.1.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
