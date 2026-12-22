@@ -55,7 +55,7 @@ flowchart TD
     n3["bob-cli-125.1.2: Teach macos-ci-check to retry dead runners and reuse green trees [in_progress]"]
     n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [in_progress]"]
     n5["bob-cli-125.1.4: Split bob-cli CI by compiler memory and give macOS its own lane [in_progress]"]
-    n6["bob-cli-125.1.5: Shorten SASE Full CI and clarify when a manual run counts [in_progress]"]
+    n6["bob-cli-125.1.5: Shorten SASE Full CI and clarify when a manual run counts [closed]"]
     n7["bob-cli-125.1.6: Update the agent rules and record before and after times [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.3/README.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.4/README.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.5/README.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.5.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.6/README.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 0 |
 

@@ -36,3 +36,15 @@ green: get the package under the cap and fix the failing macOS fixtures, agent t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6ba5590`](https://github.com/bobs-org/bob-cli/commit/6ba5590ddb27f0965583c35277c5eea53cea3e01) | fix: repair CI and report a target's machine in capture dry runs | [bob-cli-125.1.1](bob-cli-125.1.1.md) | 2026-12-21 21:43:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-124--code][1] | Check that it already covers the CI failures seen on master | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-124.md
+
+<!-- sase:referenced-by:end -->
