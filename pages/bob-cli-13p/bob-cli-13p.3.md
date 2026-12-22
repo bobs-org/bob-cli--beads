@@ -15,3 +15,9 @@ task-writes: reuse the TODO report and confirmation for task split, task restore
 
 - **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md) | [bob-cli-13p.3](bob-cli-13p.3.md) | 0 |

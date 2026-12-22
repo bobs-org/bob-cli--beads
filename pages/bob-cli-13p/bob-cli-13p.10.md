@@ -13,5 +13,11 @@ bridge: add the count and a request to address open TODOs to dispatched worker i
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.10/README.md) | [bob-cli-13p.10](bob-cli-13p.10.md) | 0 |

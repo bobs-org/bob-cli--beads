@@ -13,6 +13,12 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.5](bob-cli-13p.5.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 0 |

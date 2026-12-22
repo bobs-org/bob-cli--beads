@@ -13,7 +13,13 @@ gate: make bob capture refuse to newly arm a task that has TODOs until the previ
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.3](bob-cli-13p.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.9](bob-cli-13p.9.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md) | [bob-cli-13p.2](bob-cli-13p.2.md) | 0 |

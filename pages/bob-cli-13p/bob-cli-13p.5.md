@@ -15,3 +15,9 @@ links: add a cross-note count store and paint the count pill on prose task links
 
 - **Depends on:** [bob-cli-13p.4](bob-cli-13p.4.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md) | [bob-cli-13p.5](bob-cli-13p.5.md) | 0 |

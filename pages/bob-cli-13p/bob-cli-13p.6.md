@@ -16,3 +16,9 @@ card: add a reusable confirmation to Bob Navigation Hotkeys, guard Tags and Dele
 - **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.4](bob-cli-13p.4.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.7](bob-cli-13p.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13p.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | [bob-cli-13p.6](bob-cli-13p.6.md) | 0 |
