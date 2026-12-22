@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13l
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-13l.final` · **Size:** large
 **Created:** 2026-12-22 14:16:54 EST
 
 ## Bob Task
@@ -45,5 +45,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13l: Add support to tasks for TODOs! [open]"]
+    n0["bob-cli-13l: Add support to tasks for TODOs! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.research.bob-cli-13l.final](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13l.final/README.md) | [bob-cli-13l](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@6494bfb`](https://github.com/bobs-org/bob-cli--research/commit/6494bfbd000ee7f0762b76fc9140df865bac894f) | docs(research): consolidate task TODO marker design research for bob-cli-13l | [bob-cli-13l](README.md) | 2026-12-22 15:06:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-13l.cld][1] | Read research brief | 1 |
+| read-by | [agent:research.bob-cli-13l.grk][2] | Load the Bob task brief for task TODO support | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13l.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13l.grk/README.md
+
+<!-- sase:referenced-by:end -->
