@@ -43,10 +43,16 @@ Overlap: this covers the plugin side of the open ^configure-sase-gateway task. B
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@ab73836`](https://github.com/bobs-org/bob-plugins/commit/ab73836a049fa041f970edf959daf94c113e123b) | feat(agents): name the machine on agent chips and route gate answers to it | [bob-cli-122.9](bob-cli-122.9.md) | 2026-12-21 20:02:44 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-122.9][1] | Confirm closed state | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+
+<!-- sase:referenced-by:end -->

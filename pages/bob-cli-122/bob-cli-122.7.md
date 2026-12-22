@@ -14,7 +14,7 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 ## Dependencies
 
 - **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [bob-cli-122.3](bob-cli-122.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-122.3](bob-cli-122.3.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-122.8](bob-cli-122.8.md) ◐ · ⧖ 2026-12-21
 
@@ -30,8 +30,10 @@ rollout: confirm that all three hosts run the new builds, then commit the chezmo
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 1 |
+| read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 2 |
+| read-by | [agent:bob-cli-122.9][2] | Check follow-ups already recorded by sibling phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1pl.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->
