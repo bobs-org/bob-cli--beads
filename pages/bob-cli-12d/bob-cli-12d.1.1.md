@@ -23,7 +23,7 @@ report: Add the read-only `a` family to `bob walks` in bob-cli as an additive to
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-12d.1.4](bob-cli-12d.1.4.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
@@ -37,3 +37,15 @@ report: Add the read-only `a` family to `bob walks` in bob-cli as an additive to
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3768826`](https://github.com/bobs-org/bob-cli/commit/376882628f4d00a4125b5addd13573217fa809b1) | feat(walks): report tasks whose agents need Bryan | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 2026-12-22 02:59:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-12d.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.1/README.md
+
+<!-- sase:referenced-by:end -->

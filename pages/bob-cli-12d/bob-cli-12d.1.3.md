@@ -13,7 +13,7 @@ walk: In bob-navigation-hotkeys, add the `a` family to the keys, repeats, select
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-12d.1.5](bob-cli-12d.1.5.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
