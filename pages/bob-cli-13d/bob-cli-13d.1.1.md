@@ -25,7 +25,7 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 
 - **Blocks:** [bob-cli-13d.1.2](bob-cli-13d.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.3](bob-cli-13d.1.3.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -46,7 +46,9 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13d.1.1][1] | Re-check phase notes before closing | 2 |
+| read-by | [agent:bob-cli-13d.1.2][2] | See what the contract phase landed and its notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
 
 <!-- sase:referenced-by:end -->

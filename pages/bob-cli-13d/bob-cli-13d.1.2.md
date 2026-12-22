@@ -22,7 +22,7 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 ## Dependencies
 
 - **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -35,3 +35,15 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@491886b`](https://github.com/bobs-org/bob-plugins/commit/491886b7ed4e30ccde011ccf2db05446aad79371) | feat(navigation): walk GMAIL review rows with their base group's keys | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 2026-12-22 16:16:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13d.1.2][1] | Confirm the close was recorded | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
+
+<!-- sase:referenced-by:end -->
