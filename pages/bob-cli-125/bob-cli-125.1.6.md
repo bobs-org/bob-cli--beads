@@ -27,10 +27,11 @@ Left: the before and after numbers in both docs/develop/ci.md pages. The plan as
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`cc1d06c`](https://github.com/bobs-org/bob-cli/commit/cc1d06c3a520e8969951cf4bc1a07d4199ffc53d) | docs(memory): point Mac changes at the macos-ci-check landed check | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:10:51 EST |
+| bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
