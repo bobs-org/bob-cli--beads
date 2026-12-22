@@ -69,3 +69,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@eb8dc99`](https://github.com/bbugyi200/dotfiles/commit/eb8dc99a9220d1735151bf52650c8e6410490a4c) | feat(sase): stop holding approved launches for a daily cap or review backlog | [bob-cli-123](README.md) | 2026-12-21 19:30:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pl--code][1] | Implementing bob-cli-123; checking overlap with 122.3 | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.1pl.md
+
+<!-- sase:referenced-by:end -->
