@@ -14,3 +14,9 @@ draft-link-rows: make bob capture-complete --draft-candidates prepend the draft'
 ## Dependencies
 
 - **Blocks:** [bob-cli-134.1.3](bob-cli-134.1.3.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-134.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.1/README.md) | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 0 |

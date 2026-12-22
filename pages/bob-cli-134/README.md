@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-134
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-134` · **Size:** large
 **Created:** 2026-12-22 11:32:15 EST
 
 ## Bob Task
@@ -49,5 +49,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-134: Start showing links to tasks defined in the same capture in the capture panel when the `((` syntax is used! [open]"]
+    n0["bob-cli-134: Start showing links to tasks defined in the same capture in the capture panel when the `((` syntax is used! [in_progress]"]
+    n1["bob-cli-134.1: Link to tasks from the same capture with (( [in_progress]"]
+    n2["bob-cli-134.1.1: In-draft rows for the (( completion context [in_progress]"]
+    n3["bob-cli-134.1.2: Warn when a captured block link finds nothing [closed]"]
+    n4["bob-cli-134.1.3: In this capture section and link warnings on Mac [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n2 -.-> n4
+    n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-134](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.md) | [bob-cli-134](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-134.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.1/README.md) | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-134.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md) | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-134.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.3/README.md) | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.land/README.md) | [bob-cli-134.1](bob-cli-134.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`083ec00`](https://github.com/bobs-org/bob-cli/commit/083ec0079dcb01c8d721cc7339a82701f1d67128) | feat(capture): warn when a typed block link finds nothing | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 2026-12-22 13:21:41 EST |
