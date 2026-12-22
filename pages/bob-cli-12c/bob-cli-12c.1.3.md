@@ -14,3 +14,9 @@ alias-flip: In bob-cli, remove the `/` and `//` Go To grammar and the line-start
 ## Dependencies
 
 - **Depends on:** [bob-cli-12c.1.2](bob-cli-12c.1.2.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.3/README.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 0 |

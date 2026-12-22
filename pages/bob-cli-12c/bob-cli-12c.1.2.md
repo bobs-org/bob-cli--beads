@@ -13,5 +13,11 @@ mac-ctrl-f: In bob-mac-capture, make Ctrl-F open Go To Tasks over any draft and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-12c.1.1](bob-cli-12c.1.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-12c.1.1](bob-cli-12c.1.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-12c.1.3](bob-cli-12c.1.3.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.2/README.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 0 |

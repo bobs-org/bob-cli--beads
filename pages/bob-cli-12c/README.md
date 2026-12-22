@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-12c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12c` · **Size:** large
 **Created:** 2026-12-21 21:51:20 EST
 
 ## Description
@@ -40,5 +40,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12c: Replace `/` trigger for task search in capture panel with `&lt;ctrl-f&gt;`! [open]"]
+    n0["bob-cli-12c: Replace `/` trigger for task search in capture panel with `&lt;ctrl-f&gt;`! [in_progress]"]
+    n1["bob-cli-12c.1: Ctrl-F Go To search and one-meaning slash and backslash aliases [in_progress]"]
+    n2["bob-cli-12c.1.1: Serve Go To rows through an explicit capture-complete flag [closed]"]
+    n3["bob-cli-12c.1.2: Open Go To with Ctrl-F over the untouched draft [in_progress]"]
+    n4["bob-cli-12c.1.3: Make slash always hash and backslash always percent [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n2 -.-> n3
+    n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-12c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.md) | [bob-cli-12c](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-12c.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.2/README.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.3/README.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.land/README.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`59e2e98`](https://github.com/bobs-org/bob-cli/commit/59e2e985031e0717b390ae510bb6ad67f7b2b253) | feat(capture-complete): search the Go To rows with -g/--goto | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 2026-12-21 23:01:54 EST |
