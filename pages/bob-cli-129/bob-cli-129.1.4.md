@@ -37,3 +37,15 @@ reference: Reconcile the final cross-client examples in bob-cli docs, verify fix
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ff15220`](https://github.com/bobs-org/bob-cli/commit/ff1522085d00066ff9fefecbf3e787aabceca690) | docs(walks): explain the red Today walk mark and record its rule | [bob-cli-129.1.4](bob-cli-129.1.4.md) | 2026-12-22 07:45:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-129.1.4][1] | Confirm the bead closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
+
+<!-- sase:referenced-by:end -->

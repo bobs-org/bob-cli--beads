@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-12b][1] | Found while tracing shared walk indicators for bob-cli-129. The stale review description is independent of Today attention. |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12b/README.md
 
@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-129.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.3.md) | [bob-cli-129.1.3](bob-cli-129.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-129.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md) | [bob-cli-129.1.4](bob-cli-129.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.land/README.md) | [bob-cli-129.1](bob-cli-129.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md) | [bob-cli-129.1](bob-cli-129.1.md) | 1 |
 
 ## Commits
 
@@ -88,6 +88,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d4fd1e0`](https://github.com/bobs-org/bob-plugins/commit/d4fd1e04cfe1f2e4ae518c0bbe16cc7b466c0cff) | feat(walks): light the Today walk while the TODAY badge is red | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 2026-12-21 23:35:06 EST |
 | bob-mac-capture | [`bob-mac-capture@64eb0e1`](https://github.com/bobs-org/bob-mac-capture/commit/64eb0e172eb612e2c911260389f69e19adda5ac0) | feat(capture): show the Today link excess beside t in the idle agenda | [bob-cli-129.1.3](bob-cli-129.1.3.md) | 2026-12-22 04:46:12 EST |
 | bob-cli | [`ff15220`](https://github.com/bobs-org/bob-cli/commit/ff1522085d00066ff9fefecbf3e787aabceca690) | docs(walks): explain the red Today walk mark and record its rule | [bob-cli-129.1.4](bob-cli-129.1.4.md) | 2026-12-22 07:45:33 EST |
+| bob-mac-capture | [`bob-mac-capture@73945f1`](https://github.com/bobs-org/bob-mac-capture/commit/73945f1ec3e81a08d4f1fbba4d1108d79cc9d4bb) | fix(capture): keep the Today mark quiet unless its badge is red | [bob-cli-129.1](bob-cli-129.1.md) | 2026-12-22 18:50:16 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -96,7 +97,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.1][1] | Need the originating task | 1 |
+| read-by | [agent:bob-cli-129.1.4][2] | Need the notes and results of the earlier phases to verify parity | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
 
 <!-- sase:referenced-by:end -->

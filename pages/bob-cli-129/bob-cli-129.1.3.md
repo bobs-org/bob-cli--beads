@@ -56,7 +56,13 @@ NOT measured: the 60 ms hotkey budget in the running app.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.3--5][1] | Check notes and gates before landing the t mark | 1 |
+| read-by | [agent:bob-cli-129.1.4][2] | Need the notes and results of the earlier phases to verify parity | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][3] | Verify original CI changes, earlier test failures, and conflicts without relying on swarm reports | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][4] | Investigate macOS CI waiting times for bob-cli-13a | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

@@ -44,10 +44,12 @@ report: Share the saved TODAY budget projection across the walk report and idle 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-129.1.2][2] | Need the dependency phase's landed contract and notes | 1 |
-| read-by | [agent:bob-cli-12c.1.1][3] | Check its docs-check follow-up note | 1 |
+| read-by | [agent:bob-cli-129.1.4][3] | Need the notes and results of the earlier phases to verify parity | 1 |
+| read-by | [agent:bob-cli-12c.1.1][4] | Check its docs-check follow-up note | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md
 
 <!-- sase:referenced-by:end -->

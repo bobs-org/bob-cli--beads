@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 21:58:32 EST · **Closed:** 2026-12-21 23:34:21 EST
 **Plan:** [202612/today\_walk\_attention.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk_attention.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-12r][1] | Phase note 2 identifies the existing T5 list-item fence discrepancy and the temporary fixture substitution |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12r/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 selector: Implement walkMode v9 and the cached red-only Today push in bob-plugins. Prove refresh, accessibility and light/dark selector layout, update plugin docs, build, verify and sync.
@@ -49,9 +63,11 @@ selector: Implement walkMode v9 and the cached red-only Today push in bob-plugin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.2][1] | Confirm the phase closed with its notes | 3 |
-| read-by | [agent:bob-cli-12d.1.2][2] | Check its follow-up about an unfinished plugin deploy before syncing bob-ledger-tools | 1 |
+| read-by | [agent:bob-cli-129.1.4][2] | Need the notes and results of the earlier phases to verify parity | 1 |
+| read-by | [agent:bob-cli-12d.1.2][3] | Check its follow-up about an unfinished plugin deploy before syncing bob-ledger-tools | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
 
 <!-- sase:referenced-by:end -->
