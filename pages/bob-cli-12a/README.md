@@ -49,10 +49,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-12a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12a.md) | [bob-cli-12a](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-12a](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12a.md) | [bob-cli-12a](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7195231`](https://github.com/bobs-org/bob-cli/commit/7195231df05a7171b3b90e52537e526ac7ec73a3) | feat(install): download CI-built bob on Apple silicon Macs | [bob-cli-12a](README.md) | 2026-12-21 23:23:20 EST |
+| bob-cli | [`4a6ae8c`](https://github.com/bobs-org/bob-cli/commit/4a6ae8c52da0556dc6f7e489834ab7143601938d) | ci(mac-build): retry builds that never got a macOS runner | [bob-cli-12a](README.md) | 2026-12-21 23:58:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-12a--code][1] | Sponsoring bead for the plan being implemented | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12a.md
+
+<!-- sase:referenced-by:end -->
