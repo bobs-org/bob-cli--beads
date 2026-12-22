@@ -1,0 +1,12 @@
+# Bead: bob-cli-13q.1 — Make sync conflicts rare, impossible to miss, and one key to fix from the card
+
+[Bead Pages](../README.md) / [bob-cli-13q](README.md) / bob-cli-13q.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-13q--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.md) · **Assignee:** `bob-cli-13q.1.land`
+**Created:** 2026-12-22 18:33:39 EST
+**Plan:** [202612/conflict\_recovery.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/conflict_recovery.md)
+
+## Description
+
+Sync keeps Bryan's tasks and edits through harmless overlaps. Servers queue dispatch and reading-task changes for the Mac. Anything sync still sets aside stays red in Obsidian and Mac Capture, with ]c and one key to restore a missing task.
