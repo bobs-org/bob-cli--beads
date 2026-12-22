@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.1.land.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.1.land.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2 |
 | [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.land/README.md) | [bob-cli-11x](README.md) | 0 |
 
 ## Commits
@@ -136,6 +136,7 @@ flowchart TD
 | bob-cli | [`53dada3`](https://github.com/bobs-org/bob-cli/commit/53dada3ff55fafaa6d352e2a9bb994482965ac88) | feat(capture): apply relations of project task rows with their effects | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 2026-12-22 04:02:52 EST |
 | bob-cli | [`70f7281`](https://github.com/bobs-org/bob-cli/commit/70f7281d697ea0ba910fc65c4ee3353d5a141842) | feat(capture): link the tasks of a new project from the pickers | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 2026-12-22 05:08:16 EST |
 | bob-cli | [`2bd48e3`](https://github.com/bobs-org/bob-cli/commit/2bd48e365ecf257849a51ce817e213e47a4e6ee7) | feat(capture): name the task on each relationship line of a project | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2026-12-22 06:09:23 EST |
+| bob-cli--plans | [`bob-cli--plans@49007e4`](https://github.com/bobs-org/bob-cli--plans/commit/49007e489d99375315cc2f3c57f7aa8931ceb00e) | chore(plans): mark the project bullet relationships epic done | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2026-12-22 06:10:19 EST |
 
 <!-- sase:referenced-by:start -->
 
