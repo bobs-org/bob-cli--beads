@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13d
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13d` · **Size:** large
 **Created:** 2026-12-22 13:47:14 EST
 
 ## Bob Task
@@ -43,5 +43,53 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13d: Start showing gmail tasks in their own GMAIL gtd review group! [open]"]
+    n0["bob-cli-13d: Start showing gmail tasks in their own GMAIL gtd review group! [in_progress]"]
+    n1["bob-cli-13d.1: GMAIL review group, walked before NEW [in_progress]"]
+    n2["bob-cli-13d.1.1: GMAIL contract, Rust evaluator, bob freshness and bob walks [closed]"]
+    n3["bob-cli-13d.1.2: Navigation Hotkeys understands GMAIL rows [in_progress]"]
+    n4["bob-cli-13d.1.3: Bob Mac Capture paints the GMAIL mark [in_progress]"]
+    n5["bob-cli-13d.1.4: Ledger Tools evaluator, live mail facts and review footer [in_progress]"]
+    n6["bob-cli-13d.1.5: Memory records, deploy and live check [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
+    n3 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13d](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.md) | [bob-cli-13d](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md) | [bob-cli-13d.1.1](bob-cli-13d.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.3/README.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md) | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`78ffda2`](https://github.com/bobs-org/bob-cli/commit/78ffda25fd1d548aa6214475d60ef2026c3049a3) | feat(freshness)!: walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.1](bob-cli-13d.1.1.md) | 2026-12-22 15:46:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-125.1.land][1] | Check for other overlapping work filed in the last hour | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
+
+<!-- sase:referenced-by:end -->

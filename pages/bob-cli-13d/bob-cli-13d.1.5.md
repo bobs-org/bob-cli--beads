@@ -15,3 +15,9 @@ rollout: make the accepted memory edits, confirm the deployed versions, compare 
 
 - **Depends on:** [bob-cli-13d.1.3](bob-cli-13d.1.3.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md) | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 0 |

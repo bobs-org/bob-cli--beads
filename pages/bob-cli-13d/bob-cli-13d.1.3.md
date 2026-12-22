@@ -13,5 +13,11 @@ mac: give the gmail tier the NEW red in the idle agenda walk marks, with tests a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.5](bob-cli-13d.1.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.3/README.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 0 |

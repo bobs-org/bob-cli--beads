@@ -13,5 +13,11 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 0 |
