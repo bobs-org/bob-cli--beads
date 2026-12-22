@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/project_bullet_relationships.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_bullet_relationships.md
 
@@ -81,6 +81,7 @@ Verified on the changed tree:
 | read-by | [agent:bob-cli-11x.8.1.4][4] | Epic decisions | 1 |
 | read-by | [agent:bob-cli-11x.8.1.5][5] | Epic DECISIONS and notes governing this phase | 1 |
 | read-by | [agent:bob-cli-11x.8.1.6][6] | Need epic decisions and phase notes | 1 |
+| read-by | [agent:bob-cli-11x.8.1.land--code][7] | Finish the epic per approved tale plan | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md
@@ -88,5 +89,6 @@ Verified on the changed tree:
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
 [6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.1.land.md
 
 <!-- sase:referenced-by:end -->
