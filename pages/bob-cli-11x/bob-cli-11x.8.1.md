@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/project_bullet_relationships.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_bullet_relationships.md
 
@@ -39,8 +39,10 @@ Project tasks can depend on, block or relate to vault tasks and tasks in the sam
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.1][1] | Need the parent epic's decisions | 1 |
 | read-by | [agent:bob-cli-11x.8.1.2][2] | Need epic decisions and notes | 1 |
+| read-by | [agent:bob-cli-11x.8.1.3][3] | Need epic decisions | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md
 
 <!-- sase:referenced-by:end -->
