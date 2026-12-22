@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-11x](README.md) / bob-cli-11x.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7f.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.7f.plan.md) · **Assignee:** `bob-cli-11x.7` · **Size:** medium
-**Created:** 2026-12-21 08:39:35 EST
+**Created:** 2026-12-21 08:39:35 EST · **Closed:** 2026-12-22 01:35:46 EST
 **Plan:** [202612/same\_capture\_dependencies.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md)
 
 ## Description
@@ -32,6 +32,8 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 [2026-12-22T03:06:47Z · bob-cli-11x.7--3] PROPOSED FOLLOW-UP: Mac SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix looks flaky on macOS CI. It was the only failure in bob-mac-capture master run 50949703964 attempt 1 (afc004b1): SaseLspStoreTests.swift:44 timedOut("sase menu") after 6.3 s. It passed in 0.3 s in this phase's gate run 50948720223 (base 9700d631), and afc004b1 only changes Pull-In links. Attempt 2 of the master run was already queued by someone else; its result says whether this is a flake or a regression from afc004b1.
 
 [2026-12-22T04:04:07Z · bob-cli-11x.7--4] Settles note #9: SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix is a flake, not a regression. Master run 50949703964 attempt 2 passed on the unchanged SHA afc004b1, and master run 50960960780 (39541229) is green. It timed out the same way (6.2 s) in this phase's gate run 50960201767.
+
+[2026-12-22T06:35:46Z · bob-cli-11x.7--7] Landed as bob-mac-capture 5fbaf5fe on master. Its own push run 50985652713 (exact SHA, attempt 1) is green: 6917 tests, 2 skipped, 0 failures, with all 19 CaptureDraftDependencyTests, all 9 CaptureDraftDependencyHostedTests and BobProcessClientTests.testDraftThatCannotReachBobByteForByteKeepsVaultRows passing. Bundle, plist and signature, launch smoke test, and install and reinstall passed too. Still open for the epic: note 1 (below rows stay disabled until bob-cli is fixed) and note 7 (drafts with accented letters get no In this capture rows).
 
 ## Dependencies
 

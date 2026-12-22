@@ -13,7 +13,7 @@ picker: Use the shared occurrences for cursor ownership, vault guards, draft row
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

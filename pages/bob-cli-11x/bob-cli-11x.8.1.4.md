@@ -26,7 +26,7 @@ Not covered by CLI tests: the new JSON and human guard lines, because the public
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.8.1.3](bob-cli-11x.8.1.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -47,7 +47,9 @@ Not covered by CLI tests: the new JSON and human guard lines, because the public
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.3][1] | Need the boundary with the next phase | 1 |
+| read-by | [agent:bob-cli-11x.8.1.4][2] | Confirm the close | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md
 
 <!-- sase:referenced-by:end -->
