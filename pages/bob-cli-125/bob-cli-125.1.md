@@ -10,3 +10,9 @@
 ## Description
 
 A Bob Mac Capture gate answers in about 17 minutes instead of 35, bob-cli pushes get a real Linux verdict in about 12 minutes instead of being cancelled, dead macOS runners are retried without an agent turn, and agents avoid repeat waits for the same files.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 0 |

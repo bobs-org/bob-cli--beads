@@ -10,3 +10,9 @@
 ## Description
 
 sase-full-ci: plan the SASE change that shards the slow test legs and lets a dispatched exact-commit run count as Full CI evidence.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.5/README.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
