@@ -51,7 +51,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["bob-cli-125: Fix CI somehow so these agents stop waiting so long! [in_progress]"]
     n1["bob-cli-125.1: Cut the time agents spend waiting on CI [in_progress]"]
-    n2["bob-cli-125.1.1: Make bob-cli CI able to pass again [in_progress]"]
+    n2["bob-cli-125.1.1: Make bob-cli CI able to pass again [closed]"]
     n3["bob-cli-125.1.2: Teach macos-ci-check to retry dead runners and reuse green trees [in_progress]"]
     n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [in_progress]"]
     n5["bob-cli-125.1.4: Split bob-cli CI by compiler memory and give macOS its own lane [in_progress]"]
@@ -77,7 +77,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-125](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.md) | [bob-cli-125](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.1.md) | [bob-cli-125.1.1](bob-cli-125.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.3/README.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.4/README.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.5.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
@@ -89,3 +89,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6ba5590`](https://github.com/bobs-org/bob-cli/commit/6ba5590ddb27f0965583c35277c5eea53cea3e01) | fix: repair CI and report a target's machine in capture dry runs | [bob-cli-125.1.1](bob-cli-125.1.1.md) | 2026-12-21 21:43:03 EST |
+| bob-cli | [`a82ee82`](https://github.com/bobs-org/bob-cli/commit/a82ee82e92d4a1ae0f9f7eae9978e09faaf4e011) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:41:52 EST |

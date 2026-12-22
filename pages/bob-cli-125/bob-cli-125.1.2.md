@@ -19,6 +19,18 @@ gate: give each repo its own check list, retry confirmed runner misses and verif
 
 [2026-12-22T02:32:04Z · bob-cli-125.1.2] Checks that fail on the clean base too: just docs-check stops at lint because bob-plugins pages bob-ledger-tools.md (6029/6000) and bob-navigation-hotkeys.md (6026/6000) are over budget; the first is tracked by bob-cli-zb, build and links pass. install_ui test_live.py test_real_cargo_install_transcript_uses_correct_phases_and_hides_chatter missed a progress frame once under load and passed 2 of 2 reruns alone; phase green already covers it.
 
+[2026-12-22T04:23:54Z · bob-cli-125.1.2--1] Live gates on the script as first written. Mac: exit 0, https://github.com/bobs-org/bob-mac-capture/actions/runs/50955589622, 35 min, attempt 1, no reruns, every required step ok. bob-cli: exit 1, https://github.com/bobs-org/bob-cli/actions/runs/50955598032, 73 min, attempt 1, no reruns. Its 25 distinct failing tests are exactly the 25 on the clean base (runs 50945376208 and 50927359094), plus the known package cap (9,453,331 bytes, over 9 MiB); lint passed and ran test_macos_ci_check.py (79 tests). Both snapshot branches were deleted and are gone from origin.
+
+[2026-12-22T04:24:04Z · bob-cli-125.1.2--1] The bob-cli gate exposed an old script bug, now fixed in both copies: gh run view --log-failed prefixes each line with job, step and timestamp, so the line-anchored patterns never matched and no failing Rust test, Swift Testing identifier or compiler error was ever printed. The prefix, byte-order mark and colour codes are now stripped and repeats are listed once; the fake gh emits the real format. After rebasing onto bob-cli 59e2e985 and Mac cc531abc: 80 of 80 tests pass in both repos, 4 of 4 mutations of the fix are caught, and the real Follow code re-judging runs 50955598032 and 50917490722 live gives exit 1 with all names. A fresh bob-cli live gate is running before landing.
+
+[2026-12-22T05:40:47Z · bob-cli-125.1.2--2] Second bob-cli live gate, on 59e2e985 plus this change: exit 1, https://github.com/bobs-org/bob-cli/actions/runs/50971965518, 64 min, attempt 1, no reruns. macOS (every required step), lint (test_macos_ci_check.py, 80 tests) and package passed. The only failure is test (ubuntu-latest): exit 143 with "The runner has received a shutdown signal", 2m15s into compiling. No Linux test ran, so this gate has no Linux test verdict and no test names to print; the first gate did run them on Linux and matched the clean base exactly. This is the shutdown the plan passes to bob-lanes. Not rerun: master has not compiled its lib tests since f466f6f7 (noted on bob-cli-122), so any rebased tree would fail for that reason. The gate deleted its branch and it is gone from origin.
+
+Name printing was therefore checked on real logs, not in a full live gate: all 25 names from run 50955598032, and the E0063 compile errors from master runs 50977362926 and 50973891211.
+
+After fast-forwarding to bob-cli 9e69e910 and Mac ddd17efb: both file pairs identical, 80 of 80 tests pass in each repo, and just docs-check now passes in bob-cli (note 3's page budgets are fixed). The new mac-build.yml does not run on ci/precommit branches, so ci-gate.json is unchanged.
+
+[2026-12-22T05:40:53Z · bob-cli-125.1.2--2] PROPOSED FOLLOW-UP: macos-ci-check should print the runner's own error lines when a job dies before any test or compiler error. In run 50971965518 the log said "The runner has received a shutdown signal" and exit code 143, but the gate printed only "no test names could be extracted from the failed-job logs", so the reader had to fetch the log to learn it was the runner. Change both copies together.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ◐ · ⧖ 2026-12-21
@@ -28,4 +40,10 @@ gate: give each repo its own check list, retry confirmed runner misses and verif
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`a82ee82`](https://github.com/bobs-org/bob-cli/commit/a82ee82e92d4a1ae0f9f7eae9978e09faaf4e011) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:41:52 EST |
