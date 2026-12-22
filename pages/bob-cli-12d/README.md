@@ -65,7 +65,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-12d](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.md) | [bob-cli-12d](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-12d.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.1/README.md) | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-12d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md) | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.3/README.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-12d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-12d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 0 |
@@ -76,3 +76,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`3768826`](https://github.com/bobs-org/bob-cli/commit/376882628f4d00a4125b5addd13573217fa809b1) | feat(walks): report tasks whose agents need Bryan | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 2026-12-22 02:59:26 EST |
 | bob-plugins | [`bob-plugins@b8c710d`](https://github.com/bobs-org/bob-plugins/commit/b8c710d07af28655649b01dd26e4433f17985466) | feat(walks): queue the tasks whose agents need Bryan | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 2026-12-22 04:04:46 EST |
+| bob-plugins | [`bob-plugins@589d091`](https://github.com/bobs-org/bob-plugins/commit/589d09128455ff8893b739670f8409f76dac4b06) | feat(walks): step through the tasks whose agents need Bryan with \]a | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 2026-12-22 05:01:37 EST |

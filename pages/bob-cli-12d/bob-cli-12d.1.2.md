@@ -43,3 +43,15 @@ engine: In bob-ledger-tools, build the memoized agent-walk queue API from live T
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b8c710d`](https://github.com/bobs-org/bob-plugins/commit/b8c710d07af28655649b01dd26e4433f17985466) | feat(walks): queue the tasks whose agents need Bryan | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 2026-12-22 04:04:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-12d.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md
+
+<!-- sase:referenced-by:end -->
