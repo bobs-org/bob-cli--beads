@@ -1,0 +1,17 @@
+# Bead: bob-cli-13p.9 — Ask before Mac Capture arms a task with TODOs
+
+[Bead Pages](../README.md) / [bob-cli-13p](README.md) / bob-cli-13p.9
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.kg--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.kg.md) · **Assignee:** `bob-cli-13p.9` · **Size:** medium
+**Created:** 2026-12-22 16:25:57 EST
+**Plan:** [202612/task\_todos\_2.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_todos_2.md)
+
+## Description
+
+mac: show bob's agent_todo report as a preview banner and a confirm card, and resubmit once with its digest.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
