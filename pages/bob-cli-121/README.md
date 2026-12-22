@@ -37,15 +37,15 @@ The capture panel hides as little of the screen as possible while its contents s
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-121.1](bob-cli-121.1.md) | Frosted capture panel shell with accessibility fallbacks | ◐ in_progress | medium | 2026-12-21 | 1 | 3 |
-| [bob-cli-121.2](bob-cli-121.2.md) | Hold-Option Peek quasimode | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-121.1](bob-cli-121.1.md) | Frosted capture panel shell with accessibility fallbacks | ✓ closed | medium | 2026-12-21 | 1 | 3 |
+| [bob-cli-121.2](bob-cli-121.2.md) | Hold-Option Peek quasimode | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["bob-cli-121: Capture panel see-through: frost always, Peek on demand [in_progress]"]
-    n1["bob-cli-121.1: Frosted capture panel shell with accessibility fallbacks [in_progress]"]
+    n1["bob-cli-121.1: Frosted capture panel shell with accessibility fallbacks [closed]"]
     n2["bob-cli-121.2: Hold-Option Peek quasimode [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -57,7 +57,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-121.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.1.md) | [bob-cli-121.1](bob-cli-121.1.md) | 3 |
-| [bbugyi200.apollo.bob-cli-121.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-121.2/README.md) | [bob-cli-121.2](bob-cli-121.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-121.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-121.2.md) | [bob-cli-121.2](bob-cli-121.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-121.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-121.land/README.md) | [bob-cli-121](README.md) | 0 |
 
 ## Commits
@@ -67,3 +67,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@20b4910`](https://github.com/bobs-org/bob-mac-capture/commit/20b491060e7b34feaa0644c1ab014ffc21c58847) | feat(capture): add frosted panel with accessibility fallbacks | [bob-cli-121.1](bob-cli-121.1.md) | 2026-12-21 16:12:13 EST |
 | bob-mac-capture | [`bob-mac-capture@ed34dba`](https://github.com/bobs-org/bob-mac-capture/commit/ed34dbaa543f97ecf1a184576491c48f8eeb938e) | fix(mac): repair capture test target compilation | [bob-cli-121.1](bob-cli-121.1.md) | 2026-12-21 16:48:34 EST |
 | bob-mac-capture | [`bob-mac-capture@7d2ea54`](https://github.com/bobs-org/bob-mac-capture/commit/7d2ea54a59940bdf7c267e17e48388451f1c579b) | test(capture): align closed-scope picker empty states | [bob-cli-121.1](bob-cli-121.1.md) | 2026-12-21 17:44:09 EST |
+| bob-mac-capture | [`bob-mac-capture@3954122`](https://github.com/bobs-org/bob-mac-capture/commit/39541229a9072f3c8f73c6925feb337e6d0a48aa) | feat(capture): hold Option to peek behind the panel | [bob-cli-121.2](bob-cli-121.2.md) | 2026-12-21 22:12:28 EST |
