@@ -21,7 +21,7 @@ obsidian-engine: In bob-plugins, separate the completion session from requests a
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-133.1.3](bob-cli-133.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-133.1.3](bob-cli-133.1.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -34,3 +34,15 @@ obsidian-engine: In bob-plugins, separate the completion session from requests a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@88d01ee`](https://github.com/bobs-org/bob-plugins/commit/88d01ee4370c0e0cb658e1209cfefd155394a027) | feat(bob-sase): hold the recipe menu steady and accept only current edits | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 2026-12-22 12:51:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-133.1.2][1] | Check which notes landed before retrying | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
+
+<!-- sase:referenced-by:end -->

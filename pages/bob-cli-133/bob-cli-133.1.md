@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/recipe_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recipe_completion.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Typing a letter after `#`, or typing `%`, inside a SASE recipe reliably shows th
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-133.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.land/README.md) | [bob-cli-133.1](bob-cli-133.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-133.1.2][1] | Need the epic's phase layout and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
+
+<!-- sase:referenced-by:end -->

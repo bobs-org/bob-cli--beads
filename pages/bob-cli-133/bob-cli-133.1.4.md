@@ -13,7 +13,7 @@ obsidian-blocks: In bob-plugins, handle Enter on a verified new task recipe open
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-133.1.3](bob-cli-133.1.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-133.1.3](bob-cli-133.1.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-133.1.7](bob-cli-133.1.7.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
