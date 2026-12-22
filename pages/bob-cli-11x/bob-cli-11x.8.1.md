@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 18:48:29 EST
 **Plan:** [202612/project\_bullet\_relationships.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_bullet_relationships.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/project_bullet_relationships.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/project_bullet_relationships.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Project tasks can depend on, block or relate to vault tasks and tasks in the same capture. The picker, parse result, preview and atomic write agree on the exact task, and blocked residents stay out of today's Pomodoros.
@@ -16,3 +30,15 @@ Project tasks can depend on, block or relate to vault tasks and tasks in the sam
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-11x.8.1.1][1] | Need the parent epic's decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -23,6 +23,14 @@ mac-picker: in bob-mac-capture, add a grammar-53 gate for --draft-candidates and
 
 [2026-12-22T00:36:44Z · bob-cli-11x.7] PROPOSED FOLLOW-UP: docs gate budgets are red on pages this phase did not grow — reference/mac-capture/capture-panel.md (6022 of 6000 words) and plugins/bob-ledger-tools.md (6029), beside the already recorded bob-navigation-hotkeys.md and plugin-apis.md.
 
+[2026-12-22T01:50:35Z · bob-cli-11x.7--2] Commit 9700d631 resolved the 7 SASE tests of note 4: its master run 50937878641 is green, and all 7 passed in this phase's gate run 50940487528.
+
+[2026-12-22T01:50:41Z · bob-cli-11x.7--2] PROPOSED FOLLOW-UP: on macOS Mac Capture sends Bob different bytes than the draft holds. Foundation's Process decomposes its arguments, so é (c3 a9) reaches Bob as e plus U+0301 (65 cc 81); reproduced on the mac with a small Swift program, and it is why a hosted test with é failed in gate run 50940487528. Two effects, both older than this phase: every Bob byte offset after an accented letter is one too high per letter, so pickers, spans and rewrites miss their place, and captured text is likely stored decomposed. This phase only withholds --draft-candidates for such drafts (BobProcessClient.argumentKeepsItsBytes), so they keep the vault rows. The real fix is to launch Bob without Process (posix_spawn) or pass the draft another way; then drop that gate and its sentence in docs/relationship-pickers.md.
+
+[2026-12-22T01:50:46Z · bob-cli-11x.7--2] PROPOSED FOLLOW-UP: in the Mac Capture editor an underline painted with a bare .single is never cleared. It lands in SwiftUI's underline key, while clearEditorHighlightAttributes only resets AppKit's key; confirmed on the mac with a small Swift program. This phase's endpoint underline names NSUnderlineStyle.single and is fixed, but two older call sites in CapturePanelModel.paintHighlighting still use the bare form: link spans (category.isUnderlined) and template diagnostics. Text that stops being a link may stay underlined. Clear both keys, or name the AppKit type there, and switch their tests to match.
+
+[2026-12-22T03:06:47Z · bob-cli-11x.7--3] PROPOSED FOLLOW-UP: Mac SaseLspStoreTests.testFenceReindentsAMultilineInsertWithTheStructuralPrefix looks flaky on macOS CI. It was the only failure in bob-mac-capture master run 50949703964 attempt 1 (afc004b1): SaseLspStoreTests.swift:44 timedOut("sase menu") after 6.3 s. It passed in 0.3 s in this phase's gate run 50948720223 (base 9700d631), and afc004b1 only changes Pull-In links. Attempt 2 of the master run was already queued by someone else; its result says whether this is a flake or a regression from afc004b1.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-11x.5](bob-cli-11x.5.md) ✓ · ⧖ 2026-12-21

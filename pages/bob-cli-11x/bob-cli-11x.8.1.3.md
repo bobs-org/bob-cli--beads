@@ -13,7 +13,7 @@ dependencies: Reserve and mint resident IDs, register staged identities, and exe
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [bob-cli-11x.8.1.2](bob-cli-11x.8.1.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
