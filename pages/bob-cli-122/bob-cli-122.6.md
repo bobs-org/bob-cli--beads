@@ -48,10 +48,14 @@ completion: add the MACHINE menu with one-key names, stop %sa at the colon, and 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.7][1] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
-| read-by | [agent:bob-cli-122.9][2] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.6][1] | Confirm the close and notes landed | 2 |
+| read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-125.1.2--2][4] | This phase added the test that no longer compiles | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-125.1.2.md
 
 <!-- sase:referenced-by:end -->

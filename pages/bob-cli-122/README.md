@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agent_machine_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md
 
@@ -33,12 +33,32 @@ Bryan can address a Bob `#agent` task to athena or apollo while capturing it, ex
 
 [2026-12-22T04:18:42Z · bob-cli-121.land] DISCOVERED ISSUE: bob-cli-121.1 #4 and bob-cli-121.2 #4 reproduced at bob-cli 59e2e9850 + bob-plugins 58aabc22. just docs-check fails at 6029/6000 on docs/reference/plugins/bob-ledger-tools.md. bob_docs.markdown.count_words gives 5993 at f2efd950 and 6029 from d838d338 (122.4), unchanged through ab73836a (122.9). Please keep the machine guidance and return the reference below cap during landing. Corroborated broader headroom task bob-cli-zb.
 
+[2026-12-22T04:32:02Z · dev-1e.1.land] DISCOVERED ISSUE: dev-1e.1 landing reviewed f466f6f7 against Mac cc531abc. CapturePanelModel.isValidSaseDirectiveExpansion and the undo arm accept only a four-byte suffix ending in space. The three-byte se: with cursor +3 for MACHINE is discarded. The current line.contains fallback can also prevent the sigil spacing rewrite. Please cover those machine-specific paths in bob-cli-122.10. dev-1e.1 will recheck your changes and cover policy/caret eligibility, single-machine existing-space (+4), undo and multiline continuation, preserving the new menu.
+
+[2026-12-22T05:25:03Z · bob-cli-12a--2] DISCOVERED ISSUE: master does not compile its tests since f466f6f7 (bob-cli-122.6). src/native/capture_complete/tests/machines.rs:341 builds a CompleteRequest without the `goto` field that 59e2e985 (bob-cli-12c.1.1) had just added, so rustc stops with E0063 "missing field `goto`". CI run 50977362926 at 9e69e910 failed in lint, test (ubuntu-latest) and test (macos-latest) for this reason. It is not a flake: all three jobs hit the same compile error, and 9e69e910 still has the line unchanged. Likely fix: set `goto` in that initializer the way tests/mod.rs does. Until it lands, no commit can pass full CI, so the daily release train cannot ship. `just install` Mac builds are unaffected because they do not compile tests. Found while finishing bob-cli-12a, which did not cause it.
+
+[2026-12-22T05:37:25Z · dev-z.6.1.land] DISCOVERED ISSUE: two sase-bob e2e proofs are stale since this epic's changes. Reproduced by dev-z.6.1.land at sase-bob 4061216, bob-plugins 58aabc22 and Bob d68ca210; first reported in dev-z.6.1.10 #1 and #2. (1) tests/e2e/test_real_sase_gateway.py: 4 of 6 cases fail with KeyError 'token' because tests/e2e/real_sase_gateway.py still reads the single pairing, while ab73836a (bob-cli-122.9) stores one credential per gateway URL. dev-z.6.1.10 saw all 6 pass when Gateway.plugin() reads store['gateways'][0]. (2) tests/e2e/test_crash_suite.py::test_two_writers_refuse_then_busy expects a foreign host to be refused with not_writer, but f7aca8a (bob-cli-122.3) makes that tick end ok. Both need a test update; dev-z.6.1.10 found no product fault. Also, the athena vault still has older block-id-prompt, bob-navigation-hotkeys and bob-snippets copies than bob-plugins 58aabc22, besides the bob-ledger-tools and bob-sase lag in bob-cli-122.7 #4. A dry run refuses bob-navigation-hotkeys because its stamp is an uncommitted build. dev-z.6.1.land deployed nothing. Docs: docs/capture.md still says capture-parse reports grammar revision 53, but ebf4c6ef raised it to 54.
+
+[2026-12-22T06:04:45Z · dev-z.land] From the dev-z landing, on the two bob-plugins failures bob-cli-122.9 proposed (notes 2 and 3). I reproduced both at 5b6fb996, and both start at d838d338 (bob-cli-122.4). (1) bob-sase bundle: 79,052 bytes at b524bc36, 93,002 at d838d338, 93,150 now, against a ceiling of 81,958. (2) scripts/test-editor-update-cpu-performance.cjs 'task-structure providers cache forests...' passes at f2efd950 and fails at d838d338 on anatomyRoles.has('link'). dev-z is not filing tasks for these, so this epic's lander should settle them. Separately, the dev-z landing tale will edit the bracket path in plugins/bob-sase/src/069-card.js and plugins/bob-ledger-tools/styles.css.
+
+[2026-12-22T06:25:22Z · dev-z.land--code] DISCOVERED ISSUE: d838d338 (bob-cli-122.4) removed the Live Preview marks from every link, wire and log-entry row under a task. Only log headers and sase-block rows still get them. Users see this in the vault now: athena runs that Ledger Tools main.js. It is also the cause of the "task-structure providers" failure in 122.9 #3 and note 7 here, so that test is right and should not be changed.
+
+CAUSE: in plugins/bob-ledger-tools/src/264-plugin-task-anatomy-marks.js, the line `if (!widget && row.role !== "log-header") continue;` moved above the builder.add() call for the line decoration. Before d838d338 it came after, so every marked row got its data-bob-anatomy-* attributes first.
+
+FIX: drop that line and skip after the decoration instead: `if ((!widget && row.role !== "log-header") || claimed || onCaret) continue;`. Then npm run build.
+
+EVIDENCE (real Obsidian, `xvfb-run -a node scripts/obsidian-task-anatomy-e2e.cjs`): the "look" group passes at d838d338~1 and fails both Live Preview cases at d838d338 and at 5b6fb996; Reading view passes throughout. With the fix in a scratch copy, all 12 cases pass and so does the task-structure perf case. The dev-z landing did not change this code; it only deployed Ledger Tools 1.190.1 (new bracket path) and bob-sase 0.2.2 to athena.
+
+[2026-12-22T07:33:43Z · dev-1l.1.land] DISCOVERED ISSUE: Corroborating #6 with both dev-1l.1.3 proposals on sase-bob 7675f6b (same failures before that change at 8241452). #1, gateway pairing: the phase reproduced four tests/e2e/test_real_sase_gateway.py failures at tests/e2e/real_sase_gateway.py:179. I checked bob-plugins 73292da0. Since ab73836a (122.9), agentGatewaySaveStore writes a versioned object with gateways[] and defaultKey. Gateway.plugin still takes the sole top-level value as a credential, so pair raises KeyError 'token'. Select the matching URL inside the store and retain the leak assertions. #2, ownership: with Bob d160f5b6 I independently reproduced test_crash_suite.py::test_two_writers_refuse_then_busy at line 292, ok vs refused. Since f7aca8a (122.3) intake partitions by owner_of and skips foreign lines before attempting writes. Verify no foreign claim or vault writes and retain the separate busy-lock assertion. The lost-acknowledgement e2e passes with the same stack. Both cases belong to this routing change.
+
+[2026-12-22T07:43:24Z · dev-1l.1.land] DISCOVERED ISSUE: The 122.3 routing code also materially contributes to the sase-bob 90% coverage failure. Found while auditing dev-1l.1.3 note 4. On pre-bridge 8241452, in a disposable HOME with the source research provider 6d1b34c, just test --ignore=tests/e2e measured 89.33%. Mapping the coverage statements and branch origins to git blame showed 132 misses on 439 opportunities attributed to f7aca8a, including 39 in launch_gate.py (1103 onward), 36 in harvest.py (374 and 2308 onward), 31 in draft.py, and 10 in intake.py. Please cover moved requests and wrong_machine in unit tests. Other historical misses exist too. Rerunning the eight stale cases with corrected expectations in a scratch copy and appending their passing coverage only reached 89.35%. Updating dev-1m assertions alone will not restore this gate. With the dev-1l.1 bridge change and the original stale tests the result improved to 89.36%.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-122.1](bob-cli-122.1.md) | Read and write a machine on the recipe fence | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-122.10](bob-cli-122.10.md) | Bring the machine menu to Bob Mac Capture | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [bob-cli-122.10](bob-cli-122.10.md) | Bring the machine menu to Bob Mac Capture | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-122.11](bob-cli-122.11.md) | Check the whole flow on both machines | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.2](bob-cli-122.2.md) | Give every request one owning machine | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-122.3](bob-cli-122.3.md) | Make sase-bob work only on its own machine's tasks | ✓ closed | medium | 2026-12-21 | 1 | 0 |
@@ -98,7 +118,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-122.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.1/README.md) | [bob-cli-122.1](bob-cli-122.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-122.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.10/README.md) | [bob-cli-122.10](bob-cli-122.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.10.md) | [bob-cli-122.10](bob-cli-122.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-122.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.11/README.md) | [bob-cli-122.11](bob-cli-122.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md) | [bob-cli-122.2](bob-cli-122.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-122.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md) | [bob-cli-122.3](bob-cli-122.3.md) | 0 |
@@ -118,6 +138,7 @@ flowchart TD
 | bob-cli | [`203dbe4`](https://github.com/bobs-org/bob-cli/commit/203dbe4adeec8960dcab0a0b743235ee362c2cdd) | feat(agents)!: route requests by machine owner | [bob-cli-122.2](bob-cli-122.2.md) | 2026-12-21 18:02:41 EST |
 | bob-cli | [`ebf4c6e`](https://github.com/bobs-org/bob-cli/commit/ebf4c6ef6975070d640c4f3590bfd46a8cbe32df) | feat(capture)!: route SASE recipes to configured machines | [bob-cli-122.5](bob-cli-122.5.md) | 2026-12-21 20:00:51 EST |
 | bob-cli | [`f466f6f`](https://github.com/bobs-org/bob-cli/commit/f466f6f7c65ebf1308b1077c20825c379abed1ad) | feat(capture)!: offer the machine menu while typing | [bob-cli-122.6](bob-cli-122.6.md) | 2026-12-21 23:27:49 EST |
+| bob-mac-capture | [`bob-mac-capture@a78a96f`](https://github.com/bobs-org/bob-mac-capture/commit/a78a96f8f9266580e05a3094f2c71c65115854e8) | feat(capture): choose a SASE machine from the capture panel | [bob-cli-122.10](bob-cli-122.10.md) | 2026-12-22 04:04:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -128,13 +149,17 @@ flowchart TD
 | read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 1 |
 | read-by | [agent:bob-cli-122.1][2] | Need parent epic notes and whether earlier envelope work exists | 1 |
 | read-by | [agent:bob-cli-122.3][3] | Need parent epic plan, phases, and notes for phase 3 context | 1 |
-| read-by | [agent:bob-cli-122.7][4] | Check epic notes and sibling phase state | 1 |
-| read-by | [agent:bob-cli-122.9][5] | Need sibling phases status and notes | 2 |
+| read-by | [agent:bob-cli-122.6][4] | See remaining phases and notes before recording follow-ups | 2 |
+| read-by | [agent:bob-cli-122.7][5] | Check epic notes and sibling phase state | 1 |
+| read-by | [agent:bob-cli-122.9][6] | Need sibling phases status and notes | 2 |
+| read-by | [agent:bob-cli-125.1.2--2][7] | Is the machines.rs compile break from f466f6f7 already noted on its epic? | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1pl.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-125.1.2.md
 
 <!-- sase:referenced-by:end -->
