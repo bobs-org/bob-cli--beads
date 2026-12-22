@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-125.1](bob-cli-125.1.md) / bob-cli-125.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-125--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.md) · **Assignee:** `bob-cli-125.1.2` · **Size:** medium
-**Created:** 2026-12-21 21:02:47 EST
+**Created:** 2026-12-21 21:02:47 EST · **Closed:** 2026-12-22 00:42:19 EST
 **Plan:** [202612/shorter\_ci\_waits.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/shorter_ci_waits.md)
 
 ## Description
@@ -31,6 +31,8 @@ After fast-forwarding to bob-cli 9e69e910 and Mac ddd17efb: both file pairs iden
 
 [2026-12-22T05:40:53Z · bob-cli-125.1.2--2] PROPOSED FOLLOW-UP: macos-ci-check should print the runner's own error lines when a job dies before any test or compiler error. In run 50971965518 the log said "The runner has received a shutdown signal" and exit code 143, but the gate printed only "no test names could be extracted from the failed-job logs", so the reader had to fetch the log to learn it was the runner. Change both copies together.
 
+[2026-12-22T05:42:19Z · bob-cli-125.1.2--2] Closed by explicit `sase stitch create -B close` after create_commit landed a82ee82e ("feat(ci): retry missing runners and reuse green trees in macos-ci-check"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-125.1.2` if more work remains.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ◐ · ⧖ 2026-12-21
@@ -40,10 +42,11 @@ After fast-forwarding to bob-cli 9e69e910 and Mac ddd17efb: both file pairs iden
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-125.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md) | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a82ee82`](https://github.com/bobs-org/bob-cli/commit/a82ee82e92d4a1ae0f9f7eae9978e09faaf4e011) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:41:52 EST |
+| bob-mac-capture | [`bob-mac-capture@19affd8`](https://github.com/bobs-org/bob-mac-capture/commit/19affd8102d726a61687ee803eec63db3f87ee2a) | feat(ci): retry missing runners and reuse green trees in macos-ci-check | [bob-cli-125.1.2](bob-cli-125.1.2.md) | 2026-12-22 00:42:29 EST |
