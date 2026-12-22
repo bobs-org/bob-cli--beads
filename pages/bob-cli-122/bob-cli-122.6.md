@@ -28,8 +28,10 @@ completion: add the MACHINE menu with one-key names, stop %sa at the colon, and 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.9][1] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.7][1] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][2] | Check follow-ups already recorded by sibling phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

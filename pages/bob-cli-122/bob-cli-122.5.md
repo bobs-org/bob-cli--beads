@@ -41,9 +41,11 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-122.5][1] | Need the phase scope, notes, and design file before continuing prior work | 1 |
-| read-by | [agent:bob-cli-122.9][2] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

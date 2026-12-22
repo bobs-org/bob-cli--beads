@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agent_machine_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_machine_routing.md
 
@@ -40,12 +40,12 @@ Bryan can address a Bob `#agent` task to athena or apollo while capturing it, ex
 | [bob-cli-122.11](bob-cli-122.11.md) | Check the whole flow on both machines | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.2](bob-cli-122.2.md) | Give every request one owning machine | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-122.3](bob-cli-122.3.md) | Make sase-bob work only on its own machine's tasks | ✓ closed | medium | 2026-12-21 | 1 | 0 |
-| [bob-cli-122.4](bob-cli-122.4.md) | Keep and show the machine in Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-122.4](bob-cli-122.4.md) | Keep and show the machine in Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.5](bob-cli-122.5.md) | Accept a machine in the capture recipe marker | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-122.6](bob-cli-122.6.md) | Offer the machine menu while typing | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [bob-cli-122.7](bob-cli-122.7.md) | Install everywhere and turn on routing | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [bob-cli-122.8](bob-cli-122.8.md) | Prove one task runs on apollo | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
-| [bob-cli-122.9](bob-cli-122.9.md) | Follow and answer apollo runs from Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [bob-cli-122.9](bob-cli-122.9.md) | Follow and answer apollo runs from Obsidian | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -100,12 +100,12 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-122.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.11/README.md) | [bob-cli-122.11](bob-cli-122.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md) | [bob-cli-122.2](bob-cli-122.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-122.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md) | [bob-cli-122.3](bob-cli-122.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-122.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.4/README.md) | [bob-cli-122.4](bob-cli-122.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.4/README.md) | [bob-cli-122.4](bob-cli-122.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md) | [bob-cli-122.5](bob-cli-122.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-122.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md) | [bob-cli-122.6](bob-cli-122.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md) | [bob-cli-122.7](bob-cli-122.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.8/README.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |
-| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-122.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md) | [bob-cli-122.8](bob-cli-122.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-122.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md) | [bob-cli-122.9](bob-cli-122.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-122.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.land/README.md) | [bob-cli-122](README.md) | 0 |
 
 ## Commits
@@ -114,9 +114,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`f32d54b`](https://github.com/bobs-org/bob-cli/commit/f32d54b74c8842dbf7ee6ef928a7f78f5660d796) | feat(agents): parse and write named machines on SASE fences | [bob-cli-122.1](bob-cli-122.1.md) | 2026-12-21 17:22:37 EST |
 | bob-cli | [`203dbe4`](https://github.com/bobs-org/bob-cli/commit/203dbe4adeec8960dcab0a0b743235ee362c2cdd) | feat(agents)!: route requests by machine owner | [bob-cli-122.2](bob-cli-122.2.md) | 2026-12-21 18:02:41 EST |
-| bob-plugins | [`bob-plugins@d838d33`](https://github.com/bobs-org/bob-plugins/commit/d838d33879bcd56eb01565e95172c0bc3479bd70) | feat(plugins): thread sase machine through fences, recipes, and pills | [bob-cli-122.4](bob-cli-122.4.md) | 2026-12-21 18:47:46 EST |
 | bob-cli | [`ebf4c6e`](https://github.com/bobs-org/bob-cli/commit/ebf4c6ef6975070d640c4f3590bfd46a8cbe32df) | feat(capture)!: route SASE recipes to configured machines | [bob-cli-122.5](bob-cli-122.5.md) | 2026-12-21 20:00:51 EST |
-| bob-plugins | [`bob-plugins@ab73836`](https://github.com/bobs-org/bob-plugins/commit/ab73836a049fa041f970edf959daf94c113e123b) | feat(agents): name the machine on agent chips and route gate answers to it | [bob-cli-122.9](bob-cli-122.9.md) | 2026-12-21 20:02:44 EST |
 | chezmoi | [`chezmoi@659fa3d`](https://github.com/bbugyi200/dotfiles/commit/659fa3d5e0ed58512d8b176db262234f0df5fa66) | feat(bob): route #agent tasks to athena or apollo | [bob-cli-122.7](bob-cli-122.7.md) | 2026-12-21 21:03:32 EST |
 
 <!-- sase:referenced-by:start -->
@@ -128,11 +126,13 @@ flowchart TD
 | read-by | [agent:1pl--code][1] | Checking epic overlap and daily_caps decision before landing bob-cli-123 | 1 |
 | read-by | [agent:bob-cli-122.1][2] | Need parent epic notes and whether earlier envelope work exists | 1 |
 | read-by | [agent:bob-cli-122.3][3] | Need parent epic plan, phases, and notes for phase 3 context | 1 |
-| read-by | [agent:bob-cli-122.9][4] | Need sibling phases status and notes | 2 |
+| read-by | [agent:bob-cli-122.7][4] | Check epic notes and sibling phase state | 1 |
+| read-by | [agent:bob-cli-122.9][5] | Need sibling phases status and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.1pl.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

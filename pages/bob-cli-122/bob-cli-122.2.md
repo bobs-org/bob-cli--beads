@@ -44,10 +44,12 @@ ownership: report each request's owner in bob agents requests schema 3, limit di
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-122.2][1] | Need to check existing phase notes and remaining work before modifying the implementation | 2 |
 | read-by | [agent:bob-cli-122.3][2] | Need ownership phase close note and landed contract so bridge can consume schema 3 | 1 |
-| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 2 |
+| read-by | [agent:bob-cli-122.7][3] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][4] | Check follow-ups already recorded by sibling phases | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->
