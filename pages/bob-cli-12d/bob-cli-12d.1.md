@@ -7,6 +7,24 @@
 **Created:** 2026-12-22 00:06:35 EST
 **Plan:** [202612/agent\_walk.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_walk.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/agent_walk.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_walk.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Bryan sees how many agent-assigned tasks need an answer beside `a` in Obsidian and in idle Mac Capture, and steps through exactly those tasks with ]a / [a, most urgent first.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 0 |

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-12d
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12d` · **Size:** large
 **Created:** 2026-12-21 22:27:14 EST
 
 ## Description
@@ -38,5 +38,40 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12d: Add agent walk (triggered with `]a`, for example)! [open]"]
+    n0["bob-cli-12d: Add agent walk (triggered with `]a`, for example)! [in_progress]"]
+    n1["bob-cli-12d.1: Walk the tasks whose agents need you with ]a [in_progress]"]
+    n2["bob-cli-12d.1.1: Make Bob report the tasks whose agents need Bryan [closed]"]
+    n3["bob-cli-12d.1.2: Build the live agent queue and its footer panel [in_progress]"]
+    n4["bob-cli-12d.1.3: Add the ]a keys, the lit a selector and the landing toast [in_progress]"]
+    n5["bob-cli-12d.1.4: Show a and its count in the Mac idle agenda [in_progress]"]
+    n6["bob-cli-12d.1.5: Prove the clients agree and publish the terminology [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n2 -.-> n5
+    n3 -.-> n4
+    n4 -.-> n6
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-12d](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.md) | [bob-cli-12d](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.1/README.md) | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-12d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md) | [bob-cli-12d.1.2](bob-cli-12d.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.3/README.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.4/README.md) | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3768826`](https://github.com/bobs-org/bob-cli/commit/376882628f4d00a4125b5addd13573217fa809b1) | feat(walks): report tasks whose agents need Bryan | [bob-cli-12d.1.1](bob-cli-12d.1.1.md) | 2026-12-22 02:59:26 EST |

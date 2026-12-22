@@ -15,3 +15,9 @@ reference: Check the landed clients against one shared example, reconcile the bo
 
 - **Depends on:** [bob-cli-12d.1.3](bob-cli-12d.1.3.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-12d.1.4](bob-cli-12d.1.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-12d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 0 |
