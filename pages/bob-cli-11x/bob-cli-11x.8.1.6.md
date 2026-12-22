@@ -46,7 +46,9 @@ picker: Use the shared occurrences for cursor ownership, vault guards, draft row
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.5][1] | Sibling phase notes and boundaries for relations phase | 1 |
+| read-by | [agent:bob-cli-11x.8.1.6][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md
 
 <!-- sase:referenced-by:end -->

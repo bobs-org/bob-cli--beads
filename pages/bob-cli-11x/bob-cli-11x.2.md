@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 08:39:34 EST · **Closed:** 2026-12-21 08:54:31 EST
 **Plan:** [202612/same\_capture\_dependencies.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/same_capture_dependencies.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-12j][1] | That phase cached the vault snapshot per capture; this bug is the rescan that remains for each edge |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12j/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 born-together: make three fixes that need no new grammar. Newborn tasks are never fresh-stamped by * or dependency drops. Earlier preview cards show the settled end-of-batch state. DependencyGraph reads the vault once per capture, not once per dependency item.

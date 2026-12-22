@@ -25,6 +25,14 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 One bulk capture can wire dependencies and relations between the tasks it creates: `&-` for the previous task and `&^id` for a named task in either direction. Mac Capture gets a draft-aware `In this capture` picker. Errors fail closed with teaching messages, previews show the final state, and the vault format stays unchanged.
 
+## Notes
+
+[2026-12-22T10:46:02Z · bob-cli-11x.8.1.land] DISCOVERED ISSUE: an existing task cannot reference a later draft task. `@bob+x ~^b`, a blank line, then `Later task @home^b` exits 1 with "`~^b` names a task in this capture whose staged identity cannot be proven; capture the tasks first, then add the link". `&^b` and `*^b` fail the same way. The backward order works (`First task @home^b`, then `@bob+x &^b`). Nothing is written. Forward references came with bob-cli-11x.6, and the build before bob-cli-11x.8.1 (57ac0b61b) behaves the same, so this belongs here and not to the child epic. Either support it or refuse it with a coded message that says to put the new task first. Proposed by bob-cli-11x.8.1.5 (note 5), reproduced by bob-cli-11x.8.1.land.
+
+[2026-12-22T10:46:07Z · bob-cli-11x.8.1.land] DISCOVERED ISSUE: the trailing ^id on an unrouted task breaks when the task also has a relationship modifier. (1) `Go &home:milk ^go` saves the task as ^go-2, so a second item `Next one &^go` is refused with "no task with block ID ^go in mac_inbox.md; did you mean ^go-2?". Phase bob-cli-11x.8.1.6 also saw the JSON report block_id "go". (2) `Go ^go ~home:milk` keeps `^go` in the title text and mints its own ID, giving `Go ^go … ^go`. A routed `@home^go` works, and a new project's task bullet accepts the ID on either side. Unrouted trailing IDs came with bob-cli-11x.3, and the build before bob-cli-11x.8.1 (57ac0b61b) behaves the same. The pickers can produce draft (1). Proposed by bob-cli-11x.8.1.6 (notes 1 and 2), reproduced by bob-cli-11x.8.1.land.
+
+[2026-12-22T10:46:13Z · bob-cli-11x.8.1.land] DISCOVERED ISSUE: Bob Mac Capture's preview card does not say which task of a new project each relationship row belongs to. CaptureRelationshipPresentation builds "⛓ depends on · Draft notes · …", "🧱 blocks · Old work · …" and "🪢 links to …" from dependency_updates[] and relation_updates[] without the owning task. That was enough while a capture had one owner, but since bob-cli-11x.8.1 a project capture can carry rows for several tasks. The JSON already names both ends: dependent_text for ⛓, prerequisites[0].text for 🧱, and source/target for 🪢. The terminal preview has the same gap, and bob-cli-11x.8.1 fixes it in its landing tale; the child epic planned no Mac changes. Found by reading the client at 64eb0e17. The rest of the client fits the new contract: it sorts draft_edits itself and treats task_ref as opaque. Recorded by bob-cli-11x.8.1.land.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -36,7 +44,7 @@ One bulk capture can wire dependencies and relations between the tasks it create
 | [bob-cli-11x.5](bob-cli-11x.5.md) | Draft-aware capture-complete | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.6](bob-cli-11x.6.md) | Forward draft edges, link deferral, and user docs | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [bob-cli-11x.7](bob-cli-11x.7.md) | Mac In this capture picker, single-undo splice, spans, previews | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ◐ in_progress | large | 2026-12-21 | 1 | 0 |
+| [bob-cli-11x.8](bob-cli-11x.8.md) | Project-note bullet dependency parity | ✓ closed | large | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -50,8 +58,8 @@ flowchart TD
     n5["bob-cli-11x.5: Draft-aware capture-complete [closed]"]
     n6["bob-cli-11x.6: Forward draft edges, link deferral, and user docs [closed]"]
     n7["bob-cli-11x.7: Mac In this capture picker, single-undo splice, spans, previews [closed]"]
-    n8["bob-cli-11x.8: Project-note bullet dependency parity [in_progress]"]
-    n9["bob-cli-11x.8.1: Dependencies and relations on project-note task bullets [in_progress]"]
+    n8["bob-cli-11x.8: Project-note bullet dependency parity [closed]"]
+    n9["bob-cli-11x.8.1: Dependencies and relations on project-note task bullets [closed]"]
     n10["bob-cli-11x.8.1.1: Identify the project task that owns each modifier [closed]"]
     n11["bob-cli-11x.8.1.2: Resolve project rows in the shared draft graph [closed]"]
     n12["bob-cli-11x.8.1.3: Stage project residents and write dependency edges [closed]"]
@@ -107,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-11x.8.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.8.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-11x.8.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-11x.8.1.land.md) | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-11x.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.land/README.md) | [bob-cli-11x](README.md) | 0 |
 
 ## Commits
@@ -127,6 +135,7 @@ flowchart TD
 | bob-cli | [`d160f5b`](https://github.com/bobs-org/bob-cli/commit/d160f5b6914fc8b73d288a4c9b593a07ce520031) | feat(capture): settle links and offers of project task rows | [bob-cli-11x.8.1.4](bob-cli-11x.8.1.4.md) | 2026-12-22 01:32:35 EST |
 | bob-cli | [`53dada3`](https://github.com/bobs-org/bob-cli/commit/53dada3ff55fafaa6d352e2a9bb994482965ac88) | feat(capture): apply relations of project task rows with their effects | [bob-cli-11x.8.1.5](bob-cli-11x.8.1.5.md) | 2026-12-22 04:02:52 EST |
 | bob-cli | [`70f7281`](https://github.com/bobs-org/bob-cli/commit/70f7281d697ea0ba910fc65c4ee3353d5a141842) | feat(capture): link the tasks of a new project from the pickers | [bob-cli-11x.8.1.6](bob-cli-11x.8.1.6.md) | 2026-12-22 05:08:16 EST |
+| bob-cli | [`2bd48e3`](https://github.com/bobs-org/bob-cli/commit/2bd48e365ecf257849a51ce817e213e47a4e6ee7) | feat(capture): name the task on each relationship line of a project | [bob-cli-11x.8.1](bob-cli-11x.8.1.md) | 2026-12-22 06:09:23 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -52,8 +52,10 @@ relations: Apply vault and local ~ and ~~ through the relation pipeline for each
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11x.8.1.4][1] | Next phase boundary | 1 |
 | read-by | [agent:bob-cli-11x.8.1.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-11x.8.1.6][3] | Need the preceding phase's notes and boundaries | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md
 
 <!-- sase:referenced-by:end -->
