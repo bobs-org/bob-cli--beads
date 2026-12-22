@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-125.1](bob-cli-125.1.md) / bob-cli-125.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-125--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.md) · **Assignee:** `bob-cli-125.1.6` · **Size:** small
-**Created:** 2026-12-21 21:02:48 EST
+**Created:** 2026-12-21 21:02:48 EST · **Closed:** 2026-12-22 12:28:58 EST
 **Plan:** [202612/shorter\_ci\_waits.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/shorter_ci_waits.md)
 
 ## Description
@@ -31,6 +31,8 @@ Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0
 
 [2026-12-22T17:27:11Z · bob-cli-125.1.6--1] PROPOSED FOLLOW-UP: today's scheduled release train run 51101403344 (5d634999) failed only because its macos / unit job got no runner; every other CI job passed. The latest release is still v0.10.0 from 2026-12-16. docs/develop/releases/recover-a-failed-release.md says to rerun it with gh run rerun 51101403344 --failed. Not done here, because a green rerun can publish a release.
 
+[2026-12-22T17:28:58Z · bob-cli-125.1.6--1] Closed by explicit `sase stitch create -B close` after create_commit landed 3505ed06 ("docs(ci): record CI times before and after the job split"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-125.1.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-125.1.3](bob-cli-125.1.3.md) ✓ · ⧖ 2026-12-21
@@ -40,7 +42,7 @@ Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 3 |
+| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 4 |
 
 ## Commits
 
@@ -49,3 +51,4 @@ Checks: macos-ci-check --landed on 16cfba19 (the AGENTS.md rule commit) exited 0
 | bob-cli | [`cc1d06c`](https://github.com/bobs-org/bob-cli/commit/cc1d06c3a520e8969951cf4bc1a07d4199ffc53d) | docs(memory): point Mac changes at the macos-ci-check landed check | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:10:51 EST |
 | bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
 | bob-cli | [`3505ed0`](https://github.com/bobs-org/bob-cli/commit/3505ed0691e68a55a5f0525df049001585b11106) | docs(ci): record CI times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:28:30 EST |
+| bob-mac-capture | [`bob-mac-capture@5165cc5`](https://github.com/bobs-org/bob-mac-capture/commit/5165cc580da9baff5f3447a3d9a9b3e063effe30) | docs(ci): record gate times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:29:08 EST |

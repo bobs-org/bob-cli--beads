@@ -36,7 +36,7 @@ PROPOSED FOLLOW-UP: when two or more jobs miss a runner, macos-ci-check reruns t
 ## Dependencies
 
 - **Depends on:** [bob-cli-125.1.2](bob-cli-125.1.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-125.1.6](bob-cli-125.1.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-125.1.6](bob-cli-125.1.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

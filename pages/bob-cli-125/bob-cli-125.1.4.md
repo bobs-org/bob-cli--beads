@@ -36,7 +36,7 @@ Local on the same tree: cargo fmt, just lint and all three Linux lanes passed (1
 
 - **Depends on:** [bob-cli-125.1.1](bob-cli-125.1.1.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-125.1.2](bob-cli-125.1.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-125.1.6](bob-cli-125.1.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-125.1.6](bob-cli-125.1.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

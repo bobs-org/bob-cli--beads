@@ -56,7 +56,7 @@ flowchart TD
     n4["bob-cli-125.1.3: Split Mac Capture CI into parallel jobs [closed]"]
     n5["bob-cli-125.1.4: Split bob-cli CI by compiler memory and give macOS its own lane [closed]"]
     n6["bob-cli-125.1.5: Shorten SASE Full CI and clarify when a manual run counts [closed]"]
-    n7["bob-cli-125.1.6: Update the agent rules and record before and after times [in_progress]"]
+    n7["bob-cli-125.1.6: Update the agent rules and record before and after times [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-125.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.3.md) | [bob-cli-125.1.3](bob-cli-125.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-125.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.4.md) | [bob-cli-125.1.4](bob-cli-125.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-125.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.5.md) | [bob-cli-125.1.5](bob-cli-125.1.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 3 |
+| [bbugyi200.athena.bob-cli-125.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.6.md) | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 4 |
 | [bbugyi200.athena.bob-cli-125.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md) | [bob-cli-125.1](bob-cli-125.1.md) | 0 |
 
 ## Commits
@@ -96,3 +96,4 @@ flowchart TD
 | bob-cli | [`cc1d06c`](https://github.com/bobs-org/bob-cli/commit/cc1d06c3a520e8969951cf4bc1a07d4199ffc53d) | docs(memory): point Mac changes at the macos-ci-check landed check | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:10:51 EST |
 | bob-mac-capture | [`bob-mac-capture@16cfba1`](https://github.com/bobs-org/bob-mac-capture/commit/16cfba19bd554b45a7eaccdc2371f593803929be) | docs(agents): wait for landed commits with macos-ci-check --landed | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 07:11:16 EST |
 | bob-cli | [`3505ed0`](https://github.com/bobs-org/bob-cli/commit/3505ed0691e68a55a5f0525df049001585b11106) | docs(ci): record CI times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:28:30 EST |
+| bob-mac-capture | [`bob-mac-capture@5165cc5`](https://github.com/bobs-org/bob-mac-capture/commit/5165cc580da9baff5f3447a3d9a9b3e063effe30) | docs(ci): record gate times before and after the job split | [bob-cli-125.1.6](bob-cli-125.1.6.md) | 2026-12-22 12:29:08 EST |
