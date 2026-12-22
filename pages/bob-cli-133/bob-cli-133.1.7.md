@@ -14,7 +14,7 @@ acceptance: Run both opt-in suites against landed sase-core, compare fixtures by
 ## Dependencies
 
 - **Depends on:** [bob-cli-133.1.1](bob-cli-133.1.1.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-133.1.4](bob-cli-133.1.4.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-133.1.4](bob-cli-133.1.4.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-133.1.6](bob-cli-133.1.6.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

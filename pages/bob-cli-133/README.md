@@ -44,7 +44,7 @@ flowchart TD
     n2["bob-cli-133.1.1: Fix sase-core completion after a directive value and quiet recipe prose [closed]"]
     n3["bob-cli-133.1.2: Implement the shared completion contract in the Bob SASE plugin [closed]"]
     n4["bob-cli-133.1.3: Redesign and verify the Obsidian recipe menu [closed]"]
-    n5["bob-cli-133.1.4: Open new task recipes ready to type [in_progress]"]
+    n5["bob-cli-133.1.4: Open new task recipes ready to type [closed]"]
     n6["bob-cli-133.1.5: Make CaptureCore completion decisions and edits reliable [in_progress]"]
     n7["bob-cli-133.1.6: Connect Capture panel typing, key routing and menu to CaptureCore [in_progress]"]
     n8["bob-cli-133.1.7: Prove both surfaces against the fixed server and reconcile docs [in_progress]"]
@@ -72,7 +72,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-133.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.1/README.md) | [bob-cli-133.1.1](bob-cli-133.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-133.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md) | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-133.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.3/README.md) | [bob-cli-133.1.3](bob-cli-133.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-133.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-133.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.1.5.md) | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-133.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.6/README.md) | [bob-cli-133.1.6](bob-cli-133.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-133.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md) | [bob-cli-133.1.7](bob-cli-133.1.7.md) | 0 |
@@ -84,3 +84,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@88d01ee`](https://github.com/bobs-org/bob-plugins/commit/88d01ee4370c0e0cb658e1209cfefd155394a027) | feat(bob-sase): hold the recipe menu steady and accept only current edits | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 2026-12-22 12:51:03 EST |
 | bob-plugins | [`bob-plugins@9a94cb2`](https://github.com/bobs-org/bob-plugins/commit/9a94cb237392c6658293f4b56dfd6f4ffd289b02) | feat(bob-sase): show documentation, keys and position in a fixed-size recipe menu | [bob-cli-133.1.3](bob-cli-133.1.3.md) | 2026-12-22 13:29:15 EST |
+| bob-plugins | [`bob-plugins@838d92c`](https://github.com/bobs-org/bob-plugins/commit/838d92cc979e37c014041e946f8450ebe8528405) | feat(bob-sase): open a new task recipe ready to type on Enter | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 2026-12-22 14:05:09 EST |

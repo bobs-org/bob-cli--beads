@@ -26,7 +26,7 @@ obsidian-menu: In bob-plugins, style and bound the list, pin help and hints, and
 ## Dependencies
 
 - **Depends on:** [bob-cli-133.1.2](bob-cli-133.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-133.1.4](bob-cli-133.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-133.1.4](bob-cli-133.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -39,3 +39,15 @@ obsidian-menu: In bob-plugins, style and bound the list, pin help and hints, and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@9a94cb2`](https://github.com/bobs-org/bob-plugins/commit/9a94cb237392c6658293f4b56dfd6f4ffd289b02) | feat(bob-sase): show documentation, keys and position in a fixed-size recipe menu | [bob-cli-133.1.3](bob-cli-133.1.3.md) | 2026-12-22 13:29:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-133.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.3/README.md
+
+<!-- sase:referenced-by:end -->
