@@ -40,16 +40,18 @@ grammar: read %sase:<machine> as grammar 54 on new and existing tasks, with re-a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.5][1] | Need the phase scope, notes, and design file before continuing prior work | 1 |
-| read-by | [agent:bob-cli-122.6][2] | Prior phase notes for completion phase | 3 |
-| read-by | [agent:bob-cli-122.7][3] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
-| read-by | [agent:bob-cli-122.9][4] | Check follow-ups already recorded by sibling phases | 1 |
-| read-by | [agent:bob-cli-129.1.1][5] | Check whether the docs-check baseline failure is already tracked | 1 |
+| read-by | [agent:bob-cli-122.11][1] | Check sibling phase notes for rollout state before live drills | 1 |
+| read-by | [agent:bob-cli-122.5][2] | Need the phase scope, notes, and design file before continuing prior work | 1 |
+| read-by | [agent:bob-cli-122.6][3] | Prior phase notes for completion phase | 3 |
+| read-by | [agent:bob-cli-122.7][4] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][5] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-129.1.1][6] | Check whether the docs-check baseline failure is already tracked | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.1/README.md
 
 <!-- sase:referenced-by:end -->

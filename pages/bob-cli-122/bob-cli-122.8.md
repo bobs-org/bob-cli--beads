@@ -40,12 +40,14 @@ smoke: apply the config in order and follow a hand-typed apollo task from tag to
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.7][1] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
-| read-by | [agent:bob-cli-122.8--1][2] | Need the phase scope, notes, and design file to resume after answered questions | 1 |
-| read-by | [agent:bob-cli-122.9][3] | Check follow-ups already recorded by sibling phases | 1 |
+| read-by | [agent:bob-cli-122.11][1] | See how smoke asked Bryan to arm tasks and which agents worked it | 2 |
+| read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.8--1][3] | Need the phase scope, notes, and design file to resume after answered questions | 1 |
+| read-by | [agent:bob-cli-122.9][4] | Check follow-ups already recorded by sibling phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.8.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -35,7 +35,7 @@ Overlap: this covers the plugin side of the open ^configure-sase-gateway task. B
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-122.11](bob-cli-122.11.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-122.11](bob-cli-122.11.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.2](bob-cli-122.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [bob-cli-122.4](bob-cli-122.4.md) ✓ · ⧖ 2026-12-21
 
@@ -57,12 +57,14 @@ Overlap: this covers the plugin side of the open ^configure-sase-gateway task. B
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-122.7][1] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
-| read-by | [agent:bob-cli-122.9][2] | Confirm closed state | 4 |
-| read-by | [agent:bob-cli-12d.1.2][3] | Check its follow-up about an unfinished plugin deploy before syncing bob-ledger-tools | 1 |
+| read-by | [agent:bob-cli-122.11][1] | Check sibling phase notes for rollout state before live drills | 1 |
+| read-by | [agent:bob-cli-122.7][2] | Check sibling phase notes for rollout prerequisites and leftovers | 1 |
+| read-by | [agent:bob-cli-122.9][3] | Confirm closed state | 4 |
+| read-by | [agent:bob-cli-12d.1.2][4] | Check its follow-up about an unfinished plugin deploy before syncing bob-ledger-tools | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-122.9/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md
 
 <!-- sase:referenced-by:end -->
