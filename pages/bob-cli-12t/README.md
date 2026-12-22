@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-12t
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12t` · **Size:** large
 **Created:** 2026-12-22 08:09:35 EST
 
 ## Bob Task
@@ -52,5 +52,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12t: Fix bank row flags! [open]"]
+    n0["bob-cli-12t: Fix bank row flags! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-12t](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12t.md) | [bob-cli-12t](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`5d63499`](https://github.com/bobs-org/bob-cli/commit/5d634999a4b41312b9f454651d82b153ee85f3fe) | fix(bank): put new flag tasks below the Tasks status row | [bob-cli-12t](README.md) | 2026-12-22 10:13:15 EST |
