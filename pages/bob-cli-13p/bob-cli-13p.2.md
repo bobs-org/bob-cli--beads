@@ -45,7 +45,9 @@ gate: make bob capture refuse to newly arm a task that has TODOs until the previ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13p.6][2] | Sibling phase notes for context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -35,13 +35,7 @@ card: add a reusable confirmation to Bob Navigation Hotkeys, guard Tags and Dele
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | [bob-cli-13p.6](bob-cli-13p.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@8d758df`](https://github.com/bobs-org/bob-plugins/commit/8d758df88817dfd327b4ce52857148f5243aaddc) | feat(task-card): ask before arming a task that has TODOs | [bob-cli-13p.6](bob-cli-13p.6.md) | 2026-12-22 23:55:47 EST |
+| [bbugyi200.apollo.bob-cli-13p.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | [bob-cli-13p.6](bob-cli-13p.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -50,7 +44,9 @@ card: add a reusable confirmation to Bob Navigation Hotkeys, guard Tags and Dele
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.5][1] | Check whether the concurrent phase touches the same plugin fragments | 1 |
+| read-by | [agent:bob-cli-13p.6][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 
 <!-- sase:referenced-by:end -->

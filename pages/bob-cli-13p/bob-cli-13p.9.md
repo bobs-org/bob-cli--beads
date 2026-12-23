@@ -17,6 +17,8 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 
 [2026-12-23T04:35:22Z · bob-cli-13p.9] PROPOSED FOLLOW-UP: The Mac email-close card ignores Y and q while Caps Lock is on — mailCloseCommand in Sources/BobMacCapture/CaptureKeyCommandRouter.swift compares modifiers without removing .capsLock. Found by reading the code, not reproduced; the new TODO card handles it.
 
+[2026-12-23T06:02:34Z · bob-cli-13p.9--1] Scripts/macos-ci-check passed on the pre-merge files (Actions run 51248664049, macos and scripts jobs green). Then merged upstream 1f8ff799 and 7ea8cb49 by hand: only conflict was CapturePanelWellSurfaceTests.swift, which upstream deleted, so the TODO card outline check moved to CapturePanelWellHairlineTests.swift. On the merged files: 3829 portable tests pass (athena), bundle.sh and typecheck-tests pass (Mac), docs-check passes with BOB_BIN set to the installed bob, check-scripts passes. The merged files have not been through macOS XCTest yet; Scripts/macos-ci-check --landed covers that.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
@@ -26,4 +28,10 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@35aa318`](https://github.com/bobs-org/bob-mac-capture/commit/35aa318b2c53bfbea8f9ff767dcc75a771c1fca5) | feat(capture): ask before arming a task that has TODOs | [bob-cli-13p.9](bob-cli-13p.9.md) | 2026-12-23 01:04:15 EST |

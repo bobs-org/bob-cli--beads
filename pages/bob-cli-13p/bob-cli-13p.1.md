@@ -42,9 +42,11 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 | read-by | [agent:bob-cli-13p.1][1] | Confirm the phase closed | 2 |
 | read-by | [agent:bob-cli-13p.2][2] | See what the prerequisite phase delivered | 1 |
 | read-by | [agent:bob-cli-13p.4][3] | See what phase 1 landed | 1 |
+| read-by | [agent:bob-cli-13p.6][4] | Sibling phase notes for context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 
 <!-- sase:referenced-by:end -->

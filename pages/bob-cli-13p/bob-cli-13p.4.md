@@ -31,13 +31,7 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@0561a9c`](https://github.com/bobs-org/bob-plugins/commit/0561a9c960cfa95600bb4a48fc194fafc7930716) | feat(bob-ledger-tools): highlight task TODOs and count them on the task line | [bob-cli-13p.4](bob-cli-13p.4.md) | 2026-12-22 19:17:41 EST |
+| [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -47,8 +41,10 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.4][1] | Re-check exact visual requirements | 3 |
 | read-by | [agent:bob-cli-13p.5][2] | How the marks phase ran its real-Obsidian e2e | 2 |
+| read-by | [agent:bob-cli-13p.6][3] | Sibling phase notes for context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 
 <!-- sase:referenced-by:end -->
