@@ -109,7 +109,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13b.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md) | [bob-cli-13b.2](bob-cli-13b.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-13b.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md) | [bob-cli-13b.3](bob-cli-13b.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-13b.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.4.md) | [bob-cli-13b.4](bob-cli-13b.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.land.md) | [bob-cli-13b](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-13b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.land.md) | [bob-cli-13b](README.md) | 3 |
 
 ## Commits
 
@@ -123,6 +123,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@073770f`](https://github.com/bobs-org/bob-mac-capture/commit/073770f9c526f9aa46114ae02cb8f9dc08882a9b) | docs(ci): record why precommit checks stay on Apple silicon | [bob-cli-13b.4](bob-cli-13b.4.md) | 2026-12-23 05:19:48 EST |
 | bob-mac-capture | [`bob-mac-capture@816e2bf`](https://github.com/bobs-org/bob-mac-capture/commit/816e2bfdc61408c4b574d66b598abf6ea221a2ee) | docs(ci): compare Mac CI waits across the one-runner rollout | [bob-cli-13b](README.md) | 2026-12-23 08:00:51 EST |
 | bob-cli | [`b4d68bf`](https://github.com/bobs-org/bob-cli/commit/b4d68bf2f2d0985c9271df6cb67113a7080a7055) | fix(ci): keep looking for a new Mac check's runs before deleting its branch | [bob-cli-13b](README.md) | 2026-12-23 10:53:04 EST |
+| bob-mac-capture | [`bob-mac-capture@7f81b07`](https://github.com/bobs-org/bob-mac-capture/commit/7f81b07d90b4270ff2f25d97b26601c865280063) | fix(ci): keep looking for a new Mac check's runs before deleting its branch | [bob-cli-13b](README.md) | 2026-12-23 10:53:35 EST |
 
 <!-- sase:referenced-by:start -->
 
