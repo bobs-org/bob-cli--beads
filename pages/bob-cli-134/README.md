@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-134.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.1/README.md) | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-134.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md) | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-134.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.3.md) | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.land.md) | [bob-cli-134.1](bob-cli-134.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.land.md) | [bob-cli-134.1](bob-cli-134.1.md) | 2 |
 
 ## Commits
 
@@ -80,6 +80,7 @@ flowchart TD
 | bob-cli | [`453140b`](https://github.com/bobs-org/bob-cli/commit/453140b9c7aa4a6c9079a00c4f127ee425061445) | feat(capture): list the draft's own new tasks in the (( picker | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 2026-12-22 13:44:27 EST |
 | bob-mac-capture | [`bob-mac-capture@300d4f8`](https://github.com/bobs-org/bob-mac-capture/commit/300d4f8118b64ce68422130245204848909f13ce) | feat(capture): link to tasks from the same capture in the (( picker | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 2026-12-23 01:35:09 EST |
 | bob-cli | [`8a504ca`](https://github.com/bobs-org/bob-cli/commit/8a504cafa8f7f2d5c1a230a9251b6c839afa9345) | fix(capture): offer a draft task link only when it opens that one task | [bob-cli-134.1](bob-cli-134.1.md) | 2026-12-23 04:19:01 EST |
+| bob-cli--plans | [`bob-cli--plans@0321303`](https://github.com/bobs-org/bob-cli--plans/commit/032130328e01bf092c690c0d13e037084544a6ea) | docs(plans): mark the draft task links plan done | [bob-cli-134.1](bob-cli-134.1.md) | 2026-12-23 04:19:45 EST |
 
 <!-- sase:referenced-by:start -->
 

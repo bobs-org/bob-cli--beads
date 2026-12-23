@@ -83,13 +83,14 @@ TRIAGE, all ten outcomes from the lander's note
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.land.md) | [bob-cli-134.1](bob-cli-134.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.land.md) | [bob-cli-134.1](bob-cli-134.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8a504ca`](https://github.com/bobs-org/bob-cli/commit/8a504cafa8f7f2d5c1a230a9251b6c839afa9345) | fix(capture): offer a draft task link only when it opens that one task | [bob-cli-134.1](bob-cli-134.1.md) | 2026-12-23 04:19:01 EST |
+| bob-cli--plans | [`bob-cli--plans@0321303`](https://github.com/bobs-org/bob-cli--plans/commit/032130328e01bf092c690c0d13e037084544a6ea) | docs(plans): mark the draft task links plan done | [bob-cli-134.1](bob-cli-134.1.md) | 2026-12-23 04:19:45 EST |
 
 <!-- sase:referenced-by:start -->
 
