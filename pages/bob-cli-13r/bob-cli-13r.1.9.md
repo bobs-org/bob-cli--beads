@@ -16,3 +16,9 @@ answer-card: build the Obsidian card that confirms the answer, picks or creates 
 - **Blocks:** [bob-cli-13r.1.10](bob-cli-13r.1.10.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 0 |

@@ -15,3 +15,9 @@ question-type: add the questions config block, decide what counts as a question 
 
 - **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 0 |

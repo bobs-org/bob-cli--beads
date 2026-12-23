@@ -16,3 +16,9 @@ agent-answer: add sase bob answer, tell workers to use it, and show a done quest
 - **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.15](bob-cli-13r.1.15.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |

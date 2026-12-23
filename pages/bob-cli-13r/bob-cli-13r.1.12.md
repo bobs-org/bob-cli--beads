@@ -16,3 +16,9 @@ turn-on: check every machine, enable the type in chezmoi, add the chosen topics,
 - **Depends on:** [bob-cli-13r.1.10](bob-cli-13r.1.10.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.11](bob-cli-13r.1.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.7](bob-cli-13r.1.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.12/README.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 0 |

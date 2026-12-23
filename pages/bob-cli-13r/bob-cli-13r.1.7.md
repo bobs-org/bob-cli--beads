@@ -16,3 +16,9 @@ capture-answer: accept answer, topic and detail bullets under a question toggle,
 - **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.13](bob-cli-13r.1.13.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md) | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 0 |

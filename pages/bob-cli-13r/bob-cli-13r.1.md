@@ -10,3 +10,9 @@
 ## Description
 
 A task typed QUESTION holds one answer bullet that Bryan or an agent can write. It becomes Done only after that answer is filed as a record in the question album, with links both ways. Agents answer with one command and cannot close the bead without it.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.land/README.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 0 |

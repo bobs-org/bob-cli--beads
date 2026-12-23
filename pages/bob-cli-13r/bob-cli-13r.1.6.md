@@ -16,3 +16,9 @@ close-rule: check every open-to-Done change in capture and bob agents accept wit
 - **Blocks:** [bob-cli-13r.1.10](bob-cli-13r.1.10.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.7](bob-cli-13r.1.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |

@@ -14,3 +14,9 @@ mac-draft: apply Bob's draft edit on Return, preview the record, and draw the an
 ## Dependencies
 
 - **Depends on:** [bob-cli-13r.1.7](bob-cli-13r.1.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 0 |

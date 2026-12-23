@@ -15,3 +15,9 @@ require-answer: mark new question beads in sase-bob and send the receipt with ea
 
 - **Depends on:** [bob-cli-13r.1.11](bob-cli-13r.1.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.14](bob-cli-13r.1.14.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |

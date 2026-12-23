@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-13r.plan` · **Size:** large
 **Created:** 2026-12-22 19:06:38 EST
 
 ## Bob Task
@@ -53,5 +53,97 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13r: Add support for special new `#QUESTION` task type! [open]"]
+    n0["bob-cli-13r: Add support for special new `#QUESTION` task type! [in_progress]"]
+    n1["bob-cli-13r.1: Question tasks that file their answer before they close [in_progress]"]
+    n2["bob-cli-13r.1.1: Shorten long record filenames and stop repeating the title in the index [closed]"]
+    n3["bob-cli-13r.1.10: Open the Answer Card from every Obsidian close [in_progress]"]
+    n4["bob-cli-13r.1.11: Let agents answer with sase bob answer [in_progress]"]
+    n5["bob-cli-13r.1.12: Turn question tasks on and document them [in_progress]"]
+    n6["bob-cli-13r.1.13: Fill in and preview the answer in Mac Capture [in_progress]"]
+    n7["bob-cli-13r.1.14: Let a bead require an answer before a done close [in_progress]"]
+    n8["bob-cli-13r.1.15: Require an answer on question beads [in_progress]"]
+    n9["bob-cli-13r.1.2: Give Bob a protected question type [in_progress]"]
+    n10["bob-cli-13r.1.3: Teach Bob the answer bullet [in_progress]"]
+    n11["bob-cli-13r.1.4: List questions and write answers from the command line [in_progress]"]
+    n12["bob-cli-13r.1.5: File an answer as a linked record [in_progress]"]
+    n13["bob-cli-13r.1.6: Refuse Done on every Bob path until the answer is filed [in_progress]"]
+    n14["bob-cli-13r.1.7: Answer and close a question from a capture draft [in_progress]"]
+    n15["bob-cli-13r.1.8: Draw the answer bullet in Obsidian and protect the type there [in_progress]"]
+    n16["bob-cli-13r.1.9: Build the Answer Card [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n1 --> n14
+    n1 --> n15
+    n1 --> n16
+    n2 -.-> n12
+    n3 -.-> n5
+    n4 -.-> n5
+    n4 -.-> n8
+    n7 -.-> n8
+    n9 -.-> n11
+    n9 -.-> n15
+    n10 -.-> n11
+    n10 -.-> n15
+    n11 -.-> n4
+    n11 -.-> n12
+    n12 -.-> n13
+    n12 -.-> n16
+    n13 -.-> n3
+    n13 -.-> n14
+    n14 -.-> n5
+    n14 -.-> n6
+    n15 -.-> n16
+    n16 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.12/README.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.14/README.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md) | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.land/README.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0fb85ee`](https://github.com/bobs-org/bob-cli/commit/0fb85eef3919c69eddb773346f5ead77585593dc) | fix(records): cap long record filenames and skip repeated titles in the index | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 2026-12-22 21:46:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-13r.cld][1] | Read my assigned research task | 1 |
+| read-by | [agent:research.bob-cli-13r.final][2] | Lead research: read the requirements | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.final/README.md
+
+<!-- sase:referenced-by:end -->
