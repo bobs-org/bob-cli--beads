@@ -22,13 +22,19 @@ walk: In bob-navigation-hotkeys, add the `a` family to the keys, repeats, select
 ## Dependencies
 
 - **Depends on:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-12d.1.5](bob-cli-12d.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-12d.1.5](bob-cli-12d.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@589d091`](https://github.com/bobs-org/bob-plugins/commit/589d09128455ff8893b739670f8409f76dac4b06) | feat(walks): step through the tasks whose agents need Bryan with \]a | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 2026-12-22 05:01:37 EST |
 
 <!-- sase:referenced-by:start -->
 

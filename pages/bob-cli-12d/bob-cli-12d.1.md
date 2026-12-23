@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agent_walk.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_walk.md
 
@@ -38,7 +38,9 @@ Bryan sees how many agent-assigned tasks need an answer beside `a` in Obsidian a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.4][1] | Check which walk notes and docs the concurrent agent-walk epic owns before editing Today Walk and Walker Footer | 1 |
+| read-by | [agent:research.bob-cli-13a.cld][2] | Reconstruct Mac CI waits for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13a.cld/README.md
 
 <!-- sase:referenced-by:end -->

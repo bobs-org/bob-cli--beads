@@ -24,7 +24,7 @@ report: Add the read-only `a` family to `bob walks` in bob-cli as an additive to
 ## Dependencies
 
 - **Blocks:** [bob-cli-12d.1.2](bob-cli-12d.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-12d.1.4](bob-cli-12d.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-12d.1.4](bob-cli-12d.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
