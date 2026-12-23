@@ -29,13 +29,14 @@ plugin-row: copy the vectors into each plugin twin, draw the A mark and ANSWERED
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b1fe365`](https://github.com/bobs-org/bob-cli/commit/b1fe365020652af224ffa02de678096ef7ba8807) | docs(questions): say how Obsidian protects and marks questions | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2026-12-22 23:16:17 EST |
+| bob-plugins | [`bob-plugins@89887ca`](https://github.com/bobs-org/bob-plugins/commit/89887cad53a4adde6d94ccc0fc8a8b05c8b8cadf) | feat(questions): draw a task's answer and keep a question's type | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2026-12-22 23:17:04 EST |
 
 <!-- sase:referenced-by:start -->
 
