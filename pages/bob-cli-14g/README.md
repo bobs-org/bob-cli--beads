@@ -60,7 +60,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-14g](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14g.md) | [bob-cli-14g](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-14g](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14g.md) | [bob-cli-14g](README.md) | 3 |
 
 ## Commits
 
@@ -68,3 +68,16 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`ef2a412`](https://github.com/bobs-org/bob-cli/commit/ef2a412b5c0d2673197acb732f5813fed5fcee47) | feat(walks): report the Gmail envelope counts Obsidian shows | [bob-cli-14g](README.md) | 2026-12-23 10:26:00 EST |
 | bob-plugins | [`bob-plugins@13428ea`](https://github.com/bobs-org/bob-plugins/commit/13428ea70969b3db68eb38fec5d36120045a1f96) | test(gmail): check the envelope against bob-cli's shared vectors | [bob-cli-14g](README.md) | 2026-12-23 10:26:28 EST |
+| bob-mac-capture | [`bob-mac-capture@76b4b68`](https://github.com/bobs-org/bob-mac-capture/commit/76b4b6812a7e9f925ca63646eef64f80d14e625c) | feat(agenda): show Obsidian's Gmail envelopes in the title row | [bob-cli-14g](README.md) | 2026-12-23 13:27:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-14g--code][1] | Implementing its approved plan | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14g.md
+
+<!-- sase:referenced-by:end -->
