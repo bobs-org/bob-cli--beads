@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-153
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-153` · **Size:** large
 **Created:** 2026-12-23 13:25:55 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-153: Fix captures so the `%o` and `%sase` directives can be used in the same capture that adds note bullets to a task! [open]"]
+    n0["bob-cli-153: Fix captures so the `%o` and `%sase` directives can be used in the same capture that adds note bullets to a task! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-153](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md) | [bob-cli-153](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`07f8130`](https://github.com/bobs-org/bob-cli/commit/07f81305169f978f619eb85b7fd66160d6290a16) | feat(capture)!: let notes share an item with a tag or recipe edit | [bob-cli-153](README.md) | 2026-12-23 16:26:45 EST |
