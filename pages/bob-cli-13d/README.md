@@ -74,7 +74,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md) | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 2 |
 
 ## Commits
 
@@ -86,6 +86,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@790c707`](https://github.com/bobs-org/bob-mac-capture/commit/790c7073eb64421ae5047163ba84d3c4ab69b911) | feat(agenda): paint the GMAIL review group in the NEW red | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 2026-12-23 01:01:00 EST |
 | bob-cli | [`238b9d8`](https://github.com/bobs-org/bob-cli/commit/238b9d85db7c1dd3873f50b60d7d2432b76fc8f1) | docs(freshness): record why due email tasks walk in GMAIL | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 2026-12-23 03:00:32 EST |
 | bob-plugins | [`bob-plugins@96cc8d3`](https://github.com/bobs-org/bob-plugins/commit/96cc8d38ac9cdf2b3b634297f4754871e33b7aa1) | test(freshness): cover the GMAIL group in the walk previews and tests | [bob-cli-13d.1](bob-cli-13d.1.md) | 2026-12-23 03:33:18 EST |
+| bob-cli--plans | [`bob-cli--plans@56fa538`](https://github.com/bobs-org/bob-cli--plans/commit/56fa538e322ea5eab0e0abdd520f12b25cf51e35) | chore(plans): mark the GMAIL review group plan done | [bob-cli-13d.1](bob-cli-13d.1.md) | 2026-12-23 03:33:50 EST |
 
 <!-- sase:referenced-by:start -->
 

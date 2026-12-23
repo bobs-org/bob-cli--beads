@@ -47,13 +47,14 @@ Not done: no check in a live Obsidian (steps for Bryan are in 13d.1.5 note 3). W
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@96cc8d3`](https://github.com/bobs-org/bob-plugins/commit/96cc8d38ac9cdf2b3b634297f4754871e33b7aa1) | test(freshness): cover the GMAIL group in the walk previews and tests | [bob-cli-13d.1](bob-cli-13d.1.md) | 2026-12-23 03:33:18 EST |
+| bob-cli--plans | [`bob-cli--plans@56fa538`](https://github.com/bobs-org/bob-cli--plans/commit/56fa538e322ea5eab0e0abdd520f12b25cf51e35) | chore(plans): mark the GMAIL review group plan done | [bob-cli-13d.1](bob-cli-13d.1.md) | 2026-12-23 03:33:50 EST |
 
 <!-- sase:referenced-by:start -->
 
