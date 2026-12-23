@@ -15,7 +15,7 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 
 - **Depends on:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13q.1.7](bob-cli-13q.1.7.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

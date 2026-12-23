@@ -30,19 +30,13 @@ For the prove phase:
 
 - **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.7](bob-cli-13q.1.7.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@aa14b61`](https://github.com/bobs-org/bob-plugins/commit/aa14b6147c76b72a07994655ade1d8aaacc999e8) | feat(bob-conflicts): show what sync set aside and answer it with one key | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 2026-12-23 04:46:03 EST |
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

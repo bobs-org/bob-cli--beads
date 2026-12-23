@@ -51,7 +51,7 @@ flowchart TD
     n0["bob-cli-13q: Make conflicts easy to visualize and restore in Obsidian! [in_progress]"]
     n1["bob-cli-13q.1: Make sync conflicts rare, impossible to miss, and one key to fix from the card [in_progress]"]
     n2["bob-cli-13q.1.1: Reconcile three versions of a Markdown note [closed]"]
-    n3["bob-cli-13q.1.10: Queue dispatch writes without exposing a claimed request again [in_progress]"]
+    n3["bob-cli-13q.1.10: Queue dispatch writes without exposing a claimed request again [closed]"]
     n4["bob-cli-13q.1.11: Queue reading tasks created on servers [in_progress]"]
     n5["bob-cli-13q.1.12: Drill a real conflict end to end and turn the queue on [in_progress]"]
     n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [closed]"]
@@ -60,7 +60,7 @@ flowchart TD
     n9["bob-cli-13q.1.5: Restore, dismiss and undo from one Bob command [closed]"]
     n10["bob-cli-13q.1.6: Build the Conflict Card, ]c and the red footer chip [closed]"]
     n11["bob-cli-13q.1.7: Show set-aside changes where they belonged in the note [closed]"]
-    n12["bob-cli-13q.1.8: Badge the menu bar and idle panel while a conflict is open [in_progress]"]
+    n12["bob-cli-13q.1.8: Badge the menu bar and idle panel while a conflict is open [closed]"]
     n13["bob-cli-13q.1.9: Deliver queued note changes through vault-sync [closed]"]
     n0 --> n1
     n1 --> n2
@@ -97,17 +97,17 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.md) | [bob-cli-13q](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md) | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 1 |
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.8.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.8.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.land/README.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 0 |
 
 ## Commits
@@ -119,8 +119,8 @@ flowchart TD
 | bob-cli | [`76f2f91`](https://github.com/bobs-org/bob-cli/commit/76f2f91947234c2534068f4010c5e2f41bb05dc1) | feat(vault): commit files and journals together under a held lock | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 2026-12-23 00:07:21 EST |
 | bob-cli | [`1870c87`](https://github.com/bobs-org/bob-cli/commit/1870c874791e10c481e158b65fbe8a538b08b4cc) | feat(conflicts): list what sync set aside until the vault has it again | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 2026-12-23 02:00:45 EST |
 | bob-cli | [`d9e410f`](https://github.com/bobs-org/bob-cli/commit/d9e410f809720f5469c05db6547e0a58f4ddbb2e) | feat(conflicts): put a set-aside change back, keep the note, or undo that | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 2026-12-23 03:47:06 EST |
-| bob-plugins | [`bob-plugins@aa14b61`](https://github.com/bobs-org/bob-plugins/commit/aa14b6147c76b72a07994655ade1d8aaacc999e8) | feat(bob-conflicts): show what sync set aside and answer it with one key | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 2026-12-23 04:46:03 EST |
-| bob-mac-capture | [`bob-mac-capture@20db131`](https://github.com/bobs-org/bob-mac-capture/commit/20db131bbdd70fb2e4881dd79c44f150f4549da2) | feat(conflicts): show what sync set aside in the menu bar and idle panel | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 2026-12-23 06:55:08 EST |
+| bob-cli | [`c967074`](https://github.com/bobs-org/bob-cli/commit/c9670744865e8cf4354911e6aaa542d855d970fb) | feat(vault-sync): make note changes that servers queue on one enrolled machine | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 2026-12-23 05:46:41 EST |
+| bob-cli | [`a9c3651`](https://github.com/bobs-org/bob-cli/commit/a9c365192ed6d62855a2cda156477230f1ac51ba) | feat(agents): queue dispatch writes on servers for the enrolled machine | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 2026-12-23 07:50:53 EST |
 
 <!-- sase:referenced-by:start -->
 
