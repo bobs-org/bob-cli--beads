@@ -56,10 +56,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-153](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md) | [bob-cli-153](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-153](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md) | [bob-cli-153](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`07f8130`](https://github.com/bobs-org/bob-cli/commit/07f81305169f978f619eb85b7fd66160d6290a16) | feat(capture)!: let notes share an item with a tag or recipe edit | [bob-cli-153](README.md) | 2026-12-23 16:26:45 EST |
+| bob-cli | [`e5b7ee5`](https://github.com/bobs-org/bob-cli/commit/e5b7ee521ebdfbbed07e9939f9b96416108a91c1) | test(docs): stub the capture page in the compatibility fixture | [bob-cli-153](README.md) | 2026-12-23 18:07:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-153--code][1] | Check status before landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md
+
+<!-- sase:referenced-by:end -->
