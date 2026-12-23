@@ -48,10 +48,12 @@ file-record: add bob questions file and check, with topic creation, links both w
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
 | read-by | [agent:bob-cli-13r.1.5][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-13r.1.9][3] | See what the record filing phase landed | 1 |
+| read-by | [agent:bob-cli-13r.1.7][3] | Prior phase notes for capture-answer | 1 |
+| read-by | [agent:bob-cli-13r.1.9][4] | See what the record filing phase landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->

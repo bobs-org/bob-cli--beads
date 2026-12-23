@@ -43,8 +43,10 @@ capture-answer: accept answer, topic and detail bullets under a question toggle,
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13r.1.9][1] | How the earlier Obsidian phase deployed | 2 |
+| read-by | [agent:bob-cli-13r.1.7][1] | Confirm the phase bead closed | 2 |
+| read-by | [agent:bob-cli-13r.1.9][2] | How the earlier Obsidian phase deployed | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,10 +43,12 @@ record-names: cap generated record filenames at a word boundary (fixes bob-cli-1
 | read-by | [agent:bob-cli-13r.1.1][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-13r.1.3][3] | Check whether this sibling phase landed before wiring the merge predicate | 3 |
 | read-by | [agent:bob-cli-13r.1.5][4] | Learn what earlier phases landed and noted | 1 |
+| read-by | [agent:bob-cli-13r.1.7][5] | Prior phase notes for capture-answer | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md
 
 <!-- sase:referenced-by:end -->

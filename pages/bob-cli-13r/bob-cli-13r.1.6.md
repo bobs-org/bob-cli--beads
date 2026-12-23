@@ -45,12 +45,14 @@ close-rule: check every open-to-Done change in capture and bob agents accept wit
 | read-by | [agent:bob-cli-13r.1.10][2] | What the Done refusal phase delivered | 1 |
 | read-by | [agent:bob-cli-13r.1.5][3] | Neighbor phase scope | 1 |
 | read-by | [agent:bob-cli-13r.1.6][4] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-13r.1.9][5] | How an earlier plugin phase deployed | 1 |
+| read-by | [agent:bob-cli-13r.1.7][5] | Prior phase notes for capture-answer | 1 |
+| read-by | [agent:bob-cli-13r.1.9][6] | How an earlier plugin phase deployed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->
