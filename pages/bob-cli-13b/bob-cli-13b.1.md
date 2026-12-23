@@ -52,8 +52,10 @@ one-mac: put the build, both test shards, and the package checks in one macos-26
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.land][1] | Map leftover issues onto this phase | 1 |
 | read-by | [agent:bob-cli-13b.1--1][2] | Resume the phase: check scope, notes, and decisions before rerunning the precommit gate | 1 |
+| read-by | [agent:bob-cli-13b.3--1][3] | Need notes 6 and 7 on the --landed gap | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.1.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md
 
 <!-- sase:referenced-by:end -->
