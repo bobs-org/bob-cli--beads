@@ -22,7 +22,7 @@ task-writes: reuse the TODO report and confirmation for task split, task restore
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -42,10 +42,12 @@ task-writes: reuse the TODO report and confirmation for task split, task restore
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13p.6][1] | Sibling phase notes for context | 1 |
-| read-by | [agent:bob-cli-13p.7][2] | Consistency of split/carry gesture wording with the CLI | 1 |
+| read-by | [agent:bob-cli-13p.3][1] | Check the phase notes before closing | 2 |
+| read-by | [agent:bob-cli-13p.6][2] | Sibling phase notes for context | 1 |
+| read-by | [agent:bob-cli-13p.7][3] | Consistency of split/carry gesture wording with the CLI | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
 
 <!-- sase:referenced-by:end -->

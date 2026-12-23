@@ -24,7 +24,7 @@ gate: make bob capture refuse to newly arm a task that has TODOs until the previ
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.3](bob-cli-13p.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.9](bob-cli-13p.9.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.9](bob-cli-13p.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -45,9 +45,11 @@ gate: make bob capture refuse to newly arm a task that has TODOs until the previ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.2][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-13p.6][2] | Sibling phase notes for context | 1 |
+| read-by | [agent:bob-cli-13p.3][2] | Prior phase notes | 1 |
+| read-by | [agent:bob-cli-13p.6][3] | Sibling phase notes for context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-13p](README.md) / bob-cli-13p.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.kg--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.kg.md) · **Assignee:** `bob-cli-13p.9` · **Size:** medium
-**Created:** 2026-12-22 16:25:57 EST
+**Created:** 2026-12-22 16:25:57 EST · **Closed:** 2026-12-23 02:07:38 EST
 **Plan:** [202612/task\_todos\_2.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_todos_2.md)
 
 ## Description
@@ -18,6 +18,8 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 [2026-12-23T04:35:22Z · bob-cli-13p.9] PROPOSED FOLLOW-UP: The Mac email-close card ignores Y and q while Caps Lock is on — mailCloseCommand in Sources/BobMacCapture/CaptureKeyCommandRouter.swift compares modifiers without removing .capsLock. Found by reading the code, not reproduced; the new TODO card handles it.
 
 [2026-12-23T06:02:34Z · bob-cli-13p.9--1] Scripts/macos-ci-check passed on the pre-merge files (Actions run 51248664049, macos and scripts jobs green). Then merged upstream 1f8ff799 and 7ea8cb49 by hand: only conflict was CapturePanelWellSurfaceTests.swift, which upstream deleted, so the TODO card outline check moved to CapturePanelWellHairlineTests.swift. On the merged files: 3829 portable tests pass (athena), bundle.sh and typecheck-tests pass (Mac), docs-check passes with BOB_BIN set to the installed bob, check-scripts passes. The merged files have not been through macOS XCTest yet; Scripts/macos-ci-check --landed covers that.
+
+[2026-12-23T07:07:38Z · bob-cli-13p.9--2] Landed as bob-mac-capture 35aa318b on origin/master. Scripts/macos-ci-check --landed is green on that exact SHA (Actions run 51262110328): the macos job passed Build, both XCTest shards, formatting, bundle, signature, launch smoke test and install/reinstall, and the scripts job passed. This run covers the merged files that note 3 said had not been through macOS XCTest. Earlier checks: 3829 portable tests, docs-check and check-scripts passed before the last two upstream commits (f271eb54, 790c7073) were pulled in; the panel model was driven against a real bob on a scratch vault (note 1). Not done: nobody has clicked through the card in the installed app. Note 2's Caps Lock follow-up is still open.
 
 ## Dependencies
 

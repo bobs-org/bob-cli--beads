@@ -26,13 +26,19 @@ promote: ask once when a split, requirement carry or bullet promotion creates a 
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.6](bob-cli-13p.6.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@8fee66d`](https://github.com/bobs-org/bob-plugins/commit/8fee66db87c983b6cb5224b9b3ab07c9e725b683) | feat(tasks): ask before tagged text becomes a live agent task | [bob-cli-13p.7](bob-cli-13p.7.md) | 2026-12-23 01:20:43 EST |
 
 <!-- sase:referenced-by:start -->
 
