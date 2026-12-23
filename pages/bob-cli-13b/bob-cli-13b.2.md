@@ -33,8 +33,8 @@ For the epic: this is live evidence for the gap already noted as open on bob-cli
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13b.3](bob-cli-13b.3.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13b.4](bob-cli-13b.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13b.3](bob-cli-13b.3.md) ✓ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13b.4](bob-cli-13b.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

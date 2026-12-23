@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/mac_ci_wait_loops.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-13f][2] | Handles the same runner shortage for Mac Capture; its plan leaves bob-cli's own Mac jobs out |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/mac_ci_wait_loops.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13f/README.md
@@ -41,14 +41,26 @@ Two facts for the fix. (1) `gh api rate_limit` was wrong here: it said 88 used, 
 
 [2026-12-23T04:19:33Z · bob-cli-129.1.land--6] Follow-up to note 4 (from bob-cli-129.1.land), more evidence for 13b.3: run 51221515401 of 800664b4, the first master run with the one-job layout, also got no Mac. GitHub cancelled its macos job at 04:11 UTC on 2026-12-23 after 2h25m ("The job was not acquired by Runner of type hosted even after multiple attempts"). --landed exited 2 and did not rerun it, because master had moved to 562830e3. With one job, a lost runner leaves no Mac result at all for that commit; under the old layout 73945f1e still kept both test shards. The request in note 4 not to cancel that run no longer applies.
 
+[2026-12-23T12:40:58Z · bob-cli-13b.land] LAND AUDIT. Read all 5 epic and 20 child notes, all four closed phases and DECISIONS, the linked plan, the six commits and source. No NO COMMIT entries. Mac 800664b4 preserves required coverage and failure isolation, including 97399d02's sixth Python suite. Verified green 51139725107 and red probe 51139723189. Own push 51221515401 missed, descendant 562830e3 had identical workflow/scripts and passed 51236207241. d2e9ebaa0/ce274e64 handle quota, 304s, limits and known failed cancels. 51141692807 waited 668s, later hit the 4h queue limit, and 51204048254 missed two Macs. a82656811/9bd9fdb9 implement partial reruns, joining and clean rebase. Confirmed 51279836411 retained scripts across attempts, rebase proof 4.7s, landed 51303404940 green. bob-cli-ti closed. c96707448 removed the unrelated Neighbors import. Intel decision honored at 073770f9. Four runs missed all three adoption criteria, the fifth was stopped by the failure rule, Apple silicon stays, and 51307903105 passed. Only factual layout edits to Mac AGENTS. No rule text, hardware, release or workflow change outside plan. No parent. bob-cli-13a already returned and closed. Intervening history through bob-cli 2152ba174 and Mac 8e0b92f7 checked. New fixture generators coexist. Both scripts and suites compare equal. 121/121 tests per copy plus all 66 other Mac script tests passed. The 20-landing audit is file:explicit:b135701da5158b0409352cb2. Added the comparison to the Mac CI page. Trimmed combined keyboard and protocol overages by editing earlier prose, all ten docs gates passed. No epic symbols at audit. Remaining blocker in 13b.2/3 cleanup, see next note.
+
+[2026-12-23T12:41:09Z · bob-cli-13b.land] DISCOVERED ISSUE: The gate can still orphan a run before the first confirmed ID. Both copies reproduced SIGTERM just after push with World.interrupt_after_push=True. With listed_after=5, run 101 stays live and the gate deletes its ref without any cancel. A quota reset beyond cleanup does the same. With immediate visibility it cancels correctly. cancel_unfinished calls discover only once and Track.unfinished is false for an unknown ID. file:explicit:002e2194a767bd5691760aa7 contains the controlled reproduction. This is a remaining part of the approved no-orphan behavior, reserved for a small closing tale. No new task for this gap. Do not close until verified.
+
+[2026-12-23T12:59:37Z · bob-cli-13b.land] LAND FOLLOW-UP TRIAGE via /sase_new_task. All six PROPOSED FOLLOW-UP entries accounted for.
+- bob-cli-13b.1 #1 went to ready bob-cli-14b for gating new Swift style violations while preserving the existing baseline. #4 added a +1 to bob-cli-141 for the same 600 s documentation build timeout, with over seven minutes spent waiting for a compile slot.
+- bob-cli-13b.1 #6, epic #3–5 and bob-cli-13b.2 #3 went to ready bob-cli-14c for recovery when a landed job missed its Mac and master advanced. Declined counting a different tree as a pass because the approved --landed rule requires an exact match. bob-cli-13h handles runner diagnostics and bob-cli-13f handles CLI release jobs separately.
+- bob-cli-13b.3 #2 went to ready bob-cli-14d for parallel offline checks. Both 121-test copies passed together in 31.57 s. #6 went to ready bob-cli-14e for the extra mixed-case block warning confirmed in run 51271492978. Originating epic bob-cli-134.1 is closed.
+- bob-cli-13b.4 #3 had two distinct failures, each in one of four identical Intel trees. Attached the held-list budget miss to active bob-cli-133.1 as a DISCOVERED ISSUE because its phase 5 added the test in 562830e3. f874cef9 changes the measured work and retains 50 ms. No duplicate task. The independent legacy hash tip timeout went to ready bob-cli-14f.
+- speedup_task=yes went to ready bob-cli-14a to remove fake-bob process and sleep costs and isolate shard watchdogs for safe parallelism. No hardware task or extra rule text per the explicit decisions. No other declines. The missed cancellation in #7 remains epic work.
+Rechecked drift. Mac f874cef9 changed recipe completion, including the test above. Trimmed the new capture-panel paragraph to restore the combined word budget. All 8 lock tests and all 10 docs gates passed again (449 tests, one optional fonts skip). CLI a9c365192 changes dispatch and queued writes, no CI overlap. just check passed on 2152ba174, ToolRun ed6f1ca2317a8fe048c7751dc7112192. Both gate and suite pairs still compare equal. No epic symbols. The closing tale must repeat these dispositions in the close note.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-13b.1](bob-cli-13b.1.md) | Run Mac Capture CI on one Mac instead of three | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13b.2](bob-cli-13b.2.md) | Make macos-ci-check survive quota limits and long queues | ✓ closed | medium | 2026-12-22 | 1 | 2 |
-| [bob-cli-13b.3](bob-cli-13b.3.md) | Stop macos-ci-check from repeating finished work | ◐ in_progress | medium | 2026-12-22 | 1 | 2 |
-| [bob-cli-13b.4](bob-cli-13b.4.md) | Try Intel Macs for precommit checks | ◐ in_progress | small | 2026-12-22 | 1 | 1 |
+| [bob-cli-13b.3](bob-cli-13b.3.md) | Stop macos-ci-check from repeating finished work | ✓ closed | medium | 2026-12-22 | 1 | 2 |
+| [bob-cli-13b.4](bob-cli-13b.4.md) | Try Intel Macs for precommit checks | ✓ closed | small | 2026-12-22 | 1 | 1 |
 
 ## Lineage
 
@@ -57,8 +69,8 @@ flowchart TD
     n0["bob-cli-13b: Stop Mac Capture agents from waiting hours on CI [in_progress]"]
     n1["bob-cli-13b.1: Run Mac Capture CI on one Mac instead of three [closed]"]
     n2["bob-cli-13b.2: Make macos-ci-check survive quota limits and long queues [closed]"]
-    n3["bob-cli-13b.3: Stop macos-ci-check from repeating finished work [in_progress]"]
-    n4["bob-cli-13b.4: Try Intel Macs for precommit checks [in_progress]"]
+    n3["bob-cli-13b.3: Stop macos-ci-check from repeating finished work [closed]"]
+    n4["bob-cli-13b.4: Try Intel Macs for precommit checks [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -81,7 +93,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13b.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md) | [bob-cli-13b.2](bob-cli-13b.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-13b.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md) | [bob-cli-13b.3](bob-cli-13b.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-13b.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.4.md) | [bob-cli-13b.4](bob-cli-13b.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13b.land/README.md) | [bob-cli-13b](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13b.land/README.md) | [bob-cli-13b](README.md) | 1 |
 
 ## Commits
 
@@ -93,6 +105,7 @@ flowchart TD
 | bob-cli | [`a826568`](https://github.com/bobs-org/bob-cli/commit/a8265681106b72d31c7b3d0983acd8c1531c330a) | feat(ci): reuse finished, running, and rebased Mac checks | [bob-cli-13b.3](bob-cli-13b.3.md) | 2026-12-23 04:56:05 EST |
 | bob-mac-capture | [`bob-mac-capture@9bd9fdb`](https://github.com/bobs-org/bob-mac-capture/commit/9bd9fdb9f000e386e83206a982d57fa2543d4efa) | feat(ci): reuse finished, running, and rebased Mac checks | [bob-cli-13b.3](bob-cli-13b.3.md) | 2026-12-23 04:56:34 EST |
 | bob-mac-capture | [`bob-mac-capture@073770f`](https://github.com/bobs-org/bob-mac-capture/commit/073770f9c526f9aa46114ae02cb8f9dc08882a9b) | docs(ci): record why precommit checks stay on Apple silicon | [bob-cli-13b.4](bob-cli-13b.4.md) | 2026-12-23 05:19:48 EST |
+| bob-mac-capture | [`bob-mac-capture@816e2bf`](https://github.com/bobs-org/bob-mac-capture/commit/816e2bfdc61408c4b574d66b598abf6ea221a2ee) | docs(ci): compare Mac CI waits across the one-runner rollout | [bob-cli-13b](README.md) | 2026-12-23 08:00:51 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -102,8 +115,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-11y.land--6][1] | See whether phase 3 lets a clean rebase reuse this work's green macOS run | 1 |
 | read-by | [agent:bob-cli-125.1.land][2] | Map this epic's leftover issues onto the epic that now owns the gate script | 3 |
+| read-by | [agent:bob-cli-13b.4--1][3] | Need the epic decisions and the Intel phase bar | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.4.md
 
 <!-- sase:referenced-by:end -->

@@ -29,8 +29,8 @@ one-mac: put the build, both test shards, and the package checks in one macos-26
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13b.3](bob-cli-13b.3.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13b.4](bob-cli-13b.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13b.3](bob-cli-13b.3.md) ✓ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13b.4](bob-cli-13b.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
