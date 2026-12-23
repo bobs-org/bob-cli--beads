@@ -31,7 +31,7 @@ Not done: no Mac p95 was measured. No other phase's work was started, and neithe
 ## Dependencies
 
 - **Depends on:** [bob-cli-13m.1.3](bob-cli-13m.1.3.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
