@@ -59,11 +59,13 @@ Remaining: live precommit check, land both repos, --landed, settle bob-cli-ti, c
 | read-by | [agent:bob-cli-12d.1.land][3] | Check whether it covers landed reruns after master moves | 1 |
 | read-by | [agent:bob-cli-13b.2--1][4] | Check whether the next phase has started and already covers the whole-run rerun seen in the live check | 1 |
 | read-by | [agent:bob-cli-13b.3--1][5] | Finish gate-reuse phase: need notes and design | 1 |
+| read-by | [agent:bob-cli-13b.land][6] | Cross-check landing dispositions against any updated phase proposals | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.land.md
 
 <!-- sase:referenced-by:end -->

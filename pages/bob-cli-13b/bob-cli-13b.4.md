@@ -46,8 +46,10 @@ intel: run five fresh checks on macos-26-intel, adopt it for precommit checks on
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.land][1] | Map leftover issues onto this phase | 1 |
 | read-by | [agent:bob-cli-13b.4--1][2] | Need the phase scope, notes and trial bar | 1 |
+| read-by | [agent:bob-cli-13b.land][3] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.land.md
 
 <!-- sase:referenced-by:end -->

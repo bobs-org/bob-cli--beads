@@ -58,9 +58,11 @@ For the epic: this is live evidence for the gap already noted as open on bob-cli
 | read-by | [agent:bob-cli-125.1.land][1] | Map leftover issues onto this phase | 1 |
 | read-by | [agent:bob-cli-13b.1--1][2] | Check whether gate-wait landed and what it changed in the shared docs page | 1 |
 | read-by | [agent:bob-cli-13b.2--1][3] | Need the phase scope, notes and design file to finish the phase | 1 |
+| read-by | [agent:bob-cli-13b.land][4] | Cross-check landing dispositions against any updated phase proposals | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.1.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.land.md
 
 <!-- sase:referenced-by:end -->
