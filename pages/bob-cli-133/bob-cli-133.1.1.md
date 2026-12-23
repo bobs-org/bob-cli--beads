@@ -35,8 +35,10 @@ server-context: In gh:sase-org/sase-core, stop a colon directive from claiming t
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-133.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-133.1.2][2] | Check whether the preceding contract phase landed and what it recorded | 1 |
+| read-by | [agent:bob-cli-133.1.7][3] | Check sibling phase notes and landed work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md
 
 <!-- sase:referenced-by:end -->

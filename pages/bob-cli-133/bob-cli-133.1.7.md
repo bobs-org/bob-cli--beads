@@ -40,3 +40,15 @@ acceptance: Run both opt-in suites against landed sase-core, compare fixtures by
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e56547d`](https://github.com/bobs-org/bob-cli/commit/e56547d7aca34471dea4d8c9a472de2069a24a88) | docs(capture): record the shared recipe completion contract | [bob-cli-133.1.7](bob-cli-133.1.7.md) | 2026-12-23 09:16:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-133.1.7][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -44,9 +44,11 @@ obsidian-engine: In bob-plugins, separate the completion session from requests a
 | read-by | [agent:bob-cli-133.1.2][1] | Check which notes landed before retrying | 2 |
 | read-by | [agent:bob-cli-133.1.3][2] | See what the previous phase landed | 1 |
 | read-by | [agent:bob-cli-133.1.4][3] | Check whether the perf failure is already recorded | 1 |
+| read-by | [agent:bob-cli-133.1.7][4] | Check sibling phase notes and landed work | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md
 
 <!-- sase:referenced-by:end -->

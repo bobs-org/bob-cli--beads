@@ -53,9 +53,11 @@ mac-completion: In bob-mac-capture, track recipe keystrokes, sync and accept aga
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-133.1.6--2][1] | Find the ordinal of the note to correct | 2 |
-| read-by | [agent:bob-cli-13b.land][2] | Check ownership of the 1,700-row completion performance test | 1 |
+| read-by | [agent:bob-cli-133.1.7][2] | Check sibling phase notes and landed work | 1 |
+| read-by | [agent:bob-cli-13b.land][3] | Check ownership of the 1,700-row completion performance test | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.1.6.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
 
 <!-- sase:referenced-by:end -->
