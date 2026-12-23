@@ -56,7 +56,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-153](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md) | [bob-cli-153](README.md) | 2 |
+| [bbugyi200.apollo.bob-cli-153](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-153.md) | [bob-cli-153](README.md) | 3 |
 
 ## Commits
 
@@ -64,6 +64,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`07f8130`](https://github.com/bobs-org/bob-cli/commit/07f81305169f978f619eb85b7fd66160d6290a16) | feat(capture)!: let notes share an item with a tag or recipe edit | [bob-cli-153](README.md) | 2026-12-23 16:26:45 EST |
 | bob-cli | [`e5b7ee5`](https://github.com/bobs-org/bob-cli/commit/e5b7ee521ebdfbbed07e9939f9b96416108a91c1) | test(docs): stub the capture page in the compatibility fixture | [bob-cli-153](README.md) | 2026-12-23 18:07:10 EST |
+| bob-mac-capture | [`bob-mac-capture@ec2cb5b`](https://github.com/bobs-org/bob-mac-capture/commit/ec2cb5b37674f3fbad7373ee76e1611d2c94c6b1) | fix(capture): keep a saved recipe in view when a note shares the draft | [bob-cli-153](README.md) | 2026-12-23 18:08:17 EST |
 
 <!-- sase:referenced-by:start -->
 
