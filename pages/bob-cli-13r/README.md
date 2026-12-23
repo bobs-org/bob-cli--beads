@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 1 |
-| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.13.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.13.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2 |
 | [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 1 |
@@ -143,6 +143,7 @@ flowchart TD
 | bob-cli | [`9425a70`](https://github.com/bobs-org/bob-cli/commit/9425a709c97cc981db3f2488b20b6758daafd076) | feat(capture): answer and finish a question in one draft | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 2026-12-23 05:21:49 EST |
 | bob-cli | [`a3dc841`](https://github.com/bobs-org/bob-cli/commit/a3dc841fd16d85989b7ac67626d38a100f156ec3) | docs(questions): show how to ask a question and keep its answer | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:30:39 EST |
 | bob-cli | [`d3a209c`](https://github.com/bobs-org/bob-cli/commit/d3a209c5144b290bedca4e54dea96b8242a7a010) | feat(capture): say which preview row holds a task answer | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:01 EST |
+| bob-mac-capture | [`bob-mac-capture@c706f11`](https://github.com/bobs-org/bob-mac-capture/commit/c706f11a2c1ed6c09e748956e83c87a67946e816) | feat(capture): fill in and preview question answers before finishing them | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:39 EST |
 
 <!-- sase:referenced-by:start -->
 

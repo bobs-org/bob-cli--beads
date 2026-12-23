@@ -23,10 +23,11 @@ mac-draft: apply Bob's draft edit on Return, preview the record, and draw the an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.13.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.13.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d3a209c`](https://github.com/bobs-org/bob-cli/commit/d3a209c5144b290bedca4e54dea96b8242a7a010) | feat(capture): say which preview row holds a task answer | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:01 EST |
+| bob-mac-capture | [`bob-mac-capture@c706f11`](https://github.com/bobs-org/bob-mac-capture/commit/c706f11a2c1ed6c09e748956e83c87a67946e816) | feat(capture): fill in and preview question answers before finishing them | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:39 EST |
