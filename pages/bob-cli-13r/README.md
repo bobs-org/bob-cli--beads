@@ -63,7 +63,7 @@ flowchart TD
     n7["bob-cli-13r.1.14: Let a bead require an answer before a done close [in_progress]"]
     n8["bob-cli-13r.1.15: Require an answer on question beads [in_progress]"]
     n9["bob-cli-13r.1.2: Give Bob a protected question type [closed]"]
-    n10["bob-cli-13r.1.3: Teach Bob the answer bullet [in_progress]"]
+    n10["bob-cli-13r.1.3: Teach Bob the answer bullet [closed]"]
     n11["bob-cli-13r.1.4: List questions and write answers from the command line [in_progress]"]
     n12["bob-cli-13r.1.5: File an answer as a linked record [in_progress]"]
     n13["bob-cli-13r.1.6: Refuse Done on every Bob path until the answer is filed [in_progress]"]
@@ -119,7 +119,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.14/README.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |
@@ -134,6 +134,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`0fb85ee`](https://github.com/bobs-org/bob-cli/commit/0fb85eef3919c69eddb773346f5ead77585593dc) | fix(records): cap long record filenames and skip repeated titles in the index | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 2026-12-22 21:46:12 EST |
 | bob-cli | [`91f434c`](https://github.com/bobs-org/bob-cli/commit/91f434ce947e216972d3e8734c365e4c45557603) | feat(types): protect the type of question tasks | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 2026-12-22 22:17:53 EST |
+| bob-cli | [`94c80dd`](https://github.com/bobs-org/bob-cli/commit/94c80dd403d0714ba9bc575e0c40a1e08dd5dfb5) | feat(tasks): give a task's answer its own row and zone | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 2026-12-22 22:20:03 EST |
 
 <!-- sase:referenced-by:start -->
 

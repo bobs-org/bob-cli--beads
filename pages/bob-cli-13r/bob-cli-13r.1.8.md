@@ -14,7 +14,7 @@ plugin-row: copy the vectors into each plugin twin, draw the A mark and ANSWERED
 ## Dependencies
 
 - **Depends on:** [bob-cli-13r.1.2](bob-cli-13r.1.2.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13r.1.3](bob-cli-13r.1.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.3](bob-cli-13r.1.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.9](bob-cli-13r.1.9.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
