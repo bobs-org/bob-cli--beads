@@ -39,7 +39,7 @@ Not solved by this phase: (1) the Mac SASE menu misses its 50 ms budget, and alr
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-133.1.6](bob-cli-133.1.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-133.1.6](bob-cli-133.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -60,7 +60,9 @@ Not solved by this phase: (1) the Mac SASE menu misses its 50 ms budget, and alr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-133.1.5--3][1] | Confirm bead state before landing its commit | 2 |
+| read-by | [agent:bob-cli-13b.land][2] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
 
 <!-- sase:referenced-by:end -->

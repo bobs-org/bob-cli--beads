@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/recipe_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:bob-cli-149][2] | Same Reading view renderer for sase recipes; a fix to the brackets touches the card code that phase built |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/recipe_completion.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-149/README.md
@@ -44,7 +44,9 @@ Typing a letter after `#`, or typing `%`, inside a SASE recipe reliably shows th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-133.1.2][1] | Need the epic's phase layout and notes | 1 |
+| read-by | [agent:bob-cli-13b.land][2] | Check ownership and duplicates for bob-cli-13b child proposals and CI waits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
 
 <!-- sase:referenced-by:end -->

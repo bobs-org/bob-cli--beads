@@ -19,7 +19,7 @@ server-context: In gh:sase-org/sase-core, stop a colon directive from claiming t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-133.1.7](bob-cli-133.1.7.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-133.1.7](bob-cli-133.1.7.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
