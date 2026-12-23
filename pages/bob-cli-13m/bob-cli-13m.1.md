@@ -43,13 +43,14 @@ Checks on the final tree: fmt, clippy, 5,708 cli, 11,079 lib and 989 other tests
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ac4fb25`](https://github.com/bobs-org/bob-cli/commit/ac4fb25e2e14e89260ce2ac796e767caf50454fa) | fix(capture): expand \`%c\*\` as usual in a draft that answers a question | [bob-cli-13m.1](bob-cli-13m.1.md) | 2026-12-23 10:12:10 EST |
+| bob-cli--plans | [`bob-cli--plans@7b1ebf9`](https://github.com/bobs-org/bob-cli--plans/commit/7b1ebf9ad5e771940193c4abbbb9eba33d182f22) | docs(plans): mark the capture clip modifiers plan done | [bob-cli-13m.1](bob-cli-13m.1.md) | 2026-12-23 10:12:44 EST |
 
 <!-- sase:referenced-by:start -->
 

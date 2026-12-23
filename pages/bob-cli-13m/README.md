@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.6.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md) | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 2 |
 
 ## Commits
 
@@ -90,6 +90,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@8e0b92f`](https://github.com/bobs-org/bob-mac-capture/commit/8e0b92f7892cda9798b0981be43f65a9efaacda5) | feat(capture): expand %c\* clips from the keyboard and menu | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 2026-12-23 06:56:43 EST |
 | bob-cli | [`82b9cd1`](https://github.com/bobs-org/bob-cli/commit/82b9cd186c787b7e3eabde3a8023e7eb08f4d407) | docs(capture): record why clip modifiers say file and now | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 2026-12-23 08:49:13 EST |
 | bob-cli | [`ac4fb25`](https://github.com/bobs-org/bob-cli/commit/ac4fb25e2e14e89260ce2ac796e767caf50454fa) | fix(capture): expand \`%c\*\` as usual in a draft that answers a question | [bob-cli-13m.1](bob-cli-13m.1.md) | 2026-12-23 10:12:10 EST |
+| bob-cli--plans | [`bob-cli--plans@7b1ebf9`](https://github.com/bobs-org/bob-cli--plans/commit/7b1ebf9ad5e771940193c4abbbb9eba33d182f22) | docs(plans): mark the capture clip modifiers plan done | [bob-cli-13m.1](bob-cli-13m.1.md) | 2026-12-23 10:12:44 EST |
 
 <!-- sase:referenced-by:start -->
 
