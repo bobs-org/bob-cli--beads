@@ -30,7 +30,9 @@ close-rule: check every open-to-Done change in capture and bob agents accept wit
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
+| read-by | [agent:bob-cli-13r.1.5][2] | Neighbor phase scope | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
 
 <!-- sase:referenced-by:end -->

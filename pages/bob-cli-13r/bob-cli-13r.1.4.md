@@ -47,9 +47,11 @@ answer-command: add bob questions list and answer, and report question state on 
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
 | read-by | [agent:bob-cli-13r.1.11][2] | Prior phase's command line contract | 1 |
 | read-by | [agent:bob-cli-13r.1.4][3] | Confirm scope, notes, and later-phase needs before closing | 2 |
+| read-by | [agent:bob-cli-13r.1.5][4] | Learn what earlier phases landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
 
 <!-- sase:referenced-by:end -->

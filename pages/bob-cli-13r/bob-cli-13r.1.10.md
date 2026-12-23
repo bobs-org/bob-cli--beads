@@ -15,7 +15,7 @@ close-guard: put the card between the mail guard and the Took card, hand Accept 
 
 - **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13r.1.9](bob-cli-13r.1.9.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.9](bob-cli-13r.1.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
