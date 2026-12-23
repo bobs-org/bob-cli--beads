@@ -51,10 +51,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-14h](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14h.md) | [bob-cli-14h](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-14h](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14h.md) | [bob-cli-14h](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0ad02d1`](https://github.com/bobs-org/bob-cli/commit/0ad02d1579d435f4c48159a521b1d9ee8b423e3a) | docs(memory): name the new Go To keys in the Capture Panel strand | [bob-cli-14h](README.md) | 2026-12-23 11:53:03 EST |
+| bob-mac-capture | [`bob-mac-capture@14f946e`](https://github.com/bobs-org/bob-mac-capture/commit/14f946e839b976b5493ca8ce1f89ecded385b1dc) | fix(capture)!: give Control-F back to the caret over a draft | [bob-cli-14h](README.md) | 2026-12-23 11:53:29 EST |
