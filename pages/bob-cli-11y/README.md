@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-11y
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9y.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.9y.plan.md) · **Assignee:** `bob-cli-11y.land`
-**Created:** 2026-12-21 10:35:44 EST
+**Created:** 2026-12-21 10:35:44 EST · **Closed:** 2026-12-23 01:59:37 EST
 **Plan:** [202612/task\_picker\_closed\_scope.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_picker_closed_scope.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_picker_closed_scope.md
 
@@ -46,6 +46,27 @@ REMAINING (tale): Linked from Closed miss copy (11y.8 #1); (( modal pill and foo
 FOLLOW-UPS: 11y.1 #1 payload budget -> new bob-cli-12i. 11y.7 #11 SASE menu flake -> new bob-cli-12h. 11y.3 #1 and 11y.4 #1 page budgets -> +1 bob-cli-zb and bob-cli-rs. 11y.5 #2 and 11y.6 #1 live Mac timing -> +1 bob-cli-tq. 11y.6 #3 cancelled runners -> +1 bob-cli-wf; the retry landed in bob-cli-125.1.2.
 DECLINED: 11y.5 #1 (Mac CI has since run green on later trees), 11y.7 #1 (done in afc004b1), 11y.7 #5 and #8 (done in 11y.8). Note #3 and 11y.8 #3 deploy drift: no bead. The tale syncs apollo; athena still shows drift for 7 plugins, mostly from other agents' uncommitted builds, and was not touched.
 
+[2026-12-23T06:59:37Z · bob-cli-11y.land--7] Landed and verified; closing. All 8 phases were checked against code, commits, and DECISIONS (note #7), and the four gaps found there are closed by plan:202612/task_picker_scope_closeout.md.
+
+LANDED
+- bob-mac-capture f271eb54: Mac picker history says Closed, and undated history sits in one untitled Closed section. a830ce43 had already given ((, ~ and ~~ that one section, so this work became the shared section id "closed", Bob's order, and the wording. An accessibility test that banned the word "Closed" from an undated row's label now checks that no date is spoken before the "Closed history" summary.
+- bob-plugins ad1e61d7: Linked from Closed miss copy, clickable (( modal pill and footer hint, and an announcement that respects the filter.
+- bob-cli: draft rows are kept out of Closed (-C); no source change was left for the closeout.
+
+MACOS CI
+- Landed commit f271eb54 (tree 8903738c), macos-ci-check --landed: every required job passed. https://github.com/bobs-org/bob-mac-capture/actions/runs/51258213528
+- Precommit run on base ce274e64 (tree 56551d12), fully green: https://github.com/bobs-org/bob-mac-capture/actions/runs/51210992773
+- It landed after a conflict-free rebase onto 7ea8cb49 under clean_rebase = yes (plan:202612/mac_ci_wait_loops.md), and this epic stayed open until the landed run passed.
+
+OTHER GATES
+- bob-mac-capture tree 8903738c on athena: swift format lint, build, and test pass (3,825 tests, 2 skipped, 0 failures). An earlier full run on 562830e3 plus this diff failed only the bob-cli-qk flake. Scratch bundle.sh and typecheck-tests on the Mac, just docs-check, and just check-scripts pass.
+- bob-plugins (4ffa0c52 plus the diff, bob-cli 684995b78): validate, docs:check, and build:check pass. test:unit: 13,553 tests, 13,544 pass, 1 fail, 8 skipped. The failure is the bob-sase bundle ceiling (92,976 > 81,958); it also fails without the diff and is noted on bob-cli-122.9.
+- bob-plugins test:perf on athena: 56 tests, 54 pass, 2 fail. The dependency and freshness benchmark failed only because the scratch copy had no .git, and passes in the real checkout. The task-structure one (anatomyRoles.has("link")) also fails on 4ffa0c52 without the diff.
+- bob-cli d2e9ebaa0: 380 capture_complete tests and 17 draft_links CLI tests pass.
+
+DEPLOY: on apollo all 14 plugins matched the bob-plugins checkout at 07:40 EST on 2026-12-22. athena's vault was not synced.
+FOLLOW-UPS: triaged in note #7.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -63,7 +84,7 @@ DECLINED: 11y.5 #1 (Mac CI has since run green on later trees), 11y.7 #1 (done i
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-11y: Open by default, Closed on ⌘X: one scope contract for every Bob task picker [in_progress]"]
+    n0["bob-cli-11y: Open by default, Closed on ⌘X: one scope contract for every Bob task picker [closed]"]
     n1["bob-cli-11y.1: bob-cli relation closed scope, vectors, and contract docs [closed]"]
     n2["bob-cli-11y.2: Shared JS scope helpers, the (( modal, and api.taskLinks v2 [closed]"]
     n3["bob-cli-11y.3: Task Card Links to / Linked from scope [closed]"]
@@ -102,7 +123,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-11y.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.6.md) | [bob-cli-11y.6](bob-cli-11y.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.7.md) | [bob-cli-11y.7](bob-cli-11y.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-11y.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | [bob-cli-11y.8](bob-cli-11y.8.md) | 3 |
-| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md) | [bob-cli-11y](README.md) | 3 |
+| [bbugyi200.apollo.bob-cli-11y.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-11y.land.md) | [bob-cli-11y](README.md) | 4 |
 
 ## Commits
 
@@ -123,6 +144,7 @@ flowchart TD
 | bob-cli | [`71bbc36`](https://github.com/bobs-org/bob-cli/commit/71bbc36b27a6feebc6663f7d2c423fce9b6b80c8) | fix(capture-complete): keep draft tasks out of Closed task lists | [bob-cli-11y](README.md) | 2026-12-22 01:26:21 EST |
 | bob-plugins | [`bob-plugins@ad1e61d`](https://github.com/bobs-org/bob-plugins/commit/ad1e61d73aa181ce7d454413aa997c50c5087565) | fix(task-picker): make the (( scope chrome clickable and name read-only archives on a Linked from miss | [bob-cli-11y](README.md) | 2026-12-22 09:43:34 EST |
 | bob-mac-capture | [`bob-mac-capture@f271eb5`](https://github.com/bobs-org/bob-mac-capture/commit/f271eb54e4bd677b05ec58ccd09f3f58d0dd99ac) | fix(pickers): call Mac picker history Closed and share one untitled section | [bob-cli-11y](README.md) | 2026-12-23 00:39:21 EST |
+| bob-cli--plans | [`bob-cli--plans@2b84c21`](https://github.com/bobs-org/bob-cli--plans/commit/2b84c21ef9e206fe64c9c2d72b5f779ca5709ab8) | chore(plans): mark the task picker scope epic and closeout done | [bob-cli-11y](README.md) | 2026-12-23 02:00:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -134,6 +156,7 @@ flowchart TD
 | read-by | [agent:bob-cli-11y.8][2] | Epic context, notes, and siblings | 1 |
 | read-by | [agent:bob-cli-11y.land][3] | Need the parent link | 2 |
 | read-by | [agent:bob-cli-11y.land--3][3] | Confirm nothing new before closing | 1 |
+| read-by | [agent:bob-cli-11y.land--6][3] | Confirm nothing new before closing | 1 |
 | read-by | [agent:bob-cli-12a--1][4] | Check whether the docs-check failures are resolved before reporting | 1 |
 | read-by | [agent:bob-cli-12a--code][4] | Need the epic scope: its decision record names a docs page that does not exist | 1 |
 
