@@ -25,14 +25,20 @@ file-record: add bob questions file and check, with topic creation, links both w
 
 - **Depends on:** [bob-cli-13r.1.1](bob-cli-13r.1.1.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.9](bob-cli-13r.1.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 2026-12-23 01:30:44 EST |
 
 <!-- sase:referenced-by:start -->
 

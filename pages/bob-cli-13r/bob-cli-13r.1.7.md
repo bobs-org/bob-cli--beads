@@ -15,7 +15,7 @@ capture-answer: accept answer, topic and detail bullets under a question toggle,
 
 - **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.13](bob-cli-13r.1.13.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

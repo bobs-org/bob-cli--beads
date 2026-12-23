@@ -32,3 +32,15 @@ bead-gate: add the per-bead answer requirement and the answer receipt to sase-co
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13r.1.14--1][1] | Resume: need notes and remaining sase steps | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md
+
+<!-- sase:referenced-by:end -->

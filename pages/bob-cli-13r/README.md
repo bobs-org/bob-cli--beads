@@ -66,7 +66,7 @@ flowchart TD
     n10["bob-cli-13r.1.3: Teach Bob the answer bullet [closed]"]
     n11["bob-cli-13r.1.4: List questions and write answers from the command line [closed]"]
     n12["bob-cli-13r.1.5: File an answer as a linked record [closed]"]
-    n13["bob-cli-13r.1.6: Refuse Done on every Bob path until the answer is filed [in_progress]"]
+    n13["bob-cli-13r.1.6: Refuse Done on every Bob path until the answer is filed [closed]"]
     n14["bob-cli-13r.1.7: Answer and close a question from a capture draft [in_progress]"]
     n15["bob-cli-13r.1.8: Draw the answer bullet in Obsidian and protect the type there [closed]"]
     n16["bob-cli-13r.1.9: Build the Answer Card [closed]"]
@@ -111,22 +111,34 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.12/README.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md) | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.land/README.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0fb85ee`](https://github.com/bobs-org/bob-cli/commit/0fb85eef3919c69eddb773346f5ead77585593dc) | fix(records): cap long record filenames and skip repeated titles in the index | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 2026-12-22 21:46:12 EST |
+| bob-cli | [`91f434c`](https://github.com/bobs-org/bob-cli/commit/91f434ce947e216972d3e8734c365e4c45557603) | feat(types): protect the type of question tasks | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 2026-12-22 22:17:53 EST |
+| bob-cli | [`94c80dd`](https://github.com/bobs-org/bob-cli/commit/94c80dd403d0714ba9bc575e0c40a1e08dd5dfb5) | feat(tasks): give a task's answer its own row and zone | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 2026-12-22 22:20:03 EST |
+| bob-cli | [`b1fe365`](https://github.com/bobs-org/bob-cli/commit/b1fe365020652af224ffa02de678096ef7ba8807) | docs(questions): say how Obsidian protects and marks questions | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2026-12-22 23:16:17 EST |
+| bob-cli | [`01b2dac`](https://github.com/bobs-org/bob-cli/commit/01b2dac20d85b96fbe5feced2d82911883eea114) | feat(questions): list questions and answer them from the command line | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 2026-12-22 23:58:10 EST |
+| bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 2026-12-23 01:30:44 EST |
+| bob-cli | [`f526336`](https://github.com/bobs-org/bob-cli/commit/f526336386a44684aa3f0705c05899916bc7e2b2) | feat(questions): keep a question open until its answer is filed | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 2026-12-23 03:23:57 EST |
 
 <!-- sase:referenced-by:start -->
 
