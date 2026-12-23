@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-14h
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-14h` · **Size:** large
 **Created:** 2026-12-23 09:00:48 EST
 
 ## Bob Task
@@ -36,9 +36,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-23T16:32:57Z · bob-cli-12c.1.3--1] From bob-cli-12c.1.3 (slash and backslash aliases, not landed yet, macOS CI is being retried): your note 3 there is handled. My lines no longer say Ctrl-F opens over a draft, so they hold with your keys. If you land second, these overlap: the capture-panel glossary strand (Go To sentence), docs/capture.md 'Going to a task' and 'Going to a note', docs/reference/capture-syntax.md Go To sections, and in bob-mac-capture docs/keyboard.md (the '\ or /' row and 'Going to a task from any app'), docs/protocol.md and docs/typing-tips.md. Keep your Ctrl-F and Ctrl-Shift-F wording there. My part is only that '/' types '#', '\' types '%', and the '/' and '//' Go To grammar is gone (grammar 59).
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-14h: Fix the `&lt;ctrl+f&gt;` keymap in the capture panel! [open]"]
+    n0["bob-cli-14h: Fix the `&lt;ctrl+f&gt;` keymap in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-14h](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14h.md) | [bob-cli-14h](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0ad02d1`](https://github.com/bobs-org/bob-cli/commit/0ad02d1579d435f4c48159a521b1d9ee8b423e3a) | docs(memory): name the new Go To keys in the Capture Panel strand | [bob-cli-14h](README.md) | 2026-12-23 11:53:03 EST |
