@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-13m.1](bob-cli-13m.1.md) / bob-cli-13m.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-13m--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.md) · **Assignee:** `bob-cli-13m.1.6` · **Size:** medium
-**Created:** 2026-12-22 14:48:45 EST
+**Created:** 2026-12-22 14:48:45 EST · **Closed:** 2026-12-23 08:30:10 EST
 **Plan:** [202612/capture\_clip\_modifiers.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_clip_modifiers.md)
 
 ## Description
@@ -25,10 +25,12 @@ mac-clips: handle star typing and menu picks, undo, queued keys and submit.
 
 [2026-12-23T11:55:13Z · bob-cli-13m.1.6--3] Third macOS CI run (51318317519) passed every required step on the tree that is about to land: e566fde640454af2861ea4fee765486078c91123, on top of master 073770f9. The working files hash to that same tree, and master had not moved when it was checked at 06:55 EST. The commit goes out through /sase_final next; Scripts/macos-ci-check --landed follows the push, and the bead stays open until that passes.
 
+[2026-12-23T13:30:10Z · bob-cli-13m.1.6--4] Landed on bob-mac-capture master as 8e0b92f7 (feat(capture): expand %c* clips from the keyboard and menu). Scripts/macos-ci-check --landed passed: CI run 51326259591 tested that exact commit, and every required step in the macos and scripts jobs passed, including both test shards, lint, bundle, launch smoke test and reinstall. The push rebased the work from 073770f9 onto 20db131b, so the landed tree is d05af12e rather than the e566fde6 in note 6; merging the tested patch with 20db131b reproduces the landed tree exactly, with no conflicts. No epic symbols were left. The two PROPOSED FOLLOW-UP notes (capture-perf-report async timings, flaky testNewCopySequenceCancelsTheOlderSequence) are still open for triage.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13m.1.5](bob-cli-13m.1.5.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13m.1.7](bob-cli-13m.1.7.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13m.1.7](bob-cli-13m.1.7.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -41,3 +43,17 @@ mac-clips: handle star typing and menu picks, undo, queued keys and submit.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@8e0b92f`](https://github.com/bobs-org/bob-mac-capture/commit/8e0b92f7892cda9798b0981be43f65a9efaacda5) | feat(capture): expand %c\* clips from the keyboard and menu | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 2026-12-23 06:56:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13b.land][1] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
+| read-by | [agent:bob-cli-13m.1.6--3][2] | Continue the bead: confirm recorded results and landing steps before committing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.6.md
+
+<!-- sase:referenced-by:end -->

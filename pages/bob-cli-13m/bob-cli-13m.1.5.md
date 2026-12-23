@@ -22,7 +22,7 @@ mac-preview: present Bob’s clip data, gate live clipboard reads and polling, a
 ## Dependencies
 
 - **Depends on:** [bob-cli-13m.1.4](bob-cli-13m.1.4.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13m.1.6](bob-cli-13m.1.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13m.1.6](bob-cli-13m.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -42,8 +42,10 @@ mac-preview: present Bob’s clip data, gate live clipboard reads and polling, a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13m.1.5--1][1] | Confirm status and notes before landing | 1 |
+| read-by | [agent:bob-cli-13b.land][1] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
+| read-by | [agent:bob-cli-13m.1.5--1][2] | Confirm status and notes before landing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md
 
 <!-- sase:referenced-by:end -->
