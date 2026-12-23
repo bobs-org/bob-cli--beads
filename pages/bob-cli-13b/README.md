@@ -47,7 +47,7 @@ Two facts for the fix. (1) `gh api rate_limit` was wrong here: it said 88 used, 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-13b.1](bob-cli-13b.1.md) | Run Mac Capture CI on one Mac instead of three | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13b.2](bob-cli-13b.2.md) | Make macos-ci-check survive quota limits and long queues | ✓ closed | medium | 2026-12-22 | 1 | 2 |
-| [bob-cli-13b.3](bob-cli-13b.3.md) | Stop macos-ci-check from repeating finished work | ◐ in_progress | medium | 2026-12-22 | 1 | 1 |
+| [bob-cli-13b.3](bob-cli-13b.3.md) | Stop macos-ci-check from repeating finished work | ◐ in_progress | medium | 2026-12-22 | 1 | 2 |
 | [bob-cli-13b.4](bob-cli-13b.4.md) | Try Intel Macs for precommit checks | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
 
 ## Lineage
@@ -79,7 +79,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-13b.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.1.md) | [bob-cli-13b.1](bob-cli-13b.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13b.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md) | [bob-cli-13b.2](bob-cli-13b.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-13b.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md) | [bob-cli-13b.3](bob-cli-13b.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13b.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.3.md) | [bob-cli-13b.3](bob-cli-13b.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-13b.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.4.md) | [bob-cli-13b.4](bob-cli-13b.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13b.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13b.land/README.md) | [bob-cli-13b](README.md) | 0 |
 
@@ -91,6 +91,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@ce274e6`](https://github.com/bobs-org/bob-mac-capture/commit/ce274e645093062c2f393371667dc927ccd53bf3) | fix(ci): keep macos-ci-check alive through rate limits and long queues | [bob-cli-13b.2](bob-cli-13b.2.md) | 2026-12-22 19:03:26 EST |
 | bob-mac-capture | [`bob-mac-capture@800664b`](https://github.com/bobs-org/bob-mac-capture/commit/800664b426b29a4feded9fe815aa47fbfa73f601) | ci: run every Mac check in one macOS job | [bob-cli-13b.1](bob-cli-13b.1.md) | 2026-12-22 20:45:55 EST |
 | bob-cli | [`a826568`](https://github.com/bobs-org/bob-cli/commit/a8265681106b72d31c7b3d0983acd8c1531c330a) | feat(ci): reuse finished, running, and rebased Mac checks | [bob-cli-13b.3](bob-cli-13b.3.md) | 2026-12-23 04:56:05 EST |
+| bob-mac-capture | [`bob-mac-capture@9bd9fdb`](https://github.com/bobs-org/bob-mac-capture/commit/9bd9fdb9f000e386e83206a982d57fa2543d4efa) | feat(ci): reuse finished, running, and rebased Mac checks | [bob-cli-13b.3](bob-cli-13b.3.md) | 2026-12-23 04:56:34 EST |
 
 <!-- sase:referenced-by:start -->
 
