@@ -32,13 +32,7 @@ queue: Add the durable per-host queue, Mac enrollment, drain, held-item recovery
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`c967074`](https://github.com/bobs-org/bob-cli/commit/c9670744865e8cf4354911e6aaa542d855d970fb) | feat(vault-sync): make note changes that servers queue on one enrolled machine | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 2026-12-23 05:46:41 EST |
+| [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
