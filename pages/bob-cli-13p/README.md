@@ -136,7 +136,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md) | [bob-cli-13p.8](bob-cli-13p.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.land.md) | [bob-cli-13p](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.land.md) | [bob-cli-13p](README.md) | 2 |
 
 ## Commits
 
@@ -155,6 +155,7 @@ flowchart TD
 | bob-cli | [`b3e1142`](https://github.com/bobs-org/bob-cli/commit/b3e11428b8daad6c177aa4023489b5d746f205b9) | docs(tasks): show how to finish a task before handing it to an agent | [bob-cli-13p.11](bob-cli-13p.11.md) | 2026-12-23 04:06:20 EST |
 | bob-plugins | [`bob-plugins@a9692fd`](https://github.com/bobs-org/bob-plugins/commit/a9692fd8fe5053db12bad69fab2e4634b5c9a234) | fix(tasks): ask before reopening a cancelled agent project with TODOs | [bob-cli-13p.11](bob-cli-13p.11.md) | 2026-12-23 04:07:03 EST |
 | bob-cli | [`2152ba1`](https://github.com/bobs-org/bob-cli/commit/2152ba17456fd284d10ee1f629d32815710e5cf8) | feat(bank)!: ask before a flag arms an agent task with TODOs | [bob-cli-13p](README.md) | 2026-12-23 06:41:37 EST |
+| bob-plugins | [`bob-plugins@f43c487`](https://github.com/bobs-org/bob-plugins/commit/f43c487ba4b66e446bde39ce0c2c4edab02d278d) | feat(bank): ask on the Bank Flag Card before arming a task with TODOs | [bob-cli-13p](README.md) | 2026-12-23 06:42:36 EST |
 
 <!-- sase:referenced-by:start -->
 
