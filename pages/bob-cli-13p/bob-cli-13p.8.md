@@ -14,7 +14,7 @@ reopen: guard local and linked reopen gestures and handle bob's archive and proj
 ## Dependencies
 
 - **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13p.3](bob-cli-13p.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.3](bob-cli-13p.3.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.5](bob-cli-13p.5.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.7](bob-cli-13p.7.md) ✓ · ⧖ 2026-12-22
 

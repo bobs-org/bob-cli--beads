@@ -22,7 +22,7 @@ gate: make bob capture refuse to newly arm a task that has TODOs until the previ
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.3](bob-cli-13p.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.3](bob-cli-13p.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.9](bob-cli-13p.9.md) ◐ · ⧖ 2026-12-22
 
