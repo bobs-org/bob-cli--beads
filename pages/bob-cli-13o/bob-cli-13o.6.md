@@ -13,7 +13,7 @@ mac-edit-and-picker: in bob-mac-capture, add Command-E editing, the picker's cre
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13o.3](bob-cli-13o.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13o.3](bob-cli-13o.3.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13o.5](bob-cli-13o.5.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
