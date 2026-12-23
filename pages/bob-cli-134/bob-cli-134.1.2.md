@@ -25,7 +25,7 @@ Note: block_ids_in_markdown skips quote lines, so the check uses its own ID scan
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-134.1.3](bob-cli-134.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-134.1.3](bob-cli-134.1.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

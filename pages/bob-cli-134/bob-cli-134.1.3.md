@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-134.1](bob-cli-134.1.md) / bob-cli-134.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-134--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.md) · **Assignee:** `bob-cli-134.1.3` · **Size:** medium
-**Created:** 2026-12-22 12:12:29 EST
+**Created:** 2026-12-22 12:12:29 EST · **Closed:** 2026-12-23 02:31:30 EST
 **Plan:** [202612/draft\_task\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/draft_task_links.md)
 
 ## Description
@@ -53,6 +53,13 @@ The work was then rebased onto 35aa318b (5 newer commits). The only conflict was
 Checks on the merged tree: swift build and all 3,854 portable tests pass; format lint exit 0; check-scripts and docs-check pass; on a Mac scratch copy (deleted) the release bundle and typecheck-tests pass. The merged tree has not been through macOS CI yet, so its hosted tests are only type-checked; macos-ci-check --landed covers that after the push.
 The docs follow-up in note #9 is done: docs-check now passes against bob-cli master, so it needs no new bead.
 
+[2026-12-23T07:31:30Z · bob-cli-134.1.3--4] Landed and verified. bob-mac-capture 300d4f8118b64ce68422130245204848909f13ce is on origin/master, and its macOS CI is green: run 51267252707, jobs macos and scripts both passed. That covers the hosted tests on the merged tree, which note #11 had only type-checked.
+- Before landing: run 51248646431 was green on the render-fixed tree (base 562830e3). Its images of all six (( picker states were reviewed at 620 and 760 pt in light, dark and Increase Contrast. The images from the landed run were not reviewed again.
+- Local checks on the merged tree: swift build, 3,854 portable tests, format lint, check-scripts, docs-check, and on a Mac the release bundle and typecheck-tests.
+- Latency (note #1) was within budget on the synthetic 2,345-note vault. It was measured before the row layout change and without a window, so neither that change nor on-screen paint is covered.
+- epic-symbols: none.
+Still open as PROPOSED FOLLOW-UP notes: #2, #3, #4 and #8. Notes #6 and #9 are already fixed.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-134.1.1](bob-cli-134.1.1.md) ✓ · ⧖ 2026-12-22
@@ -69,3 +76,15 @@ The docs follow-up in note #9 is done: docs-check now passes against bob-cli mas
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@300d4f8`](https://github.com/bobs-org/bob-mac-capture/commit/300d4f8118b64ce68422130245204848909f13ce) | feat(capture): link to tasks from the same capture in the (( picker | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 2026-12-23 01:35:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-134.1.3--3][1] | Continue the phase: need notes on local checks, render fixes, latency and follow-ups before landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.3.md
+
+<!-- sase:referenced-by:end -->

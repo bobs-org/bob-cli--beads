@@ -23,7 +23,7 @@ draft-link-rows: make bob capture-complete --draft-candidates prepend the draft'
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-134.1.3](bob-cli-134.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-134.1.3](bob-cli-134.1.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

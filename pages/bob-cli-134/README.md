@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-134
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-134` · **Size:** large
-**Created:** 2026-12-22 11:32:15 EST
+**Created:** 2026-12-22 11:32:15 EST · **Closed:** 2026-12-23 04:17:25 EST
 
 ## Bob Task
 
@@ -49,11 +49,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-134: Start showing links to tasks defined in the same capture in the capture panel when the `((` syntax is used! [in_progress]"]
-    n1["bob-cli-134.1: Link to tasks from the same capture with (( [in_progress]"]
+    n0["bob-cli-134: Start showing links to tasks defined in the same capture in the capture panel when the `((` syntax is used! [closed]"]
+    n1["bob-cli-134.1: Link to tasks from the same capture with (( [closed]"]
     n2["bob-cli-134.1.1: In-draft rows for the (( completion context [closed]"]
     n3["bob-cli-134.1.2: Warn when a captured block link finds nothing [closed]"]
-    n4["bob-cli-134.1.3: In this capture section and link warnings on Mac [in_progress]"]
+    n4["bob-cli-134.1.3: In this capture section and link warnings on Mac [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-134.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.1/README.md) | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-134.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md) | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-134.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.3.md) | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.land/README.md) | [bob-cli-134.1](bob-cli-134.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-134.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-134.1.land.md) | [bob-cli-134.1](bob-cli-134.1.md) | 1 |
 
 ## Commits
 
@@ -79,6 +79,7 @@ flowchart TD
 | bob-cli | [`083ec00`](https://github.com/bobs-org/bob-cli/commit/083ec0079dcb01c8d721cc7339a82701f1d67128) | feat(capture): warn when a typed block link finds nothing | [bob-cli-134.1.2](bob-cli-134.1.2.md) | 2026-12-22 13:21:41 EST |
 | bob-cli | [`453140b`](https://github.com/bobs-org/bob-cli/commit/453140b9c7aa4a6c9079a00c4f127ee425061445) | feat(capture): list the draft's own new tasks in the (( picker | [bob-cli-134.1.1](bob-cli-134.1.1.md) | 2026-12-22 13:44:27 EST |
 | bob-mac-capture | [`bob-mac-capture@300d4f8`](https://github.com/bobs-org/bob-mac-capture/commit/300d4f8118b64ce68422130245204848909f13ce) | feat(capture): link to tasks from the same capture in the (( picker | [bob-cli-134.1.3](bob-cli-134.1.3.md) | 2026-12-23 01:35:09 EST |
+| bob-cli | [`8a504ca`](https://github.com/bobs-org/bob-cli/commit/8a504cafa8f7f2d5c1a230a9251b6c839afa9345) | fix(capture): offer a draft task link only when it opens that one task | [bob-cli-134.1](bob-cli-134.1.md) | 2026-12-23 04:19:01 EST |
 
 <!-- sase:referenced-by:start -->
 
