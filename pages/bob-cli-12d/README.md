@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-12d
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12d` · **Size:** large
-**Created:** 2026-12-21 22:27:14 EST
+**Created:** 2026-12-21 22:27:14 EST · **Closed:** 2026-12-22 20:15:29 EST
 
 ## Description
 
@@ -38,8 +38,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12d: Add agent walk (triggered with `]a`, for example)! [in_progress]"]
-    n1["bob-cli-12d.1: Walk the tasks whose agents need you with ]a [in_progress]"]
+    n0["bob-cli-12d: Add agent walk (triggered with `]a`, for example)! [closed]"]
+    n1["bob-cli-12d.1: Walk the tasks whose agents need you with ]a [closed]"]
     n2["bob-cli-12d.1.1: Make Bob report the tasks whose agents need Bryan [closed]"]
     n3["bob-cli-12d.1.2: Build the live agent queue and its footer panel [closed]"]
     n4["bob-cli-12d.1.3: Add the ]a keys, the lit a selector and the landing toast [closed]"]
@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-12d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-12d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-12d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | [bob-cli-12d.1](bob-cli-12d.1.md) | 1 |
 
 ## Commits
 
@@ -79,6 +79,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@589d091`](https://github.com/bobs-org/bob-plugins/commit/589d09128455ff8893b739670f8409f76dac4b06) | feat(walks): step through the tasks whose agents need Bryan with \]a | [bob-cli-12d.1.3](bob-cli-12d.1.3.md) | 2026-12-22 05:01:37 EST |
 | bob-mac-capture | [`bob-mac-capture@96bdece`](https://github.com/bobs-org/bob-mac-capture/commit/96bdece6e697ba3c8453f405fdc05bee33efbf87) | feat(agenda): show tasks whose agents need you beside the walk marks | [bob-cli-12d.1.4](bob-cli-12d.1.4.md) | 2026-12-22 11:34:50 EST |
 | bob-cli | [`2d85cd4`](https://github.com/bobs-org/bob-cli/commit/2d85cd4d73eb2284487dbf618b6fe1da62197710) | docs(walks): define the agent walk and record what its count means | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 2026-12-22 19:43:44 EST |
+| bob-cli--plans | [`bob-cli--plans@b96b35e`](https://github.com/bobs-org/bob-cli--plans/commit/b96b35e1216e60071f8e668ad6bb084765c6bf39) | chore(plans): mark the agent walk plan done | [bob-cli-12d.1](bob-cli-12d.1.md) | 2026-12-22 20:16:32 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -87,7 +88,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-122.11][1] | Check whether this live apollo-addressed task counts as acceptance evidence | 1 |
+| read-by | [agent:bob-cli-12d.1.5][2] | Parent task context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-122.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

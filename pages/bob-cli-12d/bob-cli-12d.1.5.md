@@ -31,3 +31,15 @@ reference: Check the landed clients against one shared example, reconcile the bo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2d85cd4`](https://github.com/bobs-org/bob-cli/commit/2d85cd4d73eb2284487dbf618b6fe1da62197710) | docs(walks): define the agent walk and record what its count means | [bob-cli-12d.1.5](bob-cli-12d.1.5.md) | 2026-12-22 19:43:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-12d.1.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
+
+<!-- sase:referenced-by:end -->

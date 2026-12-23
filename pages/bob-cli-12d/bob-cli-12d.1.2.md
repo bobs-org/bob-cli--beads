@@ -52,8 +52,10 @@ engine: In bob-ledger-tools, build the memoized agent-walk queue API from live T
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.4][1] | Check which walk notes and docs the concurrent agent-walk epic owns before editing Today Walk and Walker Footer | 1 |
 | read-by | [agent:bob-cli-12d.1.2][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-12d.1.5][3] | Learn what landed before phase 5 reconciliation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

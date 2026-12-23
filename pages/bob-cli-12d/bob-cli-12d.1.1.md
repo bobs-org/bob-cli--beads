@@ -46,8 +46,10 @@ report: Add the read-only `a` family to `bob walks` in bob-cli as an additive to
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-12d.1.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-12d.1.2][2] | See what the first phase delivered | 1 |
+| read-by | [agent:bob-cli-12d.1.5][3] | Learn what landed before phase 5 reconciliation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

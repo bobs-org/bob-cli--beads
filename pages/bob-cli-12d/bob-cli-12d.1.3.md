@@ -43,7 +43,9 @@ walk: In bob-navigation-hotkeys, add the `a` family to the keys, repeats, select
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.4][1] | Read phase scope for the deploy step | 2 |
+| read-by | [agent:bob-cli-12d.1.5][2] | Learn what landed before phase 5 reconciliation | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

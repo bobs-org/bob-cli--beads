@@ -73,12 +73,14 @@ PROPOSED FOLLOW-UP: the other half remains. Scripts/macos-ci-check --landed stil
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.4][1] | Check which walk notes and docs the concurrent agent-walk epic owns before editing Today Walk and Walker Footer | 1 |
 | read-by | [agent:bob-cli-12d.1.4--4][2] | Check phase scope and notes before landing the a mark | 1 |
-| read-by | [agent:research.bob-cli-13a.cld][3] | Timeline of Mac CI waits | 1 |
-| read-by | [agent:research.bob-cli-13a.gem][4] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
+| read-by | [agent:bob-cli-12d.1.5][3] | Learn what landed before phase 5 reconciliation | 1 |
+| read-by | [agent:research.bob-cli-13a.cld][4] | Timeline of Mac CI waits | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][5] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-129.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12d.1.4.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13a.cld/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13a.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13a.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->
