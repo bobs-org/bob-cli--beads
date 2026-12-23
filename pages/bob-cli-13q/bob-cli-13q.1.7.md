@@ -14,7 +14,7 @@ note: In bob-conflicts, add the red banner on affected notes and read-only ghost
 ## Dependencies
 
 - **Blocks:** [bob-cli-13q.1.12](bob-cli-13q.1.12.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

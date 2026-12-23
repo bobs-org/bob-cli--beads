@@ -25,6 +25,10 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 Sync keeps Bryan's tasks and edits through harmless overlaps. Servers queue dispatch and reading-task changes for the Mac. Anything sync still sets aside stays red in Obsidian and Mac Capture, with ]c and one key to restore a missing task.
 
+## Notes
+
+[2026-12-23T09:20:21Z · bob-cli-13p.land] DISCOVERED ISSUE: master does not pass just lint since d9e410f80 (bob-cli-13q.1.5). src/native/vault_block_merge/mod.rs:56 re-exports Neighbors, which only find.rs uses, so -D unused-imports stops the build. CI lint failed on d9e410f80 (run 51290234951) and b3e11428b (run 51293811021), and it reproduces locally on b3e11428b. Fix: drop Neighbors from that use list. The bob-cli-13p closeout will make the fix if it is still there.
+
 ## Agents
 
 | Agent | Bead | Commits |

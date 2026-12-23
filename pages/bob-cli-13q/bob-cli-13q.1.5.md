@@ -23,7 +23,7 @@ resolve: In bob-cli, add guarded `bob conflicts resolve` and `bob conflicts undo
 
 - **Depends on:** [bob-cli-13q.1.3](bob-cli-13q.1.3.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13q.1.4](bob-cli-13q.1.4.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
@@ -45,7 +45,9 @@ resolve: In bob-cli, add guarded `bob conflicts resolve` and `bob conflicts undo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.3][1] | Need the consumer phase scope | 1 |
+| read-by | [agent:bob-cli-13q.1.5][2] | Confirm scope and notes before closing | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
 
 <!-- sase:referenced-by:end -->

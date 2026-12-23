@@ -43,7 +43,9 @@ transaction: Factor a lock-held, crash-recoverable write from vault_rewrite for 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-13q.1.5][2] | Sibling phase notes for the resolve contract | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
 
 <!-- sase:referenced-by:end -->
