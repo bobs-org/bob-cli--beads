@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.8.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.land.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.land.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 2 |
 
 ## Commits
 
@@ -131,6 +131,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@64cdb5b`](https://github.com/bobs-org/bob-mac-capture/commit/64cdb5b747c0d8ee0ac1a049cb2cdedb56715a6f) | test(conflicts): refresh the conflict list fixture from bob-cli | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:18:24 EST |
 | chezmoi | [`chezmoi@12586bc`](https://github.com/bbugyi200/dotfiles/commit/12586bcfb47b9674471101b58c3ed505faac6d92) | feat(bob): deploy the Bob Conflicts plugin | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:19:18 EST |
 | bob-cli | [`13b4cd9`](https://github.com/bobs-org/bob-cli/commit/13b4cd9f40c55849d66fd4d20080394ee9164d35) | fix(vault-sync): keep text typed into an unfinished merge listed as a conflict | [bob-cli-13q.1](bob-cli-13q.1.md) | 2026-12-23 16:04:46 EST |
+| bob-cli--plans | [`bob-cli--plans@0a9734b`](https://github.com/bobs-org/bob-cli--plans/commit/0a9734b003518a30b6eb16daebc1307ed1842588) | docs(plans): mark the conflict recovery epic done | [bob-cli-13q.1](bob-cli-13q.1.md) | 2026-12-23 16:05:49 EST |
 
 <!-- sase:referenced-by:start -->
 

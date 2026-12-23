@@ -64,13 +64,14 @@ FILED: bob-cli-15c. A merge fix that was staged with `git add` but not committed
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.land.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.land.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`13b4cd9`](https://github.com/bobs-org/bob-cli/commit/13b4cd9f40c55849d66fd4d20080394ee9164d35) | fix(vault-sync): keep text typed into an unfinished merge listed as a conflict | [bob-cli-13q.1](bob-cli-13q.1.md) | 2026-12-23 16:04:46 EST |
+| bob-cli--plans | [`bob-cli--plans@0a9734b`](https://github.com/bobs-org/bob-cli--plans/commit/0a9734b003518a30b6eb16daebc1307ed1842588) | docs(plans): mark the conflict recovery epic done | [bob-cli-13q.1](bob-cli-13q.1.md) | 2026-12-23 16:05:49 EST |
 
 <!-- sase:referenced-by:start -->
 
