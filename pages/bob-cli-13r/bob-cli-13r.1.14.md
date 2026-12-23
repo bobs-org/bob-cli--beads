@@ -25,7 +25,7 @@ bead-gate: add the per-bead answer requirement and the answer receipt to sase-co
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13r.1.15](bob-cli-13r.1.15.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.15](bob-cli-13r.1.15.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

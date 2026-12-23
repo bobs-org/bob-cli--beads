@@ -27,13 +27,7 @@ close-rule: check every open-to-Done change in capture and bob agents accept wit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`f526336`](https://github.com/bobs-org/bob-cli/commit/f526336386a44684aa3f0705c05899916bc7e2b2) | feat(questions): keep a question open until its answer is filed | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 2026-12-23 03:23:57 EST |
+| [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,10 +37,12 @@ close-rule: check every open-to-Done change in capture and bob agents accept wit
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
 | read-by | [agent:bob-cli-13r.1.5][2] | Neighbor phase scope | 1 |
-| read-by | [agent:bob-cli-13r.1.9][3] | How an earlier plugin phase deployed | 1 |
+| read-by | [agent:bob-cli-13r.1.6][3] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13r.1.9][4] | How an earlier plugin phase deployed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->
