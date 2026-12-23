@@ -28,7 +28,13 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@491886b`](https://github.com/bobs-org/bob-plugins/commit/491886b7ed4e30ccde011ccf2db05446aad79371) | feat(navigation): walk GMAIL review rows with their base group's keys | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 2026-12-22 16:16:44 EST |
 
 <!-- sase:referenced-by:start -->
 

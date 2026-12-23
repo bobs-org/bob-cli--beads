@@ -24,7 +24,7 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 ## Dependencies
 
 - **Blocks:** [bob-cli-13d.1.2](bob-cli-13d.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13d.1.3](bob-cli-13d.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13d.1.3](bob-cli-13d.1.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13d.1.4](bob-cli-13d.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents

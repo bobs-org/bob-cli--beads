@@ -25,13 +25,19 @@ ledger: apply the GMAIL overlay in the Obsidian queue, keep it current as mail c
 
 - **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13d.1.2](bob-cli-13d.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13d.1.5](bob-cli-13d.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13d.1.5](bob-cli-13d.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@0d00aef`](https://github.com/bobs-org/bob-plugins/commit/0d00aeff8dbd6b05328029439c7a9c1dcc4c9f9f) | feat(bob-ledger-tools): walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 2026-12-22 17:23:02 EST |
 
 <!-- sase:referenced-by:start -->
 
