@@ -36,13 +36,7 @@ For the prove phase:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@aa14b61`](https://github.com/bobs-org/bob-plugins/commit/aa14b6147c76b72a07994655ade1d8aaacc999e8) | feat(bob-conflicts): show what sync set aside and answer it with one key | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 2026-12-23 04:46:03 EST |
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,7 +45,9 @@ For the prove phase:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.5][1] | Sibling phase notes for the resolve contract | 1 |
+| read-by | [agent:bob-cli-13q.1.6][2] | Check the notes before adding mine | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
 
 <!-- sase:referenced-by:end -->

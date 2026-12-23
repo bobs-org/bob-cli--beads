@@ -14,7 +14,7 @@ dispatch: Queue anchors, claims and refusal changes, project pending work into a
 ## Dependencies
 
 - **Blocks:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
