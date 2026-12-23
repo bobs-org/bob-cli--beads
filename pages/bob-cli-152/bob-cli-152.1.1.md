@@ -14,3 +14,9 @@ guard: bob-cli fix(capture)! so a `>` line claims its item before notebooks and 
 ## Dependencies
 
 - **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-152.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md) | [bob-cli-152.1.1](bob-cli-152.1.1.md) | 0 |

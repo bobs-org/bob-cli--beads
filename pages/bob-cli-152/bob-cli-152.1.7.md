@@ -15,3 +15,9 @@ mac: bob-mac-capture renders note destinations with their emoji, shows Link and 
 
 - **Depends on:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-152.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.7/README.md) | [bob-cli-152.1.7](bob-cli-152.1.7.md) | 0 |

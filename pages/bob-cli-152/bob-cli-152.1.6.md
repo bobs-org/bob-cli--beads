@@ -15,3 +15,9 @@ menu: bob-cli feat(capture) making every row in the `>` slot name its outcome, a
 
 - **Depends on:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-152.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md) | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 0 |

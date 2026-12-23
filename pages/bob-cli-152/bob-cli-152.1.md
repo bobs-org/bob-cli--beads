@@ -7,6 +7,24 @@
 **Created:** 2026-12-23 14:47:55 EST
 **Plan:** [202612/transfer\_tasks\_into\_notes\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/transfer_tasks_into_notes_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/transfer_tasks_into_notes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/transfer_tasks_into_notes_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `>` and `bob task merge` accept records, notebooks, and prose sections. The task becomes a note, written where plain capture at that address would write one, and the original is cancelled with a link to its new home. A reading task is linked and stays open. A `>` line that names a record can no longer create a stray record note.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-152.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | [bob-cli-152.1](bob-cli-152.1.md) | 0 |

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-152
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-152.plan` · **Size:** large
 **Created:** 2026-12-23 13:20:39 EST
 
 ## Bob Task
@@ -55,5 +55,67 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-152: Add support to `&gt;` capture syntax for specifying other note types besides just area/project notes! [open]"]
+    n0["bob-cli-152: Add support to `&gt;` capture syntax for specifying other note types besides just area/project notes! [in_progress]"]
+    n1["bob-cli-152.1: Send tasks into records, notebooks, and prose with `&gt;` [in_progress]"]
+    n2["bob-cli-152.1.1: A `&gt;` line is always a transfer [in_progress]"]
+    n3["bob-cli-152.1.2: Merging a reading task into a section links it [closed]"]
+    n4["bob-cli-152.1.3: Merge tasks into records and prose sections [in_progress]"]
+    n5["bob-cli-152.1.4: Merge tasks into notebooks [in_progress]"]
+    n6["bob-cli-152.1.5: Accept the new destinations after `&gt;` [in_progress]"]
+    n7["bob-cli-152.1.6: Completion rows that say what will happen [in_progress]"]
+    n8["bob-cli-152.1.7: Mac cards and pickers for note destinations [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n6
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-152.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md) | [bob-cli-152.1.1](bob-cli-152.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md) | [bob-cli-152.1.2](bob-cli-152.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-152.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md) | [bob-cli-152.1.4](bob-cli-152.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md) | [bob-cli-152.1.5](bob-cli-152.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md) | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.7/README.md) | [bob-cli-152.1.7](bob-cli-152.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | [bob-cli-152.1](bob-cli-152.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`48231f4`](https://github.com/bobs-org/bob-cli/commit/48231f489ccef9c6554baa896c6687781b342d24) | feat(task-merge)!: link a reading task sent to a note section | [bob-cli-152.1.2](bob-cli-152.1.2.md) | 2026-12-23 18:49:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-152.cdx][1] | Extract only the original attachment metadata and quoted task input from issue | 2 |
+| read-by | [agent:research.bob-cli-152.cld][2] | Need the Bob Task for this research | 1 |
+| read-by | [agent:research.bob-cli-152.final][3] | Lead research: read the task | 1 |
+| read-by | [agent:research.bob-cli-152.gem][4] | Inspect bead bob-cli-152 and locate image-1.png | 1 |
+| read-by | [agent:research.bob-cli-152.grk][5] | Load the Bob task and notes for the > capture note-type research | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-152.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-152.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-152.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-152.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-152.grk/README.md
+
+<!-- sase:referenced-by:end -->
