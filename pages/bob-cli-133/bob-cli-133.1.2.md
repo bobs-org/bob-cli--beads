@@ -27,13 +27,7 @@ obsidian-engine: In bob-plugins, separate the completion session from requests a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-133.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md) | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@88d01ee`](https://github.com/bobs-org/bob-plugins/commit/88d01ee4370c0e0cb658e1209cfefd155394a027) | feat(bob-sase): hold the recipe menu steady and accept only current edits | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 2026-12-22 12:51:03 EST |
+| [bbugyi200.athena.bob-cli-133.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md) | [bob-cli-133.1.2](bob-cli-133.1.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,8 +37,10 @@ obsidian-engine: In bob-plugins, separate the completion session from requests a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-133.1.2][1] | Check which notes landed before retrying | 2 |
 | read-by | [agent:bob-cli-133.1.3][2] | See what the previous phase landed | 1 |
+| read-by | [agent:bob-cli-133.1.4][3] | Check whether the perf failure is already recorded | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md
 
 <!-- sase:referenced-by:end -->

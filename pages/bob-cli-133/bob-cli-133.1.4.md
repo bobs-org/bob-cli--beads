@@ -30,10 +30,16 @@ obsidian-blocks: In bob-plugins, handle Enter on a verified new task recipe open
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-133.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-133.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@838d92c`](https://github.com/bobs-org/bob-plugins/commit/838d92cc979e37c014041e946f8450ebe8528405) | feat(bob-sase): open a new task recipe ready to type on Enter | [bob-cli-133.1.4](bob-cli-133.1.4.md) | 2026-12-22 14:05:09 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-133.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-133.1.4/README.md
+
+<!-- sase:referenced-by:end -->

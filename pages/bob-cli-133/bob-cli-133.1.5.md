@@ -37,4 +37,10 @@ mac-core: In bob-mac-capture, add the shared fixture and pure decisions, edit va
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-133.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.1.5.md) | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-133.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-133.1.5.md) | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@562830e`](https://github.com/bobs-org/bob-mac-capture/commit/562830e30ab86ff9476606df7acf9954d34bae94) | feat(sase): decide recipe completion and edits in CaptureCore | [bob-cli-133.1.5](bob-cli-133.1.5.md) | 2026-12-22 22:17:31 EST |
