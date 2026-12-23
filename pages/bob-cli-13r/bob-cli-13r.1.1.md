@@ -19,13 +19,19 @@ record-names: cap generated record filenames at a word boundary (fixes bob-cli-1
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0fb85ee`](https://github.com/bobs-org/bob-cli/commit/0fb85eef3919c69eddb773346f5ead77585593dc) | fix(records): cap long record filenames and skip repeated titles in the index | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 2026-12-22 21:46:12 EST |
 
 <!-- sase:referenced-by:start -->
 

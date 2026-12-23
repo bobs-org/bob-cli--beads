@@ -24,13 +24,19 @@ answer-command: add bob questions list and answer, and report question state on 
 - **Blocks:** [bob-cli-13r.1.11](bob-cli-13r.1.11.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.2](bob-cli-13r.1.2.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.3](bob-cli-13r.1.3.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.5](bob-cli-13r.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`01b2dac`](https://github.com/bobs-org/bob-cli/commit/01b2dac20d85b96fbe5feced2d82911883eea114) | feat(questions): list questions and answer them from the command line | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 2026-12-22 23:58:10 EST |
 
 <!-- sase:referenced-by:start -->
 
