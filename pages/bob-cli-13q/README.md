@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md) | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 4 |
+| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 5 |
 | [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 1 |
@@ -129,6 +129,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d276ef3`](https://github.com/bobs-org/bob-plugins/commit/d276ef3ca9f1d3bc5187ec1cc53b7f11e404be50) | test(conflicts): cover a stopped sync with no open conflicts | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:06:20 EST |
 | chezmoi | [`chezmoi@57de680`](https://github.com/bbugyi200/dotfiles/commit/57de680848cf935c1ce6e86a024c5bfb7c924b4d) | docs(bob): describe vault block merges and the note queue | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:07:00 EST |
 | bob-mac-capture | [`bob-mac-capture@64cdb5b`](https://github.com/bobs-org/bob-mac-capture/commit/64cdb5b747c0d8ee0ac1a049cb2cdedb56715a6f) | test(conflicts): refresh the conflict list fixture from bob-cli | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:18:24 EST |
+| chezmoi | [`chezmoi@12586bc`](https://github.com/bbugyi200/dotfiles/commit/12586bcfb47b9674471101b58c3ed505faac6d92) | feat(bob): deploy the Bob Conflicts plugin | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:19:18 EST |
 
 <!-- sase:referenced-by:start -->
 
