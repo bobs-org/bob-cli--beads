@@ -34,3 +34,17 @@ goto-flag: Add `bob capture-complete -g/--goto tasks|notes` in bob-cli. It serve
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`59e2e98`](https://github.com/bobs-org/bob-cli/commit/59e2e985031e0717b390ae510bb6ad67f7b2b253) | feat(capture-complete): search the Go To rows with -g/--goto | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 2026-12-21 23:01:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-125.1.2--2][1] | This phase added the goto field the new test lacks | 1 |
+| read-by | [agent:bob-cli-12c.1.1][2] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-125.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md
+
+<!-- sase:referenced-by:end -->

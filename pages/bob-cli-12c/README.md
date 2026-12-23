@@ -59,7 +59,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-12c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.md) | [bob-cli-12c](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-12c.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.2/README.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.2.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.3/README.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.land/README.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 0 |
 
@@ -68,3 +68,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`59e2e98`](https://github.com/bobs-org/bob-cli/commit/59e2e985031e0717b390ae510bb6ad67f7b2b253) | feat(capture-complete): search the Go To rows with -g/--goto | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 2026-12-21 23:01:54 EST |
+| bob-mac-capture | [`bob-mac-capture@1171adc`](https://github.com/bobs-org/bob-mac-capture/commit/1171adc6222c13975729d528862e41978ddf0558) | feat(capture)!: open Go To with Control-F over the untouched draft | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 2026-12-23 05:04:51 EST |
