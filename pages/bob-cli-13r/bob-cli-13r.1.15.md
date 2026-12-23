@@ -14,7 +14,7 @@ require-answer: mark new question beads in sase-bob and send the receipt with ea
 ## Dependencies
 
 - **Depends on:** [bob-cli-13r.1.11](bob-cli-13r.1.11.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13r.1.14](bob-cli-13r.1.14.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.14](bob-cli-13r.1.14.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

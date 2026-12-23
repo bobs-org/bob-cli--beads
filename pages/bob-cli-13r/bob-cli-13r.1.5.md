@@ -32,13 +32,7 @@ file-record: add bob questions file and check, with topic creation, links both w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 2026-12-23 01:30:44 EST |
+| [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -48,8 +42,10 @@ file-record: add bob questions file and check, with topic creation, links both w
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
 | read-by | [agent:bob-cli-13r.1.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13r.1.9][3] | See what the record filing phase landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->
