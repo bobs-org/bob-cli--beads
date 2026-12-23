@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13k` · **Size:** large
 **Created:** 2026-12-22 14:16:35 EST
 
 ## Bob Task
@@ -48,5 +48,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13k: Fix the `&lt;ctrl+j&gt;` keymap so it doesn’t add the `- ` when used on a blank line! [open]"]
+    n0["bob-cli-13k: Fix the `&lt;ctrl+j&gt;` keymap so it doesn’t add the `- ` when used on a blank line! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13k.md) | [bob-cli-13k](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@faa671f`](https://github.com/bobs-org/bob-mac-capture/commit/faa671f290379f4eca359d3e092e6bb2bc47ce0b) | fix(capture): insert a plain newline for Ctrl-J on a blank line | [bob-cli-13k](README.md) | 2026-12-22 21:38:22 EST |
