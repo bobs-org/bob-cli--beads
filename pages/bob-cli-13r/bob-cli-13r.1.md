@@ -56,7 +56,7 @@ Verified: bob-cli fmt and clippy clean, the full test suite in three parts 17,80
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 3 |
 
 ## Commits
 
@@ -64,6 +64,7 @@ Verified: bob-cli fmt and clippy clean, the full test suite in three parts 17,80
 |---|---|---|---|---|
 | bob-cli | [`bb55905`](https://github.com/bobs-org/bob-cli/commit/bb559056647eca3732647fe3aa370fdecf7da206) | feat(questions): keep, adopt, and answer questions everywhere | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:05:39 EST |
 | bob-plugins | [`bob-plugins@bc37a7d`](https://github.com/bobs-org/bob-plugins/commit/bc37a7d06d551bc41bea772a89bb8d1f44ee6579) | test: keep the user's bob config out of unit and perf tests | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:07:00 EST |
+| bob-cli--plans | [`bob-cli--plans@4300da0`](https://github.com/bobs-org/bob-cli--plans/commit/4300da0b404f5796098df79c8baac133af35b69d) | docs(plans): mark the question tasks epic done | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:08:05 EST |
 
 <!-- sase:referenced-by:start -->
 
