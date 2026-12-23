@@ -30,13 +30,7 @@ answer-command: add bob questions list and answer, and report question state on 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`01b2dac`](https://github.com/bobs-org/bob-cli/commit/01b2dac20d85b96fbe5feced2d82911883eea114) | feat(questions): list questions and answer them from the command line | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 2026-12-22 23:58:10 EST |
+| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,9 +39,11 @@ answer-command: add bob questions list and answer, and report question state on 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
-| read-by | [agent:bob-cli-13r.1.4][2] | Confirm scope, notes, and later-phase needs before closing | 2 |
+| read-by | [agent:bob-cli-13r.1.11][2] | Prior phase's command line contract | 1 |
+| read-by | [agent:bob-cli-13r.1.4][3] | Confirm scope, notes, and later-phase needs before closing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
 
 <!-- sase:referenced-by:end -->
