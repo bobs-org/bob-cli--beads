@@ -13,7 +13,7 @@ mac-preview: present Bob’s clip data, gate live clipboard reads and polling, a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13m.1.4](bob-cli-13m.1.4.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13m.1.4](bob-cli-13m.1.4.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13m.1.6](bob-cli-13m.1.6.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
