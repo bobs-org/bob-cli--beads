@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-129](README.md) / bob-cli-129.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-129](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.md) · **Assignee:** `bob-cli-129.1.land`
-**Created:** 2026-12-21 21:58:31 EST
+**Created:** 2026-12-21 21:58:31 EST · **Closed:** 2026-12-22 19:00:40 EST
 **Plan:** [202612/today\_walk\_attention.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk_attention.md)
 
 <!-- sase:links:start -->
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/today_walk_attention.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:216943c9efd40cc9a3801697 | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/today_walk_attention.md
 
@@ -66,17 +66,30 @@ Athena navigation: the ordinary dry run is still REFUSED. Deploy stamp unchanged
 
 Remaining: Bryan's answer, navigation sync and post-sync gate, the return on bob-cli-129, closing both beads, plan status.
 
+[2026-12-23T00:00:40Z · bob-cli-129.1.land--4] Today walk landed and verified in Bob CLI, Obsidian on athena and idle Mac Capture.
+
+AUDIT AND DRIFT. All four phases closed done; all 17 child notes read, no NO COMMIT entries, both approved decisions implemented in only the four approved memory strands. Commits: 55bf1493e (CLI), d4fd1e04 (plugins), 64eb0e17 (Mac), ff1522085 (docs), 73945f1e (Mac repair). Later commits reviewed in all three repos: the agent walk `a` keeps its own mark and the order s, t, w, a, b; bob-cli 78ffda25f only adds the GMAIL group to the review walk; none change the Today signal. No epic symbols; this repo has no symvision recipe.
+
+REPAIR. The lander found that contradictory agenda data could draw `t 2` beside a badge that is not red. makeTodayWalkMark now also requires the red badge tone. The new test failed for all 7 contradictory cases before the fix and passes now. Docs updated.
+
+CHECKS.
+- CLI: all 20 synthetic T1-T7 steps passed (11/10 -> 12/10 -> 10/10 gives 1 -> 2 -> omitted). just check green at ff1522085.
+- Mac: 3769 portable tests, 0 failures, 2 skips. Scripts/macos-ci-check exited 0 on r
+
+… and 3061 more characters
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md) | [bob-cli-129.1](bob-cli-129.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md) | [bob-cli-129.1](bob-cli-129.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@73945f1`](https://github.com/bobs-org/bob-mac-capture/commit/73945f1ec3e81a08d4f1fbba4d1108d79cc9d4bb) | fix(capture): keep the Today mark quiet unless its badge is red | [bob-cli-129.1](bob-cli-129.1.md) | 2026-12-22 18:50:16 EST |
+| bob-cli--plans | [`bob-cli--plans@3904d5b`](https://github.com/bobs-org/bob-cli--plans/commit/3904d5b73ec8d318105dc4d9d2b309d75eea817a) | docs(plans): mark the Today walk attention plan done | [bob-cli-129.1](bob-cli-129.1.md) | 2026-12-22 19:01:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -86,16 +99,18 @@ Remaining: Bryan's answer, navigation sync and post-sync gate, the return on bob
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.1][1] | Need parent epic context and decisions | 1 |
 | read-by | [agent:bob-cli-129.1.4][2] | Need the notes and results of the earlier phases to verify parity | 1 |
-| read-by | [agent:bob-cli-12d.1.2][3] | Check the in-flight Today-walk plugin work this phase must integrate with | 1 |
-| read-by | [agent:research.bob-cli-13a.cdx][4] | Identify highlighted epic children and distinguish completed checks from active waits | 3 |
-| read-by | [agent:research.bob-cli-13a.cld][5] | Reconstruct Mac CI waits for bob-cli-13a | 1 |
-| read-by | [agent:research.bob-cli-13a.gem][6] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
+| read-by | [agent:bob-cli-129.1.land--3][3] | Read LANDING PROGRESS notes before finishing the landing | 1 |
+| read-by | [agent:bob-cli-12d.1.2][4] | Check the in-flight Today-walk plugin work this phase must integrate with | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][5] | Identify highlighted epic children and distinguish completed checks from active waits | 3 |
+| read-by | [agent:research.bob-cli-13a.cld][6] | Reconstruct Mac CI waits for bob-cli-13a | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][7] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12d.1.2/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

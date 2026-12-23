@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-129
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-129` · **Size:** large
-**Created:** 2026-12-21 21:05:13 EST
+**Created:** 2026-12-21 21:05:13 EST · **Closed:** 2026-12-22 19:00:40 EST
 
 <!-- sase:links:start -->
 
@@ -52,8 +52,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-129: Start highlighting the today walk indicator (in Obsidian and the capture panel) whenever the TODAY badge is red! [in_progress]"]
-    n1["bob-cli-129.1: Light the Today walk when TODAY is red [in_progress]"]
+    n0["bob-cli-129: Start highlighting the today walk indicator (in Obsidian and the capture panel) whenever the TODAY badge is red! [closed]"]
+    n1["bob-cli-129.1: Light the Today walk when TODAY is red [closed]"]
     n2["bob-cli-129.1.1: Make Bob report Today link excess [closed]"]
     n3["bob-cli-129.1.2: Light the Obsidian t selector from the live TODAY budget [closed]"]
     n4["bob-cli-129.1.3: Show the excess beside t in the Mac idle agenda [closed]"]
@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-129.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | [bob-cli-129.1.2](bob-cli-129.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-129.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.3.md) | [bob-cli-129.1.3](bob-cli-129.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-129.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-129.1.4/README.md) | [bob-cli-129.1.4](bob-cli-129.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md) | [bob-cli-129.1](bob-cli-129.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-129.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-129.1.land.md) | [bob-cli-129.1](bob-cli-129.1.md) | 2 |
 
 ## Commits
 
@@ -89,6 +89,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@64eb0e1`](https://github.com/bobs-org/bob-mac-capture/commit/64eb0e172eb612e2c911260389f69e19adda5ac0) | feat(capture): show the Today link excess beside t in the idle agenda | [bob-cli-129.1.3](bob-cli-129.1.3.md) | 2026-12-22 04:46:12 EST |
 | bob-cli | [`ff15220`](https://github.com/bobs-org/bob-cli/commit/ff1522085d00066ff9fefecbf3e787aabceca690) | docs(walks): explain the red Today walk mark and record its rule | [bob-cli-129.1.4](bob-cli-129.1.4.md) | 2026-12-22 07:45:33 EST |
 | bob-mac-capture | [`bob-mac-capture@73945f1`](https://github.com/bobs-org/bob-mac-capture/commit/73945f1ec3e81a08d4f1fbba4d1108d79cc9d4bb) | fix(capture): keep the Today mark quiet unless its badge is red | [bob-cli-129.1](bob-cli-129.1.md) | 2026-12-22 18:50:16 EST |
+| bob-cli--plans | [`bob-cli--plans@3904d5b`](https://github.com/bobs-org/bob-cli--plans/commit/3904d5b73ec8d318105dc4d9d2b309d75eea817a) | docs(plans): mark the Today walk attention plan done | [bob-cli-129.1](bob-cli-129.1.md) | 2026-12-22 19:01:58 EST |
 
 <!-- sase:referenced-by:start -->
 
