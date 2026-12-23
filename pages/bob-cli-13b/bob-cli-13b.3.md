@@ -29,7 +29,11 @@ gate-reuse: rerun only the jobs that missed a Mac, join a run already testing th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.land][1] | Map leftover issues onto this phase | 1 |
+| read-by | [agent:bob-cli-12d.1.land][2] | Check whether it covers landed reruns after master moves | 1 |
+| read-by | [agent:bob-cli-13b.2--1][3] | Check whether the next phase has started and already covers the whole-run rerun seen in the live check | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13b.2.md
 
 <!-- sase:referenced-by:end -->
