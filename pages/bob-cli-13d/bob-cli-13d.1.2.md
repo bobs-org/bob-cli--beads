@@ -28,13 +28,7 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@491886b`](https://github.com/bobs-org/bob-plugins/commit/491886b7ed4e30ccde011ccf2db05446aad79371) | feat(navigation): walk GMAIL review rows with their base group's keys | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 2026-12-22 16:16:44 EST |
+| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,8 +36,12 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13d.1.2][1] | Confirm the close was recorded | 3 |
+| read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
+| read-by | [agent:bob-cli-13d.1.2][2] | Confirm the close was recorded | 3 |
+| read-by | [agent:bob-cli-13d.1.4][3] | Learn what phase 2 delivered and its notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
 
 <!-- sase:referenced-by:end -->

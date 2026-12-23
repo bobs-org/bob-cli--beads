@@ -31,10 +31,18 @@ ledger: apply the GMAIL overlay in the Obsidian queue, keep it current as mail c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@0d00aef`](https://github.com/bobs-org/bob-plugins/commit/0d00aeff8dbd6b05328029439c7a9c1dcc4c9f9f) | feat(bob-ledger-tools): walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 2026-12-22 17:23:02 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
+| read-by | [agent:bob-cli-13d.1.4][2] | Check notes and status before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
+
+<!-- sase:referenced-by:end -->

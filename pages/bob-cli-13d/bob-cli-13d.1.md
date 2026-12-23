@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gmail_review_group.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/gmail_review_group.md
 
@@ -37,8 +37,10 @@ Email tasks that are due for review walk together in a GMAIL group, right after 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13d.1.1][1] | Need the parent epic notes | 1 |
+| read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
+| read-by | [agent:bob-cli-13d.1.1][2] | Need the parent epic notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
 
 <!-- sase:referenced-by:end -->

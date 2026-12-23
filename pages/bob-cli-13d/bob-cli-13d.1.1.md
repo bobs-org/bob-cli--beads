@@ -45,10 +45,14 @@ contract: write the GMAIL rules and shared GM vectors, add the Rust overlay, ord
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13d.1.1][1] | Re-check phase notes before closing | 2 |
-| read-by | [agent:bob-cli-13d.1.2][2] | See what the contract phase landed and its notes | 1 |
+| read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
+| read-by | [agent:bob-cli-13d.1.1][2] | Re-check phase notes before closing | 2 |
+| read-by | [agent:bob-cli-13d.1.2][3] | See what the contract phase landed and its notes | 1 |
+| read-by | [agent:bob-cli-13d.1.4][4] | Learn what phase 1 delivered and its notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
 
 <!-- sase:referenced-by:end -->

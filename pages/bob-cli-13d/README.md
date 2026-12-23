@@ -70,9 +70,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-13d](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.md) | [bob-cli-13d](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13d.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md) | [bob-cli-13d.1.1](bob-cli-13d.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md) | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md) | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 0 |
 
@@ -81,8 +81,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`78ffda2`](https://github.com/bobs-org/bob-cli/commit/78ffda25fd1d548aa6214475d60ef2026c3049a3) | feat(freshness)!: walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.1](bob-cli-13d.1.1.md) | 2026-12-22 15:46:09 EST |
-| bob-plugins | [`bob-plugins@491886b`](https://github.com/bobs-org/bob-plugins/commit/491886b7ed4e30ccde011ccf2db05446aad79371) | feat(navigation): walk GMAIL review rows with their base group's keys | [bob-cli-13d.1.2](bob-cli-13d.1.2.md) | 2026-12-22 16:16:44 EST |
-| bob-plugins | [`bob-plugins@0d00aef`](https://github.com/bobs-org/bob-plugins/commit/0d00aeff8dbd6b05328029439c7a9c1dcc4c9f9f) | feat(bob-ledger-tools): walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 2026-12-22 17:23:02 EST |
+| bob-mac-capture | [`bob-mac-capture@790c707`](https://github.com/bobs-org/bob-mac-capture/commit/790c7073eb64421ae5047163ba84d3c4ab69b911) | feat(agenda): paint the GMAIL review group in the NEW red | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 2026-12-23 01:01:00 EST |
 
 <!-- sase:referenced-by:start -->
 

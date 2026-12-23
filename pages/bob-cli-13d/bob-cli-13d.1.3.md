@@ -17,6 +17,15 @@ mac: give the gmail tier the NEW red in the idle agenda walk marks, with tests a
 
 [2026-12-22T21:08:51Z · bob-cli-13d.1.3--1] First macos-ci-check exited 2 before pushing anything: the shared GitHub API quota was spent, which the script reports as "gh is not authenticated". Login is fine. macOS runners are also hours behind, past the 90-minute default. Rerunning with an 8 h limit, 60 s polls, and a temporary gh wrapper (/tmp/bob-cli-13d.1.3/bin/gh) that waits out a spent quota. Edits unchanged and still uncommitted.
 
+[2026-12-23T04:20:30Z · bob-cli-13d.1.3--2] Second macos-ci-check (run 51170586046, 6h47m) exited 2 with no test failure: GitHub cancelled jobs that no Mac runner picked up, in all three attempts. In the last attempt test (1/2) passed; package and test (2/2) never started a step.
+Moved the uncommitted edits onto origin/master 562830e3 (clean autostash, same change). It has the fixed macos-ci-check (waits out a spent quota, separate queue and run limits, four reruns) and the one-Mac CI job, so the /tmp gh wrapper is no longer used.
+Checked on apollo: gate and shard script tests pass. just docs-check passes lint, generated drift and the strict build for docs/idle-agenda.md against bob-cli 78ffda25f, then fails on 7 URLs in other pages (question-tasks, task-todo-marks, plugin-apis) that need newer bob-cli docs. No Swift on apollo, so the moved edits are not compiled yet; macOS CI does that.
+PROPOSED FOLLOW-UP: bob-cli master b1fe365 fails docs-check lint: docs/reference/configuration.md is 6007 words against a 6000 cap. Not caused by this phase.
+
+[2026-12-23T06:00:14Z · bob-cli-13d.1.3--3] macos-ci-check passed on the third try (run 51246133384, 1h27m): build, both test shards, format lint, bundle, launch smoke test and install, on base 562830e3.
+Moved the same edits onto f271eb54, which also touched docs/idle-agenda.md; no conflict, and the change is identical. There just docs-check, just docs-test and the gate and shard script tests pass on apollo. The 7 broken URLs and the configuration.md word-cap failure from note 3 no longer occur, so that proposed follow-up is obsolete.
+Asked the host to commit and push. Remaining: macos-ci-check --landed (staged monitor y932pg), then close.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13d.1.1](bob-cli-13d.1.1.md) ✓ · ⧖ 2026-12-22
@@ -26,4 +35,24 @@ mac: give the gmail tier the NEW red in the idle agenda walk marks, with tests a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@790c707`](https://github.com/bobs-org/bob-mac-capture/commit/790c7073eb64421ae5047163ba84d3c4ab69b911) | feat(agenda): paint the GMAIL review group in the NEW red | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 2026-12-23 01:01:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
+| read-by | [agent:bob-cli-13d.1.4][2] | Learn walker phase state | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
+
+<!-- sase:referenced-by:end -->
