@@ -19,7 +19,7 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 
 - **Blocks:** [bob-cli-13p.10](bob-cli-13p.10.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.4](bob-cli-13p.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.4](bob-cli-13p.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

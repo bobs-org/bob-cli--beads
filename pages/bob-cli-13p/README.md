@@ -32,7 +32,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 | [bob-cli-13p.11](bob-cli-13p.11.md) | Prove the whole flow and publish the guide | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.2](bob-cli-13p.2.md) | Ask before capture arms a task with TODOs | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.3](bob-cli-13p.3.md) | Guard splits and explicit reopens in bob | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
-| [bob-cli-13p.4](bob-cli-13p.4.md) | Highlight TODOs and count them on the task line | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13p.4](bob-cli-13p.4.md) | Highlight TODOs and count them on the task line | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.5](bob-cli-13p.5.md) | Show the TODO count on every task link | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.6](bob-cli-13p.6.md) | Ask before Obsidian arms a task with TODOs | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.7](bob-cli-13p.7.md) | Warn when Obsidian turns tagged text into a task | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -49,7 +49,7 @@ flowchart TD
     n3["bob-cli-13p.11: Prove the whole flow and publish the guide [in_progress]"]
     n4["bob-cli-13p.2: Ask before capture arms a task with TODOs [in_progress]"]
     n5["bob-cli-13p.3: Guard splits and explicit reopens in bob [in_progress]"]
-    n6["bob-cli-13p.4: Highlight TODOs and count them on the task line [in_progress]"]
+    n6["bob-cli-13p.4: Highlight TODOs and count them on the task line [closed]"]
     n7["bob-cli-13p.5: Show the TODO count on every task link [in_progress]"]
     n8["bob-cli-13p.6: Ask before Obsidian arms a task with TODOs [in_progress]"]
     n9["bob-cli-13p.7: Warn when Obsidian turns tagged text into a task [in_progress]"]
@@ -92,7 +92,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13p.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md) | [bob-cli-13p.11](bob-cli-13p.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13p.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md) | [bob-cli-13p.2](bob-cli-13p.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13p.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md) | [bob-cli-13p.3](bob-cli-13p.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md) | [bob-cli-13p.5](bob-cli-13p.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13p.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | [bob-cli-13p.6](bob-cli-13p.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 0 |
@@ -105,3 +105,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d28bf06`](https://github.com/bobs-org/bob-cli/commit/d28bf06f25c0870e2f17e8e66db9a29f4df75b07) | feat(agents): count a task's unfinished TODOs in requests | [bob-cli-13p.1](bob-cli-13p.1.md) | 2026-12-22 17:56:58 EST |
+| bob-plugins | [`bob-plugins@0561a9c`](https://github.com/bobs-org/bob-plugins/commit/0561a9c960cfa95600bb4a48fc194fafc7930716) | feat(bob-ledger-tools): highlight task TODOs and count them on the task line | [bob-cli-13p.4](bob-cli-13p.4.md) | 2026-12-22 19:17:41 EST |
