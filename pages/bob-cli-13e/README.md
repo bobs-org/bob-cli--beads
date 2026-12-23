@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13e
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13e` · **Size:** large
 **Created:** 2026-12-22 13:50:32 EST
 
 ## Bob Task
@@ -35,5 +35,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13e: Make the `&lt;ctrl+a&gt;` and `&lt;ctrl+e&gt;` keymaps cycle to the last/first, respectively, line of the capture panel's input box! [open]"]
+    n0["bob-cli-13e: Make the `&lt;ctrl+a&gt;` and `&lt;ctrl+e&gt;` keymaps cycle to the last/first, respectively, line of the capture panel's input box! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13e](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13e.md) | [bob-cli-13e](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@bd57442`](https://github.com/bobs-org/bob-mac-capture/commit/bd57442becb60074743321ae539e5546dc40ce2f) | feat(capture): wrap Ctrl-A and Ctrl-E around the draft | [bob-cli-13e](README.md) | 2026-12-23 03:30:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-125.1.land][1] | Check for other overlapping work filed in the last hour | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-125.1.land/README.md
+
+<!-- sase:referenced-by:end -->
