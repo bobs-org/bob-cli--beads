@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-12v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-12v` · **Size:** large
 **Created:** 2026-12-22 09:05:13 EST
 
 ## Bob Task
@@ -38,5 +38,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-12v: Remove the transparancy that was recently added to the capture panel! [open]"]
+    n0["bob-cli-12v: Remove the transparancy that was recently added to the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-12v](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-12v.md) | [bob-cli-12v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@1f8ff79`](https://github.com/bobs-org/bob-mac-capture/commit/1f8ff79915e432e10f7c3afc34e7966193073d5e) | fix(capture): make the capture panel opaque again | [bob-cli-12v](README.md) | 2026-12-22 23:47:36 EST |
