@@ -13,7 +13,7 @@ task-writes: reuse the TODO report and confirmation for task split, task restore
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

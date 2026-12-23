@@ -14,7 +14,7 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 ## Dependencies
 
 - **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.2](bob-cli-13p.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

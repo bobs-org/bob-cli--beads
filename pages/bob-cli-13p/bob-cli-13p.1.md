@@ -18,7 +18,7 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 ## Dependencies
 
 - **Blocks:** [bob-cli-13p.10](bob-cli-13p.10.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.2](bob-cli-13p.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.4](bob-cli-13p.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
@@ -40,7 +40,9 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.1][1] | Confirm the phase closed | 2 |
+| read-by | [agent:bob-cli-13p.4][2] | See what phase 1 landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
 
 <!-- sase:referenced-by:end -->

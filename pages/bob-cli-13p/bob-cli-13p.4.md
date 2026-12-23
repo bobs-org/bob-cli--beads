@@ -24,7 +24,7 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.5](bob-cli-13p.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.5](bob-cli-13p.5.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
@@ -38,3 +38,15 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@0561a9c`](https://github.com/bobs-org/bob-plugins/commit/0561a9c960cfa95600bb4a48fc194fafc7930716) | feat(bob-ledger-tools): highlight task TODOs and count them on the task line | [bob-cli-13p.4](bob-cli-13p.4.md) | 2026-12-22 19:17:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13p.4][1] | Re-check exact visual requirements | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
+
+<!-- sase:referenced-by:end -->
