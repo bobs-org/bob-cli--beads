@@ -56,13 +56,14 @@ Verified: bob-cli fmt and clippy clean, the full test suite in three parts 17,80
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bb55905`](https://github.com/bobs-org/bob-cli/commit/bb559056647eca3732647fe3aa370fdecf7da206) | feat(questions): keep, adopt, and answer questions everywhere | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:05:39 EST |
+| bob-plugins | [`bob-plugins@bc37a7d`](https://github.com/bobs-org/bob-plugins/commit/bc37a7d06d551bc41bea772a89bb8d1f44ee6579) | test: keep the user's bob config out of unit and perf tests | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:07:00 EST |
 
 <!-- sase:referenced-by:start -->
 

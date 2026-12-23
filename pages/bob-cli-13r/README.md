@@ -126,7 +126,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13r.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md) | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2 |
 | [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.land.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 2 |
 
 ## Commits
 
@@ -149,6 +149,7 @@ flowchart TD
 | bob-cli | [`d3a209c`](https://github.com/bobs-org/bob-cli/commit/d3a209c5144b290bedca4e54dea96b8242a7a010) | feat(capture): say which preview row holds a task answer | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:01 EST |
 | bob-mac-capture | [`bob-mac-capture@c706f11`](https://github.com/bobs-org/bob-mac-capture/commit/c706f11a2c1ed6c09e748956e83c87a67946e816) | feat(capture): fill in and preview question answers before finishing them | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 2026-12-23 10:37:39 EST |
 | bob-cli | [`bb55905`](https://github.com/bobs-org/bob-cli/commit/bb559056647eca3732647fe3aa370fdecf7da206) | feat(questions): keep, adopt, and answer questions everywhere | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:05:39 EST |
+| bob-plugins | [`bob-plugins@bc37a7d`](https://github.com/bobs-org/bob-plugins/commit/bc37a7d06d551bc41bea772a89bb8d1f44ee6579) | test: keep the user's bob config out of unit and perf tests | [bob-cli-13r.1](bob-cli-13r.1.md) | 2026-12-23 15:07:00 EST |
 
 <!-- sase:referenced-by:start -->
 
