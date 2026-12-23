@@ -32,7 +32,13 @@ For the prove phase: npm run test:e2e:conflict-marks runs it all in a real Obsid
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@f53bdd0`](https://github.com/bobs-org/bob-plugins/commit/f53bdd0b27d77731888270f04802a9627f5fd443) | feat(bob-conflicts): show set-aside changes where they belonged in the note | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 2026-12-23 05:49:02 EST |
 
 <!-- sase:referenced-by:start -->
 

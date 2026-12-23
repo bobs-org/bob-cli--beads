@@ -47,7 +47,9 @@ dispatch: Queue anchors, claims and refusal changes, project pending work into a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.10][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-13q.1.11][2] | Prior phase notes define the queue interface this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md
 
 <!-- sase:referenced-by:end -->

@@ -11,6 +11,14 @@
 
 prove: Drill conflict recovery and delivery in three clones, stage the plugin and server config in a safe order, finish the docs and apply accepted memory decisions.
 
+## Notes
+
+[2026-12-23T15:04:42Z · bob-cli-13q.1.12] Drill, docs and memory are done and checked. The three-clone drill (tests/cli/conflict_drill.rs) passes 3 of 3. just lint, just test, just package-check and just docs-check pass. In bob-plugins, the conflict and conflict-marks e2e scripts pass in real Obsidian, including undo after the card closes and a new stopped-sync scenario; npm run validate and docs:check pass. The four accepted memory decisions are applied and no other memory note was edited.
+
+[2026-12-23T15:04:49Z · bob-cli-13q.1.12] Found while previewing the deploy: the live vault .gitignore has no .obsidian/plugins/bob-conflicts/ line, and its rules re-include .js, .json and .css under .obsidian. Deploying now would make vault sync commit the plugin files and spread them to every host. Agents do not edit the vault, so a gate asks Bryan to approve that one line. Until it is answered, bob-conflicts is NOT in plugins.sync and the plugin is not deployed. Also held for the gate follow-up: the bob-mac-capture queue.json fixture refresh. Its copy there is stale; portable-check passed with the refreshed file, and holding it means the macOS CI check runs once.
+
+[2026-12-23T15:04:54Z · bob-cli-13q.1.12] PROPOSED FOLLOW-UP: Turn on queued delivery (notes.servers) once the hosts are updated — athena, apollo and the Mac all run bob 0.10.0+200.g2152ba1, which predates a9c365192 (dispatch queueing) and 06be4c18d (reading-task queueing), and no machine is enrolled. Remaining, in the order of docs/vault-git-sync.md "Turning it on": update bob on all three, run bob vault-sync enroll on the Mac, let two syncs pass, check with bob vault-sync status on both servers that note_queue lists anchor_task, claim_task, refuse_task and insert_reading, then uncomment notes.servers in chezmoi home/dot_config/bob/config.yml. Bryan also enables Bob Conflicts under Community plugins.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ✓ · ⧖ 2026-12-22
@@ -21,4 +29,22 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d7aec41`](https://github.com/bobs-org/bob-cli/commit/d7aec417e48870d55cf725ca89e85d3341cc3a7d) | docs(conflicts): drill sync conflicts and rewrite the recovery guide | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:05:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.11][1] | Boundary with the next phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md
+
+<!-- sase:referenced-by:end -->

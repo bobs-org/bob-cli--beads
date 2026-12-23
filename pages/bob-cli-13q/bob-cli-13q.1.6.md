@@ -36,7 +36,13 @@ For the prove phase:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@aa14b61`](https://github.com/bobs-org/bob-plugins/commit/aa14b6147c76b72a07994655ade1d8aaacc999e8) | feat(bob-conflicts): show what sync set aside and answer it with one key | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 2026-12-23 04:46:03 EST |
 
 <!-- sase:referenced-by:start -->
 
