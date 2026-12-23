@@ -31,14 +31,13 @@ close-guard: put the card between the mail guard and the Took card, hand Accept 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2 |
+| [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`212b460`](https://github.com/bobs-org/bob-cli/commit/212b4600c06b32dedd4f702690a2823880deb52f) | docs(questions): describe how Obsidian closes a question | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2026-12-23 05:02:55 EST |
-| bob-plugins | [`bob-plugins@d357022`](https://github.com/bobs-org/bob-plugins/commit/d35702207bc074b877a99202c80062908d6f78fd) | feat(questions): file a question's answer before it closes | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2026-12-23 05:03:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -46,8 +45,10 @@ close-guard: put the card between the mail guard and the Took card, hand Accept 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13r.1.9][1] | See the boundary with the next phase | 1 |
+| read-by | [agent:bob-cli-13r.1.10][1] | Confirm the phase is closed | 3 |
+| read-by | [agent:bob-cli-13r.1.9][2] | See the boundary with the next phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->

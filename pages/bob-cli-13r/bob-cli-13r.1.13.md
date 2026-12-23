@@ -13,7 +13,7 @@ mac-draft: apply Bob's draft edit on Return, preview the record, and draw the an
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13r.1.7](bob-cli-13r.1.7.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.7](bob-cli-13r.1.7.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

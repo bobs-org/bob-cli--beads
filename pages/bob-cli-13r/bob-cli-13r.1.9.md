@@ -31,13 +31,7 @@ answer-card: build the Obsidian card that confirms the answer, picks or creates 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@b8d4bdc`](https://github.com/bobs-org/bob-plugins/commit/b8d4bdcdb322e653e99036cd1fbb7406cddec118) | feat(questions): confirm an answer and its topic on one card | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 2026-12-23 02:17:38 EST |
+| [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,8 +39,10 @@ answer-card: build the Obsidian card that confirms the answer, picks or creates 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13r.1.9][1] | Recheck notes and scope before closing | 2 |
+| read-by | [agent:bob-cli-13r.1.10][1] | What the Answer Card phase delivered | 1 |
+| read-by | [agent:bob-cli-13r.1.9][2] | Recheck notes and scope before closing | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md
 
 <!-- sase:referenced-by:end -->
