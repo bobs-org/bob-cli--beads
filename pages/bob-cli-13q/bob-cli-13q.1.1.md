@@ -17,7 +17,7 @@ blocks: Build the pure merge planner and synthetic fixtures in bob-cli, accounti
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -30,3 +30,15 @@ blocks: Build the pure merge planner and synthetic fixtures in bob-cli, accounti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ae59499`](https://github.com/bobs-org/bob-cli/commit/ae59499f894b21eb8996dbf336d3b2bf38212b90) | feat(vault): plan three-way note merges by block | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 2026-12-22 20:53:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.1][1] | Confirm scope and notes before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md
+
+<!-- sase:referenced-by:end -->

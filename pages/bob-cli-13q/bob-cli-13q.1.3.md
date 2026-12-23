@@ -13,7 +13,7 @@ record: Fold merge, clobber and loss records into read-only `bob conflicts`, sta
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

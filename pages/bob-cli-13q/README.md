@@ -54,7 +54,7 @@ flowchart TD
     n3["bob-cli-13q.1.10: Queue dispatch writes without exposing a claimed request again [in_progress]"]
     n4["bob-cli-13q.1.11: Queue reading tasks created on servers [in_progress]"]
     n5["bob-cli-13q.1.12: Drill a real conflict end to end and turn the queue on [in_progress]"]
-    n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [in_progress]"]
+    n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [closed]"]
     n7["bob-cli-13q.1.3: Record what sync set aside and list it with bob conflicts [in_progress]"]
     n8["bob-cli-13q.1.4: Commit guarded file and journal changes together [in_progress]"]
     n9["bob-cli-13q.1.5: Restore, dismiss and undo from one Bob command [in_progress]"]
@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 0 |
-| [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 0 |
@@ -115,3 +115,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ae59499`](https://github.com/bobs-org/bob-cli/commit/ae59499f894b21eb8996dbf336d3b2bf38212b90) | feat(vault): plan three-way note merges by block | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 2026-12-22 20:53:14 EST |
+| bob-cli | [`0fc7109`](https://github.com/bobs-org/bob-cli/commit/0fc71094bb43e8ed00ebaf6855e4d131be3b27dc) | feat(vault): merge conflicted notes by block and journal what is set aside | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 2026-12-22 23:13:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.1][1] | Context on the prototype planner | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md
+
+<!-- sase:referenced-by:end -->
