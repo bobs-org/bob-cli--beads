@@ -7,6 +7,24 @@
 **Created:** 2026-12-22 18:33:39 EST
 **Plan:** [202612/conflict\_recovery.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/conflict_recovery.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/conflict_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/conflict_recovery.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Sync keeps Bryan's tasks and edits through harmless overlaps. Servers queue dispatch and reading-task changes for the Mac. Anything sync still sets aside stays red in Obsidian and Mac Capture, with ]c and one key to restore a missing task.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.land/README.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 0 |

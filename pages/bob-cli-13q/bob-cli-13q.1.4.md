@@ -15,3 +15,9 @@ transaction: Factor a lock-held, crash-recoverable write from vault_rewrite for 
 
 - **Depends on:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 0 |

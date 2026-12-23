@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-13q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13q` · **Size:** large
 **Created:** 2026-12-22 18:05:04 EST
 
 ## Bob Task
@@ -48,5 +48,70 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13q: Make conflicts easy to visualize and restore in Obsidian! [open]"]
+    n0["bob-cli-13q: Make conflicts easy to visualize and restore in Obsidian! [in_progress]"]
+    n1["bob-cli-13q.1: Make sync conflicts rare, impossible to miss, and one key to fix from the card [in_progress]"]
+    n2["bob-cli-13q.1.1: Reconcile three versions of a Markdown note [closed]"]
+    n3["bob-cli-13q.1.10: Queue dispatch writes without exposing a claimed request again [in_progress]"]
+    n4["bob-cli-13q.1.11: Queue reading tasks created on servers [in_progress]"]
+    n5["bob-cli-13q.1.12: Drill a real conflict end to end and turn the queue on [in_progress]"]
+    n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [in_progress]"]
+    n7["bob-cli-13q.1.3: Record what sync set aside and list it with bob conflicts [in_progress]"]
+    n8["bob-cli-13q.1.4: Commit guarded file and journal changes together [in_progress]"]
+    n9["bob-cli-13q.1.5: Restore, dismiss and undo from one Bob command [in_progress]"]
+    n10["bob-cli-13q.1.6: Build the Conflict Card, ]c and the red footer chip [in_progress]"]
+    n11["bob-cli-13q.1.7: Show set-aside changes where they belonged in the note [in_progress]"]
+    n12["bob-cli-13q.1.8: Badge the menu bar and idle panel while a conflict is open [in_progress]"]
+    n13["bob-cli-13q.1.9: Deliver queued note changes through vault-sync [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n2 -.-> n6
+    n3 -.-> n4
+    n4 -.-> n5
+    n6 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n9
+    n8 -.-> n9
+    n9 -.-> n10
+    n9 -.-> n13
+    n10 -.-> n11
+    n10 -.-> n12
+    n11 -.-> n5
+    n12 -.-> n5
+    n13 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.md) | [bob-cli-13q](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md) | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.8/README.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.land/README.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ae59499`](https://github.com/bobs-org/bob-cli/commit/ae59499f894b21eb8996dbf336d3b2bf38212b90) | feat(vault): plan three-way note merges by block | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 2026-12-22 20:53:14 EST |

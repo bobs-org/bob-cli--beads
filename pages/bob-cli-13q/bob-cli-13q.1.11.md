@@ -15,3 +15,9 @@ refs: In bob-cli, route the reading task that `bob ref create` and server intake
 
 - **Depends on:** [bob-cli-13q.1.10](bob-cli-13q.1.10.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.12](bob-cli-13q.1.12.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 0 |

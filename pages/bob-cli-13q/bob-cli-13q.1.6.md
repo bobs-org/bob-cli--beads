@@ -16,3 +16,9 @@ card: In bob-plugins, add a small bob-conflicts plugin with the footer alarm, th
 - **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.7](bob-cli-13q.1.7.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |

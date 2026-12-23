@@ -15,3 +15,9 @@ dispatch: Queue anchors, claims and refusal changes, project pending work into a
 
 - **Blocks:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 0 |
