@@ -114,7 +114,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2 |
 | [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md) | [bob-cli-13r.1.14](bob-cli-13r.1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
@@ -145,6 +145,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d357022`](https://github.com/bobs-org/bob-plugins/commit/d35702207bc074b877a99202c80062908d6f78fd) | feat(questions): file a question's answer before it closes | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2026-12-23 05:03:52 EST |
 | bob-cli | [`9425a70`](https://github.com/bobs-org/bob-cli/commit/9425a709c97cc981db3f2488b20b6758daafd076) | feat(capture): answer and finish a question in one draft | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 2026-12-23 05:21:49 EST |
 | bob-cli | [`a3dc841`](https://github.com/bobs-org/bob-cli/commit/a3dc841fd16d85989b7ac67626d38a100f156ec3) | docs(questions): show how to ask a question and keep its answer | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:30:39 EST |
+| chezmoi | [`chezmoi@29f301d`](https://github.com/bbugyi200/dotfiles/commit/29f301db77920f2f56af9e3d1be37e083df0b068) | feat(bob): turn on question tasks | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:31:33 EST |
 
 <!-- sase:referenced-by:start -->
 

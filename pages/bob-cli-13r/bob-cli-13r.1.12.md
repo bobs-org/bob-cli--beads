@@ -31,13 +31,14 @@ turn-on: check every machine, enable the type in chezmoi, add the chosen topics,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a3dc841`](https://github.com/bobs-org/bob-cli/commit/a3dc841fd16d85989b7ac67626d38a100f156ec3) | docs(questions): show how to ask a question and keep its answer | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:30:39 EST |
+| chezmoi | [`chezmoi@29f301d`](https://github.com/bbugyi200/dotfiles/commit/29f301db77920f2f56af9e3d1be37e083df0b068) | feat(bob): turn on question tasks | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:31:33 EST |
 
 <!-- sase:referenced-by:start -->
 
