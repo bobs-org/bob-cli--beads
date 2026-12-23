@@ -25,6 +25,10 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 A task typed QUESTION holds one answer bullet that Bryan or an agent can write. It becomes Done only after that answer is filed as a record in the question album, with links both ways. Agents answer with one command and cannot close the bead without it.
 
+## Notes
+
+[2026-12-23T09:03:52Z · sase-23l.4] DISCOVERED ISSUE: sase master fails tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget since 485c1d4aa4 (bob-cli-13r.1.14). Measured with tools/tui_import_closure: 38f68838c3 loads 11,366,689 bytes against the 11,366,949 cap, and 485c1d4aa4 loads 11,367,163, which is 214 over. That commit adds 474 bytes to modules the TUI loads at startup: sase.bead.model +337, _project_mutations_crud +81, _project_mutations_return +56. Its full test lane ran on 297536e1b4 and it was then rebased, so the test never ran on the combined tree. sase-23l.4 (f62ea16264) landed on top and adds 171 bytes, so master now loads 11,367,334, 385 over. The test's policy is to defer the growth, for example by moving the answer-receipt check out of sase.bead.model, and not to raise the cap.
+
 ## Agents
 
 | Agent | Bead | Commits |

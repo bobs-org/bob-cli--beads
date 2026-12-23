@@ -40,7 +40,9 @@ bead-gate: add the per-bead answer requirement and the answer receipt to sase-co
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13r.1.14--1][1] | Resume: need notes and remaining sase steps | 2 |
+| read-by | [agent:bob-cli-13r.1.15][2] | Upstream dependency of require-answer: what landed and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.14.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md
 
 <!-- sase:referenced-by:end -->

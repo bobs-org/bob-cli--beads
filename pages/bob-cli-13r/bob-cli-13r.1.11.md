@@ -40,7 +40,9 @@ Verified: ruff, ruff format and mypy clean. Unit suite 2181 passed, coverage 90.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13r.1.11][1] | Check notes before closing | 2 |
+| read-by | [agent:bob-cli-13r.1.15][2] | Upstream dependency of require-answer: what landed and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md
 
 <!-- sase:referenced-by:end -->
