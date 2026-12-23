@@ -15,3 +15,21 @@ gate-reuse: rerun only the jobs that missed a Mac, join a run already testing th
 
 - **Depends on:** [bob-cli-13b.1](bob-cli-13b.1.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13b.2](bob-cli-13b.2.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-13b.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13b.3/README.md) | [bob-cli-13b.3](bob-cli-13b.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-125.1.land][1] | Map leftover issues onto this phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
+
+<!-- sase:referenced-by:end -->
