@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-13o](README.md) / bob-cli-13o.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-13n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-13n.plan.md) · **Assignee:** `bob-cli-13o.6` · **Size:** medium
-**Created:** 2026-12-22 15:37:34 EST
+**Created:** 2026-12-22 15:37:34 EST · **Closed:** 2026-12-23 15:22:16 EST
 **Plan:** [202612/capture\_new\_snippet\_card.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_new_snippet_card.md)
 
 ## Description
@@ -27,6 +27,10 @@ OWED: the same spans from Bryan's running app. It is still 816e2bfd, which has n
 
 [2026-12-23T20:11:11Z · bob-cli-13o.6--2] PRE-LANDING CHECK 2 PASSED: macos-ci-check passed on the final files (run 51416988615, base 76b4b681, every required job and step ok), and origin/master had not moved when they were declared for commit. Remaining: macos-ci-check --landed on the pushed commit, then close. Timings from Bryan's running app are still owed (note 1).
 
+[2026-12-23T20:22:16Z · bob-cli-13o.6--3] LANDED: bob-mac-capture bf20e51b is on origin/master (feat(capture): edit snippets and create them from the picker). macos-ci-check --landed passed on that commit because its exact files (tree 53aea288) already passed the full macOS check in run 51416988615. That match does not cover the landed commit's bundle stamp; master's own run 51428952096 checks it, and its macos job was still queued at close. Acceptance, latency and the image review are in notes 1 and 4 and were not repeated.
+STILL OWED: timings from Bryan's running app, after a build with the snippet card is installed (command in note 1).
+FOLLOW-UP: note 2 stands. The sharp New snippet docs image needs a green master run, then just docs-media.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13o.3](bob-cli-13o.3.md) ✓ · ⧖ 2026-12-22
@@ -43,3 +47,15 @@ OWED: the same spans from Bryan's running app. It is still 816e2bfd, which has n
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@bf20e51`](https://github.com/bobs-org/bob-mac-capture/commit/bf20e51b0c3fbeaf2ff21431b762aea47c5013ea) | feat(capture): edit snippets and create them from the picker | [bob-cli-13o.6](bob-cli-13o.6.md) | 2026-12-23 15:18:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13o.6--2][1] | Finish landing the snippet edit and picker phase; need notes and acceptance | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.6.md
+
+<!-- sase:referenced-by:end -->

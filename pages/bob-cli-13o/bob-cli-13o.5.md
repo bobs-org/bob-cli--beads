@@ -30,7 +30,7 @@ NOT VERIFIED OR MEASURED: (a) The landed check matched files only. It does not c
 ## Dependencies
 
 - **Depends on:** [bob-cli-13o.4](bob-cli-13o.4.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13o.6](bob-cli-13o.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13o.6](bob-cli-13o.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

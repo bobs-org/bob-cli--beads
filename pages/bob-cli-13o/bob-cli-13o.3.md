@@ -18,7 +18,7 @@ snipstop-rollout: install the landed snipstop on each machine and verify it with
 ## Dependencies
 
 - **Depends on:** [bob-cli-13o.2](bob-cli-13o.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13o.6](bob-cli-13o.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13o.6](bob-cli-13o.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
