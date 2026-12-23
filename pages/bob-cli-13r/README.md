@@ -112,7 +112,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13r.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | [bob-cli-13r.1.1](bob-cli-13r.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-13r.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-13r.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | [bob-cli-13r.1.11](bob-cli-13r.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.12/README.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | [bob-cli-13r.1.13](bob-cli-13r.1.13.md) | 0 |
@@ -142,6 +142,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b8d4bdc`](https://github.com/bobs-org/bob-plugins/commit/b8d4bdcdb322e653e99036cd1fbb7406cddec118) | feat(questions): confirm an answer and its topic on one card | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 2026-12-23 02:17:38 EST |
 | bob-cli | [`f526336`](https://github.com/bobs-org/bob-cli/commit/f526336386a44684aa3f0705c05899916bc7e2b2) | feat(questions): keep a question open until its answer is filed | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 2026-12-23 03:23:57 EST |
 | bob-cli | [`212b460`](https://github.com/bobs-org/bob-cli/commit/212b4600c06b32dedd4f702690a2823880deb52f) | docs(questions): describe how Obsidian closes a question | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2026-12-23 05:02:55 EST |
+| bob-plugins | [`bob-plugins@d357022`](https://github.com/bobs-org/bob-plugins/commit/d35702207bc074b877a99202c80062908d6f78fd) | feat(questions): file a question's answer before it closes | [bob-cli-13r.1.10](bob-cli-13r.1.10.md) | 2026-12-23 05:03:52 EST |
 
 <!-- sase:referenced-by:start -->
 
