@@ -17,7 +17,7 @@ question-type: add the questions config block, decide what counts as a question 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
@@ -40,8 +40,10 @@ question-type: add the questions config block, decide what counts as a question 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13r.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-13r.1.3][2] | Check whether this sibling phase landed before wiring the merge predicate | 4 |
+| read-by | [agent:bob-cli-13r.1.8][3] | Need dependency phase outcome and notes before plugin-row | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md
 
 <!-- sase:referenced-by:end -->

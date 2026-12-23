@@ -64,7 +64,7 @@ flowchart TD
     n8["bob-cli-13r.1.15: Require an answer on question beads [in_progress]"]
     n9["bob-cli-13r.1.2: Give Bob a protected question type [closed]"]
     n10["bob-cli-13r.1.3: Teach Bob the answer bullet [closed]"]
-    n11["bob-cli-13r.1.4: List questions and write answers from the command line [in_progress]"]
+    n11["bob-cli-13r.1.4: List questions and write answers from the command line [closed]"]
     n12["bob-cli-13r.1.5: File an answer as a linked record [in_progress]"]
     n13["bob-cli-13r.1.6: Refuse Done on every Bob path until the answer is filed [in_progress]"]
     n14["bob-cli-13r.1.7: Answer and close a question from a capture draft [in_progress]"]
@@ -120,11 +120,11 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13r.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | [bob-cli-13r.1.15](bob-cli-13r.1.15.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md) | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-13r.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md) | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.5/README.md) | [bob-cli-13r.1.5](bob-cli-13r.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.6/README.md) | [bob-cli-13r.1.6](bob-cli-13r.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.7/README.md) | [bob-cli-13r.1.7](bob-cli-13r.1.7.md) | 0 |
-| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2 |
+| [bbugyi200.athena.bob-cli-13r.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md) | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-13r.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.9/README.md) | [bob-cli-13r.1.9](bob-cli-13r.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.land/README.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 0 |
 
@@ -136,7 +136,7 @@ flowchart TD
 | bob-cli | [`91f434c`](https://github.com/bobs-org/bob-cli/commit/91f434ce947e216972d3e8734c365e4c45557603) | feat(types): protect the type of question tasks | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 2026-12-22 22:17:53 EST |
 | bob-cli | [`94c80dd`](https://github.com/bobs-org/bob-cli/commit/94c80dd403d0714ba9bc575e0c40a1e08dd5dfb5) | feat(tasks): give a task's answer its own row and zone | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 2026-12-22 22:20:03 EST |
 | bob-cli | [`b1fe365`](https://github.com/bobs-org/bob-cli/commit/b1fe365020652af224ffa02de678096ef7ba8807) | docs(questions): say how Obsidian protects and marks questions | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2026-12-22 23:16:17 EST |
-| bob-plugins | [`bob-plugins@89887ca`](https://github.com/bobs-org/bob-plugins/commit/89887cad53a4adde6d94ccc0fc8a8b05c8b8cadf) | feat(questions): draw a task's answer and keep a question's type | [bob-cli-13r.1.8](bob-cli-13r.1.8.md) | 2026-12-22 23:17:04 EST |
+| bob-cli | [`01b2dac`](https://github.com/bobs-org/bob-cli/commit/01b2dac20d85b96fbe5feced2d82911883eea114) | feat(questions): list questions and answer them from the command line | [bob-cli-13r.1.4](bob-cli-13r.1.4.md) | 2026-12-22 23:58:10 EST |
 
 <!-- sase:referenced-by:start -->
 

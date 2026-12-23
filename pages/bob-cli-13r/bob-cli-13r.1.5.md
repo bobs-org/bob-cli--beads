@@ -14,7 +14,7 @@ file-record: add bob questions file and check, with topic creation, links both w
 ## Dependencies
 
 - **Depends on:** [bob-cli-13r.1.1](bob-cli-13r.1.1.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.6](bob-cli-13r.1.6.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.9](bob-cli-13r.1.9.md) ◐ · ⧖ 2026-12-22
 

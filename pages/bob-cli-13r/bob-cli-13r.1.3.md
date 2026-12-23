@@ -23,7 +23,7 @@ answer-row: add the answer row to the task anatomy, with its zone, shared vector
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
@@ -45,7 +45,9 @@ answer-row: add the answer row to the task anatomy, with its zone, shared vector
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13r.1.3][1] | Recheck status and notes before closing | 2 |
+| read-by | [agent:bob-cli-13r.1.8][2] | Need dependency phase outcome and notes before plugin-row | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md
 
 <!-- sase:referenced-by:end -->
