@@ -13,7 +13,7 @@ promote: ask once when a split, requirement carry or bullet promotion creates a 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.6](bob-cli-13p.6.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.6](bob-cli-13p.6.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

@@ -25,7 +25,7 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.5](bob-cli-13p.5.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.6](bob-cli-13p.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -46,7 +46,9 @@ marks: port the detector to Bob Ledger Tools, paint TODO markers in Live Preview
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.4][1] | Re-check exact visual requirements | 3 |
+| read-by | [agent:bob-cli-13p.5][2] | How the marks phase ran its real-Obsidian e2e | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
 
 <!-- sase:referenced-by:end -->

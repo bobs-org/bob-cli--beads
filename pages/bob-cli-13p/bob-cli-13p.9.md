@@ -11,6 +11,12 @@
 
 mac: show bob's agent_todo report as a preview banner and a confirm card, and resubmit once with its digest.
 
+## Notes
+
+[2026-12-23T04:35:01Z · bob-cli-13p.9] Mac Capture work is done in the bob-mac-capture checkout and not landed yet; next steps are Scripts/macos-ci-check, commit, Scripts/macos-ci-check --landed, then close. Verified so far: 3808 portable tests pass on athena; the app bundle builds and all test targets typecheck on the Mac; just docs-check and just check-scripts pass. A throwaway probe on the Mac ran the 9 new panel tests plus the Took, clip and well-surface suites (39 pass) and drove the panel model against the Mac's real bob 0fb85ee on a scratch vault: banner, card, cancel, a TODO changed under the card, Y, and email-close plus TODOs in one write. Edit-to-settled-preview on the Mac, 8 balanced rounds of 40 edits per case, debug builds, base vs changed: median p95 22.3 vs 23.1 ms (plain task), 26.2 vs 25.0 (arm, no TODO), 25.1 vs 26.2 (arm, asks); budget 150 ms. Scripts/capture-perf-report itself found no spans in the last 12 h, so there is no in-app before/after from it. Also changed: the email-close card now keeps successor picks, inbox answers and the clipboard guard when it resubmits; before, only a Took close kept them. User docs moved to a new page, docs/agent-todos.md, because capture-previews.md and protocol.md are at the docs word cap.
+
+[2026-12-23T04:35:22Z · bob-cli-13p.9] PROPOSED FOLLOW-UP: The Mac email-close card ignores Y and q while Caps Lock is on — mailCloseCommand in Sources/BobMacCapture/CaptureKeyCommandRouter.swift compares modifiers without removing .capsLock. Found by reading the code, not reproduced; the new TODO card handles it.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
@@ -20,4 +26,4 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.9/README.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 0 |
