@@ -18,7 +18,7 @@ question-type: add the questions config block, decide what counts as a question 
 ## Dependencies
 
 - **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -31,3 +31,17 @@ question-type: add the questions config block, decide what counts as a question 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`91f434c`](https://github.com/bobs-org/bob-cli/commit/91f434ce947e216972d3e8734c365e4c45557603) | feat(types): protect the type of question tasks | [bob-cli-13r.1.2](bob-cli-13r.1.2.md) | 2026-12-22 22:17:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13r.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13r.1.3][2] | Check whether this sibling phase landed before wiring the merge predicate | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -24,7 +24,7 @@ answer-row: add the answer row to the task anatomy, with its zone, shared vector
 ## Dependencies
 
 - **Blocks:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.8](bob-cli-13r.1.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -37,3 +37,15 @@ answer-row: add the answer row to the task anatomy, with its zone, shared vector
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`94c80dd`](https://github.com/bobs-org/bob-cli/commit/94c80dd403d0714ba9bc575e0c40a1e08dd5dfb5) | feat(tasks): give a task's answer its own row and zone | [bob-cli-13r.1.3](bob-cli-13r.1.3.md) | 2026-12-22 22:20:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13r.1.3][1] | Recheck status and notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+
+<!-- sase:referenced-by:end -->

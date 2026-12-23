@@ -16,3 +16,17 @@ A task typed QUESTION holds one answer bullet that Bryan or an agent can write. 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13r.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.land/README.md) | [bob-cli-13r.1](bob-cli-13r.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13r.1.2][1] | See sibling phases and notes for the question epic | 1 |
+| read-by | [agent:bob-cli-13r.1.3][2] | Context for sibling phases of my phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+
+<!-- sase:referenced-by:end -->
