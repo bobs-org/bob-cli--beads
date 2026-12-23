@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-13d
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13d` · **Size:** large
-**Created:** 2026-12-22 13:47:14 EST
+**Created:** 2026-12-22 13:47:14 EST · **Closed:** 2026-12-23 03:31:52 EST
 
 ## Bob Task
 
@@ -43,8 +43,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13d: Start showing gmail tasks in their own GMAIL gtd review group! [in_progress]"]
-    n1["bob-cli-13d.1: GMAIL review group, walked before NEW [in_progress]"]
+    n0["bob-cli-13d: Start showing gmail tasks in their own GMAIL gtd review group! [closed]"]
+    n1["bob-cli-13d.1: GMAIL review group, walked before NEW [closed]"]
     n2["bob-cli-13d.1.1: GMAIL contract, Rust evaluator, bob freshness and bob walks [closed]"]
     n3["bob-cli-13d.1.2: Navigation Hotkeys understands GMAIL rows [closed]"]
     n4["bob-cli-13d.1.3: Bob Mac Capture paints the GMAIL mark [closed]"]
@@ -74,7 +74,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13d.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13d.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md) | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13d.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md) | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13d.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.land/README.md) | [bob-cli-13d.1](bob-cli-13d.1.md) | 1 |
 
 ## Commits
 
@@ -85,6 +85,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@0d00aef`](https://github.com/bobs-org/bob-plugins/commit/0d00aeff8dbd6b05328029439c7a9c1dcc4c9f9f) | feat(bob-ledger-tools): walk due email tasks in a GMAIL group before NEW | [bob-cli-13d.1.4](bob-cli-13d.1.4.md) | 2026-12-22 17:23:02 EST |
 | bob-mac-capture | [`bob-mac-capture@790c707`](https://github.com/bobs-org/bob-mac-capture/commit/790c7073eb64421ae5047163ba84d3c4ab69b911) | feat(agenda): paint the GMAIL review group in the NEW red | [bob-cli-13d.1.3](bob-cli-13d.1.3.md) | 2026-12-23 01:01:00 EST |
 | bob-cli | [`238b9d8`](https://github.com/bobs-org/bob-cli/commit/238b9d85db7c1dd3873f50b60d7d2432b76fc8f1) | docs(freshness): record why due email tasks walk in GMAIL | [bob-cli-13d.1.5](bob-cli-13d.1.5.md) | 2026-12-23 03:00:32 EST |
+| bob-plugins | [`bob-plugins@96cc8d3`](https://github.com/bobs-org/bob-plugins/commit/96cc8d38ac9cdf2b3b634297f4754871e33b7aa1) | test(freshness): cover the GMAIL group in the walk previews and tests | [bob-cli-13d.1](bob-cli-13d.1.md) | 2026-12-23 03:33:18 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -94,8 +95,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-125.1.land][1] | Check for other overlapping work filed in the last hour | 1 |
 | read-by | [agent:bob-cli-13d.1.1][2] | Need the root task context | 1 |
+| read-by | [agent:bob-cli-13d.1.5][3] | Find the recorded reason a separate Gmail walk was rejected | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-125.1.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.1/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

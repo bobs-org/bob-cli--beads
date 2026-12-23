@@ -47,8 +47,10 @@ ledger: apply the GMAIL overlay in the Obsidian queue, keep it current as mail c
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
 | read-by | [agent:bob-cli-13d.1.4][2] | Check notes and status before closing | 3 |
+| read-by | [agent:bob-cli-13d.1.5][3] | Learn what earlier phases landed and any follow-ups | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

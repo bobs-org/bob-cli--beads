@@ -59,9 +59,11 @@ The same change also passed macos-ci-check before landing (run 51246133384, on b
 | read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
 | read-by | [agent:bob-cli-13d.1.3--3][2] | Confirm phase scope and notes before landing | 1 |
 | read-by | [agent:bob-cli-13d.1.4][3] | Learn walker phase state | 1 |
+| read-by | [agent:bob-cli-13d.1.5][4] | Learn what earlier phases landed and any follow-ups | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13d.1.3.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md
 
 <!-- sase:referenced-by:end -->

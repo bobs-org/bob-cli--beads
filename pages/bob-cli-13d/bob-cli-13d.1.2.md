@@ -45,9 +45,11 @@ nav: teach the walk, group jumps, notices and keep rules about gmail rows and th
 | read-by | [agent:bob-cli-129.1.land--4][1] | Check the GMAIL rollout order before deploying ledger-tools from master | 1 |
 | read-by | [agent:bob-cli-13d.1.2][2] | Confirm the close was recorded | 3 |
 | read-by | [agent:bob-cli-13d.1.4][3] | Learn what phase 2 delivered and its notes | 2 |
+| read-by | [agent:bob-cli-13d.1.5][4] | Learn what earlier phases landed and any follow-ups | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-129.1.land.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13d.1.5/README.md
 
 <!-- sase:referenced-by:end -->
