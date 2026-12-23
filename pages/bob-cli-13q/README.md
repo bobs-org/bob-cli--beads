@@ -57,7 +57,7 @@ flowchart TD
     n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [closed]"]
     n7["bob-cli-13q.1.3: Record what sync set aside and list it with bob conflicts [closed]"]
     n8["bob-cli-13q.1.4: Commit guarded file and journal changes together [closed]"]
-    n9["bob-cli-13q.1.5: Restore, dismiss and undo from one Bob command [in_progress]"]
+    n9["bob-cli-13q.1.5: Restore, dismiss and undo from one Bob command [closed]"]
     n10["bob-cli-13q.1.6: Build the Conflict Card, ]c and the red footer chip [in_progress]"]
     n11["bob-cli-13q.1.7: Show set-aside changes where they belonged in the note [in_progress]"]
     n12["bob-cli-13q.1.8: Badge the menu bar and idle panel while a conflict is open [in_progress]"]
@@ -103,7 +103,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | [bob-cli-13q.1.6](bob-cli-13q.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.8/README.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 0 |
@@ -118,6 +118,7 @@ flowchart TD
 | bob-cli | [`0fc7109`](https://github.com/bobs-org/bob-cli/commit/0fc71094bb43e8ed00ebaf6855e4d131be3b27dc) | feat(vault): merge conflicted notes by block and journal what is set aside | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 2026-12-22 23:13:57 EST |
 | bob-cli | [`76f2f91`](https://github.com/bobs-org/bob-cli/commit/76f2f91947234c2534068f4010c5e2f41bb05dc1) | feat(vault): commit files and journals together under a held lock | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 2026-12-23 00:07:21 EST |
 | bob-cli | [`1870c87`](https://github.com/bobs-org/bob-cli/commit/1870c874791e10c481e158b65fbe8a538b08b4cc) | feat(conflicts): list what sync set aside until the vault has it again | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 2026-12-23 02:00:45 EST |
+| bob-cli | [`d9e410f`](https://github.com/bobs-org/bob-cli/commit/d9e410f809720f5469c05db6547e0a58f4ddbb2e) | feat(conflicts): put a set-aside change back, keep the note, or undo that | [bob-cli-13q.1.5](bob-cli-13q.1.5.md) | 2026-12-23 03:47:06 EST |
 
 <!-- sase:referenced-by:start -->
 

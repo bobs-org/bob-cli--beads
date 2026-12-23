@@ -13,7 +13,7 @@ card: In bob-plugins, add a small bob-conflicts plugin with the footer alarm, th
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.7](bob-cli-13q.1.7.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.8](bob-cli-13q.1.8.md) ◐ · ⧖ 2026-12-22
 

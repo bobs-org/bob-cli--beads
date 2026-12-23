@@ -26,7 +26,7 @@ record: Fold merge, clobber and loss records into read-only `bob conflicts`, sta
 ## Dependencies
 
 - **Depends on:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -39,3 +39,15 @@ record: Fold merge, clobber and loss records into read-only `bob conflicts`, sta
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1870c87`](https://github.com/bobs-org/bob-cli/commit/1870c874791e10c481e158b65fbe8a538b08b4cc) | feat(conflicts): list what sync set aside until the vault has it again | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 2026-12-23 02:00:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.3][1] | Confirm the close | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -46,11 +46,13 @@ merge: Wire the planner into vault-sync, journal what was set aside in the merge
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.2][1] | Check notes before recording verification | 2 |
-| read-by | [agent:bob-cli-13q.1.4][2] | See how the earlier phase closed its bead | 1 |
-| read-by | [agent:bob-cli-13r.1.4][3] | Check whether the configuration.md word-budget failure is already tracked | 1 |
+| read-by | [agent:bob-cli-13q.1.3][2] | Need prior phase's results and notes | 1 |
+| read-by | [agent:bob-cli-13q.1.4][3] | See how the earlier phase closed its bead | 1 |
+| read-by | [agent:bob-cli-13r.1.4][4] | Check whether the configuration.md word-budget failure is already tracked | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
 
 <!-- sase:referenced-by:end -->

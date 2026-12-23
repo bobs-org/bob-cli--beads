@@ -14,7 +14,7 @@ queue: Add the durable per-host queue, Mac enrollment, drain, held-item recovery
 ## Dependencies
 
 - **Blocks:** [bob-cli-13q.1.10](bob-cli-13q.1.10.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

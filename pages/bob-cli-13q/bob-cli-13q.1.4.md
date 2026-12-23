@@ -22,7 +22,7 @@ transaction: Factor a lock-held, crash-recoverable write from vault_rewrite for 
 ## Dependencies
 
 - **Depends on:** [bob-cli-13q.1.2](bob-cli-13q.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.5](bob-cli-13q.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
