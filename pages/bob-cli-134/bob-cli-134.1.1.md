@@ -43,8 +43,10 @@ draft-link-rows: make bob capture-complete --draft-candidates prepend the draft'
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-134.1.2][1] | Need what phase 1 landed | 1 |
+| read-by | [agent:bob-cli-134.1.1][1] | Check status and notes before closing the phase | 2 |
+| read-by | [agent:bob-cli-134.1.2][2] | Need what phase 1 landed | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-134.1.2/README.md
 
 <!-- sase:referenced-by:end -->
