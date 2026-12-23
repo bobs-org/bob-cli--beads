@@ -44,16 +44,18 @@ resolve: In bob-cli, add guarded `bob conflicts resolve` and `bob conflicts undo
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13q.1.3][1] | Need the consumer phase scope | 1 |
-| read-by | [agent:bob-cli-13q.1.5][2] | Confirm scope and notes before closing | 3 |
-| read-by | [agent:bob-cli-13q.1.6][3] | Sibling phase notes for contracts the card draws from | 1 |
-| read-by | [agent:bob-cli-13q.1.7][4] | See what the prior phase built | 1 |
-| read-by | [agent:bob-cli-13q.1.9][5] | Sibling phase notes for queue phase | 1 |
+| read-by | [agent:bob-cli-13q.1.12][1] | Need the notes earlier phases left for the drill | 1 |
+| read-by | [agent:bob-cli-13q.1.3][2] | Need the consumer phase scope | 1 |
+| read-by | [agent:bob-cli-13q.1.5][3] | Confirm scope and notes before closing | 3 |
+| read-by | [agent:bob-cli-13q.1.6][4] | Sibling phase notes for contracts the card draws from | 1 |
+| read-by | [agent:bob-cli-13q.1.7][5] | See what the prior phase built | 1 |
+| read-by | [agent:bob-cli-13q.1.9][6] | Sibling phase notes for queue phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
 
 <!-- sase:referenced-by:end -->

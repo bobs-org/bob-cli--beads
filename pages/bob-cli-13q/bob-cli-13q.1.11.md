@@ -44,8 +44,10 @@ refs: In bob-cli, route the reading task that `bob ref create` and server intake
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.10][1] | See boundary with next phase | 1 |
 | read-by | [agent:bob-cli-13q.1.11][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13q.1.12][3] | Need the notes earlier phases left for the drill | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md
 
 <!-- sase:referenced-by:end -->

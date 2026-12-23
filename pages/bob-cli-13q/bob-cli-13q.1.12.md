@@ -19,6 +19,8 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 
 [2026-12-23T15:04:54Z · bob-cli-13q.1.12] PROPOSED FOLLOW-UP: Turn on queued delivery (notes.servers) once the hosts are updated — athena, apollo and the Mac all run bob 0.10.0+200.g2152ba1, which predates a9c365192 (dispatch queueing) and 06be4c18d (reading-task queueing), and no machine is enrolled. Remaining, in the order of docs/vault-git-sync.md "Turning it on": update bob on all three, run bob vault-sync enroll on the Mac, let two syncs pass, check with bob vault-sync status on both servers that note_queue lists anchor_task, claim_task, refuse_task and insert_reading, then uncomment notes.servers in chezmoi home/dot_config/bob/config.yml. Bryan also enables Bob Conflicts under Community plugins.
 
+[2026-12-23T15:17:33Z · bob-cli-13q.1.12--1] Bryan approved the vault ignore line. It is committed by vault sync and present on athena, apollo and the Mac. Landing this turn: bob-conflicts in chezmoi plugins.sync, and the refreshed bob-mac-capture queue.json fixture (just portable-check: 3982 tests, 0 failures). Remaining: macOS CI result, chezmoi update, plugin deploy on athena. Run bob plugins sync from the linked bob-plugins checkout, not the default ~/projects one: that is 303 commits behind with a local edit, and the sync refuses it. Nothing deploys plugins on the Mac automatically, so Bryan needs chezmoi update and bob plugins sync there before enabling Bob Conflicts. All three hosts still run bob 0.10.0+200.g2152ba1, so notes.servers stays off (note #3).
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ✓ · ⧖ 2026-12-22
@@ -29,7 +31,7 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 3 |
+| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 4 |
 
 ## Commits
 
@@ -38,6 +40,7 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 | bob-cli | [`d7aec41`](https://github.com/bobs-org/bob-cli/commit/d7aec417e48870d55cf725ca89e85d3341cc3a7d) | docs(conflicts): drill sync conflicts and rewrite the recovery guide | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:05:47 EST |
 | bob-plugins | [`bob-plugins@d276ef3`](https://github.com/bobs-org/bob-plugins/commit/d276ef3ca9f1d3bc5187ec1cc53b7f11e404be50) | test(conflicts): cover a stopped sync with no open conflicts | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:06:20 EST |
 | chezmoi | [`chezmoi@57de680`](https://github.com/bbugyi200/dotfiles/commit/57de680848cf935c1ce6e86a024c5bfb7c924b4d) | docs(bob): describe vault block merges and the note queue | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:07:00 EST |
+| bob-mac-capture | [`bob-mac-capture@64cdb5b`](https://github.com/bobs-org/bob-mac-capture/commit/64cdb5b747c0d8ee0ac1a049cb2cdedb56715a6f) | test(conflicts): refresh the conflict list fixture from bob-cli | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:18:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -46,7 +49,9 @@ prove: Drill conflict recovery and delivery in three clones, stage the plugin an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.11][1] | Boundary with the next phase | 2 |
+| read-by | [agent:bob-cli-13q.1.12][2] | Check notes before adding mine | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md
 
 <!-- sase:referenced-by:end -->

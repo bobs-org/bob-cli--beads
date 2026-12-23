@@ -47,11 +47,13 @@ queue: Add the durable per-host queue, Mac enrollment, drain, held-item recovery
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.10][1] | Prior phase notes for queue foundations | 1 |
-| read-by | [agent:bob-cli-13q.1.5][2] | Sibling phase notes for the resolve contract | 1 |
-| read-by | [agent:bob-cli-13q.1.9][3] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13q.1.12][2] | Need the notes earlier phases left for the drill | 1 |
+| read-by | [agent:bob-cli-13q.1.5][3] | Sibling phase notes for the resolve contract | 1 |
+| read-by | [agent:bob-cli-13q.1.9][4] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.12.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
 
 <!-- sase:referenced-by:end -->
