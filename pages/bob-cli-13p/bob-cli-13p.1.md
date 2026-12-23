@@ -17,7 +17,7 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13p.10](bob-cli-13p.10.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.10](bob-cli-13p.10.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.2](bob-cli-13p.2.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13p.4](bob-cli-13p.4.md) ◐ · ⧖ 2026-12-22
 
@@ -32,3 +32,15 @@ detector: add the one Rust TODO detector, its shared vectors, card wording and c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d28bf06`](https://github.com/bobs-org/bob-cli/commit/d28bf06f25c0870e2f17e8e66db9a29f4df75b07) | feat(agents): count a task's unfinished TODOs in requests | [bob-cli-13p.1](bob-cli-13p.1.md) | 2026-12-22 17:56:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13p.1][1] | Confirm the phase closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.1/README.md
+
+<!-- sase:referenced-by:end -->

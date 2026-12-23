@@ -28,7 +28,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-13p.1](bob-cli-13p.1.md) | Find and count a task's TODOs in bob | ✓ closed | medium | 2026-12-22 | 1 | 1 |
-| [bob-cli-13p.10](bob-cli-13p.10.md) | Tell the agent about TODOs that were left in | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [bob-cli-13p.10](bob-cli-13p.10.md) | Tell the agent about TODOs that were left in | ✓ closed | small | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.11](bob-cli-13p.11.md) | Prove the whole flow and publish the guide | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.2](bob-cli-13p.2.md) | Ask before capture arms a task with TODOs | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13p.3](bob-cli-13p.3.md) | Guard splits and explicit reopens in bob | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -45,7 +45,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 flowchart TD
     n0["bob-cli-13p: Show and guard unfinished TODOs in Bob tasks [in_progress]"]
     n1["bob-cli-13p.1: Find and count a task's TODOs in bob [closed]"]
-    n2["bob-cli-13p.10: Tell the agent about TODOs that were left in [in_progress]"]
+    n2["bob-cli-13p.10: Tell the agent about TODOs that were left in [closed]"]
     n3["bob-cli-13p.11: Prove the whole flow and publish the guide [in_progress]"]
     n4["bob-cli-13p.2: Ask before capture arms a task with TODOs [in_progress]"]
     n5["bob-cli-13p.3: Guard splits and explicit reopens in bob [in_progress]"]

@@ -13,7 +13,7 @@ accept: run the end-to-end cases on a scratch vault, confirm what is deployed, p
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-13p.10](bob-cli-13p.10.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13p.10](bob-cli-13p.10.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.8](bob-cli-13p.8.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.9](bob-cli-13p.9.md) ◐ · ⧖ 2026-12-22
 

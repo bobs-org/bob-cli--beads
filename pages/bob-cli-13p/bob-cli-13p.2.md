@@ -11,6 +11,10 @@
 
 gate: make bob capture refuse to newly arm a task that has TODOs until the preview digest is passed back, and report the same facts in dry runs.
 
+## Notes
+
+[2026-12-22T23:39:35Z · bob-cli-13p.2] PROPOSED FOLLOW-UP: The mail-close guard misses a Gmail Task when a merged task sits below it in the same note — src/native/capture/mail_close.rs (block_has_wikilink, is_merge_retirement) uses NoteTask.block_end, a byte offset, as a line index, so a task block runs to the end of the note. Reproduced on the clean base: job.md with an open Gmail Task ^yogi and, below it, a canceled task with "- **LINKS:** merged into [[job#^yogi]]"; `bob capture -d -- "!job:yogi"` reports no mail_close. Without the lower task it does.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
