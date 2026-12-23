@@ -49,12 +49,14 @@ card: add a reusable confirmation to Bob Navigation Hotkeys, guard Tags and Dele
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13p.5][1] | Check whether the concurrent phase touches the same plugin fragments | 1 |
-| read-by | [agent:bob-cli-13p.6][2] | Need the phase scope and design file | 3 |
-| read-by | [agent:bob-cli-13p.7][3] | Prior phase notes for context | 1 |
+| read-by | [agent:bob-cli-13p.11][1] | Need sibling phase notes for acceptance | 1 |
+| read-by | [agent:bob-cli-13p.5][2] | Check whether the concurrent phase touches the same plugin fragments | 1 |
+| read-by | [agent:bob-cli-13p.6][3] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-13p.7][4] | Prior phase notes for context | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
 
 <!-- sase:referenced-by:end -->

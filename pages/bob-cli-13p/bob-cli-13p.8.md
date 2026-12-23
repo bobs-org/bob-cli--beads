@@ -46,8 +46,10 @@ reopen: guard local and linked reopen gestures and handle bob's archive and proj
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13p.8][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-13p.11][1] | Need sibling phase notes for acceptance | 1 |
+| read-by | [agent:bob-cli-13p.8][2] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->

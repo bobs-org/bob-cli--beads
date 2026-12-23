@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-13p
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.kg--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.kg.md) · **Assignee:** `bob-cli-13p.land`
-**Created:** 2026-12-22 16:25:54 EST
+**Created:** 2026-12-22 16:25:54 EST · **Closed:** 2026-12-23 06:40:08 EST
 **Plan:** [202612/task\_todos\_2.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_todos_2.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_todos_2.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_todos_2.md
 
@@ -24,6 +24,42 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 A task that still has TODOs looks unfinished wherever Bryan sees it, every link to it says how many TODOs it has, and Bob asks before it adds the agent tag to it.
+
+## Notes
+
+[2026-12-23T09:30:17Z · bob-cli-13p.land] LANDING REVIEW (bob-cli-13p.land). All 11 phases are closed and their commits do what the notes say, except for the four gaps below. No child has a NO COMMIT note. `sase bead epic-symbols` lists nothing.
+
+Checked: CI on b3e11428b passes unit, cli, integration, package and scripts. Lint fails there only on an unused `Neighbors` import from d9e410f80 (epic bob-cli-13q.1, noted on that bead). bob-plugins at a9692fd8: 14074 of 14084 unit tests pass; the one failure is the cargo timeout tracked by bob-cli-10f; validate passes. The Rust and JavaScript fixture copies are identical. bob-mac-capture 35aa318b passed CI. sase-bob CI was red before this epic: the same 71 failing test names appear before and after 54fe24c (tracked by bob-cli-11a, 11q, 126, 127).
+
+STILL EPIC WORK, going into the closing tale:
+1. `bob bank flag` can create or retitle an #agent task with TODOs without asking, and lacks the signed-agent refusal (13p.7 note 1).
+2. `sase bob claim` never tells the agent about the task's TODOs (13p.10 note 2).
+3. The acceptance end-to-end test exists only as an attachment (13p.11 note 2).
+4. `bob conflicts`, which landed during the epic, warns that restoring a task asks an agent to do it, but not that the task has TODOs.
+
+FOLLOW-UPS FILED: bob-cli-146 (13p.2 note 1), 147 (13p.2 note 2), 148 (13p.3 note 1), 149 (13p.4 note 2), 142 (13p.6 note 3), 143 (13p.6 note 4), 144 (13p.9 note 2), 145 (13p.8 notes 1 and 2; the two unused cycler methods are part of the same fix).
+CORROBORATED INSTEAD OF FILED: bob-cli-gi (13p.5 note 1), 10f and 141 (13p.5 note 2), 36 (13p.11 note 3), 12q (13p.7 note 2), 11a (13p.10 note 1), gz (13p.3 note 2), w5 (13p.5, 13p.6, 13p.7), vi (13p.7 note 3), pg (13p.4 note 1, 13p.5, 13p.6).
+DECLINED: 13p.6 note 2 (configuration.md over its word cap). Phase 11 reports `just docs-check` passing, so nothing is left to fix. The closing tale runs docs-check again.
+
+[2026-12-23T11:40:08Z · bob-cli-13p.land--code] Landed the four gaps from the landing review, per plan:202612/task_todos_landing.md.
+
+What changed:
+1. `just check` passes again. Upstream c96707448 removed the unused `Neighbors` re-export first.
+2. `bob bank flag` asks before it arms a task that has TODOs (`-A, --agent-todos DIGEST`; breaking), and refuses a signed agent first with exit 2. The Bank Flag Card asks through the shared TODO card, and declining keeps it open (bob-ledger-tools 1.201.0).
+3. `sase bob claim` gives the bead's owner the TODO count in its delivery instructions, exactly once.
+4. `bob conflicts` warnings say how many TODOs there are, also on held changes that can be retried.
+5. The acceptance test is bob-plugins `scripts/obsidian-agent-todos-e2e.cjs`, with a new Bank Flag Card case.
+
+Checks, on trees merged with upstream:
+- bob-cli: `just check` passes (17729 tests) and `just docs-check` passes.
+- bob-plugins: build, validate, docs:check pass. 14152 unit tests pass, plus the cargo-backed fixture file (bob-cli-10f) run alone, 17 of 17. test:perf passes 62 of 62. It last ran before the final merge, which touched only bob-conflicts and docs. One timing test failed once under load and passed alone.
+- sase-bob: `sase tool run check` still exits 1 on its older failures. Against a source build of sase, the same 52 failed and 44 errored test names as on an unmodified 0f256d0, and 11 more tests pass.
+- e2e on athena in a scratch vault, with the final bob and plugins: 16 of 16 cases pass.
+- `bob plugins sync` on apollo went through without -F.
+
+Not run: `just check-full` (excluded by the plan), and sase-bob's real-bob `just e2e`. The new held-change warning text has no test of its own. The commits are made after this close.
+
+The follow-up triage is in this epic's landing review note.
 
 ## Phases
 
@@ -45,7 +81,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13p: Show and guard unfinished TODOs in Bob tasks [in_progress]"]
+    n0["bob-cli-13p: Show and guard unfinished TODOs in Bob tasks [closed]"]
     n1["bob-cli-13p.1: Find and count a task's TODOs in bob [closed]"]
     n2["bob-cli-13p.10: Tell the agent about TODOs that were left in [closed]"]
     n3["bob-cli-13p.11: Prove the whole flow and publish the guide [closed]"]
@@ -100,7 +136,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md) | [bob-cli-13p.8](bob-cli-13p.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.land/README.md) | [bob-cli-13p](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.land.md) | [bob-cli-13p](README.md) | 1 |
 
 ## Commits
 
@@ -118,6 +154,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@80edc3b`](https://github.com/bobs-org/bob-plugins/commit/80edc3bb1c559cff2dcbb343cec856a92ef57112) | feat(tasks): ask before reopening an agent task with TODOs | [bob-cli-13p.8](bob-cli-13p.8.md) | 2026-12-23 02:59:15 EST |
 | bob-cli | [`b3e1142`](https://github.com/bobs-org/bob-cli/commit/b3e11428b8daad6c177aa4023489b5d746f205b9) | docs(tasks): show how to finish a task before handing it to an agent | [bob-cli-13p.11](bob-cli-13p.11.md) | 2026-12-23 04:06:20 EST |
 | bob-plugins | [`bob-plugins@a9692fd`](https://github.com/bobs-org/bob-plugins/commit/a9692fd8fe5053db12bad69fab2e4634b5c9a234) | fix(tasks): ask before reopening a cancelled agent project with TODOs | [bob-cli-13p.11](bob-cli-13p.11.md) | 2026-12-23 04:07:03 EST |
+| bob-cli | [`2152ba1`](https://github.com/bobs-org/bob-cli/commit/2152ba17456fd284d10ee1f629d32815710e5cf8) | feat(bank)!: ask before a flag arms an agent task with TODOs | [bob-cli-13p](README.md) | 2026-12-23 06:41:37 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -125,18 +162,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13p.2][1] | Epic context for phase 2 | 1 |
-| read-by | [agent:bob-cli-13p.3][2] | Epic context and sibling notes | 1 |
-| read-by | [agent:bob-cli-13p.4][3] | Epic notes | 1 |
-| read-by | [agent:bob-cli-13p.5][4] | Need epic context and notes | 2 |
-| read-by | [agent:bob-cli-13p.6][5] | Need epic notes and sibling phases | 1 |
-| read-by | [agent:bob-cli-13p.8][6] | Need epic notes | 1 |
+| read-by | [agent:bob-cli-13p.11][1] | Need epic context, decisions and notes from sibling phases | 1 |
+| read-by | [agent:bob-cli-13p.2][2] | Epic context for phase 2 | 1 |
+| read-by | [agent:bob-cli-13p.3][3] | Epic context and sibling notes | 1 |
+| read-by | [agent:bob-cli-13p.4][4] | Epic notes | 1 |
+| read-by | [agent:bob-cli-13p.5][5] | Need epic context and notes | 2 |
+| read-by | [agent:bob-cli-13p.6][6] | Need epic notes and sibling phases | 1 |
+| read-by | [agent:bob-cli-13p.8][7] | Need epic notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
-[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->

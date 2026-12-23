@@ -44,8 +44,10 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13p.9--1][1] | Confirm status and notes before landing | 1 |
+| read-by | [agent:bob-cli-13p.11][1] | Need sibling phase notes for acceptance | 1 |
+| read-by | [agent:bob-cli-13p.9--1][2] | Confirm status and notes before landing | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md
 
 <!-- sase:referenced-by:end -->
