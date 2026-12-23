@@ -107,7 +107,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13o.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.4.md) | [bob-cli-13o.4](bob-cli-13o.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.5.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13o.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.6.md) | [bob-cli-13o.6](bob-cli-13o.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-13o.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.land.md) | [bob-cli-13o](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-13o.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.land.md) | [bob-cli-13o](README.md) | 2 |
 
 ## Commits
 
@@ -117,6 +117,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@3373c73`](https://github.com/bobs-org/bob-mac-capture/commit/3373c733d9f30c1eb081ce301362923820740f51) | feat(capture): save a new snippet from the capture panel | [bob-cli-13o.5](bob-cli-13o.5.md) | 2026-12-23 09:04:30 EST |
 | bob-mac-capture | [`bob-mac-capture@bf20e51`](https://github.com/bobs-org/bob-mac-capture/commit/bf20e51b0c3fbeaf2ff21431b762aea47c5013ea) | feat(capture): edit snippets and create them from the picker | [bob-cli-13o.6](bob-cli-13o.6.md) | 2026-12-23 15:18:15 EST |
 | bob-mac-capture | [`bob-mac-capture@ac3dff8`](https://github.com/bobs-org/bob-mac-capture/commit/ac3dff8e5b7825785589262dce348f7d07976eee) | fix(capture): finish the New snippet card | [bob-cli-13o](README.md) | 2026-12-23 17:49:40 EST |
+| bob-cli--plans | [`bob-cli--plans@faeb718`](https://github.com/bobs-org/bob-cli--plans/commit/faeb718a3a3392cc709721e95c5fb5e66ddfcd4a) | chore(plans): mark the New snippet card epic plan done | [bob-cli-13o](README.md) | 2026-12-23 17:50:07 EST |
 
 <!-- sase:referenced-by:start -->
 
