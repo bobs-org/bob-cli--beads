@@ -23,7 +23,7 @@ snipstop-publish: in the snipstop repo, add an idempotent publish command that c
 
 - **Depends on:** [bob-cli-13o.1](bob-cli-13o.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13o.3](bob-cli-13o.3.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13o.4](bob-cli-13o.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13o.4](bob-cli-13o.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

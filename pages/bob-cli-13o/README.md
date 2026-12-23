@@ -30,8 +30,8 @@ In Bob Mac Capture, selecting a phrase and pressing Control-G, T, a trigger, and
 | [bob-cli-13o.1](bob-cli-13o.1.md) | Make snipstop add and edit safe for a GUI caller | ✓ closed | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13o.2](bob-cli-13o.2.md) | Add the guarded snipstop publish command | ✓ closed | medium | 2026-12-22 | 1 | 0 |
 | [bob-cli-13o.3](bob-cli-13o.3.md) | Install the new snipstop on athena, apollo, and the Mac | ✓ closed | small | 2026-12-22 | 1 | 0 |
-| [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ◐ in_progress | medium | 2026-12-22 | 1 | 1 |
-| [bob-cli-13o.5](bob-cli-13o.5.md) | The New snippet card, Control-G T, receipts, and publishing | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13o.4](bob-cli-13o.4.md) | Capture-side snipstop client, card state, and verified refresh | ✓ closed | medium | 2026-12-22 | 1 | 1 |
+| [bob-cli-13o.5](bob-cli-13o.5.md) | The New snippet card, Control-G T, receipts, and publishing | ◐ in_progress | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13o.6](bob-cli-13o.6.md) | Edit an existing snippet, create from the picker, docs, and acceptance | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 
 ## Lineage
@@ -42,7 +42,7 @@ flowchart TD
     n1["bob-cli-13o.1: Make snipstop add and edit safe for a GUI caller [closed]"]
     n2["bob-cli-13o.2: Add the guarded snipstop publish command [closed]"]
     n3["bob-cli-13o.3: Install the new snipstop on athena, apollo, and the Mac [closed]"]
-    n4["bob-cli-13o.4: Capture-side snipstop client, card state, and verified refresh [in_progress]"]
+    n4["bob-cli-13o.4: Capture-side snipstop client, card state, and verified refresh [closed]"]
     n5["bob-cli-13o.5: The New snippet card, Control-G T, receipts, and publishing [in_progress]"]
     n6["bob-cli-13o.6: Edit an existing snippet, create from the picker, docs, and acceptance [in_progress]"]
     n0 --> n1
@@ -67,7 +67,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13o.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.2.md) | [bob-cli-13o.2](bob-cli-13o.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.3/README.md) | [bob-cli-13o.3](bob-cli-13o.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.4.md) | [bob-cli-13o.4](bob-cli-13o.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.5/README.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13o.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13o.5.md) | [bob-cli-13o.5](bob-cli-13o.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13o.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.6/README.md) | [bob-cli-13o.6](bob-cli-13o.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-13o.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13o.land/README.md) | [bob-cli-13o](README.md) | 0 |
 
@@ -76,3 +76,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@16adfdc`](https://github.com/bobs-org/bob-mac-capture/commit/16adfdce994c1dde6098d93aa49d33ed4587eff3) | feat(snippets): add the client and card state for saving snippets | [bob-cli-13o.4](bob-cli-13o.4.md) | 2026-12-23 03:59:41 EST |
+| bob-mac-capture | [`bob-mac-capture@3373c73`](https://github.com/bobs-org/bob-mac-capture/commit/3373c733d9f30c1eb081ce301362923820740f51) | feat(capture): save a new snippet from the capture panel | [bob-cli-13o.5](bob-cli-13o.5.md) | 2026-12-23 09:04:30 EST |
