@@ -37,7 +37,7 @@ alone); see note 3 for the proposed follow-up.
 ## Dependencies
 
 - **Depends on:** [bob-cli-13o.2](bob-cli-13o.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13o.5](bob-cli-13o.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13o.5](bob-cli-13o.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -58,7 +58,9 @@ alone); see note 3 for the proposed follow-up.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13b.land][1] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
+| read-by | [agent:bob-cli-13m.1.land][2] | See prior mentions of the flaky copy-sequence test | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md
 
 <!-- sase:referenced-by:end -->
