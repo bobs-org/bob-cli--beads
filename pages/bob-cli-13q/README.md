@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md) | [bob-cli-13q.1.1](bob-cli-13q.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2 |
+| [bbugyi200.athena.bob-cli-13q.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 3 |
 | [bbugyi200.athena.bob-cli-13q.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | [bob-cli-13q.1.3](bob-cli-13q.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.4/README.md) | [bob-cli-13q.1.4](bob-cli-13q.1.4.md) | 1 |
@@ -127,6 +127,7 @@ flowchart TD
 | bob-cli | [`06be4c1`](https://github.com/bobs-org/bob-cli/commit/06be4c18d7d0e86cf2cfa2030c66bb2b159e137a) | feat(refs): queue the reading task of a reference that a server files | [bob-cli-13q.1.11](bob-cli-13q.1.11.md) | 2026-12-23 09:14:55 EST |
 | bob-cli | [`d7aec41`](https://github.com/bobs-org/bob-cli/commit/d7aec417e48870d55cf725ca89e85d3341cc3a7d) | docs(conflicts): drill sync conflicts and rewrite the recovery guide | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:05:47 EST |
 | bob-plugins | [`bob-plugins@d276ef3`](https://github.com/bobs-org/bob-plugins/commit/d276ef3ca9f1d3bc5187ec1cc53b7f11e404be50) | test(conflicts): cover a stopped sync with no open conflicts | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:06:20 EST |
+| chezmoi | [`chezmoi@57de680`](https://github.com/bbugyi200/dotfiles/commit/57de680848cf935c1ce6e86a024c5bfb7c924b4d) | docs(bob): describe vault block merges and the note queue | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:07:00 EST |
 
 <!-- sase:referenced-by:start -->
 
