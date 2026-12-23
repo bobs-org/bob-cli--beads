@@ -49,9 +49,11 @@ record: Fold merge, clobber and loss records into read-only `bob conflicts`, sta
 | read-by | [agent:bob-cli-13q.1.3][1] | Confirm the close | 3 |
 | read-by | [agent:bob-cli-13q.1.5][2] | Sibling phase notes for the resolve contract | 1 |
 | read-by | [agent:bob-cli-13q.1.6][3] | Sibling phase notes for contracts the card draws from | 1 |
+| read-by | [agent:bob-cli-13q.1.9][4] | Sibling phase notes for queue phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
 
 <!-- sase:referenced-by:end -->

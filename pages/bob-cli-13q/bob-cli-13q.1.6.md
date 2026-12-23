@@ -52,8 +52,10 @@ For the prove phase:
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.5][1] | Sibling phase notes for the resolve contract | 1 |
 | read-by | [agent:bob-cli-13q.1.6][2] | Check the notes before adding mine | 2 |
+| read-by | [agent:bob-cli-13q.1.7][3] | See what the previous phase built and noted for the Conflict Card | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md
 
 <!-- sase:referenced-by:end -->

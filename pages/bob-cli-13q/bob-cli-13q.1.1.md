@@ -41,10 +41,12 @@ blocks: Build the pure merge planner and synthetic fixtures in bob-cli, accounti
 | read-by | [agent:bob-cli-13q.1.2][2] | Need notes from the planner phase that this phase builds on | 1 |
 | read-by | [agent:bob-cli-13q.1.5][3] | Sibling phase notes for the resolve contract | 1 |
 | read-by | [agent:bob-cli-13q.1.6][4] | Sibling phase notes for contracts the card draws from | 1 |
+| read-by | [agent:bob-cli-13q.1.9][5] | Sibling phase notes for queue phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.5/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
 
 <!-- sase:referenced-by:end -->
