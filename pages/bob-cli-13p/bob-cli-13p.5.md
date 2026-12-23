@@ -47,8 +47,10 @@ links: add a cross-note count store and paint the count pill on prose task links
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.5][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-13p.6][2] | Sibling phase notes for context | 1 |
+| read-by | [agent:bob-cli-13p.8][3] | Need the count helper notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->

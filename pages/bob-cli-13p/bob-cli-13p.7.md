@@ -48,8 +48,10 @@ promote: ask once when a split, requirement carry or bullet promotion creates a 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13p.6][1] | Sibling phase notes for context | 1 |
 | read-by | [agent:bob-cli-13p.7][2] | Check notes on my phase | 5 |
+| read-by | [agent:bob-cli-13p.8][3] | Need the notes of the dependency phase I build on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->

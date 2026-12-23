@@ -23,7 +23,7 @@ reopen: guard local and linked reopen gestures and handle bob's archive and proj
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.3](bob-cli-13p.3.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.5](bob-cli-13p.5.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13p.7](bob-cli-13p.7.md) ✓ · ⧖ 2026-12-22
@@ -39,3 +39,15 @@ reopen: guard local and linked reopen gestures and handle bob's archive and proj
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@80edc3b`](https://github.com/bobs-org/bob-plugins/commit/80edc3bb1c559cff2dcbb343cec856a92ef57112) | feat(tasks): ask before reopening an agent task with TODOs | [bob-cli-13p.8](bob-cli-13p.8.md) | 2026-12-23 02:59:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13p.8][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
+
+<!-- sase:referenced-by:end -->

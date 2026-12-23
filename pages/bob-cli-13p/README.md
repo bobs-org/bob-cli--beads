@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_todos_2.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_todos_2.md
 
@@ -31,7 +31,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 |---|---|---|---|---|---:|---:|
 | [bob-cli-13p.1](bob-cli-13p.1.md) | Find and count a task's TODOs in bob | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.10](bob-cli-13p.10.md) | Tell the agent about TODOs that were left in | ✓ closed | small | 2026-12-22 | 1 | 0 |
-| [bob-cli-13p.11](bob-cli-13p.11.md) | Prove the whole flow and publish the guide | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13p.11](bob-cli-13p.11.md) | Prove the whole flow and publish the guide | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.2](bob-cli-13p.2.md) | Ask before capture arms a task with TODOs | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.3](bob-cli-13p.3.md) | Guard splits and explicit reopens in bob | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.4](bob-cli-13p.4.md) | Highlight TODOs and count them on the task line | ✓ closed | medium | 2026-12-22 | 1 | 1 |
@@ -39,7 +39,7 @@ A task that still has TODOs looks unfinished wherever Bryan sees it, every link 
 | [bob-cli-13p.6](bob-cli-13p.6.md) | Ask before Obsidian arms a task with TODOs | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.7](bob-cli-13p.7.md) | Warn when Obsidian turns tagged text into a task | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [bob-cli-13p.8](bob-cli-13p.8.md) | Warn on explicit Obsidian reopens | ✓ closed | medium | 2026-12-22 | 1 | 1 |
-| [bob-cli-13p.9](bob-cli-13p.9.md) | Ask before Mac Capture arms a task with TODOs | ✓ closed | medium | 2026-12-22 | 1 | 0 |
+| [bob-cli-13p.9](bob-cli-13p.9.md) | Ask before Mac Capture arms a task with TODOs | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 
 ## Lineage
 
@@ -48,7 +48,7 @@ flowchart TD
     n0["bob-cli-13p: Show and guard unfinished TODOs in Bob tasks [in_progress]"]
     n1["bob-cli-13p.1: Find and count a task's TODOs in bob [closed]"]
     n2["bob-cli-13p.10: Tell the agent about TODOs that were left in [closed]"]
-    n3["bob-cli-13p.11: Prove the whole flow and publish the guide [in_progress]"]
+    n3["bob-cli-13p.11: Prove the whole flow and publish the guide [closed]"]
     n4["bob-cli-13p.2: Ask before capture arms a task with TODOs [closed]"]
     n5["bob-cli-13p.3: Guard splits and explicit reopens in bob [closed]"]
     n6["bob-cli-13p.4: Highlight TODOs and count them on the task line [closed]"]
@@ -91,7 +91,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-13p.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.1/README.md) | [bob-cli-13p.1](bob-cli-13p.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.10/README.md) | [bob-cli-13p.10](bob-cli-13p.10.md) | 0 |
-| [bbugyi200.apollo.bob-cli-13p.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md) | [bob-cli-13p.11](bob-cli-13p.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.11/README.md) | [bob-cli-13p.11](bob-cli-13p.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md) | [bob-cli-13p.2](bob-cli-13p.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md) | [bob-cli-13p.3](bob-cli-13p.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | [bob-cli-13p.4](bob-cli-13p.4.md) | 1 |
@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-13p.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | [bob-cli-13p.6](bob-cli-13p.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | [bob-cli-13p.7](bob-cli-13p.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md) | [bob-cli-13p.8](bob-cli-13p.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-13p.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.land/README.md) | [bob-cli-13p](README.md) | 0 |
 
 ## Commits
@@ -112,9 +112,11 @@ flowchart TD
 | bob-plugins | [`bob-plugins@994abc4`](https://github.com/bobs-org/bob-plugins/commit/994abc4dc1f59220e5393d4c86b1fcf6e4d22937) | feat(ledger-tools): show the TODO count on every link to a task | [bob-cli-13p.5](bob-cli-13p.5.md) | 2026-12-22 21:38:44 EST |
 | bob-cli | [`2633133`](https://github.com/bobs-org/bob-cli/commit/2633133b0a24b504ae54157dc3beef7778f82fd6) | feat(capture)!: ask before arming a task that has TODOs | [bob-cli-13p.2](bob-cli-13p.2.md) | 2026-12-22 21:45:58 EST |
 | bob-plugins | [`bob-plugins@8d758df`](https://github.com/bobs-org/bob-plugins/commit/8d758df88817dfd327b4ce52857148f5243aaddc) | feat(task-card): ask before arming a task that has TODOs | [bob-cli-13p.6](bob-cli-13p.6.md) | 2026-12-22 23:55:47 EST |
+| bob-mac-capture | [`bob-mac-capture@35aa318`](https://github.com/bobs-org/bob-mac-capture/commit/35aa318b2c53bfbea8f9ff767dcc75a771c1fca5) | feat(capture): ask before arming a task that has TODOs | [bob-cli-13p.9](bob-cli-13p.9.md) | 2026-12-23 01:04:15 EST |
 | bob-plugins | [`bob-plugins@8fee66d`](https://github.com/bobs-org/bob-plugins/commit/8fee66db87c983b6cb5224b9b3ab07c9e725b683) | feat(tasks): ask before tagged text becomes a live agent task | [bob-cli-13p.7](bob-cli-13p.7.md) | 2026-12-23 01:20:43 EST |
 | bob-cli | [`f5a6132`](https://github.com/bobs-org/bob-cli/commit/f5a61323080c44c2c070e60004de4eb17db76a26) | feat(tasks)!: ask before a split or reopen arms a task that has TODOs | [bob-cli-13p.3](bob-cli-13p.3.md) | 2026-12-23 01:57:03 EST |
 | bob-plugins | [`bob-plugins@80edc3b`](https://github.com/bobs-org/bob-plugins/commit/80edc3bb1c559cff2dcbb343cec856a92ef57112) | feat(tasks): ask before reopening an agent task with TODOs | [bob-cli-13p.8](bob-cli-13p.8.md) | 2026-12-23 02:59:15 EST |
+| bob-cli | [`b3e1142`](https://github.com/bobs-org/bob-cli/commit/b3e11428b8daad6c177aa4023489b5d746f205b9) | docs(tasks): show how to finish a task before handing it to an agent | [bob-cli-13p.11](bob-cli-13p.11.md) | 2026-12-23 04:06:20 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -127,11 +129,13 @@ flowchart TD
 | read-by | [agent:bob-cli-13p.4][3] | Epic notes | 1 |
 | read-by | [agent:bob-cli-13p.5][4] | Need epic context and notes | 2 |
 | read-by | [agent:bob-cli-13p.6][5] | Need epic notes and sibling phases | 1 |
+| read-by | [agent:bob-cli-13p.8][6] | Need epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.5/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -22,7 +22,7 @@ bridge: add the count and a request to address open TODOs to dispatched worker i
 ## Dependencies
 
 - **Depends on:** [bob-cli-13p.1](bob-cli-13p.1.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13p.11](bob-cli-13p.11.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

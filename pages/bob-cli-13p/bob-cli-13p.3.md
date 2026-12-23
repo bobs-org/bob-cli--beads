@@ -45,9 +45,11 @@ task-writes: reuse the TODO report and confirmation for task split, task restore
 | read-by | [agent:bob-cli-13p.3][1] | Check the phase notes before closing | 2 |
 | read-by | [agent:bob-cli-13p.6][2] | Sibling phase notes for context | 1 |
 | read-by | [agent:bob-cli-13p.7][3] | Consistency of split/carry gesture wording with the CLI | 1 |
+| read-by | [agent:bob-cli-13p.8][4] | Need the bob side reopen confirmation contract | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.6/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-13p.8/README.md
 
 <!-- sase:referenced-by:end -->
