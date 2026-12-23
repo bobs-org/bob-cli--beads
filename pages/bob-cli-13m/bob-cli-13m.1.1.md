@@ -47,10 +47,12 @@ file-clips: share the clip parser and add the file modifier, menu row and snippe
 | read-by | [agent:bob-cli-13m.1.2][2] | See what the prior phase landed and noted | 1 |
 | read-by | [agent:bob-cli-13m.1.3][3] | What the file phase landed and noted | 2 |
 | read-by | [agent:bob-cli-13m.1.4][4] | See what earlier phases landed and noted | 3 |
+| read-by | [agent:bob-cli-13m.1.7][5] | Evidence commits and verified behavior for the decision record | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
 
 <!-- sase:referenced-by:end -->

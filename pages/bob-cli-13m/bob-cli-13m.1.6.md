@@ -52,8 +52,10 @@ mac-clips: handle star typing and menu picks, undo, queued keys and submit.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13b.land][1] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
 | read-by | [agent:bob-cli-13m.1.6--3][2] | Continue the bead: confirm recorded results and landing steps before committing | 1 |
+| read-by | [agent:bob-cli-13m.1.7][3] | Evidence commits and verified behavior for the decision record | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.6.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
 
 <!-- sase:referenced-by:end -->

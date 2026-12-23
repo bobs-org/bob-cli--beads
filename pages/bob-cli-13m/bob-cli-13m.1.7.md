@@ -30,3 +30,15 @@ record: apply the approved decision edits after both repositories land and regen
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`82b9cd1`](https://github.com/bobs-org/bob-cli/commit/82b9cd186c787b7e3eabde3a8023e7eb08f4d407) | docs(capture): record why clip modifiers say file and now | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 2026-12-23 08:49:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13m.1.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -44,8 +44,10 @@ mac-preview: present Bob’s clip data, gate live clipboard reads and polling, a
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13b.land][1] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
 | read-by | [agent:bob-cli-13m.1.5--1][2] | Confirm status and notes before landing | 1 |
+| read-by | [agent:bob-cli-13m.1.7][3] | Evidence commits and verified behavior for the decision record | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
 
 <!-- sase:referenced-by:end -->

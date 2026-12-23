@@ -52,7 +52,9 @@ Not done: no Mac p95 was measured. No other phase's work was started, and neithe
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13m.1.4][1] | Check which follow-ups are already recorded | 4 |
+| read-by | [agent:bob-cli-13m.1.7][2] | Evidence commits and verified behavior for the decision record | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
 
 <!-- sase:referenced-by:end -->

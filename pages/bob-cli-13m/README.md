@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-13m
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13m` · **Size:** large
-**Created:** 2026-12-22 14:18:45 EST
+**Created:** 2026-12-22 14:18:45 EST · **Closed:** 2026-12-23 10:10:53 EST
 
 ## Bob Task
 
@@ -39,8 +39,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13m: Add support for `%c*` and `%c!` capture syntaxes! [in_progress]"]
-    n1["bob-cli-13m.1: Capture clip modifiers: `%c!` files the clip, `%c*` expands it now [in_progress]"]
+    n0["bob-cli-13m: Add support for `%c*` and `%c!` capture syntaxes! [closed]"]
+    n1["bob-cli-13m.1: Capture clip modifiers: `%c!` files the clip, `%c*` expands it now [closed]"]
     n2["bob-cli-13m.1.1: `%c!` saves clipboard text as a file [closed]"]
     n3["bob-cli-13m.1.2: Save immutable clips outside the vault [closed]"]
     n4["bob-cli-13m.1.3: `%c:&lt;name&gt;` reads a saved clip [closed]"]
@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.6.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md) | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 1 |
 
 ## Commits
 
@@ -89,6 +89,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@7ea8cb4`](https://github.com/bobs-org/bob-mac-capture/commit/7ea8cb499d53148d7a06d12c8704e620d57c47a0) | feat(capture): show saved clips and snippet text in the clip card | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 2026-12-23 00:04:45 EST |
 | bob-mac-capture | [`bob-mac-capture@8e0b92f`](https://github.com/bobs-org/bob-mac-capture/commit/8e0b92f7892cda9798b0981be43f65a9efaacda5) | feat(capture): expand %c\* clips from the keyboard and menu | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 2026-12-23 06:56:43 EST |
 | bob-cli | [`82b9cd1`](https://github.com/bobs-org/bob-cli/commit/82b9cd186c787b7e3eabde3a8023e7eb08f4d407) | docs(capture): record why clip modifiers say file and now | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 2026-12-23 08:49:13 EST |
+| bob-cli | [`ac4fb25`](https://github.com/bobs-org/bob-cli/commit/ac4fb25e2e14e89260ce2ac796e767caf50454fa) | fix(capture): expand \`%c\*\` as usual in a draft that answers a question | [bob-cli-13m.1](bob-cli-13m.1.md) | 2026-12-23 10:12:10 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -97,7 +98,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13m.1.1][1] | sponsoring context | 1 |
+| read-by | [agent:bob-cli-13m.1.7][2] | Bryan's request wording for the record's Why | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md
 
 <!-- sase:referenced-by:end -->
