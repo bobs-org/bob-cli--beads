@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-13q
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-13q` · **Size:** large
-**Created:** 2026-12-22 18:05:04 EST
+**Created:** 2026-12-22 18:05:04 EST · **Closed:** 2026-12-23 16:03:04 EST
 
 ## Bob Task
 
@@ -48,12 +48,12 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-13q: Make conflicts easy to visualize and restore in Obsidian! [in_progress]"]
-    n1["bob-cli-13q.1: Make sync conflicts rare, impossible to miss, and one key to fix from the card [in_progress]"]
+    n0["bob-cli-13q: Make conflicts easy to visualize and restore in Obsidian! [closed]"]
+    n1["bob-cli-13q.1: Make sync conflicts rare, impossible to miss, and one key to fix from the card [closed]"]
     n2["bob-cli-13q.1.1: Reconcile three versions of a Markdown note [closed]"]
     n3["bob-cli-13q.1.10: Queue dispatch writes without exposing a claimed request again [closed]"]
     n4["bob-cli-13q.1.11: Queue reading tasks created on servers [closed]"]
-    n5["bob-cli-13q.1.12: Drill a real conflict end to end and turn the queue on [in_progress]"]
+    n5["bob-cli-13q.1.12: Drill a real conflict end to end and turn the queue on [closed]"]
     n6["bob-cli-13q.1.2: Merge notes by task block instead of dropping one side [closed]"]
     n7["bob-cli-13q.1.3: Record what sync set aside and list it with bob conflicts [closed]"]
     n8["bob-cli-13q.1.4: Commit guarded file and journal changes together [closed]"]
@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13q.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.7/README.md) | [bob-cli-13q.1.7](bob-cli-13q.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.8.md) | [bob-cli-13q.1.8](bob-cli-13q.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-13q.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md) | [bob-cli-13q.1.9](bob-cli-13q.1.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.land/README.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13q.1.land.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 1 |
 
 ## Commits
 
@@ -130,6 +130,7 @@ flowchart TD
 | chezmoi | [`chezmoi@57de680`](https://github.com/bbugyi200/dotfiles/commit/57de680848cf935c1ce6e86a024c5bfb7c924b4d) | docs(bob): describe vault block merges and the note queue | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:07:00 EST |
 | bob-mac-capture | [`bob-mac-capture@64cdb5b`](https://github.com/bobs-org/bob-mac-capture/commit/64cdb5b747c0d8ee0ac1a049cb2cdedb56715a6f) | test(conflicts): refresh the conflict list fixture from bob-cli | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:18:24 EST |
 | chezmoi | [`chezmoi@12586bc`](https://github.com/bbugyi200/dotfiles/commit/12586bcfb47b9674471101b58c3ed505faac6d92) | feat(bob): deploy the Bob Conflicts plugin | [bob-cli-13q.1.12](bob-cli-13q.1.12.md) | 2026-12-23 10:19:18 EST |
+| bob-cli | [`13b4cd9`](https://github.com/bobs-org/bob-cli/commit/13b4cd9f40c55849d66fd4d20080394ee9164d35) | fix(vault-sync): keep text typed into an unfinished merge listed as a conflict | [bob-cli-13q.1](bob-cli-13q.1.md) | 2026-12-23 16:04:46 EST |
 
 <!-- sase:referenced-by:start -->
 

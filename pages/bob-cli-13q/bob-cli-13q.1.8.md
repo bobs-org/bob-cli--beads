@@ -28,7 +28,7 @@ Not verified:
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13q.1.12](bob-cli-13q.1.12.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.12](bob-cli-13q.1.12.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
