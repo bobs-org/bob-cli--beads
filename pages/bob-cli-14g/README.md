@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-14g
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-14g` · **Size:** large
 **Created:** 2026-12-23 08:44:40 EST
 
 ## Bob Task
@@ -53,5 +53,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-14g: Start showing the same gmail icon that we do in Obsidian in the capture panel! [open]"]
+    n0["bob-cli-14g: Start showing the same gmail icon that we do in Obsidian in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-14g](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-14g.md) | [bob-cli-14g](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ef2a412`](https://github.com/bobs-org/bob-cli/commit/ef2a412b5c0d2673197acb732f5813fed5fcee47) | feat(walks): report the Gmail envelope counts Obsidian shows | [bob-cli-14g](README.md) | 2026-12-23 10:26:00 EST |
