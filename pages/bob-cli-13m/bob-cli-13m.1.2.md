@@ -42,8 +42,10 @@ pin-store: share clip classification and build the private store with attachment
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13m.1.2][1] | Check phase notes and state before closing | 2 |
 | read-by | [agent:bob-cli-13m.1.3][2] | What the store phase landed and noted | 2 |
+| read-by | [agent:bob-cli-13m.1.4][3] | Avoid duplicate follow-up notes before closing .1.4 | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md
 
 <!-- sase:referenced-by:end -->

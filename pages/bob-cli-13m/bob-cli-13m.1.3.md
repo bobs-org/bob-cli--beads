@@ -44,8 +44,10 @@ pinned-clips: resolve pins across capture writers, preview, mixed drafts and tem
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13m.1.2][1] | Know what the next phase expects from the store | 1 |
 | read-by | [agent:bob-cli-13m.1.3][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-13m.1.4][3] | Avoid duplicate follow-up notes before closing .1.4 | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md
 
 <!-- sase:referenced-by:end -->

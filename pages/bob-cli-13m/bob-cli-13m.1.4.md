@@ -44,3 +44,15 @@ Not done: no Mac p95 was measured. No other phase's work was started, and neithe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8d323e8`](https://github.com/bobs-org/bob-cli/commit/8d323e836cdbc737adbb29b0e9b3e371c4f2d965) | feat(capture): expand a clip in the draft with \`%c\*\` | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 2026-12-22 19:43:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13m.1.4][1] | Check which follow-ups are already recorded | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md
+
+<!-- sase:referenced-by:end -->

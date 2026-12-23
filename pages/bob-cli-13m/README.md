@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-13m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.2/README.md) | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.3/README.md) | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.4/README.md) | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.5/README.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-13m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13m.1.5.md) | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-13m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.6/README.md) | [bob-cli-13m.1.6](bob-cli-13m.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-13m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.7/README.md) | [bob-cli-13m.1.7](bob-cli-13m.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-13m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md) | [bob-cli-13m.1](bob-cli-13m.1.md) | 0 |
@@ -86,6 +86,7 @@ flowchart TD
 | bob-cli | [`07495a3`](https://github.com/bobs-org/bob-cli/commit/07495a37ef5bb1303dd000535bb7ae6ac06f0b8c) | feat(capture): add a private store for saved clips | [bob-cli-13m.1.2](bob-cli-13m.1.2.md) | 2026-12-22 16:45:21 EST |
 | bob-cli | [`fe577bd`](https://github.com/bobs-org/bob-cli/commit/fe577bdf0a5766c478b8ed3aa52d36d62f92e1a6) | feat(capture): file a saved clip with \`%c:\<name\>\` | [bob-cli-13m.1.3](bob-cli-13m.1.3.md) | 2026-12-22 17:54:25 EST |
 | bob-cli | [`8d323e8`](https://github.com/bobs-org/bob-cli/commit/8d323e836cdbc737adbb29b0e9b3e371c4f2d965) | feat(capture): expand a clip in the draft with \`%c\*\` | [bob-cli-13m.1.4](bob-cli-13m.1.4.md) | 2026-12-22 19:43:04 EST |
+| bob-mac-capture | [`bob-mac-capture@7ea8cb4`](https://github.com/bobs-org/bob-mac-capture/commit/7ea8cb499d53148d7a06d12c8704e620d57c47a0) | feat(capture): show saved clips and snippet text in the clip card | [bob-cli-13m.1.5](bob-cli-13m.1.5.md) | 2026-12-23 00:04:45 EST |
 
 <!-- sase:referenced-by:start -->
 
