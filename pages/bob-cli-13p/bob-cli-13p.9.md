@@ -28,10 +28,16 @@ mac: show bob's agent_todo report as a preview banner and a confirm card, and re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-13p.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md) | [bob-cli-13p.9](bob-cli-13p.9.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@35aa318`](https://github.com/bobs-org/bob-mac-capture/commit/35aa318b2c53bfbea8f9ff767dcc75a771c1fca5) | feat(capture): ask before arming a task that has TODOs | [bob-cli-13p.9](bob-cli-13p.9.md) | 2026-12-23 01:04:15 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13p.9--1][1] | Confirm status and notes before landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-13p.9.md
+
+<!-- sase:referenced-by:end -->
