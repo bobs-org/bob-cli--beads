@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/question_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/question_tasks.md
 
@@ -37,12 +37,16 @@ A task typed QUESTION holds one answer bullet that Bryan or an agent can write. 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13r.1.2][1] | See sibling phases and notes for the question epic | 1 |
-| read-by | [agent:bob-cli-13r.1.3][2] | Context for sibling phases of my phase | 1 |
-| read-by | [agent:bob-cli-13r.1.8][3] | Need epic context and phase notes | 2 |
+| read-by | [agent:bob-cli-13p.6][1] | Find the plugin twin phase | 1 |
+| read-by | [agent:bob-cli-13r.1.2][2] | See sibling phases and notes for the question epic | 1 |
+| read-by | [agent:bob-cli-13r.1.3][3] | Context for sibling phases of my phase | 1 |
+| read-by | [agent:bob-cli-13r.1.4][4] | Check epic notes and siblings | 1 |
+| read-by | [agent:bob-cli-13r.1.8][5] | Need epic context and phase notes | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.8/README.md
 
 <!-- sase:referenced-by:end -->

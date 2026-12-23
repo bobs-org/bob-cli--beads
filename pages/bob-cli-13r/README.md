@@ -57,7 +57,7 @@ flowchart TD
     n1["bob-cli-13r.1: Question tasks that file their answer before they close [in_progress]"]
     n2["bob-cli-13r.1.1: Shorten long record filenames and stop repeating the title in the index [closed]"]
     n3["bob-cli-13r.1.10: Open the Answer Card from every Obsidian close [in_progress]"]
-    n4["bob-cli-13r.1.11: Let agents answer with sase bob answer [in_progress]"]
+    n4["bob-cli-13r.1.11: Let agents answer with sase bob answer [closed]"]
     n5["bob-cli-13r.1.12: Turn question tasks on and document them [in_progress]"]
     n6["bob-cli-13r.1.13: Fill in and preview the answer in Mac Capture [in_progress]"]
     n7["bob-cli-13r.1.14: Let a bead require an answer before a done close [in_progress]"]
@@ -144,12 +144,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13r.1.3][1] | Context for sibling phases of my phase | 1 |
-| read-by | [agent:research.bob-cli-13r.cld][2] | Read my assigned research task | 1 |
-| read-by | [agent:research.bob-cli-13r.final][3] | Lead research: read the requirements | 1 |
+| read-by | [agent:bob-cli-13p.6][1] | Which phase copies the answer-row TODO fixtures into bob-plugins | 1 |
+| read-by | [agent:bob-cli-13r.1.3][2] | Context for sibling phases of my phase | 1 |
+| read-by | [agent:research.bob-cli-13r.cld][3] | Read my assigned research task | 1 |
+| read-by | [agent:research.bob-cli-13r.final][4] | Lead research: read the requirements | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.cld/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.final/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13p.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13r.final/README.md
 
 <!-- sase:referenced-by:end -->
