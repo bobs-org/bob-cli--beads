@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/conflict_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/conflict_recovery.md
 
@@ -43,12 +43,14 @@ Sync keeps Bryan's tasks and edits through harmless overlaps. Servers queue disp
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-13q.1.2][1] | Need epic notes and decisions | 1 |
-| read-by | [agent:bob-cli-13q.1.3][2] | Need epic notes | 1 |
-| read-by | [agent:bob-cli-13q.1.9][3] | Sibling phase status and notes | 1 |
+| read-by | [agent:bob-cli-13b.land][1] | Verify overlapping 20db131b docs changes for landing integration | 1 |
+| read-by | [agent:bob-cli-13q.1.2][2] | Need epic notes and decisions | 1 |
+| read-by | [agent:bob-cli-13q.1.3][3] | Need epic notes | 1 |
+| read-by | [agent:bob-cli-13q.1.9][4] | Sibling phase status and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.9/README.md
 
 <!-- sase:referenced-by:end -->

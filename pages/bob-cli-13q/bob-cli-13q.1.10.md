@@ -25,7 +25,7 @@ dispatch: Queue anchors, claims and refusal changes, project pending work into a
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.11](bob-cli-13q.1.11.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
@@ -39,3 +39,15 @@ dispatch: Queue anchors, claims and refusal changes, project pending work into a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a9c3651`](https://github.com/bobs-org/bob-cli/commit/a9c365192ed6d62855a2cda156477230f1ac51ba) | feat(agents): queue dispatch writes on servers for the enrolled machine | [bob-cli-13q.1.10](bob-cli-13q.1.10.md) | 2026-12-23 07:50:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.10][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.10/README.md
+
+<!-- sase:referenced-by:end -->
