@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-13r.1](bob-cli-13r.1.md) / bob-cli-13r.1.12
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-13r.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-13r.plan.md) · **Assignee:** `bob-cli-13r.1.12` · **Size:** medium
-**Created:** 2026-12-22 20:33:28 EST
+**Created:** 2026-12-22 20:33:28 EST · **Closed:** 2026-12-23 06:43:42 EST
 **Plan:** [202612/question\_tasks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/question_tasks.md)
 
 ## Description
@@ -21,6 +21,8 @@ turn-on: check every machine, enable the type in chezmoi, add the chosen topics,
 
 [2026-12-23T11:27:12Z · bob-cli-13r.1.12] PROPOSED FOLLOW-UP: bob capture --help still says a whole-item !note:block-id takes no children, but grammar 58 accepts answer, topic, title and detail bullets under a question. Update the help text in src and the generated CLI reference.
 
+[2026-12-23T11:43:42Z · bob-cli-13r.1.12--1] Question tasks are on. athena, apollo and the Mac are at chezmoi f61a7e8b; on each, bob questions list reports enabled, and bob questions list and check exit 0. The 7 bob_claim skill copies now describe sase bob answer and are deployed on all three (chezmoi f61a7e8b). Docs and memory are on origin/master (a3dc841fd). The full flow was tested earlier in a scratch vault, and topics SASE and Bob are in the live album. No epic symbols left. Not done: the Mac's Obsidian (running since Dec 22 22:52, before the 06:13 plugin sync) was in use, so its plugins were not reloaded; Bryan needs to restart it to get the close guard there. Follow-ups are in notes 2-4.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-13r.1.10](bob-cli-13r.1.10.md) ✓ · ⧖ 2026-12-22
@@ -31,14 +33,13 @@ turn-on: check every machine, enable the type in chezmoi, add the chosen topics,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2 |
+| [bbugyi200.athena.bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13r.1.12.md) | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a3dc841`](https://github.com/bobs-org/bob-cli/commit/a3dc841fd16d85989b7ac67626d38a100f156ec3) | docs(questions): show how to ask a question and keep its answer | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:30:39 EST |
-| chezmoi | [`chezmoi@29f301d`](https://github.com/bbugyi200/dotfiles/commit/29f301db77920f2f56af9e3d1be37e083df0b068) | feat(bob): turn on question tasks | [bob-cli-13r.1.12](bob-cli-13r.1.12.md) | 2026-12-23 06:31:33 EST |
 
 <!-- sase:referenced-by:start -->
 

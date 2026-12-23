@@ -23,7 +23,7 @@ Verified: ruff, ruff format and mypy clean. Unit suite 2181 passed, coverage 90.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13r.1.12](bob-cli-13r.1.12.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13r.1.15](bob-cli-13r.1.15.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [bob-cli-13r.1.4](bob-cli-13r.1.4.md) ✓ · ⧖ 2026-12-22
 
