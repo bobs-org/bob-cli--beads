@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/conflict_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/conflict_recovery.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Sync keeps Bryan's tasks and edits through harmless overlaps. Servers queue disp
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-13q.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.land/README.md) | [bob-cli-13q.1](bob-cli-13q.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.2][1] | Need epic notes and decisions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
+
+<!-- sase:referenced-by:end -->

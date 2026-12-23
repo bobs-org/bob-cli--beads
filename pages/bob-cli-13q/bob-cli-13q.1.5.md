@@ -14,7 +14,7 @@ resolve: In bob-cli, add guarded `bob conflicts resolve` and `bob conflicts undo
 ## Dependencies
 
 - **Depends on:** [bob-cli-13q.1.3](bob-cli-13q.1.3.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [bob-cli-13q.1.4](bob-cli-13q.1.4.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [bob-cli-13q.1.4](bob-cli-13q.1.4.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.6](bob-cli-13q.1.6.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.9](bob-cli-13q.1.9.md) ◐ · ⧖ 2026-12-22
 

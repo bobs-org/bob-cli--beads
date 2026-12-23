@@ -38,7 +38,9 @@ blocks: Build the pure merge planner and synthetic fixtures in bob-cli, accounti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-13q.1.1][1] | Confirm scope and notes before closing | 3 |
+| read-by | [agent:bob-cli-13q.1.2][2] | Need notes from the planner phase that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
 
 <!-- sase:referenced-by:end -->

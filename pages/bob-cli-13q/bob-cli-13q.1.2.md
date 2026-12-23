@@ -25,7 +25,7 @@ merge: Wire the planner into vault-sync, journal what was set aside in the merge
 
 - **Depends on:** [bob-cli-13q.1.1](bob-cli-13q.1.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [bob-cli-13q.1.3](bob-cli-13q.1.3.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [bob-cli-13q.1.4](bob-cli-13q.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [bob-cli-13q.1.4](bob-cli-13q.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -38,3 +38,17 @@ merge: Wire the planner into vault-sync, journal what was set aside in the merge
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0fc7109`](https://github.com/bobs-org/bob-cli/commit/0fc71094bb43e8ed00ebaf6855e4d131be3b27dc) | feat(vault): merge conflicted notes by block and journal what is set aside | [bob-cli-13q.1.2](bob-cli-13q.1.2.md) | 2026-12-22 23:13:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-13q.1.2][1] | Check notes before recording verification | 2 |
+| read-by | [agent:bob-cli-13r.1.4][2] | Check whether the configuration.md word-budget failure is already tracked | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13q.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13r.1.4/README.md
+
+<!-- sase:referenced-by:end -->
