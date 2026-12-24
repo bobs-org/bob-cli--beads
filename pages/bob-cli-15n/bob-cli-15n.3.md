@@ -38,7 +38,13 @@ VISUAL REVIEW. All 42 live-todo renders from run 51579217889 were reviewed in li
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@97f4347`](https://github.com/bobs-org/bob-mac-capture/commit/97f43478e2aac65d7aef817a74580a1e5c34f82f) | feat(capture): paint task TODOs in the draft and its preview | [bob-cli-15n.3](bob-cli-15n.3.md) | 2026-12-24 08:07:47 EST |
 
 <!-- sase:referenced-by:start -->
 

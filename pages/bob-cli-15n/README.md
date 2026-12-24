@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_live_todo_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_live_todo_marks.md
 
@@ -57,7 +57,7 @@ Follow-up outcomes from note #1 still stand and I confirmed each bead: +1 on bob
 |---|---|---|---|---|---:|---:|
 | [bob-cli-15n.1](bob-cli-15n.1.md) | Map task TODOs to the exact draft in capture-parse | ✓ closed | medium | 2026-12-23 | 1 | 1 |
 | [bob-cli-15n.2](bob-cli-15n.2.md) | Mark new task rows and final task diffs in capture previews | ✓ closed | medium | 2026-12-23 | 1 | 1 |
-| [bob-cli-15n.3](bob-cli-15n.3.md) | Paint both surfaces in Mac Capture and verify the experience | ✓ closed | medium | 2026-12-23 | 1 | 0 |
+| [bob-cli-15n.3](bob-cli-15n.3.md) | Paint both surfaces in Mac Capture and verify the experience | ✓ closed | medium | 2026-12-23 | 1 | 1 |
 
 ## Lineage
 
@@ -87,9 +87,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15n.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.1/README.md) | [bob-cli-15n.1](bob-cli-15n.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-15n.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.2/README.md) | [bob-cli-15n.2](bob-cli-15n.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-15n.4.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.4.1/README.md) | [bob-cli-15n.4.1](bob-cli-15n.4.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-15n.4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.4.2/README.md) | [bob-cli-15n.4.2](bob-cli-15n.4.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-15n.4.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.4.2.md) | [bob-cli-15n.4.2](bob-cli-15n.4.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-15n.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.land.md) | [bob-cli-15n](README.md) | 0 |
 
 ## Commits
@@ -98,7 +98,9 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`3806235`](https://github.com/bobs-org/bob-cli/commit/380623569e3dcd7b8bbc17ef5e7f3f51e0c7b921) | feat(capture): mark unfinished TODOs in capture results | [bob-cli-15n.2](bob-cli-15n.2.md) | 2026-12-24 00:33:02 EST |
 | bob-cli | [`d3f6c2a`](https://github.com/bobs-org/bob-cli/commit/d3f6c2a63c779db0594f0681fa4a6f0b575062a8) | feat(capture): mark a draft's TODOs in capture-parse | [bob-cli-15n.1](bob-cli-15n.1.md) | 2026-12-24 05:27:11 EST |
+| bob-mac-capture | [`bob-mac-capture@97f4347`](https://github.com/bobs-org/bob-mac-capture/commit/97f43478e2aac65d7aef817a74580a1e5c34f82f) | feat(capture): paint task TODOs in the draft and its preview | [bob-cli-15n.3](bob-cli-15n.3.md) | 2026-12-24 08:07:47 EST |
 | bob-cli | [`88ffba2`](https://github.com/bobs-org/bob-cli/commit/88ffba244c2e08604d7991bf19a2d12c064ae43a) | perf(capture): read each note's structure once per task preview | [bob-cli-15n.4.1](bob-cli-15n.4.1.md) | 2026-12-24 12:19:48 EST |
+| bob-mac-capture | [`bob-mac-capture@a6bb21c`](https://github.com/bobs-org/bob-mac-capture/commit/a6bb21caca54b69a2367b65e03750068b1b3b6d2) | perf(capture): settle previews within 150 ms and keep TODO paint current | [bob-cli-15n.4.2](bob-cli-15n.4.2.md) | 2026-12-24 14:49:18 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -108,8 +110,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15n.1][1] | Need epic decisions | 1 |
 | read-by | [agent:bob-cli-15n.2][2] | Need the epic decisions and notes | 1 |
+| read-by | [agent:bob-cli-15n.4.1][3] | Need the ancestor epic context | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.4.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -44,3 +44,15 @@ DISCLOSURE: I first timed `%o:agent` with a cleaned environment, which dropped m
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`88ffba2`](https://github.com/bobs-org/bob-cli/commit/88ffba244c2e08604d7991bf19a2d12c064ae43a) | perf(capture): read each note's structure once per task preview | [bob-cli-15n.4.1](bob-cli-15n.4.1.md) | 2026-12-24 12:19:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.4.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.4.1/README.md
+
+<!-- sase:referenced-by:end -->

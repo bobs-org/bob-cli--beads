@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/live_todo_preview_latency_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/live_todo_preview_latency_1.md
 
 <!-- sase:links:end -->
@@ -22,3 +24,15 @@
 ## Description
 
 Mac Capture paints only the current draft's TODOs and settles new and edited task previews within 150 ms at p95, including large notes, with unchanged task counts, editing and capture behavior.
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.4.1][1] | Need the epic decisions and notes | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.4.1/README.md
+
+<!-- sase:referenced-by:end -->
