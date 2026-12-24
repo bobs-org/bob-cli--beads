@@ -44,3 +44,15 @@ Two differences from the plan's commands. The example ran without %o:agent, beca
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3806235`](https://github.com/bobs-org/bob-cli/commit/380623569e3dcd7b8bbc17ef5e7f3f51e0c7b921) | feat(capture): mark unfinished TODOs in capture results | [bob-cli-15n.2](bob-cli-15n.2.md) | 2026-12-24 00:33:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.2/README.md
+
+<!-- sase:referenced-by:end -->
