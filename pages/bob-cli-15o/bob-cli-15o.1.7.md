@@ -13,7 +13,7 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.8](bob-cli-15o.1.8.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
@@ -21,3 +21,15 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.7/README.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.4.2--1][1] | Check whether the other Mac preview change landed before landing mine | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.4.2.md
+
+<!-- sase:referenced-by:end -->

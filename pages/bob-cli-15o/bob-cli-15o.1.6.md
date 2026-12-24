@@ -13,7 +13,7 @@ answer-card: bob-plugins. Replace the topic field with a root field that is fill
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.8](bob-cli-15o.1.8.md) ◐ · ⧖ 2026-12-24
 
 ## Agents

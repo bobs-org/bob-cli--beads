@@ -19,7 +19,7 @@ bare-close: bob-cli. Let a bare `!note:id` file and finish one answered question
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 

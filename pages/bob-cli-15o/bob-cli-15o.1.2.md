@@ -22,7 +22,7 @@ root-views: bob-cli. Group the album walk and index by root, count records under
 ## Dependencies
 
 - **Depends on:** [bob-cli-15o.1.1](bob-cli-15o.1.1.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15o.1.3](bob-cli-15o.1.3.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.3](bob-cli-15o.1.3.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
