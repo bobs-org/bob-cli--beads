@@ -45,13 +45,14 @@ LEFT FOR BRYAN: paste the three dash.md edits (docs/dashboard.md, REVIEW section
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`317e400`](https://github.com/bobs-org/bob-cli/commit/317e400e5553c9346acdb5d173d2e2e87816ebb7) | fix(ready)!: split returned tasks out of pending in \`bob ready NOTE\` | [bob-cli-15t.1](bob-cli-15t.1.md) | 2026-12-24 18:00:26 EST |
+| bob-cli--plans | [`bob-cli--plans@fe6bdf3`](https://github.com/bobs-org/bob-cli--plans/commit/fe6bdf36e6d063d65392db1a4169ae3fac127b04) | chore(plans): mark the REVIEW lane plan done | [bob-cli-15t.1](bob-cli-15t.1.md) | 2026-12-24 18:01:09 EST |
 
 <!-- sase:referenced-by:start -->
 
