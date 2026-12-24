@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-15h][1] | Reliable identification of shared Keep notes is a prerequisite for automatic intake and cleanup. |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15h/README.md
 
@@ -68,7 +68,7 @@ flowchart TD
     n0["bob-cli-15g: Make it so we automatically pull in Google Keep tasks iff the `#sase` and `#+&lt;project&gt;` labels are both found on that Google Keep note! 💡 &lt;https://keep.google.… [in_progress]"]
     n1["bob-cli-15g.1: Launch SASE agents from Google Keep notes [in_progress]"]
     n2["bob-cli-15g.1.1: Keep shared notes and typed tags from launching agents [closed]"]
-    n3["bob-cli-15g.1.2: Show the real launch time [in_progress]"]
+    n3["bob-cli-15g.1.2: Show the real launch time [closed]"]
     n4["bob-cli-15g.1.3: Read the tags and show where each note will go [in_progress]"]
     n5["bob-cli-15g.1.4: File each note where its tag says [in_progress]"]
     n6["bob-cli-15g.1.5: Hand tagged notes to agents from athena [in_progress]"]
@@ -100,7 +100,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.2/README.md) | [bob-cli-15g.1.2](bob-cli-15g.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md) | [bob-cli-15g.1.3](bob-cli-15g.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.4/README.md) | [bob-cli-15g.1.4](bob-cli-15g.1.4.md) | 0 |
@@ -111,24 +111,20 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.9/README.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
 
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`ada0801`](https://github.com/bobs-org/bob-cli/commit/ada0801c9992ade7a4cf3a0a831e4f19b5fabeef) | fix(gkeep): keep shared notes and typed request tags from launching agents | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 2026-12-23 21:56:45 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.bob-cli-15g.cld][1] | Task brief for research | 1 |
-| read-by | [agent:research.bob-cli-15g.final][2] | Need this bead's details for the Keep launch research | 1 |
-| read-by | [agent:research.bob-cli-15g.gem][3] | Check full bob-cli-15g bead task brief and any feedback | 1 |
+| read-by | [agent:bob-cli-15g.1.1][1] | Parent task context for the Keep launch epic | 1 |
+| read-by | [agent:research.bob-cli-15g.cld][2] | Task brief for research | 1 |
+| read-by | [agent:research.bob-cli-15g.final][3] | Need this bead's details for the Keep launch research | 1 |
+| read-by | [agent:research.bob-cli-15g.gem][4] | Check full bob-cli-15g bead task brief and any feedback | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.cld/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.final/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15g.gem/README.md
 
 <!-- sase:referenced-by:end -->

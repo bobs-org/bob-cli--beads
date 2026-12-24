@@ -25,10 +25,16 @@ shared: fix bob-cli-15h so a cached note still knows it is shared, and escape a 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`ada0801`](https://github.com/bobs-org/bob-cli/commit/ada0801c9992ade7a4cf3a0a831e4f19b5fabeef) | fix(gkeep): keep shared notes and typed request tags from launching agents | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 2026-12-23 21:56:45 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md
+
+<!-- sase:referenced-by:end -->
