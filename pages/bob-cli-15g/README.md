@@ -69,7 +69,7 @@ flowchart TD
     n1["bob-cli-15g.1: Launch SASE agents from Google Keep notes [in_progress]"]
     n2["bob-cli-15g.1.1: Keep shared notes and typed tags from launching agents [closed]"]
     n3["bob-cli-15g.1.2: Show the real launch time [closed]"]
-    n4["bob-cli-15g.1.3: Read the tags and show where each note will go [in_progress]"]
+    n4["bob-cli-15g.1.3: Read the tags and show where each note will go [closed]"]
     n5["bob-cli-15g.1.4: File each note where its tag says [in_progress]"]
     n6["bob-cli-15g.1.5: Hand tagged notes to agents from athena [in_progress]"]
     n7["bob-cli-15g.1.6: Show the agent and its start time in the note's title [in_progress]"]
@@ -100,9 +100,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-15g.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.1/README.md) | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.2/README.md) | [bob-cli-15g.1.2](bob-cli-15g.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-15g.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md) | [bob-cli-15g.1.3](bob-cli-15g.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15g.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md) | [bob-cli-15g.1.3](bob-cli-15g.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.4/README.md) | [bob-cli-15g.1.4](bob-cli-15g.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md) | [bob-cli-15g.1.5](bob-cli-15g.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md) | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 0 |
@@ -110,6 +110,13 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.9/README.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ada0801`](https://github.com/bobs-org/bob-cli/commit/ada0801c9992ade7a4cf3a0a831e4f19b5fabeef) | fix(gkeep): keep shared notes and typed request tags from launching agents | [bob-cli-15g.1.1](bob-cli-15g.1.1.md) | 2026-12-23 21:56:45 EST |
+| bob-cli | [`b66363e`](https://github.com/bobs-org/bob-cli/commit/b66363e4bd0f47d507530b04d2d01852c3d36ac9) | feat(gkeep): show where a tagged Keep note will go | [bob-cli-15g.1.3](bob-cli-15g.1.3.md) | 2026-12-23 22:49:38 EST |
 
 <!-- sase:referenced-by:start -->
 

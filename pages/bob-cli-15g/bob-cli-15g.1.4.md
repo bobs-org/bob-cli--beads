@@ -13,7 +13,7 @@ routing: split the pull writer into one reusable batch per destination note, rec
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15g.1.3](bob-cli-15g.1.3.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15g.1.3](bob-cli-15g.1.3.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
