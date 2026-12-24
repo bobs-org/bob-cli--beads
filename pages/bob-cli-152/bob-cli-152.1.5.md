@@ -14,7 +14,7 @@ capture: bob-cli feat(capture) parsing `@album/record`, notebook, and prose dest
 ## Dependencies
 
 - **Depends on:** [bob-cli-152.1.1](bob-cli-152.1.1.md) ✓ · ⧖ 2026-12-23
-- **Depends on:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ◐ · ⧖ 2026-12-23
 

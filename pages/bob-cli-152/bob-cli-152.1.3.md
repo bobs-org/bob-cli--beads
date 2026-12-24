@@ -26,7 +26,7 @@ records: bob-cli feat(task-merge) teaching the merge engine and `bob task merge 
 ## Dependencies
 
 - **Depends on:** [bob-cli-152.1.2](bob-cli-152.1.2.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

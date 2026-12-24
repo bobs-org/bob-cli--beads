@@ -47,10 +47,12 @@ Bench on a vault copy, change against 07f813051: no regression; numbers are in t
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-152.1.2][1] | Check whether the parallel guard phase has landed | 1 |
-| read-by | [agent:bob-cli-152.1.3][2] | Whether the guard phase landed and what it changes for prose sections after > | 1 |
+| read-by | [agent:bob-cli-152.1.1][1] | Confirm the close | 3 |
+| read-by | [agent:bob-cli-152.1.2][2] | Check whether the parallel guard phase has landed | 1 |
+| read-by | [agent:bob-cli-152.1.3][3] | Whether the guard phase landed and what it changes for prose sections after > | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
 
 <!-- sase:referenced-by:end -->
