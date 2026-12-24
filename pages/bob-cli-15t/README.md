@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-15t.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md) | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md) | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md) | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-15t.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md) | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-15t.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md) | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 0 |
 
 ## Commits
@@ -108,6 +108,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b5b60dc`](https://github.com/bobs-org/bob-plugins/commit/b5b60dc40a97a5dcfdb0bbed95408d0cd76b3a51) | feat(nav): count returned tasks in REVIEW in lane notices | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 2026-12-24 15:07:21 EST |
 | bob-plugins | [`bob-plugins@b16f41f`](https://github.com/bobs-org/bob-plugins/commit/b16f41f866f75202241792f8a96f4c3cdf29f687) | feat(ledger-tools): paint REVIEW rows blue and fit five badges on a line | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 2026-12-24 15:18:37 EST |
 | bob-cli | [`6eaea56`](https://github.com/bobs-org/bob-cli/commit/6eaea565c96f42b41ac2852336982c402b330cc4) | docs(plan): document the dash.md REVIEW edits and record the lane decision | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:23:03 EST |
+| chezmoi | [`chezmoi@3350bc3`](https://github.com/bbugyi200/dotfiles/commit/3350bc3b2ae000450305931e84cd4768b28d41f0) | feat(bob): limit the REVIEW lane to 8 tasks | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:24:44 EST |
 
 <!-- sase:referenced-by:start -->
 
