@@ -1,0 +1,12 @@
+# Bead: bob-cli-15n.4 — Finish live TODO previews within the Mac latency budget
+
+[Bead Pages](../README.md) / [bob-cli-15n](README.md) / bob-cli-15n.4
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-15n.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.land.md) · **Assignee:** `bob-cli-15n.4.land`
+**Created:** 2026-12-24 10:29:27 EST
+**Plan:** [202612/live\_todo\_preview\_latency\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/live_todo_preview_latency_1.md)
+
+## Description
+
+Mac Capture paints only the current draft's TODOs and settles new and edited task previews within 150 ms at p95, including large notes, with unchanged task counts, editing and capture behavior.
