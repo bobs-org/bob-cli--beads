@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-15l
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-23 21:05:09 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-15l` · **Size:** large
+**Created:** 2026-12-23 21:05:09 EST · **Closed:** 2026-12-23 21:50:23 EST
 
 ## Bob Task
 
@@ -35,9 +35,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-24T02:50:23Z · bob-cli-15l--code] bob relations list -a on the edited chezmoi config: no warnings, "obsoleted by" cancels source without moving dependents, only the new row and cancel count changed. Scratch-vault bob task relate: source cancelled, dependent freed to Todo, Depends-On unchanged, no MOVED line; "superseded by" control still moves. just docs-check passed (BOB_BIN = installed bob f4227af, since the HEAD build never got a compile slot; no Rust changed). Not live until chezmoi update -a --force runs after the commit lands.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15l: Add new \"obsoleted by\" task relation label that cancels the source task, but doesn’t move dependencies! [open]"]
+    n0["bob-cli-15l: Add new \"obsoleted by\" task relation label that cancels the source task, but doesn’t move dependencies! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-15l](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-15l.md) | [bob-cli-15l](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`5263760`](https://github.com/bobs-org/bob-cli/commit/52637604ce7e336ab512823d35f1968d76b3cc2d) | docs(task-relations): document the "obsoleted by" cancel label | [bob-cli-15l](README.md) | 2026-12-23 21:52:06 EST |
