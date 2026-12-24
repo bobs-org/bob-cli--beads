@@ -28,7 +28,7 @@ capture: bob-cli feat(capture) parsing `@album/record`, notebook, and prose dest
 - **Depends on:** [bob-cli-152.1.1](bob-cli-152.1.1.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -49,7 +49,9 @@ capture: bob-cli feat(capture) parsing `@album/record`, notebook, and prose dest
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-152.1.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-152.1.6][2] | Learn what phase 5 landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md
 
 <!-- sase:referenced-by:end -->

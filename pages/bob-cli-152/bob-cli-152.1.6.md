@@ -28,7 +28,7 @@ menu: bob-cli feat(capture) making every row in the `>` slot name its outcome, a
 ## Dependencies
 
 - **Depends on:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -41,3 +41,15 @@ menu: bob-cli feat(capture) making every row in the `>` slot name its outcome, a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`72f190e`](https://github.com/bobs-org/bob-cli/commit/72f190ee6feca7acd74a15add30b579607f97456) | feat(capture): say in each \`\>\` completion row what choosing it will do | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 2026-12-24 07:49:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.6][1] | Confirm the close | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md
+
+<!-- sase:referenced-by:end -->
