@@ -54,13 +54,14 @@ Checks on those trees. On the Mac: app build, typecheck-tests, bundle, and 1,105
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.3.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.3.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ee4d21a`](https://github.com/bobs-org/bob-cli/commit/ee4d21a071ea2c8e735dbe9dedd5289951509cf3) | feat(capture)!: make slash always type hash and backslash always type percent | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2026-12-23 20:14:24 EST |
+| bob-mac-capture | [`bob-mac-capture@dac3d8a`](https://github.com/bobs-org/bob-mac-capture/commit/dac3d8a3fdefd917b3af390062508f6740ab03e8) | fix(capture): type \`#\` for a slash that starts a draft, as bob now does | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2026-12-23 20:14:52 EST |
 
 <!-- sase:referenced-by:start -->
 
