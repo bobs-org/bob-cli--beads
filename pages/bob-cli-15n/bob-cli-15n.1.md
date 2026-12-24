@@ -42,3 +42,15 @@ Deviations: the bench got a private cache holding only the live themes, relation
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d3f6c2a`](https://github.com/bobs-org/bob-cli/commit/d3f6c2a63c779db0594f0681fa4a6f0b575062a8) | feat(capture): mark a draft's TODOs in capture-parse | [bob-cli-15n.1](bob-cli-15n.1.md) | 2026-12-24 05:27:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.1][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.1/README.md
+
+<!-- sase:referenced-by:end -->
