@@ -13,5 +13,11 @@ root-views: bob-cli. Group the album walk and index by root, count records under
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15o.1.1](bob-cli-15o.1.1.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15o.1.1](bob-cli-15o.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.3](bob-cli-15o.1.3.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md) | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 0 |

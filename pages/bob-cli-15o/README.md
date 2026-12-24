@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15o
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15o.plan` · **Size:** large
 **Created:** 2026-12-24 07:40:45 EST
 
 ## Bob Task
@@ -53,5 +53,67 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15o: Get rid of question album `topic` field and replace the `area` field with `root`! [open]"]
+    n0["bob-cli-15o: Get rid of question album `topic` field and replace the `area` field with `root`! [in_progress]"]
+    n1["bob-cli-15o.1: File each question's answer under its task's root [in_progress]"]
+    n2["bob-cli-15o.1.1: The root field kind [closed]"]
+    n3["bob-cli-15o.1.2: Walk, index, and Area Card counts by root [in_progress]"]
+    n4["bob-cli-15o.1.3: Record Card and Schema Card support [in_progress]"]
+    n5["bob-cli-15o.1.4: A complete question files on a bare close [in_progress]"]
+    n6["bob-cli-15o.1.5: Questions file under their task's root [in_progress]"]
+    n7["bob-cli-15o.1.6: The Answer Card shows a root [in_progress]"]
+    n8["bob-cli-15o.1.7: Mac preview of the root, and a guard on Return [in_progress]"]
+    n9["bob-cli-15o.1.8: Switch the live album [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n6
+    n5 -.-> n6
+    n6 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n9
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md) | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md) | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.3/README.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md) | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md) | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.7/README.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.8/README.md) | [bob-cli-15o.1.8](bob-cli-15o.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.land/README.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`b36229f`](https://github.com/bobs-org/bob-cli/commit/b36229fa84cfc25607d206bc4c95316ec3cc1619) | feat(records): let a root album file its records by root | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 2026-12-24 10:07:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-15o.cld][1] | Read research task | 1 |
+| read-by | [agent:research.bob-cli-15o.gem][2] | Read bob-cli-15o task brief and completed dependency bob-cli-13r | 1 |
+| read-by | [agent:research.bob-cli-15o.grk][3] | Read the question area-to-root task and its completed dependency | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15o.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15o.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15o.grk/README.md
+
+<!-- sase:referenced-by:end -->

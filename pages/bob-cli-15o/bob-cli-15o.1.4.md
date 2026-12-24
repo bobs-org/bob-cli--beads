@@ -14,3 +14,9 @@ bare-close: bob-cli. Let a bare `!note:id` file and finish one answered question
 ## Dependencies
 
 - **Blocks:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15o.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md) | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 0 |

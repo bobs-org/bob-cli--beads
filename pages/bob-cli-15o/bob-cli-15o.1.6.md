@@ -15,3 +15,9 @@ answer-card: bob-plugins. Replace the topic field with a root field that is fill
 
 - **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.8](bob-cli-15o.1.8.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 0 |
