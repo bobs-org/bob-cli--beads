@@ -13,7 +13,7 @@ mac: give the Mac relation card 48-point two-line rows and the naming question, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

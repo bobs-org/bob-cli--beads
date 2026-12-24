@@ -46,7 +46,7 @@ flowchart TD
     n0["bob-cli-15m: Start requiring that all task relation labels have a description! [in_progress]"]
     n1["bob-cli-15m.1: Relation labels that explain themselves [in_progress]"]
     n2["bob-cli-15m.1.1: Label sentences in the journal, the CLI, and the shared vectors [closed]"]
-    n3["bob-cli-15m.1.2: Descriptions and the ask flag on the capture lanes [in_progress]"]
+    n3["bob-cli-15m.1.2: Descriptions and the ask flag on the capture lanes [closed]"]
     n4["bob-cli-15m.1.3: Obsidian label mirror, write API, and hover text [closed]"]
     n5["bob-cli-15m.1.4: Obsidian label stage, naming question, and manager [closed]"]
     n6["bob-cli-15m.1.5: Mac relation card rows, naming question, and hover text [in_progress]"]
@@ -74,9 +74,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15m.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.1/README.md) | [bob-cli-15m.1.1](bob-cli-15m.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-15m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.2/README.md) | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-15m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md) | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-15m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-15m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.2/README.md) | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-15m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md) | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.5/README.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 0 |
@@ -87,8 +87,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`abfa8a9`](https://github.com/bobs-org/bob-cli/commit/abfa8a940a7aea57f7208d0aa44240be59b019d9) | feat(relations): give relation labels a one-sentence description | [bob-cli-15m.1.1](bob-cli-15m.1.1.md) | 2026-12-24 01:59:58 EST |
-| bob-plugins | [`bob-plugins@ff75915`](https://github.com/bobs-org/bob-plugins/commit/ff75915a003635651e7c26f4ca7f83ceda6532b3) | feat(ledger-tools): say what a relation label means on hover | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 2026-12-24 02:49:52 EST |
-| bob-plugins | [`bob-plugins@699a815`](https://github.com/bobs-org/bob-plugins/commit/699a815a8cc134d2f1fd3a0eb3e6c9bf0d328c02) | feat(relations): show what a label means and ask for new ones | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 2026-12-24 03:44:05 EST |
+| bob-cli | [`a348962`](https://github.com/bobs-org/bob-cli/commit/a34896292b41d0d81e4152ff3fa01350a503293b) | feat(relations): show label descriptions in capture and warn without one | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 2026-12-24 05:29:01 EST |
 
 <!-- sase:referenced-by:start -->
 

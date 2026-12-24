@@ -27,7 +27,7 @@ contract: add the relation_label.describe event and its fold, the rename and rev
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.3](bob-cli-15m.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
