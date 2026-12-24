@@ -7,6 +7,24 @@
 **Created:** 2026-12-24 11:17:31 EST
 **Plan:** [202612/needs\_review\_lane\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/needs_review_lane_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/needs_review_lane_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/needs_review_lane_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Tasks whose agent has come back appear in a REVIEW lane with their own badge between TODAY and PENDING (limit 8), their own row look, and their own dashboard section, while PENDING counts only work that is still moving. No task line is ever written to do it.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 0 |

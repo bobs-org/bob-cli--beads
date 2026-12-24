@@ -13,7 +13,13 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15t.1.1](bob-cli-15t.1.1.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15t.1.1](bob-cli-15t.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.3](bob-cli-15t.1.3.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.4](bob-cli-15t.1.4.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-15t.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md) | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 0 |
