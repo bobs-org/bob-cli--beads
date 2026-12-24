@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15x
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15x.plan` · **Size:** large
 **Created:** 2026-12-24 12:23:49 EST
 
 ## Bob Task
@@ -69,5 +69,37 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15x: Use `##` instead of `#sase` to trigger agent launches for Google Keep notes and allow it anywhere! [open]"]
+    n0["bob-cli-15x: Use `##` instead of `#sase` to trigger agent launches for Google Keep notes and allow it anywhere! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.research.bob-cli-15x.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md) | [bob-cli-15x](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`bc3e997`](https://github.com/bobs-org/bob-cli/commit/bc3e99733abc022a03de169a2116102f63e43963) | feat(gkeep)!: start agents from Keep notes with ## instead of #sase | [bob-cli-15x](README.md) | 2026-12-24 18:25:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-15x.cdx][1] | Check the task's image references and any author feedback for the Keep grammar research | 4 |
+| read-by | [agent:research.bob-cli-15x.cld][2] | Research the ## Keep trigger task | 1 |
+| read-by | [agent:research.bob-cli-15x.final][3] | Research source task | 1 |
+| read-by | [agent:research.bob-cli-15x.gem][4] | Inspect bead bob-cli-15x details, attachments, and instructions for research | 1 |
+| read-by | [agent:research.bob-cli-15x.grk][5] | Load the Google Keep ## launch task, feedback, and instructions | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.grk/README.md
+
+<!-- sase:referenced-by:end -->
