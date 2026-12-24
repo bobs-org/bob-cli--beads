@@ -49,7 +49,9 @@ contract: add the relation_label.describe event and its fold, the rename and rev
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15m.1.1][1] | Re-check notes before closing | 2 |
+| read-by | [agent:bob-cli-15m.1.3][2] | See what phase 1 landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md
 
 <!-- sase:referenced-by:end -->

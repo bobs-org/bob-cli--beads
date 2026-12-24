@@ -13,7 +13,7 @@ backfill: confirm every machine runs a bob that knows the new event, write the a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15m.1.4](bob-cli-15m.1.4.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15m.1.4](bob-cli-15m.1.4.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-15m.1.5](bob-cli-15m.1.5.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.7](bob-cli-15m.1.7.md) ◐ · ⧖ 2026-12-23
 
