@@ -28,7 +28,7 @@ contract: add the relation_label.describe event and its fold, the rename and rev
 ## Dependencies
 
 - **Blocks:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ◐ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15m.1.3](bob-cli-15m.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15m.1.3](bob-cli-15m.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -41,3 +41,15 @@ contract: add the relation_label.describe event and its fold, the rename and rev
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`abfa8a9`](https://github.com/bobs-org/bob-cli/commit/abfa8a940a7aea57f7208d0aa44240be59b019d9) | feat(relations): give relation labels a one-sentence description | [bob-cli-15m.1.1](bob-cli-15m.1.1.md) | 2026-12-24 01:59:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15m.1.1][1] | Re-check notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.1/README.md
+
+<!-- sase:referenced-by:end -->
