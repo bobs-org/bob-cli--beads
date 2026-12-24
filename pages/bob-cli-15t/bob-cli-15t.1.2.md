@@ -47,9 +47,11 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 | read-by | [agent:bob-cli-15t.1.2][1] | Check for bead changes before landing | 4 |
 | read-by | [agent:bob-cli-15t.1.3][2] | See what the prior phase landed in bob-plugins | 1 |
 | read-by | [agent:bob-cli-15t.1.4][3] | See what the dependency phase landed | 1 |
+| read-by | [agent:bob-cli-15t.1.5][4] | Need notes and outcome of the earlier phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md
 
 <!-- sase:referenced-by:end -->

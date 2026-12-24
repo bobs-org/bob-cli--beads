@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / bob-cli-15t
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15t.plan` · **Size:** large
-**Created:** 2026-12-24 10:13:57 EST
+**Created:** 2026-12-24 10:13:57 EST · **Closed:** 2026-12-24 17:58:50 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-16d][1] | The REVIEW lane this group would show in the morning walk |
+| related | [bead:bob-cli-16f][2] | The REVIEW badge whose click this changes |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16d/README.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16f/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -66,8 +82,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15t: Add new \"needs review” Obsidian task status! [in_progress]"]
-    n1["bob-cli-15t.1: Give returned agent work its own REVIEW lane [in_progress]"]
+    n0["bob-cli-15t: Add new \"needs review” Obsidian task status! [closed]"]
+    n1["bob-cli-15t.1: Give returned agent work its own REVIEW lane [closed]"]
     n2["bob-cli-15t.1.1: Split REVIEW out of PENDING in bob [closed]"]
     n3["bob-cli-15t.1.2: Add the REVIEW lane and badge to Obsidian [closed]"]
     n4["bob-cli-15t.1.3: Give REVIEW rows their look and fit the badge row [closed]"]
@@ -97,7 +113,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-15t.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md) | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md) | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md) | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2 |
-| [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 1 |
 
 ## Commits
 
@@ -109,6 +125,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b16f41f`](https://github.com/bobs-org/bob-plugins/commit/b16f41f866f75202241792f8a96f4c3cdf29f687) | feat(ledger-tools): paint REVIEW rows blue and fit five badges on a line | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 2026-12-24 15:18:37 EST |
 | bob-cli | [`6eaea56`](https://github.com/bobs-org/bob-cli/commit/6eaea565c96f42b41ac2852336982c402b330cc4) | docs(plan): document the dash.md REVIEW edits and record the lane decision | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:23:03 EST |
 | chezmoi | [`chezmoi@3350bc3`](https://github.com/bbugyi200/dotfiles/commit/3350bc3b2ae000450305931e84cd4768b28d41f0) | feat(bob): limit the REVIEW lane to 8 tasks | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:24:44 EST |
+| bob-cli | [`317e400`](https://github.com/bobs-org/bob-cli/commit/317e400e5553c9346acdb5d173d2e2e87816ebb7) | fix(ready)!: split returned tasks out of pending in \`bob ready NOTE\` | [bob-cli-15t.1](bob-cli-15t.1.md) | 2026-12-24 18:00:26 EST |
 
 <!-- sase:referenced-by:start -->
 

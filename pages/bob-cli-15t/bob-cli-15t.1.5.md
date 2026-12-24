@@ -72,3 +72,15 @@ filter by function globalThis.app?.plugins?.plugins?.["bob-ledger-tools"]?.api?.
 |---|---|---|---|---|
 | bob-cli | [`6eaea56`](https://github.com/bobs-org/bob-cli/commit/6eaea565c96f42b41ac2852336982c402b330cc4) | docs(plan): document the dash.md REVIEW edits and record the lane decision | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:23:03 EST |
 | chezmoi | [`chezmoi@3350bc3`](https://github.com/bbugyi200/dotfiles/commit/3350bc3b2ae000450305931e84cd4768b28d41f0) | feat(bob): limit the REVIEW lane to 8 tasks | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 2026-12-24 16:24:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15t.1.5][1] | Confirm the handoff and follow-up notes were stored | 5 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md
+
+<!-- sase:referenced-by:end -->

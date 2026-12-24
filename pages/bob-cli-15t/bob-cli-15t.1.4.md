@@ -46,8 +46,10 @@ review_notices: keep PENDING and REVIEW counts right in release and pause notice
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15t.1.3][1] | See whether phase .4 overlaps my files | 1 |
 | read-by | [agent:bob-cli-15t.1.4][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-15t.1.5][3] | Need notes and outcome of the earlier phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md
 
 <!-- sase:referenced-by:end -->
