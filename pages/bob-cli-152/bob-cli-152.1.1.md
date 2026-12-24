@@ -20,3 +20,15 @@ guard: bob-cli fix(capture)! so a `>` line claims its item before notebooks and 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-152.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md) | [bob-cli-152.1.1](bob-cli-152.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.2][1] | Check whether the parallel guard phase has landed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
+
+<!-- sase:referenced-by:end -->

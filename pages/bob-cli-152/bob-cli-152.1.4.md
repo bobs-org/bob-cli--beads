@@ -13,7 +13,7 @@ notebooks: bob-cli feat(task-merge) adding notebook top-level, section, and note
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-152.1.3](bob-cli-152.1.3.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-152.1.3](bob-cli-152.1.3.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

@@ -27,7 +27,7 @@ readings: bob-cli feat(task-merge)! adding the `linked` outcome, so a reading ta
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-152.1.3](bob-cli-152.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.3](bob-cli-152.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -40,3 +40,15 @@ readings: bob-cli feat(task-merge)! adding the `linked` outcome, so a reading ta
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`48231f4`](https://github.com/bobs-org/bob-cli/commit/48231f489ccef9c6554baa896c6687781b342d24) | feat(task-merge)!: link a reading task sent to a note section | [bob-cli-152.1.2](bob-cli-152.1.2.md) | 2026-12-23 18:49:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.2][1] | Check for changes and notes before finishing the phase | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
+
+<!-- sase:referenced-by:end -->

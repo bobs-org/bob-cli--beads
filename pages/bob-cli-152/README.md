@@ -59,7 +59,7 @@ flowchart TD
     n1["bob-cli-152.1: Send tasks into records, notebooks, and prose with `&gt;` [in_progress]"]
     n2["bob-cli-152.1.1: A `&gt;` line is always a transfer [in_progress]"]
     n3["bob-cli-152.1.2: Merging a reading task into a section links it [closed]"]
-    n4["bob-cli-152.1.3: Merge tasks into records and prose sections [in_progress]"]
+    n4["bob-cli-152.1.3: Merge tasks into records and prose sections [closed]"]
     n5["bob-cli-152.1.4: Merge tasks into notebooks [in_progress]"]
     n6["bob-cli-152.1.5: Accept the new destinations after `&gt;` [in_progress]"]
     n7["bob-cli-152.1.6: Completion rows that say what will happen [in_progress]"]
@@ -87,7 +87,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-152.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md) | [bob-cli-152.1.1](bob-cli-152.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-152.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md) | [bob-cli-152.1.2](bob-cli-152.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-152.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-152.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md) | [bob-cli-152.1.4](bob-cli-152.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-152.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md) | [bob-cli-152.1.5](bob-cli-152.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-152.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md) | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 0 |
@@ -99,6 +99,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`48231f4`](https://github.com/bobs-org/bob-cli/commit/48231f489ccef9c6554baa896c6687781b342d24) | feat(task-merge)!: link a reading task sent to a note section | [bob-cli-152.1.2](bob-cli-152.1.2.md) | 2026-12-23 18:49:45 EST |
+| bob-cli | [`c39bf74`](https://github.com/bobs-org/bob-cli/commit/c39bf74bb76f2b7ce74769881fb57b054e02696d) | feat(task-merge)!: merge tasks into records and prose sections | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 2026-12-23 20:42:10 EST |
 
 <!-- sase:referenced-by:start -->
 
