@@ -74,7 +74,7 @@ flowchart TD
     n6["bob-cli-15g.1.5: Hand tagged notes to agents from athena [closed]"]
     n7["bob-cli-15g.1.6: Show the agent and its start time in the note's title [closed]"]
     n8["bob-cli-15g.1.7: Clear launched notes and say so plainly [closed]"]
-    n9["bob-cli-15g.1.8: Prove the crash and two-machine cases, and write the guide [in_progress]"]
+    n9["bob-cli-15g.1.8: Prove the crash and two-machine cases, and write the guide [closed]"]
     n10["bob-cli-15g.1.9: Update every machine and install the job switched off [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -107,7 +107,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md) | [bob-cli-15g.1.5](bob-cli-15g.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md) | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md) | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.9/README.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
 
@@ -121,6 +121,7 @@ flowchart TD
 | bob-cli | [`d7ea369`](https://github.com/bobs-org/bob-cli/commit/d7ea369702826cdfbc7a7974fdfebf7bb865a1ef) | feat(gkeep): hand tagged Keep notes to agents | [bob-cli-15g.1.5](bob-cli-15g.1.5.md) | 2026-12-24 03:14:54 EST |
 | bob-cli | [`8866205`](https://github.com/bobs-org/bob-cli/commit/886620596c1d40372a407e224568918308aa6948) | feat(gkeep)!: show on each Keep title how far its note has got | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 2026-12-24 04:35:57 EST |
 | bob-cli | [`4d991f3`](https://github.com/bobs-org/bob-cli/commit/4d991f3b2b8db98637b84d1e43dff5ff70e1daf8) | feat(gkeep)!: clear launched Keep notes without importing them | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 2026-12-24 06:20:34 EST |
+| bob-cli | [`f354f4a`](https://github.com/bobs-org/bob-cli/commit/f354f4a1e5e3b8683892fdca67784612b07c38dc) | fix(vault-sync): settle Keep import records that two machines finished | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 2026-12-24 07:03:58 EST |
 
 <!-- sase:referenced-by:start -->
 

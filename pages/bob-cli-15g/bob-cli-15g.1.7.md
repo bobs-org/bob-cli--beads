@@ -18,7 +18,7 @@ pull: group the pull output, archive launched notes without importing them, and 
 ## Dependencies
 
 - **Depends on:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15g.1.8](bob-cli-15g.1.8.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.8](bob-cli-15g.1.8.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -39,7 +39,9 @@ pull: group the pull output, archive launched notes without importing them, and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15g.1.6][1] | Avoid overlapping with the pull phase | 1 |
+| read-by | [agent:bob-cli-15g.1.7][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -41,7 +41,9 @@ marks: add the guarded title edit, the mark grammar, and the one function that s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15g.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-15g.1.7][2] | Need earlier phases' notes and follow-ups | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md
 
 <!-- sase:referenced-by:end -->
