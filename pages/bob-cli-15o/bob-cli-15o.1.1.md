@@ -21,7 +21,7 @@ root-kind: bob-cli. Add `values: root`, let a root album use either `area` or `r
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15o.1.2](bob-cli-15o.1.2.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.2](bob-cli-15o.1.2.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 

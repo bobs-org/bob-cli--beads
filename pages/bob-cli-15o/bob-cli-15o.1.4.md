@@ -32,3 +32,15 @@ bare-close: bob-cli. Let a bare `!note:id` file and finish one answered question
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ee3c154`](https://github.com/bobs-org/bob-cli/commit/ee3c154d4df1735763af31717c8379becc2088f7) | feat(capture): file a complete answer on a bare question close | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 2026-12-24 10:37:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15o.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md
+
+<!-- sase:referenced-by:end -->

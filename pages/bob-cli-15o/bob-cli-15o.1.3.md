@@ -13,7 +13,7 @@ root-cards: bob-plugins. Edit a record's root from the Record Card, show and loc
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15o.1.2](bob-cli-15o.1.2.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15o.1.2](bob-cli-15o.1.2.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
