@@ -13,6 +13,12 @@ handoff: add bob gkeep sync, which files one armed task per quiet tagged note, e
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15g.1.1](bob-cli-15g.1.1.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15g.1.1](bob-cli-15g.1.1.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-15g.1.4](bob-cli-15g.1.4.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15g.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md) | [bob-cli-15g.1.5](bob-cli-15g.1.5.md) | 0 |

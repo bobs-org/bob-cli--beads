@@ -10,3 +10,9 @@
 ## Description
 
 A Google Keep note tagged `#sase #+project` becomes one Bob task that launches one agent, the note's title shows what happened and when, and `bob gkeep pull` clears it without importing it again. `#+project` alone files a note in the right place.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |

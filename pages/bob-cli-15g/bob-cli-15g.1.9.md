@@ -15,3 +15,9 @@ rollout: confirm all three hosts run the new builds, then commit the chezmoi con
 
 - **Depends on:** [bob-cli-15g.1.2](bob-cli-15g.1.2.md) ◐ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-15g.1.8](bob-cli-15g.1.8.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.9/README.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 0 |

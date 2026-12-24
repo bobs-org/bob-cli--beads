@@ -15,3 +15,9 @@ pull: group the pull output, archive launched notes without importing them, and 
 
 - **Depends on:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15g.1.8](bob-cli-15g.1.8.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15g.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md) | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 0 |
