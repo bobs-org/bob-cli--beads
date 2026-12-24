@@ -43,7 +43,9 @@ review_rule: share the agent walk's waiting test, add plan.max_review, split the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15t.1.1][1] | confirm closed | 2 |
+| read-by | [agent:bob-cli-15t.1.2][2] | Need the notes from the earlier dependent phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md
 
 <!-- sase:referenced-by:end -->

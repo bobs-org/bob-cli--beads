@@ -71,7 +71,7 @@ flowchart TD
     n2["bob-cli-15t.1.1: Split REVIEW out of PENDING in bob [closed]"]
     n3["bob-cli-15t.1.2: Add the REVIEW lane and badge to Obsidian [closed]"]
     n4["bob-cli-15t.1.3: Give REVIEW rows their look and fit the badge row [in_progress]"]
-    n5["bob-cli-15t.1.4: Teach navigation notices and task cards about REVIEW [in_progress]"]
+    n5["bob-cli-15t.1.4: Teach navigation notices and task cards about REVIEW [closed]"]
     n6["bob-cli-15t.1.5: Set the limit, check the live vault, and hand over the dashboard edit [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-15t.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.1/README.md) | [bob-cli-15t.1.1](bob-cli-15t.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md) | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md) | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-15t.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md) | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-15t.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md) | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md) | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-15t.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.land/README.md) | [bob-cli-15t.1](bob-cli-15t.1.md) | 0 |
 
@@ -105,6 +105,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`0a33d12`](https://github.com/bobs-org/bob-cli/commit/0a33d1212e89eac2778f66fcaf0a55ea0921eeea) | feat(plan)!: split tasks waiting on Bryan out of PENDING into REVIEW | [bob-cli-15t.1.1](bob-cli-15t.1.1.md) | 2026-12-24 12:59:55 EST |
 | bob-plugins | [`bob-plugins@858d5ba`](https://github.com/bobs-org/bob-plugins/commit/858d5ba2e04bb8e09b11099f531dd01155a99e60) | feat(ledger-tools): give tasks waiting on Bryan a REVIEW lane | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 2026-12-24 14:03:25 EST |
+| bob-plugins | [`bob-plugins@b5b60dc`](https://github.com/bobs-org/bob-plugins/commit/b5b60dc40a97a5dcfdb0bbed95408d0cd76b3a51) | feat(nav): count returned tasks in REVIEW in lane notices | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 2026-12-24 15:07:21 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -112,16 +113,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.bob-cli-15t.cdx][1] | Check the requested design, instructions, feedback and original image reference only | 5 |
-| read-by | [agent:research.bob-cli-15t.cld][2] | Research report on needs-review status | 1 |
-| read-by | [agent:research.bob-cli-15t.final][3] | Check the sponsoring bead's task, feedback and attachments | 1 |
-| read-by | [agent:research.bob-cli-15t.gem][4] | Inspect bead bob-cli-15t details, notes, and any image-1.png reference | 1 |
-| read-by | [agent:research.bob-cli-15t.grk][5] | Load the needs-review task brief, instructions, and attachments | 1 |
+| read-by | [agent:bob-cli-15t.1.2][1] | Need the parent task context | 1 |
+| read-by | [agent:research.bob-cli-15t.cdx][2] | Check the requested design, instructions, feedback and original image reference only | 5 |
+| read-by | [agent:research.bob-cli-15t.cld][3] | Research report on needs-review status | 1 |
+| read-by | [agent:research.bob-cli-15t.final][4] | Check the sponsoring bead's task, feedback and attachments | 1 |
+| read-by | [agent:research.bob-cli-15t.gem][5] | Inspect bead bob-cli-15t details, notes, and any image-1.png reference | 1 |
+| read-by | [agent:research.bob-cli-15t.grk][6] | Load the needs-review task brief, instructions, and attachments | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.cdx/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.cld/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.final/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.gem/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.grk/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.cdx/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.final/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15t.grk/README.md
 
 <!-- sase:referenced-by:end -->

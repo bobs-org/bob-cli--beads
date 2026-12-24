@@ -23,7 +23,7 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 
 - **Depends on:** [bob-cli-15t.1.1](bob-cli-15t.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.3](bob-cli-15t.1.3.md) ◐ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15t.1.4](bob-cli-15t.1.4.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.4](bob-cli-15t.1.4.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
@@ -37,3 +37,15 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@858d5ba`](https://github.com/bobs-org/bob-plugins/commit/858d5ba2e04bb8e09b11099f531dd01155a99e60) | feat(ledger-tools): give tasks waiting on Bryan a REVIEW lane | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 2026-12-24 14:03:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15t.1.2][1] | Check for bead changes before landing | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md
+
+<!-- sase:referenced-by:end -->
