@@ -19,7 +19,7 @@ shared: fix bob-cli-15h so a cached note still knows it is shared, and escape a 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

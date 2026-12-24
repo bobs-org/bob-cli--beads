@@ -20,7 +20,7 @@ routing: split the pull writer into one reusable batch per destination note, rec
 ## Dependencies
 
 - **Depends on:** [bob-cli-15g.1.3](bob-cli-15g.1.3.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -33,3 +33,15 @@ routing: split the pull writer into one reusable batch per destination note, rec
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2eb7e66`](https://github.com/bobs-org/bob-cli/commit/2eb7e66f9ac609a88ed60dbb59747cf3cbc4d547) | feat(gkeep)!: file each Keep note where its tag says | [bob-cli-15g.1.4](bob-cli-15g.1.4.md) | 2026-12-24 00:31:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.4][1] | Confirm the bead closed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.4/README.md
+
+<!-- sase:referenced-by:end -->

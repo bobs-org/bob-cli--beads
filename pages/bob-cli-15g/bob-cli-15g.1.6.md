@@ -13,7 +13,7 @@ marks: add the guarded title edit, the mark grammar, and the one function that s
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15g.1.7](bob-cli-15g.1.7.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
