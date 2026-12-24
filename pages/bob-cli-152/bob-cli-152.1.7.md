@@ -13,7 +13,7 @@ mac: bob-mac-capture renders note destinations with their emoji, shows Link and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

@@ -26,7 +26,7 @@ notebooks: bob-cli feat(task-merge) adding notebook top-level, section, and note
 ## Dependencies
 
 - **Depends on:** [bob-cli-152.1.3](bob-cli-152.1.3.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -39,3 +39,15 @@ notebooks: bob-cli feat(task-merge) adding notebook top-level, section, and note
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`78cb170`](https://github.com/bobs-org/bob-cli/commit/78cb17087f233dede31eb50bb76c2d1c6efc4ad0) | feat(task-merge)!: merge tasks into notebooks | [bob-cli-152.1.4](bob-cli-152.1.4.md) | 2026-12-23 23:19:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.4][1] | Check for changes and notes before the final gate | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md
+
+<!-- sase:referenced-by:end -->

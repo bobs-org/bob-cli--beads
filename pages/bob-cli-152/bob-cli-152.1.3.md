@@ -47,7 +47,9 @@ records: bob-cli feat(task-merge) teaching the merge engine and `bob task merge 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-152.1.3][1] | Check for changes and notes before closing | 2 |
+| read-by | [agent:bob-cli-152.1.4][2] | See how the previous phase recorded follow-ups so mine do not repeat them | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md
 
 <!-- sase:referenced-by:end -->

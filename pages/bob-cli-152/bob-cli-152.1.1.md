@@ -27,7 +27,7 @@ Bench on a vault copy, change against 07f813051: no regression; numbers are in t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.5](bob-cli-152.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
