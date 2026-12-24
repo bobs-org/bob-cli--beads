@@ -72,10 +72,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15e](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15e.md) | [bob-cli-15e](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-15e](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15e.md) | [bob-cli-15e](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7aa60b5`](https://github.com/bobs-org/bob-cli/commit/7aa60b51ef87830f029bfc1970b8d518a714d707) | feat(capture): send task TODO marks with the agenda | [bob-cli-15e](README.md) | 2026-12-23 21:17:34 EST |
+| bob-mac-capture | [`bob-mac-capture@a9e5866`](https://github.com/bobs-org/bob-mac-capture/commit/a9e58662e2338815959445ae08638d365a37fa8b) | feat(agenda): paint task TODOs the way Obsidian does | [bob-cli-15e](README.md) | 2026-12-23 21:18:03 EST |
