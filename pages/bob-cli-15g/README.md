@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-15g
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15g.plan` · **Size:** large
-**Created:** 2026-12-23 20:04:28 EST
+**Created:** 2026-12-23 20:04:28 EST · **Closed:** 2026-12-24 08:05:16 EST
 
 <!-- sase:links:start -->
 
@@ -65,8 +65,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15g: Make it so we automatically pull in Google Keep tasks iff the `#sase` and `#+&lt;project&gt;` labels are both found on that Google Keep note! 💡 &lt;https://keep.google.… [in_progress]"]
-    n1["bob-cli-15g.1: Launch SASE agents from Google Keep notes [in_progress]"]
+    n0["bob-cli-15g: Make it so we automatically pull in Google Keep tasks iff the `#sase` and `#+&lt;project&gt;` labels are both found on that Google Keep note! 💡 &lt;https://keep.google.… [closed]"]
+    n1["bob-cli-15g.1: Launch SASE agents from Google Keep notes [closed]"]
     n2["bob-cli-15g.1.1: Keep shared notes and typed tags from launching agents [closed]"]
     n3["bob-cli-15g.1.2: Show the real launch time [closed]"]
     n4["bob-cli-15g.1.3: Read the tags and show where each note will go [closed]"]
@@ -75,7 +75,7 @@ flowchart TD
     n7["bob-cli-15g.1.6: Show the agent and its start time in the note's title [closed]"]
     n8["bob-cli-15g.1.7: Clear launched notes and say so plainly [closed]"]
     n9["bob-cli-15g.1.8: Prove the crash and two-machine cases, and write the guide [closed]"]
-    n10["bob-cli-15g.1.9: Update every machine and install the job switched off [in_progress]"]
+    n10["bob-cli-15g.1.9: Update every machine and install the job switched off [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -109,7 +109,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md) | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15g.1.9.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 1 |
 
 ## Commits
 
@@ -123,6 +123,7 @@ flowchart TD
 | bob-cli | [`4d991f3`](https://github.com/bobs-org/bob-cli/commit/4d991f3b2b8db98637b84d1e43dff5ff70e1daf8) | feat(gkeep)!: clear launched Keep notes without importing them | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 2026-12-24 06:20:34 EST |
 | bob-cli | [`f354f4a`](https://github.com/bobs-org/bob-cli/commit/f354f4a1e5e3b8683892fdca67784612b07c38dc) | fix(vault-sync): settle Keep import records that two machines finished | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 2026-12-24 07:03:58 EST |
 | chezmoi | [`chezmoi@85af446`](https://github.com/bbugyi200/dotfiles/commit/85af4462c2aeb1124b3b7e6a2beb0a7c0568fff2) | feat(bob): install the Google Keep agent job, switched off | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 2026-12-24 07:23:05 EST |
+| bob-cli | [`f4ceee3`](https://github.com/bobs-org/bob-cli/commit/f4ceee3f8ac4c2ac7bf0bcbf501779f10a5bd0fb) | test(task-todos): share the Keep route warning case with the plugins | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:06:54 EST |
 
 <!-- sase:referenced-by:start -->
 

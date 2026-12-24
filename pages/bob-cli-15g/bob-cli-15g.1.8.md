@@ -22,7 +22,7 @@ drill: run the whole flow against a stateful fake Keep on two hosts with a crash
 ## Dependencies
 
 - **Depends on:** [bob-cli-15g.1.7](bob-cli-15g.1.7.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15g.1.9](bob-cli-15g.1.9.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.9](bob-cli-15g.1.9.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

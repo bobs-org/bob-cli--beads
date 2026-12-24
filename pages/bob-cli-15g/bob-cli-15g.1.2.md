@@ -17,7 +17,7 @@ times: fix bob-cli-139 in sase-bob so launched_at is read as New York time, not 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15g.1.9](bob-cli-15g.1.9.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.9](bob-cli-15g.1.9.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
