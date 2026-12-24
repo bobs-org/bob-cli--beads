@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-15v` · **Size:** large
 **Created:** 2026-12-24 11:39:17 EST
 
 ## Bob Task
@@ -48,5 +48,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15v: Fix the `&lt;ctrl+o&gt;` keymap so it jumps to the task that was pulled in to daily file! [open]"]
+    n0["bob-cli-15v: Fix the `&lt;ctrl+o&gt;` keymap so it jumps to the task that was pulled in to daily file! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-15v](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-15v.md) | [bob-cli-15v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@11cd542`](https://github.com/bobs-org/bob-plugins/commit/11cd542331989c2a9e6dc1012b49a3d2855d6db9) | fix(nav): return Ctrl+O to the task just linked | [bob-cli-15v](README.md) | 2026-12-24 13:39:18 EST |
