@@ -39,3 +39,15 @@ records: bob-cli feat(task-merge) teaching the merge engine and `bob task merge 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c39bf74`](https://github.com/bobs-org/bob-cli/commit/c39bf74bb76f2b7ce74769881fb57b054e02696d) | feat(task-merge)!: merge tasks into records and prose sections | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 2026-12-23 20:42:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.3][1] | Check for changes and notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
+
+<!-- sase:referenced-by:end -->

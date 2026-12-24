@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/transfer_tasks_into_notes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/transfer_tasks_into_notes_1.md
 
@@ -38,7 +38,9 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-152.1.2][1] | Need the epic context and notes | 1 |
+| read-by | [agent:bob-cli-152.1.3][2] | Epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
 
 <!-- sase:referenced-by:end -->
