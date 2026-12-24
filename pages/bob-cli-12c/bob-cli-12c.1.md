@@ -37,13 +37,14 @@ Ctrl-F searches tasks from any capture draft, a second Ctrl-F flips to notes and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.land.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.land.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5148ca1`](https://github.com/bobs-org/bob-cli/commit/5148ca1cc9a7ed0b40c2b6e186c2fc84e6dbe2e0) | fix(capture): keep single-slash words as text in record notes | [bob-cli-12c.1](bob-cli-12c.1.md) | 2026-12-23 21:31:08 EST |
+| bob-cli--plans | [`bob-cli--plans@a375c81`](https://github.com/bobs-org/bob-cli--plans/commit/a375c81785f446aa0fe8486ce72c79174376eda2) | docs(plans): mark the Ctrl-F Go To epic done | [bob-cli-12c.1](bob-cli-12c.1.md) | 2026-12-23 21:31:56 EST |
 
 <!-- sase:referenced-by:start -->
 

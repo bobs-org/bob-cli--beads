@@ -61,7 +61,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-12c.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.2.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.3.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2 |
-| [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.land.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.land.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 2 |
 
 ## Commits
 
@@ -72,3 +72,4 @@ flowchart TD
 | bob-cli | [`ee4d21a`](https://github.com/bobs-org/bob-cli/commit/ee4d21a071ea2c8e735dbe9dedd5289951509cf3) | feat(capture)!: make slash always type hash and backslash always type percent | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2026-12-23 20:14:24 EST |
 | bob-mac-capture | [`bob-mac-capture@dac3d8a`](https://github.com/bobs-org/bob-mac-capture/commit/dac3d8a3fdefd917b3af390062508f6740ab03e8) | fix(capture): type \`#\` for a slash that starts a draft, as bob now does | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2026-12-23 20:14:52 EST |
 | bob-cli | [`5148ca1`](https://github.com/bobs-org/bob-cli/commit/5148ca1cc9a7ed0b40c2b6e186c2fc84e6dbe2e0) | fix(capture): keep single-slash words as text in record notes | [bob-cli-12c.1](bob-cli-12c.1.md) | 2026-12-23 21:31:08 EST |
+| bob-cli--plans | [`bob-cli--plans@a375c81`](https://github.com/bobs-org/bob-cli--plans/commit/a375c81785f446aa0fe8486ce72c79174376eda2) | docs(plans): mark the Ctrl-F Go To epic done | [bob-cli-12c.1](bob-cli-12c.1.md) | 2026-12-23 21:31:56 EST |
