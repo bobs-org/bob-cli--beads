@@ -109,7 +109,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md) | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15g.1.9.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 1 |
-| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 3 |
 
 ## Commits
 
@@ -125,6 +125,7 @@ flowchart TD
 | chezmoi | [`chezmoi@85af446`](https://github.com/bbugyi200/dotfiles/commit/85af4462c2aeb1124b3b7e6a2beb0a7c0568fff2) | feat(bob): install the Google Keep agent job, switched off | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 2026-12-24 07:23:05 EST |
 | bob-cli | [`f4ceee3`](https://github.com/bobs-org/bob-cli/commit/f4ceee3f8ac4c2ac7bf0bcbf501779f10a5bd0fb) | test(task-todos): share the Keep route warning case with the plugins | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:06:54 EST |
 | bob-plugins | [`bob-plugins@da8191d`](https://github.com/bobs-org/bob-plugins/commit/da8191dede1b7c53e3c7bf4118a416a7f978ff4a) | fix(ledger-tools): stop counting TODOs in Bob's Keep route warnings | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:07:31 EST |
+| bob-cli--plans | [`bob-cli--plans@8c4a67e`](https://github.com/bobs-org/bob-cli--plans/commit/8c4a67e19155e28af97bf130da197cb39b1e59d0) | chore(plans): mark the Keep notes agent plan done | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:08:05 EST |
 
 <!-- sase:referenced-by:start -->
 
