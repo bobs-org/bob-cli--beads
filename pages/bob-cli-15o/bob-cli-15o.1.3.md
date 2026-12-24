@@ -28,4 +28,22 @@ root-cards: bob-plugins. Edit a record's root from the Record Card, show and loc
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@100d55c`](https://github.com/bobs-org/bob-plugins/commit/100d55cdb018fc2a2f291397cbadfe1f928a5153) | feat(ledger-tools): edit, lock, and walk records by root | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 2026-12-24 12:29:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15o.1.5][1] | Need what earlier phases landed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md
+
+<!-- sase:referenced-by:end -->

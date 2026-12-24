@@ -40,7 +40,9 @@ bare-close: bob-cli. Let a bare `!note:id` file and finish one answered question
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15o.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-15o.1.5][2] | Need what earlier phases landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md
 
 <!-- sase:referenced-by:end -->

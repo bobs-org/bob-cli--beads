@@ -13,7 +13,7 @@ switch: update every computer, then change the question album and its four recor
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15o.1.6](bob-cli-15o.1.6.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15o.1.6](bob-cli-15o.1.6.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [bob-cli-15o.1.7](bob-cli-15o.1.7.md) ◐ · ⧖ 2026-12-24
 
 ## Agents

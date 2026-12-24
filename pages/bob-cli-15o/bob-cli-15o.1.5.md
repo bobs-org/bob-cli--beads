@@ -25,7 +25,7 @@ root-filing: bob-cli. Replace topics with the task's root parent in the form, th
 
 - **Depends on:** [bob-cli-15o.1.3](bob-cli-15o.1.3.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [bob-cli-15o.1.4](bob-cli-15o.1.4.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15o.1.6](bob-cli-15o.1.6.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.6](bob-cli-15o.1.6.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.7](bob-cli-15o.1.7.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
@@ -39,3 +39,15 @@ root-filing: bob-cli. Replace topics with the task's root parent in the form, th
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5284715`](https://github.com/bobs-org/bob-cli/commit/5284715ec467409d8c5fb539351c567f86afd1a8) | feat(questions)!: file answers under their task's root | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 2026-12-24 14:59:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15o.1.5][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -43,7 +43,9 @@ root-views: bob-cli. Group the album walk and index by root, count records under
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15o.1.2][1] | Confirm the close landed | 3 |
+| read-by | [agent:bob-cli-15o.1.5][2] | Need what earlier phases landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md
 
 <!-- sase:referenced-by:end -->

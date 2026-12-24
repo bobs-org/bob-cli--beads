@@ -11,6 +11,14 @@
 
 mac-capture: bob-mac-capture. Preview the root, and never file an answer the draft did not write until its preview has been on screen.
 
+## Notes
+
+[2026-12-24T20:20:38Z · bob-cli-15o.1.7] Work so far (uncommitted in bob-mac-capture until macOS CI passes). GUARD: since a6bb21ca a preview can land inside the analysis, so a fast Return reaches submit() without entering submitAfterLivePreview. The guard therefore sits in submit(): every resumed submit passes returnWaited, and a Return whose key time is older than the preview also stops. A repeat Return is consumed while an unread answer is on screen. ROOT: decoded root, root_problem, roots and missing root; topic code and fixtures removed; fixtures come from bob 5284715ec. BEYOND THE PLAN: the @question/ Record Card drew its list only for choices and area fields, so after the switch a root list would have been active but hidden; it now lists root fields too. VERIFIED ON LINUX: 4074 core tests, lint, script tests, just docs-check. The Mac was offline (ssh timed out), so the panel targets are compiled only by CI.
+
+[2026-12-24T20:20:50Z · bob-cli-15o.1.7] PROPOSED FOLLOW-UP: Return after a failed dry run can still file an unread answer — when the preview itself fails (process error or timeout) there is no question_filed to check, so submit() in CapturePanelModel.swift goes on to the real capture as it does for any draft. Found by reading the code, not reproduced. A fix would retry the preview for a draft that closes a task.
+
+[2026-12-24T20:20:56Z · bob-cli-15o.1.7] PROPOSED FOLLOW-UP: decide whether a preview needs a minimum time on screen before Return files an unread answer — the plan says a Return pressed while the preview is on screen files at once, and previews now settle in about 50-150 ms, so a Return pressed just after the last key can still file an answer nobody had time to read. Implemented as planned; this is a product choice for Bryan.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
