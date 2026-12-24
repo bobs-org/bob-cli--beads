@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/needs_review_lane_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/needs_review_lane_1.md
 
@@ -38,7 +38,9 @@ Tasks whose agent has come back appear in a REVIEW lane with their own badge bet
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15t.1.1][1] | epic context | 1 |
+| read-by | [agent:bob-cli-15t.1.3][2] | Parent epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
 
 <!-- sase:referenced-by:end -->

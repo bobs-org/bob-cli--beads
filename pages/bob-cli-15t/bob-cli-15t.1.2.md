@@ -24,7 +24,7 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 - **Depends on:** [bob-cli-15t.1.1](bob-cli-15t.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.3](bob-cli-15t.1.3.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.4](bob-cli-15t.1.4.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -45,9 +45,11 @@ review_badge: add isInReview, split the lane model, paint the badge between TODA
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15t.1.2][1] | Check for bead changes before landing | 4 |
-| read-by | [agent:bob-cli-15t.1.4][2] | See what the dependency phase landed | 1 |
+| read-by | [agent:bob-cli-15t.1.3][2] | See what the prior phase landed in bob-plugins | 1 |
+| read-by | [agent:bob-cli-15t.1.4][3] | See what the dependency phase landed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
 
 <!-- sase:referenced-by:end -->

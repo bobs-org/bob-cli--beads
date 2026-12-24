@@ -24,7 +24,7 @@ review_notices: keep PENDING and REVIEW counts right in release and pause notice
 ## Dependencies
 
 - **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -44,8 +44,10 @@ review_notices: keep PENDING and REVIEW counts right in release and pause notice
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-15t.1.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-15t.1.3][1] | See whether phase .4 overlaps my files | 1 |
+| read-by | [agent:bob-cli-15t.1.4][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
 
 <!-- sase:referenced-by:end -->

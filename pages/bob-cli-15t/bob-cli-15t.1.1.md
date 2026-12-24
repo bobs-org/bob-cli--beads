@@ -22,7 +22,7 @@ review_rule: share the agent walk's waiting test, add plan.max_review, split the
 ## Dependencies
 
 - **Blocks:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 

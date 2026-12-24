@@ -22,7 +22,7 @@ review_rows: paint blue rows with an eye checkbox in Live Preview, Reading view,
 ## Dependencies
 
 - **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -35,3 +35,15 @@ review_rows: paint blue rows with an eye checkbox in Live Preview, Reading view,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b16f41f`](https://github.com/bobs-org/bob-plugins/commit/b16f41f866f75202241792f8a96f4c3cdf29f687) | feat(ledger-tools): paint REVIEW rows blue and fit five badges on a line | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 2026-12-24 15:18:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15t.1.3][1] | Confirm the close | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md
+
+<!-- sase:referenced-by:end -->
