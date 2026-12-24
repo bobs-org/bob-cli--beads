@@ -21,7 +21,7 @@ review_rule: share the agent walk's waiting test, add plan.max_review, split the
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
@@ -35,3 +35,15 @@ review_rule: share the agent walk's waiting test, add plan.max_review, split the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0a33d12`](https://github.com/bobs-org/bob-cli/commit/0a33d1212e89eac2778f66fcaf0a55ea0921eeea) | feat(plan)!: split tasks waiting on Bryan out of PENDING into REVIEW | [bob-cli-15t.1.1](bob-cli-15t.1.1.md) | 2026-12-24 12:59:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15t.1.1][1] | confirm closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ review_notices: keep PENDING and REVIEW counts right in release and pause notice
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents

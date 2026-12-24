@@ -69,7 +69,7 @@ flowchart TD
     n0["bob-cli-15t: Add new \"needs review” Obsidian task status! [in_progress]"]
     n1["bob-cli-15t.1: Give returned agent work its own REVIEW lane [in_progress]"]
     n2["bob-cli-15t.1.1: Split REVIEW out of PENDING in bob [closed]"]
-    n3["bob-cli-15t.1.2: Add the REVIEW lane and badge to Obsidian [in_progress]"]
+    n3["bob-cli-15t.1.2: Add the REVIEW lane and badge to Obsidian [closed]"]
     n4["bob-cli-15t.1.3: Give REVIEW rows their look and fit the badge row [in_progress]"]
     n5["bob-cli-15t.1.4: Teach navigation notices and task cards about REVIEW [in_progress]"]
     n6["bob-cli-15t.1.5: Set the limit, check the live vault, and hand over the dashboard edit [in_progress]"]
@@ -93,7 +93,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-15t.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.1/README.md) | [bob-cli-15t.1.1](bob-cli-15t.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-15t.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md) | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-15t.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.2/README.md) | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-15t.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.3/README.md) | [bob-cli-15t.1.3](bob-cli-15t.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-15t.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md) | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-15t.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.5/README.md) | [bob-cli-15t.1.5](bob-cli-15t.1.5.md) | 0 |
@@ -104,6 +104,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0a33d12`](https://github.com/bobs-org/bob-cli/commit/0a33d1212e89eac2778f66fcaf0a55ea0921eeea) | feat(plan)!: split tasks waiting on Bryan out of PENDING into REVIEW | [bob-cli-15t.1.1](bob-cli-15t.1.1.md) | 2026-12-24 12:59:55 EST |
+| bob-plugins | [`bob-plugins@858d5ba`](https://github.com/bobs-org/bob-plugins/commit/858d5ba2e04bb8e09b11099f531dd01155a99e60) | feat(ledger-tools): give tasks waiting on Bryan a REVIEW lane | [bob-cli-15t.1.2](bob-cli-15t.1.2.md) | 2026-12-24 14:03:25 EST |
 
 <!-- sase:referenced-by:start -->
 

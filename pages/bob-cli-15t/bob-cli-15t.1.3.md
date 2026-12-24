@@ -13,7 +13,7 @@ review_rows: paint blue rows with an eye checkbox in Live Preview, Reading view,
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15t.1.5](bob-cli-15t.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
