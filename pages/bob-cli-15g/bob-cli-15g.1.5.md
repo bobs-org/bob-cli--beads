@@ -21,7 +21,7 @@ handoff: add bob gkeep sync, which files one armed task per quiet tagged note, e
 
 - **Depends on:** [bob-cli-15g.1.1](bob-cli-15g.1.1.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-15g.1.4](bob-cli-15g.1.4.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -34,3 +34,15 @@ handoff: add bob gkeep sync, which files one armed task per quiet tagged note, e
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d7ea369`](https://github.com/bobs-org/bob-cli/commit/d7ea369702826cdfbc7a7974fdfebf7bb865a1ef) | feat(gkeep): hand tagged Keep notes to agents | [bob-cli-15g.1.5](bob-cli-15g.1.5.md) | 2026-12-24 03:14:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.5][1] | Confirm it closed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md
+
+<!-- sase:referenced-by:end -->

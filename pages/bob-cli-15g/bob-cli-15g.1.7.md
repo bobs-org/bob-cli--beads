@@ -13,7 +13,7 @@ pull: group the pull output, archive launched notes without importing them, and 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15g.1.6](bob-cli-15g.1.6.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15g.1.8](bob-cli-15g.1.8.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

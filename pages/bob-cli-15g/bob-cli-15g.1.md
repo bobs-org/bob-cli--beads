@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/keep_notes_launch_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/keep_notes_launch_agents.md
 
@@ -38,7 +38,9 @@ A Google Keep note tagged `#sase #+project` becomes one Bob task that launches o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15g.1.3][1] | Need sibling phase state and notes | 1 |
+| read-by | [agent:bob-cli-15g.1.5][2] | Epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md
 
 <!-- sase:referenced-by:end -->
