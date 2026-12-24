@@ -20,7 +20,7 @@ marks: add the guarded title edit, the mark grammar, and the one function that s
 ## Dependencies
 
 - **Depends on:** [bob-cli-15g.1.5](bob-cli-15g.1.5.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15g.1.7](bob-cli-15g.1.7.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.7](bob-cli-15g.1.7.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -33,3 +33,15 @@ marks: add the guarded title edit, the mark grammar, and the one function that s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8866205`](https://github.com/bobs-org/bob-cli/commit/886620596c1d40372a407e224568918308aa6948) | feat(gkeep)!: show on each Keep title how far its note has got | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 2026-12-24 04:35:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md
+
+<!-- sase:referenced-by:end -->

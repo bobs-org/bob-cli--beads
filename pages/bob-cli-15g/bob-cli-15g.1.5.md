@@ -42,7 +42,9 @@ handoff: add bob gkeep sync, which files one armed task per quiet tagged note, e
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15g.1.5][1] | Confirm it closed | 3 |
+| read-by | [agent:bob-cli-15g.1.6][2] | See what the handoff phase left for marks | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md
 
 <!-- sase:referenced-by:end -->
