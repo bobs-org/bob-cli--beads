@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-15e
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-15e` · **Size:** large
 **Created:** 2026-12-23 18:15:49 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-15f][1] | Same TODO look, first built for the idle agenda; this task extends it to previews and the draft |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15f/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +61,21 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15e: Fix highlighting of TODO in the capture panel so it looks like it does in Obsidian! [open]"]
+    n0["bob-cli-15e: Fix highlighting of TODO in the capture panel so it looks like it does in Obsidian! [in_progress]"]
 ```
+
+## Dependencies
+
+- **Blocks:** [bob-cli-15f](../bob-cli-15f/README.md) ◇ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15e](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15e.md) | [bob-cli-15e](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`7aa60b5`](https://github.com/bobs-org/bob-cli/commit/7aa60b51ef87830f029bfc1970b8d518a714d707) | feat(capture): send task TODO marks with the agenda | [bob-cli-15e](README.md) | 2026-12-23 21:17:34 EST |
