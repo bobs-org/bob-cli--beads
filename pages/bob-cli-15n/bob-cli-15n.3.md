@@ -14,4 +14,10 @@ mac-paint: Consume both contracts in bob-mac-capture with shared styling, real B
 ## Dependencies
 
 - **Depends on:** [bob-cli-15n.1](bob-cli-15n.1.md) ◐ · ⧖ 2026-12-23
-- **Depends on:** [bob-cli-15n.2](bob-cli-15n.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [bob-cli-15n.2](bob-cli-15n.2.md) ✓ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.3/README.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 0 |

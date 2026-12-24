@@ -14,3 +14,9 @@ draft-marks: Add optional whole-input TODO marks from Bob's existing editor pars
 ## Dependencies
 
 - **Blocks:** [bob-cli-15n.3](bob-cli-15n.3.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15n.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.1/README.md) | [bob-cli-15n.1](bob-cli-15n.1.md) | 0 |

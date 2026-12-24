@@ -7,6 +7,18 @@
 **Created:** 2026-12-23 22:33:20 EST
 **Plan:** [202612/capture\_live\_todo\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_live_todo_marks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_live_todo_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_live_todo_marks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The draft and live preview match the idle agenda's TODO styling, each previewed task shows its own accurate count, and the Mac preview settles within 150 ms at p95 without changing editing or capture behavior.
@@ -15,9 +27,9 @@ The draft and live preview match the idle agenda's TODO styling, each previewed 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [bob-cli-15n.1](bob-cli-15n.1.md) | Map task TODOs to the exact draft in capture-parse | ◐ in_progress | medium | 2026-12-23 | 0 | 0 |
-| [bob-cli-15n.2](bob-cli-15n.2.md) | Mark new task rows and final task diffs in capture previews | ◐ in_progress | medium | 2026-12-23 | 0 | 0 |
-| [bob-cli-15n.3](bob-cli-15n.3.md) | Paint both surfaces in Mac Capture and verify the experience | ◐ in_progress | medium | 2026-12-23 | 0 | 0 |
+| [bob-cli-15n.1](bob-cli-15n.1.md) | Map task TODOs to the exact draft in capture-parse | ◐ in_progress | medium | 2026-12-23 | 1 | 0 |
+| [bob-cli-15n.2](bob-cli-15n.2.md) | Mark new task rows and final task diffs in capture previews | ✓ closed | medium | 2026-12-23 | 1 | 1 |
+| [bob-cli-15n.3](bob-cli-15n.3.md) | Paint both surfaces in Mac Capture and verify the experience | ◐ in_progress | medium | 2026-12-23 | 1 | 0 |
 
 ## Lineage
 
@@ -25,7 +37,7 @@ The draft and live preview match the idle agenda's TODO styling, each previewed 
 flowchart TD
     n0["bob-cli-15n: Show task TODOs as you type in Mac Capture [in_progress]"]
     n1["bob-cli-15n.1: Map task TODOs to the exact draft in capture-parse [in_progress]"]
-    n2["bob-cli-15n.2: Mark new task rows and final task diffs in capture previews [in_progress]"]
+    n2["bob-cli-15n.2: Mark new task rows and final task diffs in capture previews [closed]"]
     n3["bob-cli-15n.3: Paint both surfaces in Mac Capture and verify the experience [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -33,3 +45,18 @@ flowchart TD
     n1 -.-> n3
     n2 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15n.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.1/README.md) | [bob-cli-15n.1](bob-cli-15n.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-15n.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.2/README.md) | [bob-cli-15n.2](bob-cli-15n.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.3/README.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15n.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15n.land/README.md) | [bob-cli-15n](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3806235`](https://github.com/bobs-org/bob-cli/commit/380623569e3dcd7b8bbc17ef5e7f3f51e0c7b921) | feat(capture): mark unfinished TODOs in capture results | [bob-cli-15n.2](bob-cli-15n.2.md) | 2026-12-24 00:33:02 EST |
