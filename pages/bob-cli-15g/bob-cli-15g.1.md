@@ -7,6 +7,20 @@
 **Created:** 2026-12-23 21:07:30 EST
 **Plan:** [202612/keep\_notes\_launch\_agents.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/keep_notes_launch_agents.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/keep_notes_launch_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/keep_notes_launch_agents.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A Google Keep note tagged `#sase #+project` becomes one Bob task that launches one agent, the note's title shows what happened and when, and `bob gkeep pull` clears it without importing it again. `#+project` alone files a note in the right place.
@@ -16,3 +30,15 @@ A Google Keep note tagged `#sase #+project` becomes one Bob task that launches o
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.3][1] | Need sibling phase state and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md
+
+<!-- sase:referenced-by:end -->

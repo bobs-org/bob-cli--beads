@@ -19,7 +19,7 @@ tags: add one pure parser for the Keep tag group, resolve its project and machin
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15g.1.4](bob-cli-15g.1.4.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15g.1.4](bob-cli-15g.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -32,3 +32,15 @@ tags: add one pure parser for the Keep tag group, resolve its project and machin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b66363e`](https://github.com/bobs-org/bob-cli/commit/b66363e4bd0f47d507530b04d2d01852c3d36ac9) | feat(gkeep): show where a tagged Keep note will go | [bob-cli-15g.1.3](bob-cli-15g.1.3.md) | 2026-12-23 22:49:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.3/README.md
+
+<!-- sase:referenced-by:end -->
