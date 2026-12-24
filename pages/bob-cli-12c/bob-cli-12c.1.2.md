@@ -36,7 +36,7 @@ mac-ctrl-f: In bob-mac-capture, make Ctrl-F open Go To Tasks over any draft and 
 ## Dependencies
 
 - **Depends on:** [bob-cli-12c.1.1](bob-cli-12c.1.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [bob-cli-12c.1.3](bob-cli-12c.1.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-12c.1.3](bob-cli-12c.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
