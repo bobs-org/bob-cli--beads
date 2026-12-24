@@ -41,13 +41,14 @@ A Google Keep note tagged `#sase #+project` becomes one Bob task that launches o
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f4ceee3`](https://github.com/bobs-org/bob-cli/commit/f4ceee3f8ac4c2ac7bf0bcbf501779f10a5bd0fb) | test(task-todos): share the Keep route warning case with the plugins | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:06:54 EST |
+| bob-plugins | [`bob-plugins@da8191d`](https://github.com/bobs-org/bob-plugins/commit/da8191dede1b7c53e3c7bf4118a416a7f978ff4a) | fix(ledger-tools): stop counting TODOs in Bob's Keep route warnings | [bob-cli-15g.1](bob-cli-15g.1.md) | 2026-12-24 08:07:31 EST |
 
 <!-- sase:referenced-by:start -->
 
