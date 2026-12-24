@@ -88,7 +88,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md) | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md) | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.3/README.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md) | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md) | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 0 |
@@ -103,6 +103,7 @@ flowchart TD
 | bob-cli | [`b36229f`](https://github.com/bobs-org/bob-cli/commit/b36229fa84cfc25607d206bc4c95316ec3cc1619) | feat(records): let a root album file its records by root | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 2026-12-24 10:07:52 EST |
 | bob-cli | [`ee3c154`](https://github.com/bobs-org/bob-cli/commit/ee3c154d4df1735763af31717c8379becc2088f7) | feat(capture): file a complete answer on a bare question close | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 2026-12-24 10:37:30 EST |
 | bob-cli | [`29cfb2e`](https://github.com/bobs-org/bob-cli/commit/29cfb2e66cc4be3916c8efc90299c0c25cee7bc8) | feat(albums): walk, index, and count root-field albums by root | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 2026-12-24 11:40:36 EST |
+| bob-plugins | [`bob-plugins@100d55c`](https://github.com/bobs-org/bob-plugins/commit/100d55cdb018fc2a2f291397cbadfe1f928a5153) | feat(ledger-tools): edit, lock, and walk records by root | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 2026-12-24 12:29:54 EST |
 
 <!-- sase:referenced-by:start -->
 

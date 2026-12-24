@@ -42,7 +42,9 @@ root-kind: bob-cli. Add `values: root`, let a root album use either `area` or `r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15o.1.1][1] | Check for changes before closing | 2 |
+| read-by | [agent:bob-cli-15o.1.2][2] | See what phase 1 landed | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md
 
 <!-- sase:referenced-by:end -->

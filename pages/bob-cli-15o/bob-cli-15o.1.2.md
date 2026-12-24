@@ -35,3 +35,15 @@ root-views: bob-cli. Group the album walk and index by root, count records under
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`29cfb2e`](https://github.com/bobs-org/bob-cli/commit/29cfb2e66cc4be3916c8efc90299c0c25cee7bc8) | feat(albums): walk, index, and count root-field albums by root | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 2026-12-24 11:40:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15o.1.2][1] | Confirm the close landed | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md
+
+<!-- sase:referenced-by:end -->

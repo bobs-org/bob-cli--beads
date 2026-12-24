@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/question_root_field.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/question_root_field.md
 
@@ -37,8 +37,10 @@ Closing an answered question files its record under the task's root area or proj
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-15o.1.4][1] | Parent epic context for phase bare-close | 1 |
+| read-by | [agent:bob-cli-15o.1.2][1] | Epic notes | 1 |
+| read-by | [agent:bob-cli-15o.1.4][2] | Parent epic context for phase bare-close | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md
 
 <!-- sase:referenced-by:end -->
