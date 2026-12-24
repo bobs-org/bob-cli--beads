@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15g.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.6/README.md) | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.7/README.md) | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md) | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 1 |
-| [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.9/README.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-15g.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15g.1.9.md) | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 1 |
 | [bbugyi200.athena.bob-cli-15g.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.land/README.md) | [bob-cli-15g.1](bob-cli-15g.1.md) | 0 |
 
 ## Commits
@@ -122,6 +122,7 @@ flowchart TD
 | bob-cli | [`8866205`](https://github.com/bobs-org/bob-cli/commit/886620596c1d40372a407e224568918308aa6948) | feat(gkeep)!: show on each Keep title how far its note has got | [bob-cli-15g.1.6](bob-cli-15g.1.6.md) | 2026-12-24 04:35:57 EST |
 | bob-cli | [`4d991f3`](https://github.com/bobs-org/bob-cli/commit/4d991f3b2b8db98637b84d1e43dff5ff70e1daf8) | feat(gkeep)!: clear launched Keep notes without importing them | [bob-cli-15g.1.7](bob-cli-15g.1.7.md) | 2026-12-24 06:20:34 EST |
 | bob-cli | [`f354f4a`](https://github.com/bobs-org/bob-cli/commit/f354f4a1e5e3b8683892fdca67784612b07c38dc) | fix(vault-sync): settle Keep import records that two machines finished | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 2026-12-24 07:03:58 EST |
+| chezmoi | [`chezmoi@85af446`](https://github.com/bbugyi200/dotfiles/commit/85af4462c2aeb1124b3b7e6a2beb0a7c0568fff2) | feat(bob): install the Google Keep agent job, switched off | [bob-cli-15g.1.9](bob-cli-15g.1.9.md) | 2026-12-24 07:23:05 EST |
 
 <!-- sase:referenced-by:start -->
 

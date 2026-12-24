@@ -35,3 +35,15 @@ drill: run the whole flow against a stateful fake Keep on two hosts with a crash
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f354f4a`](https://github.com/bobs-org/bob-cli/commit/f354f4a1e5e3b8683892fdca67784612b07c38dc) | fix(vault-sync): settle Keep import records that two machines finished | [bob-cli-15g.1.8](bob-cli-15g.1.8.md) | 2026-12-24 07:03:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15g.1.8][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15g.1.8/README.md
+
+<!-- sase:referenced-by:end -->
