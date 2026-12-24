@@ -34,3 +34,15 @@ root-kind: bob-cli. Add `values: root`, let a root album use either `area` or `r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b36229f`](https://github.com/bobs-org/bob-cli/commit/b36229fa84cfc25607d206bc4c95316ec3cc1619) | feat(records): let a root album file its records by root | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 2026-12-24 10:07:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15o.1.1][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md
+
+<!-- sase:referenced-by:end -->
