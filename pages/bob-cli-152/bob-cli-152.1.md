@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/transfer_tasks_into_notes_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/transfer_tasks_into_notes_1.md
 
@@ -41,10 +41,12 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:bob-cli-152.1.2][2] | Need the epic context and notes | 1 |
 | read-by | [agent:bob-cli-152.1.3][3] | Epic notes | 1 |
 | read-by | [agent:bob-cli-152.1.4][4] | Epic notes and decisions | 1 |
+| read-by | [agent:bob-cli-152.1.5][5] | Need the parent epic's notes and phase status | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -62,7 +62,7 @@ flowchart TD
     n4["bob-cli-152.1.3: Merge tasks into records and prose sections [closed]"]
     n5["bob-cli-152.1.4: Merge tasks into notebooks [closed]"]
     n6["bob-cli-152.1.5: Accept the new destinations after `&gt;` [closed]"]
-    n7["bob-cli-152.1.6: Completion rows that say what will happen [in_progress]"]
+    n7["bob-cli-152.1.6: Completion rows that say what will happen [closed]"]
     n8["bob-cli-152.1.7: Mac cards and pickers for note destinations [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -90,7 +90,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-152.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | [bob-cli-152.1.3](bob-cli-152.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-152.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md) | [bob-cli-152.1.4](bob-cli-152.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-152.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md) | [bob-cli-152.1.5](bob-cli-152.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-152.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md) | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-152.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.6/README.md) | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-152.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.7/README.md) | [bob-cli-152.1.7](bob-cli-152.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-152.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | [bob-cli-152.1](bob-cli-152.1.md) | 0 |
 
@@ -103,6 +103,7 @@ flowchart TD
 | bob-cli | [`12bc8bb`](https://github.com/bobs-org/bob-cli/commit/12bc8bb5aaa78bb0f9b14b64c8bed1b8c7717810) | fix(capture)!: treat every \`\>\` line as a transfer | [bob-cli-152.1.1](bob-cli-152.1.1.md) | 2026-12-23 22:55:07 EST |
 | bob-cli | [`78cb170`](https://github.com/bobs-org/bob-cli/commit/78cb17087f233dede31eb50bb76c2d1c6efc4ad0) | feat(task-merge)!: merge tasks into notebooks | [bob-cli-152.1.4](bob-cli-152.1.4.md) | 2026-12-23 23:19:21 EST |
 | bob-cli | [`2a46f56`](https://github.com/bobs-org/bob-cli/commit/2a46f5689a65c582ddfb79994c0bc879eeac2852) | feat(capture)!: merge tasks into records, notebooks, and prose with \`\>\` | [bob-cli-152.1.5](bob-cli-152.1.5.md) | 2026-12-24 04:33:26 EST |
+| bob-cli | [`72f190e`](https://github.com/bobs-org/bob-cli/commit/72f190ee6feca7acd74a15add30b579607f97456) | feat(capture): say in each \`\>\` completion row what choosing it will do | [bob-cli-152.1.6](bob-cli-152.1.6.md) | 2026-12-24 07:49:52 EST |
 
 <!-- sase:referenced-by:start -->
 

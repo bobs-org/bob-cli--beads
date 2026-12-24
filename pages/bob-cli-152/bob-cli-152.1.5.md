@@ -27,7 +27,7 @@ capture: bob-cli feat(capture) parsing `@album/record`, notebook, and prose dest
 
 - **Depends on:** [bob-cli-152.1.1](bob-cli-152.1.1.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-152.1.4](bob-cli-152.1.4.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-152.1.6](bob-cli-152.1.6.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-152.1.7](bob-cli-152.1.7.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
@@ -41,3 +41,15 @@ capture: bob-cli feat(capture) parsing `@album/record`, notebook, and prose dest
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2a46f56`](https://github.com/bobs-org/bob-cli/commit/2a46f5689a65c582ddfb79994c0bc879eeac2852) | feat(capture)!: merge tasks into records, notebooks, and prose with \`\>\` | [bob-cli-152.1.5](bob-cli-152.1.5.md) | 2026-12-24 04:33:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-152.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md
+
+<!-- sase:referenced-by:end -->

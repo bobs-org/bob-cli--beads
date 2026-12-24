@@ -47,7 +47,9 @@ notebooks: bob-cli feat(task-merge) adding notebook top-level, section, and note
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-152.1.4][1] | Check for changes and notes before the final gate | 3 |
+| read-by | [agent:bob-cli-152.1.5][2] | Need what the notebook merge phase landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.5/README.md
 
 <!-- sase:referenced-by:end -->
