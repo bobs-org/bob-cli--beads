@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-15x
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15x.plan` · **Size:** large
-**Created:** 2026-12-24 12:23:49 EST
+**Created:** 2026-12-24 12:23:49 EST · **Closed:** 2026-12-24 18:25:44 EST
 
 ## Bob Task
 
@@ -58,6 +58,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/b3/b3c88c45afb26f1756dd4caafbbf5023bb7fc7c82d7d0457b2c087bca34f8fe4.png)
 [image-2.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/e3/e34e6b27bec08ae0a9ac2746d4c981a76999f320f7f82985ec72a5471265c93e.png)
 
+[2026-12-24T23:25:44Z · research.bob-cli-15x.plan--code] Closed by explicit `sase stitch create -B close` after create_commit landed bc3e99733 ("feat(gkeep)!: start agents from Keep notes with ## instead of #sase"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-15x` if more work remains.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/b3/b3c88c45afb26f1756dd4caafbbf5023bb7fc7c82d7d0457b2c087bca34f8fe4.png) · image/png · 1196×486 · 48.6074 KiB
@@ -69,20 +71,21 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15x: Use `##` instead of `#sase` to trigger agent launches for Google Keep notes and allow it anywhere! [in_progress]"]
+    n0["bob-cli-15x: Use `##` instead of `#sase` to trigger agent launches for Google Keep notes and allow it anywhere! [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.research.bob-cli-15x.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md) | [bob-cli-15x](README.md) | 1 |
+| [bbugyi200.apollo.research.bob-cli-15x.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md) | [bob-cli-15x](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bc3e997`](https://github.com/bobs-org/bob-cli/commit/bc3e99733abc022a03de169a2116102f63e43963) | feat(gkeep)!: start agents from Keep notes with ## instead of #sase | [bob-cli-15x](README.md) | 2026-12-24 18:25:15 EST |
+| chezmoi | [`chezmoi@8f0895b`](https://github.com/bbugyi200/dotfiles/commit/8f0895b3b074ca7a8d431142f897cbf38fe71e62) | docs(bob): name ## as the Keep agent tag in the gkeep.sync comment | [bob-cli-15x](README.md) | 2026-12-24 18:33:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -95,11 +98,13 @@ flowchart TD
 | read-by | [agent:research.bob-cli-15x.final][3] | Research source task | 1 |
 | read-by | [agent:research.bob-cli-15x.gem][4] | Inspect bead bob-cli-15x details, attachments, and instructions for research | 1 |
 | read-by | [agent:research.bob-cli-15x.grk][5] | Load the Google Keep ## launch task, feedback, and instructions | 1 |
+| read-by | [agent:research.bob-cli-15x.plan--code][6] | Record the return on the sponsoring bead | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.cdx/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.cld/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.final/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.gem/README.md
 [5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-15x.grk/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md
 
 <!-- sase:referenced-by:end -->
