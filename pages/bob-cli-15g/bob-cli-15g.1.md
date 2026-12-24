@@ -1,0 +1,12 @@
+# Bead: bob-cli-15g.1 — Launch SASE agents from Google Keep notes
+
+[Bead Pages](../README.md) / [bob-cli-15g](README.md) / bob-cli-15g.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-15g.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-15g.plan.md) · **Assignee:** `bob-cli-15g.1.land`
+**Created:** 2026-12-23 21:07:30 EST
+**Plan:** [202612/keep\_notes\_launch\_agents.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/keep_notes_launch_agents.md)
+
+## Description
+
+A Google Keep note tagged `#sase #+project` becomes one Bob task that launches one agent, the note's title shows what happened and when, and `bob gkeep pull` clears it without importing it again. `#+project` alone files a note in the right place.

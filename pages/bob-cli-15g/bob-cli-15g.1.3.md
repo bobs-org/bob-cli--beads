@@ -1,0 +1,16 @@
+# Bead: bob-cli-15g.1.3 — Read the tags and show where each note will go
+
+[Bead Pages](../README.md) / [bob-cli-15g.1](bob-cli-15g.1.md) / bob-cli-15g.1.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-15g.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-15g.plan.md) · **Assignee:** `bob-cli-15g.1.3` · **Size:** medium
+**Created:** 2026-12-23 21:07:32 EST
+**Plan:** [202612/keep\_notes\_launch\_agents.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/keep_notes_launch_agents.md)
+
+## Description
+
+tags: add one pure parser for the Keep tag group, resolve its project and machine, and show the destination or the problem in bob gkeep list.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-15g.1.4](bob-cli-15g.1.4.md) ◐ · ⧖ 2026-12-23
