@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ctrl_f_go_to.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ctrl_f_go_to.md
 
@@ -37,12 +37,16 @@ Ctrl-F searches tasks from any capture draft, a second Ctrl-F flips to notes and
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.bob-cli-13a.cdx][1] | Verify original CI changes, earlier test failures, and conflicts without relying on swarm reports | 3 |
-| read-by | [agent:research.bob-cli-13a.cld][2] | Reconstruct Mac CI waits for bob-cli-13a | 1 |
-| read-by | [agent:research.bob-cli-13a.gem][3] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
+| read-by | [agent:bob-cli-13b.land][1] | Check ownership and duplicates for bob-cli-13b child proposals and CI waits | 1 |
+| read-by | [agent:bob-cli-13m.1.land][2] | Check whether this epic already owns the flaky copy-sequence test | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][3] | Verify original CI changes, earlier test failures, and conflicts without relying on swarm reports | 3 |
+| read-by | [agent:research.bob-cli-13a.cld][4] | Reconstruct Mac CI waits for bob-cli-13a | 1 |
+| read-by | [agent:research.bob-cli-13a.gem][5] | Investigate macOS CI waiting times for bob-cli-13a | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

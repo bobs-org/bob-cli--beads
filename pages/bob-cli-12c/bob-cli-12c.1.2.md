@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-12c.1](bob-cli-12c.1.md) / bob-cli-12c.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-12c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.md) · **Assignee:** `bob-cli-12c.1.2` · **Size:** medium
-**Created:** 2026-12-21 22:15:48 EST
+**Created:** 2026-12-21 22:15:48 EST · **Closed:** 2026-12-23 06:58:10 EST
 **Plan:** [202612/ctrl\_f\_go\_to.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/ctrl_f_go_to.md)
 
 ## Description
@@ -31,6 +31,8 @@ mac-ctrl-f: In bob-mac-capture, make Ctrl-F open Go To Tasks over any draft and 
 
 [2026-12-23T10:03:22Z · bob-cli-12c.1.2--b] The macOS gate passed on the merged tree: run 51274361308 (snapshot e9797f4a, base 300d4f81) was green in macos and scripts. Upstream then gained three commits. bd57442b (Ctrl-A and Ctrl-E wrap around the draft) and 16adfdce (client and state for saving snippets) share docs/keyboard.md, CapturePanelController.swift and BobMacCaptureTests.swift with this change; 9bd9fdb9 (the gate reuses rebased checks) shares no file. All three merged without conflicts, the changed lines of this change are identical, and none touches Go To code or key routing. On the tree with the first two, 3,910 Linux core tests (2 skipped), format, scripts, docs and 1,320 app tests on the Mac (9 expected image-rendering skips) had no failures. On the tree with all three, the script tests passed and Scripts/macos-ci-check exited 0: it proved that a conflict-free rebase of the green snapshot gives exactly these files. The combined files have not run on macOS CI yet, so the change is being landed and the landed commit's own macOS run is being watched. This bead stays open until that run is green.
 
+[2026-12-23T11:58:10Z · bob-cli-12c.1.2--d] Landed and verified. bob-mac-capture commit 1171adc6222c13975729d528862e41978ddf0558 ("feat(capture)!: open Go To with Control-F over the untouched draft") is on origin/master, and its own macOS run is green in macos and scripts on that exact SHA: https://github.com/bobs-org/bob-mac-capture/actions/runs/51304997820 (attempt 3). Build, test (1/2), test (2/2), Swift format lint, bundle, signature, launch smoke test and reinstall all passed. In attempts 1 and 2 GitHub never found a Mac for the macos job, so no step ran and nothing failed. This was the first macOS CI run of the combined files. Before landing, gate run 51274361308 was green on base 300d4f81; note 8 has the other checks: 3,910 Linux core tests, 1,320 app tests on the Mac, format, scripts and docs. sase bead epic-symbols lists nothing for this phase. Still open as proposed follow-ups: the flaky tests in notes 1 and 3. Note 2 needs none (fixed upstream, see note 5).
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-12c.1.1](bob-cli-12c.1.1.md) ✓ · ⧖ 2026-12-21
@@ -54,12 +56,20 @@ mac-ctrl-f: In bob-mac-capture, make Ctrl-F open Go To Tasks over any draft and 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.bob-cli-13a.cdx][1] | Determine reasons for repeated Mac checks and the sampling window | 1 |
-| read-by | [agent:research.bob-cli-13a.cld][2] | Reconstruct Mac CI waits for bob-cli-13a | 2 |
-| read-by | [agent:research.bob-cli-13a.gem][3] | Investigate macOS CI waiting times for bob-cli-13a | 2 |
+| read-by | [agent:bob-cli-12c.1.2--b][1] | Confirm the note was stored | 2 |
+| read-by | [agent:bob-cli-13b.4--1][2] | Check whether its flaky alias-tip note covers the test that failed on Intel | 1 |
+| read-by | [agent:bob-cli-13b.land][3] | Attribute precommit counts, stops and landed waits for the approved bob-cli-13b comparison | 1 |
+| read-by | [agent:bob-cli-13m.1.land][4] | See prior mentions of the flaky copy-sequence test | 1 |
+| read-by | [agent:research.bob-cli-13a.cdx][5] | Determine reasons for repeated Mac checks and the sampling window | 1 |
+| read-by | [agent:research.bob-cli-13a.cld][6] | Reconstruct Mac CI waits for bob-cli-13a | 2 |
+| read-by | [agent:research.bob-cli-13a.gem][7] | Investigate macOS CI waiting times for bob-cli-13a | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-13b.4.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13b.land/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-13m.1.land/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cdx/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.cld/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-13a.gem/README.md
 
 <!-- sase:referenced-by:end -->

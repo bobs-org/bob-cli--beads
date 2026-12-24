@@ -43,7 +43,7 @@ flowchart TD
     n0["bob-cli-12c: Replace `/` trigger for task search in capture panel with `&lt;ctrl-f&gt;`! [in_progress]"]
     n1["bob-cli-12c.1: Ctrl-F Go To search and one-meaning slash and backslash aliases [in_progress]"]
     n2["bob-cli-12c.1.1: Serve Go To rows through an explicit capture-complete flag [closed]"]
-    n3["bob-cli-12c.1.2: Open Go To with Ctrl-F over the untouched draft [in_progress]"]
+    n3["bob-cli-12c.1.2: Open Go To with Ctrl-F over the untouched draft [closed]"]
     n4["bob-cli-12c.1.3: Make slash always hash and backslash always percent [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -60,7 +60,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-12c](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.md) | [bob-cli-12c](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-12c.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-12c.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.2.md) | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.3/README.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-12c.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-12c.1.3.md) | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-12c.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-12c.1.land/README.md) | [bob-cli-12c.1](bob-cli-12c.1.md) | 0 |
 
 ## Commits
@@ -69,3 +69,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`59e2e98`](https://github.com/bobs-org/bob-cli/commit/59e2e985031e0717b390ae510bb6ad67f7b2b253) | feat(capture-complete): search the Go To rows with -g/--goto | [bob-cli-12c.1.1](bob-cli-12c.1.1.md) | 2026-12-21 23:01:54 EST |
 | bob-mac-capture | [`bob-mac-capture@1171adc`](https://github.com/bobs-org/bob-mac-capture/commit/1171adc6222c13975729d528862e41978ddf0558) | feat(capture)!: open Go To with Control-F over the untouched draft | [bob-cli-12c.1.2](bob-cli-12c.1.2.md) | 2026-12-23 05:04:51 EST |
+| bob-cli | [`ee4d21a`](https://github.com/bobs-org/bob-cli/commit/ee4d21a071ea2c8e735dbe9dedd5289951509cf3) | feat(capture)!: make slash always type hash and backslash always type percent | [bob-cli-12c.1.3](bob-cli-12c.1.3.md) | 2026-12-23 20:14:24 EST |

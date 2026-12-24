@@ -21,7 +21,7 @@ goto-flag: Add `bob capture-complete -g/--goto tasks|notes` in bob-cli. It serve
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-12c.1.2](bob-cli-12c.1.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [bob-cli-12c.1.2](bob-cli-12c.1.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
