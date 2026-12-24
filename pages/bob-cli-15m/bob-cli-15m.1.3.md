@@ -32,7 +32,13 @@ mirror: teach Bob Ledger Tools the new event, rules, and vectors, add api.relati
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md) | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md) | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ff75915`](https://github.com/bobs-org/bob-plugins/commit/ff75915a003635651e7c26f4ca7f83ceda6532b3) | feat(ledger-tools): say what a relation label means on hover | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 2026-12-24 02:49:52 EST |
 
 <!-- sase:referenced-by:start -->
 

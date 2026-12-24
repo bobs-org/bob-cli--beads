@@ -43,3 +43,15 @@ Bench (athena, 40 interleaved runs, p95 before -> after): label menu 56.8 -> 44.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a348962`](https://github.com/bobs-org/bob-cli/commit/a34896292b41d0d81e4152ff3fa01350a503293b) | feat(relations): show label descriptions in capture and warn without one | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 2026-12-24 05:29:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15m.1.2][1] | Check for changes and existing notes before adding phase notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.2/README.md
+
+<!-- sase:referenced-by:end -->
