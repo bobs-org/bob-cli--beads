@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15m.plan` · **Size:** large
 **Created:** 2026-12-23 22:02:04 EST
 
 ## Bob Task
@@ -43,5 +43,63 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15m: Start requiring that all task relation labels have a description! [open]"]
+    n0["bob-cli-15m: Start requiring that all task relation labels have a description! [in_progress]"]
+    n1["bob-cli-15m.1: Relation labels that explain themselves [in_progress]"]
+    n2["bob-cli-15m.1.1: Label sentences in the journal, the CLI, and the shared vectors [closed]"]
+    n3["bob-cli-15m.1.2: Descriptions and the ask flag on the capture lanes [in_progress]"]
+    n4["bob-cli-15m.1.3: Obsidian label mirror, write API, and hover text [in_progress]"]
+    n5["bob-cli-15m.1.4: Obsidian label stage, naming question, and manager [in_progress]"]
+    n6["bob-cli-15m.1.5: Mac relation card rows, naming question, and hover text [in_progress]"]
+    n7["bob-cli-15m.1.6: Write the 11 sentences to the live journal [in_progress]"]
+    n8["bob-cli-15m.1.7: Refuse new undescribed labels, then record the rule [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n6
+    n4 -.-> n5
+    n5 -.-> n7
+    n6 -.-> n7
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.1/README.md) | [bob-cli-15m.1.1](bob-cli-15m.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15m.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.2/README.md) | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md) | [bob-cli-15m.1.3](bob-cli-15m.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.5/README.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.land/README.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`abfa8a9`](https://github.com/bobs-org/bob-cli/commit/abfa8a940a7aea57f7208d0aa44240be59b019d9) | feat(relations): give relation labels a one-sentence description | [bob-cli-15m.1.1](bob-cli-15m.1.1.md) | 2026-12-24 01:59:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-15m.cld][1] | Read the task brief for relation label descriptions | 1 |
+| read-by | [agent:research.bob-cli-15m.gem][2] | Read full bead metadata and context for task relation label descriptions research | 1 |
+| read-by | [agent:research.bob-cli-15m.grk][3] | Read the relation-label description task before designing it | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15m.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15m.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15m.grk/README.md
+
+<!-- sase:referenced-by:end -->

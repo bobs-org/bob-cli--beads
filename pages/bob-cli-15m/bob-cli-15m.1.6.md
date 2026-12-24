@@ -16,3 +16,9 @@ backfill: confirm every machine runs a bob that knows the new event, write the a
 - **Depends on:** [bob-cli-15m.1.4](bob-cli-15m.1.4.md) ◐ · ⧖ 2026-12-23
 - **Depends on:** [bob-cli-15m.1.5](bob-cli-15m.1.5.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.7](bob-cli-15m.1.7.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |

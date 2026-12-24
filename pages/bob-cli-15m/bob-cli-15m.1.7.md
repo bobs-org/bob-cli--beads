@@ -14,3 +14,9 @@ enforce: turn the new-label warning into the relation_label_undescribed refusal 
 ## Dependencies
 
 - **Depends on:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 0 |

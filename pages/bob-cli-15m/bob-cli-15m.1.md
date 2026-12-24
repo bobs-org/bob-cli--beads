@@ -7,6 +7,24 @@
 **Created:** 2026-12-23 23:46:40 EST
 **Plan:** [202612/described\_relation\_labels.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_relation_labels.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/described_relation_labels.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/described_relation_labels.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every reusable task relation label carries one short sentence saying what it means. bob asks for that sentence before a new label's first use, and the capture panel, Obsidian, and the CLI show it wherever a label is picked or read.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.land/README.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 0 |

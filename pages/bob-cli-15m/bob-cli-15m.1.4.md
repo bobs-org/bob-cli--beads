@@ -15,3 +15,9 @@ stage: give the Obsidian label stage two-line rows and the naming question, show
 
 - **Depends on:** [bob-cli-15m.1.3](bob-cli-15m.1.3.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 0 |

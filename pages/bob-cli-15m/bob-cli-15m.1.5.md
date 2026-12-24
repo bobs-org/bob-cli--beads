@@ -15,3 +15,9 @@ mac: give the Mac relation card 48-point two-line rows and the naming question, 
 
 - **Depends on:** [bob-cli-15m.1.2](bob-cli-15m.1.2.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.5/README.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 0 |
