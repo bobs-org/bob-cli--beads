@@ -7,6 +7,18 @@
 **Created:** 2026-12-24 10:29:27 EST
 **Plan:** [202612/live\_todo\_preview\_latency\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/live_todo_preview_latency_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/live_todo_preview_latency_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/live_todo_preview_latency_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Mac Capture paints only the current draft's TODOs and settles new and edited task previews within 150 ms at p95, including large notes, with unchanged task counts, editing and capture behavior.

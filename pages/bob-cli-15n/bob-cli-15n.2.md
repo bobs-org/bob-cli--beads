@@ -31,7 +31,7 @@ Two differences from the plan's commands. The example ran without %o:agent, beca
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15n.3](bob-cli-15n.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15n.3](bob-cli-15n.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

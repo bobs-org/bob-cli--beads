@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-15n](README.md) / bob-cli-15n.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-15e.w0--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15e.w0.md) · **Assignee:** `bob-cli-15n.3` · **Size:** medium
-**Created:** 2026-12-23 22:33:21 EST
+**Created:** 2026-12-23 22:33:21 EST · **Closed:** 2026-12-24 08:11:16 EST
 **Plan:** [202612/capture\_live\_todo\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_live_todo_marks.md)
 
 ## Description
@@ -23,6 +23,12 @@ VERDICT. New tasks meet the 150 ms p95 on a quiet Mac with almost no headroom, i
 
 [2026-12-24T13:06:47Z · bob-cli-15n.3--1] PROPOSED FOLLOW-UP: Check the task diff card in Increase Contrast — in the CI renders live-todo-{note,long,closed}-minimum-contrast-{light,dark}.png the list dashes, backticks and ** marks in the diff card almost vanish, while they read fine in standard contrast. They use NSColor.tertiaryLabelColor (BlockDiffCard.tokenColor), which this phase did not change. Not confirmed on a real screen: the tests force contrast through a private SwiftUI environment value, so first look at the card on a Mac with Increase Contrast on.
 
+[2026-12-24T13:11:16Z · bob-cli-15n.3--2] Landed in bob-mac-capture as 97f43478e2aac65d7aef817a74580a1e5c34f82f, "feat(capture): paint task TODOs in the draft and its preview".
+CI. Pre-landing macOS run 51579217889 was green on tree 55bbd97c2997f494348b865aa15802660f823d78, byte-identical to the committed working tree. Scripts/macos-ci-check --landed exited 0 for 97f43478 by matching that same tree to that run. It matched files only: the landed commit's bundle stamp is still checked by master CI run 51591436025, whose macos job was queued (scripts job green) when this bead closed.
+TESTS. Portable tests: 4,040 run, 0 failures, 2 skipped. check-scripts and docs-check pass.
+TIMINGS (note 1). New tasks p95 145 ms on a quiet Mac against 140 before (186 against 153 over all runs). 335-line notes 358 against 307, so edits to existing tasks miss 150 ms on the base too (PROPOSED FOLLOW-UP, note 2).
+VISUAL REVIEW. All 42 live-todo renders from run 51579217889 were reviewed in light, dark and increased contrast beside the agenda renders. The square ticks on the warning pill ring in those renders are an artifact of the cacheDisplay snapshot; a CARenderer drawing on the Mac gives a clean ring. The faint dashes in the diff card under increased contrast are a second PROPOSED FOLLOW-UP (note 3), from color code this phase did not change and not confirmed on a real screen.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-15n.1](bob-cli-15n.1.md) ✓ · ⧖ 2026-12-23
@@ -32,10 +38,16 @@ VERDICT. New tasks meet the 150 ms p95 on a quiet Mac with almost no headroom, i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-15n.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md) | [bob-cli-15n.3](bob-cli-15n.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@97f4347`](https://github.com/bobs-org/bob-mac-capture/commit/97f43478e2aac65d7aef817a74580a1e5c34f82f) | feat(capture): paint task TODOs in the draft and its preview | [bob-cli-15n.3](bob-cli-15n.3.md) | 2026-12-24 08:07:47 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15n.3--1][1] | Resume the phase after macOS CI: confirm scope, notes and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.3.md
+
+<!-- sase:referenced-by:end -->

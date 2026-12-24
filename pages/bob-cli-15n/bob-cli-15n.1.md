@@ -29,7 +29,7 @@ Deviations: the bench got a private cache holding only the live themes, relation
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-15n.3](bob-cli-15n.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15n.3](bob-cli-15n.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
