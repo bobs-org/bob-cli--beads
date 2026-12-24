@@ -15,7 +15,7 @@ review_rollout: set max_review to 8 in chezmoi, check live counts read-only, and
 
 - **Depends on:** [bob-cli-15t.1.1](bob-cli-15t.1.1.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [bob-cli-15t.1.2](bob-cli-15t.1.2.md) ✓ · ⧖ 2026-12-24
-- **Depends on:** [bob-cli-15t.1.3](bob-cli-15t.1.3.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [bob-cli-15t.1.3](bob-cli-15t.1.3.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [bob-cli-15t.1.4](bob-cli-15t.1.4.md) ✓ · ⧖ 2026-12-24
 
 ## Agents

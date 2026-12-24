@@ -37,3 +37,15 @@ review_notices: keep PENDING and REVIEW counts right in release and pause notice
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b5b60dc`](https://github.com/bobs-org/bob-plugins/commit/b5b60dc40a97a5dcfdb0bbed95408d0cd76b3a51) | feat(nav): count returned tasks in REVIEW in lane notices | [bob-cli-15t.1.4](bob-cli-15t.1.4.md) | 2026-12-24 15:07:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15t.1.4][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-15t.1.4/README.md
+
+<!-- sase:referenced-by:end -->
