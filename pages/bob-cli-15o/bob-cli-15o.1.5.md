@@ -47,7 +47,9 @@ root-filing: bob-cli. Replace topics with the task's root parent in the form, th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15o.1.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-15o.1.6][2] | See what the previous phase delivered | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md
 
 <!-- sase:referenced-by:end -->

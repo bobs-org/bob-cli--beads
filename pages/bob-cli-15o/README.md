@@ -88,11 +88,11 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md) | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md) | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 1 |
+| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-15o.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md) | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md) | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.7/README.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.7.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.8/README.md) | [bob-cli-15o.1.8](bob-cli-15o.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.land/README.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 0 |
 
@@ -103,9 +103,8 @@ flowchart TD
 | bob-cli | [`b36229f`](https://github.com/bobs-org/bob-cli/commit/b36229fa84cfc25607d206bc4c95316ec3cc1619) | feat(records): let a root album file its records by root | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 2026-12-24 10:07:52 EST |
 | bob-cli | [`ee3c154`](https://github.com/bobs-org/bob-cli/commit/ee3c154d4df1735763af31717c8379becc2088f7) | feat(capture): file a complete answer on a bare question close | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 2026-12-24 10:37:30 EST |
 | bob-cli | [`29cfb2e`](https://github.com/bobs-org/bob-cli/commit/29cfb2e66cc4be3916c8efc90299c0c25cee7bc8) | feat(albums): walk, index, and count root-field albums by root | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 2026-12-24 11:40:36 EST |
-| bob-plugins | [`bob-plugins@100d55c`](https://github.com/bobs-org/bob-plugins/commit/100d55cdb018fc2a2f291397cbadfe1f928a5153) | feat(ledger-tools): edit, lock, and walk records by root | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 2026-12-24 12:29:54 EST |
 | bob-cli | [`5284715`](https://github.com/bobs-org/bob-cli/commit/5284715ec467409d8c5fb539351c567f86afd1a8) | feat(questions)!: file answers under their task's root | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 2026-12-24 14:59:05 EST |
-| bob-plugins | [`bob-plugins@074396e`](https://github.com/bobs-org/bob-plugins/commit/074396e4fd7772c26fc9d99e415100954a1b9dfc) | feat(ledger-tools): file answers by root on the Answer Card | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 2026-12-24 15:22:16 EST |
+| bob-mac-capture | [`bob-mac-capture@2e5fd29`](https://github.com/bobs-org/bob-mac-capture/commit/2e5fd2913682c088d020a103626f2d2a1d6b23fd) | feat(capture)!: preview the root an answer files under, and guard Return | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 2026-12-24 16:10:27 EST |
 
 <!-- sase:referenced-by:start -->
 

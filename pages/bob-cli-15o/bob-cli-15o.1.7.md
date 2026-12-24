@@ -19,6 +19,8 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 
 [2026-12-24T20:20:56Z · bob-cli-15o.1.7] PROPOSED FOLLOW-UP: decide whether a preview needs a minimum time on screen before Return files an unread answer — the plan says a Return pressed while the preview is on screen files at once, and previews now settle in about 50-150 ms, so a Return pressed just after the last key can still file an answer nobody had time to read. Implemented as planned; this is a product choice for Bryan.
 
+[2026-12-24T21:09:47Z · bob-cli-15o.1.7--1] macOS CI is green on the uncommitted files (run 51661521376: Build, both test shards, lint, bundle, launch, install). The 11 new tests passed there. The capture-question renders were checked in light and dark. The change lands with this turn; the bead closes once Scripts/macos-ci-check --landed is green.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
@@ -28,7 +30,13 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.7/README.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.7.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@2e5fd29`](https://github.com/bobs-org/bob-mac-capture/commit/2e5fd2913682c088d020a103626f2d2a1d6b23fd) | feat(capture)!: preview the root an answer files under, and guard Return | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 2026-12-24 16:10:27 EST |
 
 <!-- sase:referenced-by:start -->
 
