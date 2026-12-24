@@ -50,10 +50,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-15l](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-15l.md) | [bob-cli-15l](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-15l](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-15l.md) | [bob-cli-15l](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5263760`](https://github.com/bobs-org/bob-cli/commit/52637604ce7e336ab512823d35f1968d76b3cc2d) | docs(task-relations): document the "obsoleted by" cancel label | [bob-cli-15l](README.md) | 2026-12-23 21:52:06 EST |
+| chezmoi | [`chezmoi@c8173f1`](https://github.com/bbugyi200/dotfiles/commit/c8173f127e1e2c7eda6c480db67084c24e2ffab0) | feat(bob): add the "obsoleted by" relation label | [bob-cli-15l](README.md) | 2026-12-23 21:53:33 EST |
