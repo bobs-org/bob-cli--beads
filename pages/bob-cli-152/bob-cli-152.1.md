@@ -60,13 +60,14 @@ No --epic-symbol entries, and this repo has no symvision recipe.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-152.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | [bob-cli-152.1](bob-cli-152.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-152.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | [bob-cli-152.1](bob-cli-152.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4ee816a`](https://github.com/bobs-org/bob-cli/commit/4ee816a061f3bcac06f4cbbbeb0f77c0ffa6dc13) | test(capture): pin the host name in the signed record merge test | [bob-cli-152.1](bob-cli-152.1.md) | 2026-12-24 17:19:18 EST |
+| bob-cli--plans | [`bob-cli--plans@7494d10`](https://github.com/bobs-org/bob-cli--plans/commit/7494d108f7bb57a32b1cf2a5ed872f97ef9db4f4) | docs(plan): mark the transfer-tasks-into-notes epic done | [bob-cli-152.1](bob-cli-152.1.md) | 2026-12-24 17:20:09 EST |
 
 <!-- sase:referenced-by:start -->
 
