@@ -52,13 +52,14 @@ Also found: flaky Mac record panel test, new bob-cli-172. bob-cli's package CI j
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.land.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.land.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@f2ee9c5`](https://github.com/bobs-org/bob-mac-capture/commit/f2ee9c51f1346e74b635eb1984480d0353e767e2) | test(capture): tolerate a busy scratch folder in relation describe cleanup | [bob-cli-15m.1](bob-cli-15m.1.md) | 2026-12-25 18:31:18 EST |
+| bob-cli--plans | [`bob-cli--plans@4d64f0e`](https://github.com/bobs-org/bob-cli--plans/commit/4d64f0eaa89fa1b1662aece1ee20f401400fa95c) | chore(plans): mark described\_relation\_labels done after bob-cli-15m.1 lands | [bob-cli-15m.1](bob-cli-15m.1.md) | 2026-12-25 18:31:45 EST |
 
 <!-- sase:referenced-by:start -->
 

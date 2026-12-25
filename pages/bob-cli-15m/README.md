@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.5.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.land.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.land.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 2 |
 
 ## Commits
 
@@ -93,6 +93,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@f2189e9`](https://github.com/bobs-org/bob-mac-capture/commit/f2189e9563d1c39187dbbedbe3b6bcadf4d2ac3f) | feat(capture): show what relation labels mean and ask about new ones | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 2026-12-24 08:23:22 EST |
 | bob-cli | [`787df35`](https://github.com/bobs-org/bob-cli/commit/787df3594577d80b7c91c4cdc53c45f07e9386a5) | feat(relations)!: require a description for new relation labels | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 2026-12-25 11:57:06 EST |
 | bob-mac-capture | [`bob-mac-capture@f2ee9c5`](https://github.com/bobs-org/bob-mac-capture/commit/f2ee9c51f1346e74b635eb1984480d0353e767e2) | test(capture): tolerate a busy scratch folder in relation describe cleanup | [bob-cli-15m.1](bob-cli-15m.1.md) | 2026-12-25 18:31:18 EST |
+| bob-cli--plans | [`bob-cli--plans@4d64f0e`](https://github.com/bobs-org/bob-cli--plans/commit/4d64f0eaa89fa1b1662aece1ee20f401400fa95c) | chore(plans): mark described\_relation\_labels done after bob-cli-15m.1 lands | [bob-cli-15m.1](bob-cli-15m.1.md) | 2026-12-25 18:31:45 EST |
 
 <!-- sase:referenced-by:start -->
 
