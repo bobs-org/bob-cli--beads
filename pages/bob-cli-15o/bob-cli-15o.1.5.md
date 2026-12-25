@@ -26,7 +26,7 @@ root-filing: bob-cli. Replace topics with the task's root parent in the form, th
 - **Depends on:** [bob-cli-15o.1.3](bob-cli-15o.1.3.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [bob-cli-15o.1.4](bob-cli-15o.1.4.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [bob-cli-15o.1.6](bob-cli-15o.1.6.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15o.1.7](bob-cli-15o.1.7.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.7](bob-cli-15o.1.7.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 

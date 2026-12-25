@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-15o
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15o.plan` · **Size:** large
-**Created:** 2026-12-24 07:40:45 EST
+**Created:** 2026-12-24 07:40:45 EST · **Closed:** 2026-12-25 14:55:14 EST
 
 ## Bob Task
 
@@ -53,16 +53,16 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15o: Get rid of question album `topic` field and replace the `area` field with `root`! [in_progress]"]
-    n1["bob-cli-15o.1: File each question's answer under its task's root [in_progress]"]
+    n0["bob-cli-15o: Get rid of question album `topic` field and replace the `area` field with `root`! [closed]"]
+    n1["bob-cli-15o.1: File each question's answer under its task's root [closed]"]
     n2["bob-cli-15o.1.1: The root field kind [closed]"]
     n3["bob-cli-15o.1.2: Walk, index, and Area Card counts by root [closed]"]
     n4["bob-cli-15o.1.3: Record Card and Schema Card support [closed]"]
     n5["bob-cli-15o.1.4: A complete question files on a bare close [closed]"]
     n6["bob-cli-15o.1.5: Questions file under their task's root [closed]"]
     n7["bob-cli-15o.1.6: The Answer Card shows a root [closed]"]
-    n8["bob-cli-15o.1.7: Mac preview of the root, and a guard on Return [in_progress]"]
-    n9["bob-cli-15o.1.8: Switch the live album [in_progress]"]
+    n8["bob-cli-15o.1.7: Mac preview of the root, and a guard on Return [closed]"]
+    n9["bob-cli-15o.1.8: Switch the live album [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -88,13 +88,13 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.1/README.md) | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.2/README.md) | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.3.md) | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.4/README.md) | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.5/README.md) | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.7.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-15o.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.8/README.md) | [bob-cli-15o.1.8](bob-cli-15o.1.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.land/README.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.8.md) | [bob-cli-15o.1.8](bob-cli-15o.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.land.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 1 |
 
 ## Commits
 
@@ -103,8 +103,11 @@ flowchart TD
 | bob-cli | [`b36229f`](https://github.com/bobs-org/bob-cli/commit/b36229fa84cfc25607d206bc4c95316ec3cc1619) | feat(records): let a root album file its records by root | [bob-cli-15o.1.1](bob-cli-15o.1.1.md) | 2026-12-24 10:07:52 EST |
 | bob-cli | [`ee3c154`](https://github.com/bobs-org/bob-cli/commit/ee3c154d4df1735763af31717c8379becc2088f7) | feat(capture): file a complete answer on a bare question close | [bob-cli-15o.1.4](bob-cli-15o.1.4.md) | 2026-12-24 10:37:30 EST |
 | bob-cli | [`29cfb2e`](https://github.com/bobs-org/bob-cli/commit/29cfb2e66cc4be3916c8efc90299c0c25cee7bc8) | feat(albums): walk, index, and count root-field albums by root | [bob-cli-15o.1.2](bob-cli-15o.1.2.md) | 2026-12-24 11:40:36 EST |
+| bob-plugins | [`bob-plugins@100d55c`](https://github.com/bobs-org/bob-plugins/commit/100d55cdb018fc2a2f291397cbadfe1f928a5153) | feat(ledger-tools): edit, lock, and walk records by root | [bob-cli-15o.1.3](bob-cli-15o.1.3.md) | 2026-12-24 12:29:54 EST |
 | bob-cli | [`5284715`](https://github.com/bobs-org/bob-cli/commit/5284715ec467409d8c5fb539351c567f86afd1a8) | feat(questions)!: file answers under their task's root | [bob-cli-15o.1.5](bob-cli-15o.1.5.md) | 2026-12-24 14:59:05 EST |
+| bob-plugins | [`bob-plugins@074396e`](https://github.com/bobs-org/bob-plugins/commit/074396e4fd7772c26fc9d99e415100954a1b9dfc) | feat(ledger-tools): file answers by root on the Answer Card | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 2026-12-24 15:22:16 EST |
 | bob-mac-capture | [`bob-mac-capture@2e5fd29`](https://github.com/bobs-org/bob-mac-capture/commit/2e5fd2913682c088d020a103626f2d2a1d6b23fd) | feat(capture)!: preview the root an answer files under, and guard Return | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 2026-12-24 16:10:27 EST |
+| bob-mac-capture | [`bob-mac-capture@83dd04c`](https://github.com/bobs-org/bob-mac-capture/commit/83dd04c199d8224d8fdf4172c02c63d2b75a22ad) | fix(capture): never finish a task whose preview failed | [bob-cli-15o.1](bob-cli-15o.1.md) | 2026-12-25 14:56:28 EST |
 
 <!-- sase:referenced-by:start -->
 

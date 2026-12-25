@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-15o.1](bob-cli-15o.1.md) / bob-cli-15o.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-15o.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-15o.plan.md) · **Assignee:** `bob-cli-15o.1.7` · **Size:** medium
-**Created:** 2026-12-24 08:42:57 EST
+**Created:** 2026-12-24 08:42:57 EST · **Closed:** 2026-12-24 16:13:32 EST
 **Plan:** [202612/question\_root\_field.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/question_root_field.md)
 
 ## Description
@@ -21,10 +21,12 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 
 [2026-12-24T21:09:47Z · bob-cli-15o.1.7--1] macOS CI is green on the uncommitted files (run 51661521376: Build, both test shards, lint, bundle, launch, install). The 11 new tests passed there. The capture-question renders were checked in light and dark. The change lands with this turn; the bead closes once Scripts/macos-ci-check --landed is green.
 
+[2026-12-24T21:13:32Z · bob-cli-15o.1.7--2] Landed in bob-mac-capture as 2e5fd2913682c088d020a103626f2d2a1d6b23fd on origin/master. Scripts/macos-ci-check --landed is green (exit 0): it matched the landed tree 00a6a628 to the pre-commit run 51661521376, which passed build, both test shards, lint, bundle, launch and install, with the 11 new tests. I compared the two trees myself and they are identical. NOT YET FINISHED at close: the landed commit's own master run 51667602566 (scripts job passed, macos job queued), which is the only check of that commit's bundle stamp. NOT DONE: no local scratch type-check and no hands-on use of the panel, because the Mac was offline. The two PROPOSED FOLLOW-UP notes (#2, #3) are still open for triage.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-15o.1.5](bob-cli-15o.1.5.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [bob-cli-15o.1.8](bob-cli-15o.1.8.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [bob-cli-15o.1.8](bob-cli-15o.1.8.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -45,7 +47,9 @@ mac-capture: bob-mac-capture. Preview the root, and never file an answer the dra
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15n.4.2--1][1] | Check whether the other Mac preview change landed before landing mine | 1 |
+| read-by | [agent:bob-cli-15o.1.7--1][2] | Finish the phase: notes and scope before landing | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15n.4.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.7.md
 
 <!-- sase:referenced-by:end -->
