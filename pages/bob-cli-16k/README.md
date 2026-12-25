@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-16k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-16k` · **Size:** large
 **Created:** 2026-12-25 07:55:17 EST
 
 ## Bob Task
@@ -41,5 +41,58 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16k: Improve the recently added `REVIEW` task status! [open]"]
+    n0["bob-cli-16k: Improve the recently added `REVIEW` task status! [in_progress]"]
+    n1["bob-cli-16k.1: Raise the REVIEW limit, give it a walk group, and split the lane sections [in_progress]"]
+    n2["bob-cli-16k.1.1: Raise the REVIEW limit to 13 [closed]"]
+    n3["bob-cli-16k.1.2: REVIEW walk group in bob [in_progress]"]
+    n4["bob-cli-16k.1.3: Navigation Hotkeys understands REVIEW rows [in_progress]"]
+    n5["bob-cli-16k.1.4: Bob Mac Capture paints the REVIEW mark [in_progress]"]
+    n6["bob-cli-16k.1.5: Ledger Tools builds and shows the REVIEW group [in_progress]"]
+    n7["bob-cli-16k.1.6: Read both layouts and prove the section changes preserve tasks [in_progress]"]
+    n8["bob-cli-16k.1.7: Connect the section switch and agent facts to Bob's writers [in_progress]"]
+    n9["bob-cli-16k.1.8: Three lane sections in the Obsidian plugins [in_progress]"]
+    n10["bob-cli-16k.1.9: Turn the sections on, check the live vault, and record the decisions [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n2 -.-> n10
+    n3 -.-> n4
+    n3 -.-> n5
+    n3 -.-> n6
+    n3 -.-> n7
+    n4 -.-> n6
+    n5 -.-> n10
+    n6 -.-> n9
+    n6 -.-> n10
+    n7 -.-> n8
+    n7 -.-> n9
+    n8 -.-> n10
+    n9 -.-> n10
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.md) | [bob-cli-16k](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.4/README.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | [bob-cli-16k.1.8](bob-cli-16k.1.8.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@4cb1585`](https://github.com/bbugyi200/dotfiles/commit/4cb158594eb931b12c2f7bba802553fc8202988c) | chore(config): raise review task cap to 13 | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 2026-12-25 08:35:30 EST |

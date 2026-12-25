@@ -17,3 +17,9 @@ walk_ledger: move due waiting rows into REVIEW in the live queue, keep it curren
 - **Depends on:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 0 |
