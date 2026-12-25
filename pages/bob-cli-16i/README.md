@@ -56,10 +56,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16i.md) | [bob-cli-16i](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16i.md) | [bob-cli-16i](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`919c2e0`](https://github.com/bobs-org/bob-cli/commit/919c2e0fb1e0732cafa54fba759e9487f1a08bd4) | docs(conflicts): specify task link copy behavior | [bob-cli-16i](README.md) | 2026-12-25 08:46:02 EST |
+| bob-plugins | [`bob-plugins@617a6d8`](https://github.com/bobs-org/bob-plugins/commit/617a6d8df37fcc1cd94074214e707d0ee5023d91) | fix(plugins): ignore task links in conflict copies | [bob-cli-16i](README.md) | 2026-12-25 08:46:32 EST |
