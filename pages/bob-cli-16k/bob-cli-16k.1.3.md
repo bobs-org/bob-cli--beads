@@ -13,7 +13,7 @@ walk_nav: teach the walk keys, group jumps, notices, and selector color about in
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.5](bob-cli-16k.1.5.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

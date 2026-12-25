@@ -18,3 +18,9 @@ rollout: confirm every machine can read the new sections, turn them on in chezmo
 - **Depends on:** [bob-cli-16k.1.5](bob-cli-16k.1.5.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16k.1.7](bob-cli-16k.1.7.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16k.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.9/README.md) | [bob-cli-16k.1.9](bob-cli-16k.1.9.md) | 0 |

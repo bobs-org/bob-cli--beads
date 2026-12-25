@@ -13,7 +13,7 @@ sections_rule: add both layouts and safe repair to the pure grouping transform, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.7](bob-cli-16k.1.7.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
 

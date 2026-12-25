@@ -23,10 +23,16 @@ limit: change plan.max_review from 8 to 13 in the chezmoi bob config, apply it, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@4cb1585`](https://github.com/bbugyi200/dotfiles/commit/4cb158594eb931b12c2f7bba802553fc8202988c) | chore(config): raise review task cap to 13 | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 2026-12-25 08:35:30 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16k.1.1][1] | Check whether any earlier phase work or remaining-work notes were recorded | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md
+
+<!-- sase:referenced-by:end -->

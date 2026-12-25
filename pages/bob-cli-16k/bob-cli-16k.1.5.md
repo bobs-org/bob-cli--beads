@@ -13,7 +13,7 @@ walk_ledger: move due waiting rows into REVIEW in the live queue, keep it curren
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
