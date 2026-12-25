@@ -13,7 +13,7 @@ contract: bob-cli feat(task-merge) accepting `note@hex8` sources for note destin
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16l.1.1](bob-cli-16l.1.1.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16l.1.1](bob-cli-16l.1.1.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.4](bob-cli-16l.1.4.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

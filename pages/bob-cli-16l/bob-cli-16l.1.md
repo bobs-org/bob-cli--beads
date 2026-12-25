@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/send_task_from_obsidian_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Ctrl+Shift+M in Obsidian still moves a task instantly, and can now also file it 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.land/README.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.2][1] | Need epic context and sibling phases | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md
+
+<!-- sase:referenced-by:end -->
