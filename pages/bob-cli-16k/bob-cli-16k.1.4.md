@@ -20,4 +20,10 @@ walk_mac: give the in_review tier the same blue as REVIEW rows in the idle agend
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@a9de735`](https://github.com/bobs-org/bob-mac-capture/commit/a9de735439ece87d9d846fb9246ea2064a7d9803) | feat(agenda): paint the REVIEW walk group blue in the s mark | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 2026-12-25 11:18:53 EST |

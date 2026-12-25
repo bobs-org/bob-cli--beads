@@ -84,8 +84,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.md) | [bob-cli-16k](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 0 |
@@ -98,4 +98,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`080a0ca`](https://github.com/bobs-org/bob-cli/commit/080a0cad1342191819e13c652c5bbbd683707465) | feat(freshness)!: walk returned tasks in a REVIEW group before PENDING | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 2026-12-25 09:52:01 EST |
-| bob-plugins | [`bob-plugins@84fcf1c`](https://github.com/bobs-org/bob-plugins/commit/84fcf1c7a1e9f78127c8c3f1e7738e6fc7c635bd) | feat(nav): walk returned tasks in a REVIEW group | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 2026-12-25 10:40:51 EST |
+| bob-mac-capture | [`bob-mac-capture@a9de735`](https://github.com/bobs-org/bob-mac-capture/commit/a9de735439ece87d9d846fb9246ea2064a7d9803) | feat(agenda): paint the REVIEW walk group blue in the s mark | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 2026-12-25 11:18:53 EST |
