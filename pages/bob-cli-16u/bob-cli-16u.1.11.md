@@ -15,7 +15,7 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 
 - **Blocks:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.2](bob-cli-16u.1.2.md) ✓ · ⧖ 2026-12-25
-- **Depends on:** [bob-cli-16u.1.5](bob-cli-16u.1.5.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.5](bob-cli-16u.1.5.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
 
