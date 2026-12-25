@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-16k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | [bob-cli-16k.1.8](bob-cli-16k.1.8.md) | 0 |
@@ -101,3 +101,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@84fcf1c`](https://github.com/bobs-org/bob-plugins/commit/84fcf1c7a1e9f78127c8c3f1e7738e6fc7c635bd) | feat(nav): walk returned tasks in a REVIEW group | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 2026-12-25 10:40:51 EST |
 | bob-cli | [`77eacbf`](https://github.com/bobs-org/bob-cli/commit/77eacbfdef89345cd5a1751967e06281e669aa44) | feat(tasks): read separate Review, In Progress and Next sections | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 2026-12-25 12:14:59 EST |
 | bob-cli | [`950f8f2`](https://github.com/bobs-org/bob-cli/commit/950f8f2e19f8f2c1b49585ef1f8acb71a42fdea9) | docs(freshness): describe the REVIEW group in Obsidian | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2026-12-25 14:06:00 EST |
+| bob-plugins | [`bob-plugins@f46b092`](https://github.com/bobs-org/bob-plugins/commit/f46b0923ea75498189219093f822cc3a15b8f7cd) | feat(ledger-tools): walk returned tasks in a REVIEW group | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2026-12-25 14:07:39 EST |
