@@ -25,7 +25,7 @@ rows: bob-plugins feat(navigation) adding the pure, fully tested model behind th
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -46,7 +46,9 @@ rows: bob-plugins feat(navigation) adding the pure, fully tested model behind th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.2][1] | Check for changes before closing | 2 |
+| read-by | [agent:bob-cli-16l.1.4][2] | Handoff note for the bridge phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
 
 <!-- sase:referenced-by:end -->

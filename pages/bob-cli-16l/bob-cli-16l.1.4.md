@@ -24,7 +24,7 @@ bridge: bob-plugins feat(ledger-tools) extending `api.taskMerge` to sections, no
 ## Dependencies
 
 - **Depends on:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -37,3 +37,15 @@ bridge: bob-plugins feat(ledger-tools) extending `api.taskMerge` to sections, no
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@ca80a02`](https://github.com/bobs-org/bob-plugins/commit/ca80a0235e12122aacaca0703e428c595330f8f3) | feat(ledger-tools): file tasks into sections, notes, and drawers | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 2026-12-25 15:16:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.4][1] | Confirm the bead closed | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+
+<!-- sase:referenced-by:end -->

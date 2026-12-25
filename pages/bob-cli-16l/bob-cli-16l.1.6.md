@@ -13,7 +13,7 @@ preview: bob-plugins feat(navigation) adding the strip that shows the dry run's 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

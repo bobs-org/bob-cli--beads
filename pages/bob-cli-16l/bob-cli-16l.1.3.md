@@ -42,7 +42,9 @@ Verified: `sase tool run check` succeeded (run c276f26046f7dda20caf93e811908413)
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.3][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-16l.1.4][2] | Previous phase's notes on the bob contract | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
 
 <!-- sase:referenced-by:end -->
