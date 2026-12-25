@@ -38,7 +38,9 @@ admit: in sase, give approved-launch admission its own job, woken by a grant, th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
 
 <!-- sase:referenced-by:end -->

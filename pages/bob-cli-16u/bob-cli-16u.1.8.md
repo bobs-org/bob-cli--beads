@@ -30,10 +30,22 @@ live: in sase-bob, replace the bead's bob_task text and add one bridge note when
 - **Depends on:** [bob-cli-16u.1.1](bob-cli-16u.1.1.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.4](bob-cli-16u.1.4.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.7](bob-cli-16u.1.7.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16u.1.8][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+
+<!-- sase:referenced-by:end -->

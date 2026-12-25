@@ -40,7 +40,9 @@ harvest: in sase-bob, open each project's bead store once per run, read the agen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -21,7 +21,7 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 
 - **Blocks:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -42,7 +42,9 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
 
 <!-- sase:referenced-by:end -->
