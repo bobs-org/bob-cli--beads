@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-15w` · **Size:** medium
 **Created:** 2026-12-24 11:51:34 EST
 
 ## Bob Task
@@ -37,5 +37,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15w: Rename Tailnet project to Fleet and create an Obsidian note for it. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2a5001153.a86432ef6df650e0&gt; [open]"]
+    n0["bob-cli-15w: Rename Tailnet project to Fleet and create an Obsidian note for it. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2a5001153.a86432ef6df650e0&gt; [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-15w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15w.md) | [bob-cli-15w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`dee17a7`](https://github.com/bobs-org/bob-cli/commit/dee17a707b2cce4fad728f58cbb4639bb18b2d08) | docs(gkeep): use fleet in the Keep agent examples | [bob-cli-15w](README.md) | 2026-12-25 08:48:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-15x.final][1] | Verify gem's evidence of ##grill misfire | 1 |
+| read-by | [agent:research.bob-cli-15x.gem][2] | Inspect real Keep-launched bob bead bob-cli-15w to see how Keep notes and labels behaved in practice | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15x.final/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-15x.gem/README.md
+
+<!-- sase:referenced-by:end -->
