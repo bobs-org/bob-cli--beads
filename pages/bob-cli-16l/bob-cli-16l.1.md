@@ -1,0 +1,12 @@
+# Bead: bob-cli-16l.1 — File a task as a note with Ctrl+Shift+M
+
+[Bead Pages](../README.md) / [bob-cli-16l](README.md) / bob-cli-16l.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.bob-cli-16l.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-16l.plan.md) · **Assignee:** `bob-cli-16l.1.land`
+**Created:** 2026-12-25 09:40:11 EST
+**Plan:** [202612/send\_task\_from\_obsidian\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md)
+
+## Description
+
+Ctrl+Shift+M in Obsidian still moves a task instantly, and can now also file it as a note bullet under any H2 in this note or another one, creating the heading when it is missing. The original is cancelled with a link to its new home, the cursor lands on the new bullet, and Undo restores every file that changed.
