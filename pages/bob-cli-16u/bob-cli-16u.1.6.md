@@ -19,7 +19,7 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
 
@@ -34,3 +34,15 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ba39a3b`](https://github.com/bobs-org/bob-cli/commit/ba39a3ba3dae0dcebd28bdf8d2af15ac2ee03851) | feat(agents): signal task changes from vault sync and record them on agent notes | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 2026-12-25 13:20:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16u.1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+
+<!-- sase:referenced-by:end -->

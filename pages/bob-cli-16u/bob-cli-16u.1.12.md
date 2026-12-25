@@ -13,7 +13,7 @@ early_sync: in bob-plugins, run bob vault-sync five seconds after the last edit 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ◐ · ⧖ 2026-12-25
 
