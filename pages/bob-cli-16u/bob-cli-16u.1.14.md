@@ -22,3 +22,15 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16u.1.13][1] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+
+<!-- sase:referenced-by:end -->

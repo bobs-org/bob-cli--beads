@@ -82,7 +82,7 @@ flowchart TD
     n1["bob-cli-16u.1: Bob task edits reach the running agent, and tagged tasks start in minutes [in_progress]"]
     n2["bob-cli-16u.1.1: Make the dispatch tick cheap [closed]"]
     n3["bob-cli-16u.1.10: Show task changes in Obsidian [closed]"]
-    n4["bob-cli-16u.1.11: A short lane for new tags and edits [in_progress]"]
+    n4["bob-cli-16u.1.11: A short lane for new tags and edits [closed]"]
     n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [in_progress]"]
     n6["bob-cli-16u.1.13: Stop committing heartbeats [closed]"]
     n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]

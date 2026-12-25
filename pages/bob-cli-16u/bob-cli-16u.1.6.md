@@ -20,7 +20,7 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 ## Dependencies
 
 - **Blocks:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents

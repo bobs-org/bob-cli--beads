@@ -55,11 +55,13 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.10][1] | Check for changes or notes before closing | 4 |
-| read-by | [agent:bob-cli-16u.1.6][2] | Consumer of the task-change facts | 1 |
-| read-by | [agent:bob-cli-16u.1.9][3] | Sibling phase notes that this phase builds on | 1 |
+| read-by | [agent:bob-cli-16u.1.13][2] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
+| read-by | [agent:bob-cli-16u.1.6][3] | Consumer of the task-change facts | 1 |
+| read-by | [agent:bob-cli-16u.1.9][4] | Sibling phase notes that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

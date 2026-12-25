@@ -14,7 +14,7 @@ early_sync: in bob-plugins, run bob vault-sync five seconds after the last edit 
 ## Dependencies
 
 - **Depends on:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
-- **Depends on:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ◐ · ⧖ 2026-12-25
 
 ## Agents
@@ -22,3 +22,15 @@ early_sync: in bob-plugins, run bob vault-sync five seconds after the last edit 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16u.1.13][1] | Check whether a sibling sase-bob phase changes the ledger schema or the deployed plugins | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+
+<!-- sase:referenced-by:end -->

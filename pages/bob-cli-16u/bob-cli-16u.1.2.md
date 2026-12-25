@@ -21,7 +21,7 @@ queue: in chezmoi, set notes.servers after checking all three machines, so serve
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

@@ -19,7 +19,7 @@ claim: in bob-cli, add claim_task v2, which no longer compares the full task tex
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
