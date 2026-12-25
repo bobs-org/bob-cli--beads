@@ -44,11 +44,13 @@ sections_plugins: bring the plugins' copy of the grouping code to the same rules
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.7][1] | See whether the plugin phase already relies on contract names | 1 |
-| read-by | [agent:bob-cli-16l.1.4][2] | See whether this phase already ports the task_settle fixtures | 1 |
-| read-by | [agent:bob-cli-16u.1.10][3] | Confirm this phase owns the task_settle fixture port | 1 |
+| read-by | [agent:bob-cli-16k.1.8][2] | Check for changes before closing | 2 |
+| read-by | [agent:bob-cli-16l.1.4][3] | See whether this phase already ports the task_settle fixtures | 1 |
+| read-by | [agent:bob-cli-16u.1.10][4] | Confirm this phase owns the task_settle fixture port | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16u.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16u.1.10/README.md
 
 <!-- sase:referenced-by:end -->

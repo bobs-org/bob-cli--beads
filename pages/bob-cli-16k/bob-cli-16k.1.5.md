@@ -53,8 +53,10 @@ walk_ledger: move due waiting rows into REVIEW in the live queue, keep it curren
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.3][1] | See whether the concurrent Ledger Tools phase overlaps bob-plugins edits | 1 |
 | read-by | [agent:bob-cli-16k.1.5][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-16k.1.8][3] | Check what neighbouring phases landed for the plugin phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md
 
 <!-- sase:referenced-by:end -->
