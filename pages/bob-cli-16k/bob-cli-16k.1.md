@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/better_review_lane.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/better_review_lane.md
 
@@ -42,11 +42,15 @@ The REVIEW limit is 13. Tasks waiting on Bryan's review walk together in their o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.2][1] | Need epic notes and sibling phase context | 1 |
-| read-by | [agent:bob-cli-16k.1.6][2] | Need sibling phase states and notes | 1 |
-| read-by | [agent:research.bob-cli-16m.final][3] | Check overlap between the in-progress REVIEW lane epic and the Ctrl+Enter review design | 1 |
+| read-by | [agent:bob-cli-16k.1.5][2] | Notes from upstream phases for walk_ledger | 1 |
+| read-by | [agent:bob-cli-16k.1.6][3] | Need sibling phase states and notes | 1 |
+| read-by | [agent:bob-cli-16u.1.10][4] | Check whether a phase already copies the task_settle fixtures to bob-plugins | 2 |
+| read-by | [agent:research.bob-cli-16m.final][5] | Check overlap between the in-progress REVIEW lane epic and the Ctrl+Enter review design | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16m.final/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16u.1.10/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16m.final/README.md
 
 <!-- sase:referenced-by:end -->

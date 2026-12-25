@@ -22,3 +22,17 @@ sections_plugins: bring the plugins' copy of the grouping code to the same rules
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-16k.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | [bob-cli-16k.1.8](bob-cli-16k.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.4][1] | See whether this phase already ports the task_settle fixtures | 1 |
+| read-by | [agent:bob-cli-16u.1.10][2] | Confirm this phase owns the task_settle fixture port | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16u.1.10/README.md
+
+<!-- sase:referenced-by:end -->
