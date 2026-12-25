@@ -88,7 +88,7 @@ flowchart TD
     n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]
     n8["bob-cli-16u.1.2: Turn on the note queue [closed]"]
     n9["bob-cli-16u.1.3: Admit an approved launch at once [closed]"]
-    n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [in_progress]"]
+    n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [closed]"]
     n11["bob-cli-16u.1.5: Let a claim land on an edited task [closed]"]
     n12["bob-cli-16u.1.6: Vault-sync marker and task-change facts [in_progress]"]
     n13["bob-cli-16u.1.7: Compare two versions of a task [closed]"]
