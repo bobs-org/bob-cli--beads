@@ -26,3 +26,15 @@ backfill: confirm every machine runs a bob that knows the new event, write the a
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15m.1.7][1] | Check what earlier phases landed and noted | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md
+
+<!-- sase:referenced-by:end -->

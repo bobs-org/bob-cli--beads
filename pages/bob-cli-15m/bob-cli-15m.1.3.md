@@ -48,8 +48,10 @@ mirror: teach Bob Ledger Tools the new event, rules, and vectors, add api.relati
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-15m.1.3][1] | Check for changes to my phase before closing | 2 |
 | read-by | [agent:bob-cli-15m.1.4][2] | What the previous phase landed | 1 |
+| read-by | [agent:bob-cli-15m.1.7][3] | Check what earlier phases landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -34,3 +34,15 @@ enforce: turn the new-label warning into the relation_label_undescribed refusal 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`787df35`](https://github.com/bobs-org/bob-cli/commit/787df3594577d80b7c91c4cdc53c45f07e9386a5) | feat(relations)!: require a description for new relation labels | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 2026-12-25 11:57:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-15m.1.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md
+
+<!-- sase:referenced-by:end -->

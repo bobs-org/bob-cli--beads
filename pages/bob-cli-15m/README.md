@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-15m
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-15m.plan` · **Size:** large
-**Created:** 2026-12-23 22:02:04 EST
+**Created:** 2026-12-23 22:02:04 EST · **Closed:** 2026-12-25 18:29:53 EST
 
 ## Bob Task
 
@@ -43,8 +43,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15m: Start requiring that all task relation labels have a description! [in_progress]"]
-    n1["bob-cli-15m.1: Relation labels that explain themselves [in_progress]"]
+    n0["bob-cli-15m: Start requiring that all task relation labels have a description! [closed]"]
+    n1["bob-cli-15m.1: Relation labels that explain themselves [closed]"]
     n2["bob-cli-15m.1.1: Label sentences in the journal, the CLI, and the shared vectors [closed]"]
     n3["bob-cli-15m.1.2: Descriptions and the ask flag on the capture lanes [closed]"]
     n4["bob-cli-15m.1.3: Obsidian label mirror, write API, and hover text [closed]"]
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.5.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.land/README.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.land.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 1 |
 
 ## Commits
 
@@ -92,6 +92,7 @@ flowchart TD
 | bob-cli | [`a348962`](https://github.com/bobs-org/bob-cli/commit/a34896292b41d0d81e4152ff3fa01350a503293b) | feat(relations): show label descriptions in capture and warn without one | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 2026-12-24 05:29:01 EST |
 | bob-mac-capture | [`bob-mac-capture@f2189e9`](https://github.com/bobs-org/bob-mac-capture/commit/f2189e9563d1c39187dbbedbe3b6bcadf4d2ac3f) | feat(capture): show what relation labels mean and ask about new ones | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 2026-12-24 08:23:22 EST |
 | bob-cli | [`787df35`](https://github.com/bobs-org/bob-cli/commit/787df3594577d80b7c91c4cdc53c45f07e9386a5) | feat(relations)!: require a description for new relation labels | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 2026-12-25 11:57:06 EST |
+| bob-mac-capture | [`bob-mac-capture@f2ee9c5`](https://github.com/bobs-org/bob-mac-capture/commit/f2ee9c51f1346e74b635eb1984480d0353e767e2) | test(capture): tolerate a busy scratch folder in relation describe cleanup | [bob-cli-15m.1](bob-cli-15m.1.md) | 2026-12-25 18:31:18 EST |
 
 <!-- sase:referenced-by:start -->
 
