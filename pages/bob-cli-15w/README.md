@@ -44,13 +44,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15w.md) | [bob-cli-15w](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-15w](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15w.md) | [bob-cli-15w](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`dee17a7`](https://github.com/bobs-org/bob-cli/commit/dee17a707b2cce4fad728f58cbb4639bb18b2d08) | docs(gkeep): use fleet in the Keep agent examples | [bob-cli-15w](README.md) | 2026-12-25 08:48:44 EST |
+| chezmoi | [`chezmoi@743416f`](https://github.com/bbugyi200/dotfiles/commit/743416f8779148598107865939f485399ea8ea01) | chore(fleet): point alertctl and comments at the renamed fleet repo | [bob-cli-15w](README.md) | 2026-12-25 08:49:18 EST |
 
 <!-- sase:referenced-by:start -->
 
