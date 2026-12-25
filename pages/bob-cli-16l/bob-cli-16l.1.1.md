@@ -21,7 +21,7 @@ repair: bob-cli fix(task-merge) so a task filed into a section leaves Today in t
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -34,3 +34,15 @@ repair: bob-cli fix(task-merge) so a task filed into a section leaves Today in t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2b75690`](https://github.com/bobs-org/bob-cli/commit/2b756907cd43e798500387f1cd902529a4f02295) | fix(task-merge): file tasks into sections where and as asked | [bob-cli-16l.1.1](bob-cli-16l.1.1.md) | 2026-12-25 11:31:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md
+
+<!-- sase:referenced-by:end -->

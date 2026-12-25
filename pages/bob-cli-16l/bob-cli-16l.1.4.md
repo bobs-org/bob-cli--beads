@@ -13,7 +13,7 @@ bridge: bob-plugins feat(ledger-tools) extending `api.taskMerge` to sections, no
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

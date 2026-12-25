@@ -2,14 +2,21 @@
 
 [Bead Pages](../README.md) / [bob-cli-16l.1](bob-cli-16l.1.md) / bob-cli-16l.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.bob-cli-16l.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-16l.plan.md) · **Assignee:** `bob-cli-16l.1.3` · **Size:** medium
-**Created:** 2026-12-25 09:40:13 EST
+**Created:** 2026-12-25 09:40:13 EST · **Closed:** 2026-12-25 13:08:26 EST
 **Plan:** [202612/send\_task\_from\_obsidian\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md)
 
 ## Description
 
 contract: bob-cli feat(task-merge) accepting `note@hex8` sources for note destinations, and adding planned paths, before and after hashes, final line numbers, and a one-line summary to the JSON.
+
+## Notes
+
+[2026-12-25T17:37:26Z · bob-cli-16l.1.3] PROPOSED FOLLOW-UP: capture reports merges[].target.line from before settling — `bob capture "@a+x > …"` into a section whose note also regroups its Tasks prints the pre-settle line (scratch vault: reported 14, heading really on 21). `bob task merge` now settles its lines through task_settle line_map (settle_lines in src/native/task_merge/command.rs); capture/transfer.rs could reuse it.
+
+[2026-12-25T18:08:26Z · bob-cli-16l.1.3] Landed scope: `bob task merge` takes note@hex8[~N] sources for note destinations (temporary in-memory ID, stripped before settle/write; keep_without_id=yes, fallback not needed). JSON, additive to schema 1: planned_paths, write_images, summary, merges[].source.key, landing, retired, and target.line after settle. New refusals: merge_source_needs_id (task/drawer destination) and merge_source_twin_filed (an equal task without an ID is already merged into that place, since cancelling one twin can pass its key to the other).
+Verified: `sase tool run check` succeeded (run c276f26046f7dda20caf93e811908413); unit suite rerun directly 11354 passed, 0 failed, 6 ignored; `just docs-gen` and `just docs-check` passed; scratch-vault run of the new binary matched reported lines to the file (heading 21, landing 24, retired 16; installed bob said 14 for the heading). Mac decoder (CaptureTransferMerge) and the plugin merge API read by code inspection only: both ignore unknown fields. Live vault untouched. Base 2b756907c; origin/master is 3 commits ahead with no overlapping files, patch applies cleanly, but tests were not rerun on top of them.
 
 ## Dependencies
 
@@ -20,4 +27,10 @@ contract: bob-cli feat(task-merge) accepting `note@hex8` sources for note destin
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16l.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md) | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md) | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`daa7b90`](https://github.com/bobs-org/bob-cli/commit/daa7b907347168d78d7806fde9bb8e6a9fce7cc7) | feat(task-merge): file tasks without an ID and report every write | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 2026-12-25 13:09:41 EST |

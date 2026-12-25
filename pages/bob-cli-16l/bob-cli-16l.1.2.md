@@ -31,7 +31,13 @@ rows: bob-plugins feat(navigation) adding the pure, fully tested model behind th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16l.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md) | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md) | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@58dc691`](https://github.com/bobs-org/bob-plugins/commit/58dc69120c648262c687d3d0ec50574f6e677b0a) | feat(navigation): model the rows of the Send task to picker | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 2026-12-25 10:55:17 EST |
 
 <!-- sase:referenced-by:start -->
 
