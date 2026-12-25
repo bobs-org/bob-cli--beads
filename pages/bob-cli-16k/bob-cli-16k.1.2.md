@@ -19,7 +19,7 @@ walk_rule: add the in_review tier, its order, row words, and schema 18 output to
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.4](bob-cli-16k.1.4.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.5](bob-cli-16k.1.5.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ◐ · ⧖ 2026-12-25
@@ -35,3 +35,15 @@ walk_rule: add the in_review tier, its order, row words, and schema 18 output to
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`080a0ca`](https://github.com/bobs-org/bob-cli/commit/080a0cad1342191819e13c652c5bbbd683707465) | feat(freshness)!: walk returned tasks in a REVIEW group before PENDING | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 2026-12-25 09:52:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16k.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -20,4 +20,4 @@ walk_mac: give the in_review tier the same blue as REVIEW rows in the idle agend
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.4/README.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |

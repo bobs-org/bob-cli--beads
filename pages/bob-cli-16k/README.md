@@ -45,7 +45,7 @@ flowchart TD
     n1["bob-cli-16k.1: Raise the REVIEW limit, give it a walk group, and split the lane sections [in_progress]"]
     n2["bob-cli-16k.1.1: Raise the REVIEW limit to 13 [closed]"]
     n3["bob-cli-16k.1.2: REVIEW walk group in bob [closed]"]
-    n4["bob-cli-16k.1.3: Navigation Hotkeys understands REVIEW rows [in_progress]"]
+    n4["bob-cli-16k.1.3: Navigation Hotkeys understands REVIEW rows [closed]"]
     n5["bob-cli-16k.1.4: Bob Mac Capture paints the REVIEW mark [in_progress]"]
     n6["bob-cli-16k.1.5: Ledger Tools builds and shows the REVIEW group [in_progress]"]
     n7["bob-cli-16k.1.6: Read both layouts and prove the section changes preserve tasks [in_progress]"]
@@ -84,8 +84,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16k](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.md) | [bob-cli-16k](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | [bob-cli-16k.1.1](bob-cli-16k.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.4/README.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) | [bob-cli-16k.1.4](bob-cli-16k.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 0 |
@@ -98,3 +98,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`080a0ca`](https://github.com/bobs-org/bob-cli/commit/080a0cad1342191819e13c652c5bbbd683707465) | feat(freshness)!: walk returned tasks in a REVIEW group before PENDING | [bob-cli-16k.1.2](bob-cli-16k.1.2.md) | 2026-12-25 09:52:01 EST |
+| bob-plugins | [`bob-plugins@84fcf1c`](https://github.com/bobs-org/bob-plugins/commit/84fcf1c7a1e9f78127c8c3f1e7738e6fc7c635bd) | feat(nav): walk returned tasks in a REVIEW group | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 2026-12-25 10:40:51 EST |
