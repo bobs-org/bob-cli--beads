@@ -21,7 +21,7 @@ asks: in sase-bob, add the pure code that parses a rendered task, decides whethe
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

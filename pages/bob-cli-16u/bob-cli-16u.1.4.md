@@ -25,7 +25,7 @@ fields: in sase-core and sase, add a mutable mark to task-type fields that only 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

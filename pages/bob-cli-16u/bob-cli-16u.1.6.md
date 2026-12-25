@@ -27,7 +27,13 @@ signals: in bob-cli, touch one marker file when a sync changes an agent's task, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md) | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md) | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ba39a3b`](https://github.com/bobs-org/bob-cli/commit/ba39a3ba3dae0dcebd28bdf8d2af15ac2ee03851) | feat(agents): signal task changes from vault sync and record them on agent notes | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 2026-12-25 13:20:07 EST |
 
 <!-- sase:referenced-by:start -->
 

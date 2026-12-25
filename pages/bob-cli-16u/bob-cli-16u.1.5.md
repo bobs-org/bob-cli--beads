@@ -25,7 +25,13 @@ claim: in bob-cli, add claim_task v2, which no longer compares the full task tex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6dead4f`](https://github.com/bobs-org/bob-cli/commit/6dead4faf1a20b594c57f31717924e3266a31a79) | feat(agents): let a queued claim land on an edited task | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 2026-12-25 11:45:20 EST |
 
 <!-- sase:referenced-by:start -->
 

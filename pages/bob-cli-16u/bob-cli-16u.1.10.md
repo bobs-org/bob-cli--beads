@@ -40,7 +40,13 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`11578c9`](https://github.com/bobs-org/bob-cli/commit/11578c97cc0a46bd47856f2193ee0802f54230e4) | docs(agents): describe the task-change marks and the 25-minute Checking rule | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:08:49 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -25,10 +25,22 @@ harvest: in sase-bob, open each project's bead store once per run, read the agen
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-16u.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | [bob-cli-16u.1.1](bob-cli-16u.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16u.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.1/README.md
+
+<!-- sase:referenced-by:end -->
