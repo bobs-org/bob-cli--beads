@@ -15,7 +15,7 @@ reach: in sase-bob, send the same note to an open child epic, remind once when t
 
 - **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ◐ · ⧖ 2026-12-25
-- **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ◐ · ⧖ 2026-12-25
 
 ## Agents
