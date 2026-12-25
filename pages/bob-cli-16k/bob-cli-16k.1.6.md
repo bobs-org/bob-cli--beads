@@ -23,7 +23,7 @@ sections_rule: add both layouts and safe repair to the pure grouping transform, 
 
 - **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.7](bob-cli-16k.1.7.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -44,7 +44,9 @@ sections_rule: add both layouts and safe repair to the pure grouping transform, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.6][1] | Check for changes to the bead before closing it | 3 |
+| read-by | [agent:bob-cli-16k.1.7][2] | Predecessor phase notes on layout and agent answers API | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -35,10 +35,16 @@ A 300-run randomized comparison agrees: p95 +6% unset, +11% split. The added cos
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`263377a`](https://github.com/bobs-org/bob-cli/commit/263377a620b48e54c366006cb8189176a545327c) | feat(tasks)!: let writers split the lane sections and file waiting agents | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 2026-12-25 15:24:43 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16k.1.7][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md
+
+<!-- sase:referenced-by:end -->

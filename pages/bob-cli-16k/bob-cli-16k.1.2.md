@@ -45,9 +45,11 @@ walk_rule: add the in_review tier, its order, row words, and schema 18 output to
 | read-by | [agent:bob-cli-16k.1.2][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-16k.1.3][2] | See what the walk_rule phase landed and its notes | 1 |
 | read-by | [agent:bob-cli-16k.1.5][3] | Notes from upstream phases for walk_ledger | 1 |
+| read-by | [agent:bob-cli-16k.1.7][4] | Notes on waiting_in agent facts lookup API | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md
 
 <!-- sase:referenced-by:end -->

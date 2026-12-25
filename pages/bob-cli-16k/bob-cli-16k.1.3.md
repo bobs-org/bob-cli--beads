@@ -28,7 +28,13 @@ walk_nav: teach the walk keys, group jumps, notices, and selector color about in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@84fcf1c`](https://github.com/bobs-org/bob-plugins/commit/84fcf1c7a1e9f78127c8c3f1e7738e6fc7c635bd) | feat(nav): walk returned tasks in a REVIEW group | [bob-cli-16k.1.3](bob-cli-16k.1.3.md) | 2026-12-25 10:40:51 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -29,20 +29,21 @@ walk_ledger: move due waiting rows into REVIEW in the live queue, keep it curren
 
 - **Depends on:** [bob-cli-16k.1.2](bob-cli-16k.1.2.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.8](bob-cli-16k.1.8.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`950f8f2`](https://github.com/bobs-org/bob-cli/commit/950f8f2e19f8f2c1b49585ef1f8acb71a42fdea9) | docs(freshness): describe the REVIEW group in Obsidian | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2026-12-25 14:06:00 EST |
+| bob-plugins | [`bob-plugins@f46b092`](https://github.com/bobs-org/bob-plugins/commit/f46b0923ea75498189219093f822cc3a15b8f7cd) | feat(ledger-tools): walk returned tasks in a REVIEW group | [bob-cli-16k.1.5](bob-cli-16k.1.5.md) | 2026-12-25 14:07:39 EST |
 
 <!-- sase:referenced-by:start -->
 
