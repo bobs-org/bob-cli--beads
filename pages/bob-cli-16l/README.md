@@ -72,7 +72,7 @@ flowchart TD
     n2["bob-cli-16l.1.1: Fix what `bob task merge` gets wrong for sections [closed]"]
     n3["bob-cli-16l.1.2: Work out what each picker row says and does [closed]"]
     n4["bob-cli-16l.1.3: Let bob file tasks with no ID and report exactly what it wrote [closed]"]
-    n5["bob-cli-16l.1.4: Give the plugins every merge destination and a complete Undo [in_progress]"]
+    n5["bob-cli-16l.1.4: Give the plugins every merge destination and a complete Undo [closed]"]
     n6["bob-cli-16l.1.5: Send task to… files tasks as notes [in_progress]"]
     n7["bob-cli-16l.1.6: Show the real result before Enter [in_progress]"]
     n8["bob-cli-16l.1.7: Merge into tasks and drawers from the same box [in_progress]"]
@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16l.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md) | [bob-cli-16l.1.1](bob-cli-16l.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md) | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md) | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16l.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md) | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md) | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md) | [bob-cli-16l.1.5](bob-cli-16l.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 0 |
@@ -116,6 +116,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@58dc691`](https://github.com/bobs-org/bob-plugins/commit/58dc69120c648262c687d3d0ec50574f6e677b0a) | feat(navigation): model the rows of the Send task to picker | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 2026-12-25 10:55:17 EST |
 | bob-cli | [`2b75690`](https://github.com/bobs-org/bob-cli/commit/2b756907cd43e798500387f1cd902529a4f02295) | fix(task-merge): file tasks into sections where and as asked | [bob-cli-16l.1.1](bob-cli-16l.1.1.md) | 2026-12-25 11:31:33 EST |
 | bob-cli | [`daa7b90`](https://github.com/bobs-org/bob-cli/commit/daa7b907347168d78d7806fde9bb8e6a9fce7cc7) | feat(task-merge): file tasks without an ID and report every write | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 2026-12-25 13:09:41 EST |
+| bob-plugins | [`bob-plugins@ca80a02`](https://github.com/bobs-org/bob-plugins/commit/ca80a0235e12122aacaca0703e428c595330f8f3) | feat(ledger-tools): file tasks into sections, notes, and drawers | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 2026-12-25 15:16:34 EST |
 
 <!-- sase:referenced-by:start -->
 

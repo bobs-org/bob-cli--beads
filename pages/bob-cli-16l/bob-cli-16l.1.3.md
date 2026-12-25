@@ -21,7 +21,7 @@ Verified: `sase tool run check` succeeded (run c276f26046f7dda20caf93e811908413)
 ## Dependencies
 
 - **Depends on:** [bob-cli-16l.1.1](bob-cli-16l.1.1.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16l.1.4](bob-cli-16l.1.4.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.4](bob-cli-16l.1.4.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -34,3 +34,15 @@ Verified: `sase tool run check` succeeded (run c276f26046f7dda20caf93e811908413)
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`daa7b90`](https://github.com/bobs-org/bob-cli/commit/daa7b907347168d78d7806fde9bb8e6a9fce7cc7) | feat(task-merge): file tasks without an ID and report every write | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 2026-12-25 13:09:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md
+
+<!-- sase:referenced-by:end -->
