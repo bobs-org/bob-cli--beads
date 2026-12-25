@@ -18,3 +18,9 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 - **Depends on:** [bob-cli-16u.1.5](bob-cli-16u.1.5.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.11/README.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |

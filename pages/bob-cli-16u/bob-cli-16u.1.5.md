@@ -14,3 +14,9 @@ claim: in bob-cli, add claim_task v2, which no longer compares the full task tex
 ## Dependencies
 
 - **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 0 |

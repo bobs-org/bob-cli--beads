@@ -16,3 +16,9 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 - **Depends on:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.3](bob-cli-16u.1.3.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |

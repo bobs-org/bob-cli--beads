@@ -14,3 +14,9 @@ admit: in sase, give approved-launch admission its own job, woken by a grant, th
 ## Dependencies
 
 - **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |

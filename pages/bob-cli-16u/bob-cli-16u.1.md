@@ -10,3 +10,9 @@
 ## Description
 
 An edit to an Obsidian task replaces the text on its Bob bead and reminds the working agent once, and half of all #agent tags are admitted within 90 seconds, with no new sync conflicts.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.land/README.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 0 |

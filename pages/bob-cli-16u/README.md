@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-16u
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-16u.plan` · **Size:** large
 **Created:** 2026-12-25 09:07:58 EST
 
 <!-- sase:links:start -->
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:bob-cli-13q][1] | bob-cli-16u — depends on → bob-cli-13q |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13q/README.md
 
@@ -76,5 +78,94 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16u: Propagate all Obsidian task changes to corresponding bob task beads! [open]"]
+    n0["bob-cli-16u: Propagate all Obsidian task changes to corresponding bob task beads! [in_progress]"]
+    n1["bob-cli-16u.1: Bob task edits reach the running agent, and tagged tasks start in minutes [in_progress]"]
+    n2["bob-cli-16u.1.1: Make the dispatch tick cheap [in_progress]"]
+    n3["bob-cli-16u.1.10: Show task changes in Obsidian [in_progress]"]
+    n4["bob-cli-16u.1.11: A short lane for new tags and edits [in_progress]"]
+    n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [in_progress]"]
+    n6["bob-cli-16u.1.13: Stop committing heartbeats [in_progress]"]
+    n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]
+    n8["bob-cli-16u.1.2: Turn on the note queue [in_progress]"]
+    n9["bob-cli-16u.1.3: Admit an approved launch at once [in_progress]"]
+    n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [in_progress]"]
+    n11["bob-cli-16u.1.5: Let a claim land on an edited task [in_progress]"]
+    n12["bob-cli-16u.1.6: Vault-sync marker and task-change facts [in_progress]"]
+    n13["bob-cli-16u.1.7: Compare two versions of a task [in_progress]"]
+    n14["bob-cli-16u.1.8: Keep the bead's task text current [in_progress]"]
+    n15["bob-cli-16u.1.9: Reach epics, closed tasks and the agent note [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n1 --> n14
+    n1 --> n15
+    n2 -.-> n14
+    n3 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n5
+    n5 -.-> n7
+    n6 -.-> n7
+    n8 -.-> n4
+    n9 -.-> n7
+    n10 -.-> n14
+    n11 -.-> n4
+    n12 -.-> n3
+    n12 -.-> n4
+    n12 -.-> n15
+    n13 -.-> n14
+    n14 -.-> n15
+    n15 -.-> n4
+    n15 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | [bob-cli-16u.1.1](bob-cli-16u.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.11/README.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | [bob-cli-16u.1.13](bob-cli-16u.1.13.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | [bob-cli-16u.1.4](bob-cli-16u.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md) | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md) | [bob-cli-16u.1.7](bob-cli-16u.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md) | [bob-cli-16u.1.9](bob-cli-16u.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.land/README.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@0bd0439`](https://github.com/bbugyi200/dotfiles/commit/0bd04397d5ec46a7c4c7ba9f78791d730043011e) | feat(bob): turn on the note queue for athena and apollo | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 2026-12-25 10:29:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-16u.cld][1] | Research the bead's task | 1 |
+| read-by | [agent:research.bob-cli-16u.gem][2] | Read bob-cli-16u and its linked dependency bob-cli-13q for live task bead mirroring research | 1 |
+| read-by | [agent:research.bob-cli-16u.grk][3] | Load the sponsoring bead's task, instructions, and links before designing the mirror | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-16u.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-16u.gem/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-16u.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -16,3 +16,9 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 - **Blocks:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 0 |
