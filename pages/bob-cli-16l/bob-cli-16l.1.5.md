@@ -48,7 +48,9 @@ picker: bob-plugins feat(navigation) turning the Ctrl+Shift+M picker into Send t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-16l.1.6][2] | Need prior and later phase notes for the preview phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ guide: bob-cli docs adding a short how-to for sending a task from Obsidian and c
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

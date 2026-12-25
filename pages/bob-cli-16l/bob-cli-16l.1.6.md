@@ -30,7 +30,7 @@ CORRECTIONS to my notes: in note 1, re-pointed dependents do show in the strip, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -51,7 +51,9 @@ CORRECTIONS to my notes: in note 1, re-pointed dependents do show in the strip, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.5][1] | Need prior phase results and notes for the picker phase | 1 |
+| read-by | [agent:bob-cli-16l.1.6][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md
 
 <!-- sase:referenced-by:end -->
