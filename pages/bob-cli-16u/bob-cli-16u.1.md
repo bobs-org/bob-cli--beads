@@ -7,6 +7,18 @@
 **Created:** 2026-12-25 10:16:17 EST
 **Plan:** [202612/bob\_task\_live\_updates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_task_live_updates.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_task_live_updates.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_task_live_updates.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 An edit to an Obsidian task replaces the text on its Bob bead and reminds the working agent once, and half of all #agent tags are admitted within 90 seconds, with no new sync conflicts.

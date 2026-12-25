@@ -86,8 +86,8 @@ flowchart TD
     n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [in_progress]"]
     n6["bob-cli-16u.1.13: Stop committing heartbeats [in_progress]"]
     n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]
-    n8["bob-cli-16u.1.2: Turn on the note queue [in_progress]"]
-    n9["bob-cli-16u.1.3: Admit an approved launch at once [in_progress]"]
+    n8["bob-cli-16u.1.2: Turn on the note queue [closed]"]
+    n9["bob-cli-16u.1.3: Admit an approved launch at once [closed]"]
     n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [in_progress]"]
     n11["bob-cli-16u.1.5: Let a claim land on an edited task [in_progress]"]
     n12["bob-cli-16u.1.6: Vault-sync marker and task-change facts [in_progress]"]
@@ -138,7 +138,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | [bob-cli-16u.1.13](bob-cli-16u.1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | [bob-cli-16u.1.4](bob-cli-16u.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 0 |
@@ -147,12 +147,6 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md) | [bob-cli-16u.1.9](bob-cli-16u.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.land/README.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@0bd0439`](https://github.com/bbugyi200/dotfiles/commit/0bd04397d5ec46a7c4c7ba9f78791d730043011e) | feat(bob): turn on the note queue for athena and apollo | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 2026-12-25 10:29:39 EST |
 
 <!-- sase:referenced-by:start -->
 
