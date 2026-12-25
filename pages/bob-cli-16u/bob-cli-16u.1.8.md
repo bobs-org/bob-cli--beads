@@ -15,7 +15,7 @@ live: in sase-bob, replace the bead's bob_task text and add one bridge note when
 
 - **Depends on:** [bob-cli-16u.1.1](bob-cli-16u.1.1.md) ◐ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.4](bob-cli-16u.1.4.md) ◐ · ⧖ 2026-12-25
-- **Depends on:** [bob-cli-16u.1.7](bob-cli-16u.1.7.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.7](bob-cli-16u.1.7.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

@@ -91,7 +91,7 @@ flowchart TD
     n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [in_progress]"]
     n11["bob-cli-16u.1.5: Let a claim land on an edited task [closed]"]
     n12["bob-cli-16u.1.6: Vault-sync marker and task-change facts [in_progress]"]
-    n13["bob-cli-16u.1.7: Compare two versions of a task [in_progress]"]
+    n13["bob-cli-16u.1.7: Compare two versions of a task [closed]"]
     n14["bob-cli-16u.1.8: Keep the bead's task text current [in_progress]"]
     n15["bob-cli-16u.1.9: Reach epics, closed tasks and the agent note [in_progress]"]
     n0 --> n1
@@ -141,18 +141,12 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | [bob-cli-16u.1.4](bob-cli-16u.1.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md) | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md) | [bob-cli-16u.1.7](bob-cli-16u.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md) | [bob-cli-16u.1.9](bob-cli-16u.1.9.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.land/README.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`6dead4f`](https://github.com/bobs-org/bob-cli/commit/6dead4faf1a20b594c57f31717924e3266a31a79) | feat(agents): let a queued claim land on an edited task | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 2026-12-25 11:45:20 EST |
 
 <!-- sase:referenced-by:start -->
 
