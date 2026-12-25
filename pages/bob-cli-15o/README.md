@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15o.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15o.1.6/README.md) | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.7.md) | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15o.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.8.md) | [bob-cli-15o.1.8](bob-cli-15o.1.8.md) | 0 |
-| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.land.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.land.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 2 |
 
 ## Commits
 
@@ -108,6 +108,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@074396e`](https://github.com/bobs-org/bob-plugins/commit/074396e4fd7772c26fc9d99e415100954a1b9dfc) | feat(ledger-tools): file answers by root on the Answer Card | [bob-cli-15o.1.6](bob-cli-15o.1.6.md) | 2026-12-24 15:22:16 EST |
 | bob-mac-capture | [`bob-mac-capture@2e5fd29`](https://github.com/bobs-org/bob-mac-capture/commit/2e5fd2913682c088d020a103626f2d2a1d6b23fd) | feat(capture)!: preview the root an answer files under, and guard Return | [bob-cli-15o.1.7](bob-cli-15o.1.7.md) | 2026-12-24 16:10:27 EST |
 | bob-mac-capture | [`bob-mac-capture@83dd04c`](https://github.com/bobs-org/bob-mac-capture/commit/83dd04c199d8224d8fdf4172c02c63d2b75a22ad) | fix(capture): never finish a task whose preview failed | [bob-cli-15o.1](bob-cli-15o.1.md) | 2026-12-25 14:56:28 EST |
+| bob-cli--plans | [`bob-cli--plans@bc82169`](https://github.com/bobs-org/bob-cli--plans/commit/bc82169b1a4149d05633fbc078f0655fae4ddbd8) | docs(plans): mark the question root field epic done | [bob-cli-15o.1](bob-cli-15o.1.md) | 2026-12-25 14:56:57 EST |
 
 <!-- sase:referenced-by:start -->
 

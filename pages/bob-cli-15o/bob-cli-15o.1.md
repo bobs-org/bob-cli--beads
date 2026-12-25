@@ -39,13 +39,14 @@ Closing an answered question files its record under the task's root area or proj
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.land.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-15o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15o.1.land.md) | [bob-cli-15o.1](bob-cli-15o.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@83dd04c`](https://github.com/bobs-org/bob-mac-capture/commit/83dd04c199d8224d8fdf4172c02c63d2b75a22ad) | fix(capture): never finish a task whose preview failed | [bob-cli-15o.1](bob-cli-15o.1.md) | 2026-12-25 14:56:28 EST |
+| bob-cli--plans | [`bob-cli--plans@bc82169`](https://github.com/bobs-org/bob-cli--plans/commit/bc82169b1a4149d05633fbc078f0655fae4ddbd8) | docs(plans): mark the question root field epic done | [bob-cli-15o.1](bob-cli-15o.1.md) | 2026-12-25 14:56:57 EST |
 
 <!-- sase:referenced-by:start -->
 
