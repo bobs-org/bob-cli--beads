@@ -24,7 +24,7 @@ stage: give the Obsidian label stage two-line rows and the naming question, show
 ## Dependencies
 
 - **Depends on:** [bob-cli-15m.1.3](bob-cli-15m.1.3.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15m.1.6](bob-cli-15m.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

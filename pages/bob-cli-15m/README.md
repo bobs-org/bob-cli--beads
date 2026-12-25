@@ -49,9 +49,9 @@ flowchart TD
     n3["bob-cli-15m.1.2: Descriptions and the ask flag on the capture lanes [closed]"]
     n4["bob-cli-15m.1.3: Obsidian label mirror, write API, and hover text [closed]"]
     n5["bob-cli-15m.1.4: Obsidian label stage, naming question, and manager [closed]"]
-    n6["bob-cli-15m.1.5: Mac relation card rows, naming question, and hover text [in_progress]"]
-    n7["bob-cli-15m.1.6: Write the 11 sentences to the live journal [in_progress]"]
-    n8["bob-cli-15m.1.7: Refuse new undescribed labels, then record the rule [in_progress]"]
+    n6["bob-cli-15m.1.5: Mac relation card rows, naming question, and hover text [closed]"]
+    n7["bob-cli-15m.1.6: Write the 11 sentences to the live journal [closed]"]
+    n8["bob-cli-15m.1.7: Refuse new undescribed labels, then record the rule [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-15m.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-15m.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-15m.1.5.md) | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-15m.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | [bob-cli-15m.1.6](bob-cli-15m.1.6.md) | 0 |
-| [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-15m.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-15m.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-15m.1.land/README.md) | [bob-cli-15m.1](bob-cli-15m.1.md) | 0 |
 
 ## Commits
@@ -91,6 +91,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@699a815`](https://github.com/bobs-org/bob-plugins/commit/699a815a8cc134d2f1fd3a0eb3e6c9bf0d328c02) | feat(relations): show what a label means and ask for new ones | [bob-cli-15m.1.4](bob-cli-15m.1.4.md) | 2026-12-24 03:44:05 EST |
 | bob-cli | [`a348962`](https://github.com/bobs-org/bob-cli/commit/a34896292b41d0d81e4152ff3fa01350a503293b) | feat(relations): show label descriptions in capture and warn without one | [bob-cli-15m.1.2](bob-cli-15m.1.2.md) | 2026-12-24 05:29:01 EST |
 | bob-mac-capture | [`bob-mac-capture@f2189e9`](https://github.com/bobs-org/bob-mac-capture/commit/f2189e9563d1c39187dbbedbe3b6bcadf4d2ac3f) | feat(capture): show what relation labels mean and ask about new ones | [bob-cli-15m.1.5](bob-cli-15m.1.5.md) | 2026-12-24 08:23:22 EST |
+| bob-cli | [`787df35`](https://github.com/bobs-org/bob-cli/commit/787df3594577d80b7c91c4cdc53c45f07e9386a5) | feat(relations)!: require a description for new relation labels | [bob-cli-15m.1.7](bob-cli-15m.1.7.md) | 2026-12-25 11:57:06 EST |
 
 <!-- sase:referenced-by:start -->
 

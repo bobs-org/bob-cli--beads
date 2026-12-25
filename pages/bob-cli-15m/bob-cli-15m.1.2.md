@@ -30,7 +30,7 @@ Bench (athena, 40 interleaved runs, p95 before -> after): label menu 56.8 -> 44.
 ## Dependencies
 
 - **Depends on:** [bob-cli-15m.1.1](bob-cli-15m.1.1.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [bob-cli-15m.1.5](bob-cli-15m.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [bob-cli-15m.1.5](bob-cli-15m.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
