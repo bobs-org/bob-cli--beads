@@ -40,13 +40,14 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`11578c9`](https://github.com/bobs-org/bob-cli/commit/11578c97cc0a46bd47856f2193ee0802f54230e4) | docs(agents): describe the task-change marks and the 25-minute Checking rule | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:08:49 EST |
+| bob-plugins | [`bob-plugins@cbb0885`](https://github.com/bobs-org/bob-plugins/commit/cbb0885b225eb8406716c89d54d00c7c2a2d318d) | feat(ledger-tools): show when an agent has not read a changed task | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:16:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -54,8 +55,10 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-16u.1.6][1] | Consumer of the task-change facts | 1 |
+| read-by | [agent:bob-cli-16u.1.10][1] | Check for changes or notes before closing | 2 |
+| read-by | [agent:bob-cli-16u.1.6][2] | Consumer of the task-change facts | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
 
 <!-- sase:referenced-by:end -->
