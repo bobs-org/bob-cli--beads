@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-16i
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-16i` · **Size:** large
 **Created:** 2026-12-25 07:43:22 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16i: Fix task links so we never show links to conflict files! [open]"]
+    n0["bob-cli-16i: Fix task links so we never show links to conflict files! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16i.md) | [bob-cli-16i](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`919c2e0`](https://github.com/bobs-org/bob-cli/commit/919c2e0fb1e0732cafa54fba759e9487f1a08bd4) | docs(conflicts): specify task link copy behavior | [bob-cli-16i](README.md) | 2026-12-25 08:46:02 EST |
