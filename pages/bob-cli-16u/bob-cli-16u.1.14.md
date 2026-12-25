@@ -14,7 +14,7 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ◐ · ⧖ 2026-12-25
-- **Depends on:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.3](bob-cli-16u.1.3.md) ✓ · ⧖ 2026-12-25
 
 ## Agents

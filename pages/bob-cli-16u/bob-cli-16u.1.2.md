@@ -36,7 +36,9 @@ queue: in chezmoi, set notes.servers after checking all three machines, so serve
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.8][1] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][2] | Sibling phase notes that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

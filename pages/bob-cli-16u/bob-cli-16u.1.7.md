@@ -38,9 +38,11 @@ asks: in sase-bob, add the pure code that parses a rendered task, decides whethe
 | read-by | [agent:bob-cli-16u.1.6][1] | Sibling phase asks: shared vocabulary for blocked reasons | 1 |
 | read-by | [agent:bob-cli-16u.1.7][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-16u.1.8][3] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][4] | Sibling phase notes that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

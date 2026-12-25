@@ -32,7 +32,7 @@ Full sase tool run check: ruff, mypy and coverage pass (91.65%); 2981 tests pass
 ## Dependencies
 
 - **Blocks:** [bob-cli-16u.1.11](bob-cli-16u.1.11.md) ◐ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.13](bob-cli-16u.1.13.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.8](bob-cli-16u.1.8.md) ✓ · ⧖ 2026-12-25
 
@@ -50,8 +50,10 @@ Full sase tool run check: ruff, mypy and coverage pass (91.65%); 2981 tests pass
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.6][1] | Consumer of the task-change facts | 1 |
 | read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][3] | Confirm the close | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -41,8 +41,10 @@ claim: in bob-cli, add claim_task v2, which no longer compares the full task tex
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.5][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][3] | Sibling phase notes that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->
