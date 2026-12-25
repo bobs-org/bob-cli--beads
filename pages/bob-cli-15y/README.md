@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-15y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-15y` · **Size:** large
 **Created:** 2026-12-24 13:46:12 EST
 
 ## Bob Task
@@ -50,5 +50,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-15y: Fix gate actions in Obsidian on my macbook! [open]"]
+    n0["bob-cli-15y: Fix gate actions in Obsidian on my macbook! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-15y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-15y.md) | [bob-cli-15y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@a350707`](https://github.com/bobs-org/bob-plugins/commit/a350707fef8f08b39877859639e7ef57012f8472) | fix(gateway): close card on confirmed answer, follow note on handled gates | [bob-cli-15y](README.md) | 2026-12-24 21:35:31 EST |
