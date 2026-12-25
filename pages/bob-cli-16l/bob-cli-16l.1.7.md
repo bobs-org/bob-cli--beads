@@ -13,7 +13,7 @@ tasks: bob-plugins feat(navigation) adding `+` for tasks and drawers, the pre-fi
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.8](bob-cli-16l.1.8.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

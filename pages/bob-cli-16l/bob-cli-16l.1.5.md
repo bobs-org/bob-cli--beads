@@ -27,7 +27,7 @@ picker: bob-plugins feat(navigation) turning the Ctrl+Shift+M picker into Send t
 
 - **Depends on:** [bob-cli-16l.1.2](bob-cli-16l.1.2.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16l.1.4](bob-cli-16l.1.4.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -40,3 +40,15 @@ picker: bob-plugins feat(navigation) turning the Ctrl+Shift+M picker into Send t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@e177fc8`](https://github.com/bobs-org/bob-plugins/commit/e177fc86a35df7f8f87aff1e65ebb95e4b69daef) | feat(navigation): file a task as a note from Ctrl+Shift+M | [bob-cli-16l.1.5](bob-cli-16l.1.5.md) | 2026-12-25 16:04:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16l.1.5][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
+
+<!-- sase:referenced-by:end -->

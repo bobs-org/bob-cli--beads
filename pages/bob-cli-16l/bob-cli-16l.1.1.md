@@ -42,7 +42,9 @@ repair: bob-cli fix(task-merge) so a task filed into a section leaves Today in t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-16l.1.5][2] | Need prior phase results and notes for the picker phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 
 <!-- sase:referenced-by:end -->

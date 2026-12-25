@@ -47,8 +47,10 @@ rows: bob-plugins feat(navigation) adding the pure, fully tested model behind th
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.2][1] | Check for changes before closing | 2 |
 | read-by | [agent:bob-cli-16l.1.4][2] | Handoff note for the bridge phase | 1 |
+| read-by | [agent:bob-cli-16l.1.5][3] | Need prior phase results and notes for the picker phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 
 <!-- sase:referenced-by:end -->

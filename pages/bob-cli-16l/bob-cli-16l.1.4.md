@@ -45,7 +45,9 @@ bridge: bob-plugins feat(ledger-tools) extending `api.taskMerge` to sections, no
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.4][1] | Confirm the bead closed | 4 |
+| read-by | [agent:bob-cli-16l.1.5][2] | Need prior phase results and notes for the picker phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 
 <!-- sase:referenced-by:end -->

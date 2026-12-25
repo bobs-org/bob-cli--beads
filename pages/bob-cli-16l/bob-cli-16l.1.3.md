@@ -43,8 +43,10 @@ Verified: `sase tool run check` succeeded (run c276f26046f7dda20caf93e811908413)
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.3][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-16l.1.4][2] | Previous phase's notes on the bob contract | 1 |
+| read-by | [agent:bob-cli-16l.1.5][3] | Need prior phase results and notes for the picker phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 
 <!-- sase:referenced-by:end -->
