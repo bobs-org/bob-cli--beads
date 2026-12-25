@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/better_review_lane.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/better_review_lane.md
 
@@ -24,6 +24,10 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 The REVIEW limit is 13. Tasks waiting on Bryan's review walk together in their own REVIEW group in `]s`. Area and project notes keep Review, In Progress, and Next tasks under three separate headings instead of one. No task line changes, no task becomes due or stops being due, and the new headings can be turned on and off without damaging a note.
+
+## Notes
+
+[2026-12-25T18:12:45Z · bob-cli-15m.1.land] DISCOVERED ISSUE: bob-cli's CI and Release runs fail in the package job since 080a0cad1 (bob-cli-16k.1.2), so no version can ship. Error: 'test-only file included; exclude it in Cargo.toml: src/native/freshness/vector_vault.rs'. That commit added the file as a test-only module, and Cargo.toml's exclude list does not name it. Seen in CI runs 51818103354 (787df3594) and 51820322410 (77eacbfde) and Release run 51821458761. The last green CI was a4f45e78c. Reproduce with: just package-check. Found by the bob-cli-15m.1 land agent.
 
 ## Agents
 
@@ -38,9 +42,11 @@ The REVIEW limit is 13. Tasks waiting on Bryan's review walk together in their o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.2][1] | Need epic notes and sibling phase context | 1 |
-| read-by | [agent:research.bob-cli-16m.final][2] | Check overlap between the in-progress REVIEW lane epic and the Ctrl+Enter review design | 1 |
+| read-by | [agent:bob-cli-16k.1.6][2] | Need sibling phase states and notes | 1 |
+| read-by | [agent:research.bob-cli-16m.final][3] | Check overlap between the in-progress REVIEW lane epic and the Ctrl+Enter review design | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16m.final/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16m.final/README.md
 
 <!-- sase:referenced-by:end -->

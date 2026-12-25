@@ -36,3 +36,15 @@ sections_rule: add both layouts and safe repair to the pure grouping transform, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`77eacbf`](https://github.com/bobs-org/bob-cli/commit/77eacbfdef89345cd5a1751967e06281e669aa44) | feat(tasks): read separate Review, In Progress and Next sections | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 2026-12-25 12:14:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-16k.1.6][1] | Check for changes to the bead before closing it | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md
+
+<!-- sase:referenced-by:end -->
