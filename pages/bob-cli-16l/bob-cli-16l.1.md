@@ -7,6 +7,24 @@
 **Created:** 2026-12-25 09:40:11 EST
 **Plan:** [202612/send\_task\_from\_obsidian\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/send_task_from_obsidian_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Ctrl+Shift+M in Obsidian still moves a task instantly, and can now also file it as a note bullet under any H2 in this note or another one, creating the heading when it is missing. The original is cancelled with a link to its new home, the cursor lands on the new bullet, and Undo restores every file that changed.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.land/README.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 0 |

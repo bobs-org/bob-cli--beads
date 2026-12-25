@@ -15,3 +15,9 @@ preview: bob-plugins feat(navigation) adding the strip that shows the dry run's 
 
 - **Depends on:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.7](bob-cli-16l.1.7.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 0 |

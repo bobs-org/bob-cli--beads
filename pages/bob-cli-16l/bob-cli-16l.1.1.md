@@ -14,3 +14,9 @@ repair: bob-cli fix(task-merge) so a task filed into a section leaves Today in t
 ## Dependencies
 
 - **Blocks:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md) | [bob-cli-16l.1.1](bob-cli-16l.1.1.md) | 0 |

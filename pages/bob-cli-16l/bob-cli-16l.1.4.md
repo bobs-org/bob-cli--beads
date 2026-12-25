@@ -15,3 +15,9 @@ bridge: bob-plugins feat(ledger-tools) extending `api.taskMerge` to sections, no
 
 - **Depends on:** [bob-cli-16l.1.3](bob-cli-16l.1.3.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.5](bob-cli-16l.1.5.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md) | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 0 |

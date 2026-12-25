@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-16l
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-16l.plan` · **Size:** large
 **Created:** 2026-12-25 08:12:05 EST
 
 <!-- sase:links:start -->
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:bob-cli-152][1] | bob-cli-16l — depends on → bob-cli-152 |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-152/README.md
 
@@ -65,5 +67,72 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16l: Add support to the `&lt;ctrl+shift+m&gt;` keymap in Obsidian for all of the functionality supported by the `&gt;` capture syntax! [open]"]
+    n0["bob-cli-16l: Add support to the `&lt;ctrl+shift+m&gt;` keymap in Obsidian for all of the functionality supported by the `&gt;` capture syntax! [in_progress]"]
+    n1["bob-cli-16l.1: File a task as a note with Ctrl+Shift+M [in_progress]"]
+    n2["bob-cli-16l.1.1: Fix what `bob task merge` gets wrong for sections [in_progress]"]
+    n3["bob-cli-16l.1.2: Work out what each picker row says and does [closed]"]
+    n4["bob-cli-16l.1.3: Let bob file tasks with no ID and report exactly what it wrote [in_progress]"]
+    n5["bob-cli-16l.1.4: Give the plugins every merge destination and a complete Undo [in_progress]"]
+    n6["bob-cli-16l.1.5: Send task to… files tasks as notes [in_progress]"]
+    n7["bob-cli-16l.1.6: Show the real result before Enter [in_progress]"]
+    n8["bob-cli-16l.1.7: Merge into tasks and drawers from the same box [in_progress]"]
+    n9["bob-cli-16l.1.8: Document the new key [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n4
+    n3 -.-> n6
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md) | [bob-cli-16l.1.1](bob-cli-16l.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md) | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16l.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md) | [bob-cli-16l.1.3](bob-cli-16l.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md) | [bob-cli-16l.1.4](bob-cli-16l.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md) | [bob-cli-16l.1.5](bob-cli-16l.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md) | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.land/README.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@58dc691`](https://github.com/bobs-org/bob-plugins/commit/58dc69120c648262c687d3d0ec50574f6e677b0a) | feat(navigation): model the rows of the Send task to picker | [bob-cli-16l.1.2](bob-cli-16l.1.2.md) | 2026-12-25 10:55:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-16l.cdx][1] | Verify structured task feedback and destination requirements for Ctrl+Shift+M | 2 |
+| read-by | [agent:research.bob-cli-16l.cld][2] | Research brief and its dependency | 1 |
+| read-by | [agent:research.bob-cli-16l.final][3] | Check the request text and any Feedback section before consolidating research | 1 |
+| read-by | [agent:research.bob-cli-16l.gem][4] | Read bob-cli-16l full details and context | 1 |
+| read-by | [agent:research.bob-cli-16l.grk][5] | Read bob-cli-16l task, notes, and linked capture work for Ctrl+Shift+M design | 1 |
+| read-by | [agent:research.bob-cli-16m.final][6] | Check whether running tasks touch the same Ctrl+Enter code | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16l.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16l.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16l.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16l.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16l.grk/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-16m.final/README.md
+
+<!-- sase:referenced-by:end -->

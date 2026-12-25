@@ -15,3 +15,9 @@ tasks: bob-plugins feat(navigation) adding `+` for tasks and drawers, the pre-fi
 
 - **Depends on:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ◐ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16l.1.8](bob-cli-16l.1.8.md) ◐ · ⧖ 2026-12-25
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 0 |
