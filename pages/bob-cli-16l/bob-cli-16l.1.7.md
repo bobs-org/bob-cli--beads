@@ -24,7 +24,7 @@ tasks: bob-plugins feat(navigation) adding `+` for tasks and drawers, the pre-fi
 ## Dependencies
 
 - **Depends on:** [bob-cli-16l.1.6](bob-cli-16l.1.6.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16l.1.8](bob-cli-16l.1.8.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16l.1.8](bob-cli-16l.1.8.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -45,7 +45,9 @@ tasks: bob-plugins feat(navigation) adding `+` for tasks and drawers, the pre-fi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.6][1] | Need prior and later phase notes for the preview phase | 1 |
+| read-by | [agent:bob-cli-16l.1.7][2] | Confirm the close | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md
 
 <!-- sase:referenced-by:end -->

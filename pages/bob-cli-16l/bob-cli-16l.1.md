@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/send_task_from_obsidian_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/send_task_from_obsidian_1.md
 
@@ -41,10 +41,12 @@ Ctrl+Shift+M in Obsidian still moves a task instantly, and can now also file it 
 | read-by | [agent:bob-cli-16l.1.3][2] | Confirm the parent epic stayed open | 1 |
 | read-by | [agent:bob-cli-16l.1.4][3] | Parent epic notes | 1 |
 | read-by | [agent:bob-cli-16l.1.5][4] | Need prior phase results and notes for the picker phase | 1 |
+| read-by | [agent:bob-cli-16l.1.7][5] | Need epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.4/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md
 
 <!-- sase:referenced-by:end -->

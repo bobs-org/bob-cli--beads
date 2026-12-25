@@ -76,7 +76,7 @@ flowchart TD
     n6["bob-cli-16l.1.5: Send task to… files tasks as notes [closed]"]
     n7["bob-cli-16l.1.6: Show the real result before Enter [closed]"]
     n8["bob-cli-16l.1.7: Merge into tasks and drawers from the same box [closed]"]
-    n9["bob-cli-16l.1.8: Document the new key [in_progress]"]
+    n9["bob-cli-16l.1.8: Document the new key [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -106,7 +106,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16l.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md) | [bob-cli-16l.1.5](bob-cli-16l.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16l.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md) | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md) | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.land/README.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 0 |
 
 ## Commits
@@ -120,6 +120,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@e177fc8`](https://github.com/bobs-org/bob-plugins/commit/e177fc86a35df7f8f87aff1e65ebb95e4b69daef) | feat(navigation): file a task as a note from Ctrl+Shift+M | [bob-cli-16l.1.5](bob-cli-16l.1.5.md) | 2026-12-25 16:04:09 EST |
 | bob-plugins | [`bob-plugins@e8c9a94`](https://github.com/bobs-org/bob-plugins/commit/e8c9a948a2cccc2e2329c4d33cb24b85cd249081) | feat(navigation): preview a filing in Send task to… before Enter | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 2026-12-25 17:13:12 EST |
 | bob-plugins | [`bob-plugins@a84da0d`](https://github.com/bobs-org/bob-plugins/commit/a84da0da9e6f9607731ef44ce4d3c23251e4a9d8) | feat(navigation): merge into tasks and drawers from Send task to… | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 2026-12-25 18:07:13 EST |
+| bob-cli | [`96d30e7`](https://github.com/bobs-org/bob-cli/commit/96d30e761c11ea99e361827bb7b037ea48ab6304) | docs(guides): explain how to move or file a task with Ctrl+Shift+M | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 2026-12-25 18:56:07 EST |
 
 <!-- sase:referenced-by:start -->
 
