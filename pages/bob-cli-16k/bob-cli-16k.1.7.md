@@ -13,7 +13,7 @@ sections_writers: wire plan.split_lane_sections and guarded agent lookups into s
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ◐ · ⧖ 2026-12-25
+- **Depends on:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
 
 ## Agents

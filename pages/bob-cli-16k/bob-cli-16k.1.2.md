@@ -20,9 +20,9 @@ walk_rule: add the in_review tier, its order, row words, and schema 18 output to
 ## Dependencies
 
 - **Blocks:** [bob-cli-16k.1.3](bob-cli-16k.1.3.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16k.1.4](bob-cli-16k.1.4.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.4](bob-cli-16k.1.4.md) ✓ · ⧖ 2026-12-25
 - **Blocks:** [bob-cli-16k.1.5](bob-cli-16k.1.5.md) ◐ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
