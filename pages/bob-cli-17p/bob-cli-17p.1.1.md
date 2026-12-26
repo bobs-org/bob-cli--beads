@@ -44,7 +44,9 @@ landing-hold: add a bounded refresh hold to bob-ledger-tools, take it from every
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17p.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-17p.1.4][2] | Read its handoff for cheap-repaints | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
 
 <!-- sase:referenced-by:end -->

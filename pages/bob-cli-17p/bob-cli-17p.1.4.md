@@ -32,3 +32,15 @@ cheap-repaints: skip hidden editors when property cards refresh, catch them up w
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@6eae571`](https://github.com/bobs-org/bob-plugins/commit/6eae571329a200b0795b517ef8fc2d4a4d34fa2d) | perf(plugins): repaint only visible tabs and look up inbox notes directly | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 2026-12-26 09:03:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17p.1.4][1] | Confirm the close took effect | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+
+<!-- sase:referenced-by:end -->

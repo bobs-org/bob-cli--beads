@@ -14,7 +14,7 @@ landing-proof: add count tests with five open tabs, an in-memory landing timer, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-17p.1.1](bob-cli-17p.1.1.md) ✓ · ⧖ 2026-12-26
-- **Depends on:** [bob-cli-17p.1.2](bob-cli-17p.1.2.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17p.1.2](bob-cli-17p.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17p.1.3](bob-cli-17p.1.3.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17p.1.4](bob-cli-17p.1.4.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17p.1.6](bob-cli-17p.1.6.md) ◐ · ⧖ 2026-12-26
