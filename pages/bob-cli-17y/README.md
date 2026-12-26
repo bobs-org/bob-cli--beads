@@ -72,7 +72,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-17y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.md) | [bob-cli-17y](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.1/README.md) | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.3/README.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.3.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 0 |
@@ -84,3 +84,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@1e08441`](https://github.com/bobs-org/bob-plugins/commit/1e084415b19fc839645c7e8baf546e30102918ca) | feat(ledger-tools): list a task's agents for other plugins | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 2026-12-26 13:41:15 EST |
+| bob-plugins | [`bob-plugins@532a4b7`](https://github.com/bobs-org/bob-plugins/commit/532a4b7f78adf8e359572981dcb991d051bd8688) | feat(bob-navigation-hotkeys): read agent recipes from config and compose them | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:58:29 EST |
