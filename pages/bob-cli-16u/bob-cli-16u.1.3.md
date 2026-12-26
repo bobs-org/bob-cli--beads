@@ -23,7 +23,7 @@ admit: in sase, give approved-launch admission its own job, woken by a grant, th
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

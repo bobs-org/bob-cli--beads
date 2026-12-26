@@ -24,7 +24,7 @@ quiet: in sase-bob, write observed_at together with another change or every ten 
 ## Dependencies
 
 - **Depends on:** [bob-cli-16u.1.10](bob-cli-16u.1.10.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.14](bob-cli-16u.1.14.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.9](bob-cli-16u.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents

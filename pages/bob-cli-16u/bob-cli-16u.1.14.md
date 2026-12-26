@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-16u.1](bob-cli-16u.1.md) / bob-cli-16u.1.14
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.bob-cli-16u.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.research.bob-cli-16u.plan.md) · **Assignee:** `bob-cli-16u.1.14` · **Size:** medium
-**Created:** 2026-12-25 10:16:25 EST
+**Created:** 2026-12-25 10:16:25 EST · **Closed:** 2026-12-26 04:08:35 EST
 **Plan:** [202612/bob\_task\_live\_updates.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_task_live_updates.md)
 
 ## Description
@@ -24,6 +24,25 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 [2026-12-26T08:59:16Z · bob-cli-16u.1.14--4] PROGRESS (rollout step 3 of 4 done, apollo): live updates have been on since 2026-12-26 03:50 EST. Six dispatch ticks since then ended ok, nothing tripped or was blocked, and no text or note has had to be sent. The deferred count rose from 1 to 2 with the first of them; the next note says why, and it is harmless. The short lane on apollo is the last step.
 
 [2026-12-26T08:59:23Z · bob-cli-16u.1.14--4] PROPOSED FOLLOW-UP: an archived task with a picture or file keeps live updates retrying every minute while its bead is open. sase-bob reads every attachment before it compares the texts (draft.py load_task_attachments), bob refuses that read for a task in done/ (task_not_found, 'no live note matches'), and live_updates._draft_rules turns every bob error into 'try again next tick'. Seen on apollo with dev-1r, whose task was finished on 2026-12-22 but whose request is still held as 'launch unproven' and whose bead is still open. Nothing is sent or lost; it costs about 2 s a tick and one deferred count. Fix: treat a gone-type error there as nothing to send, or skip the files of an archived done task; belongs to sase-bob.
+
+[2026-12-26T09:08:24Z · bob-cli-16u.1.14--5] PROPOSED FOLLOW-UP: the scheduler job epic_liveness also fails on every run on apollo, about once a minute, for a different reason than on athena (note 4). Its log says 'gh_bobs-org__bob-cli/bob-cli-w6: close token already has proc epic-recovery-45d52ce0...', and the bob-cli-w6 message has been in that log since at least 2026-12-21 16:33 EST, so it is older than this rollout. bob-cli-w6 still reads IN_PROGRESS although its three phases are closed and its land agent wrote its audit on 2026-12-09. Two things to settle: whether bob-cli-w6 still needs its landing repairs or can be closed, and why sase keeps retrying a recovery whose close token is already taken. The second belongs to sase.
+
+[2026-12-26T09:08:35Z · bob-cli-16u.1.14--5] ROLLOUT DONE: live updates and the short lane are on, on both servers (times EST, 2026-12-26).
+
+athena: live updates since 03:30, short lane since 03:42. apollo: live updates since 03:50, short lane since 04:01, when its scheduler restarted (pid 1282735 -> 1369639). Fast admission and the note queue are on on both; the Mac is enrolled, can make v2 claims, and has nothing pending.
+
+Checked at 04:07 on both: `sase bob doctor` 0 errors and 0 warnings; the last dispatch tick ended ok; no trip; no vault conflict; no blocked update. On apollo all 14 ticks from 03:51 to 04:07 ended ok. Each lane lists its job, has 0 errors, ran once when its scheduler started and has skipped since; it is not started every 2 seconds.
+
+NOT SEEN LIVE YET:
+- No real task edit has reached an agent: 0 texts and 0 notes sent on both machines. That path is proven only by the drills on scratch data (note 1).
+- Start times are not measured. Neither machine has a start from a tag in the last 7 days, so there are 0 of the 10 starts wanted and nothing to compare with the target (half within 90 s, nine in ten within 2 min). `sase bob dispatch status` and `sase bob doctor` show the times once tags arrive.
+- The lane has not yet been woken by a vault sync. Until one changes an agent's task it runs only at its start and once an hour.
+
+LEFT OFF: bead.changes.enforcement, because the reviewer chose fail_ignored = no. A run whose agent ignores a change after its extra turn does not fail.
+
+To go back, set bob_sase.live_updates.enabled to false, or disable bob_dispatch_lane and restart the scheduler, in that machine's chezmoi file (sase_athena.yml or sase_apollo.yml). The 60-second tick still does all of the lane's work.
+
+Open follow-ups for the land agent: notes 2, 4, 6 and 7. None blocks the rollout. No --epic-symbol entries.
 
 ## Dependencies
 
@@ -57,6 +76,7 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 | read-by | [agent:bob-cli-16u.1.14][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-16u.1.14--1][2] | Resume rollout after the update gate: need notes, decisions and remaining scope | 1 |
 | read-by | [agent:bob-cli-16u.1.14--3][2] | Check current notes before adding one | 1 |
+| read-by | [agent:bob-cli-16u.1.14--4][2] | Check the two new notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-16u
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-16u.plan` · **Size:** large
-**Created:** 2026-12-25 09:07:58 EST
+**Created:** 2026-12-25 09:07:58 EST · **Closed:** 2026-12-26 06:20:21 EST
 
 <!-- sase:links:start -->
 
@@ -78,14 +78,14 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16u: Propagate all Obsidian task changes to corresponding bob task beads! [in_progress]"]
-    n1["bob-cli-16u.1: Bob task edits reach the running agent, and tagged tasks start in minutes [in_progress]"]
+    n0["bob-cli-16u: Propagate all Obsidian task changes to corresponding bob task beads! [closed]"]
+    n1["bob-cli-16u.1: Bob task edits reach the running agent, and tagged tasks start in minutes [closed]"]
     n2["bob-cli-16u.1.1: Make the dispatch tick cheap [closed]"]
     n3["bob-cli-16u.1.10: Show task changes in Obsidian [closed]"]
     n4["bob-cli-16u.1.11: A short lane for new tags and edits [closed]"]
     n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [closed]"]
     n6["bob-cli-16u.1.13: Stop committing heartbeats [closed]"]
-    n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]
+    n7["bob-cli-16u.1.14: Drill, roll out and document [closed]"]
     n8["bob-cli-16u.1.2: Turn on the note queue [closed]"]
     n9["bob-cli-16u.1.3: Admit an approved launch at once [closed]"]
     n10["bob-cli-16u.1.4: Let a bridge update a bead's task text [closed]"]
@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md) | [bob-cli-16u.1.7](bob-cli-16u.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md) | [bob-cli-16u.1.9](bob-cli-16u.1.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.land/README.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.land.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 1 |
 
 ## Commits
 
@@ -164,6 +164,7 @@ flowchart TD
 | chezmoi | [`chezmoi@5012e2d`](https://github.com/bbugyi200/dotfiles/commit/5012e2dbcf2b04b88fa0cca21dde6c220acd9d56) | feat(athena): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:41:26 EST |
 | chezmoi | [`chezmoi@74a03b5`](https://github.com/bbugyi200/dotfiles/commit/74a03b5c2102c9e48acc9c0af46dd3b2821c4264) | feat(apollo): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:49:38 EST |
 | chezmoi | [`chezmoi@66c80a5`](https://github.com/bbugyi200/dotfiles/commit/66c80a5f44d886e0e8ba3d46af2c9902ce40988b) | feat(apollo): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 04:00:24 EST |
+| bob-cli | [`2224ef8`](https://github.com/bobs-org/bob-cli/commit/2224ef8193ccfc4d8490f1b67472d2ae7e222cd6) | fix(conflicts): show what a held claim does, not the edit it keeps | [bob-cli-16u.1](bob-cli-16u.1.md) | 2026-12-26 06:21:38 EST |
 
 <!-- sase:referenced-by:start -->
 
