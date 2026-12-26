@@ -27,7 +27,7 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.2](bob-cli-16u.1.2.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.5](bob-cli-16u.1.5.md) ✓ · ⧖ 2026-12-25
 - **Depends on:** [bob-cli-16u.1.6](bob-cli-16u.1.6.md) ✓ · ⧖ 2026-12-25
@@ -37,7 +37,7 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.11/README.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -45,8 +45,10 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-16u.1.13][1] | Check whether the lane phase also adds ledger v17 | 2 |
+| read-by | [agent:bob-cli-16u.1.11][1] | Confirm it closed | 3 |
+| read-by | [agent:bob-cli-16u.1.13][2] | Check whether the lane phase also adds ledger v17 | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_task_live_updates.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_task_live_updates.md
 
@@ -37,10 +37,12 @@ An edit to an Obsidian task replaces the text on its Bob bead and reminds the wo
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-16u.1.3][1] | Need the epic context for the admit phase | 1 |
-| read-by | [agent:bob-cli-16u.1.7][2] | Epic state and sibling phases | 1 |
+| read-by | [agent:bob-cli-16u.1.11][1] | Epic notes and phase state for lane | 1 |
+| read-by | [agent:bob-cli-16u.1.3][2] | Need the epic context for the admit phase | 1 |
+| read-by | [agent:bob-cli-16u.1.7][3] | Epic state and sibling phases | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md
 
 <!-- sase:referenced-by:end -->

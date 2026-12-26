@@ -83,7 +83,7 @@ flowchart TD
     n2["bob-cli-16u.1.1: Make the dispatch tick cheap [closed]"]
     n3["bob-cli-16u.1.10: Show task changes in Obsidian [closed]"]
     n4["bob-cli-16u.1.11: A short lane for new tags and edits [closed]"]
-    n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [in_progress]"]
+    n5["bob-cli-16u.1.12: Sync the Mac when an agent's task was edited [closed]"]
     n6["bob-cli-16u.1.13: Stop committing heartbeats [closed]"]
     n7["bob-cli-16u.1.14: Drill, roll out and document [in_progress]"]
     n8["bob-cli-16u.1.2: Turn on the note queue [closed]"]
@@ -133,9 +133,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-16u.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | [bob-cli-16u.1.1](bob-cli-16u.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 1 |
-| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.11/README.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2 |
+| [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-16u.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | [bob-cli-16u.1.13](bob-cli-16u.1.13.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 0 |
@@ -155,6 +155,8 @@ flowchart TD
 | bob-cli | [`6dead4f`](https://github.com/bobs-org/bob-cli/commit/6dead4faf1a20b594c57f31717924e3266a31a79) | feat(agents): let a queued claim land on an edited task | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 2026-12-25 11:45:20 EST |
 | bob-cli | [`ba39a3b`](https://github.com/bobs-org/bob-cli/commit/ba39a3ba3dae0dcebd28bdf8d2af15ac2ee03851) | feat(agents): signal task changes from vault sync and record them on agent notes | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 2026-12-25 13:20:07 EST |
 | bob-cli | [`11578c9`](https://github.com/bobs-org/bob-cli/commit/11578c97cc0a46bd47856f2193ee0802f54230e4) | docs(agents): describe the task-change marks and the 25-minute Checking rule | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:08:49 EST |
+| bob-plugins | [`bob-plugins@cbb0885`](https://github.com/bobs-org/bob-plugins/commit/cbb0885b225eb8406716c89d54d00c7c2a2d318d) | feat(ledger-tools): show when an agent has not read a changed task | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:16:06 EST |
+| bob-cli | [`8433e3b`](https://github.com/bobs-org/bob-cli/commit/8433e3b297f0cb0146b456f816cbacd3b6cf0a2f) | docs(vault-sync): describe the early sync from Obsidian | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:09:55 EST |
 
 <!-- sase:referenced-by:start -->
 
