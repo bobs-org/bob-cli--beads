@@ -48,9 +48,11 @@ lane: in sase-bob, run new tags and live updates in their own job woken by the m
 | read-by | [agent:bob-cli-16u.1.11][1] | Confirm it closed | 3 |
 | read-by | [agent:bob-cli-16u.1.12][2] | Hand-off notes on the short lane | 1 |
 | read-by | [agent:bob-cli-16u.1.13][3] | Check whether the lane phase also adds ledger v17 | 2 |
+| read-by | [agent:bob-cli-16u.1.14][4] | Rollout needs what this phase shipped and left off | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md
 
 <!-- sase:referenced-by:end -->

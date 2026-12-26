@@ -39,12 +39,14 @@ fields: in sase-core and sase, add a mutable mark to task-type fields that only 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-16u.1.4][1] | Need the phase scope and design file | 5 |
-| read-by | [agent:bob-cli-16u.1.8][2] | Check sibling phase notes for the live phase | 1 |
-| read-by | [agent:bob-cli-16u.1.9][3] | Sibling phase notes that this phase builds on | 1 |
+| read-by | [agent:bob-cli-16u.1.14][1] | Rollout needs what this phase shipped and left off | 1 |
+| read-by | [agent:bob-cli-16u.1.4][2] | Need the phase scope and design file | 5 |
+| read-by | [agent:bob-cli-16u.1.8][3] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][4] | Sibling phase notes that this phase builds on | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

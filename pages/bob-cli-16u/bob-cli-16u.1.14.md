@@ -27,13 +27,14 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bf3150c`](https://github.com/bobs-org/bob-cli/commit/bf3150c3e33c5e126f0da3f714aaa61f4b23b766) | docs(agents): record how task edits reach a bead and explain the switches | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-25 20:33:27 EST |
+| chezmoi | [`chezmoi@12c7740`](https://github.com/bbugyi200/dotfiles/commit/12c7740ff7ca34c9e263859a9eca2a267b749b17) | feat(athena): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:29:31 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +43,9 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.13][1] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
+| read-by | [agent:bob-cli-16u.1.14][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md
 
 <!-- sase:referenced-by:end -->
