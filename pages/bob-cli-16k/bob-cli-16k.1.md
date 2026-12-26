@@ -57,13 +57,14 @@ NOT GREEN, not from this epic: macOS unit fails on bob-cli-14e. The Mac app's ru
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-16k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.land/README.md) | [bob-cli-16k.1](bob-cli-16k.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.land/README.md) | [bob-cli-16k.1](bob-cli-16k.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9fbb8fc`](https://github.com/bobs-org/bob-cli/commit/9fbb8fc7bc948f4f5f4ff4c8785730e1e0a61c11) | fix(package): leave the REVIEW test vault out of the published crate | [bob-cli-16k.1](bob-cli-16k.1.md) | 2026-12-26 17:57:51 EST |
+| bob-cli--plans | [`bob-cli--plans@7e3d21c`](https://github.com/bobs-org/bob-cli--plans/commit/7e3d21c4ecd556ce672cdbe43f63c812f326e61d) | docs(plans): mark the REVIEW lane epic done | [bob-cli-16k.1](bob-cli-16k.1.md) | 2026-12-26 17:58:36 EST |
 
 <!-- sase:referenced-by:start -->
 
