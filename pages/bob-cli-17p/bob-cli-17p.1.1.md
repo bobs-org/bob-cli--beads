@@ -47,9 +47,11 @@ landing-hold: add a bounded refresh hold to bob-ledger-tools, take it from every
 | read-by | [agent:bob-cli-17p.1.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-17p.1.2][2] | Landing-hold handoff before rebasing quiet-reports onto it | 1 |
 | read-by | [agent:bob-cli-17p.1.4][3] | Read its handoff for cheap-repaints | 1 |
+| read-by | [agent:bob-cli-17p.1.5][4] | Need sibling phase results before proving the landing speed | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md
 
 <!-- sase:referenced-by:end -->

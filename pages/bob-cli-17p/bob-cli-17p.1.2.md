@@ -51,9 +51,11 @@ quiet-reports: areas, projects, notebooks, and albums keep their last good repor
 | read-by | [agent:bob-cli-17p.1.2][1] | Need the phase scope and design file | 4 |
 | read-by | [agent:bob-cli-17p.1.3][2] | See how the quiet recheck of vault reports landed | 1 |
 | read-by | [agent:bob-cli-17p.1.4][3] | Check status and handoffs for cheap-repaints | 1 |
+| read-by | [agent:bob-cli-17p.1.5][4] | See what lane-quiet phase said about bypassing lanes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md
 
 <!-- sase:referenced-by:end -->
