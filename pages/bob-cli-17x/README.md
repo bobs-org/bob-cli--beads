@@ -71,10 +71,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-17x](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17x.md) | [bob-cli-17x](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-17x](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17x.md) | [bob-cli-17x](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`86137c0`](https://github.com/bobs-org/bob-cli/commit/86137c0028860b3e937e0f62ef6b0b90d6dafbc5) | docs(snooze): say the snoozed count is a pill on today's day card | [bob-cli-17x](README.md) | 2026-12-26 12:44:27 EST |
+| bob-plugins | [`bob-plugins@7201bcf`](https://github.com/bobs-org/bob-plugins/commit/7201bcfde09a91e43f6b336e216bfa819eff0836) | feat(ledger-tools): show snoozes on the day card and REVIEW on the dash | [bob-cli-17x](README.md) | 2026-12-26 12:52:57 EST |
