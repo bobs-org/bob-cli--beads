@@ -137,7 +137,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2 |
 | [bbugyi200.athena.bob-cli-16u.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | [bob-cli-16u.1.13](bob-cli-16u.1.13.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 3 |
 | [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | [bob-cli-16u.1.4](bob-cli-16u.1.4.md) | 0 |
@@ -161,6 +161,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@fb6fde0`](https://github.com/bobs-org/bob-plugins/commit/fb6fde07ea3c90bdedaeaebfe82fed8d5371219c) | feat(ledger-tools): sync the vault right after an agent's task is edited | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:10:32 EST |
 | bob-cli | [`bf3150c`](https://github.com/bobs-org/bob-cli/commit/bf3150c3e33c5e126f0da3f714aaa61f4b23b766) | docs(agents): record how task edits reach a bead and explain the switches | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-25 20:33:27 EST |
 | chezmoi | [`chezmoi@12c7740`](https://github.com/bbugyi200/dotfiles/commit/12c7740ff7ca34c9e263859a9eca2a267b749b17) | feat(athena): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:29:31 EST |
+| chezmoi | [`chezmoi@5012e2d`](https://github.com/bbugyi200/dotfiles/commit/5012e2dbcf2b04b88fa0cca21dde6c220acd9d56) | feat(athena): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:41:26 EST |
 
 <!-- sase:referenced-by:start -->
 
