@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-17p
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-17p.plan` · **Size:** large
 **Created:** 2026-12-26 06:43:47 EST
 
 ## Bob Task
@@ -54,5 +54,61 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17p: Fix performance of Obsidian when changing files! [open]"]
+    n0["bob-cli-17p: Fix performance of Obsidian when changing files! [in_progress]"]
+    n1["bob-cli-17p.1: Make the review walk open the next note at once [in_progress]"]
+    n2["bob-cli-17p.1.1: Hold background refreshes until the walk lands [closed]"]
+    n3["bob-cli-17p.1.2: Recheck the vault reports quietly [in_progress]"]
+    n4["bob-cli-17p.1.3: Recheck bank data quietly [in_progress]"]
+    n5["bob-cli-17p.1.4: Repaint only visible tabs and make the inbox check instant [in_progress]"]
+    n6["bob-cli-17p.1.5: Prove it with five open tabs [in_progress]"]
+    n7["bob-cli-17p.1.6: Deploy to the Mac and check the build [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n6
+    n3 -.-> n4
+    n3 -.-> n6
+    n4 -.-> n6
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | [bob-cli-17p.1.6](bob-cli-17p.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`efaa80d`](https://github.com/bobs-org/bob-cli/commit/efaa80dbd24ab4b180610e1cacc84e72112652ba) | docs(freshness): say walk keys wait until a landing finishes | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-17p.cdx][1] | Identify metadata for video-1.mp4 in issue field names or attachments only | 4 |
+| read-by | [agent:research.bob-cli-17p.cld][2] | Read the assigned bead | 1 |
+| read-by | [agent:research.bob-cli-17p.gem][3] | Inspect bead bob-cli-17p details, notes, and attachments such as video-1.mp4 | 1 |
+| read-by | [agent:research.bob-cli-17p.grk][4] | Load the Bob task, notes, and attachments for the Obsidian file-change slowdown | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.grk/README.md
+
+<!-- sase:referenced-by:end -->

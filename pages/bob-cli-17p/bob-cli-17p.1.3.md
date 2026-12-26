@@ -15,3 +15,9 @@ quiet-bank: apply the same refetch, compare, and notify rules to the bank data s
 
 - **Depends on:** [bob-cli-17p.1.2](bob-cli-17p.1.2.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 0 |

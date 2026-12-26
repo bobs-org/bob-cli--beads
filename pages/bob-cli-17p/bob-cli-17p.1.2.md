@@ -15,3 +15,9 @@ quiet-reports: areas, projects, notebooks, and albums keep their last good repor
 
 - **Blocks:** [bob-cli-17p.1.3](bob-cli-17p.1.3.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 0 |

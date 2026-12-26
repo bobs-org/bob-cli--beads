@@ -7,6 +7,24 @@
 **Created:** 2026-12-26 08:04:59 EST
 **Plan:** [202612/review\_walk\_landing\_speed\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/review_walk_landing_speed_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/review_walk_landing_speed_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/review_walk_landing_speed_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Answering a row in the morning review walk opens the next note right away, because Obsidian no longer repaints every open tab for reports that did not change.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 0 |

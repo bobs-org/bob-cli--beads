@@ -13,8 +13,14 @@ landing-proof: add count tests with five open tabs, an in-memory landing timer, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17p.1.1](bob-cli-17p.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17p.1.1](bob-cli-17p.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17p.1.2](bob-cli-17p.1.2.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17p.1.3](bob-cli-17p.1.3.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17p.1.4](bob-cli-17p.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17p.1.6](bob-cli-17p.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 0 |
