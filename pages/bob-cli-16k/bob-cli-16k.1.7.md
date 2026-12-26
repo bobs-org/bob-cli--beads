@@ -29,7 +29,7 @@ A 300-run randomized comparison agrees: p95 +6% unset, +11% split. The added cos
 ## Dependencies
 
 - **Depends on:** [bob-cli-16k.1.6](bob-cli-16k.1.6.md) ✓ · ⧖ 2026-12-25
-- **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 

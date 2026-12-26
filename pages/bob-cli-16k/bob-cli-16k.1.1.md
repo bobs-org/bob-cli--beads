@@ -17,7 +17,7 @@ limit: change plan.max_review from 8 to 13 in the chezmoi bob config, apply it, 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ◐ · ⧖ 2026-12-25
+- **Blocks:** [bob-cli-16k.1.9](bob-cli-16k.1.9.md) ✓ · ⧖ 2026-12-25
 
 ## Agents
 
@@ -38,7 +38,9 @@ limit: change plan.max_review from 8 to 13 in the chezmoi bob config, apply it, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16k.1.1][1] | Check whether any earlier phase work or remaining-work notes were recorded | 2 |
+| read-by | [agent:bob-cli-16k.1.9--1][2] | How the limit phase committed and applied the chezmoi change | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.9.md
 
 <!-- sase:referenced-by:end -->
