@@ -56,10 +56,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17t](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-17t.md) | [bob-cli-17t](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17t](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-17t.md) | [bob-cli-17t](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@f89dabd`](https://github.com/bobs-org/bob-plugins/commit/f89dabd148d4915083ad15b3c2373ce9db9fa8f8) | feat(ledger-tools): turn a task link's robot green when its agent finishes | [bob-cli-17t](README.md) | 2026-12-26 10:10:10 EST |
+| bob-cli | [`6902186`](https://github.com/bobs-org/bob-cli/commit/690218681437127f7017bea3a893e05ea126324b) | docs(agents): say a task link's robot turns green or red when its run is over | [bob-cli-17t](README.md) | 2026-12-26 10:10:50 EST |
