@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-182
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-182` · **Size:** large
 **Created:** 2026-12-26 14:35:09 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-182: Fix these answer sub-bullets are all added as sub-bullets of the \"Answers” bullet that is added to the record note above them! [open]"]
+    n0["bob-cli-182: Fix these answer sub-bullets are all added as sub-bullets of the \"Answers” bullet that is added to the record note above them! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-182](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-182.md) | [bob-cli-182](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`a86803d`](https://github.com/bobs-org/bob-cli/commit/a86803d0d0b92e763281faf1a3b657168465daef) | fix(questions): nest an answer's details under its Answers bullet | [bob-cli-182](README.md) | 2026-12-26 15:56:10 EST |
