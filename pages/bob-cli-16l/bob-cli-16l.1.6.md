@@ -53,9 +53,11 @@ CORRECTIONS to my notes: in note 1, re-pointed dependents do show in the strip, 
 | read-by | [agent:bob-cli-16l.1.5][1] | Need prior phase results and notes for the picker phase | 1 |
 | read-by | [agent:bob-cli-16l.1.6][2] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-16l.1.7][3] | Need earlier phase notes before the tasks phase | 1 |
+| read-by | [agent:bob-cli-16l.1.8][4] | Need what earlier phases built so the docs match | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md
 
 <!-- sase:referenced-by:end -->

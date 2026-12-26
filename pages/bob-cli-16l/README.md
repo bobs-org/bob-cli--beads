@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-16l
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-16l.plan` · **Size:** large
-**Created:** 2026-12-25 08:12:05 EST
+**Created:** 2026-12-25 08:12:05 EST · **Closed:** 2026-12-25 20:51:22 EST
 
 <!-- sase:links:start -->
 
@@ -67,8 +67,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-16l: Add support to the `&lt;ctrl+shift+m&gt;` keymap in Obsidian for all of the functionality supported by the `&gt;` capture syntax! [in_progress]"]
-    n1["bob-cli-16l.1: File a task as a note with Ctrl+Shift+M [in_progress]"]
+    n0["bob-cli-16l: Add support to the `&lt;ctrl+shift+m&gt;` keymap in Obsidian for all of the functionality supported by the `&gt;` capture syntax! [closed]"]
+    n1["bob-cli-16l.1: File a task as a note with Ctrl+Shift+M [closed]"]
     n2["bob-cli-16l.1.1: Fix what `bob task merge` gets wrong for sections [closed]"]
     n3["bob-cli-16l.1.2: Work out what each picker row says and does [closed]"]
     n4["bob-cli-16l.1.3: Let bob file tasks with no ID and report exactly what it wrote [closed]"]
@@ -107,7 +107,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md) | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.land/README.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16l.1.land.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 1 |
 
 ## Commits
 
@@ -121,6 +121,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@e8c9a94`](https://github.com/bobs-org/bob-plugins/commit/e8c9a948a2cccc2e2329c4d33cb24b85cd249081) | feat(navigation): preview a filing in Send task to… before Enter | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 2026-12-25 17:13:12 EST |
 | bob-plugins | [`bob-plugins@a84da0d`](https://github.com/bobs-org/bob-plugins/commit/a84da0da9e6f9607731ef44ce4d3c23251e4a9d8) | feat(navigation): merge into tasks and drawers from Send task to… | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 2026-12-25 18:07:13 EST |
 | bob-cli | [`96d30e7`](https://github.com/bobs-org/bob-cli/commit/96d30e761c11ea99e361827bb7b037ea48ab6304) | docs(guides): explain how to move or file a task with Ctrl+Shift+M | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 2026-12-25 18:56:07 EST |
+| bob-cli | [`25c268b`](https://github.com/bobs-org/bob-cli/commit/25c268ba109efc9ad276a78a226e8e40e9335e0f) | fix(capture): keep a filed bullet apart from the text beside it | [bob-cli-16l.1](bob-cli-16l.1.md) | 2026-12-25 20:52:57 EST |
 
 <!-- sase:referenced-by:start -->
 

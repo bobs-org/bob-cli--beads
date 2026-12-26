@@ -45,10 +45,12 @@ repair: bob-cli fix(task-merge) so a task filed into a section leaves Today in t
 | read-by | [agent:bob-cli-16l.1.5][2] | Need prior phase results and notes for the picker phase | 1 |
 | read-by | [agent:bob-cli-16l.1.6][3] | Need prior and later phase notes for the preview phase | 1 |
 | read-by | [agent:bob-cli-16l.1.7][4] | Need earlier phase notes before the tasks phase | 1 |
+| read-by | [agent:bob-cli-16l.1.8][5] | Need what earlier phases built so the docs match | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md
 [4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md
 
 <!-- sase:referenced-by:end -->

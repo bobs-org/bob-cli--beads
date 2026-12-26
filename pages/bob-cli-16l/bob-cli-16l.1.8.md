@@ -42,7 +42,9 @@ guide: bob-cli docs adding a short how-to for sending a task from Obsidian and c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16l.1.7][1] | Need earlier phase notes before the tasks phase | 1 |
+| read-by | [agent:bob-cli-16l.1.8][2] | Check for changes before closing | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md
 
 <!-- sase:referenced-by:end -->
