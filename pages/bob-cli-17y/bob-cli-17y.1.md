@@ -1,0 +1,12 @@
+# Bead: bob-cli-17y.1 — One Agent key on the Task Card
+
+[Bead Pages](../README.md) / [bob-cli-17y](README.md) / bob-cli-17y.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-17y--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.md) · **Assignee:** `bob-cli-17y.1.land`
+**Created:** 2026-12-26 13:23:43 EST
+**Plan:** [202612/task\_card\_agent\_stage.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_agent_stage.md)
+
+## Description
+
+Pressing `a` on the Task Card always answers "what about an agent for this task?". A task with no SASE metadata gets a fast recipe composer that shows exactly what it will write. A task with a waiting, running or finished agent shows that agent and the right next step. No retired tag or macro is ever offered.
