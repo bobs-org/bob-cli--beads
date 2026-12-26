@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-17o
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17o` · **Size:** large
 **Created:** 2026-12-26 06:18:17 EST
 
 ## Bob Task
@@ -13,7 +13,8 @@ Task: bob.md#^fix-flakey-rotten-log-prompt · in bob ‹ dev ‹ root
 Type: FIX · Created: 2026-12-26
 
 Notes:  
-- This task didn't prompt me for a rotten log entry when I used the `<option+ctrl+f>` keymap to mark it as fresh.
+- This task didn't prompt me for a rotten log entry when I used the `<option+ctrl+f>` keymap to mark it as fresh.  
+- 2026-12-26 06:27 — image-1.png
 
 ## Description
 
@@ -34,9 +35,38 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-26T11:29:43Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: image-1.png
+\```
+
+The Bob Task section is the current version.
+
+[image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/bf/bf9495ede23b989237254d739b34bd8f868c9e2fc6ae1f76e0b6cdda6ad7f40e.png)
+
+## Attachments
+
+- 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/bf/bf9495ede23b989237254d739b34bd8f868c9e2fc6ae1f76e0b6cdda6ad7f40e.png) · image/png · 2880×1740 · 446.933 KiB
+![image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/bf/bf9495ede23b989237254d739b34bd8f868c9e2fc6ae1f76e0b6cdda6ad7f40e.png)
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17o: Fix issue where rotten log prompt and auto-decay sometimes don't work! [open]"]
+    n0["bob-cli-17o: Fix issue where rotten log prompt and auto-decay sometimes don't work! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17o.md) | [bob-cli-17o](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`aff9c56`](https://github.com/bobs-org/bob-cli/commit/aff9c567e51376298385924efe24baa03a98e1cf) | docs(freshness): describe when every due keep asks for its reason | [bob-cli-17o](README.md) | 2026-12-26 08:06:21 EST |
