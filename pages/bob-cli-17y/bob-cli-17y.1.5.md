@@ -44,7 +44,9 @@ runs: show agent state on the card's first screen, add the run face with epic an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.5][1] | Check for changes before closing the phase | 2 |
+| read-by | [agent:bob-cli-17y.1.6][2] | Sibling phase notes for the linked phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md
 
 <!-- sase:referenced-by:end -->

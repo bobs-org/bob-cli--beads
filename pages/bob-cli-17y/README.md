@@ -48,7 +48,7 @@ flowchart TD
     n5["bob-cli-17y.1.4: The `a` key and the composer [closed]"]
     n6["bob-cli-17y.1.5: Agents on the card and in the stage [closed]"]
     n7["bob-cli-17y.1.6: One linked task [closed]"]
-    n8["bob-cli-17y.1.7: Docs, live proof and deploy [in_progress]"]
+    n8["bob-cli-17y.1.7: Docs, live proof and deploy [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-17y.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.land/README.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 0 |
 
 ## Commits
@@ -89,6 +89,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@10bf973`](https://github.com/bobs-org/bob-plugins/commit/10bf9738afa88f21e799807599bce656174ed895) | feat(bob-navigation-hotkeys): launch agents from the Task Card with \`a\` | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 2026-12-26 15:32:31 EST |
 | bob-plugins | [`bob-plugins@d0d7759`](https://github.com/bobs-org/bob-plugins/commit/d0d7759e9f297cdbed2d7315980db4279d975531) | feat(bob-navigation-hotkeys): show a task's agents on the Task Card | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 2026-12-26 16:05:35 EST |
 | bob-plugins | [`bob-plugins@6f56d96`](https://github.com/bobs-org/bob-plugins/commit/6f56d96ae17e97375f65420f58b05d06b59f7446) | feat(bob-navigation-hotkeys): launch agents through a Task Link | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 2026-12-26 16:30:53 EST |
+| bob-cli | [`e72c216`](https://github.com/bobs-org/bob-cli/commit/e72c21618bb1e74e27819e36e0abc5d813842e24) | docs(memory): record the Task Card's Agent stage as a decision | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:17:13 EST |
 
 <!-- sase:referenced-by:start -->
 
