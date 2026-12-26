@@ -63,7 +63,9 @@ mac-picker: replace the auto-opening File under list with a parent picker opened
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-w6.2--7][1] | Confirm phase status before close after green macos-ci-check | 2 |
 | read-by | [agent:bob-cli-w6.2--9][1] | Confirm phase stays done and check proposed follow-up notes before declaring commit | 1 |
+| read-by | [agent:bob-cli-w6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md
 
 <!-- sase:referenced-by:end -->
