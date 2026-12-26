@@ -52,10 +52,11 @@ FOR mac-rollout: this phase ships bob-navigation-hotkeys 2.138.0. After Obsidian
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d345828`](https://github.com/bobs-org/bob-cli/commit/d345828deb2eb1ca3f3336043023af1f72ab575f) | docs(memory): record the review walk's half-second landing target | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:08:41 EST |
+| bob-plugins | [`bob-plugins@491bbb1`](https://github.com/bobs-org/bob-plugins/commit/491bbb1bd89cbb15cf8f0875febbebf2d544ced8) | feat(bob-navigation-hotkeys): time each review walk landing | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:09:34 EST |

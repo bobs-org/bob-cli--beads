@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-17p.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | [bob-cli-17p.1.6](bob-cli-17p.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 0 |
 | [bbugyi200.apollo.research.bob-cli-17p.gem](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.gem/README.md) | [bob-cli-17p](README.md) | 1 |
@@ -101,6 +101,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@7b5b7d4`](https://github.com/bobs-org/bob-plugins/commit/7b5b7d4020ce61c8301f9549568d3cdc50c98466) | perf(ledger-tools): recheck the vault reports quietly | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 2026-12-26 09:41:52 EST |
 | bob-plugins | [`bob-plugins@9166f61`](https://github.com/bobs-org/bob-plugins/commit/9166f61844b6e54e86ace4ec55e0b038f36cbbec) | feat(ledger-tools): recheck bank data only when it is out of date | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 2026-12-26 11:06:43 EST |
 | bob-cli | [`d345828`](https://github.com/bobs-org/bob-cli/commit/d345828deb2eb1ca3f3336043023af1f72ab575f) | docs(memory): record the review walk's half-second landing target | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:08:41 EST |
+| bob-plugins | [`bob-plugins@491bbb1`](https://github.com/bobs-org/bob-plugins/commit/491bbb1bd89cbb15cf8f0875febbebf2d544ced8) | feat(bob-navigation-hotkeys): time each review walk landing | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:09:34 EST |
 
 <!-- sase:referenced-by:start -->
 
