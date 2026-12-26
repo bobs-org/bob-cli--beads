@@ -63,10 +63,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17s](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17s/README.md) | [bob-cli-17s](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17s](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17s/README.md) | [bob-cli-17s](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`04fbdb1`](https://github.com/bobs-org/bob-cli/commit/04fbdb1f7c54feaca4e79ef2476036a1da0b0342) | docs(plan): name the PENDING lane's badge WIP | [bob-cli-17s](README.md) | 2026-12-26 09:15:25 EST |
+| bob-plugins | [`bob-plugins@1dcfbde`](https://github.com/bobs-org/bob-plugins/commit/1dcfbded404397c9eb515fa04e5029f3c934ff53) | feat(ledger-tools): shorten the PENDING badge's name to WIP | [bob-cli-17s](README.md) | 2026-12-26 09:19:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17s][1] | Need the task scope | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17s/README.md
+
+<!-- sase:referenced-by:end -->
