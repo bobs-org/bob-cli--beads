@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-w6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md) | [bob-cli-w6.1](bob-cli-w6.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 5 |
+| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 6 |
 
 ## Commits
 
@@ -104,6 +104,7 @@ flowchart TD
 | bob-cli | [`4b1e443`](https://github.com/bobs-org/bob-cli/commit/4b1e443c8a7a315c85d8e78ead680b81ef1766d3) | docs(capture): clarify inbox detection and when a reference needs a parent | [bob-cli-w6](README.md) | 2026-12-26 10:39:56 EST |
 | bob-cli | [`1e4e7f7`](https://github.com/bobs-org/bob-cli/commit/1e4e7f7025339526a7ddae2e902512ace53ab8e5) | fix(capture): accept a parent on each row of a pasted URL list | [bob-cli-w6](README.md) | 2026-12-26 16:19:49 EST |
 | bob-mac-capture | [`bob-mac-capture@18b3315`](https://github.com/bobs-org/bob-mac-capture/commit/18b3315e120d911039865d6c48e03b53025a4890) | fix(capture): only insert a File under parent where Bob's offsets still fit | [bob-cli-w6](README.md) | 2026-12-26 16:20:29 EST |
+| bob-cli--plans | [`bob-cli--plans@eabd649`](https://github.com/bobs-org/bob-cli--plans/commit/eabd6490e6224e6d6842ff7321b52b1557408471) | docs(plans): mark the capture reference parent epic done | [bob-cli-w6](README.md) | 2026-12-26 16:21:01 EST |
 
 <!-- sase:referenced-by:start -->
 
