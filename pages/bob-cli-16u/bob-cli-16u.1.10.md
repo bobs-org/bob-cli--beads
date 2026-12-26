@@ -57,14 +57,16 @@ marks: in bob-plugins, draw the pencil on the agent chip, the Task changes row o
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.10][1] | Check for changes or notes before closing | 4 |
 | read-by | [agent:bob-cli-16u.1.11][2] | Hand-off notes that the lane phase builds on | 1 |
-| read-by | [agent:bob-cli-16u.1.13][3] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
-| read-by | [agent:bob-cli-16u.1.6][4] | Consumer of the task-change facts | 1 |
-| read-by | [agent:bob-cli-16u.1.9][5] | Sibling phase notes that this phase builds on | 1 |
+| read-by | [agent:bob-cli-16u.1.12][3] | Hand-off notes on Obsidian task change display | 1 |
+| read-by | [agent:bob-cli-16u.1.13][4] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
+| read-by | [agent:bob-cli-16u.1.6][5] | Consumer of the task-change facts | 1 |
+| read-by | [agent:bob-cli-16u.1.9][6] | Sibling phase notes that this phase builds on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.10/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

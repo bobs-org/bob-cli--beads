@@ -49,15 +49,17 @@ Full sase tool run check: ruff, mypy and coverage pass (91.65%); 2981 tests pass
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-16u.1.11][1] | Hand-off notes that the lane phase builds on | 1 |
-| read-by | [agent:bob-cli-16u.1.13][2] | Check whether a sibling sase-bob phase changes the ledger schema or the deployed plugins | 1 |
-| read-by | [agent:bob-cli-16u.1.6][3] | Consumer of the task-change facts | 1 |
-| read-by | [agent:bob-cli-16u.1.8][4] | Check sibling phase notes for the live phase | 1 |
-| read-by | [agent:bob-cli-16u.1.9][5] | Confirm the close | 3 |
+| read-by | [agent:bob-cli-16u.1.12][2] | Hand-off notes from vault sync signals | 1 |
+| read-by | [agent:bob-cli-16u.1.13][3] | Check whether a sibling sase-bob phase changes the ledger schema or the deployed plugins | 1 |
+| read-by | [agent:bob-cli-16u.1.6][4] | Consumer of the task-change facts | 1 |
+| read-by | [agent:bob-cli-16u.1.8][5] | Check sibling phase notes for the live phase | 1 |
+| read-by | [agent:bob-cli-16u.1.9][6] | Confirm the close | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.6/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -11,6 +11,12 @@
 
 prove: run the end-to-end drills on scratch data, switch each part on in order, measure real start times, and finish the docs and accepted memory records.
 
+## Notes
+
+[2026-12-26T01:32:34Z · bob-cli-16u.1.14] PROGRESS (drill, docs and records done; rollout waits for an install): all six drills pass on scratch vault clones and a throwaway bead store with real SASE and bob (sase-bob tests/e2e/test_real_sase_live.py). They found one bug, fixed with this turn: marking a task done made bob report its open requirements as met, so the agent got a wrong second note. Both ledgers were migrated 14 -> 18 as copies without losing a row. athena and apollo still run sase-bob 20bbfc9, from before this epic, so live updates and the short lane are off on both; a gate proposes `sase update` for them, and its follow-up turns the switches on, measures start times and closes this phase. bob-cli check and docs-check pass. The sase-bob check has 97 failures and errors, the same tests as on the clean base 4f6c76c (tracked by bob-cli-126, bob-cli-132, bob-cli-11a).
+
+[2026-12-26T01:32:44Z · bob-cli-16u.1.14] PROPOSED FOLLOW-UP: refresh the generated note sase/memory/sase_beads.md in bob-cli — `sase memory init` adds a newer paragraph about canceled beads that master does not have yet; left out here because this epic authorizes only its two decision records.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ✓ · ⧖ 2026-12-25
@@ -21,7 +27,13 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`bf3150c`](https://github.com/bobs-org/bob-cli/commit/bf3150c3e33c5e126f0da3f714aaa61f4b23b766) | docs(agents): record how task edits reach a bead and explain the switches | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-25 20:33:27 EST |
 
 <!-- sase:referenced-by:start -->
 

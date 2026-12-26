@@ -137,8 +137,8 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.11.md) | [bob-cli-16u.1.11](bob-cli-16u.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2 |
 | [bbugyi200.athena.bob-cli-16u.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | [bob-cli-16u.1.13](bob-cli-16u.1.13.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.2.md) | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-16u.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | [bob-cli-16u.1.3](bob-cli-16u.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | [bob-cli-16u.1.4](bob-cli-16u.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.5/README.md) | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 1 |
@@ -152,12 +152,14 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| chezmoi | [`chezmoi@0bd0439`](https://github.com/bbugyi200/dotfiles/commit/0bd04397d5ec46a7c4c7ba9f78791d730043011e) | feat(bob): turn on the note queue for athena and apollo | [bob-cli-16u.1.2](bob-cli-16u.1.2.md) | 2026-12-25 10:29:39 EST |
 | bob-cli | [`6dead4f`](https://github.com/bobs-org/bob-cli/commit/6dead4faf1a20b594c57f31717924e3266a31a79) | feat(agents): let a queued claim land on an edited task | [bob-cli-16u.1.5](bob-cli-16u.1.5.md) | 2026-12-25 11:45:20 EST |
 | bob-cli | [`ba39a3b`](https://github.com/bobs-org/bob-cli/commit/ba39a3ba3dae0dcebd28bdf8d2af15ac2ee03851) | feat(agents): signal task changes from vault sync and record them on agent notes | [bob-cli-16u.1.6](bob-cli-16u.1.6.md) | 2026-12-25 13:20:07 EST |
 | bob-cli | [`11578c9`](https://github.com/bobs-org/bob-cli/commit/11578c97cc0a46bd47856f2193ee0802f54230e4) | docs(agents): describe the task-change marks and the 25-minute Checking rule | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:08:49 EST |
 | bob-plugins | [`bob-plugins@cbb0885`](https://github.com/bobs-org/bob-plugins/commit/cbb0885b225eb8406716c89d54d00c7c2a2d318d) | feat(ledger-tools): show when an agent has not read a changed task | [bob-cli-16u.1.10](bob-cli-16u.1.10.md) | 2026-12-25 14:16:06 EST |
 | bob-cli | [`8433e3b`](https://github.com/bobs-org/bob-cli/commit/8433e3b297f0cb0146b456f816cbacd3b6cf0a2f) | docs(vault-sync): describe the early sync from Obsidian | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:09:55 EST |
 | bob-plugins | [`bob-plugins@fb6fde0`](https://github.com/bobs-org/bob-plugins/commit/fb6fde07ea3c90bdedaeaebfe82fed8d5371219c) | feat(ledger-tools): sync the vault right after an agent's task is edited | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:10:32 EST |
+| bob-cli | [`bf3150c`](https://github.com/bobs-org/bob-cli/commit/bf3150c3e33c5e126f0da3f714aaa61f4b23b766) | docs(agents): record how task edits reach a bead and explain the switches | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-25 20:33:27 EST |
 
 <!-- sase:referenced-by:start -->
 
