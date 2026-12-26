@@ -21,6 +21,10 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 
 [2026-12-26T08:48:39Z · bob-cli-16u.1.14--3] PROPOSED FOLLOW-UP: the scheduler job epic_liveness fails on every run on athena, about once a minute since at least 2026-12-25 19:05 EST — its log says 'gh_bbugyi200__fleet: recovery is disabled: recovery activation project_id gh_bbugyi200__tailnet does not match gh_bbugyi200__fleet', so the fleet project kept a recovery record under its old name. Older than this rollout and not caused by it; belongs to sase.
 
+[2026-12-26T08:59:16Z · bob-cli-16u.1.14--4] PROGRESS (rollout step 3 of 4 done, apollo): live updates have been on since 2026-12-26 03:50 EST. Six dispatch ticks since then ended ok, nothing tripped or was blocked, and no text or note has had to be sent. The deferred count rose from 1 to 2 with the first of them; the next note says why, and it is harmless. The short lane on apollo is the last step.
+
+[2026-12-26T08:59:23Z · bob-cli-16u.1.14--4] PROPOSED FOLLOW-UP: an archived task with a picture or file keeps live updates retrying every minute while its bead is open. sase-bob reads every attachment before it compares the texts (draft.py load_task_attachments), bob refuses that read for a task in done/ (task_not_found, 'no live note matches'), and live_updates._draft_rules turns every bob error into 'try again next tick'. Seen on apollo with dev-1r, whose task was finished on 2026-12-22 but whose request is still held as 'launch unproven' and whose bead is still open. Nothing is sent or lost; it costs about 2 s a tick and one deferred count. Fix: treat a gone-type error there as nothing to send, or skip the files of an archived done task; belongs to sase-bob.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-16u.1.12](bob-cli-16u.1.12.md) ✓ · ⧖ 2026-12-25
@@ -31,7 +35,7 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 4 |
+| [bbugyi200.athena.bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md) | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 5 |
 
 ## Commits
 
@@ -41,6 +45,7 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 | chezmoi | [`chezmoi@12c7740`](https://github.com/bbugyi200/dotfiles/commit/12c7740ff7ca34c9e263859a9eca2a267b749b17) | feat(athena): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:29:31 EST |
 | chezmoi | [`chezmoi@5012e2d`](https://github.com/bbugyi200/dotfiles/commit/5012e2dbcf2b04b88fa0cca21dde6c220acd9d56) | feat(athena): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:41:26 EST |
 | chezmoi | [`chezmoi@74a03b5`](https://github.com/bbugyi200/dotfiles/commit/74a03b5c2102c9e48acc9c0af46dd3b2821c4264) | feat(apollo): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:49:38 EST |
+| chezmoi | [`chezmoi@66c80a5`](https://github.com/bbugyi200/dotfiles/commit/66c80a5f44d886e0e8ba3d46af2c9902ce40988b) | feat(apollo): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 04:00:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,6 +56,7 @@ prove: run the end-to-end drills on scratch data, switch each part on in order, 
 | read-by | [agent:bob-cli-16u.1.13][1] | Check what the plugin phase deployed and what the rollout phase expects from quiet | 1 |
 | read-by | [agent:bob-cli-16u.1.14][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-16u.1.14--1][2] | Resume rollout after the update gate: need notes, decisions and remaining scope | 1 |
+| read-by | [agent:bob-cli-16u.1.14--3][2] | Check current notes before adding one | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.13/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.14.md
