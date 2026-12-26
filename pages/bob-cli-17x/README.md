@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-17x
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-26 11:24:33 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17x` · **Size:** large
+**Created:** 2026-12-26 11:24:33 EST · **Closed:** 2026-12-26 12:43:17 EST
 
 ## Bob Task
 
@@ -51,6 +51,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/93/93155e94a921c31af83034b0da7a4e877c9d3110fb48d86e0cc395a1227a1cd1.png)
 [image-2.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/6d/6d89e814151c94944756afa74f6ea8ab46dd9efb9d0690140230ea231eeddb61.png)
 
+[2026-12-26T17:43:17Z · bob-cli-17x--code] Verified: bob-plugins unit suite (14,919 tests, 0 failures), perf suite 66/66, validate, and the full docs gate. In real Obsidian scratch vaults at the Mac's measured widths: five daily badges, the dash Work row with REVIEW, and six badges with CROWDED each fit on one line; the pill works by click, Enter and Space in Live Preview and Reading view, light and dark. The vault was not edited and nothing was deployed; bob plugins sync --dry-run shows 3 files to copy.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/93/93155e94a921c31af83034b0da7a4e877c9d3110fb48d86e0cc395a1227a1cd1.png) · image/png · 2880×1740 · 303.57 KiB
@@ -62,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17x: Snooze chip + REVIEW dash stats badge [open]"]
+    n0["bob-cli-17x: Snooze chip + REVIEW dash stats badge [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17x](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17x.md) | [bob-cli-17x](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`86137c0`](https://github.com/bobs-org/bob-cli/commit/86137c0028860b3e937e0f62ef6b0b90d6dafbc5) | docs(snooze): say the snoozed count is a pill on today's day card | [bob-cli-17x](README.md) | 2026-12-26 12:44:27 EST |
