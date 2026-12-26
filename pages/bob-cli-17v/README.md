@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-17v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17v` · **Size:** large
 **Created:** 2026-12-26 09:28:35 EST
 
 ## Bob Task
@@ -40,6 +40,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [text-1.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/d0/d03d872fce0ee1a0a1a8e9a85e46847bb9741f4490f0257d7790b1cd6c4475de.md)
 
+[2026-12-26T16:18:50Z · bob-cli-17v--code] Verified before commit: `cargo check --locked --profile local-install --lib --bins` recompiled bob-obsidian with zero warnings; `sase tool run check` passed (ToolRun 35271c6ad6ca37183da880368b03a4dd), including the gkeep_pull, gkeep_pull_images and gkeep_sync hook tests. Cargo.lock moves only pin-project-lite, 0.2.17 (yanked) to 0.2.19, per the yanked_crate = update decision.
+
 ## Attachments
 
 - 🌐 [text-1.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/d0/d03d872fce0ee1a0a1a8e9a85e46847bb9741f4490f0257d7790b1cd6c4475de.md) · text/markdown · 806 bytes
@@ -48,5 +50,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17v: Fix `unused_imports` warning! [open]"]
+    n0["bob-cli-17v: Fix `unused_imports` warning! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17v](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-17v.md) | [bob-cli-17v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`405e773`](https://github.com/bobs-org/bob-cli/commit/405e773001a3e31c3e3bd50a417d16923eaa4d44) | fix(gkeep): stop release builds warning about an unused import | [bob-cli-17v](README.md) | 2026-12-26 11:19:46 EST |
