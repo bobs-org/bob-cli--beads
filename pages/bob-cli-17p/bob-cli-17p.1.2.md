@@ -1,0 +1,17 @@
+# Bead: bob-cli-17p.1.2 — Recheck the vault reports quietly
+
+[Bead Pages](../README.md) / [bob-cli-17p.1](bob-cli-17p.1.md) / bob-cli-17p.1.2
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.bob-cli-17p.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-17p.plan.md) · **Assignee:** `bob-cli-17p.1.2` · **Size:** medium
+**Created:** 2026-12-26 08:05:00 EST
+**Plan:** [202612/review\_walk\_landing\_speed\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/review_walk_landing_speed_1.md)
+
+## Description
+
+quiet-reports: areas, projects, notebooks, and albums keep their last good report on screen, refetch only when needed, and notify only when something shown changed.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-17p.1.3](bob-cli-17p.1.3.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
