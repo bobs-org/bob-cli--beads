@@ -50,9 +50,11 @@ compose: replace Delegate and `d` with Agent and `a`; build the composer and the
 | read-by | [agent:bob-cli-17y.1.4][1] | Check for changes and notes before closing | 3 |
 | read-by | [agent:bob-cli-17y.1.5][2] | See what sibling phases landed and noted | 1 |
 | read-by | [agent:bob-cli-17y.1.6][3] | Sibling phase notes for the linked phase | 1 |
+| read-by | [agent:bob-cli-17y.1.7][4] | Sibling phase notes for docs and proof phase | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md
 
 <!-- sase:referenced-by:end -->

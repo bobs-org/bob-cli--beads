@@ -46,8 +46,10 @@ linked: make the Agent stage work on a Task Link with one target through a guard
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.5][1] | See what sibling phases landed and noted | 1 |
 | read-by | [agent:bob-cli-17y.1.6][2] | Confirm the phase closed | 3 |
+| read-by | [agent:bob-cli-17y.1.7][3] | Sibling phase notes for docs and proof phase | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md
 
 <!-- sase:referenced-by:end -->

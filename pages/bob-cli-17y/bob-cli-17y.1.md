@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_card_agent_stage.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_agent_stage.md
 
@@ -40,9 +40,11 @@ Pressing `a` on the Task Card always answers "what about an agent for this task?
 | read-by | [agent:bob-cli-17y.1.2][1] | epic phases | 1 |
 | read-by | [agent:bob-cli-17y.1.4][2] | See epic notes | 1 |
 | read-by | [agent:bob-cli-17y.1.6][3] | Epic notes | 1 |
+| read-by | [agent:bob-cli-17y.1.7][4] | epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md
 
 <!-- sase:referenced-by:end -->

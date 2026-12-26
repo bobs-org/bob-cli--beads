@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:c85f072874d22b858622bf7b | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -49,13 +49,14 @@ Decision: decisions:task-card-agent-stage is recorded and sase memory init was r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e72c216`](https://github.com/bobs-org/bob-cli/commit/e72c21618bb1e74e27819e36e0abc5d813842e24) | docs(memory): record the Task Card's Agent stage as a decision | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:17:13 EST |
+| bob-plugins | [`bob-plugins@99df9d8`](https://github.com/bobs-org/bob-plugins/commit/99df9d80a27a7bb416eab6cfb0f12b51f6f2027f) | fix(task-card): polish the Agent stage and finish its docs | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:21:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -64,7 +65,9 @@ Decision: decisions:task-card-agent-stage is recorded and sase memory init was r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.6][1] | Sibling phase notes for the linked phase | 1 |
+| read-by | [agent:bob-cli-17y.1.7][2] | Review the phase scope before declaring its remaining bob-plugins work | 4 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md
 
 <!-- sase:referenced-by:end -->

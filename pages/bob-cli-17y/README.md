@@ -76,7 +76,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-17y.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2 |
 | [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.land/README.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 0 |
 
 ## Commits
@@ -90,6 +90,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@d0d7759`](https://github.com/bobs-org/bob-plugins/commit/d0d7759e9f297cdbed2d7315980db4279d975531) | feat(bob-navigation-hotkeys): show a task's agents on the Task Card | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 2026-12-26 16:05:35 EST |
 | bob-plugins | [`bob-plugins@6f56d96`](https://github.com/bobs-org/bob-plugins/commit/6f56d96ae17e97375f65420f58b05d06b59f7446) | feat(bob-navigation-hotkeys): launch agents through a Task Link | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 2026-12-26 16:30:53 EST |
 | bob-cli | [`e72c216`](https://github.com/bobs-org/bob-cli/commit/e72c21618bb1e74e27819e36e0abc5d813842e24) | docs(memory): record the Task Card's Agent stage as a decision | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:17:13 EST |
+| bob-plugins | [`bob-plugins@99df9d8`](https://github.com/bobs-org/bob-plugins/commit/99df9d80a27a7bb416eab6cfb0f12b51f6f2027f) | fix(task-card): polish the Agent stage and finish its docs | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:21:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -98,11 +99,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.2][1] | Parent task context | 1 |
-| read-by | [agent:research.bob-cli-183.final][2] | Check adjacent work for auto #agent link | 1 |
-| read-by | [agent:research.bob-cli-183.gem][3] | Check concurrent epics touching Task Card d Agent stage and task-link freshness for architectural alignment | 1 |
+| read-by | [agent:bob-cli-17y.1.7][2] | root task description and evidence | 1 |
+| read-by | [agent:research.bob-cli-183.final][3] | Check adjacent work for auto #agent link | 1 |
+| read-by | [agent:research.bob-cli-183.gem][4] | Check concurrent epics touching Task Card d Agent stage and task-link freshness for architectural alignment | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.final/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.gem/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.gem/README.md
 
 <!-- sase:referenced-by:end -->
