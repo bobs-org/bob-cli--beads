@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-17t
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17t` · **Size:** large
 **Created:** 2026-12-26 08:14:19 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17t: Make it clearer which task links correspond to completed agents by coloring those robot icons green! [open]"]
+    n0["bob-cli-17t: Make it clearer which task links correspond to completed agents by coloring those robot icons green! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17t](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-17t.md) | [bob-cli-17t](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@f89dabd`](https://github.com/bobs-org/bob-plugins/commit/f89dabd148d4915083ad15b3c2373ce9db9fa8f8) | feat(ledger-tools): turn a task link's robot green when its agent finishes | [bob-cli-17t](README.md) | 2026-12-26 10:10:10 EST |
