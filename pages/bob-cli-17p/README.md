@@ -59,7 +59,7 @@ flowchart TD
     n2["bob-cli-17p.1.1: Hold background refreshes until the walk lands [closed]"]
     n3["bob-cli-17p.1.2: Recheck the vault reports quietly [in_progress]"]
     n4["bob-cli-17p.1.3: Recheck bank data quietly [in_progress]"]
-    n5["bob-cli-17p.1.4: Repaint only visible tabs and make the inbox check instant [in_progress]"]
+    n5["bob-cli-17p.1.4: Repaint only visible tabs and make the inbox check instant [closed]"]
     n6["bob-cli-17p.1.5: Prove it with five open tabs [in_progress]"]
     n7["bob-cli-17p.1.6: Deploy to the Mac and check the build [in_progress]"]
     n0 --> n1
@@ -81,10 +81,10 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | [bob-cli-17p.1.6](bob-cli-17p.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 0 |
@@ -93,8 +93,8 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-cli | [`efaa80d`](https://github.com/bobs-org/bob-cli/commit/efaa80dbd24ab4b180610e1cacc84e72112652ba) | docs(freshness): say walk keys wait until a landing finishes | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:02 EST |
 | bob-plugins | [`bob-plugins@57a858a`](https://github.com/bobs-org/bob-plugins/commit/57a858ab64f6eee2f87b4a40a05435b3ef4cd2a5) | feat(navigation): hold background refreshes until a walk lands | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:47 EST |
+| bob-plugins | [`bob-plugins@6eae571`](https://github.com/bobs-org/bob-plugins/commit/6eae571329a200b0795b517ef8fc2d4a4d34fa2d) | perf(plugins): repaint only visible tabs and look up inbox notes directly | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 2026-12-26 09:03:57 EST |
 
 <!-- sase:referenced-by:start -->
 
