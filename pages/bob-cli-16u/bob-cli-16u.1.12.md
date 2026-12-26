@@ -27,13 +27,14 @@ early_sync: in bob-plugins, run bob vault-sync five seconds after the last edit 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8433e3b`](https://github.com/bobs-org/bob-cli/commit/8433e3b297f0cb0146b456f816cbacd3b6cf0a2f) | docs(vault-sync): describe the early sync from Obsidian | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:09:55 EST |
+| bob-plugins | [`bob-plugins@fb6fde0`](https://github.com/bobs-org/bob-plugins/commit/fb6fde07ea3c90bdedaeaebfe82fed8d5371219c) | feat(ledger-tools): sync the vault right after an agent's task is edited | [bob-cli-16u.1.12](bob-cli-16u.1.12.md) | 2026-12-25 19:10:32 EST |
 
 <!-- sase:referenced-by:start -->
 
