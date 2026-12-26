@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-17s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-26 08:12:04 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17s` · **Size:** medium
+**Created:** 2026-12-26 08:12:04 EST · **Closed:** 2026-12-26 09:13:48 EST
 
 ## Bob Task
 
@@ -14,7 +14,8 @@ Created: 2026-12-26
 
 Notes:  
 - The goal is to reduce the length of this badge line and the corresponding chance that a line wrap is needed.  
-- image-1.png
+- image-1.png  
+- 2026-12-26 08:37 — Make sure any sase memories are updated if necessary to keep them up-to-date!
 
 ## Description
 
@@ -36,6 +37,16 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/ec/ec01f363942098db30b354acaabeb7c893312651227a1aa8c37124cac32058a4.png)
 
+[2026-12-26T13:39:54Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Make sure any sase memories are updated if necessary to keep them up-to-date!
+\```
+
+The Bob Task section is the current version.
+
+[2026-12-26T14:13:48Z · bob-cli-17s] Badge label is WIP (bob-ledger-tools 1.218.2, deployed to the vault on apollo, files byte-identical); its link still opens dash#PENDING Tasks, covered by a new test. Badge tests 232/232. Full unit run on the final tree: 14763 passed, 1 failed, the known flake bob-cli-12q (15/15 alone). Perf suite failed timing budgets under machine load; the clean checkout failed them too. docs-check passed. Memory: new decisions:pending-badge-says-wip, task-lanes-are-sticky marked. Not checked in real Obsidian; the Mac needs its own bob plugins sync.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/ec/ec01f363942098db30b354acaabeb7c893312651227a1aa8c37124cac32058a4.png) · image/png · 2880×1740 · 304.529 KiB
@@ -45,5 +56,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17s: Change the \"PENDING” badge's name to \"WIP! [open]"]
+    n0["bob-cli-17s: Change the \"PENDING” badge's name to \"WIP! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-17s](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17s/README.md) | [bob-cli-17s](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`04fbdb1`](https://github.com/bobs-org/bob-cli/commit/04fbdb1f7c54feaca4e79ef2476036a1da0b0342) | docs(plan): name the PENDING lane's badge WIP | [bob-cli-17s](README.md) | 2026-12-26 09:15:25 EST |
