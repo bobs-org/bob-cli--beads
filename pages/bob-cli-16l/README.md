@@ -107,7 +107,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16l.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.6/README.md) | [bob-cli-16l.1.6](bob-cli-16l.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.7/README.md) | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16l.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16l.1.8/README.md) | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16l.1.land.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16l.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16l.1.land.md) | [bob-cli-16l.1](bob-cli-16l.1.md) | 2 |
 
 ## Commits
 
@@ -122,6 +122,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@a84da0d`](https://github.com/bobs-org/bob-plugins/commit/a84da0da9e6f9607731ef44ce4d3c23251e4a9d8) | feat(navigation): merge into tasks and drawers from Send task to… | [bob-cli-16l.1.7](bob-cli-16l.1.7.md) | 2026-12-25 18:07:13 EST |
 | bob-cli | [`96d30e7`](https://github.com/bobs-org/bob-cli/commit/96d30e761c11ea99e361827bb7b037ea48ab6304) | docs(guides): explain how to move or file a task with Ctrl+Shift+M | [bob-cli-16l.1.8](bob-cli-16l.1.8.md) | 2026-12-25 18:56:07 EST |
 | bob-cli | [`25c268b`](https://github.com/bobs-org/bob-cli/commit/25c268ba109efc9ad276a78a226e8e40e9335e0f) | fix(capture): keep a filed bullet apart from the text beside it | [bob-cli-16l.1](bob-cli-16l.1.md) | 2026-12-25 20:52:57 EST |
+| bob-cli--plans | [`bob-cli--plans@ddf95f7`](https://github.com/bobs-org/bob-cli--plans/commit/ddf95f7da2c0b58570d9cbdba747fc889f1ed520) | chore(plans): mark the send-task epic plan done | [bob-cli-16l.1](bob-cli-16l.1.md) | 2026-12-25 20:53:59 EST |
 
 <!-- sase:referenced-by:start -->
 
