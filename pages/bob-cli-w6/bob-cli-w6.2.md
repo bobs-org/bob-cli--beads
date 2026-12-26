@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [bob-cli-w6](README.md) / bob-cli-w6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8t.plan` · **Assignee:** `bob-cli-w6.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8t.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8t.plan.md) · **Assignee:** `bob-cli-w6.2` · **Size:** medium
 **Created:** 2026-12-09 09:34:13 EST · **Closed:** 2026-12-09 14:46:06 EST
 **Plan:** [202612/require\_ref\_capture\_parent\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/require_ref_capture_parent_1.md)
 
@@ -42,6 +42,19 @@ mac-picker: replace the auto-opening File under list with a parent picker opened
 - **Depends on:** [bob-cli-w6.1](bob-cli-w6.1.md) ✓ · ⧖ 2026-12-09
 - **Blocks:** [bob-cli-w6.3](bob-cli-w6.3.md) ✓ · ⧖ 2026-12-09
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@da24d76`](https://github.com/bobs-org/bob-mac-capture/commit/da24d7626effa03bde620ebb92549e4e2a887c21) | feat(mac-capture): File-under parent picker card that never offers inbox | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 14:48:33 EST |
+| bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -51,6 +64,6 @@ mac-picker: replace the auto-opening File under list with a parent picker opened
 | read-by | [agent:bob-cli-w6.2--7][1] | Confirm phase status before close after green macos-ci-check | 2 |
 | read-by | [agent:bob-cli-w6.2--9][1] | Confirm phase stays done and check proposed follow-up notes before declaring commit | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w6.2.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md
 
 <!-- sase:referenced-by:end -->

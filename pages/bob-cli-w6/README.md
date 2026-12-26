@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / bob-cli-w6
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8t.plan` · **Assignee:** `bob-cli-w6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8t.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.8t.plan.md) · **Assignee:** `bob-cli-w6.land`
 **Created:** 2026-12-09 09:34:13 EST
 **Plan:** [202612/require\_ref\_capture\_parent\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/require_ref_capture_parent_1.md)
 
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/require_ref_capture_parent_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:bob-cli-17l][2] | The epic whose landing this job cannot restart |
 
 _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/require_ref_capture_parent_1.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-17l/README.md
 
 <!-- sase:links:end -->
 
@@ -33,12 +35,20 @@ A `bob capture` item that would queue a new reference job must name its parent (
 
 [2026-12-10T00:18:45Z · bob-cli-wc.land] DISCOVERED ISSUE: just check fails deterministically on bob-cli master e14edbf7: lib test native::capture::tests::template::planning_each_template_matches_planning_its_expansion panics at src/native/capture/tests/template.rs:241 with 'bare URL references: 2 references need homes — @<route> on its own line files them all' for its 'bare URL references' case ({0} %t + two bare https URLs). Caused by 5e5a1b0d (bob-cli-w6.3, ref_parent_required), which updated tests/cli/capture/template.rs but not this lib test. Repro: cargo test -p bob-obsidian --lib planning_each_template_matches_planning_its_expansion. Found by bob-cli-wc.land during its landing just check (9372 passed, 1 failed).
 
+[2026-12-26T14:58:54Z · bob-cli-w6.land] FOLLOW-UP TRIAGE (renewed landing): Re-read all 3 epic and 15 phase notes. No NO COMMIT entries. All three PROPOSED FOLLOW-UP entries accounted for. w6.2 #3 was already filed by this lander as bob-cli-wf, now closed done. Replayed the cancelled, no-step macOS job inside a failed workflow against both identical evaluate_run scripts. Both now report unverified (exit 2). No recurrence or new task. w6.2 #9 stays in this epic, so declined as a separate task. Mac e48f96d9 added both held-preview regressions and 8e077570 waits for the fake dry run to start. w6.3 #1 already has this lander's +1 on bob-cli-s2. Declined another task because f22e3139 fixed the earlier overages and 06c63b94 addressed the epic recurrence. After 09bcf91d5 split capture JSON out, count_words at 04fbdb1f7 measures configuration 5997, json-outputs 5829, json-capture 5994 of 6000. Later headroom requests 14s and 168 are separate. No decision record or memory edits per decision_record=no. Related 17l concerns recovery only, it is not a parent.
+
+[2026-12-26T15:03:57Z · bob-cli-w6.land] LANDING RECHECK: Verified CLI c3340e044, 5e5a1b0db (!), 06c63b945 and Mac da24d762, 40306559, e48f96d9 against both plans, current sources and notes. w6 #3 was fixed in 28db1ef7f (bare URL template) and 4962489f9 (listen). Reviewed master since inception through CLI 04fbdb1f7 and Mac f2ee9c51, especially scopes, records/prose, videos, server filing, recipe splitting, TODO/preview timing and the question-submit guard. Current picker guards by generation/client and opens before that guard. The docs now describe the canonical hierarchy and default parse token. No --epic-symbol entries, no parent. ADDITIONAL TRIAGE: the general Mac Process normalization issue is independently owned by bob-cli-12m. Recorded +1 there with NFC/NFD offset evidence for w6.2 File under (Café prefix, 28/51 vs 29/52). No new transport task. Keep File under safe against mismatched draft bytes here.
+
+REMAINING EPIC WORK: Used bob 0.10.0+281.g04fbdb1 in a throwaway vault containing sase and books areas. Two consecutive URL lines https://example.com/1 and https://example.com/2 refuse with insert_at [21,43]. After inserting " @sase" at 21 the next dry run treats line 2 as an invalid child, and so does applying both offsets in reverse. CRLF and a list after a separate task fail too. A blank line between URLs works. The splitter accepts bare URL and URL %l only. Tests assert the bytes or use @sase, never round-trip sequential single-newline picks through Bob. URL %l @ offers inboxes unlike URL @, and shell completion passes false for every reference. Preserve explicit home-scope menus per decisions:route-scopes-cover-task-homes. Mac rememberRefParent stores an unknown route when no matching cache row proves it eligible. The prior repair only simulates sequential choices in pure state and lacks the actual panel retry and same-draft replacements. Keep w6 open for one bounded repair and closeout tale.
+
+[2026-12-26T15:38:54Z · bob-cli-w6.land] VERIFICATION: At 04fbdb1f7, sase tool run check 4a5fbd7ff36d2024eac75330b47a5d33 passed (18,341 passed, six ignored, including 33 passing CLI reference tests and the template regression). just docs-check with the matching installed Bob passed every gate, 450 tests. The installed binary and freshly built test binary both passed all eight explicit/global/forced/inbox/alias/listen parent previews and five identical dry-run/submit exit-2 refusal pairs with unchanged vault bytes and no queued job. Both reproduced the single-newline list splice and listen-completion failures from note 5. The existing tests miss them. The last upstream delta 690218681 concerns agent link docs only. Mac f2ee9c51 unchanged. No Swift edits or new Mac CI claimed in this audit. The remaining-work tale must complete w6 closeout after repair.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [bob-cli-w6.1](bob-cli-w6.1.md) | bob-cli additive inbox facts, ref-context route ranking, and listen hint | ✓ closed | small | 2026-12-09 | 1 | 1 |
-| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 0 | 0 |
+| [bob-cli-w6.2](bob-cli-w6.2.md) | Bob Mac Capture parent picker that never offers or defaults to an inbox | ✓ closed | medium | 2026-12-09 | 1 | 2 |
 | [bob-cli-w6.3](bob-cli-w6.3.md) | bob-cli \`ref\_parent\_required\` planner refusal | ✓ closed | medium | 2026-12-09 | 1 | 1 |
 
 ## Lineage
@@ -61,16 +71,21 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-w6.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.1/README.md) | [bob-cli-w6.1](bob-cli-w6.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w6.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md) | [bob-cli-w6.2](bob-cli-w6.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-w6.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.3/README.md) | [bob-cli-w6.3](bob-cli-w6.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.land.md) | [bob-cli-w6](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-w6.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-w6.land/README.md) | [bob-cli-w6](README.md) | 3 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c3340e0`](https://github.com/bobs-org/bob-cli/commit/c3340e0440c9f59d93f4f09ddb7b52497025c0a4) | feat(capture): expose inbox facts and rank reference routes | [bob-cli-w6.1](bob-cli-w6.1.md) | 2026-12-09 10:42:50 EST |
+| bob-mac-capture | [`bob-mac-capture@da24d76`](https://github.com/bobs-org/bob-mac-capture/commit/da24d7626effa03bde620ebb92549e4e2a887c21) | feat(mac-capture): File-under parent picker card that never offers inbox | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 14:48:33 EST |
+| bob-mac-capture | [`bob-mac-capture@4030655`](https://github.com/bobs-org/bob-mac-capture/commit/4030655904234a155619c5a8e22e0b1a6c6fb5e4) | fix(mac-capture): retire alias tip while File-under waits for live preview | [bob-cli-w6.2](bob-cli-w6.2.md) | 2026-12-09 15:57:58 EST |
 | bob-cli | [`5e5a1b0`](https://github.com/bobs-org/bob-cli/commit/5e5a1b0dbbfaa43742c88079600e67c88da4055d) | feat(capture)!: refuse queued references without a named parent | [bob-cli-w6.3](bob-cli-w6.3.md) | 2026-12-09 18:24:53 EST |
 | bob-cli | [`06c63b9`](https://github.com/bobs-org/bob-cli/commit/06c63b945801c8b0b2e6b5e99d5f2886d6f80009) | fix(capture): repair ref-parent landing is\_inbox parity and reference predicate | [bob-cli-w6](README.md) | 2026-12-09 19:54:59 EST |
+| bob-mac-capture | [`bob-mac-capture@e48f96d`](https://github.com/bobs-org/bob-mac-capture/commit/e48f96d9f0e1a8766a45a5b1074d161367184e4f) | fix(mac-capture): repair ref-parent landing warm-cache filter and offer lifecycle | [bob-cli-w6](README.md) | 2026-12-09 19:55:49 EST |
+| bob-cli | [`4b1e443`](https://github.com/bobs-org/bob-cli/commit/4b1e443c8a7a315c85d8e78ead680b81ef1766d3) | docs(capture): clarify inbox detection and when a reference needs a parent | [bob-cli-w6](README.md) | 2026-12-26 10:39:56 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -82,8 +97,8 @@ flowchart TD
 | read-by | [agent:bob-cli-wa.6--1][2] | See if named-parent capture work explains the template test failure | 1 |
 | read-by | [agent:bob-cli-wc.8.5.land][3] | Confirm prior root landing outcome still stands | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-w6.2.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-wa.6.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-wc.8.5.land/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-w6.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-wa.6.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-wc.8.5.land/README.md
 
 <!-- sase:referenced-by:end -->
