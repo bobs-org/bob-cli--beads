@@ -27,7 +27,7 @@ compose: replace Delegate and `d` with Agent and `a`; build the composer and the
 
 - **Depends on:** [bob-cli-17y.1.2](bob-cli-17y.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17y.1.3](bob-cli-17y.1.3.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -40,3 +40,15 @@ compose: replace Delegate and `d` with Agent and `a`; build the composer and the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@10bf973`](https://github.com/bobs-org/bob-plugins/commit/10bf9738afa88f21e799807599bce656174ed895) | feat(bob-navigation-hotkeys): launch agents from the Task Card with \`a\` | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 2026-12-26 15:32:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17y.1.4][1] | Check for changes and notes before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
+
+<!-- sase:referenced-by:end -->

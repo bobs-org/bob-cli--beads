@@ -36,3 +36,15 @@ recipe_model: read recipes, extras and models from shared Bob config, and build 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@532a4b7`](https://github.com/bobs-org/bob-plugins/commit/532a4b7f78adf8e359572981dcb991d051bd8688) | feat(bob-navigation-hotkeys): read agent recipes from config and compose them | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:58:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17y.1.4][1] | See follow-ups already recorded | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
+
+<!-- sase:referenced-by:end -->

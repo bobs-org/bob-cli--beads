@@ -24,7 +24,9 @@ Pressing `a` on the Task Card always answers "what about an agent for this task?
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.2][1] | epic phases | 1 |
+| read-by | [agent:bob-cli-17y.1.4][2] | See epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -44,7 +44,9 @@ recipe_check: expose safe arming checks for a desktop that does not own dispatch
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.2][1] | Confirm the close and notes landed | 2 |
+| read-by | [agent:bob-cli-17y.1.4][2] | See what the highlighting phase landed | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md
 
 <!-- sase:referenced-by:end -->

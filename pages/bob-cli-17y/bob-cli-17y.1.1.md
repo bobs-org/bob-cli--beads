@@ -21,7 +21,7 @@ agents_api: add a read-only, versioned API that lists a task's agents in attenti
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -13,7 +13,7 @@ linked: make the Agent stage work on a Task Link with one target through a guard
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17y.1.7](bob-cli-17y.1.7.md) ◐ · ⧖ 2026-12-26
 
 ## Agents
