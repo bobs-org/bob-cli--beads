@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-17p.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | [bob-cli-17p.1.6](bob-cli-17p.1.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 3 |
 
 ## Commits
 
@@ -102,6 +102,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@491bbb1`](https://github.com/bobs-org/bob-plugins/commit/491bbb1bd89cbb15cf8f0875febbebf2d544ced8) | feat(bob-navigation-hotkeys): time each review walk landing | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:09:34 EST |
 | bob-cli | [`b63199a`](https://github.com/bobs-org/bob-cli/commit/b63199ac034306bf0584db46aaab18ba806d0e10) | docs(memory): publish the review walk's landing target | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:42:25 EST |
 | bob-plugins | [`bob-plugins@cd6184a`](https://github.com/bobs-org/bob-plugins/commit/cd6184a04d108a0e6ad17ecede428589fb097c62) | test(ledger-tools): wait for the bank recheck timer instead of 20 turns | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:43:07 EST |
+| bob-cli--plans | [`bob-cli--plans@e74e93e`](https://github.com/bobs-org/bob-cli--plans/commit/e74e93ecb3686a343316d20aeb2b76f9a9f6eb7c) | docs(plans): mark the review walk landing speed plan done | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:43:46 EST |
 
 <!-- sase:referenced-by:start -->
 

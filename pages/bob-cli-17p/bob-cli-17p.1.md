@@ -51,7 +51,7 @@ NOT CHECKED: landing speed on the Mac. One real answer there so far took about 1
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 3 |
 
 ## Commits
 
@@ -59,6 +59,7 @@ NOT CHECKED: landing speed on the Mac. One real answer there so far took about 1
 |---|---|---|---|---|
 | bob-cli | [`b63199a`](https://github.com/bobs-org/bob-cli/commit/b63199ac034306bf0584db46aaab18ba806d0e10) | docs(memory): publish the review walk's landing target | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:42:25 EST |
 | bob-plugins | [`bob-plugins@cd6184a`](https://github.com/bobs-org/bob-plugins/commit/cd6184a04d108a0e6ad17ecede428589fb097c62) | test(ledger-tools): wait for the bank recheck timer instead of 20 turns | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:43:07 EST |
+| bob-cli--plans | [`bob-cli--plans@e74e93e`](https://github.com/bobs-org/bob-cli--plans/commit/e74e93ecb3686a343316d20aeb2b76f9a9f6eb7c) | docs(plans): mark the review walk landing speed plan done | [bob-cli-17p.1](bob-cli-17p.1.md) | 2026-12-26 15:43:46 EST |
 
 <!-- sase:referenced-by:start -->
 
