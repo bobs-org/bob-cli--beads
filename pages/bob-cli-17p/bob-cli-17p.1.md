@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/review_walk_landing_speed_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/review_walk_landing_speed_1.md
 
@@ -37,8 +37,10 @@ Answering a row in the morning review walk opens the next note right away, becau
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-17p.1.4][1] | Need sibling phase status and notes | 1 |
+| read-by | [agent:bob-cli-17p.1.3][1] | Epic notes and handoffs | 1 |
+| read-by | [agent:bob-cli-17p.1.4][2] | Need sibling phase status and notes | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
 
 <!-- sase:referenced-by:end -->

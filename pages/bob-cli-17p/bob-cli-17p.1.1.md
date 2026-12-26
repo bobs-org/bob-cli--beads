@@ -23,7 +23,7 @@ landing-hold: add a bounded refresh hold to bob-ledger-tools, take it from every
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -26,7 +26,7 @@ quiet-bank: apply the same refetch, compare, and notify rules to the bank data s
 ## Dependencies
 
 - **Depends on:** [bob-cli-17p.1.2](bob-cli-17p.1.2.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -46,8 +46,10 @@ quiet-bank: apply the same refetch, compare, and notify rules to the bank data s
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-17p.1.4][1] | Check status and handoffs for cheap-repaints | 1 |
+| read-by | [agent:bob-cli-17p.1.3][1] | Check for new notes before recording results and closing | 3 |
+| read-by | [agent:bob-cli-17p.1.4][2] | Check status and handoffs for cheap-repaints | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
 
 <!-- sase:referenced-by:end -->

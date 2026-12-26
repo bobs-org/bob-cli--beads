@@ -19,7 +19,7 @@ cheap-repaints: skip hidden editors when property cards refresh, catch them up w
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -13,7 +13,7 @@ mac-rollout: deploy the landed plugins to the Mac and confirm they match. It onl
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17p.1.5](bob-cli-17p.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -60,7 +60,7 @@ flowchart TD
     n3["bob-cli-17p.1.2: Recheck the vault reports quietly [closed]"]
     n4["bob-cli-17p.1.3: Recheck bank data quietly [closed]"]
     n5["bob-cli-17p.1.4: Repaint only visible tabs and make the inbox check instant [closed]"]
-    n6["bob-cli-17p.1.5: Prove it with five open tabs [in_progress]"]
+    n6["bob-cli-17p.1.5: Prove it with five open tabs [closed]"]
     n7["bob-cli-17p.1.6: Deploy to the Mac and check the build [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -85,19 +85,22 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-17p.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-17p.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | [bob-cli-17p.1.6](bob-cli-17p.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | [bob-cli-17p.1](bob-cli-17p.1.md) | 0 |
+| [bbugyi200.apollo.research.bob-cli-17p.gem](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-17p.gem/README.md) | [bob-cli-17p](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@af9dc2c`](https://github.com/bobs-org/bob-cli--research/commit/af9dc2c90886e0a9dac57735e911091ebe8c8844) | docs(research): diagnose Obsidian file-switch and review-walk latency (bob-cli-17p) | [bob-cli-17p](README.md) | 2026-12-26 07:16:37 EST |
 | bob-cli | [`efaa80d`](https://github.com/bobs-org/bob-cli/commit/efaa80dbd24ab4b180610e1cacc84e72112652ba) | docs(freshness): say walk keys wait until a landing finishes | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:02 EST |
 | bob-plugins | [`bob-plugins@57a858a`](https://github.com/bobs-org/bob-plugins/commit/57a858ab64f6eee2f87b4a40a05435b3ef4cd2a5) | feat(navigation): hold background refreshes until a walk lands | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:47 EST |
 | bob-plugins | [`bob-plugins@6eae571`](https://github.com/bobs-org/bob-plugins/commit/6eae571329a200b0795b517ef8fc2d4a4d34fa2d) | perf(plugins): repaint only visible tabs and look up inbox notes directly | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 2026-12-26 09:03:57 EST |
 | bob-plugins | [`bob-plugins@7b5b7d4`](https://github.com/bobs-org/bob-plugins/commit/7b5b7d4020ce61c8301f9549568d3cdc50c98466) | perf(ledger-tools): recheck the vault reports quietly | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 2026-12-26 09:41:52 EST |
 | bob-plugins | [`bob-plugins@9166f61`](https://github.com/bobs-org/bob-plugins/commit/9166f61844b6e54e86ace4ec55e0b038f36cbbec) | feat(ledger-tools): recheck bank data only when it is out of date | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 2026-12-26 11:06:43 EST |
+| bob-cli | [`d345828`](https://github.com/bobs-org/bob-cli/commit/d345828deb2eb1ca3f3336043023af1f72ab575f) | docs(memory): record the review walk's half-second landing target | [bob-cli-17p.1.5](bob-cli-17p.1.5.md) | 2026-12-26 13:08:41 EST |
 
 <!-- sase:referenced-by:start -->
 
