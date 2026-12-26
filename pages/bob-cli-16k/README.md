@@ -90,7 +90,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-16k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | [bob-cli-16k.1.6](bob-cli-16k.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-16k.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | [bob-cli-16k.1.8](bob-cli-16k.1.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-16k.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) | [bob-cli-16k.1.9](bob-cli-16k.1.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-16k.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) | [bob-cli-16k.1.9](bob-cli-16k.1.9.md) | 2 |
 | [bbugyi200.apollo.bob-cli-16k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-16k.1.land/README.md) | [bob-cli-16k.1](bob-cli-16k.1.md) | 0 |
 
 ## Commits
@@ -106,6 +106,7 @@ flowchart TD
 | bob-cli | [`263377a`](https://github.com/bobs-org/bob-cli/commit/263377a620b48e54c366006cb8189176a545327c) | feat(tasks)!: let writers split the lane sections and file waiting agents | [bob-cli-16k.1.7](bob-cli-16k.1.7.md) | 2026-12-25 15:24:43 EST |
 | bob-plugins | [`bob-plugins@298b48a`](https://github.com/bobs-org/bob-plugins/commit/298b48a2613b1f686f22aed93b448f9d5bdfe71f) | feat(plugins): settle tasks into Review, In Progress and Next sections | [bob-cli-16k.1.8](bob-cli-16k.1.8.md) | 2026-12-25 15:34:20 EST |
 | bob-cli | [`9eb5d15`](https://github.com/bobs-org/bob-cli/commit/9eb5d15f2206e40c80217ea9125b79fd5178e934) | docs(memory): record the REVIEW walk group and the split lane sections | [bob-cli-16k.1.9](bob-cli-16k.1.9.md) | 2026-12-25 17:12:20 EST |
+| chezmoi | [`chezmoi@83c0d53`](https://github.com/bbugyi200/dotfiles/commit/83c0d53dc740cacb8a7be67946a37f647f04ad24) | feat(bob): split the lane sections in area and project notes | [bob-cli-16k.1.9](bob-cli-16k.1.9.md) | 2026-12-26 06:31:46 EST |
 
 <!-- sase:referenced-by:start -->
 
