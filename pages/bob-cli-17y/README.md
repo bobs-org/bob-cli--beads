@@ -43,8 +43,8 @@ flowchart TD
     n0["bob-cli-17y: Change the `d` option on the task card to `a` and make the UX much better somehow. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b36787cf.a2bc3890949b6b34&gt; [in_progress]"]
     n1["bob-cli-17y.1: One Agent key on the Task Card [in_progress]"]
     n2["bob-cli-17y.1.1: Ledger Tools taskAgents API [closed]"]
-    n3["bob-cli-17y.1.2: Recipe highlighting and read-only arming checks [in_progress]"]
-    n4["bob-cli-17y.1.3: Configured recipes and the pure composer [in_progress]"]
+    n3["bob-cli-17y.1.2: Recipe highlighting and read-only arming checks [closed]"]
+    n4["bob-cli-17y.1.3: Configured recipes and the pure composer [closed]"]
     n5["bob-cli-17y.1.4: The `a` key and the composer [in_progress]"]
     n6["bob-cli-17y.1.5: Agents on the card and in the stage [in_progress]"]
     n7["bob-cli-17y.1.6: One linked task [in_progress]"]
@@ -71,8 +71,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-17y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.md) | [bob-cli-17y](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.1/README.md) | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-17y.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 0 |
-| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.3.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-17y.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.3.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 0 |
@@ -85,4 +85,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@1e08441`](https://github.com/bobs-org/bob-plugins/commit/1e084415b19fc839645c7e8baf546e30102918ca) | feat(ledger-tools): list a task's agents for other plugins | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 2026-12-26 13:41:15 EST |
 | bob-plugins | [`bob-plugins@532a4b7`](https://github.com/bobs-org/bob-plugins/commit/532a4b7f78adf8e359572981dcb991d051bd8688) | feat(bob-navigation-hotkeys): read agent recipes from config and compose them | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:58:29 EST |
-| chezmoi | [`chezmoi@338581b`](https://github.com/bbugyi200/dotfiles/commit/338581b9c2b298dd203c3033c83ccebc378bd3f8) | feat(bob): add agent recipes, extras and a model for the Task Card | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:59:06 EST |
+| bob-plugins | [`bob-plugins@b7a3d8d`](https://github.com/bobs-org/bob-plugins/commit/b7a3d8d133321bcadbc2535f855c0eeaba70c0c8) | feat(bob-sase): paint and check a recipe that is in no note yet | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 2026-12-26 14:38:40 EST |

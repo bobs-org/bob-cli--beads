@@ -13,8 +13,8 @@ compose: replace Delegate and `d` with Agent and `a`; build the composer and the
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17y.1.2](bob-cli-17y.1.2.md) ◐ · ⧖ 2026-12-26
-- **Depends on:** [bob-cli-17y.1.3](bob-cli-17y.1.3.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17y.1.2](bob-cli-17y.1.2.md) ✓ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17y.1.3](bob-cli-17y.1.3.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

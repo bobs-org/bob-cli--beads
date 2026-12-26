@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-17y.1](bob-cli-17y.1.md) / bob-cli-17y.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-17y--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.md) · **Assignee:** `bob-cli-17y.1.3` · **Size:** medium
-**Created:** 2026-12-26 13:23:44 EST
+**Created:** 2026-12-26 13:23:44 EST · **Closed:** 2026-12-26 14:08:05 EST
 **Plan:** [202612/task\_card\_agent\_stage.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_agent_stage.md)
 
 ## Description
@@ -19,6 +19,8 @@ recipe_model: read recipes, extras and models from shared Bob config, and build 
 
 [2026-12-26T18:57:19Z · bob-cli-17y.1.3] For the compose phase: taskCardAgentRecipeCatalog(options) returns { recipes, extras, models, defaultId, issues }. readAgentRecipe(text, catalog) returns choices, plain (false means add the As written row), and locked (the reason other choices are off). composeAgentRecipe(base, { workflow, extras, model }, catalog, { eol }) returns { ok, text, edits, changed, message }; pass the note line ending as eol. taskCardAgentBlockWrite and taskCardAgentBlockEdit take (contents, { line, rawLine }, { text, machine }). Without a row marked default the first recipe is the default, so the built-in default is Do.
 
+[2026-12-26T19:08:05Z · bob-cli-17y.1.3--1] Verified: bob-plugins 532a4b7f (src/319c-319f, Navigation Hotkeys 2.139.0) is on origin/master and the vault main.js matches it byte for byte. chezmoi 338581b9 landed and is applied: ~/.config/bob/config.yml has agent_card recipes do, plan (default), research, fix; extras b and g; models [opus]. bob-plugins test:unit, test:perf, validate, build:check and docs:inventory:check passed. docs:check stops at a stale bob-cli docs/develop/decisions.md that predates this phase, so the docs gates after it did not run (note #2). No epic symbols. Open for the land agent: what a workflow switch does to framed swarm recipes (note #1).
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ◐ · ⧖ 2026-12-26
@@ -27,11 +29,10 @@ recipe_model: read recipes, extras and models from shared Bob config, and build 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.3.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2 |
+| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.3.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@532a4b7`](https://github.com/bobs-org/bob-plugins/commit/532a4b7f78adf8e359572981dcb991d051bd8688) | feat(bob-navigation-hotkeys): read agent recipes from config and compose them | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:58:29 EST |
-| chezmoi | [`chezmoi@338581b`](https://github.com/bbugyi200/dotfiles/commit/338581b9c2b298dd203c3033c83ccebc378bd3f8) | feat(bob): add agent recipes, extras and a model for the Task Card | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 2026-12-26 13:59:06 EST |
