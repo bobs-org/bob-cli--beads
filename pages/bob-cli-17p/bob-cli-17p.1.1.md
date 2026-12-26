@@ -29,10 +29,11 @@ landing-hold: add a bounded refresh hold to bob-ledger-tools, take it from every
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`efaa80d`](https://github.com/bobs-org/bob-cli/commit/efaa80dbd24ab4b180610e1cacc84e72112652ba) | docs(freshness): say walk keys wait until a landing finishes | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:02 EST |
+| bob-plugins | [`bob-plugins@57a858a`](https://github.com/bobs-org/bob-plugins/commit/57a858ab64f6eee2f87b4a40a05435b3ef4cd2a5) | feat(navigation): hold background refreshes until a walk lands | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:47 EST |

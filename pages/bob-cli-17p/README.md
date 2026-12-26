@@ -81,7 +81,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-17p.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2 |
 | [bbugyi200.apollo.bob-cli-17p.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | [bob-cli-17p.1.2](bob-cli-17p.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | [bob-cli-17p.1.3](bob-cli-17p.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-17p.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | [bob-cli-17p.1.4](bob-cli-17p.1.4.md) | 0 |
@@ -94,6 +94,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`efaa80d`](https://github.com/bobs-org/bob-cli/commit/efaa80dbd24ab4b180610e1cacc84e72112652ba) | docs(freshness): say walk keys wait until a landing finishes | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:02 EST |
+| bob-plugins | [`bob-plugins@57a858a`](https://github.com/bobs-org/bob-plugins/commit/57a858ab64f6eee2f87b4a40a05435b3ef4cd2a5) | feat(navigation): hold background refreshes until a walk lands | [bob-cli-17p.1.1](bob-cli-17p.1.1.md) | 2026-12-26 08:43:47 EST |
 
 <!-- sase:referenced-by:start -->
 
