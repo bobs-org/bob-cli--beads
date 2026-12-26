@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-17y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-17y` · **Size:** large
 **Created:** 2026-12-26 12:42:11 EST
 
 ## Bob Task
@@ -40,5 +40,47 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-17y: Change the `d` option on the task card to `a` and make the UX much better somehow. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b36787cf.a2bc3890949b6b34&gt; [open]"]
+    n0["bob-cli-17y: Change the `d` option on the task card to `a` and make the UX much better somehow. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b36787cf.a2bc3890949b6b34&gt; [in_progress]"]
+    n1["bob-cli-17y.1: One Agent key on the Task Card [in_progress]"]
+    n2["bob-cli-17y.1.1: Ledger Tools taskAgents API [closed]"]
+    n3["bob-cli-17y.1.2: Recipe highlighting and read-only arming checks [in_progress]"]
+    n4["bob-cli-17y.1.3: Configured recipes and the pure composer [in_progress]"]
+    n5["bob-cli-17y.1.4: The `a` key and the composer [in_progress]"]
+    n6["bob-cli-17y.1.5: Agents on the card and in the stage [in_progress]"]
+    n7["bob-cli-17y.1.6: One linked task [in_progress]"]
+    n8["bob-cli-17y.1.7: Docs, live proof and deploy [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n6
+    n3 -.-> n5
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.md) | [bob-cli-17y](README.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.1/README.md) | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-17y.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.3/README.md) | [bob-cli-17y.1.3](bob-cli-17y.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | [bob-cli-17y.1.4](bob-cli-17y.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.land/README.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@1e08441`](https://github.com/bobs-org/bob-plugins/commit/1e084415b19fc839645c7e8baf546e30102918ca) | feat(ledger-tools): list a task's agents for other plugins | [bob-cli-17y.1.1](bob-cli-17y.1.1.md) | 2026-12-26 13:41:15 EST |

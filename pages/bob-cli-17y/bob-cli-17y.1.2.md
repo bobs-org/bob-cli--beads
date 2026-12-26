@@ -14,3 +14,9 @@ recipe_check: expose safe arming checks for a desktop that does not own dispatch
 ## Dependencies
 
 - **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 0 |

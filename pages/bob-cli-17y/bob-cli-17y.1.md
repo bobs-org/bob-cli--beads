@@ -10,3 +10,9 @@
 ## Description
 
 Pressing `a` on the Task Card always answers "what about an agent for this task?". A task with no SASE metadata gets a fast recipe composer that shows exactly what it will write. A task with a waiting, running or finished agent shows that agent and the right next step. No retired tag or macro is ever offered.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.land/README.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 0 |

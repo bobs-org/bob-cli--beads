@@ -14,3 +14,9 @@ finish: finish the docs, prove every state in real Obsidian on a scratch vault, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 0 |

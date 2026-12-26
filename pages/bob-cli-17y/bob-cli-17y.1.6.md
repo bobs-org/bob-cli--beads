@@ -15,3 +15,9 @@ linked: make the Agent stage work on a Task Link with one target through a guard
 
 - **Depends on:** [bob-cli-17y.1.5](bob-cli-17y.1.5.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17y.1.7](bob-cli-17y.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 0 |

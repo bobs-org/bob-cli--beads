@@ -13,6 +13,12 @@ runs: show agent state on the card's first screen, add the run face with epic an
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17y.1.1](bob-cli-17y.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17y.1.1](bob-cli-17y.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 0 |
