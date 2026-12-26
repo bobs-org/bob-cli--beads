@@ -23,7 +23,7 @@ runs: show agent state on the card's first screen, add the run face with epic an
 
 - **Depends on:** [bob-cli-17y.1.1](bob-cli-17y.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -36,3 +36,15 @@ runs: show agent state on the card's first screen, add the run face with epic an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d0d7759`](https://github.com/bobs-org/bob-plugins/commit/d0d7759e9f297cdbed2d7315980db4279d975531) | feat(bob-navigation-hotkeys): show a task's agents on the Task Card | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 2026-12-26 16:05:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17y.1.5][1] | Check for changes before closing the phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md
+
+<!-- sase:referenced-by:end -->

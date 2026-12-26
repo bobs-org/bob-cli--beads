@@ -42,7 +42,9 @@ agents_api: add a read-only, versioned API that lists a task's agents in attenti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-17y.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-17y.1.5][2] | See what sibling phases landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md
 
 <!-- sase:referenced-by:end -->

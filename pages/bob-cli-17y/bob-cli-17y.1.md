@@ -7,6 +7,20 @@
 **Created:** 2026-12-26 13:23:43 EST
 **Plan:** [202612/task\_card\_agent\_stage.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_agent_stage.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_card_agent_stage.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_card_agent_stage.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Pressing `a` on the Task Card always answers "what about an agent for this task?". A task with no SASE metadata gets a fast recipe composer that shows exactly what it will write. A task with a waiting, running or finished agent shows that agent and the right next step. No retired tag or macro is ever offered.

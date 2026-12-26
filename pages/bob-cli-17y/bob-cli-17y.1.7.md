@@ -13,7 +13,7 @@ finish: finish the docs, prove every state in real Obsidian on a scratch vault, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-17y.1.6](bob-cli-17y.1.6.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
