@@ -39,8 +39,10 @@ cheap-repaints: skip hidden editors when property cards refresh, catch them up w
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-17p.1.4][1] | Confirm the close took effect | 3 |
+| read-by | [agent:bob-cli-17p.1.2][1] | Check whether the parallel phase holding the vault deploy has landed | 2 |
+| read-by | [agent:bob-cli-17p.1.4][2] | Confirm the close took effect | 3 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md
 
 <!-- sase:referenced-by:end -->
