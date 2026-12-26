@@ -51,13 +51,14 @@ NOT SEEN LIVE YET: a real edit that reaches an agent (0 texts sent so far), star
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.land.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.land.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2224ef8`](https://github.com/bobs-org/bob-cli/commit/2224ef8193ccfc4d8490f1b67472d2ae7e222cd6) | fix(conflicts): show what a held claim does, not the edit it keeps | [bob-cli-16u.1](bob-cli-16u.1.md) | 2026-12-26 06:21:38 EST |
+| bob-cli--plans | [`bob-cli--plans@5ad50db`](https://github.com/bobs-org/bob-cli--plans/commit/5ad50db07575c5d75889d428b73d2ac4da4e34b5) | docs(plans): mark the live updates of Bob tasks as done | [bob-cli-16u.1](bob-cli-16u.1.md) | 2026-12-26 06:24:35 EST |
 
 <!-- sase:referenced-by:start -->
 

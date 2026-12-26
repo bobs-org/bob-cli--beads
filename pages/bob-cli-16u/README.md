@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-16u.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.7/README.md) | [bob-cli-16u.1.7](bob-cli-16u.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.8/README.md) | [bob-cli-16u.1.8](bob-cli-16u.1.8.md) | 0 |
 | [bbugyi200.athena.bob-cli-16u.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-16u.1.9/README.md) | [bob-cli-16u.1.9](bob-cli-16u.1.9.md) | 0 |
-| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.land.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-16u.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-16u.1.land.md) | [bob-cli-16u.1](bob-cli-16u.1.md) | 2 |
 
 ## Commits
 
@@ -165,6 +165,7 @@ flowchart TD
 | chezmoi | [`chezmoi@74a03b5`](https://github.com/bbugyi200/dotfiles/commit/74a03b5c2102c9e48acc9c0af46dd3b2821c4264) | feat(apollo): turn on live task updates for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 03:49:38 EST |
 | chezmoi | [`chezmoi@66c80a5`](https://github.com/bbugyi200/dotfiles/commit/66c80a5f44d886e0e8ba3d46af2c9902ce40988b) | feat(apollo): turn on the short lane for the Bob dispatch | [bob-cli-16u.1.14](bob-cli-16u.1.14.md) | 2026-12-26 04:00:24 EST |
 | bob-cli | [`2224ef8`](https://github.com/bobs-org/bob-cli/commit/2224ef8193ccfc4d8490f1b67472d2ae7e222cd6) | fix(conflicts): show what a held claim does, not the edit it keeps | [bob-cli-16u.1](bob-cli-16u.1.md) | 2026-12-26 06:21:38 EST |
+| bob-cli--plans | [`bob-cli--plans@5ad50db`](https://github.com/bobs-org/bob-cli--plans/commit/5ad50db07575c5d75889d428b73d2ac4da4e34b5) | docs(plans): mark the live updates of Bob tasks as done | [bob-cli-16u.1](bob-cli-16u.1.md) | 2026-12-26 06:24:35 EST |
 
 <!-- sase:referenced-by:start -->
 
