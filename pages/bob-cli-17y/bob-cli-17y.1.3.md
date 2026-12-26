@@ -23,7 +23,7 @@ recipe_model: read recipes, extras and models from shared Bob config, and build 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

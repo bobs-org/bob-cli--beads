@@ -23,7 +23,7 @@ recipe_check: expose safe arming checks for a desktop that does not own dispatch
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-17y.1.4](bob-cli-17y.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -36,3 +36,15 @@ recipe_check: expose safe arming checks for a desktop that does not own dispatch
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@b7a3d8d`](https://github.com/bobs-org/bob-plugins/commit/b7a3d8d133321bcadbc2535f855c0eeaba70c0c8) | feat(bob-sase): paint and check a recipe that is in no note yet | [bob-cli-17y.1.2](bob-cli-17y.1.2.md) | 2026-12-26 14:38:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-17y.1.2][1] | Confirm the close and notes landed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.2/README.md
+
+<!-- sase:referenced-by:end -->
