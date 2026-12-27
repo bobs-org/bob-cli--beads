@@ -15,7 +15,7 @@ round-trip: add a real-Obsidian test that follows one pasted link before promoti
 
 - **Depends on:** [bob-cli-18w.1.10](bob-cli-18w.1.10.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.4](bob-cli-18w.1.4.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-18w.1.5](bob-cli-18w.1.5.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.5](bob-cli-18w.1.5.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.9](bob-cli-18w.1.9.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
