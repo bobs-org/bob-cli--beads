@@ -15,3 +15,9 @@ mac-prompt: record the new bob answers as fixtures and test that the capture pan
 
 - **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.4/README.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 0 |

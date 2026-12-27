@@ -16,3 +16,9 @@ safe-plugins: port the split and recurrence fixes to the JavaScript twins, make 
 - **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.5](bob-cli-18w.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.8](bob-cli-18w.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 0 |

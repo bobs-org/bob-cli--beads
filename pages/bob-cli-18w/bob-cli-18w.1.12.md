@@ -13,7 +13,13 @@ round-trip: add a real-Obsidian test that follows one pasted link before promoti
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18w.1.10](bob-cli-18w.1.10.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.10](bob-cli-18w.1.10.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.4](bob-cli-18w.1.4.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.5](bob-cli-18w.1.5.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.9](bob-cli-18w.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |

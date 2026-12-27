@@ -15,3 +15,9 @@ name-rows: offer the Copy card's B row on an unnamed requirement as it is for a 
 
 - **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 0 |

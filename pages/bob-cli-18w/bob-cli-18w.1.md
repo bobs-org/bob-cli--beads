@@ -10,3 +10,9 @@
 ## Description
 
 A requirement or nested note can carry an ordinary ^id that capture, promote, demote, recurrence, and moves all keep intact, so a link such as [[db#^empty-input]] keeps opening the same work while it changes from requirement to task and back.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 0 |

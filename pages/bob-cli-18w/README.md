@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-18w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-18w.plan` · **Size:** large
 **Created:** 2026-12-27 12:42:52 EST
 
 ## Bob Task
@@ -51,5 +51,85 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-18w: Add support for block IDs to task reqs and nested note bullets! [open]"]
+    n0["bob-cli-18w: Add support for block IDs to task reqs and nested note bullets! [in_progress]"]
+    n1["bob-cli-18w.1: Name any row under a task, and keep that name when it becomes a task and back [in_progress]"]
+    n2["bob-cli-18w.1.1: One in-use check, and four CLI bugs fixed [in_progress]"]
+    n3["bob-cli-18w.1.10: A diamond on links to requirements [closed]"]
+    n4["bob-cli-18w.1.11: Glossary strand and decision records [in_progress]"]
+    n5["bob-cli-18w.1.12: Follow one link through the whole trip [in_progress]"]
+    n6["bob-cli-18w.1.2: The same rules in Obsidian, with link repair [in_progress]"]
+    n7["bob-cli-18w.1.3: Capture: ^ names the row it ends [in_progress]"]
+    n8["bob-cli-18w.1.4: Prove the Mac prompt on nested rows [in_progress]"]
+    n9["bob-cli-18w.1.5: Name a requirement from the Copy card and Ctrl+6 [in_progress]"]
+    n10["bob-cli-18w.1.6: Demote planner, refusals, and contract [in_progress]"]
+    n11["bob-cli-18w.1.7: bob task demote [in_progress]"]
+    n12["bob-cli-18w.1.8: Ctrl+Shift+T brings a task back [in_progress]"]
+    n13["bob-cli-18w.1.9: Alt+Enter on the Send card [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n2 -.-> n6
+    n2 -.-> n7
+    n2 -.-> n10
+    n3 -.-> n5
+    n6 -.-> n9
+    n6 -.-> n12
+    n7 -.-> n4
+    n7 -.-> n8
+    n8 -.-> n5
+    n9 -.-> n5
+    n10 -.-> n11
+    n11 -.-> n4
+    n11 -.-> n12
+    n12 -.-> n13
+    n13 -.-> n4
+    n13 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md) | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md) | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md) | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.4/README.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md) | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md) | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`df8dd29`](https://github.com/bobs-org/bob-cli/commit/df8dd29c3c27d867623ce3ff6d8bd912194835e1) | docs(task-link-marks): give links to requirements their diamond | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2026-12-27 15:08:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-18w.cld][1] | Read the bob task being researched | 1 |
+| read-by | [agent:research.bob-cli-18w.final][2] | Lead researcher: confirm brief and feedback | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-18w.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-18w.final/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,3 +15,9 @@ demote-plan: write docs/task-demote.md and the pure planner that moves a task ba
 
 - **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.7](bob-cli-18w.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18w.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md) | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 0 |
