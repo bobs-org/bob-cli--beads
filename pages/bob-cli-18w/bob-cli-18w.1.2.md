@@ -33,14 +33,13 @@ safe-plugins: port the split and recurrence fixes to the JavaScript twins, make 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2 |
+| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5211017`](https://github.com/bobs-org/bob-cli/commit/5211017bda971308abe2fee78ad95fc393a0ad47) | docs(projects): say where links go when a task becomes a project | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2026-12-27 16:06:37 EST |
-| bob-plugins | [`bob-plugins@a5cd5c4`](https://github.com/bobs-org/bob-plugins/commit/a5cd5c4f1a7fbe22b7a4d73922f43ef5c6374536) | fix(navigation): keep links on their row when tasks split, repeat, or become projects | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2026-12-27 16:07:35 EST |
 
 <!-- sase:referenced-by:start -->
 
