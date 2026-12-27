@@ -13,7 +13,7 @@ panel: put named templates above the recent ones on the Control-T shelf of Bob M
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18s.1.2](bob-cli-18s.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18s.1.2](bob-cli-18s.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
