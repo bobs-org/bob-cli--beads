@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-188
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-188.plan` · **Size:** large
-**Created:** 2026-12-26 16:08:53 EST
+**Created:** 2026-12-26 16:08:53 EST · **Closed:** 2026-12-26 20:45:12 EST
 
 ## Bob Task
 
@@ -48,24 +48,29 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-27T01:45:12Z · research.bob-cli-188.plan--code] Closed by explicit `sase stitch create -B close` after create_commit landed 7badef5c5 ("feat(ref): link a new reading task to the task that asked for it"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-188` if more work remains.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-188: Auto-link ref tasks to corresponding bob tasks tagged with `#agent`! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3b74067.9bd9a123b791879f&gt; [in_progress]"]
+    n0["bob-cli-188: Auto-link ref tasks to corresponding bob tasks tagged with `#agent`! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3b74067.9bd9a123b791879f&gt; [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.research.bob-cli-188.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-188.plan.md) | [bob-cli-188](README.md) | 1 |
+| [bbugyi200.apollo.research.bob-cli-188.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-188.plan.md) | [bob-cli-188](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7badef5`](https://github.com/bobs-org/bob-cli/commit/7badef5c5258fc1383dc85e6454f4d5797d80630) | feat(ref): link a new reading task to the task that asked for it | [bob-cli-188](README.md) | 2026-12-26 20:44:34 EST |
+| chezmoi | [`chezmoi@f9f5457`](https://github.com/bbugyi200/dotfiles/commit/f9f5457718815e12cb0d7eb959455c89d7262e9a) | feat(capture): link a report's reading task to the task that asked | [bob-cli-188](README.md) | 2026-12-26 20:45:53 EST |
 
 <!-- sase:referenced-by:start -->
 
