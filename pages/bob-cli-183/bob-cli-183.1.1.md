@@ -25,7 +25,7 @@ today_links: build the one planner that decides whether and where an agent task 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-183.1.2](bob-cli-183.1.2.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-183.1.2](bob-cli-183.1.2.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.3](bob-cli-183.1.3.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.6](bob-cli-183.1.6.md) ◐ · ⧖ 2026-12-26
 
@@ -40,3 +40,15 @@ today_links: build the one planner that decides whether and where an agent task 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`72f6cad`](https://github.com/bobs-org/bob-cli/commit/72f6cad1f1fd89ebce3f1633e6ff93a8e9bef790) | feat(agents): list and link the tasks agents picked up today | [bob-cli-183.1.1](bob-cli-183.1.1.md) | 2026-12-26 22:33:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-183.1.1][1] | check notes | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md
+
+<!-- sase:referenced-by:end -->
