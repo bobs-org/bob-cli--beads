@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-188
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-188.plan` · **Size:** large
 **Created:** 2026-12-26 16:08:53 EST
 
 ## Bob Task
@@ -52,5 +52,35 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-188: Auto-link ref tasks to corresponding bob tasks tagged with `#agent`! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3b74067.9bd9a123b791879f&gt; [open]"]
+    n0["bob-cli-188: Auto-link ref tasks to corresponding bob tasks tagged with `#agent`! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3b74067.9bd9a123b791879f&gt; [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.research.bob-cli-188.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.research.bob-cli-188.plan.md) | [bob-cli-188](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`7badef5`](https://github.com/bobs-org/bob-cli/commit/7badef5c5258fc1383dc85e6454f4d5797d80630) | feat(ref): link a new reading task to the task that asked for it | [bob-cli-188](README.md) | 2026-12-26 20:44:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-188.cld][1] | Research report for this bead | 1 |
+| read-by | [agent:research.bob-cli-188.final][2] | Lead research: read the task and instructions | 1 |
+| read-by | [agent:research.bob-cli-188.gem][3] | Verify all fields, notes, refs, and feedback on bob-cli-188 | 1 |
+| read-by | [agent:research.bob-cli-188.grk][4] | Read the Bob task, instructions, and feedback for the auto-link research | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-188.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-188.final/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-188.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-188.grk/README.md
+
+<!-- sase:referenced-by:end -->
