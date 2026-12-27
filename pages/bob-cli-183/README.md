@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-183
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-183.plan` · **Size:** large
 **Created:** 2026-12-26 15:23:07 EST
 
 ## Bob Task
@@ -12,18 +12,21 @@ Automatic `#agent` Task Link
 Task: sase_bob.md#^auto-agent-task-link · in sase_bob ‹ dev ‹ root  
 Created: 2026-12-26
 
-Requirements:  
+### Requirements
+
 1. [ ] As a part of this change, we should make sure that no task can have an `#agent` tag added with the `%o:agent` directive from the capture panel unless the task has a block ID and is NOT in an inbox file (e.g. like gkeep_inbox).  
   - If the task does not have a block ID, we should prompt for one.  
   - If the task lives in an inbox file, we should prompt for an appropriate area/project note file to move the task to, which we should do before adding the `#agent` tag if the user submits the capture.
 
-Notes:  
-**Notes**  
-  - When we add an `#agent` tag to an Obsidian task, that task should automatically (if necessary) have a task link pulled into today's daily file.  
-  - Make sure that every corresponding UX surface is updated appropriately to make this behavior clear.  
-**The Goal**  
-  - When I launch an agent for a task, I have clearly worked on that task today, so it should be logged in my daily file.  
-  - This should help make it harder for me to forget to log work in my daily file.
+### Notes
+
+- When we add an `#agent` tag to an Obsidian task, that task should automatically (if necessary) have a task link pulled into today's daily file.  
+- Make sure that every corresponding UX surface is updated appropriately to make this behavior clear.
+
+### The Goal
+
+- When I launch an agent for a task, I have clearly worked on that task today, so it should be logged in my daily file.  
+- This should help make it harder for me to forget to log work in my daily file.
 
 ## Instructions
 
@@ -60,5 +63,66 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-183: Automatic `#agent` Task Link [open]"]
+    n0["bob-cli-183: Automatic `#agent` Task Link [in_progress]"]
+    n1["bob-cli-183.1: Every task an agent picks up lands in today's note [in_progress]"]
+    n2["bob-cli-183.1.1: The link planner and bob agents today [closed]"]
+    n3["bob-cli-183.1.2: Link at pickup from bob tick [in_progress]"]
+    n4["bob-cli-183.1.3: Link when Capture adds the tag [in_progress]"]
+    n5["bob-cli-183.1.4: No agent tag without a home and a block ID [in_progress]"]
+    n6["bob-cli-183.1.5: The home and name card in Mac Capture [in_progress]"]
+    n7["bob-cli-183.1.6: Agent stage and Tags in Obsidian [in_progress]"]
+    n8["bob-cli-183.1.7: End-to-end proof, guides and evidence [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n7
+    n3 -.-> n8
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n8
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-183.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md) | [bob-cli-183.1.1](bob-cli-183.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-183.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md) | [bob-cli-183.1.2](bob-cli-183.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md) | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.5/README.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`72f6cad`](https://github.com/bobs-org/bob-cli/commit/72f6cad1f1fd89ebce3f1633e6ff93a8e9bef790) | feat(agents): list and link the tasks agents picked up today | [bob-cli-183.1.1](bob-cli-183.1.1.md) | 2026-12-26 22:33:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-183.cld][1] | Research brief for this swarm | 1 |
+| read-by | [agent:research.bob-cli-183.final][2] | Lead researcher reading the task brief | 1 |
+| read-by | [agent:research.bob-cli-183.gem][3] | Need full task details for bob-cli-183 research | 1 |
+| read-by | [agent:research.bob-cli-188.cld][4] | Overlap check: auto-agent-task-link may deliver related linking | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.final/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-188.cld/README.md
+
+<!-- sase:referenced-by:end -->

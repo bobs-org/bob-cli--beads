@@ -15,3 +15,9 @@ mac_card: adapt the File under card to ask for a home, a name or both, show Bob'
 
 - **Depends on:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.7](bob-cli-183.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.5/README.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 0 |

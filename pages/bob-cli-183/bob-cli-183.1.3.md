@@ -13,5 +13,11 @@ capture_link: link every task a capture newly tags `#agent` in the same write, a
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-183.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md) | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 0 |

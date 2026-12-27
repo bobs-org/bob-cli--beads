@@ -13,5 +13,11 @@ task_card: show the link and any new block ID before Enter, ask bob to add the l
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.7](bob-cli-183.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 0 |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-26 16:16:10 EST
 **Plan:** [202612/agent\_task\_today\_links\_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_task_today_links_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/agent_task_today_links_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_task_today_links_1.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 When Bryan hands a task to an agent, today's daily note gets that task's link without a second gesture, whichever surface launched the agent. Capture never writes `#agent` on a task that has no block ID or still sits in an inbox; it asks for what is missing.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 0 |
