@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agent_task_today_links_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/agent_task_today_links_1.md
 
@@ -38,7 +38,9 @@ When Bryan hands a task to an agent, today's daily note gets that task's link wi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.1][1] | Need epic context and notes | 1 |
+| read-by | [agent:bob-cli-183.1.6][2] | Need epic state and earlier phase notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->

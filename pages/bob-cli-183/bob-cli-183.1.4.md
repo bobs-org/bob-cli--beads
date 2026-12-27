@@ -13,7 +13,7 @@ capture_home: report what a tagged task is missing, refuse the real write until 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-183.1.3](bob-cli-183.1.3.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-183.1.3](bob-cli-183.1.3.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.5](bob-cli-183.1.5.md) ◐ · ⧖ 2026-12-26
 
 ## Agents
@@ -21,3 +21,15 @@ capture_home: report what a tagged task is missing, refuse the real write until 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-183.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-183.1.6][1] | Sibling phase notes for the task_card phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+
+<!-- sase:referenced-by:end -->

@@ -28,11 +28,22 @@ task_card: show the link and any new block ID before Enter, ask bob to add the l
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2 |
+| [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9fa6f6e`](https://github.com/bobs-org/bob-cli/commit/9fa6f6ee025a16d68fc8866ffa2f2b686d5f1ab6) | docs(task-tag-marks): say where today's note links an agent task | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2026-12-27 00:17:27 EST |
-| bob-plugins | [`bob-plugins@327dfce`](https://github.com/bobs-org/bob-plugins/commit/327dfce31b254f5e0d34145b1ce92723ef25440f) | feat(task-card): put a task in today's note when you hand it to an agent | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2026-12-27 00:18:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-183.1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+
+<!-- sase:referenced-by:end -->
