@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-18z
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 17:20:02 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-18z` · **Size:** medium
+**Created:** 2026-12-27 17:20:02 EST · **Closed:** 2026-12-27 17:42:21 EST
 
 ## Bob Task
 
@@ -61,6 +61,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-standing-bug.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/af/afe991cc2b432a6a253fbb3e1a4736240e305199d83c03a15030ff803e824879.md)
 
+[2026-12-27T22:42:21Z · bob-cli-18z] Report written and registered (research:202612/gmail_label_filters/gmail_label_filters.md); answer recorded in Bob. Verified: Gmail permission rules against Google's docs, filter search dry-run read-only, CI and alert thread counts, reopen triggers read one by one, all three figures rendered and viewed. Nothing changed in Gmail. Follow-up bug filed: bob-cli-191.
+
 ## Attachments
 
 - 🌐 [linked-standing-bug.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/af/afe991cc2b432a6a253fbb3e1a4736240e305199d83c03a15030ff803e824879.md) · text/markdown · 1.11719 KiB
@@ -69,5 +71,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-18z: Are you able to set up Gmail filters that auto-apply the \"bob\" label? [open]"]
+    n0["bob-cli-18z: Are you able to set up Gmail filters that auto-apply the \"bob\" label? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18z](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18z/README.md) | [bob-cli-18z](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@d8c47c0`](https://github.com/bobs-org/bob-cli--research/commit/d8c47c0b36653d8d215d387c04d3ff240f9ecc65) | docs(research): answer whether Gmail filters can add the bob label | [bob-cli-18z](README.md) | 2026-12-27 17:43:06 EST |
