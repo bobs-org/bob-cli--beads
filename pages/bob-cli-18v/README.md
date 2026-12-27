@@ -56,10 +56,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18v](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18v.md) | [bob-cli-18v](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18v](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18v.md) | [bob-cli-18v](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6233c56`](https://github.com/bobs-org/bob-cli/commit/6233c56ed5dc5b1afc756d132ae102ad6e4520f3) | docs(dashboard): describe the Active projects view and Excluded files | [bob-cli-18v](README.md) | 2026-12-27 12:59:25 EST |
+| bob-plugins | [`bob-plugins@a6cb8d3`](https://github.com/bobs-org/bob-plugins/commit/a6cb8d3bff37a52b8180f68fd3b91357b3c9b63a) | fix(ledger-tools): count projects from the renamed Active view | [bob-cli-18v](README.md) | 2026-12-27 12:59:53 EST |
