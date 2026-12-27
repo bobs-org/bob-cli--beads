@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-18t
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-18t` · **Size:** large
 **Created:** 2026-12-27 08:53:04 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-18t: Fix block ID prompt (with automatic suggestion) in the capture panel! [open]"]
+    n0["bob-cli-18t: Fix block ID prompt (with automatic suggestion) in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-18t](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-18t.md) | [bob-cli-18t](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@7be5664`](https://github.com/bobs-org/bob-mac-capture/commit/7be566451957b704f862b3d6b7e4124d27db8c5e) | fix(capture): open the block ID prompt after @note^ and beside relations | [bob-cli-18t](README.md) | 2026-12-27 10:52:49 EST |
