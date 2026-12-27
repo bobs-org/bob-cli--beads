@@ -39,9 +39,11 @@ tick_step: run `bob agents today -w` as a five-minute `agents` step in `bob tick
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.2][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:bob-cli-183.1.6][2] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.4][2] | Sibling phase notes for capture_home | 1 |
+| read-by | [agent:bob-cli-183.1.6][3] | Sibling phase notes for the task_card phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->

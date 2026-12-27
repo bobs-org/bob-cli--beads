@@ -58,9 +58,11 @@ Lane cost: only a draft that newly tags #agent pays, up to about 9 ms. "No name"
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.3][1] | See what the next phase needs from this one | 1 |
-| read-by | [agent:bob-cli-183.1.6][2] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.4][2] | Confirm nothing changed before closing | 3 |
+| read-by | [agent:bob-cli-183.1.6][3] | Sibling phase notes for the task_card phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->

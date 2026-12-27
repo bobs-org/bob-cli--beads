@@ -42,8 +42,10 @@ task_card: show the link and any new block ID before Enter, ask bob to add the l
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-183.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-183.1.4][1] | Sibling phase notes for capture_home | 1 |
+| read-by | [agent:bob-cli-183.1.6][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->

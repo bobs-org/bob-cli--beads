@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-183.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md) | [bob-cli-183.1.2](bob-cli-183.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md) | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 1 |
-| [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.5/README.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-183.1.5.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 0 |
 | [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 0 |
@@ -112,6 +112,7 @@ flowchart TD
 | bob-cli | [`9fa6f6e`](https://github.com/bobs-org/bob-cli/commit/9fa6f6ee025a16d68fc8866ffa2f2b686d5f1ab6) | docs(task-tag-marks): say where today's note links an agent task | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2026-12-27 00:17:27 EST |
 | bob-cli | [`d536b97`](https://github.com/bobs-org/bob-cli/commit/d536b97c1725dffa338b5f4d6febf8c8ca66dbeb) | feat(capture): link a task into today when you tag it #agent | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 2026-12-27 00:27:24 EST |
 | bob-cli | [`ecb4316`](https://github.com/bobs-org/bob-cli/commit/ecb4316d5c2ed0a3b03c43307c6f6513fe970781) | feat(capture)!: ask for a home and a block ID before tagging #agent | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 2026-12-27 02:22:16 EST |
+| bob-mac-capture | [`bob-mac-capture@8ca55d2`](https://github.com/bobs-org/bob-mac-capture/commit/8ca55d248e6363264a6e51ad361695e4e9eb699c) | feat(capture): ask for a home and a name before tagging #agent | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 2026-12-27 05:10:10 EST |
 
 <!-- sase:referenced-by:start -->
 
