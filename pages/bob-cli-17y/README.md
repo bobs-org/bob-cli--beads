@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-17y.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | [bob-cli-17y.1.5](bob-cli-17y.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | [bob-cli-17y.1.6](bob-cli-17y.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-17y.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2 |
-| [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.land.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-17y.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-17y.1.land.md) | [bob-cli-17y.1](bob-cli-17y.1.md) | 2 |
 
 ## Commits
 
@@ -93,6 +93,7 @@ flowchart TD
 | bob-cli | [`e72c216`](https://github.com/bobs-org/bob-cli/commit/e72c21618bb1e74e27819e36e0abc5d813842e24) | docs(memory): record the Task Card's Agent stage as a decision | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:17:13 EST |
 | bob-plugins | [`bob-plugins@99df9d8`](https://github.com/bobs-org/bob-plugins/commit/99df9d80a27a7bb416eab6cfb0f12b51f6f2027f) | fix(task-card): polish the Agent stage and finish its docs | [bob-cli-17y.1.7](bob-cli-17y.1.7.md) | 2026-12-26 18:21:14 EST |
 | bob-plugins | [`bob-plugins@1373b9a`](https://github.com/bobs-org/bob-plugins/commit/1373b9afc84da85ff76ff56584c6a275e56f8da0) | fix(task-card): let framed recipes switch to Do, Plan and Fix | [bob-cli-17y.1](bob-cli-17y.1.md) | 2026-12-26 19:43:16 EST |
+| bob-cli--plans | [`bob-cli--plans@c946a53`](https://github.com/bobs-org/bob-cli--plans/commit/c946a53d528a685450b44439b5410c8e5a770c43) | chore(plans): mark the Task Card Agent stage epic plan done | [bob-cli-17y.1](bob-cli-17y.1.md) | 2026-12-26 19:44:02 EST |
 
 <!-- sase:referenced-by:start -->
 
