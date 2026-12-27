@@ -53,7 +53,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["bob-cli-18w: Add support for block IDs to task reqs and nested note bullets! [in_progress]"]
     n1["bob-cli-18w.1: Name any row under a task, and keep that name when it becomes a task and back [in_progress]"]
-    n2["bob-cli-18w.1.1: One in-use check, and four CLI bugs fixed [in_progress]"]
+    n2["bob-cli-18w.1.1: One in-use check, and four CLI bugs fixed [closed]"]
     n3["bob-cli-18w.1.10: A diamond on links to requirements [closed]"]
     n4["bob-cli-18w.1.11: Glossary strand and decision records [in_progress]"]
     n5["bob-cli-18w.1.12: Follow one link through the whole trip [in_progress]"]
@@ -101,7 +101,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-18w.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md) | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-18w.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md) | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md) | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 0 |
@@ -119,6 +119,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`df8dd29`](https://github.com/bobs-org/bob-cli/commit/df8dd29c3c27d867623ce3ff6d8bd912194835e1) | docs(task-link-marks): give links to requirements their diamond | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2026-12-27 15:08:54 EST |
+| bob-plugins | [`bob-plugins@22a1c79`](https://github.com/bobs-org/bob-plugins/commit/22a1c79a5c220ceb4d01cbebd81cd4a290ae037f) | feat(ledger-tools): draw a diamond on links to requirements | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2026-12-27 15:11:18 EST |
 
 <!-- sase:referenced-by:start -->
 
