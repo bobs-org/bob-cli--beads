@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-189
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-189` · **Size:** large
 **Created:** 2026-12-26 17:07:28 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-18i][1] | Added the helpers this task removes |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18i/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -12,7 +24,8 @@ Fix the `just install` command on my apollo machine!
 Task: bob.md#^fix-just-install · in bob ‹ dev ‹ root  
 Type: FIX · Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - text-1.md
 
 ## Description
@@ -48,5 +61,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-189: Fix the `just install` command on my apollo machine! [open]"]
+    n0["bob-cli-189: Fix the `just install` command on my apollo machine! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-189](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-189.md) | [bob-cli-189](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`3cb1463`](https://github.com/bobs-org/bob-cli/commit/3cb1463aa02b016859a85aae6193823d867df8b6) | fix(install): recover from an interrupted build | [bob-cli-189](README.md) | 2026-12-27 13:29:20 EST |
