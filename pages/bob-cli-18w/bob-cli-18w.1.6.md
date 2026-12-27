@@ -35,3 +35,15 @@ demote-plan: write docs/task-demote.md and the pure planner that moves a task ba
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`97863ca`](https://github.com/bobs-org/bob-cli/commit/97863cafccac805a0bf2fbeda3a9f8c51535b0f9) | feat(tasks): plan turning a task back into a requirement or note | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 2026-12-27 17:06:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.6][1] | Check for changes to my phase before finishing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md
+
+<!-- sase:referenced-by:end -->

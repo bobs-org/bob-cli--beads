@@ -58,7 +58,7 @@ flowchart TD
     n4["bob-cli-18w.1.11: Glossary strand and decision records [in_progress]"]
     n5["bob-cli-18w.1.12: Follow one link through the whole trip [in_progress]"]
     n6["bob-cli-18w.1.2: The same rules in Obsidian, with link repair [closed]"]
-    n7["bob-cli-18w.1.3: Capture: ^ names the row it ends [in_progress]"]
+    n7["bob-cli-18w.1.3: Capture: ^ names the row it ends [closed]"]
     n8["bob-cli-18w.1.4: Prove the Mac prompt on nested rows [in_progress]"]
     n9["bob-cli-18w.1.5: Name a requirement from the Copy card and Ctrl+6 [closed]"]
     n10["bob-cli-18w.1.6: Demote planner, refusals, and contract [closed]"]
@@ -105,7 +105,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 1 |
-| [bbugyi200.athena.bob-cli-18w.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md) | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md) | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.4/README.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md) | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 1 |
@@ -122,6 +122,7 @@ flowchart TD
 | bob-cli | [`6dd8bd9`](https://github.com/bobs-org/bob-cli/commit/6dd8bd9e78333c943ab56fa6cde967440ba3c01d) | fix(tasks): keep block IDs unique when rows are split, moved, or repeated | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 2026-12-27 15:09:05 EST |
 | bob-cli | [`5211017`](https://github.com/bobs-org/bob-cli/commit/5211017bda971308abe2fee78ad95fc393a0ad47) | docs(projects): say where links go when a task becomes a project | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2026-12-27 16:06:37 EST |
 | bob-cli | [`97863ca`](https://github.com/bobs-org/bob-cli/commit/97863cafccac805a0bf2fbeda3a9f8c51535b0f9) | feat(tasks): plan turning a task back into a requirement or note | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 2026-12-27 17:06:34 EST |
+| bob-cli | [`f227f55`](https://github.com/bobs-org/bob-cli/commit/f227f55760b84df7bfe59a2469ee24a933919e67) | feat(capture)!: let a trailing ^id name any requirement or nested note | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 2026-12-27 18:27:54 EST |
 
 <!-- sase:referenced-by:start -->
 

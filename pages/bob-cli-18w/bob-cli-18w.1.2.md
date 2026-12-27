@@ -48,7 +48,9 @@ safe-plugins: port the split and recurrence fixes to the JavaScript twins, make 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18w.1.2][1] | Check for notes or changes before closing | 3 |
+| read-by | [agent:bob-cli-18w.1.6][2] | See follow-ups already recorded so I don't repeat one | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md
 
 <!-- sase:referenced-by:end -->

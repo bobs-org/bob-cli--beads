@@ -14,7 +14,7 @@ mac-prompt: record the new bob answers as fixtures and test that the capture pan
 ## Dependencies
 
 - **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

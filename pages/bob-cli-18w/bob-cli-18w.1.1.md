@@ -40,7 +40,7 @@ Three older defects found on the way are recorded as PROPOSED FOLLOW-UP notes.
 ## Dependencies
 
 - **Blocks:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.6](bob-cli-18w.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
@@ -63,8 +63,10 @@ Three older defects found on the way are recorded as PROPOSED FOLLOW-UP notes.
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18w.1.1][1] | Re-check notes and state before recording follow-ups | 3 |
 | read-by | [agent:bob-cli-18w.1.2][2] | Compare its recorded follow-ups with the plugin twin before noting mine | 2 |
+| read-by | [agent:bob-cli-18w.1.6][3] | See follow-ups already recorded so I don't repeat one | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md
 
 <!-- sase:referenced-by:end -->

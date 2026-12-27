@@ -13,7 +13,7 @@ memory: write the memory changes the approved decisions allow, checked against w
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.7](bob-cli-18w.1.7.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.9](bob-cli-18w.1.9.md) ◐ · ⧖ 2026-12-27
 
