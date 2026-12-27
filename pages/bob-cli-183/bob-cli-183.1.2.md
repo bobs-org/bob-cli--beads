@@ -31,3 +31,15 @@ tick_step: run `bob agents today -w` as a five-minute `agents` step in `bob tick
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e8afc6`](https://github.com/bobs-org/bob-cli/commit/2e8afc695cb47a10ec5856e182a741b71fe71ee3) | feat(tick): link the tasks agents picked up every five minutes | [bob-cli-183.1.2](bob-cli-183.1.2.md) | 2026-12-27 00:02:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-183.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md
+
+<!-- sase:referenced-by:end -->
