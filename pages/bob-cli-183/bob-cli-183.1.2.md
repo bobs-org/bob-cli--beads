@@ -18,7 +18,7 @@ tick_step: run `bob agents today -w` as a five-minute `agents` step in `bob tick
 ## Dependencies
 
 - **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-183.1.7](bob-cli-183.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-183.1.7](bob-cli-183.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -37,7 +37,7 @@ Lane cost: only a draft that newly tags #agent pays, up to about 9 ms. "No name"
 ## Dependencies
 
 - **Depends on:** [bob-cli-183.1.3](bob-cli-183.1.3.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-183.1.5](bob-cli-183.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-183.1.5](bob-cli-183.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
