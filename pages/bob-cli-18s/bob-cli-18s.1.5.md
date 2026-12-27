@@ -28,10 +28,11 @@ card: give Bob Chips a cached template store and a small Ctrl+T card that previe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b74eb45`](https://github.com/bobs-org/bob-cli/commit/b74eb4582db703caee354774202bcac91f437508) | feat(templates): say which tasks of a template start an agent | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:32:43 EST |
+| bob-plugins | [`bob-plugins@9af38ab`](https://github.com/bobs-org/bob-plugins/commit/9af38ab92b8ecf6accecd5ddd5ecfccf44d7a10d) | feat(bob-chips): add tasks from a template with Ctrl+T | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:33:24 EST |
