@@ -49,10 +49,12 @@ today_links: build the one planner that decides whether and where an agent task 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.1][1] | check notes | 3 |
 | read-by | [agent:bob-cli-183.1.2][2] | See what the link planner phase delivered | 1 |
-| read-by | [agent:bob-cli-183.1.6][3] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.3][3] | Need what the link planner phase landed | 1 |
+| read-by | [agent:bob-cli-183.1.6][4] | Sibling phase notes for the task_card phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->

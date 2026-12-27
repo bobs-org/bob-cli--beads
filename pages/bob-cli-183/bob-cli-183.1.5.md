@@ -13,7 +13,7 @@ mac_card: adapt the File under card to ask for a home, a name or both, show Bob'
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [bob-cli-183.1.7](bob-cli-183.1.7.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

@@ -68,7 +68,7 @@ flowchart TD
     n2["bob-cli-183.1.1: The link planner and bob agents today [closed]"]
     n3["bob-cli-183.1.2: Link at pickup from bob tick [closed]"]
     n4["bob-cli-183.1.3: Link when Capture adds the tag [closed]"]
-    n5["bob-cli-183.1.4: No agent tag without a home and a block ID [in_progress]"]
+    n5["bob-cli-183.1.4: No agent tag without a home and a block ID [closed]"]
     n6["bob-cli-183.1.5: The home and name card in Mac Capture [in_progress]"]
     n7["bob-cli-183.1.6: Agent stage and Tags in Obsidian [closed]"]
     n8["bob-cli-183.1.7: End-to-end proof, guides and evidence [in_progress]"]
@@ -97,7 +97,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-183.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md) | [bob-cli-183.1.1](bob-cli-183.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.2/README.md) | [bob-cli-183.1.2](bob-cli-183.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md) | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-183.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.5/README.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 0 |
 | [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 0 |
@@ -111,6 +111,7 @@ flowchart TD
 | bob-cli | [`2e8afc6`](https://github.com/bobs-org/bob-cli/commit/2e8afc695cb47a10ec5856e182a741b71fe71ee3) | feat(tick): link the tasks agents picked up every five minutes | [bob-cli-183.1.2](bob-cli-183.1.2.md) | 2026-12-27 00:02:26 EST |
 | bob-cli | [`9fa6f6e`](https://github.com/bobs-org/bob-cli/commit/9fa6f6ee025a16d68fc8866ffa2f2b686d5f1ab6) | docs(task-tag-marks): say where today's note links an agent task | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2026-12-27 00:17:27 EST |
 | bob-cli | [`d536b97`](https://github.com/bobs-org/bob-cli/commit/d536b97c1725dffa338b5f4d6febf8c8ca66dbeb) | feat(capture): link a task into today when you tag it #agent | [bob-cli-183.1.3](bob-cli-183.1.3.md) | 2026-12-27 00:27:24 EST |
+| bob-cli | [`ecb4316`](https://github.com/bobs-org/bob-cli/commit/ecb4316d5c2ed0a3b03c43307c6f6513fe970781) | feat(capture)!: ask for a home and a block ID before tagging #agent | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 2026-12-27 02:22:16 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -36,7 +36,7 @@ Lane cost: only a draft that newly tags #agent pays, about 30-35 ms. That is ove
 ## Dependencies
 
 - **Depends on:** [bob-cli-183.1.1](bob-cli-183.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [bob-cli-183.1.4](bob-cli-183.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -56,8 +56,10 @@ Lane cost: only a draft that newly tags #agent pays, about 30-35 ms. That is ove
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-183.1.6][1] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.3][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:bob-cli-183.1.6][2] | Sibling phase notes for the task_card phase | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
 
 <!-- sase:referenced-by:end -->
