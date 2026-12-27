@@ -71,13 +71,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-181](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-181.md) | [bob-cli-181](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-181](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-181.md) | [bob-cli-181](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`99362de`](https://github.com/bobs-org/bob-cli/commit/99362de06335b4800a438e7bdf056cb8a71af1dd) | feat(capture): confirm a task when it is pulled into Today by hand | [bob-cli-181](README.md) | 2026-12-26 21:39:04 EST |
+| bob-mac-capture | [`bob-mac-capture@0ec5329`](https://github.com/bobs-org/bob-mac-capture/commit/0ec5329612f9ba1d70cbd934409122b28a462d90) | test(capture): copy bob-cli's requirement-close vectors with Today stamps | [bob-cli-181](README.md) | 2026-12-26 21:39:43 EST |
 
 <!-- sase:referenced-by:start -->
 
