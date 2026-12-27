@@ -135,8 +135,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md) | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 0 |
@@ -148,7 +148,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d03fa40`](https://github.com/bobs-org/bob-cli/commit/d03fa402905253470057d1e2a646681c1179f983) | feat(templates): add bob templates list, show and check | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 2026-12-27 11:57:08 EST |
-| bob-cli | [`98ba6d5`](https://github.com/bobs-org/bob-cli/commit/98ba6d52bc9b03077de2211359ae2bb1723f9720) | feat(templates): add bob templates add | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 2026-12-27 14:18:10 EST |
+| bob-mac-capture | [`bob-mac-capture@03469d5`](https://github.com/bobs-org/bob-mac-capture/commit/03469d576f90d56700030917c55f2800b702506c) | feat(capture): list named templates on the Control-T shelf | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 2026-12-27 14:25:12 EST |
 
 <!-- sase:referenced-by:start -->
 

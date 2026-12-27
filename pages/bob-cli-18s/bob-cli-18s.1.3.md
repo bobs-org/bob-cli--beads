@@ -28,10 +28,16 @@ add: capture only the missing tasks in one write, make a second press harmless, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`98ba6d5`](https://github.com/bobs-org/bob-cli/commit/98ba6d52bc9b03077de2211359ae2bb1723f9720) | feat(templates): add bob templates add | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 2026-12-27 14:18:10 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18s.1.3][1] | Confirm the close | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md
+
+<!-- sase:referenced-by:end -->
