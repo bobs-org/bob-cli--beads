@@ -22,7 +22,7 @@ core: read task_templates from Bob's config, turn date names into real dates, fi
 ## Dependencies
 
 - **Blocks:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18s.1.4](bob-cli-18s.1.4.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18s.1.4](bob-cli-18s.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
