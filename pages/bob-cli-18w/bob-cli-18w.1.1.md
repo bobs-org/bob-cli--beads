@@ -39,7 +39,7 @@ Three older defects found on the way are recorded as PROPOSED FOLLOW-UP notes.
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.3](bob-cli-18w.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.6](bob-cli-18w.1.6.md) ◐ · ⧖ 2026-12-27
 
@@ -47,4 +47,22 @@ Three older defects found on the way are recorded as PROPOSED FOLLOW-UP notes.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md) | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md) | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6dd8bd9`](https://github.com/bobs-org/bob-cli/commit/6dd8bd9e78333c943ab56fa6cde967440ba3c01d) | fix(tasks): keep block IDs unique when rows are split, moved, or repeated | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 2026-12-27 15:09:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.1][1] | Re-check notes and state before recording follow-ups | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md
+
+<!-- sase:referenced-by:end -->

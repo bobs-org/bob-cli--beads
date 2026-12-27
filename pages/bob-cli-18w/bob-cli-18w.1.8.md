@@ -13,7 +13,7 @@ bring-back: open a Bring back card with Ctrl+Shift+T on the row a promotion left
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.7](bob-cli-18w.1.7.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.9](bob-cli-18w.1.9.md) ◐ · ⧖ 2026-12-27
 

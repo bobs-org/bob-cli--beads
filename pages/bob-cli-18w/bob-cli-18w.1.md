@@ -7,6 +7,20 @@
 **Created:** 2026-12-27 13:49:15 EST
 **Plan:** [202612/nested\_block\_ids.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/nested_block_ids.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/nested_block_ids.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/nested_block_ids.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A requirement or nested note can carry an ordinary ^id that capture, promote, demote, recurrence, and moves all keep intact, so a link such as [[db#^empty-input]] keeps opening the same work while it changes from requirement to task and back.
@@ -16,3 +30,15 @@ A requirement or nested note can carry an ordinary ^id that capture, promote, de
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.10][1] | See epic phases, order and notes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md
+
+<!-- sase:referenced-by:end -->
