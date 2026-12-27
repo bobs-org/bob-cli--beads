@@ -49,13 +49,14 @@ Left for Bryan: a real Keep note through to a pickup, and the Mac card by hand (
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`fd85b2e`](https://github.com/bobs-org/bob-cli/commit/fd85b2ec5431660fe32c6c73883d1763cbb99dd5) | test(capture): cover tagging a task whose agent waits for another | [bob-cli-183.1](bob-cli-183.1.md) | 2026-12-27 06:39:13 EST |
+| bob-cli--plans | [`bob-cli--plans@872de29`](https://github.com/bobs-org/bob-cli--plans/commit/872de29bec6e9de60d108760499362c7314103c2) | chore(plans): mark the agent task today links plan done | [bob-cli-183.1](bob-cli-183.1.md) | 2026-12-27 06:39:45 EST |
 
 <!-- sase:referenced-by:start -->
 

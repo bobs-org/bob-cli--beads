@@ -101,7 +101,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-183.1.5.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-183.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 2 |
 
 ## Commits
 
@@ -116,6 +116,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@8ca55d2`](https://github.com/bobs-org/bob-mac-capture/commit/8ca55d248e6363264a6e51ad361695e4e9eb699c) | feat(capture): ask for a home and a name before tagging #agent | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 2026-12-27 05:10:10 EST |
 | bob-cli | [`735ed67`](https://github.com/bobs-org/bob-cli/commit/735ed67b81b734c262b9353fd2cd696fe7b75286) | docs(agents): say that an agent's task lands in today's note by itself | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 2026-12-27 06:01:53 EST |
 | bob-cli | [`fd85b2e`](https://github.com/bobs-org/bob-cli/commit/fd85b2ec5431660fe32c6c73883d1763cbb99dd5) | test(capture): cover tagging a task whose agent waits for another | [bob-cli-183.1](bob-cli-183.1.md) | 2026-12-27 06:39:13 EST |
+| bob-cli--plans | [`bob-cli--plans@872de29`](https://github.com/bobs-org/bob-cli--plans/commit/872de29bec6e9de60d108760499362c7314103c2) | chore(plans): mark the agent task today links plan done | [bob-cli-183.1](bob-cli-183.1.md) | 2026-12-27 06:39:45 EST |
 
 <!-- sase:referenced-by:start -->
 
