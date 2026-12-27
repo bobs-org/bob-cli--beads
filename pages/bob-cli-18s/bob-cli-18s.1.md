@@ -37,6 +37,14 @@ One key adds a named set of tasks from Obsidian or the capture panel, with real 
 
 The Bob Task section of bob-cli-18s is the current version.
 
+[2026-12-27T18:10:07Z · bob-dispatch] Bob task updated
+
+\```text
++ Requirement 4: As a part of this change, we should add an excellent new glossary term for "task chip" and "task template"!
+\```
+
+The Bob Task section of bob-cli-18s is the current version.
+
 ## Agents
 
 | Agent | Bead | Commits |

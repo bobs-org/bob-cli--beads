@@ -21,7 +21,8 @@ Created: 2026-12-27
 3. [ ] As our first use-case for new task chips, we should migrate the copy chips used in the [private link] area note (the ones that would benefit from this change at least).  
   - Where possible/desirable, the tasks that are created by these chips should already have `#agent` tags, a "starts after" relation (for weekly reviews that should start after daily reviews, for example), and an appropriate sase block (which can probably be empty?). See the bobs-org/sase-bob GitHub repo for context.  
   - See the screenshot below for an example of a copy chip that should probably be migrated.  
-  - image-1.png
+  - image-1.png  
+4. [ ] As a part of this change, we should add an excellent new glossary term for "task chip" and "task template"! +2026-12-27 12:56
 
 ### Notes
 
@@ -82,6 +83,14 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 The Bob Task section is the current version.
 
+[2026-12-27T18:09:45Z · bob-dispatch] Bob task updated
+
+\```text
++ Requirement 4: As a part of this change, we should add an excellent new glossary term for "task chip" and "task template"!
+\```
+
+The Bob Task section is the current version.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/19/19feee93eb23aeabf8184f9177097740b67deb401ec6c7a67688f9267c67dd05.png) · image/png · 2880×1740 · 600.99 KiB
@@ -96,7 +105,7 @@ flowchart TD
     n1["bob-cli-18s.1: Task templates, and a task chip that adds their tasks [in_progress]"]
     n2["bob-cli-18s.1.1: Prove one gtd_daily agent task by hand [closed]"]
     n3["bob-cli-18s.1.2: Template config, dates, and bob templates list, show and check [closed]"]
-    n4["bob-cli-18s.1.3: bob templates add [in_progress]"]
+    n4["bob-cli-18s.1.3: bob templates add [closed]"]
     n5["bob-cli-18s.1.4: Named templates in the capture panel [in_progress]"]
     n6["bob-cli-18s.1.5: Ctrl+T in Obsidian [in_progress]"]
     n7["bob-cli-18s.1.6: The task chip [in_progress]"]
@@ -126,8 +135,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md) | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.4/README.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 0 |
@@ -139,6 +148,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d03fa40`](https://github.com/bobs-org/bob-cli/commit/d03fa402905253470057d1e2a646681c1179f983) | feat(templates): add bob templates list, show and check | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 2026-12-27 11:57:08 EST |
+| bob-cli | [`98ba6d5`](https://github.com/bobs-org/bob-cli/commit/98ba6d52bc9b03077de2211359ae2bb1723f9720) | feat(templates): add bob templates add | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 2026-12-27 14:18:10 EST |
 
 <!-- sase:referenced-by:start -->
 

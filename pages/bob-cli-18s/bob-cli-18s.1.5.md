@@ -13,7 +13,7 @@ card: give Bob Chips a cached template store and a small Ctrl+T card that previe
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18s.1.6](bob-cli-18s.1.6.md) ◐ · ⧖ 2026-12-27
 
 ## Agents

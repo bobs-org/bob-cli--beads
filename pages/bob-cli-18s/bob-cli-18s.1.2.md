@@ -21,7 +21,7 @@ core: read task_templates from Bob's config, turn date names into real dates, fi
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18s.1.4](bob-cli-18s.1.4.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
@@ -35,3 +35,15 @@ core: read task_templates from Bob's config, turn date names into real dates, fi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d03fa40`](https://github.com/bobs-org/bob-cli/commit/d03fa402905253470057d1e2a646681c1179f983) | feat(templates): add bob templates list, show and check | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 2026-12-27 11:57:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18s.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md
+
+<!-- sase:referenced-by:end -->

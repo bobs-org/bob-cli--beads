@@ -11,6 +11,10 @@
 
 panel: put named templates above the recent ones on the Control-T shelf of Bob Mac Capture, each with its own letter.
 
+## Notes
+
+[2026-12-27T18:29:30Z · bob-cli-18s.1.4] PROPOSED FOLLOW-UP: q does not close the Control-T template shelf — decisions:q-and-ctrl-bracket-mirror-esc makes q mirror Esc where no text is typed, but templateShelfCommand in bob-mac-capture CaptureKeyCommandRouter.swift has no q case, and a full recent list still gives a row the key Q. It predates this phase. Named templates already refuse q as a key.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-18s.1.2](bob-cli-18s.1.2.md) ✓ · ⧖ 2026-12-27
@@ -19,4 +23,4 @@ panel: put named templates above the recent ones on the Control-T shelf of Bob M
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.4/README.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
