@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-18y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 14:44:26 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-18y` · **Size:** medium
+**Created:** 2026-12-27 14:44:26 EST · **Closed:** 2026-12-27 14:59:55 EST
 
 ## Bob Task
 
@@ -40,9 +40,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-27T19:59:55Z · bob-cli-18y] Answered on the Bob task. Report written to the research repo and registered as a durable snapshot. Speed, accuracy and drawing were measured on the Mac (macOS 26.5) in small test programs, not inside the shipping app. Related underline evidence added to bob-cli-12n.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-18y: Is there a fast, reliable way to implement spellcheck for the capture panel? [open]"]
+    n0["bob-cli-18y: Is there a fast, reliable way to implement spellcheck for the capture panel? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18y](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18y/README.md) | [bob-cli-18y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@6bec375`](https://github.com/bobs-org/bob-cli--research/commit/6bec375bd7670bd4a7cd73ad01797c6c31255ac6) | docs(research): report how to spellcheck the capture panel | [bob-cli-18y](README.md) | 2026-12-27 15:00:55 EST |
