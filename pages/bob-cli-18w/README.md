@@ -104,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-18w.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md) | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |
-| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md) | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.4/README.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 0 |
@@ -122,6 +122,7 @@ flowchart TD
 | bob-cli | [`6dd8bd9`](https://github.com/bobs-org/bob-cli/commit/6dd8bd9e78333c943ab56fa6cde967440ba3c01d) | fix(tasks): keep block IDs unique when rows are split, moved, or repeated | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 2026-12-27 15:09:05 EST |
 | bob-plugins | [`bob-plugins@22a1c79`](https://github.com/bobs-org/bob-plugins/commit/22a1c79a5c220ceb4d01cbebd81cd4a290ae037f) | feat(ledger-tools): draw a diamond on links to requirements | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2026-12-27 15:11:18 EST |
 | bob-cli | [`5211017`](https://github.com/bobs-org/bob-cli/commit/5211017bda971308abe2fee78ad95fc393a0ad47) | docs(projects): say where links go when a task becomes a project | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2026-12-27 16:06:37 EST |
+| bob-plugins | [`bob-plugins@a5cd5c4`](https://github.com/bobs-org/bob-plugins/commit/a5cd5c4f1a7fbe22b7a4d73922f43ef5c6374536) | fix(navigation): keep links on their row when tasks split, repeat, or become projects | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2026-12-27 16:07:35 EST |
 
 <!-- sase:referenced-by:start -->
 
