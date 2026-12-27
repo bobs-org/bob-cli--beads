@@ -13,7 +13,7 @@ safe-plugins: port the split and recurrence fixes to the JavaScript twins, make 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.5](bob-cli-18w.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.8](bob-cli-18w.1.8.md) ◐ · ⧖ 2026-12-27
 
