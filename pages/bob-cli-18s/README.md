@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-18s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-18s.plan` · **Size:** large
 **Created:** 2026-12-27 08:22:40 EST
 
 ## Bob Task
@@ -82,5 +82,70 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-18s: Better task templates! [open]"]
+    n0["bob-cli-18s: Better task templates! [in_progress]"]
+    n1["bob-cli-18s.1: Task templates, and a task chip that adds their tasks [in_progress]"]
+    n2["bob-cli-18s.1.1: Prove one gtd_daily agent task by hand [in_progress]"]
+    n3["bob-cli-18s.1.2: Template config, dates, and bob templates list, show and check [in_progress]"]
+    n4["bob-cli-18s.1.3: bob templates add [in_progress]"]
+    n5["bob-cli-18s.1.4: Named templates in the capture panel [in_progress]"]
+    n6["bob-cli-18s.1.5: Ctrl+T in Obsidian [in_progress]"]
+    n7["bob-cli-18s.1.6: The task chip [in_progress]"]
+    n8["bob-cli-18s.1.7: Making chips, docs, and a look review [in_progress]"]
+    n9["bob-cli-18s.1.8: Move the gtd_daily chores [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n9
+    n3 -.-> n4
+    n3 -.-> n5
+    n4 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.1/README.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md) | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.4/README.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.8/README.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.land/README.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@ab8b2c2`](https://github.com/bbugyi200/dotfiles/commit/ab8b2c2f0cdba46059b295ccf683815ee84d57c3) | chore(bob): keep gtd\_daily tasks out of public projects | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 2026-12-27 09:20:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.bob-cli-18s.cdx][1] | Fetch supplied screenshot and forever tasks attachment by their names | 3 |
+| read-by | [agent:research.bob-cli-18s.cld][2] | Research report for this bead | 1 |
+| read-by | [agent:research.bob-cli-18s.final][3] | Need the exact task text, screenshot path and any feedback | 1 |
+| read-by | [agent:research.bob-cli-18s.gem][4] | Read bob-cli-18s brief, image attachment, and linked tasks | 1 |
+| read-by | [agent:research.bob-cli-18s.grk][5] | Load the better-task-templates bead, its Bob task text, and linked forever-tasks context | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-18s.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-18s.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-18s.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-18s.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.research.bob-cli-18s.grk/README.md
+
+<!-- sase:referenced-by:end -->

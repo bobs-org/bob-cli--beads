@@ -14,3 +14,9 @@ panel: put named templates above the recent ones on the Control-T shelf of Bob M
 ## Dependencies
 
 - **Depends on:** [bob-cli-18s.1.2](bob-cli-18s.1.2.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.4/README.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |

@@ -15,3 +15,9 @@ card: give Bob Chips a cached template store and a small Ctrl+T card that previe
 
 - **Depends on:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18s.1.6](bob-cli-18s.1.6.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 0 |

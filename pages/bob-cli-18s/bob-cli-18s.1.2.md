@@ -15,3 +15,9 @@ core: read task_templates from Bob's config, turn date names into real dates, fi
 
 - **Blocks:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18s.1.4](bob-cli-18s.1.4.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md) | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 0 |

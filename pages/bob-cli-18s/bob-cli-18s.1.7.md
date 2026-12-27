@@ -15,3 +15,9 @@ author: teach the make-or-edit card to write task chips, finish the docs, and re
 
 - **Depends on:** [bob-cli-18s.1.6](bob-cli-18s.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18s.1.8](bob-cli-18s.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 0 |

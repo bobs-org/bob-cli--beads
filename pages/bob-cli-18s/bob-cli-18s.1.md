@@ -10,3 +10,9 @@
 ## Description
 
 One key adds a named set of tasks from Obsidian or the capture panel, with real dates, agent tags, recipes and "starts after" links already filled in. A pink task chip does the same from inside a task. Adding twice never makes a duplicate. The seven agent-prompt copy chips in gtd_daily become task chips.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.land/README.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 0 |

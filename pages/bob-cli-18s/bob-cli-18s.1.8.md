@@ -15,3 +15,9 @@ chores: ship Bryan's four templates in chezmoi, bring each computer up to date, 
 
 - **Depends on:** [bob-cli-18s.1.1](bob-cli-18s.1.1.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18s.1.7](bob-cli-18s.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.8/README.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 0 |
