@@ -52,9 +52,11 @@ mac_card: adapt the File under card to ask for a home, a name or both, show Bob'
 | read-by | [agent:bob-cli-183.1.4][1] | Sibling phase notes for capture_home | 1 |
 | read-by | [agent:bob-cli-183.1.5--2][2] | Confirm scope and notes before committing the phase work | 1 |
 | read-by | [agent:bob-cli-183.1.6][3] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.7][4] | Sibling phase notes for the finish phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.4/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-183.1.5.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md
 
 <!-- sase:referenced-by:end -->

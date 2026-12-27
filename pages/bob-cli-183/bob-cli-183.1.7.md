@@ -18,7 +18,7 @@
 | related | file:explicit:b1c54baaca8a4d495b43c674 | attached via sase artifact create --bead |
 | related | file:explicit:c5b70f7b9b90da2d88e611f1 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -68,7 +68,9 @@ Still open from bob-cli-183.1.6 note 2: athena's live bob config is still the 25
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.6][1] | Sibling phase notes for the task_card phase | 1 |
+| read-by | [agent:bob-cli-183.1.7][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-183
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.bob-cli-183.plan` · **Size:** large
-**Created:** 2026-12-26 15:23:07 EST
+**Created:** 2026-12-26 15:23:07 EST · **Closed:** 2026-12-27 06:36:19 EST
 
 ## Bob Task
 
@@ -63,8 +63,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-183: Automatic `#agent` Task Link [in_progress]"]
-    n1["bob-cli-183.1: Every task an agent picks up lands in today's note [in_progress]"]
+    n0["bob-cli-183: Automatic `#agent` Task Link [closed]"]
+    n1["bob-cli-183.1: Every task an agent picks up lands in today's note [closed]"]
     n2["bob-cli-183.1.1: The link planner and bob agents today [closed]"]
     n3["bob-cli-183.1.2: Link at pickup from bob tick [closed]"]
     n4["bob-cli-183.1.3: Link when Capture adds the tag [closed]"]
@@ -101,7 +101,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-183.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-183.1.5.md) | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-183.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.6/README.md) | [bob-cli-183.1.6](bob-cli-183.1.6.md) | 2 |
 | [bbugyi200.athena.bob-cli-183.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-183.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | [bob-cli-183.1](bob-cli-183.1.md) | 1 |
 
 ## Commits
 
@@ -115,6 +115,7 @@ flowchart TD
 | bob-cli | [`ecb4316`](https://github.com/bobs-org/bob-cli/commit/ecb4316d5c2ed0a3b03c43307c6f6513fe970781) | feat(capture)!: ask for a home and a block ID before tagging #agent | [bob-cli-183.1.4](bob-cli-183.1.4.md) | 2026-12-27 02:22:16 EST |
 | bob-mac-capture | [`bob-mac-capture@8ca55d2`](https://github.com/bobs-org/bob-mac-capture/commit/8ca55d248e6363264a6e51ad361695e4e9eb699c) | feat(capture): ask for a home and a name before tagging #agent | [bob-cli-183.1.5](bob-cli-183.1.5.md) | 2026-12-27 05:10:10 EST |
 | bob-cli | [`735ed67`](https://github.com/bobs-org/bob-cli/commit/735ed67b81b734c262b9353fd2cd696fe7b75286) | docs(agents): say that an agent's task lands in today's note by itself | [bob-cli-183.1.7](bob-cli-183.1.7.md) | 2026-12-27 06:01:53 EST |
+| bob-cli | [`fd85b2e`](https://github.com/bobs-org/bob-cli/commit/fd85b2ec5431660fe32c6c73883d1763cbb99dd5) | test(capture): cover tagging a task whose agent waits for another | [bob-cli-183.1](bob-cli-183.1.md) | 2026-12-27 06:39:13 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -123,15 +124,17 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-183.1.1][1] | Need the originating task context | 1 |
-| read-by | [agent:research.bob-cli-183.cld][2] | Research brief for this swarm | 1 |
-| read-by | [agent:research.bob-cli-183.final][3] | Lead researcher reading the task brief | 1 |
-| read-by | [agent:research.bob-cli-183.gem][4] | Need full task details for bob-cli-183 research | 1 |
-| read-by | [agent:research.bob-cli-188.cld][5] | Overlap check: auto-agent-task-link may deliver related linking | 1 |
+| read-by | [agent:bob-cli-183.1.7][2] | Root task's asks, to gather the evidence against | 1 |
+| read-by | [agent:research.bob-cli-183.cld][3] | Research brief for this swarm | 1 |
+| read-by | [agent:research.bob-cli-183.final][4] | Lead researcher reading the task brief | 1 |
+| read-by | [agent:research.bob-cli-183.gem][5] | Need full task details for bob-cli-183 research | 1 |
+| read-by | [agent:research.bob-cli-188.cld][6] | Overlap check: auto-agent-task-link may deliver related linking | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.cld/README.md
-[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.final/README.md
-[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.gem/README.md
-[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-188.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-183.1.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.cld/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.final/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-183.gem/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.research.bob-cli-188.cld/README.md
 
 <!-- sase:referenced-by:end -->
