@@ -43,7 +43,9 @@ add: capture only the missing tasks in one write, make a second press harmless, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18s.1.3][1] | Confirm the close | 3 |
+| read-by | [agent:bob-cli-18s.1.5][2] | Dependency phase: what templates add landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md
 
 <!-- sase:referenced-by:end -->

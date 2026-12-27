@@ -32,7 +32,13 @@ panel: put named templates above the recent ones on the Control-T shelf of Bob M
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@03469d5`](https://github.com/bobs-org/bob-mac-capture/commit/03469d576f90d56700030917c55f2800b702506c) | feat(capture): list named templates on the Control-T shelf | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 2026-12-27 14:25:12 EST |
 
 <!-- sase:referenced-by:start -->
 

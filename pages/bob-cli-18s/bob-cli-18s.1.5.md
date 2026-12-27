@@ -22,7 +22,7 @@ card: give Bob Chips a cached template store and a small Ctrl+T card that previe
 ## Dependencies
 
 - **Depends on:** [bob-cli-18s.1.3](bob-cli-18s.1.3.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18s.1.6](bob-cli-18s.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18s.1.6](bob-cli-18s.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -36,3 +36,15 @@ card: give Bob Chips a cached template store and a small Ctrl+T card that previe
 |---|---|---|---|---|
 | bob-cli | [`b74eb45`](https://github.com/bobs-org/bob-cli/commit/b74eb4582db703caee354774202bcac91f437508) | feat(templates): say which tasks of a template start an agent | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:32:43 EST |
 | bob-plugins | [`bob-plugins@9af38ab`](https://github.com/bobs-org/bob-plugins/commit/9af38ab92b8ecf6accecd5ddd5ecfccf44d7a10d) | feat(bob-chips): add tasks from a template with Ctrl+T | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:33:24 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18s.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md
+
+<!-- sase:referenced-by:end -->
