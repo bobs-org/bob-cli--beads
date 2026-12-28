@@ -14,8 +14,8 @@ turn_on: once every machine runs the new bob and plugins, commit the closed afte
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-195.1.7](bob-cli-195.1.7.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ✓ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.7](bob-cli-195.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

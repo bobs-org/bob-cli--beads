@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-195.1](bob-cli-195.1.md) / bob-cli-195.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-195.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.plan.md) · **Assignee:** `bob-cli-195.1.6` · **Size:** medium
-**Created:** 2026-12-27 23:04:03 EST
+**Created:** 2026-12-27 23:04:03 EST · **Closed:** 2026-12-28 09:57:40 EST
 **Plan:** [202612/closed\_after\_links.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/closed_after_links.md)
 
 ## Description
@@ -17,6 +17,10 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 
 [2026-12-28T12:32:12Z · bob-cli-195.1.6] PROPOSED FOLLOW-UP: Plugin task-tag parity, tracked by bob-cli-10f and bob-cli-18x — scripts/test-ledger-tools-task-tags.cjs:180 hit spawnSync cargo ETIMEDOUT after 300s waiting for compile memory on apollo in the full suite and clean bob-plugins c03be146. Tests, config and fixture are byte-identical. Installed bob tags differs from both fixtures only in the #agent description.
 
+[2026-12-28T14:44:57Z · bob-cli-195.1.6--2] PROPOSED FOLLOW-UP: Stabilize the fallback deadline test under suite load, also reported on bob-cli-195.1.2 #1 and bob-cli-3j #20–21. In monitor w5qy4w9pxj6n (check a72a184aeebd68f23f8d9122c272d9eb), completion::vault::deadline_override_keeps_working alone failed at tests/cli/completion/vault.rs:605 with empty output for deadline 0, which falls back to 150 ms. It passed unchanged in check 9ee0bd554b10a3aec31bebd8ff76d686 with RUST_TEST_THREADS=6. This phase changes neither shell completion nor its deadlines.
+
+[2026-12-28T14:57:40Z · bob-cli-195.1.6--2] Verified the close-after picker badge and explanations, inverse closes chips, nonblocking Agent Card preview and actual close notice. Full sase tool run check 9ee0bd554b10a3aec31bebd8ff76d686 passed unchanged with six test threads, one build job and debug info disabled (18,701 passed, 6 ignored). Eight throwaway-vault bridge cases passed with the built CLI and plugin, including open, replacement, already closed, both ID-less directions, and one, two, five and held-only Accept previews. Notes stayed byte-identical. All 118 focused plugin tests, three bundle budgets, seven strings in simulated light/dark Chromium, build checks, lint, generation, docs inventory and 450 docs tests passed. Plugins synced, all 43 unchanged on repeat. Shared vectors match, both diffs pass checks and there are no epic symbols. Prior plugin baseline failures and the transient Rust deadline failure are documented above. Installed bob 0.10.0+332.gdfed65d lacks accept_message in the same dry run. CLI activation remains with rollout. No live task edits.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
@@ -28,4 +32,10 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d0d1c4a`](https://github.com/bobs-org/bob-cli/commit/d0d1c4a47ce14a38761eeb158652bc34993b86fb) | feat(tasks): include the Agent Card accept message in close-after dry runs | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 09:59:24 EST |

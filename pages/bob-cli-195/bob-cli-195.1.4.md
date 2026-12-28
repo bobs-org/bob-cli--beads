@@ -18,8 +18,8 @@ words: send the completes-later badge and the before-you-add sentences through c
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.1](bob-cli-195.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-195.1.7](bob-cli-195.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ✓ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.7](bob-cli-195.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
