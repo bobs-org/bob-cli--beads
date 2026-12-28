@@ -13,7 +13,7 @@ obsidian: add closeAfter to Bob Ledger Tools and call it from Task Status Cycler
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ◐ · ⧖ 2026-12-27
 
 ## Agents

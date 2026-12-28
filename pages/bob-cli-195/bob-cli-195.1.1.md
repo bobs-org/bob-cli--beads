@@ -17,7 +17,7 @@ rule: add relations.close_after_labels, the shared replacement follower, a pure 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ✓ · ⧖ 2026-12-27
 

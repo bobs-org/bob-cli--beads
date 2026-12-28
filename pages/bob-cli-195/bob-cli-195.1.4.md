@@ -32,3 +32,15 @@ words: send the completes-later badge and the before-you-add sentences through c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7b36150`](https://github.com/bobs-org/bob-cli/commit/7b361508f99dc1bbeff6f3f61f00bbf269ac4055) | feat(relations): explain close-after labels in pickers and previews | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 2026-12-28 03:45:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.4--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.4.md
+
+<!-- sase:referenced-by:end -->
