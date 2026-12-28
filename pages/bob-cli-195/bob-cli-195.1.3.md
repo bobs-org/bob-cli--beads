@@ -13,6 +13,12 @@ agents: make bob agents accept finish waiting tasks in its own locked change, an
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-195.1.1](bob-cli-195.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.1](bob-cli-195.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-195.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 0 |

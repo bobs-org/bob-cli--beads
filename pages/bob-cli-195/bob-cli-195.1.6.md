@@ -17,3 +17,9 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 - **Depends on:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-195.1.5](bob-cli-195.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 0 |
