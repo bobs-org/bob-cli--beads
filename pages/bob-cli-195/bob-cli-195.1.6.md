@@ -32,10 +32,11 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d0d1c4a`](https://github.com/bobs-org/bob-cli/commit/d0d1c4a47ce14a38761eeb158652bc34993b86fb) | feat(tasks): include the Agent Card accept message in close-after dry runs | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 09:59:24 EST |
+| bob-plugins | [`bob-plugins@1054c0d`](https://github.com/bobs-org/bob-plugins/commit/1054c0dfd4aad0c82b46e619f740707d779e1b9c) | feat(plugins): show close-after effects in label pickers, chips and the Agent Card | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 10:00:41 EST |
