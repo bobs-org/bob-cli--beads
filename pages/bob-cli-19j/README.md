@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19j
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 10:32:19 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19j` · **Size:** medium
+**Created:** 2026-12-28 10:32:19 EST · **Closed:** 2026-12-28 10:47:35 EST
 
 ## Bob Task
 
@@ -66,6 +66,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-ref-standing-tasks-for-scheduled-work.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/56/5669784c23d5b738eb2556c232a908da6f82ebbb887a4e3124a6de50452efea1.md)
 
+[2026-12-28T15:47:35Z · bob-cli-19j] Wrote and registered research:202612/create_standing_tasks_from_obsidian.md and recorded the answer in Bob. Verified: source claims against sase-core b93cd578, sase cb5a3708e2, sase-bob a6e5caa and the standing_tasks plan; both figures rendered at full size and viewed; both config snippets parse as YAML. Not tested: the recipe, because sase standing has not landed.
+
 ## Attachments
 
 - 🌐 [linked-ref-standing-tasks-for-scheduled-work.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/56/5669784c23d5b738eb2556c232a908da6f82ebbb887a4e3124a6de50452efea1.md) · text/markdown · 344 bytes
@@ -74,5 +76,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19j: How will I create a new standing task from Obsidian after this work is done? Will this even be possible? If not, what will my options be? [open]"]
+    n0["bob-cli-19j: How will I create a new standing task from Obsidian after this work is done? Will this even be possible? If not, what will my options be? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19j](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19j/README.md) | [bob-cli-19j](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@07039e9`](https://github.com/bobs-org/bob-cli--research/commit/07039e9892c43971ec1f44d1f10c7689caf47844) | docs(research): explain how to create standing tasks from Obsidian | [bob-cli-19j](README.md) | 2026-12-28 10:48:20 EST |
