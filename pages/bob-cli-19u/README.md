@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19u
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 18:32:21 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19u` · **Size:** medium
+**Created:** 2026-12-28 18:32:21 EST · **Closed:** 2026-12-28 18:52:31 EST
 
 <!-- sase:links:start -->
 
@@ -68,9 +68,27 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T23:44:17Z · bryanbugyi34@gmail.com] Clear up some space if you need to.
+
+[2026-12-28T23:52:31Z · bob-cli-19u] Verified: SASE project, linked-repo and config behavior read from sase and sase-bob source; repo-open counts taken from sase repo log on apollo; repo visibility read from the GitHub API; outside precedents checked on their docs pages. Both figures rendered from the final report. Report written to the research repo and registered as an artifact, and the answer recorded in Bob. No SASE behavior was changed. To make room for the research clone, removed one leftover pytest sandbox (about 2 GB) holding clean clones of sase sidecar repos.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19u: I would like to go even further than that and build this concept directly into sase by requiring that every project have a parent, ending with a single bugyi-l… [open]"]
+    n0["bob-cli-19u: I would like to go even further than that and build this concept directly into sase by requiring that every project have a parent, ending with a single bugyi-l… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19u](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19u/README.md) | [bob-cli-19u](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@3eb3a1d`](https://github.com/bobs-org/bob-cli--research/commit/3eb3a1d036130da91ff4468b40e019e33d09779b) | docs(research): assess giving every SASE project a parent | [bob-cli-19u](README.md) | 2026-12-28 18:53:33 EST |
