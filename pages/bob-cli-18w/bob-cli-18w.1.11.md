@@ -31,10 +31,16 @@ memory: write the memory changes the approved decisions allow, checked against w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`7aece58`](https://github.com/bobs-org/bob-cli/commit/7aece5868d9bd748176ef9385430ed2528e9b045) | docs(memory): explain nested block IDs and how demotion preserves links | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 2026-12-27 22:59:02 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.11][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md
+
+<!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ name-rows: offer the Copy card's B row on an unnamed requirement as it is for a 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents

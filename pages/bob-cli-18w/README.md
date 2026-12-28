@@ -56,7 +56,7 @@ flowchart TD
     n2["bob-cli-18w.1.1: One in-use check, and four CLI bugs fixed [closed]"]
     n3["bob-cli-18w.1.10: A diamond on links to requirements [closed]"]
     n4["bob-cli-18w.1.11: Glossary strand and decision records [closed]"]
-    n5["bob-cli-18w.1.12: Follow one link through the whole trip [in_progress]"]
+    n5["bob-cli-18w.1.12: Follow one link through the whole trip [closed]"]
     n6["bob-cli-18w.1.2: The same rules in Obsidian, with link repair [closed]"]
     n7["bob-cli-18w.1.3: Capture: ^ names the row it ends [closed]"]
     n8["bob-cli-18w.1.4: Prove the Mac prompt on nested rows [closed]"]
@@ -102,8 +102,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-18w.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.1/README.md) | [bob-cli-18w.1.1](bob-cli-18w.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md) | [bob-cli-18w.1.10](bob-cli-18w.1.10.md) | 2 |
-| [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 1 |
-| [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.11/README.md) | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | [bob-cli-18w.1.2](bob-cli-18w.1.2.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md) | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-18w.1.4.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 1 |
@@ -132,7 +132,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@b4bc37c`](https://github.com/bobs-org/bob-plugins/commit/b4bc37c6ce8aefcf0c6d3a2881c1e55aa6407e06) | feat(navigation): bring a task back with Ctrl+Shift+T and guarded Undo | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2026-12-27 20:05:55 EST |
 | bob-cli | [`7475673`](https://github.com/bobs-org/bob-cli/commit/74756731720ac0de9f80b5db054b547463b9425e) | docs(tasks): explain how to choose a requirement owner in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:36:39 EST |
 | bob-plugins | [`bob-plugins@caef84e`](https://github.com/bobs-org/bob-plugins/commit/caef84ee63cef6176569d03c69eb04b3ab082dfa) | feat(navigation): demote one task with Alt+Enter in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:37:25 EST |
-| bob-cli | [`7aece58`](https://github.com/bobs-org/bob-cli/commit/7aece5868d9bd748176ef9385430ed2528e9b045) | docs(memory): explain nested block IDs and how demotion preserves links | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 2026-12-27 22:59:02 EST |
+| bob-plugins | [`bob-plugins@8cf8578`](https://github.com/bobs-org/bob-plugins/commit/8cf85786ae4c06ed0d3a2af0bc90ccfd7237f1a2) | fix(navigation): avoid false link warnings on split and Bring back | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 2026-12-27 23:14:39 EST |
 
 <!-- sase:referenced-by:start -->
 

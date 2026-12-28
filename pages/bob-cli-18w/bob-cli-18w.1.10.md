@@ -21,7 +21,7 @@ req-marks: draw the requirement diamond in front of a link whose target is a req
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
