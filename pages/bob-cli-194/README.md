@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-194
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-194` · **Size:** medium
 **Created:** 2026-12-27 21:41:02 EST
 
 ## Bob Task
@@ -34,5 +34,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-194: Add support for a configurable relation label that causes a source task to be closed when the destination task is closed! [open]"]
+    n0["bob-cli-194: Add support for a configurable relation label that causes a source task to be closed when the destination task is closed! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-194](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-194/README.md) | [bob-cli-194](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@6971359`](https://github.com/bobs-org/bob-cli--research/commit/6971359576f91dd05af02344c8587ee5cf6eabfd) | docs(research): recommend how a closed after link should close its task | [bob-cli-194](README.md) | 2026-12-27 21:59:23 EST |
