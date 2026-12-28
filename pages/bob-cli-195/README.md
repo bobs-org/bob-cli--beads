@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-195
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-195.plan` · **Size:** large
-**Created:** 2026-12-27 22:07:56 EST
+**Created:** 2026-12-27 22:07:56 EST · **Closed:** 2026-12-28 12:24:56 EST
 
 <!-- sase:links:start -->
 
@@ -78,8 +78,8 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-195: Implement the work that “Add support for a configurable relation label that causes a source task to be closed when the destination task is closed!” (bead:bob-c… [in_progress]"]
-    n1["bob-cli-195.1: A closed after link that finishes the waiting task [in_progress]"]
+    n0["bob-cli-195: Implement the work that “Add support for a configurable relation label that causes a source task to be closed when the destination task is closed!” (bead:bob-c… [closed]"]
+    n1["bob-cli-195.1: A closed after link that finishes the waiting task [closed]"]
     n2["bob-cli-195.1.1: The label setting, the rule, and its shared test vectors [closed]"]
     n3["bob-cli-195.1.2: Capture and bob task close-after finish waiting tasks [closed]"]
     n4["bob-cli-195.1.3: Accept closes waiting tasks, and reports get the label [closed]"]
@@ -87,7 +87,7 @@ flowchart TD
     n6["bob-cli-195.1.5: Obsidian closes finish waiting tasks and can undo it [closed]"]
     n7["bob-cli-195.1.6: Obsidian pickers, chips, and the Agent Card show the effect [closed]"]
     n8["bob-cli-195.1.7: The Mac panel shows the badge and what closed [closed]"]
-    n9["bob-cli-195.1.8: Turn the label on and check every route [in_progress]"]
+    n9["bob-cli-195.1.8: Turn the label on and check every route [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -119,11 +119,11 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-195.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.2/README.md) | [bob-cli-195.1.2](bob-cli-195.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-195.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-195.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.4.md) | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-195.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2 |
-| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.7.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 1 |
-| [bbugyi200.apollo.bob-cli-195.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.8.md) | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2 |
-| [bbugyi200.apollo.bob-cli-195.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.land/README.md) | [bob-cli-195.1](bob-cli-195.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.7.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.8.md) | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-195.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.land/README.md) | [bob-cli-195.1](bob-cli-195.1.md) | 1 |
 
 ## Commits
 
@@ -133,12 +133,9 @@ flowchart TD
 | bob-cli | [`1108674`](https://github.com/bobs-org/bob-cli/commit/11086746671a1710776a23ed0f9910409ea2cb64) | feat(agents): finish waiting tasks on accept and label report links | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 2026-12-28 02:49:06 EST |
 | bob-cli | [`7b36150`](https://github.com/bobs-org/bob-cli/commit/7b361508f99dc1bbeff6f3f61f00bbf269ac4055) | feat(relations): explain close-after labels in pickers and previews | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 2026-12-28 03:45:17 EST |
 | bob-cli | [`dfed65d`](https://github.com/bobs-org/bob-cli/commit/dfed65d120f8c1395891d9d7aee7747150918c8e) | feat(tasks): close waiting tasks after capture and repair missed finishes | [bob-cli-195.1.2](bob-cli-195.1.2.md) | 2026-12-28 06:22:32 EST |
-| bob-plugins | [`bob-plugins@c03be14`](https://github.com/bobs-org/bob-plugins/commit/c03be14684dabde9c398c9fb1fdfabf354e5a53e) | feat(plugins): finish waiting tasks after managed closes and support guarded undo | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 2026-12-28 06:49:33 EST |
-| bob-mac-capture | [`bob-mac-capture@16060aa`](https://github.com/bobs-org/bob-mac-capture/commit/16060aa93c5dd254a1d58a0befb0ca9d09340828) | feat(capture): show when a relation will finish a waiting task | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 2026-12-28 07:56:53 EST |
 | bob-cli | [`d0d1c4a`](https://github.com/bobs-org/bob-cli/commit/d0d1c4a47ce14a38761eeb158652bc34993b86fb) | feat(tasks): include the Agent Card accept message in close-after dry runs | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 09:59:24 EST |
-| bob-plugins | [`bob-plugins@1054c0d`](https://github.com/bobs-org/bob-plugins/commit/1054c0dfd4aad0c82b46e619f740707d779e1b9c) | feat(plugins): show close-after effects in label pickers, chips and the Agent Card | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 10:00:41 EST |
 | bob-cli | [`34d1ae7`](https://github.com/bobs-org/bob-cli/commit/34d1ae7c62473d23bab4d82a214a1f422655b6f3) | docs(memory): record the close-after rule and its limits | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2026-12-28 10:33:12 EST |
-| chezmoi | [`chezmoi@6dbaf56`](https://github.com/bbugyi200/dotfiles/commit/6dbaf56c718267e94e86be15d9067b268b7b7cad) | feat(bob): enable closed-after relation and report\_task\_relation | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2026-12-28 12:04:53 EST |
+| bob-cli--plans | [`bob-cli--plans@38a16b9`](https://github.com/bobs-org/bob-cli--plans/commit/38a16b9203abda61cb50fd058b177283bd1de261) | docs(plans): mark the closed after links epic done | [bob-cli-195.1](bob-cli-195.1.md) | 2026-12-28 12:25:52 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -21,7 +21,7 @@ agents: make bob agents accept finish waiting tasks in its own locked change, an
 
 - **Depends on:** [bob-cli-195.1.1](bob-cli-195.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.6](bob-cli-195.1.6.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

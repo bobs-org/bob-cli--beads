@@ -26,13 +26,7 @@ obsidian: add closeAfter to Bob Ledger Tools and call it from Task Status Cycler
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@c03be14`](https://github.com/bobs-org/bob-plugins/commit/c03be14684dabde9c398c9fb1fdfabf354e5a53e) | feat(plugins): finish waiting tasks after managed closes and support guarded undo | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 2026-12-28 06:49:33 EST |
+| [bbugyi200.apollo.bob-cli-195.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
