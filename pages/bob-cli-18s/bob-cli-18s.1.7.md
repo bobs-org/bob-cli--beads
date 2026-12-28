@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:48628026b12f418d4df1084c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -63,3 +65,15 @@ author: teach the make-or-edit card to write task chips, finish the docs, and re
 |---|---|---|---|---|
 | bob-cli | [`941629f`](https://github.com/bobs-org/bob-cli/commit/941629fe5d5279731de1b7570f7436a7a689dc3c) | docs(chips): record template IDs and shared command targeting | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:03 EST |
 | bob-plugins | [`bob-plugins@be050e8`](https://github.com/bobs-org/bob-plugins/commit/be050e8f8625238ddbeb17fcc3b725edee4efb88) | feat(chips): choose and preview task templates in the chip editor | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18s.1.7][1] | Confirm recorded baseline failures, six screenshot references and phase scope before the symbol check | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md
+
+<!-- sase:referenced-by:end -->

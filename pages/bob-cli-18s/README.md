@@ -133,20 +133,21 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.2/README.md) | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.3/README.md) | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2 |
-| [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.8/README.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.8.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.land/README.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 0 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| chezmoi | [`chezmoi@ab8b2c2`](https://github.com/bbugyi200/dotfiles/commit/ab8b2c2f0cdba46059b295ccf683815ee84d57c3) | chore(bob): keep gtd\_daily tasks out of public projects | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 2026-12-27 09:20:04 EST |
 | bob-cli | [`d03fa40`](https://github.com/bobs-org/bob-cli/commit/d03fa402905253470057d1e2a646681c1179f983) | feat(templates): add bob templates list, show and check | [bob-cli-18s.1.2](bob-cli-18s.1.2.md) | 2026-12-27 11:57:08 EST |
 | bob-cli | [`98ba6d5`](https://github.com/bobs-org/bob-cli/commit/98ba6d52bc9b03077de2211359ae2bb1723f9720) | feat(templates): add bob templates add | [bob-cli-18s.1.3](bob-cli-18s.1.3.md) | 2026-12-27 14:18:10 EST |
 | bob-mac-capture | [`bob-mac-capture@03469d5`](https://github.com/bobs-org/bob-mac-capture/commit/03469d576f90d56700030917c55f2800b702506c) | feat(capture): list named templates on the Control-T shelf | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 2026-12-27 14:25:12 EST |
@@ -155,6 +156,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@eb5705d`](https://github.com/bobs-org/bob-plugins/commit/eb5705d019f84b6303ef6bd01434506bd9d0b3a8) | feat(bob-chips): add or open template tasks from inline chips | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 2026-12-27 18:18:16 EST |
 | bob-cli | [`941629f`](https://github.com/bobs-org/bob-cli/commit/941629fe5d5279731de1b7570f7436a7a689dc3c) | docs(chips): record template IDs and shared command targeting | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:03 EST |
 | bob-plugins | [`bob-plugins@be050e8`](https://github.com/bobs-org/bob-plugins/commit/be050e8f8625238ddbeb17fcc3b725edee4efb88) | feat(chips): choose and preview task templates in the chip editor | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:46 EST |
+| chezmoi | [`chezmoi@655bec1`](https://github.com/bbugyi200/dotfiles/commit/655bec128c1c6c74c49c58dafd177be60fbec7a1) | feat(bob): add dated task templates for day summaries and period reviews | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 2026-12-27 19:34:52 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -46,8 +46,10 @@ chip: draw add: spans as pink chips that know whether their tasks exist, and add
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18s.1.5][1] | Next phase depends on this one; check the boundary | 1 |
 | read-by | [agent:bob-cli-18s.1.6][2] | Confirm the final phase requirements and recorded verification notes before closing | 2 |
+| read-by | [agent:bob-cli-18s.1.7][3] | Find the landed chip implementation and scratch Obsidian verification setup | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md
 
 <!-- sase:referenced-by:end -->
