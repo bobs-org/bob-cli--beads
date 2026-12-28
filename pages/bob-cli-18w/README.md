@@ -111,7 +111,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-18w.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.6/README.md) | [bob-cli-18w.1.6](bob-cli-18w.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2 |
-| [bbugyi200.athena.bob-cli-18w.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md) | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md) | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 0 |
 
 ## Commits
@@ -131,6 +131,7 @@ flowchart TD
 | bob-cli | [`f46f69c`](https://github.com/bobs-org/bob-cli/commit/f46f69ceb355f627e9c417cb6c56e33c4bfcd9a5) | docs(tasks): explain how Ctrl+Shift+T brings a task back to its row | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2026-12-27 20:05:14 EST |
 | bob-plugins | [`bob-plugins@b4bc37c`](https://github.com/bobs-org/bob-plugins/commit/b4bc37c6ce8aefcf0c6d3a2881c1e55aa6407e06) | feat(navigation): bring a task back with Ctrl+Shift+T and guarded Undo | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2026-12-27 20:05:55 EST |
 | bob-cli | [`7475673`](https://github.com/bobs-org/bob-cli/commit/74756731720ac0de9f80b5db054b547463b9425e) | docs(tasks): explain how to choose a requirement owner in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:36:39 EST |
+| bob-plugins | [`bob-plugins@caef84e`](https://github.com/bobs-org/bob-plugins/commit/caef84ee63cef6176569d03c69eb04b3ab082dfa) | feat(navigation): demote one task with Alt+Enter in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:37:25 EST |
 
 <!-- sase:referenced-by:start -->
 
