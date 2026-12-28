@@ -25,7 +25,7 @@ rule: add the ref tier, its order, row words and schema 19 output to bob freshne
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19i.1.4](bob-cli-19i.1.4.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19i.1.4](bob-cli-19i.1.4.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19i.1.5](bob-cli-19i.1.5.md) ◐ · ⧖ 2026-12-28
 
 ## Agents
@@ -39,3 +39,15 @@ rule: add the ref tier, its order, row words and schema 19 output to bob freshne
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2249c14`](https://github.com/bobs-org/bob-cli/commit/2249c148042ecb6a852194c9cc723e00e8788da1) | feat(freshness)!: walk due reading tasks in a REF group after REVIEW | [bob-cli-19i.1.1](bob-cli-19i.1.1.md) | 2026-12-28 15:03:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19i.1.1][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.1/README.md
+
+<!-- sase:referenced-by:end -->
