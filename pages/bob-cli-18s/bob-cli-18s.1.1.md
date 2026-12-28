@@ -37,7 +37,7 @@ PROPOSED FOLLOW-UP: SASE has no way to keep one run, or one monitor's output, ou
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.1/README.md) | [bob-cli-18s.1.1](bob-cli-18s.1.1.md) | 1 |
 
 ## Commits
 

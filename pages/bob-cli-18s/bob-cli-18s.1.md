@@ -103,7 +103,7 @@ FOLLOW-UPS
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 3 |
+| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 4 |
 
 ## Commits
 
@@ -112,6 +112,7 @@ FOLLOW-UPS
 | bob-cli | [`02d04ed`](https://github.com/bobs-org/bob-cli/commit/02d04edd4daab24cb1300656f6c952ce00a1f1e5) | fix(templates): add a template with a named row more than once | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:34:17 EST |
 | bob-mac-capture | [`bob-mac-capture@35805ee`](https://github.com/bobs-org/bob-mac-capture/commit/35805ee2eb812e419da6688708993eaa153cd2ec) | test(capture): ignore background menu probes in the template shelf test | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:35:26 EST |
 | bob-plugins | [`bob-plugins@d7f49fd`](https://github.com/bobs-org/bob-plugins/commit/d7f49fdd37698c4c9129eff0977da5ad079e3bf8) | test(chips): keep the task template tests from racing | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:36:14 EST |
+| bob-cli--plans | [`bob-cli--plans@358517c`](https://github.com/bobs-org/bob-cli--plans/commit/358517ce22a20c3181c1de52788099b0b5b54dc4) | docs(plans): mark the task template epic done | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:37:02 EST |
 
 <!-- sase:referenced-by:start -->
 
