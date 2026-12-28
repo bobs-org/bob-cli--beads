@@ -11,6 +11,12 @@
 
 labels: show the badge and sentences in the Obsidian label stage, read the link as "closes" on the other task, and tell Bryan on the Agent Card what accepting will also close.
 
+## Notes
+
+[2026-12-28T12:24:25Z · bob-cli-195.1.6] PROPOSED FOLLOW-UP: Editor CPU tests under load, tracked by bob-cli-w5 — scripts/test-editor-update-cpu-performance.cjs:2285 exceeded the 12.5 ms typing limit on apollo in this tree (14.12 ms, repeat 12.89) and clean bob-plugins c03be146 (15.38 ms, repeat 14.78). The TODO marks case at :2045 failed once and passed unchanged on repeat and on the base.
+
+[2026-12-28T12:32:12Z · bob-cli-195.1.6] PROPOSED FOLLOW-UP: Plugin task-tag parity, tracked by bob-cli-10f and bob-cli-18x — scripts/test-ledger-tools-task-tags.cjs:180 hit spawnSync cargo ETIMEDOUT after 300s waiting for compile memory on apollo in the full suite and clean bob-plugins c03be146. Tests, config and fixture are byte-identical. Installed bob tags differs from both fixtures only in the #agent description.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
@@ -22,4 +28,4 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 0 |
