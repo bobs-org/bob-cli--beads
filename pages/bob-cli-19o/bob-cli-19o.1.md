@@ -10,3 +10,9 @@
 ## Description
 
 Bryan's vault root is `life.md`. One key in Bob's config, `vault.root_file`, names it for both bob and the Obsidian plugins, so a later rename needs no code change.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | [bob-cli-19o.1](bob-cli-19o.1.md) | 0 |

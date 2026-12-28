@@ -14,3 +14,9 @@ cli-name: resolve `vault.root_file` in bob-cli, key three caches by the name, re
 ## Dependencies
 
 - **Blocks:** [bob-cli-19o.1.3](bob-cli-19o.1.3.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.1/README.md) | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 0 |
