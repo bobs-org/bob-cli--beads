@@ -139,7 +139,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.8/README.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.land/README.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 0 |
 
@@ -154,6 +154,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@9af38ab`](https://github.com/bobs-org/bob-plugins/commit/9af38ab92b8ecf6accecd5ddd5ecfccf44d7a10d) | feat(bob-chips): add tasks from a template with Ctrl+T | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:33:24 EST |
 | bob-plugins | [`bob-plugins@eb5705d`](https://github.com/bobs-org/bob-plugins/commit/eb5705d019f84b6303ef6bd01434506bd9d0b3a8) | feat(bob-chips): add or open template tasks from inline chips | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 2026-12-27 18:18:16 EST |
 | bob-cli | [`941629f`](https://github.com/bobs-org/bob-cli/commit/941629fe5d5279731de1b7570f7436a7a689dc3c) | docs(chips): record template IDs and shared command targeting | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:03 EST |
+| bob-plugins | [`bob-plugins@be050e8`](https://github.com/bobs-org/bob-plugins/commit/be050e8f8625238ddbeb17fcc3b725edee4efb88) | feat(chips): choose and preview task templates in the chip editor | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:46 EST |
 
 <!-- sase:referenced-by:start -->
 
