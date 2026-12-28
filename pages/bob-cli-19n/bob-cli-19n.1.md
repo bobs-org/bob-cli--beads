@@ -1,0 +1,12 @@
+# Bead: bob-cli-19n.1 — Show each machine's free agent room in the menu bar and Obsidian
+
+[Bead Pages](../README.md) / [bob-cli-19n](README.md) / bob-cli-19n.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.plan.md) · **Assignee:** `bob-cli-19n.1.land`
+**Created:** 2026-12-28 15:50:51 EST
+**Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
+
+## Description
+
+Bryan can see at a glance how many more agents athena, apollo and the Mac can each start now, in the Mac menu bar, in the Obsidian footer, and in the menus where he picks a machine. A number that cannot be trusted never looks like room or like zero.

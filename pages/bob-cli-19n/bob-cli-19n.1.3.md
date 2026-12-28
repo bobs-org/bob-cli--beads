@@ -1,0 +1,16 @@
+# Bead: bob-cli-19n.1.3 — SASE publishes its capacity every 15 seconds
+
+[Bead Pages](../README.md) / [bob-cli-19n.1](bob-cli-19n.1.md) / bob-cli-19n.1.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.plan.md) · **Assignee:** `bob-cli-19n.1.3` · **Size:** medium
+**Created:** 2026-12-28 15:50:53 EST
+**Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
+
+## Description
+
+capacity_file: add a publisher thread to the SASE scheduler that writes a small capacity file, and the gateway setting that names the allowed login.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-19n.1.6](bob-cli-19n.1.6.md) ◐ · ⧖ 2026-12-28
