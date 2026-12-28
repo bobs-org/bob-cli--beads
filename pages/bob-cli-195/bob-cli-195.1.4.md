@@ -21,4 +21,4 @@ words: send the completes-later badge and the before-you-add sentences through c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.4/README.md) | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.4.md) | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 0 |

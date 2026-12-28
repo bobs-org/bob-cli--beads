@@ -18,7 +18,7 @@ rule: add relations.close_after_labels, the shared replacement follower, a pure 
 ## Dependencies
 
 - **Blocks:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
@@ -32,3 +32,15 @@ rule: add relations.close_after_labels, the shared replacement follower, a pure 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d149711`](https://github.com/bobs-org/bob-cli/commit/d149711e75eaffbe25c29047b41d4aca7698d93d) | feat(relations): plan task completion for close-after links | [bob-cli-195.1.1](bob-cli-195.1.1.md) | 2026-12-28 00:55:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -82,7 +82,7 @@ flowchart TD
     n1["bob-cli-195.1: A closed after link that finishes the waiting task [in_progress]"]
     n2["bob-cli-195.1.1: The label setting, the rule, and its shared test vectors [closed]"]
     n3["bob-cli-195.1.2: Capture and bob task close-after finish waiting tasks [in_progress]"]
-    n4["bob-cli-195.1.3: Accept closes waiting tasks, and reports get the label [in_progress]"]
+    n4["bob-cli-195.1.3: Accept closes waiting tasks, and reports get the label [closed]"]
     n5["bob-cli-195.1.4: Say what the label does before it is added [in_progress]"]
     n6["bob-cli-195.1.5: Obsidian closes finish waiting tasks and can undo it [in_progress]"]
     n7["bob-cli-195.1.6: Obsidian pickers, chips, and the Agent Card show the effect [in_progress]"]
@@ -117,8 +117,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-195.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.1/README.md) | [bob-cli-195.1.1](bob-cli-195.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-195.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.2/README.md) | [bob-cli-195.1.2](bob-cli-195.1.2.md) | 0 |
-| [bbugyi200.apollo.bob-cli-195.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-195.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.4/README.md) | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-195.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.4.md) | [bob-cli-195.1.4](bob-cli-195.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-195.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | [bob-cli-195.1.5](bob-cli-195.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-195.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.7/README.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 0 |
@@ -130,6 +130,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d149711`](https://github.com/bobs-org/bob-cli/commit/d149711e75eaffbe25c29047b41d4aca7698d93d) | feat(relations): plan task completion for close-after links | [bob-cli-195.1.1](bob-cli-195.1.1.md) | 2026-12-28 00:55:09 EST |
+| bob-cli | [`1108674`](https://github.com/bobs-org/bob-cli/commit/11086746671a1710776a23ed0f9910409ea2cb64) | feat(agents): finish waiting tasks on accept and label report links | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 2026-12-28 02:49:06 EST |
 
 <!-- sase:referenced-by:start -->
 
