@@ -20,7 +20,7 @@ close: run the planner once at the end of every capture batch and in bob task re
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.1](bob-cli-195.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-195.1.5](bob-cli-195.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-195.1.5](bob-cli-195.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.7](bob-cli-195.1.7.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
@@ -34,3 +34,15 @@ close: run the planner once at the end of every capture batch and in bob task re
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`dfed65d`](https://github.com/bobs-org/bob-cli/commit/dfed65d120f8c1395891d9d7aee7747150918c8e) | feat(tasks): close waiting tasks after capture and repair missed finishes | [bob-cli-195.1.2](bob-cli-195.1.2.md) | 2026-12-28 06:22:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.2/README.md
+
+<!-- sase:referenced-by:end -->

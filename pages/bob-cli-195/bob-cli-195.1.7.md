@@ -21,4 +21,4 @@ mac: add the completes-later badge to the relation card and show bob's closed an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.7/README.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.7.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 0 |
