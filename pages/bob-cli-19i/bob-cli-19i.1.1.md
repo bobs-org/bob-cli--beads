@@ -47,7 +47,9 @@ rule: add the ref tier, its order, row words and schema 19 output to bob freshne
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19i.1.1][1] | Check for changes before closing | 2 |
+| read-by | [agent:bob-cli-19i.1.4][2] | Need prior phase notes for the ledger phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md
 
 <!-- sase:referenced-by:end -->

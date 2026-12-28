@@ -37,3 +37,15 @@ ledger: move due reading tasks into REF in the live queue, keep them current whe
 |---|---|---|---|---|
 | bob-cli | [`512bc9b`](https://github.com/bobs-org/bob-cli/commit/512bc9be93ba002302505f04ec4e3610a5ee58c7) | docs(freshness): describe the REF group in Obsidian | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2026-12-28 15:55:58 EST |
 | bob-plugins | [`bob-plugins@c14997c`](https://github.com/bobs-org/bob-plugins/commit/c14997c0e8f1f2c9de6ba6d18c1c5286e2f04990) | feat(ledger-tools): walk due reading tasks in a REF group after REVIEW | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2026-12-28 15:56:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19i.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md
+
+<!-- sase:referenced-by:end -->

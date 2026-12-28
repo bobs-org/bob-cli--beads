@@ -25,7 +25,13 @@ mac: give the ref tier its color in the idle agenda's s mark, with tests and a v
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19i.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@1035dfc`](https://github.com/bobs-org/bob-mac-capture/commit/1035dfcb8838bba060a8a3f172d0dc4b0d5a71d4) | feat(agenda): paint the REF review group in the PRE cyan | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 2026-12-28 12:43:26 EST |
 
 <!-- sase:referenced-by:start -->
 

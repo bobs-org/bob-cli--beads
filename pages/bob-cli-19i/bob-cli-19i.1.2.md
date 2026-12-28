@@ -43,7 +43,9 @@ nav: teach Navigation Hotkeys the ref tier before Ledger Tools sends it, and sto
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19i.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-19i.1.4][2] | Need prior phase notes for the ledger phase | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md
 
 <!-- sase:referenced-by:end -->
