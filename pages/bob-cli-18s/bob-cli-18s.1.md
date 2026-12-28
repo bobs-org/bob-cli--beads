@@ -103,13 +103,14 @@ FOLLOW-UPS
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`02d04ed`](https://github.com/bobs-org/bob-cli/commit/02d04edd4daab24cb1300656f6c952ce00a1f1e5) | fix(templates): add a template with a named row more than once | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:34:17 EST |
+| bob-mac-capture | [`bob-mac-capture@35805ee`](https://github.com/bobs-org/bob-mac-capture/commit/35805ee2eb812e419da6688708993eaa153cd2ec) | test(capture): ignore background menu probes in the template shelf test | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:35:26 EST |
 
 <!-- sase:referenced-by:start -->
 
