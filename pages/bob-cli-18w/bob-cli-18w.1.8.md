@@ -29,10 +29,11 @@ bring-back: open a Bring back card with Ctrl+Shift+T on the row a promotion left
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f46f69c`](https://github.com/bobs-org/bob-cli/commit/f46f69ceb355f627e9c417cb6c56e33c4bfcd9a5) | docs(tasks): explain how Ctrl+Shift+T brings a task back to its row | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2026-12-27 20:05:14 EST |
+| bob-plugins | [`bob-plugins@b4bc37c`](https://github.com/bobs-org/bob-plugins/commit/b4bc37c6ce8aefcf0c6d3a2881c1e55aa6407e06) | feat(navigation): bring a task back with Ctrl+Shift+T and guarded Undo | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2026-12-27 20:05:55 EST |
