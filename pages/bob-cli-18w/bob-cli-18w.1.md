@@ -55,13 +55,14 @@ Declined: split gluing the next heading (1.1 note 1) no longer happens in nine l
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`8b028c5`](https://github.com/bobs-org/bob-cli/commit/8b028c5616de42b734ee9ea098e71fe1cc706306) | fix(tasks): keep rows apart when a recurring task closes at the end of a note | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:09 EST |
+| bob-plugins | [`bob-plugins@cd4eb98`](https://github.com/bobs-org/bob-plugins/commit/cd4eb98ff1c8a4f71935067bb14af6e96325ecf0) | test(ledger-tools): copy the recurrence vectors for notes with no final newline | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:53 EST |
 
 <!-- sase:referenced-by:start -->
 

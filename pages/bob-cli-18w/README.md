@@ -112,7 +112,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-18w.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | [bob-cli-18w.1.8](bob-cli-18w.1.8.md) | 2 |
 | [bbugyi200.athena.bob-cli-18w.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md) | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2 |
-| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 2 |
 
 ## Commits
 
@@ -135,6 +135,7 @@ flowchart TD
 | bob-cli | [`7aece58`](https://github.com/bobs-org/bob-cli/commit/7aece5868d9bd748176ef9385430ed2528e9b045) | docs(memory): explain nested block IDs and how demotion preserves links | [bob-cli-18w.1.11](bob-cli-18w.1.11.md) | 2026-12-27 22:59:02 EST |
 | bob-plugins | [`bob-plugins@8cf8578`](https://github.com/bobs-org/bob-plugins/commit/8cf85786ae4c06ed0d3a2af0bc90ccfd7237f1a2) | fix(navigation): avoid false link warnings on split and Bring back | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 2026-12-27 23:14:39 EST |
 | bob-cli | [`8b028c5`](https://github.com/bobs-org/bob-cli/commit/8b028c5616de42b734ee9ea098e71fe1cc706306) | fix(tasks): keep rows apart when a recurring task closes at the end of a note | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:09 EST |
+| bob-plugins | [`bob-plugins@cd4eb98`](https://github.com/bobs-org/bob-plugins/commit/cd4eb98ff1c8a4f71935067bb14af6e96325ecf0) | test(ledger-tools): copy the recurrence vectors for notes with no final newline | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:53 EST |
 
 <!-- sase:referenced-by:start -->
 
