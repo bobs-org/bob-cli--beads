@@ -14,7 +14,7 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-195.1.5](bob-cli-195.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ◐ · ⧖ 2026-12-27
 

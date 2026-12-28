@@ -34,3 +34,15 @@ agents: make bob agents accept finish waiting tasks in its own locked change, an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`1108674`](https://github.com/bobs-org/bob-cli/commit/11086746671a1710776a23ed0f9910409ea2cb64) | feat(agents): finish waiting tasks on accept and label report links | [bob-cli-195.1.3](bob-cli-195.1.3.md) | 2026-12-28 02:49:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.3/README.md
+
+<!-- sase:referenced-by:end -->

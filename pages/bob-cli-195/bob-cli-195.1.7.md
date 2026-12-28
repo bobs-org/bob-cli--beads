@@ -14,7 +14,7 @@ mac: add the completes-later badge to the relation card and show bob's closed an
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.2](bob-cli-195.1.2.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-195.1.4](bob-cli-195.1.4.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-195.1.8](bob-cli-195.1.8.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
