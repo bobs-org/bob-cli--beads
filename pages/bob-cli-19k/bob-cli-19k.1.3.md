@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19k.1](bob-cli-19k.1.md) / bob-cli-19k.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-19k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.plan.md) · **Assignee:** `bob-cli-19k.1.3` · **Size:** small
-**Created:** 2026-12-28 11:37:00 EST
+**Created:** 2026-12-28 11:37:00 EST · **Closed:** 2026-12-28 15:05:17 EST
 **Plan:** [202612/capture\_panel\_spellcheck.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_spellcheck.md)
 
 ## Description
@@ -23,6 +23,8 @@ lexicon: in bob-cli, add the read-only capture-lexicon command, built on the sam
 
 [2026-12-28T20:02:37Z · bob-cli-19k.1.3--1] Full verification gate passed: monitored `just check` (tool run f1421a67db18e16b9178505774012e23, monitor pt6aq21cpq6s) exited 0 with verdict pass (KNOWN 0; FLAKY 0), `cargo fmt --all -- --check` passed on the unchanged tree, and `sase bead epic-symbols bob-cli-19k.1.3` reported no entries. Prepared host completion was withheld only due to missing_required_stage (formatting/ruff/mypy/validation/scoped_tests) despite sase/sase.yml declaring `stages: run_silent`; submitting directly via `sase final submit` with bead_action=close.
 
+[2026-12-28T20:05:17Z · bob-cli-19k.1.3--1] Closed by explicit `sase stitch create -B close` after create_commit landed d8858d4d6 ("feat(capture): add read-only capture-lexicon vault word list command"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-19k.1.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19k.1.2](bob-cli-19k.1.2.md) ✓ · ⧖ 2026-12-28
@@ -39,3 +41,15 @@ lexicon: in bob-cli, add the read-only capture-lexicon command, built on the sam
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`d8858d4`](https://github.com/bobs-org/bob-cli/commit/d8858d4d6cb40de871357b8135ef6cde6b37c2e2) | feat(capture): add read-only capture-lexicon vault word list command | [bob-cli-19k.1.3](bob-cli-19k.1.3.md) | 2026-12-28 15:04:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19k.1.3--1][1] | Check bead state and notes before finishing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.3.md
+
+<!-- sase:referenced-by:end -->

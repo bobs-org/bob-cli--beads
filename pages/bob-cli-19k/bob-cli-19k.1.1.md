@@ -27,7 +27,13 @@ underlines: in bob-mac-capture, turn off macOS rewriting in the draft editor and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-19k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.1.md) | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.1.md) | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@1844618`](https://github.com/bobs-org/bob-mac-capture/commit/1844618201c7276325c1efbfdaa14ae922848de5) | fix(capture): draw and clear every editor underline and stop macOS rewriting drafts | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 2026-12-28 13:45:30 EST |
 
 <!-- sase:referenced-by:start -->
 
