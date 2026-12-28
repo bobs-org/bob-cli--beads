@@ -2,10 +2,10 @@
 
 [Bead Pages](../README.md) / bob-cli-19q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **For:** [bob-cli-19m](../bob-cli-19m/README.md) · Add glossary terms for Task Template and Task Chip · closes when done
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-28 16:44:02 EST
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19q` · **Size:** large
+**Created:** 2026-12-28 16:44:02 EST · **Closed:** 2026-12-28 18:07:03 EST
 
 ## Bob Task
 
@@ -34,9 +34,29 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-28T23:07:03Z · bob-cli-19q--1] Verified glossary:task-template and glossary:task-chip via sase memory read, sase memory init --check (no unresolved links in the new strands), and just docs-check.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19q: Task Template Glossary Terms [open]"]
+    n0["bob-cli-19q: Task Template Glossary Terms [closed]"]
 ```
+
+## Dependencies
+
+- **Blocks:** [bob-cli-19m](../bob-cli-19m/README.md) ✓ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19q](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19q.md) | [bob-cli-19q](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`1ff3e23`](https://github.com/bobs-org/bob-cli/commit/1ff3e23bc153a41001c4547fa7961dc2c247b1e4) | docs(memory): add Task Template and Task Chip glossary terms | [bob-cli-19q](README.md) | 2026-12-28 18:08:38 EST |

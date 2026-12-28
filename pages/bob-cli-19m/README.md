@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ▤ memory
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ▤ memory
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-18s.1.land--code](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) · **Size:** xsmall
-**Created:** 2026-12-28 12:52:28 EST
+**Created:** 2026-12-28 12:52:28 EST · **Closed:** 2026-12-28 18:07:03 EST
 
 ## Description
 
@@ -84,5 +84,21 @@ Check each sentence against `docs/task-templates.md` and bob-plugins `docs/bob-c
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19m: Add glossary terms for Task Template and Task Chip [open]"]
+    n0["bob-cli-19m: Add glossary terms for Task Template and Task Chip [closed]"]
 ```
+
+## Runs
+
+- [bob-cli-19q](../bob-cli-19q/README.md) ✓ done · 2026-12-28
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18s.1.land--2][1] | Confirm the glossary follow-up is still open before citing it | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md
+
+<!-- sase:referenced-by:end -->
