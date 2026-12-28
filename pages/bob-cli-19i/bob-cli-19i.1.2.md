@@ -28,10 +28,4 @@ nav: teach Navigation Hotkeys the ref tier before Ledger Tools sends it, and sto
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19i.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.2/README.md) | [bob-cli-19i.1.2](bob-cli-19i.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@229b939`](https://github.com/bobs-org/bob-plugins/commit/229b939a4aa36e1b15720901ea2666c63a760e8e) | feat(navigation): walk the REF group and pass over reports about to close | [bob-cli-19i.1.2](bob-cli-19i.1.2.md) | 2026-12-28 12:39:37 EST |
+| [bbugyi200.apollo.bob-cli-19i.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.2/README.md) | [bob-cli-19i.1.2](bob-cli-19i.1.2.md) | 0 |
