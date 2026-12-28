@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 18:07:42 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19s` · **Size:** medium
+**Created:** 2026-12-28 18:07:42 EST · **Closed:** 2026-12-28 18:26:43 EST
 
 ## Bob Task
 
@@ -56,6 +56,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-q-sase-areas.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/de/dec3a8483246f2b5677afc9aaecd56f474e5f772ae451ee1e937be5d892959f0.md)
 
+[2026-12-28T23:26:43Z · bob-cli-19s] Verified: repo and sidecar counts read from the GitHub API and matched to vault area and project notes; sase rename behavior checked against the fleet rename beads, sase source and a read-only project preview. Report written to the research repo, registered as an artifact, and the answer recorded in Bob. Nothing was transferred.
+
 ## Attachments
 
 - 🌐 [linked-q-sase-areas.md](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/de/dec3a8483246f2b5677afc9aaecd56f474e5f772ae451ee1e937be5d892959f0.md) · text/markdown · 859 bytes
@@ -64,5 +66,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19s: I would like to move every GitHub repo that lives under the bbugyi200 username which corresponds with an area/project note in my Obsidian vault to be moved to… [open]"]
+    n0["bob-cli-19s: I would like to move every GitHub repo that lives under the bbugyi200 username which corresponds with an area/project note in my Obsidian vault to be moved to… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19s](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19s/README.md) | [bob-cli-19s](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@4db1258`](https://github.com/bobs-org/bob-cli--research/commit/4db12580a50e278aa6572e6d961eb34d474f34fa) | docs(research): assess moving area repos to the bugyi-life organization | [bob-cli-19s](README.md) | 2026-12-28 18:28:07 EST |
