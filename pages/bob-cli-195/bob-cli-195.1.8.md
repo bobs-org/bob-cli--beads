@@ -15,6 +15,8 @@ turn_on: once every machine runs the new bob and plugins, commit the closed afte
 
 [2026-12-28T15:30:55Z · bob-cli-195.1.8] Progress (2026-12-28 15:31Z): (1) Authored decisions:closed-after-links-close-the-waiting-task, regenerated AGENTS.md/CLAUDE.md/sase/memory/README.md/sase/memory/decisions.md/docs/develop/decisions.md, and passed BOB_BIN=$HOME/.cargo/bin/bob just docs-check (all gates, 449 passed, 1 skipped). Declared for commit in bob-cli with bead_action=keep. (2) Verified all close-after routes in an isolated throwaway vault on athena with bob 0.10.0+333.gd0d1c4a and the real chezmoi bob/config.yml + both new settings (relations describe/list, capture ! dry/live/same-minute/dependent-freed/held-byte-identical, reconcile leaves reopened open, Pomodoro x!1, agents accept dry accept_message + live, task close-after recorded minute + idempotent second run, implemented by replacement hold-then-close, cancel leaves open and names waiting task, ref create -R labels work report and keeps question plain, capture-complete before-adding sentences). Verified bob-plugins 1054c0df (build:check, 172 close-after/label/Agent Card tests, byte-identical vectors across all 3 plugins, byte-identical synced bundles on athena, apollo, and mac) and bob-mac-capture 16060aa9 (4/4 CaptureRelationCloseAfterTests on athena; ~/Applications/Bob Mac Capture.app running commit 16060aa9 on mac). (3) Host currency status: athena is 100% current (bob 0.10.0+333.gd0d1c4a + all 3 plugins); apollo plugins are current, bob is 0.10.0+332.gdfed65d (~/projects/github/bobs-org/bob-cli already at d0d1c4a47, needs env -u CARGO_TARGET_DIR -u CARGO_BUILD_BUILD_DIR just install once apollo has >=13 GiB free RAM); mac plugins are current, bob is 0.10.0+330.g1108674, waiting on Mac build CI run 52320816633 (d0d1c4a47, in Build step). chezmoi config.yml and live vault are untouched until bob-host-currency exits 0 on all three hosts.
 
+[2026-12-28T15:45:32Z · bob-cli-195.1.8--1] Progress (2026-12-28 15:46Z): Mac build CI run 52320816633 succeeded and published d0d1c4a47 to mac-builds; mac is now current (bob 0.10.0+333.gd0d1c4a + all 3 plugins), joining athena (bob 0.10.0+333.gd0d1c4a + all 3 plugins). Only apollo remains behind (bob 0.10.0+332.gdfed65d; all 3 plugins current). apollo currently has ~3.6 GiB MemAvailable (0B swap, earlyoom active) while an unrelated dev-2z.1.1--1 pytest holds ~17 GiB and two bob_cli compiles wait in apollo-rustc-queue for 13 GiB. Staging a weight-0 monitor to wait until apollo has >= 13 GiB MemAvailable and no running rustc (or bob already includes d0d1c4a47), then install bob on apollo, verify bob-host-currency exits 0 on all 3 hosts, enable both settings in chezmoi, apply on all 3 hosts, run bob relations describe, verify bob relations list, and close bob-cli-195.1.8.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-195.1.3](bob-cli-195.1.3.md) ✓ · ⧖ 2026-12-27
@@ -25,10 +27,11 @@ turn_on: once every machine runs the new bob and plugins, commit the closed afte
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.8.md) | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-195.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.8.md) | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`34d1ae7`](https://github.com/bobs-org/bob-cli/commit/34d1ae7c62473d23bab4d82a214a1f422655b6f3) | docs(memory): record the close-after rule and its limits | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2026-12-28 10:33:12 EST |
+| chezmoi | [`chezmoi@6dbaf56`](https://github.com/bbugyi200/dotfiles/commit/6dbaf56c718267e94e86be15d9067b268b7b7cad) | feat(bob): enable closed-after relation and report\_task\_relation | [bob-cli-195.1.8](bob-cli-195.1.8.md) | 2026-12-28 12:04:53 EST |
