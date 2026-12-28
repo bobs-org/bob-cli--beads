@@ -50,8 +50,10 @@ send-demote: let Alt+Enter on a task row of the Ctrl+Shift+M picker demote inste
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-18w.1.9][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-18w.1.12][1] | Check prior clean-base evidence for the plugin template watcher test and existing follow-up IDs | 1 |
+| read-by | [agent:bob-cli-18w.1.9][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md
 
 <!-- sase:referenced-by:end -->

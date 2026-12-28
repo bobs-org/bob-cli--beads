@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:87a37b0ea412965ded28eb6c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -53,3 +55,15 @@ round-trip: add a real-Obsidian test that follows one pasted link before promoti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@8cf8578`](https://github.com/bobs-org/bob-plugins/commit/8cf85786ae4c06ed0d3a2af0bc90ccfd7237f1a2) | fix(navigation): avoid false link warnings on split and Bring back | [bob-cli-18w.1.12](bob-cli-18w.1.12.md) | 2026-12-27 23:14:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.12][1] | Confirm recorded acceptance evidence and phase limits before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.12/README.md
+
+<!-- sase:referenced-by:end -->
