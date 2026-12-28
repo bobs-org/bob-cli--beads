@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19t
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 18:23:17 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19t` · **Size:** medium
+**Created:** 2026-12-28 18:23:17 EST · **Closed:** 2026-12-28 18:34:58 EST
 
 <!-- sase:links:start -->
 
@@ -66,9 +66,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T23:34:58Z · bob-cli-19t] Report written at research:202612/depends_on_line_vs_relation_label.md and registered as an artifact; answer recorded on the Bob task. Verified: vault counts cross-checked against bob relations list, both capture forms and the malformed-line case tested in a scratch vault, chart and diagram rendered and viewed. Filed bob-cli-19v and bob-cli-19w.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19t: Do you think that it is necessary or useful for us to use a separate depends on / blocks pair of Obsidian task sub-bullets when we already could use the links… [open]"]
+    n0["bob-cli-19t: Do you think that it is necessary or useful for us to use a separate depends on / blocks pair of Obsidian task sub-bullets when we already could use the links… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.bob-cli-19t](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-19t/README.md) | [bob-cli-19t](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@e04708e`](https://github.com/bobs-org/bob-cli--research/commit/e04708e729288ce09c4c29b22563fb990464817e) | docs(research): compare the depends-on line with a relation label | [bob-cli-19t](README.md) | 2026-12-28 18:39:34 EST |
