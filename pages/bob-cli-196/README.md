@@ -2,15 +2,19 @@
 
 [Bead Pages](../README.md) / bob-cli-196
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 23:01:44 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-196` · **Size:** medium
+**Created:** 2026-12-27 23:01:44 EST · **Closed:** 2026-12-27 23:23:42 EST
 
 ## Bob Task
 
 Now you can, right? Can you do some deep research into what I should do to create a standing task for daily/weekly releases?  
 Task: bob.md#^q-standing-release-task · in bob ‹ dev ‹ root  
 Type: QUESTION · Created: 2026-12-27
+
+### Notes
+
+- 2026-12-27 23:12 — See the “Are you able to set up Gmail filters that auto-apply the "bob" label?” (bead:bob-cli-18z) question for context (if you haven't already).
 
 ## Description
 
@@ -40,9 +44,33 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T04:14:56Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: See the “Are you able to set up Gmail filters that auto-apply the "bob" label?” (bead:bob-cli-18z) question for context (if you haven't already).
+\```
+
+The Bob Task section is the current version.
+
+[2026-12-28T04:23:42Z · bob-cli-196] Report written and registered as research:202612/standing_release_task/standing_release_task.md. Verified: the draft overdue check ran on live bob-cli and sase data and fails safely on a bad checkout; the chart replays every release train run since October 21; the Mermaid figure and chart were rendered and viewed. Filed bob-cli-197. The answer is on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-196: Now you can, right? Can you do some deep research into what I should do to create a standing task for daily/weekly releases? [open]"]
+    n0["bob-cli-196: Now you can, right? Can you do some deep research into what I should do to create a standing task for daily/weekly releases? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-196](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-196/README.md) | [bob-cli-196](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@dd2381f`](https://github.com/bobs-org/bob-cli--research/commit/dd2381f3fe49204c06eaaea34ba5896ef29b53e6) | docs(research): recommend how to set up standing release tasks | [bob-cli-196](README.md) | 2026-12-27 23:25:01 EST |
