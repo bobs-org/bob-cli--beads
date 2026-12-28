@@ -22,7 +22,7 @@ demote-plan: write docs/task-demote.md and the pure planner that moves a task ba
 ## Dependencies
 
 - **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18w.1.7](bob-cli-18w.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.7](bob-cli-18w.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

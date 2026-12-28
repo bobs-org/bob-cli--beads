@@ -42,3 +42,15 @@ Bench, athena release A/B on a clone of the vault, p50 before -> after ms: parse
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f227f55`](https://github.com/bobs-org/bob-cli/commit/f227f55760b84df7bfe59a2469ee24a933919e67) | feat(capture)!: let a trailing ^id name any requirement or nested note | [bob-cli-18w.1.3](bob-cli-18w.1.3.md) | 2026-12-27 18:27:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.3][1] | Check for changes before closing | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md
+
+<!-- sase:referenced-by:end -->

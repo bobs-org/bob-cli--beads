@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/nested_block_ids.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/nested_block_ids.md
 
@@ -38,7 +38,9 @@ A requirement or nested note can carry an ordinary ^id that capture, promote, de
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18w.1.10][1] | See epic phases, order and notes | 1 |
+| read-by | [agent:bob-cli-18w.1.3][2] | Epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.3/README.md
 
 <!-- sase:referenced-by:end -->
