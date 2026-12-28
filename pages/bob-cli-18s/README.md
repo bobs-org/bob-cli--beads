@@ -141,7 +141,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.8.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 3 |
 
 ## Commits
 
@@ -159,6 +159,7 @@ flowchart TD
 | chezmoi | [`chezmoi@655bec1`](https://github.com/bbugyi200/dotfiles/commit/655bec128c1c6c74c49c58dafd177be60fbec7a1) | feat(bob): add dated task templates for day summaries and period reviews | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 2026-12-27 19:34:52 EST |
 | bob-cli | [`02d04ed`](https://github.com/bobs-org/bob-cli/commit/02d04edd4daab24cb1300656f6c952ce00a1f1e5) | fix(templates): add a template with a named row more than once | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:34:17 EST |
 | bob-mac-capture | [`bob-mac-capture@35805ee`](https://github.com/bobs-org/bob-mac-capture/commit/35805ee2eb812e419da6688708993eaa153cd2ec) | test(capture): ignore background menu probes in the template shelf test | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:35:26 EST |
+| bob-plugins | [`bob-plugins@d7f49fd`](https://github.com/bobs-org/bob-plugins/commit/d7f49fdd37698c4c9129eff0977da5ad079e3bf8) | test(chips): keep the task template tests from racing | [bob-cli-18s.1](bob-cli-18s.1.md) | 2026-12-28 15:36:14 EST |
 
 <!-- sase:referenced-by:start -->
 
