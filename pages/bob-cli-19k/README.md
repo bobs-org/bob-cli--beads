@@ -91,8 +91,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-19k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.1.md) | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 0 |
-| [bbugyi200.athena.bob-cli-19k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-19k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.1.md) | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-19k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 0 |
 | [bbugyi200.athena.bob-cli-19k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.3/README.md) | [bob-cli-19k.1.3](bob-cli-19k.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-19k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.4/README.md) | [bob-cli-19k.1.4](bob-cli-19k.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-19k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.5/README.md) | [bob-cli-19k.1.5](bob-cli-19k.1.5.md) | 0 |
@@ -103,7 +103,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-cli | [`b2cb57c`](https://github.com/bobs-org/bob-cli/commit/b2cb57cf74f217ea71aa415d0fffd62f1059b614) | feat(capture): list the words of a draft worth a spelling check | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 2026-12-28 13:18:38 EST |
+| bob-mac-capture | [`bob-mac-capture@1844618`](https://github.com/bobs-org/bob-mac-capture/commit/1844618201c7276325c1efbfdaa14ae922848de5) | fix(capture): draw and clear every editor underline and stop macOS rewriting drafts | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 2026-12-28 13:45:30 EST |
 
 <!-- sase:referenced-by:start -->
 
