@@ -30,7 +30,13 @@ words: in bob-cli, add the shared word splitter and the always-present spelling.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-19k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`b2cb57c`](https://github.com/bobs-org/bob-cli/commit/b2cb57cf74f217ea71aa415d0fffd62f1059b614) | feat(capture): list the words of a draft worth a spelling check | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 2026-12-28 13:18:38 EST |
 
 <!-- sase:referenced-by:start -->
 
