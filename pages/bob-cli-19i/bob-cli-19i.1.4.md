@@ -13,7 +13,7 @@ ledger: move due reading tasks into REF in the live queue, keep them current whe
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19i.1.1](bob-cli-19i.1.1.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19i.1.1](bob-cli-19i.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19i.1.2](bob-cli-19i.1.2.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19i.1.5](bob-cli-19i.1.5.md) ◐ · ⧖ 2026-12-28
 

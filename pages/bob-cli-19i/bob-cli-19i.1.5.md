@@ -13,9 +13,9 @@ finish: compare the old and new queue read-only, confirm every machine runs the 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19i.1.1](bob-cli-19i.1.1.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19i.1.1](bob-cli-19i.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19i.1.2](bob-cli-19i.1.2.md) ✓ · ⧖ 2026-12-28
-- **Depends on:** [bob-cli-19i.1.3](bob-cli-19i.1.3.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19i.1.3](bob-cli-19i.1.3.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19i.1.4](bob-cli-19i.1.4.md) ◐ · ⧖ 2026-12-28
 
 ## Agents
