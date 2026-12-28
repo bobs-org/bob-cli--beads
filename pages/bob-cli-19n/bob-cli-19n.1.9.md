@@ -14,3 +14,9 @@ mac_glance: widen the status item, draw one digit and gauge per machine, and kee
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.8](bob-cli-19n.1.8.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.9/README.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |

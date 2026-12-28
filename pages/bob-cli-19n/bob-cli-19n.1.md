@@ -10,3 +10,9 @@
 ## Description
 
 Bryan can see at a glance how many more agents athena, apollo and the Mac can each start now, in the Mac menu bar, in the Obsidian footer, and in the menus where he picks a machine. A number that cannot be trusted never looks like room or like zero.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 0 |

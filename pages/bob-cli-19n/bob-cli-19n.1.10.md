@@ -15,3 +15,9 @@ footer: add the Bob Ledger Tools status bar item with its hover, click and refre
 
 - **Blocks:** [bob-cli-19n.1.11](bob-cli-19n.1.11.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 0 |

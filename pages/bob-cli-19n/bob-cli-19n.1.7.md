@@ -14,3 +14,9 @@ picker: add the free count to the rows of the %sase: machine menu from bob's cac
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.7/README.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |

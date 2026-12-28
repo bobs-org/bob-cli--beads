@@ -15,3 +15,9 @@ prove_login: check with a temporary listener that Tailscale Serve passes Bryan's
 
 - **Blocks:** [bob-cli-19n.1.4](bob-cli-19n.1.4.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) | [bob-cli-19n.1.2](bob-cli-19n.1.2.md) | 0 |

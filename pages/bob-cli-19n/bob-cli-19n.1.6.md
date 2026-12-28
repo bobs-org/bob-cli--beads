@@ -15,3 +15,9 @@ rollout: get the new SASE onto all three machines through gates, then commit the
 
 - **Depends on:** [bob-cli-19n.1.3](bob-cli-19n.1.3.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19n.1.4](bob-cli-19n.1.4.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.6/README.md) | [bob-cli-19n.1.6](bob-cli-19n.1.6.md) | 0 |

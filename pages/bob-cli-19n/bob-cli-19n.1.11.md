@@ -14,3 +14,9 @@ task_card: show the free count beside the machine in the Task Card's Agent stage
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.10](bob-cli-19n.1.10.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 0 |

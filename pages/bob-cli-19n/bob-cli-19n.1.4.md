@@ -15,3 +15,9 @@ gateway_route: add GET /api/v1/capacity to sase-core's gateway with its narrow a
 
 - **Depends on:** [bob-cli-19n.1.2](bob-cli-19n.1.2.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19n.1.6](bob-cli-19n.1.6.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.4/README.md) | [bob-cli-19n.1.4](bob-cli-19n.1.4.md) | 0 |

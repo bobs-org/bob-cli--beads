@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-19n
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19n.plan` · **Size:** large
 **Created:** 2026-12-28 14:42:13 EST
 
 <!-- sase:links:start -->
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | supersedes | [bead:dev-36][1] | dev-36 — superseded by → bob-cli-19n · The other task replaces it: same goal, different approach. |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/HEAD/pages/dev-36/README.md
 
@@ -29,7 +31,8 @@ Created: 2026-12-28
 - I would like to start showing the current capacity of all configured machines (for me: mac, apollo, and athena) in Obsidian (on the far right side of the footer?) and in the Mac menu bar.  
 - I was thinking that the mac menu bar capacity indicator will live near the bob-mac-capture app's icon? Think hard about how to make this as concise as possible while still expressing full information.  
 - My macbook has low resources, so you should think hard about how we can (or if we need to--maybe I'm wrong) make this as fast as possible.  
-- Think hard about what the best integration points are between sase and bob-cli to make this functionality work.
+- Think hard about what the best integration points are between sase and bob-cli to make this functionality work.  
+- 2026-12-28 15:33 — I'll remove the override, but only after you change the configured capacity from 5 to 10 for my apollo machine.
 
 ## Instructions
 
@@ -72,9 +75,93 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-28T20:37:16Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: I'll remove the override, but only after you change the configured capacity from 5 to 10 for my apollo machine.
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19n: Capacity in Obsidian and Mac Menu Bar [open]"]
+    n0["bob-cli-19n: Capacity in Obsidian and Mac Menu Bar [in_progress]"]
+    n1["bob-cli-19n.1: Show each machine's free agent room in the menu bar and Obsidian [in_progress]"]
+    n2["bob-cli-19n.1.1: Set apollo's configured capacity to 10 [in_progress]"]
+    n3["bob-cli-19n.1.10: Capacity at the far right of the Obsidian footer [in_progress]"]
+    n4["bob-cli-19n.1.11: The Task Card shows room for the chosen machine [in_progress]"]
+    n5["bob-cli-19n.1.2: Prove that the gateways see Bryan's login [in_progress]"]
+    n6["bob-cli-19n.1.3: SASE publishes its capacity every 15 seconds [in_progress]"]
+    n7["bob-cli-19n.1.4: The gateway serves the capacity file [in_progress]"]
+    n8["bob-cli-19n.1.5: bob agents capacity asks all machines at once [in_progress]"]
+    n9["bob-cli-19n.1.6: Turn it on for athena, apollo and the Mac [in_progress]"]
+    n10["bob-cli-19n.1.7: The machine menu shows room [in_progress]"]
+    n11["bob-cli-19n.1.8: The Mac app reads capacity and lists it in its menu [in_progress]"]
+    n12["bob-cli-19n.1.9: Digits and gauges beside the menu bar b [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n3 -.-> n4
+    n5 -.-> n7
+    n5 -.-> n8
+    n6 -.-> n9
+    n7 -.-> n9
+    n8 -.-> n3
+    n8 -.-> n10
+    n8 -.-> n11
+    n11 -.-> n12
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19n.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.1.md) | [bob-cli-19n.1.1](bob-cli-19n.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) | [bob-cli-19n.1.2](bob-cli-19n.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md) | [bob-cli-19n.1.3](bob-cli-19n.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.4/README.md) | [bob-cli-19n.1.4](bob-cli-19n.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.5/README.md) | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.6/README.md) | [bob-cli-19n.1.6](bob-cli-19n.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.7/README.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.8/README.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.9/README.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@0219e07`](https://github.com/bbugyi200/dotfiles/commit/0219e07e0824c3aed66765571e828e0672eb97fd) | feat(apollo): set max\_running\_agents to 10 | [bob-cli-19n.1.1](bob-cli-19n.1.1.md) | 2026-12-28 16:09:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19n.cld][1] | Research brief context | 1 |
+| read-by | [agent:bob-cli-19n.final][2] | Read the sponsoring task for the consolidated research report | 1 |
+| read-by | [agent:bob-cli-19n.gem][3] | Read bob-cli-19n task brief and links | 1 |
+| read-by | [agent:bob-cli-19n.grk][4] | Read capacity task fields for research design | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.cld/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.final/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.gem/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.grk/README.md
+
+<!-- sase:referenced-by:end -->
