@@ -25,6 +25,10 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 A requirement or nested note can carry an ordinary ^id that capture, promote, demote, recurrence, and moves all keep intact, so a link such as [[db#^empty-input]] keeps opening the same work while it changes from requirement to task and back.
 
+## Notes
+
+[2026-12-28T02:17:36Z · sase-25r.1.land] DISCOVERED ISSUE: bob-cli CI is red on every commit since 97863cafc (bob-cli-18w.1.6). The package job fails with: test-only file included; exclude it in Cargo.toml: src/native/task_demote/round_trip.rs. Still red on f46f69ceb. Fix: add that file to the exclude list in Cargo.toml, then run just package-check. Found by the sase-25r.1 land agent.
+
 ## Agents
 
 | Agent | Bead | Commits |
