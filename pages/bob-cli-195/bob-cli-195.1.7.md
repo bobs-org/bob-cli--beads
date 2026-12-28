@@ -25,7 +25,13 @@ mac: add the completes-later badge to the relation card and show bob's closed an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.7.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-195.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.7.md) | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@16060aa`](https://github.com/bobs-org/bob-mac-capture/commit/16060aa93c5dd254a1d58a0befb0ca9d09340828) | feat(capture): show when a relation will finish a waiting task | [bob-cli-195.1.7](bob-cli-195.1.7.md) | 2026-12-28 07:56:53 EST |
 
 <!-- sase:referenced-by:start -->
 

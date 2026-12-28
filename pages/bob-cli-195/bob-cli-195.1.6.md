@@ -40,3 +40,15 @@ labels: show the badge and sentences in the Obsidian label stage, read the link 
 |---|---|---|---|---|
 | bob-cli | [`d0d1c4a`](https://github.com/bobs-org/bob-cli/commit/d0d1c4a47ce14a38761eeb158652bc34993b86fb) | feat(tasks): include the Agent Card accept message in close-after dry runs | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 09:59:24 EST |
 | bob-plugins | [`bob-plugins@1054c0d`](https://github.com/bobs-org/bob-plugins/commit/1054c0dfd4aad0c82b46e619f740707d779e1b9c) | feat(plugins): show close-after effects in label pickers, chips and the Agent Card | [bob-cli-195.1.6](bob-cli-195.1.6.md) | 2026-12-28 10:00:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.6--2][1] | Check phase requirements, open status, and preexisting verification notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-195.1.6.md
+
+<!-- sase:referenced-by:end -->
