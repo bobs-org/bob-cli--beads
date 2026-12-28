@@ -11,6 +11,12 @@
 
 bring-back: open a Bring back card with Ctrl+Shift+T on the row a promotion left, show bob's dry run, write through bob task demote, and offer Undo.
 
+## Notes
+
+[2026-12-28T00:23:25Z · bob-cli-18w.1.8] PROPOSED FOLLOW-UP: Track the stale #agent fallback under existing bob-cli-18x — npm test and the clean bob-plugins eb5705d0 base both fail scripts/test-ledger-tools-task-tags.cjs:180 against bob-cli 04b1df0f3 because bob now says “Hand to a SASE agent · links it into today”.
+
+[2026-12-28T00:23:41Z · bob-cli-18w.1.8] PROPOSED FOLLOW-UP: Keep the template config watch test alive while it waits — scripts/test-task-templates-store.cjs:225 is cancelled with “Promise resolution is still pending but the event loop has already resolved” on Node 20.19.2 in npm test and on clean bob-plugins eb5705d0. TemplateConfigFile.watch uses persistent: false.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-18w.1.2](bob-cli-18w.1.2.md) ✓ · ⧖ 2026-12-27

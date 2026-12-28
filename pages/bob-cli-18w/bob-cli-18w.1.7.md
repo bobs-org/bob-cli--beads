@@ -25,10 +25,16 @@ demote-cli: add the bob task demote command with preview, JSON report, guarded w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 1 |
+| [bbugyi200.athena.bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`04b1df0`](https://github.com/bobs-org/bob-cli/commit/04b1df0f3bff05f1058c6f5f6dbc09bdf3288399) | feat(tasks): bring a task back to its row with bob task demote | [bob-cli-18w.1.7](bob-cli-18w.1.7.md) | 2026-12-27 19:03:43 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.7][1] | Confirm acceptance criteria and any new phase notes before final verification | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.7/README.md
+
+<!-- sase:referenced-by:end -->

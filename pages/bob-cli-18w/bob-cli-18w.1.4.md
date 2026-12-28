@@ -24,4 +24,10 @@ mac-prompt: record the new bob answers as fixtures and test that the capture pan
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-18w.1.4.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-18w.1.4.md) | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@7eeaa76`](https://github.com/bobs-org/bob-mac-capture/commit/7eeaa7654d6b5b77ca7bed61dee4d54e5f47b821) | fix(capture): name nested rows in the block ID picker | [bob-cli-18w.1.4](bob-cli-18w.1.4.md) | 2026-12-27 19:50:00 EST |

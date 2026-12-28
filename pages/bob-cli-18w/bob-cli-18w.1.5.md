@@ -26,7 +26,13 @@ name-rows: offer the Copy card's B row on an unnamed requirement as it is for a 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-18w.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.5/README.md) | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@e6f1dc9`](https://github.com/bobs-org/bob-plugins/commit/e6f1dc98a7c64e662f9f2724933cff1b6fbdeb7d) | feat(copy-card): name requirements and reject duplicate block IDs across case variants | [bob-cli-18w.1.5](bob-cli-18w.1.5.md) | 2026-12-27 16:35:10 EST |
 
 <!-- sase:referenced-by:start -->
 
