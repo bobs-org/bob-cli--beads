@@ -15,3 +15,9 @@ rule: add the ref tier, its order, row words and schema 19 output to bob freshne
 
 - **Blocks:** [bob-cli-19i.1.4](bob-cli-19i.1.4.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19i.1.5](bob-cli-19i.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19i.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.1/README.md) | [bob-cli-19i.1.1](bob-cli-19i.1.1.md) | 0 |

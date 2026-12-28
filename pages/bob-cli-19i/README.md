@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-19i
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19i` · **Size:** large
 **Created:** 2026-12-28 10:17:21 EST
 
 ## Bob Task
@@ -43,5 +43,53 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19i: Add new REF group to GTD morning review! [open]"]
+    n0["bob-cli-19i: Add new REF group to GTD morning review! [in_progress]"]
+    n1["bob-cli-19i.1: Walk reading tasks in their own REF group, right after REVIEW [in_progress]"]
+    n2["bob-cli-19i.1.1: REF walk group in bob [in_progress]"]
+    n3["bob-cli-19i.1.2: The walk keys understand REF and pass reports about to close [closed]"]
+    n4["bob-cli-19i.1.3: Bob Mac Capture paints the REF mark [in_progress]"]
+    n5["bob-cli-19i.1.4: Ledger Tools builds and shows the REF group [in_progress]"]
+    n6["bob-cli-19i.1.5: Check the live queue and record the decision [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n5
+    n2 -.-> n6
+    n3 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n6
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-19i](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.md) | [bob-cli-19i](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.1/README.md) | [bob-cli-19i.1.1](bob-cli-19i.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.2/README.md) | [bob-cli-19i.1.2](bob-cli-19i.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19i.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md) | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.5/README.md) | [bob-cli-19i.1.5](bob-cli-19i.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@229b939`](https://github.com/bobs-org/bob-plugins/commit/229b939a4aa36e1b15720901ea2666c63a760e8e) | feat(navigation): walk the REF group and pass over reports about to close | [bob-cli-19i.1.2](bob-cli-19i.1.2.md) | 2026-12-28 12:39:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-195.1.land][1] | See whether this open task overlaps the epic being landed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-195.1.land/README.md
+
+<!-- sase:referenced-by:end -->
