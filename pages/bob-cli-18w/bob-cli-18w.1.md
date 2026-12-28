@@ -55,7 +55,7 @@ Declined: split gluing the next heading (1.1 note 1) no longer happens in nine l
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 2 |
+| [bbugyi200.athena.bob-cli-18w.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | [bob-cli-18w.1](bob-cli-18w.1.md) | 3 |
 
 ## Commits
 
@@ -63,6 +63,7 @@ Declined: split gluing the next heading (1.1 note 1) no longer happens in nine l
 |---|---|---|---|---|
 | bob-cli | [`8b028c5`](https://github.com/bobs-org/bob-cli/commit/8b028c5616de42b734ee9ea098e71fe1cc706306) | fix(tasks): keep rows apart when a recurring task closes at the end of a note | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:09 EST |
 | bob-plugins | [`bob-plugins@cd4eb98`](https://github.com/bobs-org/bob-plugins/commit/cd4eb98ff1c8a4f71935067bb14af6e96325ecf0) | test(ledger-tools): copy the recurrence vectors for notes with no final newline | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:49:53 EST |
+| bob-cli--plans | [`bob-cli--plans@cea868b`](https://github.com/bobs-org/bob-cli--plans/commit/cea868b42e9f351a16d3f62b1b409baa1296cac0) | docs(plans): mark the nested block ID plan done | [bob-cli-18w.1](bob-cli-18w.1.md) | 2026-12-28 00:50:30 EST |
 
 <!-- sase:referenced-by:start -->
 
