@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19l
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 12:44:09 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19l` · **Size:** medium
+**Created:** 2026-12-28 12:44:09 EST · **Closed:** 2026-12-28 12:59:12 EST
 
 ## Bob Task
 
@@ -45,9 +45,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-28T17:59:12Z · bob-cli-19l] Wrote the design report research:202612/agent_log_for_repeat_runs.md, ending in a recommended solution. Checked against the code and docs of bob-cli, sase, sase-bob and bob-plugins, 196 agent notes and their tasks (read-only), the bead status of 34 failed, dropped or unknown runs, and a scratch vault showing that a sase block nested in a log entry is ignored. No code was changed, so no test suites were run.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19l: Multiple SASE Blocks for a single Obsidian Task [open]"]
+    n0["bob-cli-19l: Multiple SASE Blocks for a single Obsidian Task [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19l](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19l/README.md) | [bob-cli-19l](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@331c086`](https://github.com/bobs-org/bob-cli--research/commit/331c086b15c4b15cf75bd4d3af8bb54d3acdeff7) | docs(research): design an Agent Log for repeat runs on one task | [bob-cli-19l](README.md) | 2026-12-28 12:59:57 EST |
