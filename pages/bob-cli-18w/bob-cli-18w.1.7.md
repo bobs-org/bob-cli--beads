@@ -17,7 +17,7 @@ demote-cli: add the bob task demote command with preview, JSON report, guarded w
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.6](bob-cli-18w.1.6.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.8](bob-cli-18w.1.8.md) ✓ · ⧖ 2026-12-27
 

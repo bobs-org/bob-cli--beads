@@ -27,7 +27,7 @@ send-demote: let Alt+Enter on a task row of the Ctrl+Shift+M picker demote inste
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.12](bob-cli-18w.1.12.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [bob-cli-18w.1.8](bob-cli-18w.1.8.md) ✓ · ⧖ 2026-12-27
 
@@ -43,3 +43,15 @@ send-demote: let Alt+Enter on a task row of the Ctrl+Shift+M picker demote inste
 |---|---|---|---|---|
 | bob-cli | [`7475673`](https://github.com/bobs-org/bob-cli/commit/74756731720ac0de9f80b5db054b547463b9425e) | docs(tasks): explain how to choose a requirement owner in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:36:39 EST |
 | bob-plugins | [`bob-plugins@caef84e`](https://github.com/bobs-org/bob-plugins/commit/caef84ee63cef6176569d03c69eb04b3ab082dfa) | feat(navigation): demote one task with Alt+Enter in the Send card | [bob-cli-18w.1.9](bob-cli-18w.1.9.md) | 2026-12-27 21:37:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-18w.1.9][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-18w.1.9/README.md
+
+<!-- sase:referenced-by:end -->

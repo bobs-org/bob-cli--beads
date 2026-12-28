@@ -28,7 +28,7 @@ Bench, athena release A/B on a clone of the vault, p50 before -> after ms: parse
 ## Dependencies
 
 - **Depends on:** [bob-cli-18w.1.1](bob-cli-18w.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18w.1.11](bob-cli-18w.1.11.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [bob-cli-18w.1.4](bob-cli-18w.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
