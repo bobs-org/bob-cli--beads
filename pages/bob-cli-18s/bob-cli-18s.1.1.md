@@ -31,7 +31,7 @@ PROPOSED FOLLOW-UP: SASE has no way to keep one run, or one monitor's output, ou
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-18s.1.8](bob-cli-18s.1.8.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18s.1.8](bob-cli-18s.1.8.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
