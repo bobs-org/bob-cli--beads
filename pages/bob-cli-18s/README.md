@@ -109,7 +109,7 @@ flowchart TD
     n5["bob-cli-18s.1.4: Named templates in the capture panel [closed]"]
     n6["bob-cli-18s.1.5: Ctrl+T in Obsidian [closed]"]
     n7["bob-cli-18s.1.6: The task chip [closed]"]
-    n8["bob-cli-18s.1.7: Making chips, docs, and a look review [in_progress]"]
+    n8["bob-cli-18s.1.7: Making chips, docs, and a look review [closed]"]
     n9["bob-cli-18s.1.8: Move the gtd_daily chores [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -139,7 +139,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-18s.1.4.md) | [bob-cli-18s.1.4](bob-cli-18s.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md) | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-18s.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-18s.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-18s.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.8/README.md) | [bob-cli-18s.1.8](bob-cli-18s.1.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-18s.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.land/README.md) | [bob-cli-18s.1](bob-cli-18s.1.md) | 0 |
 
@@ -153,6 +153,7 @@ flowchart TD
 | bob-cli | [`b74eb45`](https://github.com/bobs-org/bob-cli/commit/b74eb4582db703caee354774202bcac91f437508) | feat(templates): say which tasks of a template start an agent | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:32:43 EST |
 | bob-plugins | [`bob-plugins@9af38ab`](https://github.com/bobs-org/bob-plugins/commit/9af38ab92b8ecf6accecd5ddd5ecfccf44d7a10d) | feat(bob-chips): add tasks from a template with Ctrl+T | [bob-cli-18s.1.5](bob-cli-18s.1.5.md) | 2026-12-27 17:33:24 EST |
 | bob-plugins | [`bob-plugins@eb5705d`](https://github.com/bobs-org/bob-plugins/commit/eb5705d019f84b6303ef6bd01434506bd9d0b3a8) | feat(bob-chips): add or open template tasks from inline chips | [bob-cli-18s.1.6](bob-cli-18s.1.6.md) | 2026-12-27 18:18:16 EST |
+| bob-cli | [`941629f`](https://github.com/bobs-org/bob-cli/commit/941629fe5d5279731de1b7570f7436a7a689dc3c) | docs(chips): record template IDs and shared command targeting | [bob-cli-18s.1.7](bob-cli-18s.1.7.md) | 2026-12-27 19:18:03 EST |
 
 <!-- sase:referenced-by:start -->
 

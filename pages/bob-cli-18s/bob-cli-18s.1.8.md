@@ -14,7 +14,7 @@ chores: ship Bryan's four templates in chezmoi, bring each computer up to date, 
 ## Dependencies
 
 - **Depends on:** [bob-cli-18s.1.1](bob-cli-18s.1.1.md) ✓ · ⧖ 2026-12-27
-- **Depends on:** [bob-cli-18s.1.7](bob-cli-18s.1.7.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [bob-cli-18s.1.7](bob-cli-18s.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

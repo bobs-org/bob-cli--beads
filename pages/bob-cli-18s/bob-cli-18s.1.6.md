@@ -24,7 +24,7 @@ chip: draw add: spans as pink chips that know whether their tasks exist, and add
 ## Dependencies
 
 - **Depends on:** [bob-cli-18s.1.5](bob-cli-18s.1.5.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [bob-cli-18s.1.7](bob-cli-18s.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [bob-cli-18s.1.7](bob-cli-18s.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -45,7 +45,9 @@ chip: draw add: spans as pink chips that know whether their tasks exist, and add
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-18s.1.5][1] | Next phase depends on this one; check the boundary | 1 |
+| read-by | [agent:bob-cli-18s.1.6][2] | Confirm the final phase requirements and recorded verification notes before closing | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md
 
 <!-- sase:referenced-by:end -->
