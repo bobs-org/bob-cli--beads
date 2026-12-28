@@ -14,3 +14,9 @@ menu: in bob-mac-capture, make a right-click on a marked word offer the same fix
 ## Dependencies
 
 - **Depends on:** [bob-cli-19k.1.5](bob-cli-19k.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.6/README.md) | [bob-cli-19k.1.6](bob-cli-19k.1.6.md) | 0 |

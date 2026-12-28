@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-19k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19k.plan` · **Size:** large
 **Created:** 2026-12-28 10:50:57 EST
 
 <!-- sase:links:start -->
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | supersedes | [bead:bob-cli-190][1] | bob-cli-190 — superseded by → bob-cli-19k · The other task replaces it: same goal, different approach. |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-190/README.md
 
@@ -62,5 +64,63 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19k: Implement spellcheck for the capture panel! [open]"]
+    n0["bob-cli-19k: Implement spellcheck for the capture panel! [in_progress]"]
+    n1["bob-cli-19k.1: Quiet spellcheck for the capture panel [in_progress]"]
+    n2["bob-cli-19k.1.1: Drafts stay as typed, and editor underlines really show [in_progress]"]
+    n3["bob-cli-19k.1.2: bob lists the words worth checking [closed]"]
+    n4["bob-cli-19k.1.3: bob lists the words your vault already uses [in_progress]"]
+    n5["bob-cli-19k.1.4: Red dots, the status hint, and the setting [in_progress]"]
+    n6["bob-cli-19k.1.5: The Command-semicolon strip, fixes, and Learn [in_progress]"]
+    n7["bob-cli-19k.1.6: Right-click always offers the fixes [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n5
+    n3 -.-> n4
+    n3 -.-> n5
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19k.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.1.md) | [bob-cli-19k.1.1](bob-cli-19k.1.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 1 |
+| [bbugyi200.athena.bob-cli-19k.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.3/README.md) | [bob-cli-19k.1.3](bob-cli-19k.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.4/README.md) | [bob-cli-19k.1.4](bob-cli-19k.1.4.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.5/README.md) | [bob-cli-19k.1.5](bob-cli-19k.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.6/README.md) | [bob-cli-19k.1.6](bob-cli-19k.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.land/README.md) | [bob-cli-19k.1](bob-cli-19k.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`b2cb57c`](https://github.com/bobs-org/bob-cli/commit/b2cb57cf74f217ea71aa415d0fffd62f1059b614) | feat(capture): list the words of a draft worth a spelling check | [bob-cli-19k.1.2](bob-cli-19k.1.2.md) | 2026-12-28 13:18:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19k.cdx][1] | Verify current spellcheck task wording and any user feedback before defining scope | 1 |
+| read-by | [agent:bob-cli-19k.cld][2] | Read the task being researched | 1 |
+| read-by | [agent:bob-cli-19k.final][3] | Lead researcher: spellcheck context | 1 |
+| read-by | [agent:bob-cli-19k.gem][4] | Read current task brief and metadata | 1 |
+| read-by | [agent:bob-cli-19k.grk][5] | Read the spellcheck capture-panel bead and the superseded approach it replaced | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.grk/README.md
+
+<!-- sase:referenced-by:end -->

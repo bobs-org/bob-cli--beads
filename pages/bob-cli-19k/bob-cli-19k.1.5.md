@@ -15,3 +15,9 @@ strip: in bob-mac-capture, add the one-row strip that fixes the nearest typo as 
 
 - **Depends on:** [bob-cli-19k.1.4](bob-cli-19k.1.4.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19k.1.6](bob-cli-19k.1.6.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.5/README.md) | [bob-cli-19k.1.5](bob-cli-19k.1.5.md) | 0 |
