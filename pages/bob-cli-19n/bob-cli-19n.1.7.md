@@ -85,6 +85,8 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 
 **Verdict:** **PASS** — every lane passes the <=20% p95 regression gate on both `athena` and Mac (warm and empty cache), with `complete-machine-menu` adding ~0.1 ms p50 and +30 B for 3 live machine headlines, well inside the 50 ms menu keystroke budget.
 
+[2026-12-29T05:30:47Z · bob-cli-19n.1.7--1] Canonical `just check` passed (exit 0, verdict: pass, KNOWN 0, FLAKY 0, elapsed 13m 45s; tool run `eb0784b73cb67f4958f06ace670c1b19`, monitor `4pxmmhndzb6x`) on the exact verified tree (HEAD `da31297bd2604c64c566f74179a6f9f8197d28e6`, all 8 modified files unchanged). Prepared host completion withheld auto-landing only because `bob-cli`'s `check` tool produces no stage evidence for default required stages (`formatting`, `ruff`, `mypy`, `validation`, `scoped_tests`); submitting final declaration directly with `bead_action: "close"`.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
@@ -93,7 +95,13 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e1c2fae`](https://github.com/bobs-org/bob-cli/commit/e1c2fae2352692d13fc96b682477f20af242dcb1) | feat(capture): show cached machine capacity in %sase: menu | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 2026-12-29 00:32:20 EST |
 
 <!-- sase:referenced-by:start -->
 

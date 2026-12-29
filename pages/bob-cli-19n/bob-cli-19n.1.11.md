@@ -27,13 +27,7 @@ task_card: show the free count beside the machine in the Task Card's Agent stage
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@e58ba04`](https://github.com/bobs-org/bob-plugins/commit/e58ba042c4ce75256d0f79db5764e045f99b5b2d) | feat(navigation-hotkeys): show chosen machine's free agent room in Task Card | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 2026-12-29 00:17:28 EST |
+| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +36,9 @@ task_card: show the free count beside the machine in the Task Card's Agent stage
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19n.1.10][1] | Align footer wording and API with sibling phases | 1 |
+| read-by | [agent:bob-cli-19n.1.11][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md
 
 <!-- sase:referenced-by:end -->

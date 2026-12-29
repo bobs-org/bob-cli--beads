@@ -17,6 +17,8 @@ mac_store: decode bob's capacity JSON, refresh it at the right moments, add the 
 
 [2026-12-29T04:28:54Z · bob-cli-19n.1.8] PROPOSED FOLLOW-UP: two bob-mac-capture tests flake under host load — GateTests.test_sigint_after_push (Scripts/test_macos_ci_check.py, a 3.7 s gh timeout; failed once on apollo at load ~20, then 3/3 alone) and RefsReparentFetchingTests.testCapabilityProbesTheCatalogOnceAndRemembersSupport (first probe "unknown" once in the full suite on athena, then 5/5 alone). Neither touches the capacity change.
 
+[2026-12-29T05:20:32Z · bob-cli-19n.1.8--1] macOS gate run 52449145395 failed only on the known flake bob-cli-171 (CaptureRangeSelectionHostedTests.testShiftLeftExtendsRangeWithoutCollapse, line 55); +1 recorded there. Every MachineCapacity test passed on hosted macOS, as did build, lint, bundle, launch and install. The capacity-menu renders from CI look right in light and dark. No code changed; the gate is being run again on the same files.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
