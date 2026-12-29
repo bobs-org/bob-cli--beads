@@ -21,7 +21,7 @@ footer: add the Bob Ledger Tools status bar item with its hover, click and refre
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19n.1.11](bob-cli-19n.1.11.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19n.1.11](bob-cli-19n.1.11.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
@@ -35,3 +35,15 @@ footer: add the Bob Ledger Tools status bar item with its hover, click and refre
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@36f4009`](https://github.com/bobs-org/bob-plugins/commit/36f4009609479b56c0097ef4fda64147a4af2619) | feat(ledger-tools): show each machine's free agent room in the footer | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 2026-12-28 23:46:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19n.1.10][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+
+<!-- sase:referenced-by:end -->

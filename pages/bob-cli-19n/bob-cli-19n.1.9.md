@@ -20,3 +20,15 @@ mac_glance: widen the status item, draw one digit and gauge per machine, and kee
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.9/README.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19n.1.10][1] | Align footer wording and API with sibling phases | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+
+<!-- sase:referenced-by:end -->

@@ -93,7 +93,7 @@ flowchart TD
     n1["bob-cli-19n.1: Show each machine's free agent room in the menu bar and Obsidian [in_progress]"]
     n2["bob-cli-19n.1.1: Set apollo's configured capacity to 10 [closed]"]
     n3["bob-cli-19n.1.10: Capacity at the far right of the Obsidian footer [closed]"]
-    n4["bob-cli-19n.1.11: The Task Card shows room for the chosen machine [in_progress]"]
+    n4["bob-cli-19n.1.11: The Task Card shows room for the chosen machine [closed]"]
     n5["bob-cli-19n.1.2: Prove that the gateways see Bryan's login [closed]"]
     n6["bob-cli-19n.1.3: SASE publishes its capacity every 15 seconds [closed]"]
     n7["bob-cli-19n.1.4: The gateway serves the capacity file [closed]"]
@@ -131,13 +131,13 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-19n.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.1.md) | [bob-cli-19n.1.1](bob-cli-19n.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) | [bob-cli-19n.1.2](bob-cli-19n.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md) | [bob-cli-19n.1.3](bob-cli-19n.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md) | [bob-cli-19n.1.4](bob-cli-19n.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.6/README.md) | [bob-cli-19n.1.6](bob-cli-19n.1.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.7/README.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.9/README.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 0 |
@@ -148,6 +148,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`da31297`](https://github.com/bobs-org/bob-cli/commit/da31297bd2604c64c566f74179a6f9f8197d28e6) | feat(agents): add bob agents capacity command, shared cache, and docs | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 2026-12-28 22:38:47 EST |
 | bob-plugins | [`bob-plugins@36f4009`](https://github.com/bobs-org/bob-plugins/commit/36f4009609479b56c0097ef4fda64147a4af2619) | feat(ledger-tools): show each machine's free agent room in the footer | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 2026-12-28 23:46:18 EST |
+| bob-plugins | [`bob-plugins@e58ba04`](https://github.com/bobs-org/bob-plugins/commit/e58ba042c4ce75256d0f79db5764e045f99b5b2d) | feat(navigation-hotkeys): show chosen machine's free agent room in Task Card | [bob-cli-19n.1.11](bob-cli-19n.1.11.md) | 2026-12-29 00:17:28 EST |
 
 <!-- sase:referenced-by:start -->
 

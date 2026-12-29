@@ -50,8 +50,10 @@ bob_command: add the bob agents capacity command, its shared cache, its JSON for
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-19n.1.5--4][1] | Verify bead scope and requirements before final submission | 1 |
+| read-by | [agent:bob-cli-19n.1.10][1] | Need what the capacity command phase delivered | 1 |
+| read-by | [agent:bob-cli-19n.1.5--4][2] | Verify bead scope and requirements before final submission | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.5.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.5.md
 
 <!-- sase:referenced-by:end -->
