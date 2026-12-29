@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1am
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1am` · **Size:** large
 **Created:** 2026-12-29 16:24:54 EST
 
 ## Bob Task
@@ -39,5 +39,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1am: Fix question tasks with corresponding ref tasks so the ref tasks use the \"closes after\" relation! [open]"]
+    n0["bob-cli-1am: Fix question tasks with corresponding ref tasks so the ref tasks use the \"closes after\" relation! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1am](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1am.md) | [bob-cli-1am](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`0965716`](https://github.com/bobs-org/bob-cli/commit/096571663a4bded1dbed71c598746e15ff779e5e) | feat(ref): apply report\_task\_relation to question tasks | [bob-cli-1am](README.md) | 2026-12-29 18:53:35 EST |
