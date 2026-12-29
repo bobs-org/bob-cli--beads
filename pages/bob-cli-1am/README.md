@@ -46,10 +46,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1am](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1am.md) | [bob-cli-1am](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1am](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1am.md) | [bob-cli-1am](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`0965716`](https://github.com/bobs-org/bob-cli/commit/096571663a4bded1dbed71c598746e15ff779e5e) | feat(ref): apply report\_task\_relation to question tasks | [bob-cli-1am](README.md) | 2026-12-29 18:53:35 EST |
+| chezmoi | [`chezmoi@b14d8e4`](https://github.com/bbugyi200/dotfiles/commit/b14d8e4526e0347480dac9d34f87256fd5208eb4) | docs(bob): drop question plain-link note from config comment | [bob-cli-1am](README.md) | 2026-12-29 18:54:31 EST |
