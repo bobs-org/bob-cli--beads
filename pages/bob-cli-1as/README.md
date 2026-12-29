@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1as
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 18:26:51 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1as` · **Size:** medium
+**Created:** 2026-12-29 18:26:51 EST · **Closed:** 2026-12-29 18:44:33 EST
 
 <!-- sase:links:start -->
 
@@ -61,9 +61,27 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T23:39:58Z · bryanbugyi34@gmail.com] That copy task should have an approved plan by now.
+
+[2026-12-29T23:44:33Z · bob-cli-1as] Answer recorded on the Bob task and matched to the approved plan for bob-cli-1ap. Report registered as research:202612/duplicate_task_from_capture_panel.md. Checked the figures by eye and the round-trip counts with dry runs in a scratch vault; no code was changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1as: I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel. See “Add an option to the Obsidian copy panel that copie… [open]"]
+    n0["bob-cli-1as: I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel. See “Add an option to the Obsidian copy panel that copie… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.bob-cli-1as](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-1as/README.md) | [bob-cli-1as](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@a9138d9`](https://github.com/bobs-org/bob-cli--research/commit/a9138d9bd3e60226d5e2ab916ec3e0fa5daf21db) | docs(research): recommend a duplicate-task card for the capture panel | [bob-cli-1as](README.md) | 2026-12-29 18:46:32 EST |
