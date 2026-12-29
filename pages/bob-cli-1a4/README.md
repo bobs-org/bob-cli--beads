@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1a4
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1a4` · **Size:** large
 **Created:** 2026-12-29 10:35:33 EST
 
 ## Bob Task
@@ -51,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1a4: Fix Obsidian, so the `&lt;ctrl-enter&gt;` keymap always prompts with the \"took panel\" whenever we close a task that has an active task link! [open]"]
+    n0["bob-cli-1a4: Fix Obsidian, so the `&lt;ctrl-enter&gt;` keymap always prompts with the \"took panel\" whenever we close a task that has an active task link! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1a4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a4.md) | [bob-cli-1a4](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ae55d64`](https://github.com/bobs-org/bob-cli/commit/ae55d64a807f5770a8a5cf44200d23b43bd54c2d) | feat(capture): offer the Took card while a Pomodoro is running | [bob-cli-1a4](README.md) | 2026-12-29 15:15:19 EST |
