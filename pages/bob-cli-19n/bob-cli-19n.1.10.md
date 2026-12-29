@@ -28,7 +28,13 @@ footer: add the Bob Ledger Tools status bar item with its hover, click and refre
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@36f4009`](https://github.com/bobs-org/bob-plugins/commit/36f4009609479b56c0097ef4fda64147a4af2619) | feat(ledger-tools): show each machine's free agent room in the footer | [bob-cli-19n.1.10](bob-cli-19n.1.10.md) | 2026-12-28 23:46:18 EST |
 
 <!-- sase:referenced-by:start -->
 

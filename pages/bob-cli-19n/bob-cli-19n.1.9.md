@@ -27,7 +27,13 @@ mac_glance: widen the status item, draw one digit and gauge per machine, and kee
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.9.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.9.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@f197abb`](https://github.com/bobs-org/bob-mac-capture/commit/f197abb14ea1bafeb1fffa3ad253303ffce5ec09) | feat(menu): show each machine's free agent room beside the menu bar b | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 2026-12-29 03:28:26 EST |
 
 <!-- sase:referenced-by:start -->
 

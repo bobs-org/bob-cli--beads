@@ -23,7 +23,7 @@ capacity_file: add a publisher thread to the SASE scheduler that writes a small 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19n.1.6](bob-cli-19n.1.6.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19n.1.6](bob-cli-19n.1.6.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
