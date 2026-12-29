@@ -21,7 +21,7 @@ underlines: in bob-mac-capture, turn off macOS rewriting in the draft editor and
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19k.1.4](bob-cli-19k.1.4.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19k.1.4](bob-cli-19k.1.4.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
