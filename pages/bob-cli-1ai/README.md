@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1ai
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 14:59:02 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1ai` · **Size:** medium
+**Created:** 2026-12-29 14:59:02 EST · **Closed:** 2026-12-29 15:27:40 EST
 
 ## Bob Task
 
@@ -40,9 +40,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T20:27:40Z · bob-cli-1ai] Read all 32 feature beads agents filed 2026-12-22 to 2026-12-29, checked the leading ones against current code, plans and decisions, and timed the two speed proposals. Rendered and viewed both figures in the report. Report: research:202612/most_useful_agent_feature_beads.md, registered as file:explicit:613e283f28acd22335e54f24. Filed bob-cli-1aj for a vault sync loop found on the way.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ai: What are, in your opinion, the most useful feature task beads that have been proposed by agents over the last 7 days? End your analysis with a ranked list of f… [open]"]
+    n0["bob-cli-1ai: What are, in your opinion, the most useful feature task beads that have been proposed by agents over the last 7 days? End your analysis with a ranked list of f… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.bob-cli-1ai](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-1ai/README.md) | [bob-cli-1ai](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@41eb3d0`](https://github.com/bobs-org/bob-cli--research/commit/41eb3d0895b8867b464e0d0becccba3e6b885b93) | docs(research): rank the feature beads agents proposed this week | [bob-cli-1ai](README.md) | 2026-12-29 15:30:33 EST |
