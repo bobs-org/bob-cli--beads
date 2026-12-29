@@ -60,13 +60,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1a5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a5.md) | [bob-cli-1a5](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1a5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a5.md) | [bob-cli-1a5](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e0385b0`](https://github.com/bobs-org/bob-cli/commit/e0385b02103a3f344c7320e2f27af74977c42a50) | docs(memory): record that Obsidian's footer shows no capacity | [bob-cli-1a5](README.md) | 2026-12-29 16:52:22 EST |
+| bob-plugins | [`bob-plugins@ce76d03`](https://github.com/bobs-org/bob-plugins/commit/ce76d03b24f7cf0545c67d905df76afa3478aed5) | feat(ledger-tools): remove machine capacity from the status bar | [bob-cli-1a5](README.md) | 2026-12-29 16:53:07 EST |
 
 <!-- sase:referenced-by:start -->
 
