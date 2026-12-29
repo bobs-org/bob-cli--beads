@@ -21,6 +21,8 @@ gateway_route: add GET /api/v1/capacity to sase-core's gateway with its narrow a
 
 [2026-12-29T01:18:52Z · bob-cli-19n.1.4--1] GET /api/v1/capacity and --capacity-login/-C work, with tests, contract snapshot and README. Verified in sase-core: fmt-check, features, script-test and the full workspace test suite pass; clippy -D warnings passes for sase_gateway, sase_core_py and sase_macro_lsp with an empty CLIPPY_CONF_DIR. The wrapped "sase tool run check" did not pass: it stops in clippy on untouched sase_core files (see the follow-up note and bob-cli-11l). Smoke test of the real binary on a scratch home: allowed login 200 with no audit line; no login, two headers and a Funnel request each 401 with one audit line; missing file 503; the login is refused on /api/v1/agents.
 
+[2026-12-29T13:19:32Z · bob-cli-19n.1.4--2] PROPOSED FOLLOW-UP: Escalation fallback falsely fired ("escalation failed: gate follow-up never launched") after the custom-gate follow-up had already launched — In session bob-cli-19n.1.4, escalation successor bob-cli-19n.1.4--esc replaced withheld question staged_id=5a508362-ba08-4954-8f00-165e5ac69dc4 with custom gate custom-f9ee1f77-c01a-4d89-b9a9-8092c2342baa (answered 2026-12-28T22:27:46Z). Gate follow-up bob-cli-19n.1.4--1 launched at 2026-12-28T22:30:02Z (artifacts 20261228173002), landed c24b2d22 on gh:sase-org/sase-core, and closed bob-cli-19n.1.4 at 2026-12-29T01:18:52Z. Yet at 2026-12-28T22:31:27Z (after bob-cli-19n.1.4--1 had already started), 20261228155307/escalation_fallback.json (incident ee2ec97e-d110-480a-abd7-77bec4779910) surfaced the superseded withheld question as gate c758b410-2d6d-56c0-8e84-7ce9e4e6d246 (bob-cli-19n.1.4--gate-0), which stayed open after the bead closed and launched redundant turn bob-cli-19n.1.4--2 when answered at 2026-12-29T13:04:36Z.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.2](bob-cli-19n.1.2.md) ✓ · ⧖ 2026-12-28
@@ -38,8 +40,10 @@ gateway_route: add GET /api/v1/capacity to sase-core's gateway with its narrow a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-19n.1.4--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-19n.1.3][1] | Verify Contract A field names, types, and --capacity-login flag parity with gateway_route phase | 1 |
+| read-by | [agent:bob-cli-19n.1.4--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md
 
 <!-- sase:referenced-by:end -->

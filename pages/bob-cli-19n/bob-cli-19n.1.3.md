@@ -37,8 +37,10 @@ capacity_file: add a publisher thread to the SASE scheduler that writes a small 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-19n.1.4--1][1] | Align Contract A field shapes and flag usage with the publisher phase | 2 |
+| read-by | [agent:bob-cli-19n.1.3][1] | Verify no new notes or changes before recording follow-ups and closing | 5 |
+| read-by | [agent:bob-cli-19n.1.4--1][2] | Align Contract A field shapes and flag usage with the publisher phase | 2 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md
 
 <!-- sase:referenced-by:end -->
