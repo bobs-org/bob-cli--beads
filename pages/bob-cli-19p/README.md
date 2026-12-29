@@ -68,10 +68,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-19p](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19p.md) | [bob-cli-19p](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-19p](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19p.md) | [bob-cli-19p](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`24a0c6e`](https://github.com/bobs-org/bob-cli/commit/24a0c6e2bac7a19976c157cfffb36d20f4842359) | fix(capture): complete markers before an inline recipe | [bob-cli-19p](README.md) | 2026-12-29 10:29:58 EST |
+| bob-mac-capture | [`bob-mac-capture@3b0aba1`](https://github.com/bobs-org/bob-mac-capture/commit/3b0aba1d269a70bc5c664ca04a514f2da579a309) | test(capture): cover block ID and link menus before a recipe | [bob-cli-19p](README.md) | 2026-12-29 10:30:24 EST |
