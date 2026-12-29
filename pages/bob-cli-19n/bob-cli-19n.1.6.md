@@ -13,8 +13,8 @@ rollout: get the new SASE onto all three machines through gates, then commit the
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19n.1.3](bob-cli-19n.1.3.md) ◐ · ⧖ 2026-12-28
-- **Depends on:** [bob-cli-19n.1.4](bob-cli-19n.1.4.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19n.1.3](bob-cli-19n.1.3.md) ✓ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19n.1.4](bob-cli-19n.1.4.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

@@ -7,6 +7,18 @@
 **Created:** 2026-12-28 15:50:51 EST
 **Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/machine_capacity_glance.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Bryan can see at a glance how many more agents athena, apollo and the Mac can each start now, in the Mac menu bar, in the Obsidian footer, and in the menus where he picks a machine. A number that cannot be trusted never looks like room or like zero.
