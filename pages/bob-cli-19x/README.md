@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-19x
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19x` · **Size:** medium
 **Created:** 2026-12-28 20:08:07 EST
 
 <!-- sase:links:start -->
@@ -70,5 +70,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19x: I meant project/area note aliases defined via a frontmatter field. Wdyt about this? Is this a good idea? If so, are there any blockers I'm not aware of or majo… [open]"]
+    n0["bob-cli-19x: I meant project/area note aliases defined via a frontmatter field. Wdyt about this? Is this a good idea? If so, are there any blockers I'm not aware of or majo… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.bob-cli-19x](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-19x/README.md) | [bob-cli-19x](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@513d09d`](https://github.com/bobs-org/bob-cli--research/commit/513d09dda20f8bee0a89d6d24a55230a161bb2ee) | docs(research): draft report on area and project note aliases | [bob-cli-19x](README.md) | 2026-12-28 20:21:47 EST |
