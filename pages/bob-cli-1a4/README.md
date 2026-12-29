@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1a4
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1a4` · **Size:** large
-**Created:** 2026-12-29 10:35:33 EST
+**Created:** 2026-12-29 10:35:33 EST · **Closed:** 2026-12-29 15:18:51 EST
 
 ## Bob Task
 
@@ -42,6 +42,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/62/62521c904bb883bf8c5d64b2bc4220fc179d891f788126fd7a30843e50e54d82.png)
 
+[2026-12-29T20:18:51Z · bob-cli-1a4--code] Closed by explicit `sase stitch create -B close` after create_commit landed ae55d64a8 ("feat(capture): offer the Took card while a Pomodoro is running"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-1a4` if more work remains.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/62/62521c904bb883bf8c5d64b2bc4220fc179d891f788126fd7a30843e50e54d82.png) · image/png · 2880×1740 · 391.266 KiB
@@ -51,17 +53,30 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1a4: Fix Obsidian, so the `&lt;ctrl-enter&gt;` keymap always prompts with the \"took panel\" whenever we close a task that has an active task link! [in_progress]"]
+    n0["bob-cli-1a4: Fix Obsidian, so the `&lt;ctrl-enter&gt;` keymap always prompts with the \"took panel\" whenever we close a task that has an active task link! [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1a4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a4.md) | [bob-cli-1a4](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1a4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a4.md) | [bob-cli-1a4](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ae55d64`](https://github.com/bobs-org/bob-cli/commit/ae55d64a807f5770a8a5cf44200d23b43bd54c2d) | feat(capture): offer the Took card while a Pomodoro is running | [bob-cli-1a4](README.md) | 2026-12-29 15:15:19 EST |
+| bob-plugins | [`bob-plugins@ab42b02`](https://github.com/bobs-org/bob-plugins/commit/ab42b0270cd5536dca9ab1f809ac0fda94f61969) | feat(cycler): open the Took card while a Pomodoro is running | [bob-cli-1a4](README.md) | 2026-12-29 15:37:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1a4--code][1] | Confirm the state before returning and closing it | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a4.md
+
+<!-- sase:referenced-by:end -->
