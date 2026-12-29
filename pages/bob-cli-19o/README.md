@@ -48,7 +48,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["bob-cli-19o: I would like to rename the root file to life! [in_progress]"]
     n1["bob-cli-19o.1: Vault root: root.md becomes life.md, and config names the file [in_progress]"]
-    n2["bob-cli-19o.1.1: bob reads the vault root's file name from config [in_progress]"]
+    n2["bob-cli-19o.1.1: bob reads the vault root's file name from config [closed]"]
     n3["bob-cli-19o.1.2: The Obsidian plugins read the same key [closed]"]
     n4["bob-cli-19o.1.3: Rename the note, switch the config, and update memory [in_progress]"]
     n0 --> n1
@@ -64,8 +64,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-19o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.md) | [bob-cli-19o](README.md) | 0 |
-| [bbugyi200.apollo.bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.1/README.md) | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.1.md) | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.3/README.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | [bob-cli-19o.1](bob-cli-19o.1.md) | 0 |
 
@@ -73,4 +73,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@f1a5ad7`](https://github.com/bobs-org/bob-plugins/commit/f1a5ad710711f2d524bdd57dc3223570339e4a0b) | feat(vault-root): read vault.root\_file from config and relabel Root Card | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 2026-12-28 17:25:24 EST |
+| bob-cli | [`adea154`](https://github.com/bobs-org/bob-cli/commit/adea15469193ddec64289b8237d80e004b7e7cd9) | feat(vault): let config name the vault root note | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 2026-12-28 21:47:15 EST |

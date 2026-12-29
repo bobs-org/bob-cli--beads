@@ -13,7 +13,7 @@ cutover: wait for every host, move root.md to life.md, set `vault.root_file: lif
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19o.1.1](bob-cli-19o.1.1.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19o.1.1](bob-cli-19o.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19o.1.2](bob-cli-19o.1.2.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
