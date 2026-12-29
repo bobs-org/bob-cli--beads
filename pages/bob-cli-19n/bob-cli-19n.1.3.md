@@ -30,3 +30,15 @@ capacity_file: add a publisher thread to the SASE scheduler that writes a small 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-19n.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md) | [bob-cli-19n.1.3](bob-cli-19n.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19n.1.4--1][1] | Align Contract A field shapes and flag usage with the publisher phase | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md
+
+<!-- sase:referenced-by:end -->
