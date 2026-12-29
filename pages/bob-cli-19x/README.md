@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19x
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19x` · **Size:** medium
-**Created:** 2026-12-28 20:08:07 EST
+**Created:** 2026-12-28 20:08:07 EST · **Closed:** 2026-12-29 10:44:30 EST
 
 <!-- sase:links:start -->
 
@@ -68,18 +68,22 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T15:44:30Z · bob-cli-19x--final] Verified: reviewed both prior alias reports, background reports, and governing decisions; inspected bob-cli (24a0c6e2b) and sase-bob (54071b5) routing, visibility, capture, and vault-root source; ran read-only vault and bob agents requests checks plus scratch-vault capture (bob 0.10.0+353.g78fd7e2) and sase-bob routing/exposure/choose_note simulations. Both Mermaid figures rendered with mermaid-cli 12.0.0 under PDF config and visually inspected. Final report written to research:202612/area_project_note_aliases/area_project_note_aliases.md, registered as an artifact, and the answer recorded in Bob. No code, config, or memory was changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19x: I meant project/area note aliases defined via a frontmatter field. Wdyt about this? Is this a good idea? If so, are there any blockers I'm not aware of or majo… [in_progress]"]
+    n0["bob-cli-19x: I meant project/area note aliases defined via a frontmatter field. Wdyt about this? Is this a good idea? If so, are there any blockers I'm not aware of or majo… [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.kellys\_mbp.bob-cli-19x](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-19x/README.md) | [bob-cli-19x](README.md) | 2 |
+| [bbugyi200.kellys\_mbp.bob-cli-19x](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.kellys_mbp.bob-cli-19x.md) | [bob-cli-19x](README.md) | 3 |
 
 ## Commits
 
@@ -87,6 +91,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli--research | [`bob-cli--research@513d09d`](https://github.com/bobs-org/bob-cli--research/commit/513d09dda20f8bee0a89d6d24a55230a161bb2ee) | docs(research): draft report on area and project note aliases | [bob-cli-19x](README.md) | 2026-12-28 20:21:47 EST |
 | bob-cli--research | [`bob-cli--research@bfbc404`](https://github.com/bobs-org/bob-cli--research/commit/bfbc404594090d70cbc4bffedf50f06c6b4d0728) | docs(research): restore the second report on area and project note aliases | [bob-cli-19x](README.md) | 2026-12-29 10:35:38 EST |
+| bob-cli--research | [`bob-cli--research@ed308d8`](https://github.com/bobs-org/bob-cli--research/commit/ed308d8e199177c4990b07d5d3857ebbdb07ab3c) | docs(research): add final area and project note aliases report | [bob-cli-19x](README.md) | 2026-12-29 10:45:49 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -94,7 +99,7 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-19x][1] | Need the task scope | 1 |
+| read-by | [agent:bob-cli-19x][1] | Need the task scope | 3 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.kellys_mbp.bob-cli-19x.md
 
