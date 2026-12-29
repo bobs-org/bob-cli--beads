@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19n.1](bob-cli-19n.1.md) / bob-cli-19n.1.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.plan.md) · **Assignee:** `bob-cli-19n.1.8` · **Size:** medium
-**Created:** 2026-12-28 15:50:55 EST
+**Created:** 2026-12-28 15:50:55 EST · **Closed:** 2026-12-29 02:01:46 EST
 **Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
 
 ## Description
@@ -18,6 +18,8 @@ mac_store: decode bob's capacity JSON, refresh it at the right moments, add the 
 [2026-12-29T04:28:54Z · bob-cli-19n.1.8] PROPOSED FOLLOW-UP: two bob-mac-capture tests flake under host load — GateTests.test_sigint_after_push (Scripts/test_macos_ci_check.py, a 3.7 s gh timeout; failed once on apollo at load ~20, then 3/3 alone) and RefsReparentFetchingTests.testCapabilityProbesTheCatalogOnceAndRemembersSupport (first probe "unknown" once in the full suite on athena, then 5/5 alone). Neither touches the capacity change.
 
 [2026-12-29T05:20:32Z · bob-cli-19n.1.8--1] macOS gate run 52449145395 failed only on the known flake bob-cli-171 (CaptureRangeSelectionHostedTests.testShiftLeftExtendsRangeWithoutCollapse, line 55); +1 recorded there. Every MachineCapacity test passed on hosted macOS, as did build, lint, bundle, launch and install. The capacity-menu renders from CI look right in light and dark. No code changed; the gate is being run again on the same files.
+
+[2026-12-29T07:01:46Z · bob-cli-19n.1.8--3] Landed in bob-mac-capture as 0be6f3cfffa59871996e74754d89af55ab389cf1 (feat(menu): list each machine's free agent room in the status menu), on top of c3fe8f14. macOS CI run 52462838730 (push, attempt 1) passed on that exact SHA; Scripts/macos-ci-check --landed exited 0 (monitor ae975ffdd904). The pre-landing gate passed too (monitor 513f9bey9v93). No epic symbols were left for this phase.
 
 ## Dependencies
 
@@ -43,7 +45,9 @@ mac_store: decode bob's capacity JSON, refresh it at the right moments, add the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19n.1.10][1] | Align footer wording and API with sibling phases | 1 |
+| read-by | [agent:bob-cli-19n.1.8--2][2] | Confirm the phase scope and notes before landing the capacity menu | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md
 
 <!-- sase:referenced-by:end -->

@@ -97,7 +97,13 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e1c2fae`](https://github.com/bobs-org/bob-cli/commit/e1c2fae2352692d13fc96b682477f20af242dcb1) | feat(capture): show cached machine capacity in %sase: menu | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 2026-12-29 00:32:20 EST |
 
 <!-- sase:referenced-by:start -->
 

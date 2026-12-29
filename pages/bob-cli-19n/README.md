@@ -100,7 +100,7 @@ flowchart TD
     n8["bob-cli-19n.1.5: bob agents capacity asks all machines at once [closed]"]
     n9["bob-cli-19n.1.6: Turn it on for athena, apollo and the Mac [in_progress]"]
     n10["bob-cli-19n.1.7: The machine menu shows room [closed]"]
-    n11["bob-cli-19n.1.8: The Mac app reads capacity and lists it in its menu [in_progress]"]
+    n11["bob-cli-19n.1.8: The Mac app reads capacity and lists it in its menu [closed]"]
     n12["bob-cli-19n.1.9: Digits and gauges beside the menu bar b [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -137,9 +137,9 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19n.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.4.md) | [bob-cli-19n.1.4](bob-cli-19n.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19n.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.6/README.md) | [bob-cli-19n.1.6](bob-cli-19n.1.6.md) | 0 |
-| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.9/README.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.9.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 0 |
 
 ## Commits
@@ -147,7 +147,9 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`da31297`](https://github.com/bobs-org/bob-cli/commit/da31297bd2604c64c566f74179a6f9f8197d28e6) | feat(agents): add bob agents capacity command, shared cache, and docs | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 2026-12-28 22:38:47 EST |
+| bob-cli | [`e1c2fae`](https://github.com/bobs-org/bob-cli/commit/e1c2fae2352692d13fc96b682477f20af242dcb1) | feat(capture): show cached machine capacity in %sase: menu | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 2026-12-29 00:32:20 EST |
 | bob-mac-capture | [`bob-mac-capture@0be6f3c`](https://github.com/bobs-org/bob-mac-capture/commit/0be6f3cfffa59871996e74754d89af55ab389cf1) | feat(menu): list each machine's free agent room in the status menu | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 2026-12-29 01:15:24 EST |
+| bob-mac-capture | [`bob-mac-capture@f197abb`](https://github.com/bobs-org/bob-mac-capture/commit/f197abb14ea1bafeb1fffa3ad253303ffce5ec09) | feat(menu): show each machine's free agent room beside the menu bar b | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 2026-12-29 03:28:26 EST |
 
 <!-- sase:referenced-by:start -->
 
