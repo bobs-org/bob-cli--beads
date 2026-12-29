@@ -28,7 +28,13 @@ mac_store: decode bob's capacity JSON, refresh it at the right moments, add the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@0be6f3c`](https://github.com/bobs-org/bob-mac-capture/commit/0be6f3cfffa59871996e74754d89af55ab389cf1) | feat(menu): list each machine's free agent room in the status menu | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 2026-12-29 01:15:24 EST |
 
 <!-- sase:referenced-by:start -->
 

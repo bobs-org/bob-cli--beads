@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19n.1](bob-cli-19n.1.md) / bob-cli-19n.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.plan.md) · **Assignee:** `bob-cli-19n.1.7` · **Size:** small
-**Created:** 2026-12-28 15:50:54 EST
+**Created:** 2026-12-28 15:50:54 EST · **Closed:** 2026-12-29 00:33:01 EST
 **Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
 
 ## Description
@@ -87,6 +87,8 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 
 [2026-12-29T05:30:47Z · bob-cli-19n.1.7--1] Canonical `just check` passed (exit 0, verdict: pass, KNOWN 0, FLAKY 0, elapsed 13m 45s; tool run `eb0784b73cb67f4958f06ace670c1b19`, monitor `4pxmmhndzb6x`) on the exact verified tree (HEAD `da31297bd2604c64c566f74179a6f9f8197d28e6`, all 8 modified files unchanged). Prepared host completion withheld auto-landing only because `bob-cli`'s `check` tool produces no stage evidence for default required stages (`formatting`, `ruff`, `mypy`, `validation`, `scoped_tests`); submitting final declaration directly with `bead_action: "close"`.
 
+[2026-12-29T05:33:01Z · bob-cli-19n.1.7--1] Closed by explicit `sase stitch create -B close` after create_commit landed e1c2fae23 ("feat(capture): show cached machine capacity in %sase: menu"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-19n.1.7` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
@@ -95,13 +97,7 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`e1c2fae`](https://github.com/bobs-org/bob-cli/commit/e1c2fae2352692d13fc96b682477f20af242dcb1) | feat(capture): show cached machine capacity in %sase: menu | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 2026-12-29 00:32:20 EST |
+| [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -110,7 +106,9 @@ Sequential `scripts/dev/bench_capture -w 2 -r 20` (warm cache): `complete-machin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19n.1.10][1] | Align footer wording and API with sibling phases | 1 |
+| read-by | [agent:bob-cli-19n.1.7--1][2] | Verify bead state and notes before closing and submitting final declaration | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md
 
 <!-- sase:referenced-by:end -->
