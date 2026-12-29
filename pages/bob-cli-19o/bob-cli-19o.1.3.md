@@ -20,4 +20,10 @@ cutover: wait for every host, move root.md to life.md, set `vault.root_file: lif
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.3/README.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@370c177`](https://github.com/bbugyi200/dotfiles/commit/370c177a2be54643f006c9ac427e93f404aab563) | feat(bob): configure vault.root\_file as life | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2026-12-29 06:46:06 EST |

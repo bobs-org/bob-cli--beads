@@ -25,7 +25,13 @@ plugins-name: replace the hard-coded root.md in bob-ledger-tools and bob-navigat
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@f1a5ad7`](https://github.com/bobs-org/bob-plugins/commit/f1a5ad710711f2d524bdd57dc3223570339e4a0b) | feat(vault-root): read vault.root\_file from config and relabel Root Card | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 2026-12-28 17:25:24 EST |
 
 <!-- sase:referenced-by:start -->
 

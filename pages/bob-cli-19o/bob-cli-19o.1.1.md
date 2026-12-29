@@ -69,8 +69,10 @@ cli-name: resolve `vault.root_file` in bob-cli, key three caches by the name, re
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-19o.1.2][1] | Need phase 1 status and verification notes to align with phase 2 | 1 |
+| read-by | [agent:bob-cli-19o.1.1--2][1] | Inspect existing notes and details on bob-cli-19o.1.1 before recording HANDOFF note | 1 |
+| read-by | [agent:bob-cli-19o.1.2][2] | Need phase 1 status and verification notes to align with phase 2 | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.1.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md
 
 <!-- sase:referenced-by:end -->
