@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19k
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19k.plan` · **Size:** large
-**Created:** 2026-12-28 10:50:57 EST
+**Created:** 2026-12-28 10:50:57 EST · **Closed:** 2026-12-29 01:25:21 EST
 
 <!-- sase:links:start -->
 
@@ -64,14 +64,14 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19k: Implement spellcheck for the capture panel! [in_progress]"]
-    n1["bob-cli-19k.1: Quiet spellcheck for the capture panel [in_progress]"]
+    n0["bob-cli-19k: Implement spellcheck for the capture panel! [closed]"]
+    n1["bob-cli-19k.1: Quiet spellcheck for the capture panel [closed]"]
     n2["bob-cli-19k.1.1: Drafts stay as typed, and editor underlines really show [closed]"]
     n3["bob-cli-19k.1.2: bob lists the words worth checking [closed]"]
     n4["bob-cli-19k.1.3: bob lists the words your vault already uses [closed]"]
     n5["bob-cli-19k.1.4: Red dots, the status hint, and the setting [closed]"]
     n6["bob-cli-19k.1.5: The Command-semicolon strip, fixes, and Learn [closed]"]
-    n7["bob-cli-19k.1.6: Right-click always offers the fixes [in_progress]"]
+    n7["bob-cli-19k.1.6: Right-click always offers the fixes [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -97,7 +97,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-19k.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.4.md) | [bob-cli-19k.1.4](bob-cli-19k.1.4.md) | 1 |
 | [bbugyi200.athena.bob-cli-19k.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.5.md) | [bob-cli-19k.1.5](bob-cli-19k.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-19k.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.6.md) | [bob-cli-19k.1.6](bob-cli-19k.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-19k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.land/README.md) | [bob-cli-19k.1](bob-cli-19k.1.md) | 0 |
+| [bbugyi200.athena.bob-cli-19k.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-19k.1.land/README.md) | [bob-cli-19k.1](bob-cli-19k.1.md) | 1 |
 
 ## Commits
 
@@ -109,6 +109,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@68a854b`](https://github.com/bobs-org/bob-mac-capture/commit/68a854b6403b01339119ea90de22073f18c72b89) | feat(capture): mark likely typos in the draft with red dots | [bob-cli-19k.1.4](bob-cli-19k.1.4.md) | 2026-12-28 17:06:51 EST |
 | bob-mac-capture | [`bob-mac-capture@b155956`](https://github.com/bobs-org/bob-mac-capture/commit/b155956ae2489805cc36564279bb45f323642d57) | feat(capture): fix typos from a Command-semicolon strip | [bob-cli-19k.1.5](bob-cli-19k.1.5.md) | 2026-12-28 20:53:01 EST |
 | bob-mac-capture | [`bob-mac-capture@c3fe8f1`](https://github.com/bobs-org/bob-mac-capture/commit/c3fe8f1403ba6940c07f9a0fa93487e0754b9b34) | feat(capture): offer spelling fixes and Learn on right-click | [bob-cli-19k.1.6](bob-cli-19k.1.6.md) | 2026-12-29 00:45:35 EST |
+| bob-cli--plans | [`bob-cli--plans@9711e72`](https://github.com/bobs-org/bob-cli--plans/commit/9711e7252ad9101d6ad5f6b47ef8a6492d4ba19d) | chore(plans): mark the capture panel spellcheck epic done | [bob-cli-19k.1](bob-cli-19k.1.md) | 2026-12-29 01:26:14 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19k.1](bob-cli-19k.1.md) / bob-cli-19k.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.bob-cli-19k.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.plan.md) · **Assignee:** `bob-cli-19k.1.6` · **Size:** small
-**Created:** 2026-12-28 11:37:01 EST
+**Created:** 2026-12-28 11:37:01 EST · **Closed:** 2026-12-29 01:12:37 EST
 **Plan:** [202612/capture\_panel\_spellcheck.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_spellcheck.md)
 
 ## Description
@@ -25,6 +25,8 @@ menu: in bob-mac-capture, make a right-click on a marked word offer the same fix
 
 [2026-12-29T05:43:53Z · bob-cli-19k.1.6--3] Pre-landing macOS CI passed on bob-mac-capture: run 52449613788 (https://github.com/bobs-org/bob-mac-capture/actions/runs/52449613788) — scripts passed (199 tests, 0 failures); macos passed: Build, Test (1/2) (1,127 tests, 0 failures), Test (2/2) (6,687 tests, 0 failures, 2 skipped, including all 10 CaptureSpellingMenuHostedTests), Compare shards (all 7,814 discovered tests ran exactly once), Combine/Upload render fixtures, Lint Swift formatting, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall. Confirmed bob-mac-capture working tree has only the 8 intended phase menu files (6 modified, 2 new) and bob-cli is clean. Staging Scripts/macos-ci-check --landed and submitting /sase_final to land bob-mac-capture (keeping bob-cli-19k.1.6 open until --landed confirms).
 
+[2026-12-29T06:12:37Z · bob-cli-19k.1.6--4] Verified landed macOS CI for phase menu in bob-mac-capture: commit c3fe8f1403ba6940c07f9a0fa93487e0754b9b34 ('feat(capture): offer spelling fixes and Learn on right-click', tree d29b0bccb8bfd06305cfd7eca14f642bcd7be44e) is pushed on origin/master. Scripts/macos-ci-check --landed exited 0 in 7s (monitor ndt4v060t0me), matching verified green pre-landing CI run 52449613788 (https://github.com/bobs-org/bob-mac-capture/actions/runs/52449613788, snapshot 558d4f15a420df649ceb97c42c30ef2bef37f1c9, identical tree d29b0bccb8bfd06305cfd7eca14f642bcd7be44e): scripts passed (199 tests, 0 failures); macos passed Build, Test (1/2) (1,127 tests, 0 failures), Test (2/2) (6,687 tests, 0 failures, 2 skipped, including all 10 CaptureSpellingMenuHostedTests), Compare shards (7,814/7,814), Combine/Upload render fixtures, Lint Swift formatting, Bundle, Verify plist and signature, Launch smoke test, and Install and reinstall. Master push run 52458934494 is also in progress (scripts, Build, and Test 1/2 already green). Ran 'sase bead epic-symbols bob-cli-19k.1.6' (no --epic-symbol entries).
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19k.1.5](bob-cli-19k.1.5.md) ✓ · ⧖ 2026-12-28
@@ -40,3 +42,15 @@ menu: in bob-mac-capture, make a right-click on a marked word offer the same fix
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@c3fe8f1`](https://github.com/bobs-org/bob-mac-capture/commit/c3fe8f1403ba6940c07f9a0fa93487e0754b9b34) | feat(capture): offer spelling fixes and Learn on right-click | [bob-cli-19k.1.6](bob-cli-19k.1.6.md) | 2026-12-29 00:45:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19k.1.6--3][1] | Inspect phase menu bead before recording green macOS CI and landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19k.1.6.md
+
+<!-- sase:referenced-by:end -->
