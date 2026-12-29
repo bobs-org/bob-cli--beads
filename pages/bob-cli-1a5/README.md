@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1a5
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 10:39:00 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1a5` · **Size:** large
+**Created:** 2026-12-29 10:39:00 EST · **Closed:** 2026-12-29 16:50:49 EST
 
 ## Bob Task
 
@@ -42,6 +42,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/c8/c8e2cca35f5ca27d15392b193a81ecbf4c464a38c83d00fb11b50ce86563d880.png)
 
+[2026-12-29T21:50:49Z · bob-cli-1a5--1] Removed the capacity item, its hover text, its panel and the 'Show machine capacity' command from Bob Ledger Tools 1.235.0, and deployed it to the vault on apollo (vault files match the build). The Task Card still shows the count; bob is asked only while its Agent stage is open. Verified: real Obsidian on athena (footer 1400 to 480 px, 7/7; every Task Card group), run before merging bob-cli-1a4's Took card change. After that merge: 15,632 plugin unit tests on athena with 3 failures, all from its Node 20 lacking Promise.withResolvers, and those files pass on apollo's Node 24; validate, build:check and docs:check pass; full bob-cli check green (tool run 08beb5a3a7a4). Decision capacity-stays-out-of-the-footer recorded. Follow-ups: bob-cli-1ah, bob-cli-1an.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/c8/c8e2cca35f5ca27d15392b193a81ecbf4c464a38c83d00fb11b50ce86563d880.png) · image/png · 2880×1740 · 576.314 KiB
@@ -51,5 +53,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1a5: Get rid of recently added capacity footer in Obsidian! [open]"]
+    n0["bob-cli-1a5: Get rid of recently added capacity footer in Obsidian! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1a5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1a5.md) | [bob-cli-1a5](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e0385b0`](https://github.com/bobs-org/bob-cli/commit/e0385b02103a3f344c7320e2f27af74977c42a50) | docs(memory): record that Obsidian's footer shows no capacity | [bob-cli-1a5](README.md) | 2026-12-29 16:52:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ai][1] | Demand signal for ranking feature beads | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ai/README.md
+
+<!-- sase:referenced-by:end -->
