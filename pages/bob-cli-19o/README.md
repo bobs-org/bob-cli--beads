@@ -66,7 +66,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19o](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.md) | [bob-cli-19o](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.1.md) | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2 |
 | [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | [bob-cli-19o.1](bob-cli-19o.1.md) | 0 |
 
 ## Commits
@@ -76,3 +76,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@f1a5ad7`](https://github.com/bobs-org/bob-plugins/commit/f1a5ad710711f2d524bdd57dc3223570339e4a0b) | feat(vault-root): read vault.root\_file from config and relabel Root Card | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 2026-12-28 17:25:24 EST |
 | bob-cli | [`adea154`](https://github.com/bobs-org/bob-cli/commit/adea15469193ddec64289b8237d80e004b7e7cd9) | feat(vault): let config name the vault root note | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 2026-12-28 21:47:15 EST |
 | chezmoi | [`chezmoi@370c177`](https://github.com/bbugyi200/dotfiles/commit/370c177a2be54643f006c9ac427e93f404aab563) | feat(bob): configure vault.root\_file as life | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2026-12-29 06:46:06 EST |
+| bob-cli | [`4da17ba`](https://github.com/bobs-org/bob-cli/commit/4da17bae1583506a5a7a4e8e0aa010af6795c244) | docs(memory): record configurable vault root and update glossary | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2026-12-29 07:08:36 EST |
