@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-19u][1] | bob-cli-19x — inspired by → bob-cli-19u · The idea came from the other task; neither one waits on the other. |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19u/README.md
 
 <!-- sase:links:end -->
@@ -77,10 +79,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.kellys\_mbp.bob-cli-19x](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-19x/README.md) | [bob-cli-19x](README.md) | 1 |
+| [bbugyi200.kellys\_mbp.bob-cli-19x](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.kellys_mbp.bob-cli-19x/README.md) | [bob-cli-19x](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli--research | [`bob-cli--research@513d09d`](https://github.com/bobs-org/bob-cli--research/commit/513d09dda20f8bee0a89d6d24a55230a161bb2ee) | docs(research): draft report on area and project note aliases | [bob-cli-19x](README.md) | 2026-12-28 20:21:47 EST |
+| bob-cli--research | [`bob-cli--research@bfbc404`](https://github.com/bobs-org/bob-cli--research/commit/bfbc404594090d70cbc4bffedf50f06c6b4d0728) | docs(research): restore the second report on area and project note aliases | [bob-cli-19x](README.md) | 2026-12-29 10:35:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19x][1] | Need the task scope | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.kellys_mbp.bob-cli-19x.md
+
+<!-- sase:referenced-by:end -->
