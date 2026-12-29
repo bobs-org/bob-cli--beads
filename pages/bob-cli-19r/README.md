@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-19r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19r` · **Size:** large
 **Created:** 2026-12-28 17:33:51 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-19y][1] | The pasted warnings that showed this printer bug; bob-cli-19r fixes the notes, not the printer |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19y/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +61,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19r: Fix these warnings! [open]"]
+    n0["bob-cli-19r: Fix these warnings! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19r](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19r.md) | [bob-cli-19r](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c3655a3`](https://github.com/bobs-org/bob-cli/commit/c3655a3f2c7f102e52114d7da88855a6623973a9) | docs(memory): fix unresolved link warnings in decision records | [bob-cli-19r](README.md) | 2026-12-29 07:32:54 EST |
