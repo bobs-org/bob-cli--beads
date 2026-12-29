@@ -24,7 +24,7 @@ marks: in bob-mac-capture, check bob's words with the macOS spell checker, apply
 - **Depends on:** [bob-cli-19k.1.1](bob-cli-19k.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19k.1.2](bob-cli-19k.1.2.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19k.1.3](bob-cli-19k.1.3.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [bob-cli-19k.1.5](bob-cli-19k.1.5.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19k.1.5](bob-cli-19k.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
