@@ -46,13 +46,14 @@ Declined as new because they were already tracked, +1 added: jn, ve (19n.1.3), 1
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f5c0020`](https://github.com/bobs-org/bob-cli/commit/f5c002069e5f42433210911d862521e9d9e615d2) | docs(memory): record what the capacity glance shows and where bob reads it | [bob-cli-19n.1](bob-cli-19n.1.md) | 2026-12-29 12:02:53 EST |
+| bob-cli--plans | [`bob-cli--plans@44c49e3`](https://github.com/bobs-org/bob-cli--plans/commit/44c49e3ba85feedd909edbbc148bbb32ea09e53e) | docs(plans): mark the machine capacity glance plan done | [bob-cli-19n.1](bob-cli-19n.1.md) | 2026-12-29 12:03:31 EST |
 
 <!-- sase:referenced-by:start -->
 

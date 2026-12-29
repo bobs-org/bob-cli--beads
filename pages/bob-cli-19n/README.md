@@ -140,7 +140,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19n.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) | [bob-cli-19n.1.7](bob-cli-19n.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19n.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.9.md) | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19n.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.land/README.md) | [bob-cli-19n.1](bob-cli-19n.1.md) | 2 |
 
 ## Commits
 
@@ -155,6 +155,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@f197abb`](https://github.com/bobs-org/bob-mac-capture/commit/f197abb14ea1bafeb1fffa3ad253303ffce5ec09) | feat(menu): show each machine's free agent room beside the menu bar b | [bob-cli-19n.1.9](bob-cli-19n.1.9.md) | 2026-12-29 03:28:26 EST |
 | chezmoi | [`chezmoi@0bad1e9`](https://github.com/bbugyi200/dotfiles/commit/0bad1e9cd592e4a4afd22dd7d01bd374cbce9140) | feat(sase): allow owner Tailscale login for gateway capacity route | [bob-cli-19n.1.6](bob-cli-19n.1.6.md) | 2026-12-29 08:53:02 EST |
 | bob-cli | [`f5c0020`](https://github.com/bobs-org/bob-cli/commit/f5c002069e5f42433210911d862521e9d9e615d2) | docs(memory): record what the capacity glance shows and where bob reads it | [bob-cli-19n.1](bob-cli-19n.1.md) | 2026-12-29 12:02:53 EST |
+| bob-cli--plans | [`bob-cli--plans@44c49e3`](https://github.com/bobs-org/bob-cli--plans/commit/44c49e3ba85feedd909edbbc148bbb32ea09e53e) | docs(plans): mark the machine capacity glance plan done | [bob-cli-19n.1](bob-cli-19n.1.md) | 2026-12-29 12:03:31 EST |
 
 <!-- sase:referenced-by:start -->
 
