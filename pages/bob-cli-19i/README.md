@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19i
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19i` · **Size:** large
-**Created:** 2026-12-28 10:17:21 EST
+**Created:** 2026-12-28 10:17:21 EST · **Closed:** 2026-12-29 00:24:14 EST
 
 ## Bob Task
 
@@ -43,13 +43,13 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19i: Add new REF group to GTD morning review! [in_progress]"]
-    n1["bob-cli-19i.1: Walk reading tasks in their own REF group, right after REVIEW [in_progress]"]
+    n0["bob-cli-19i: Add new REF group to GTD morning review! [closed]"]
+    n1["bob-cli-19i.1: Walk reading tasks in their own REF group, right after REVIEW [closed]"]
     n2["bob-cli-19i.1.1: REF walk group in bob [closed]"]
     n3["bob-cli-19i.1.2: The walk keys understand REF and pass reports about to close [closed]"]
     n4["bob-cli-19i.1.3: Bob Mac Capture paints the REF mark [closed]"]
     n5["bob-cli-19i.1.4: Ledger Tools builds and shows the REF group [closed]"]
-    n6["bob-cli-19i.1.5: Check the live queue and record the decision [in_progress]"]
+    n6["bob-cli-19i.1.5: Check the live queue and record the decision [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -74,7 +74,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19i.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19i.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md) | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-19i.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.5.md) | [bob-cli-19i.1.5](bob-cli-19i.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 1 |
 
 ## Commits
 
@@ -86,6 +86,7 @@ flowchart TD
 | bob-cli | [`512bc9b`](https://github.com/bobs-org/bob-cli/commit/512bc9be93ba002302505f04ec4e3610a5ee58c7) | docs(freshness): describe the REF group in Obsidian | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2026-12-28 15:55:58 EST |
 | bob-plugins | [`bob-plugins@c14997c`](https://github.com/bobs-org/bob-plugins/commit/c14997c0e8f1f2c9de6ba6d18c1c5286e2f04990) | feat(ledger-tools): walk due reading tasks in a REF group after REVIEW | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2026-12-28 15:56:55 EST |
 | bob-cli | [`676f540`](https://github.com/bobs-org/bob-cli/commit/676f5406788660f41c4dd978606e961160b023ec) | docs(memory): record the REF walk group and update review glossary entries | [bob-cli-19i.1.5](bob-cli-19i.1.5.md) | 2026-12-28 16:30:44 EST |
+| bob-plugins | [`bob-plugins@d484d06`](https://github.com/bobs-org/bob-plugins/commit/d484d06f478a54ea865b77171f0a89c68b9a7a7d) | docs(navigation): name REF in the last two lists of review groups | [bob-cli-19i.1](bob-cli-19i.1.md) | 2026-12-29 00:29:54 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -19,7 +19,7 @@ mac: give the ref tier its color in the idle agenda's s mark, with tests and a v
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19i.1.5](bob-cli-19i.1.5.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19i.1.5](bob-cli-19i.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
