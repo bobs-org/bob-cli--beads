@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-19p
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19p` · **Size:** large
 **Created:** 2026-12-28 16:22:33 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:bob-cli-1a2][1] | Found while fixing marker completion before inline recipes |
+
+[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1a2/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +61,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19p: Fix block ID and task completion for links in the capture panel! [open]"]
+    n0["bob-cli-19p: Fix block ID and task completion for links in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-19p](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-19p.md) | [bob-cli-19p](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`24a0c6e`](https://github.com/bobs-org/bob-cli/commit/24a0c6e2bac7a19976c157cfffb36d20f4842359) | fix(capture): complete markers before an inline recipe | [bob-cli-19p](README.md) | 2026-12-29 10:29:58 EST |
