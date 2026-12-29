@@ -13,7 +13,7 @@ picker: add the free count to the rows of the %sase: machine menu from bob's cac
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

@@ -11,13 +11,19 @@
 
 mac_store: decode bob's capacity JSON, refresh it at the right moments, add the menu rows and the setting that turns it off.
 
+## Notes
+
+[2026-12-29T04:28:45Z · bob-cli-19n.1.8] mac_store implemented in bob-mac-capture (uncommitted until macOS CI passes). MachineCapacity.swift decodes Contract B; MachineCapacityStore refreshes (launch, panel, wake, unlock, Recheck, 60 s poll; only the menu passes -r) and expires each row at stale_at by itself; MachineCapacityMenu draws the rows (custom views, tag capacityRowTag, below both warnings); Settings > Agents toggle machineCapacityInMenuBar. For mac_glance: subscribe to MachineCapacityStore.$rows (face.glance/fill/tone, hue, spoken(at:)), CaptureEditorPalette.taskTagInk gives the NSColor. Fixtures in Tests/Fixtures/capacity are real bob output. Verified: 10/10 core capacity tests and the portable suite on athena apart from one load flake, all four targets type-check on the Mac, rows rendered on the Mac in light and dark and looked at, docs-check all gates passed on athena.
+
+[2026-12-29T04:28:54Z · bob-cli-19n.1.8] PROPOSED FOLLOW-UP: two bob-mac-capture tests flake under host load — GateTests.test_sigint_after_push (Scripts/test_macos_ci_check.py, a 3.7 s gh timeout; failed once on apollo at load ~20, then 3/3 alone) and RefsReparentFetchingTests.testCapabilityProbesTheCatalogOnceAndRemembersSupport (first probe "unknown" once in the full suite on athena, then 5/5 alone). Neither touches the capacity change.
+
 ## Dependencies
 
-- **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19n.1.9](bob-cli-19n.1.9.md) ◐ · ⧖ 2026-12-28
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19n.1.8/README.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19n.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) | [bob-cli-19n.1.8](bob-cli-19n.1.8.md) | 0 |

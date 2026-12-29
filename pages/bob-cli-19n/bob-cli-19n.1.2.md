@@ -54,7 +54,7 @@ Teardown & baseline verification:
 ## Dependencies
 
 - **Blocks:** [bob-cli-19n.1.4](bob-cli-19n.1.4.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19n.1.5](bob-cli-19n.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

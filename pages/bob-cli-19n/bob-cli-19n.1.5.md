@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19n.1](bob-cli-19n.1.md) / bob-cli-19n.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19n.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.plan.md) · **Assignee:** `bob-cli-19n.1.5` · **Size:** medium
-**Created:** 2026-12-28 15:50:53 EST
+**Created:** 2026-12-28 15:50:53 EST · **Closed:** 2026-12-28 22:39:35 EST
 **Plan:** [202612/machine\_capacity\_glance.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/machine_capacity_glance.md)
 
 ## Description
@@ -23,9 +23,11 @@ bob_command: add the bob agents capacity command, its shared cache, its JSON for
 - Latency: dead-machine -r refresh = 2029-2087 ms (< 2.5s budget) with live rows accurate; warm-cache unoptimized 466 MB debug/bob agents capacity -f json = 20.9 ms min / 25.1 ms median vs 16.3-20.6 ms debug --version baseline (~4.5 ms command work; installed release bob --version = 5.9 ms, placing release warm-cache latency around ~10 ms, < 20 ms budget).
 - Handoff: staged prepared host completion monitor for canonical just check to commit and close bob-cli-19n.1.5 automatically on green.
 
+[2026-12-29T03:39:35Z · bob-cli-19n.1.5--4] Closed by explicit `sase stitch create -B close` after create_commit landed da31297bd ("feat(agents): add bob agents capacity command, shared cache, and docs"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-19n.1.5` if more work remains.
+
 ## Dependencies
 
-- **Blocks:** [bob-cli-19n.1.10](bob-cli-19n.1.10.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19n.1.10](bob-cli-19n.1.10.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [bob-cli-19n.1.2](bob-cli-19n.1.2.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19n.1.7](bob-cli-19n.1.7.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [bob-cli-19n.1.8](bob-cli-19n.1.8.md) ◐ · ⧖ 2026-12-28
@@ -41,3 +43,15 @@ bob_command: add the bob agents capacity command, its shared cache, its JSON for
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`da31297`](https://github.com/bobs-org/bob-cli/commit/da31297bd2604c64c566f74179a6f9f8197d28e6) | feat(agents): add bob agents capacity command, shared cache, and docs | [bob-cli-19n.1.5](bob-cli-19n.1.5.md) | 2026-12-28 22:38:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-19n.1.5--4][1] | Verify bead scope and requirements before final submission | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19n.1.5.md
+
+<!-- sase:referenced-by:end -->

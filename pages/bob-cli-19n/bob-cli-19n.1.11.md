@@ -13,7 +13,7 @@ task_card: show the free count beside the machine in the Task Card's Agent stage
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-19n.1.10](bob-cli-19n.1.10.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [bob-cli-19n.1.10](bob-cli-19n.1.10.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
