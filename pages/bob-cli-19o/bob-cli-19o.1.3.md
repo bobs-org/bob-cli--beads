@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-19o.1](bob-cli-19o.1.md) / bob-cli-19o.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-19o--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.md) · **Assignee:** `bob-cli-19o.1.3` · **Size:** medium
-**Created:** 2026-12-28 16:18:16 EST
+**Created:** 2026-12-28 16:18:16 EST · **Closed:** 2026-12-29 07:09:09 EST
 **Plan:** [202612/vault\_root\_named\_life.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_named_life.md)
 
 ## Description
@@ -43,6 +43,8 @@ cutover: wait for every host, move root.md to life.md, set `vault.root_file: lif
    - Updated ONLY the 8 authorized glossary strands (root-card with alias "vault root", AREAS row, stem kicker; root-note, root-album with 🌳 <STEM> badge, area-note, album-note, property-card, cabinet with AREAS row, period-note) and 5 authorized decision strands (new vault-root-file-is-configured + superseded-in-part on vault-root-is-path-canonical, areas-hang-from-the-vault-root, root-albums-hang-from-vault-root preserving question-answers-file-under-their-root, and route-scopes-cover-task-homes).
    - Ran sase memory init (0 new warnings), bob-docs gen (updated docs/reference/glossary.md and docs/develop/decisions.md), sase bead epic-symbols bob-cli-19o.1.3 (none), and BOB_BIN=$(which bob) just docs-check: all implemented gates passed (lint 0 errors, drift clean, Zensical strict build 0 issues, 332 published URLs, 127,961 lychee offline links 0 errors, 322 edit links, search smoke, tutorial, media byte-stable, 449/449 pytest passed, 1 font-group skipped).
 
+[2026-12-29T12:09:09Z · bob-cli-19o.1.3--4] Closed by explicit `sase stitch create -B close` after create_commit landed 4da17bae1 ("docs(memory): record configurable vault root and update glossary"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-19o.1.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-19o.1.1](bob-cli-19o.1.1.md) ✓ · ⧖ 2026-12-28
@@ -68,6 +70,7 @@ cutover: wait for every host, move root.md to life.md, set `vault.root_file: lif
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19o.1.3--3][1] | Need exact cutover steps 4-7, rollback plan, and notes | 1 |
+| read-by | [agent:bob-cli-19o.1.3--4][1] | Check existing notes before recording cutover verification summary | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md
 

@@ -49,7 +49,7 @@ cli-name: resolve `vault.root_file` in bob-cli, key three caches by the name, re
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-19o.1.3](bob-cli-19o.1.3.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [bob-cli-19o.1.3](bob-cli-19o.1.3.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
@@ -71,8 +71,10 @@ cli-name: resolve `vault.root_file` in bob-cli, key three caches by the name, re
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-19o.1.1--2][1] | Inspect existing notes and details on bob-cli-19o.1.1 before recording HANDOFF note | 1 |
 | read-by | [agent:bob-cli-19o.1.2][2] | Need phase 1 status and verification notes to align with phase 2 | 1 |
+| read-by | [agent:bob-cli-19o.1.3--4][3] | Get landed cli-name commit SHA for decision record citations | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.1.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md
 
 <!-- sase:referenced-by:end -->

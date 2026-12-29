@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-19o
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-19o` · **Size:** large
-**Created:** 2026-12-28 15:30:27 EST
+**Created:** 2026-12-28 15:30:27 EST · **Closed:** 2026-12-29 07:16:48 EST
 
 ## Bob Task
 
@@ -46,11 +46,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-19o: I would like to rename the root file to life! [in_progress]"]
-    n1["bob-cli-19o.1: Vault root: root.md becomes life.md, and config names the file [in_progress]"]
+    n0["bob-cli-19o: I would like to rename the root file to life! [closed]"]
+    n1["bob-cli-19o.1: Vault root: root.md becomes life.md, and config names the file [closed]"]
     n2["bob-cli-19o.1.1: bob reads the vault root's file name from config [closed]"]
     n3["bob-cli-19o.1.2: The Obsidian plugins read the same key [closed]"]
-    n4["bob-cli-19o.1.3: Rename the note, switch the config, and update memory [in_progress]"]
+    n4["bob-cli-19o.1.3: Rename the note, switch the config, and update memory [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -67,7 +67,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.1.md) | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19o.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | [bob-cli-19o.1.2](bob-cli-19o.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md) | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2 |
-| [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | [bob-cli-19o.1](bob-cli-19o.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | [bob-cli-19o.1](bob-cli-19o.1.md) | 1 |
 
 ## Commits
 
@@ -77,3 +77,4 @@ flowchart TD
 | bob-cli | [`adea154`](https://github.com/bobs-org/bob-cli/commit/adea15469193ddec64289b8237d80e004b7e7cd9) | feat(vault): let config name the vault root note | [bob-cli-19o.1.1](bob-cli-19o.1.1.md) | 2026-12-28 21:47:15 EST |
 | chezmoi | [`chezmoi@370c177`](https://github.com/bbugyi200/dotfiles/commit/370c177a2be54643f006c9ac427e93f404aab563) | feat(bob): configure vault.root\_file as life | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2026-12-29 06:46:06 EST |
 | bob-cli | [`4da17ba`](https://github.com/bobs-org/bob-cli/commit/4da17bae1583506a5a7a4e8e0aa010af6795c244) | docs(memory): record configurable vault root and update glossary | [bob-cli-19o.1.3](bob-cli-19o.1.3.md) | 2026-12-29 07:08:36 EST |
+| bob-cli--plans | [`bob-cli--plans@a018188`](https://github.com/bobs-org/bob-cli--plans/commit/a018188ecfa81b36e405db431e160a74aad41b13) | chore(plans): mark vault\_root\_named\_life done | [bob-cli-19o.1](bob-cli-19o.1.md) | 2026-12-29 07:17:40 EST |
