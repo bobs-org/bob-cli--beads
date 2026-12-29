@@ -74,7 +74,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-19i.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) | [bob-cli-19i.1.3](bob-cli-19i.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-19i.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.4/README.md) | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-19i.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19i.1.5.md) | [bob-cli-19i.1.5](bob-cli-19i.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 2 |
 
 ## Commits
 
@@ -87,6 +87,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@c14997c`](https://github.com/bobs-org/bob-plugins/commit/c14997c0e8f1f2c9de6ba6d18c1c5286e2f04990) | feat(ledger-tools): walk due reading tasks in a REF group after REVIEW | [bob-cli-19i.1.4](bob-cli-19i.1.4.md) | 2026-12-28 15:56:55 EST |
 | bob-cli | [`676f540`](https://github.com/bobs-org/bob-cli/commit/676f5406788660f41c4dd978606e961160b023ec) | docs(memory): record the REF walk group and update review glossary entries | [bob-cli-19i.1.5](bob-cli-19i.1.5.md) | 2026-12-28 16:30:44 EST |
 | bob-plugins | [`bob-plugins@d484d06`](https://github.com/bobs-org/bob-plugins/commit/d484d06f478a54ea865b77171f0a89c68b9a7a7d) | docs(navigation): name REF in the last two lists of review groups | [bob-cli-19i.1](bob-cli-19i.1.md) | 2026-12-29 00:29:54 EST |
+| bob-cli--plans | [`bob-cli--plans@42959dd`](https://github.com/bobs-org/bob-cli--plans/commit/42959dd740b0421fe918f5cb6be111b5a851b030) | docs(plans): mark the REF review group plan done | [bob-cli-19i.1](bob-cli-19i.1.md) | 2026-12-29 00:30:33 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -54,13 +54,14 @@ No proposal was declined. No epic-symbol entries. This repo has no just symvisio
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-19i.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19i.1.land/README.md) | [bob-cli-19i.1](bob-cli-19i.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-plugins | [`bob-plugins@d484d06`](https://github.com/bobs-org/bob-plugins/commit/d484d06f478a54ea865b77171f0a89c68b9a7a7d) | docs(navigation): name REF in the last two lists of review groups | [bob-cli-19i.1](bob-cli-19i.1.md) | 2026-12-29 00:29:54 EST |
+| bob-cli--plans | [`bob-cli--plans@42959dd`](https://github.com/bobs-org/bob-cli--plans/commit/42959dd740b0421fe918f5cb6be111b5a851b030) | docs(plans): mark the REF review group plan done | [bob-cli-19i.1](bob-cli-19i.1.md) | 2026-12-29 00:30:33 EST |
 
 <!-- sase:referenced-by:start -->
 
