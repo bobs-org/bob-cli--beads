@@ -28,10 +28,16 @@ obsidian: give block-id-prompt and bob-navigation-hotkeys one shared agent ID in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@441694a`](https://github.com/bobs-org/bob-plugins/commit/441694a101f79870c86cbe7094faa9f837ff1110) | feat(pickers): find a task by its agent or bead in every task search | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 2026-12-30 09:14:54 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1aq.1.2][1] | Check for changes and notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md
+
+<!-- sase:referenced-by:end -->

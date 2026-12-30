@@ -11,6 +11,14 @@
 
 mac_search: decode agent_ids, match them in all task pickers and the Move and Pull-In cards, lift the task title limit, and pin the matched ID on the row.
 
+## Notes
+
+[2026-12-30T15:18:57Z · bob-cli-1aq.1.3] Speed on the Mac (release build, real replies, before → after, p95 per key for "sase-281" / "implementation"). 749-row ((: 16.6 / 13.7-15.3 → 9.4 / 7.5 ms (one loaded round 18.1 / 9.3). Complete: 12-14 → 8.5-9.1 ms. Task Link, Go To, Parent: 8-17 → 7-12 ms. Move card, 134 rows: 12-17 → 4.4 ms. Index build for 749 rows: about 65 → 45 ms. The gain comes from index entries that are no longer copied while sorting. The Mac was under load, so rounds vary. Not measured: first paint and settled preview in the running app with Scripts/capture-perf-report, because agents may not install the app there.
+
+[2026-12-30T15:19:07Z · bob-cli-1aq.1.3] PROPOSED FOLLOW-UP: Filtering a full closed-history list is still over the 16 ms key budget — on the Mac, ((  Closed (6,566 rows) took p95 50-72 ms and a dependency reply with history (7,315 rows) 65-149 ms per key. Both were slower before this phase (68-222 and 122-200 ms), so it is not a regression. Most of the time goes to building a full row, with its spoken label, for every match; build rows only for what the list draws.
+
+[2026-12-30T15:19:16Z · bob-cli-1aq.1.3] PROPOSED FOLLOW-UP: Measure capture panel first paint (100 ms) and settled preview (150 ms) with Scripts/capture-perf-report after Bryan installs the build with agent search — the phase could only measure decoding, index build and filtering in a scratch build.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) ✓ · ⧖ 2026-12-30
@@ -20,4 +28,10 @@ mac_search: decode agent_ids, match them in all task pickers and the Move and Pu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1aq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.3/README.md) | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1aq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@2a58809`](https://github.com/bobs-org/bob-mac-capture/commit/2a5880940d4201aeaec605a07d59be72237478c1) | feat(pickers): find a task by its agent or bead in every task picker | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 2026-12-30 11:42:54 EST |
