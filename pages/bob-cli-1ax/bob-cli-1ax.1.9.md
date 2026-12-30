@@ -20,10 +20,16 @@ mac_planning_marks: merge same-day walks marks into the matching agenda rows wit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-mac-capture | [`bob-mac-capture@cc72d50`](https://github.com/bobs-org/bob-mac-capture/commit/cc72d506816954e7eac049bb5e5bbc0aabac4fd4) | feat(agenda): merge bob walks planning marks into agenda rows | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 2026-12-30 13:18:32 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ax.1.9--1][1] | Verify phase bead status and requirements after pre-land CI | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md
+
+<!-- sase:referenced-by:end -->

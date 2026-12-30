@@ -30,7 +30,13 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`7e1173a`](https://github.com/bobs-org/bob-cli/commit/7e1173acd9e669513fc2a556c70e0c42e8b247cb) | feat(capture): show agent marks on task picker and similar-task rows | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 2026-12-30 12:20:39 EST |
 
 <!-- sase:referenced-by:start -->
 
