@@ -24,7 +24,7 @@ core: write the contract and shared vectors, collect each task's agent IDs from 
 ## Dependencies
 
 - **Blocks:** [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
