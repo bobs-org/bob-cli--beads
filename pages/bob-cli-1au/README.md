@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1au
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1au` · **Size:** large
 **Created:** 2026-12-29 19:22:45 EST
 
 <!-- sase:links:start -->
@@ -12,11 +12,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:bob-cli-1ap][1] | bob-cli-1au — starts after → bob-cli-1ap · Best begun once the other task ends; a reminder, not a blocker. |
-| related | [bead:bob-cli-1as][2] | bob-cli-1au — mentions → bob-cli-1as |
+| implemented-by | [plan:202612/duplicate_task_from_capture_panel.md][1] | approved plan for this task |
+| related | [bead:bob-cli-1ap][2] | bob-cli-1au — starts after → bob-cli-1ap · Best begun once the other task ends; a reminder, not a blocker. |
+| related | [bead:bob-cli-1as][3] | bob-cli-1au — mentions → bob-cli-1as |
+| related | [bead:bob-cli-1b0][4] | bob-cli-1b0 — mentions → bob-cli-1au |
 
-[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ap/README.md
-[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1as/README.md
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/duplicate_task_from_capture_panel.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ap/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1as/README.md
+[4]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1b0/README.md
 
 <!-- sase:links:end -->
 
@@ -62,5 +66,27 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1au: Implement the best version of the recommendation made by “I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel… [open]"]
+    n0["bob-cli-1au: Implement the best version of the recommendation made by “I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel… [in_progress]"]
+    n1["bob-cli-1au.1: Duplicate a task into the capture draft [in_progress]"]
+    n2["bob-cli-1au.1.1: Bob copies a saved task and places it in a draft [closed]"]
+    n3["bob-cli-1au.1.2: The Duplicate card in Mac Capture [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n2 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1au](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.md) | [bob-cli-1au](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1au.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.2/README.md) | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.land/README.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`13d76bf`](https://github.com/bobs-org/bob-cli/commit/13d76bf76085fec8cefc450ec59fac566774d66a) | feat(capture): copy a saved task into the draft being typed | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 2026-12-30 17:25:54 EST |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-29 21:56:32 EST
 **Plan:** [202612/duplicate\_task\_from\_capture\_panel.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/duplicate_task_from_capture_panel.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/duplicate_task_from_capture_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/duplicate_task_from_capture_panel.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Command-D in the Mac capture panel copies a selected task's words, notes, drawers and requirements into the draft in one undoable step, and nothing already typed changes.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.land/README.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 0 |
