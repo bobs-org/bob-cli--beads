@@ -24,10 +24,11 @@ closed_count: count closed matches on an Open miss in the four pickers sharing t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e3eda07`](https://github.com/bobs-org/bob-cli/commit/e3eda07ca567ad7c9733fa29201268100d68ddc2) | docs(decisions): record how task search ranks and displays agent IDs | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:43:53 EST |
+| bob-mac-capture | [`bob-mac-capture@84acdfe`](https://github.com/bobs-org/bob-mac-capture/commit/84acdfee8a29fb8157c22a5a3a6e07bee54ce36a) | feat(pickers): count closed matches when no open task matches | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:44:33 EST |

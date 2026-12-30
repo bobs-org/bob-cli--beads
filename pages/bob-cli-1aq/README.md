@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1aq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md) | [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1aq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1aq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | [bob-cli-1aq.1](bob-cli-1aq.1.md) | 0 |
 
 ## Commits
@@ -97,3 +97,4 @@ flowchart TD
 | bob-plugins | [`bob-plugins@441694a`](https://github.com/bobs-org/bob-plugins/commit/441694a101f79870c86cbe7094faa9f837ff1110) | feat(pickers): find a task by its agent or bead in every task search | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 2026-12-30 09:14:54 EST |
 | bob-mac-capture | [`bob-mac-capture@2a58809`](https://github.com/bobs-org/bob-mac-capture/commit/2a5880940d4201aeaec605a07d59be72237478c1) | feat(pickers): find a task by its agent or bead in every task picker | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 2026-12-30 11:42:54 EST |
 | bob-cli | [`e3eda07`](https://github.com/bobs-org/bob-cli/commit/e3eda07ca567ad7c9733fa29201268100d68ddc2) | docs(decisions): record how task search ranks and displays agent IDs | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:43:53 EST |
+| bob-mac-capture | [`bob-mac-capture@84acdfe`](https://github.com/bobs-org/bob-mac-capture/commit/84acdfee8a29fb8157c22a5a3a6e07bee54ce36a) | feat(pickers): count closed matches when no open task matches | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:44:33 EST |
