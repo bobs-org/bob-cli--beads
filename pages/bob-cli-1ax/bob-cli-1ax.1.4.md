@@ -13,7 +13,13 @@ mac_agenda: decode marks, draw the robot and the shared mark view, and show them
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.4/README.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 0 |

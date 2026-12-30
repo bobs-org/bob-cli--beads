@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1ax
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1ax` · **Size:** large
 **Created:** 2026-12-29 22:27:27 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_panel_task_marks.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_task_marks.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -56,5 +68,58 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ax: Start showing little robot heads (and other icons if it is possible to render these quickly) in the capture panel like we do in Obsidian! [open]"]
+    n0["bob-cli-1ax: Start showing little robot heads (and other icons if it is possible to render these quickly) in the capture panel like we do in Obsidian! [in_progress]"]
+    n1["bob-cli-1ax.1: Obsidian's task marks in the capture panel [in_progress]"]
+    n2["bob-cli-1ax.1.1: Task marks in bob and in the agenda JSON [closed]"]
+    n3["bob-cli-1ax.1.2: Marks in capture previews [in_progress]"]
+    n4["bob-cli-1ax.1.3: Marks on picker and similar-task rows [in_progress]"]
+    n5["bob-cli-1ax.1.4: Robot, mark view, and agenda in the Mac app [in_progress]"]
+    n6["bob-cli-1ax.1.5: Keep Obsidian, bob, and the app in step [in_progress]"]
+    n7["bob-cli-1ax.1.6: Marks in the app's previews [in_progress]"]
+    n8["bob-cli-1ax.1.7: Marks in the app's pickers [in_progress]"]
+    n9["bob-cli-1ax.1.8: Unblocked and frees marks in bob walks [in_progress]"]
+    n10["bob-cli-1ax.1.9: Planning marks on the agenda [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n2 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
+    n2 -.-> n6
+    n3 -.-> n7
+    n4 -.-> n8
+    n5 -.-> n7
+    n5 -.-> n8
+    n5 -.-> n10
+    n6 -.-> n9
+    n9 -.-> n10
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ax](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.md) | [bob-cli-1ax](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.2/README.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.4/README.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.5/README.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.9/README.md) | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | [bob-cli-1ax.1](bob-cli-1ax.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`c7e9051`](https://github.com/bobs-org/bob-cli/commit/c7e905110f46af2058e2d5504382f0ed25ad60f6) | feat(capture): send Obsidian's task marks with the agenda | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 2026-12-30 01:23:18 EST |

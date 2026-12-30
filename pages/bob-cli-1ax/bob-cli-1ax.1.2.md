@@ -13,5 +13,11 @@ previews: add marks to ledger rows, task cards, task blocks, new tasks, and offe
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.2/README.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
