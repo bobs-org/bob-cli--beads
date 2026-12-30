@@ -81,13 +81,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1ap](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1ap.md) | [bob-cli-1ap](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-1ap](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1ap.md) | [bob-cli-1ap](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6cb74a0`](https://github.com/bobs-org/bob-cli/commit/6cb74a09ab6a4644953873ea954db1c86863db2a) | feat(capture): turn a buffered task into a verified capture draft | [bob-cli-1ap](README.md) | 2026-12-29 19:06:06 EST |
+| bob-plugins | [`bob-plugins@b3fefa3`](https://github.com/bobs-org/bob-plugins/commit/b3fefa3c726be8990cbf6dce9c52237e8cd7fdf2) | feat(copy-card): copy a task as a capture draft with D | [bob-cli-1ap](README.md) | 2026-12-29 19:06:35 EST |
 
 <!-- sase:referenced-by:start -->
 
