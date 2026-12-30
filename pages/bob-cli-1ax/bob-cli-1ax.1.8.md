@@ -13,7 +13,7 @@ planning_marks: compute both marks from the walks snapshot and verify them again
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) ◐ · ⧖ 2026-12-29
 
 ## Agents

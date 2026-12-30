@@ -24,7 +24,7 @@ core: write the marks contract, catalog, and vectors, build the one module in bo
 - **Blocks:** [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) ◐ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -37,3 +37,15 @@ core: write the marks contract, catalog, and vectors, build the one module in bo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c7e9051`](https://github.com/bobs-org/bob-cli/commit/c7e905110f46af2058e2d5504382f0ed25ad60f6) | feat(capture): send Obsidian's task marks with the agenda | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 2026-12-30 01:23:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ax.1.1][1] | Check notes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md
+
+<!-- sase:referenced-by:end -->
