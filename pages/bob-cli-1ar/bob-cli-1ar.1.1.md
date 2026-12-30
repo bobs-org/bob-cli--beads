@@ -43,10 +43,16 @@ Prior close: 2026-12-30T12:57:24Z · done.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ar.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ar.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`18778a7`](https://github.com/bobs-org/bob-cli/commit/18778a709e5e5302ff134d30138d1001eee62411) | feat(capture): split the item at the caret from a bulk draft | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 2026-12-30 11:33:40 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ar.1.1][1] | Check the reopened phase's verification criteria and previous evidence | 4 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -75,8 +75,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1ar](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar/README.md) | [bob-cli-1ar](README.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1ar.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ar.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.3/README.md) | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.4/README.md) | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 0 |
@@ -86,4 +86,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-cli | [`18778a7`](https://github.com/bobs-org/bob-cli/commit/18778a709e5e5302ff134d30138d1001eee62411) | feat(capture): split the item at the caret from a bulk draft | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 2026-12-30 11:33:40 EST |
+| bob-mac-capture | [`bob-mac-capture@b4a19f1`](https://github.com/bobs-org/bob-mac-capture/commit/b4a19f1fbc6a6218a92c8e305cae8a24d8f98c6e) | feat(capture): split a draft and preserve both parts through recovery | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 2026-12-30 13:19:54 EST |
