@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1aw
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1aw` · **Size:** large
 **Created:** 2026-12-29 22:21:44 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/zero_length_past_pomodoros.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/zero_length_past_pomodoros.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -42,6 +54,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/1b/1b81f0a3869a1d67c3257ca54b17fd1940715699be72ac11a73078880e2b636d.png)
 
+[2026-12-30T19:57:53Z · bob-cli-1aw--code] BENCH (apollo, scripts/dev/bench_capture and an alternating rerun; base = release build of 3e40f4ec4, changed = the same tree plus this change). The host was loaded, so single bench passes swung both ways by more than 20%; lanes flagged slower were rerun in both binary orders and then run by run in alternation. Alternating medians, base/changed ms: complete-eq 24.8/25.1, complete-machine-menu 13.0/12.7, complete-record-ref 19.7/19.0, parse-plain 18.1/17.8, complete-plus 367.8/369.4, complete-tilde-closed 380.1/362.3, complete-slash 369.2/386.4. Past-work lanes on a scratch vault: x=~ picker 10.7/10.5, parse x=build2 x=fix3 10.0/11.0, dry run x=build1 x=fix1 18.1/18.7. No lane shows a regression over 20%.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/1b/1b81f0a3869a1d67c3257ca54b17fd1940715699be72ac11a73078880e2b636d.png) · image/png · 2880×1740 · 674.384 KiB
@@ -51,5 +65,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1aw: Start allowing 0-length pomodoros that use a time range like `2215-2215`! [open]"]
+    n0["bob-cli-1aw: Start allowing 0-length pomodoros that use a time range like `2215-2215`! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aw.md) | [bob-cli-1aw](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`e013df2`](https://github.com/bobs-org/bob-cli/commit/e013df267b0ff8bc5c2fdcd30b4cbed289a0af43) | feat(capture): record zero-length past Pomodoros with x=name0 | [bob-cli-1aw](README.md) | 2026-12-30 18:26:57 EST |
