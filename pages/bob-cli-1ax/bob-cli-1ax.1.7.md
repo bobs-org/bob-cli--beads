@@ -33,7 +33,9 @@ mac_pickers: draw agent marks on picker rows and similar tasks, and keep agent n
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1aq.1.1][1] | Check open state for note | 3 |
+| read-by | [agent:bob-cli-1aq.1.3--1][2] | Check whether picker robot marks landed before landing agent search | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md
 
 <!-- sase:referenced-by:end -->
