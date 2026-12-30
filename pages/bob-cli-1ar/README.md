@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1ar
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1ar` · **Size:** large
 **Created:** 2026-12-29 18:04:50 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_one_item.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_one_item.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -39,5 +51,39 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ar: Add support for the `&lt;ctrl-g&gt;&lt;enter&gt;` keymap in the capture panel that submits just the currently selected (by the cursor) capture inside of a bulk capture. [open]"]
+    n0["bob-cli-1ar: Add support for the `&lt;ctrl-g&gt;&lt;enter&gt;` keymap in the capture panel that submits just the currently selected (by the cursor) capture inside of a bulk capture. [in_progress]"]
+    n1["bob-cli-1ar.1: Capture just the item at the caret with Ctrl-G Return [in_progress]"]
+    n2["bob-cli-1ar.1.1: bob capture-split takes one item off a draft [closed]"]
+    n3["bob-cli-1ar.1.2: Split client and lossless draft recovery [in_progress]"]
+    n4["bob-cli-1ar.1.3: Ctrl-G Return submits one item and keeps the rest [in_progress]"]
+    n5["bob-cli-1ar.1.4: Spotlight, steady hand-off, and the waiting row [in_progress]"]
+    n6["bob-cli-1ar.1.5: Memory, guides, and an end-to-end check [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ar](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar/README.md) | [bob-cli-1ar](README.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ar.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.3/README.md) | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.4/README.md) | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`18778a7`](https://github.com/bobs-org/bob-cli/commit/18778a709e5e5302ff134d30138d1001eee62411) | feat(capture): split the item at the caret from a bulk draft | [bob-cli-1ar.1.1](bob-cli-1ar.1.1.md) | 2026-12-30 11:33:40 EST |
