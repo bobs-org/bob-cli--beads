@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1ag
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1ag` · **Size:** large
 **Created:** 2026-12-29 14:09:03 EST
 
 ## Bob Task
@@ -55,5 +55,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ag: Fix Google Keep macro labels so they are respected (when after a `#+&lt;project&gt;` label) even without a `##` label! [open]"]
+    n0["bob-cli-1ag: Fix Google Keep macro labels so they are respected (when after a `#+&lt;project&gt;` label) even without a `##` label! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ag](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ag.md) | [bob-cli-1ag](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`6a5b0d2`](https://github.com/bobs-org/bob-cli/commit/6a5b0d2c3cfa3867494e33abde2320b048b3878e) | fix(gkeep): file a recipe for macros right after #+project | [bob-cli-1ag](README.md) | 2026-12-30 00:03:19 EST |
