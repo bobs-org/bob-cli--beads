@@ -13,7 +13,7 @@ closed_count: count closed matches on an Open miss in the four pickers sharing t
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

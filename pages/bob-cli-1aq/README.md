@@ -64,7 +64,7 @@ flowchart TD
     n0["bob-cli-1aq: Make it so searching for a bead (in any task search UX in Obsidian or the capture panel) corresponding with a bob task tagged with `#agent` always works! [in_progress]"]
     n1["bob-cli-1aq.1: Find a task by its bead, everywhere [in_progress]"]
     n2["bob-cli-1aq.1.1: Agent IDs and their rank in bob [closed]"]
-    n3["bob-cli-1aq.1.2: Bead search in every Obsidian task picker [in_progress]"]
+    n3["bob-cli-1aq.1.2: Bead search in every Obsidian task picker [closed]"]
     n4["bob-cli-1aq.1.3: Bead search in every capture panel task picker [in_progress]"]
     n5["bob-cli-1aq.1.4: Say when the bead's task is closed [in_progress]"]
     n0 --> n1
@@ -84,7 +84,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1aq](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.md) | [bob-cli-1aq](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1aq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md) | [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1aq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.3/README.md) | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.4/README.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1aq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | [bob-cli-1aq.1](bob-cli-1aq.1.md) | 0 |
@@ -94,3 +94,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3e40f4e`](https://github.com/bobs-org/bob-cli/commit/3e40f4ec4b8f6939942443e81f9c11ff1abb6489) | feat(capture): find a task by its agent or bead in every picker | [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) | 2026-12-30 07:39:00 EST |
+| bob-plugins | [`bob-plugins@441694a`](https://github.com/bobs-org/bob-plugins/commit/441694a101f79870c86cbe7094faa9f837ff1110) | feat(pickers): find a task by its agent or bead in every task search | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 2026-12-30 09:14:54 EST |

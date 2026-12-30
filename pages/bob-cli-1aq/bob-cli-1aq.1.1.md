@@ -23,7 +23,7 @@ core: write the contract and shared vectors, collect each task's agent IDs from 
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
@@ -37,3 +37,15 @@ core: write the contract and shared vectors, collect each task's agent IDs from 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`3e40f4e`](https://github.com/bobs-org/bob-cli/commit/3e40f4ec4b8f6939942443e81f9c11ff1abb6489) | feat(capture): find a task by its agent or bead in every picker | [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) | 2026-12-30 07:39:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1aq.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md
+
+<!-- sase:referenced-by:end -->
