@@ -22,13 +22,19 @@ mac_agenda: decode marks, draw the robot and the shared mark view, and show them
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ◐ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@024170f`](https://github.com/bobs-org/bob-mac-capture/commit/024170fd4403ea4b22422dbf6bd50fc746ef4156) | feat(agenda): draw Obsidian task marks on agenda rows | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 2026-12-30 05:23:25 EST |
 
 <!-- sase:referenced-by:start -->
 

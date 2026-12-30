@@ -28,7 +28,13 @@ mac_pickers: draw agent marks on picker rows and similar tasks, and keep agent n
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@a219a1d`](https://github.com/bobs-org/bob-mac-capture/commit/a219a1d1cd613c97e0724709d66b4fe6a546e37f) | feat(pickers): draw Obsidian agent marks on picker and Similar Tasks rows | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 2026-12-30 16:12:34 EST |
 
 <!-- sase:referenced-by:start -->
 

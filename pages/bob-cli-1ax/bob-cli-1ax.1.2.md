@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-1ax.1](bob-cli-1ax.1.md) / bob-cli-1ax.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1ax--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.md) · **Assignee:** `bob-cli-1ax.1.2` · **Size:** medium
-**Created:** 2026-12-29 23:10:15 EST
+**Created:** 2026-12-29 23:10:15 EST · **Closed:** 2026-12-30 15:29:56 EST
 **Plan:** [202612/capture\_panel\_task\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_task_marks.md)
 
 ## Description
@@ -19,6 +19,8 @@ previews: add marks to ledger rows, task cards, task blocks, new tasks, and offe
 
 🔒 previews-rescue.diff
 
+[2026-12-30T20:29:56Z · bob-cli-1ax.1.2--2] Closed by explicit `sase stitch create -B close` after create_commit landed 525aa8ab5 ("feat(capture): add task marks to capture previews"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-1ax.1.2` if more work remains.
+
 ## Attachments
 
 - 🔒 previews-rescue.diff · text/plain · 226.037 KiB (private attachment)
@@ -32,10 +34,16 @@ previews: add marks to ledger rows, task cards, task blocks, new tasks, and offe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`525aa8a`](https://github.com/bobs-org/bob-cli/commit/525aa8ab516fdfa1c6131a202cd9ca0c19d78c8e) | feat(capture): add task marks to capture previews | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 2026-12-30 15:29:09 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ax.1.2--2][1] | Verify bead scope and commit message details before sase final submit | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md
+
+<!-- sase:referenced-by:end -->
