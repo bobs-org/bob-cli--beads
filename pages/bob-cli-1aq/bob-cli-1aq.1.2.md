@@ -22,7 +22,7 @@ obsidian: give block-id-prompt and bob-navigation-hotkeys one shared agent ID in
 ## Dependencies
 
 - **Depends on:** [bob-cli-1aq.1.1](bob-cli-1aq.1.1.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

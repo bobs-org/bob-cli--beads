@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1aq
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1aq` · **Size:** large
-**Created:** 2026-12-29 18:04:12 EST
+**Created:** 2026-12-29 18:04:12 EST · **Closed:** 2026-12-30 17:16:13 EST
 
 <!-- sase:links:start -->
 
@@ -53,6 +53,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [video-1.mp4](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/8c/8ca6a04bcb1585bf50db82bd30981b955af23588e13457af8d20709f4f9dc63b.mp4)
 
+[2026-12-30T22:16:35Z · bob-cli-1aq.1.land] Closed with epic bob-cli-1aq.1. Checked on the real vault: bead IDs, child beads, dropped runs and for_bead IDs find their task first in the capture pickers, and both deployed Obsidian plugins compute the same IDs as bob for 4,440 tasks. Not tried in the installed Mac app, because the Mac was offline. Details are in the epic's close note.
+
 ## Attachments
 
 - 🌐 [video-1.mp4](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/8c/8ca6a04bcb1585bf50db82bd30981b955af23588e13457af8d20709f4f9dc63b.mp4) · video/mp4 · 691.099 KiB
@@ -61,12 +63,12 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1aq: Make it so searching for a bead (in any task search UX in Obsidian or the capture panel) corresponding with a bob task tagged with `#agent` always works! [in_progress]"]
-    n1["bob-cli-1aq.1: Find a task by its bead, everywhere [in_progress]"]
+    n0["bob-cli-1aq: Make it so searching for a bead (in any task search UX in Obsidian or the capture panel) corresponding with a bob task tagged with `#agent` always works! [closed]"]
+    n1["bob-cli-1aq.1: Find a task by its bead, everywhere [closed]"]
     n2["bob-cli-1aq.1.1: Agent IDs and their rank in bob [closed]"]
     n3["bob-cli-1aq.1.2: Bead search in every Obsidian task picker [closed]"]
     n4["bob-cli-1aq.1.3: Bead search in every capture panel task picker [closed]"]
-    n5["bob-cli-1aq.1.4: Say when the bead's task is closed [in_progress]"]
+    n5["bob-cli-1aq.1.4: Say when the bead's task is closed [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -87,7 +89,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1aq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | [bob-cli-1aq.1.2](bob-cli-1aq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1aq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1aq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1aq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | [bob-cli-1aq.1](bob-cli-1aq.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1aq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | [bob-cli-1aq.1](bob-cli-1aq.1.md) | 1 |
 
 ## Commits
 
@@ -98,3 +100,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@2a58809`](https://github.com/bobs-org/bob-mac-capture/commit/2a5880940d4201aeaec605a07d59be72237478c1) | feat(pickers): find a task by its agent or bead in every task picker | [bob-cli-1aq.1.3](bob-cli-1aq.1.3.md) | 2026-12-30 11:42:54 EST |
 | bob-cli | [`e3eda07`](https://github.com/bobs-org/bob-cli/commit/e3eda07ca567ad7c9733fa29201268100d68ddc2) | docs(decisions): record how task search ranks and displays agent IDs | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:43:53 EST |
 | bob-mac-capture | [`bob-mac-capture@84acdfe`](https://github.com/bobs-org/bob-mac-capture/commit/84acdfee8a29fb8157c22a5a3a6e07bee54ce36a) | feat(pickers): count closed matches when no open task matches | [bob-cli-1aq.1.4](bob-cli-1aq.1.4.md) | 2026-12-30 14:44:33 EST |
+| bob-cli--plans | [`bob-cli--plans@bca0920`](https://github.com/bobs-org/bob-cli--plans/commit/bca09203f625b78a964be20f7b730e99c682463e) | docs(plans): mark the bead task search plan done | [bob-cli-1aq.1](bob-cli-1aq.1.md) | 2026-12-30 17:17:50 EST |
