@@ -22,7 +22,7 @@ core: write the marks contract, catalog, and vectors, build the one module in bo
 ## Dependencies
 
 - **Blocks:** [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) ◐ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ✓ · ⧖ 2026-12-29
 

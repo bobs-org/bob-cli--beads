@@ -15,16 +15,20 @@ mac_pickers: draw agent marks on picker rows and similar tasks, and keep agent n
 
 [2026-12-30T12:35:39Z · bob-cli-1aq.1.1] From bob-cli-1aq.1.1: task rows now carry an optional `agent_ids` (strings, best first, omitted when empty). It is on every `capture-complete` task candidate, on the task rows of `block_id.goto.rows`, on `move_choice` rows and on Pull-In rows. The contract is "Find a task by its agent" in docs/agents.md, with vectors in tests/fixtures/task_agent_ids/vectors.json. When `agent_ids` is present it supersedes this epic's low-priority label search; keep that only for older replies. A label never supplies IDs, and mark eligibility never filters them. Bob now has one cache of agent note facts, `agent-note-facts` (src/native/task_agent_ids.rs, docs/develop/vault-cache.md): extend it and bump its schema instead of adding a second. `dependency-task-facts` v4 caches each task line's agent link targets and aliases, before display cleanup. On an ID match the ID follows the robot and takes the place of `@machine`; without a live robot the app shows a plain robot and the ID. Commit: the one with `Bead: bob-cli-1aq.1.1` on bob-cli master.
 
+[2026-12-30T18:13:16Z · bob-cli-1ax.1.7] Release A/B speed (CaptureCore -O on athena, 25 warm iterations across 3 rounds on real read-only vault payloads from bob 7e1173acd, baseline 2a588094 -> ours, p95): decode wikilink_open (746 rows, 53 marked, 362 KB) 24.2-25.7 -> 27.4-28.6 ms (+11%); decode wikilink_closed (6,595 rows, 0 marked, 3.51 MB) 243.1 -> 240.9 ms (-0.9%); index wikilink_open 54.1-57.8 -> 52.8-60.7 ms (flat); local filter per key well under 16 ms budget and within 20% gate — wikilink_open ("", "sase-281", "implementation", "apollo") 5.1-9.2 -> 5.2-8.9 ms, task_link (744 rows) 4.3-8.3 -> 4.7-8.0 ms, task_goto (744 rows) 4.3-8.6 -> 4.3-7.0 ms, task_complete (746 rows) 3.0-6.7 -> 3.2-6.0 ms; wikilink_closed (6,595 rows) 45.8-48.7 -> 48.2-50.2 ms (+3-5%, pre-existing >16 ms closed-list follow-up tracked on bob-cli-1aq.1.3 Note #2). Not measured: installed-app first paint (100 ms) and settled preview (150 ms) via Scripts/capture-perf-report, because agents may not run just install on hypnos.
+
+[2026-12-30T18:13:25Z · bob-cli-1ax.1.7] PROPOSED FOLLOW-UP: Measure capture panel picker first paint (100 ms budget) and settled preview with Similar Tasks marks (150 ms budget) via Scripts/capture-perf-report after Bryan installs the build with picker task marks — agents may not run just install on hypnos (parallels bob-cli-1aq.1.3 Note #3).
+
 ## Dependencies
 
-- **Depends on:** [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

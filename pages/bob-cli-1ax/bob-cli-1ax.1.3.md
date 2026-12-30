@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-1ax.1](bob-cli-1ax.1.md) / bob-cli-1ax.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1ax--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.md) · **Assignee:** `bob-cli-1ax.1.3` · **Size:** medium
-**Created:** 2026-12-29 23:10:15 EST
+**Created:** 2026-12-29 23:10:15 EST · **Closed:** 2026-12-30 12:21:37 EST
 **Plan:** [202612/capture\_panel\_task\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_task_marks.md)
 
 ## Description
@@ -19,6 +19,8 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 
 [2026-12-30T17:19:16Z · bob-cli-1ax.1.3] VERIFIED: open task rows in every capture-complete task picker and in capture-related carry the agent mark, on the bob-cli-1aq.1.1 cache (agent-note-facts v2, dependency-task-facts v5). Unchanged warm inputs open 0 agent notes; a changed one opens once. sase tool run check (95d0b47a, 7,210 passed) and just docs-check pass on da0cc5ce4 plus this change. Release A/B on apollo passes the 20% p95 gate with a control (docs/develop/capture-performance.md#picker-marks). Mac latency not measured.
 
+[2026-12-30T17:21:37Z · bob-cli-1ax.1.3] Closed by explicit `sase stitch create -B close` after create_commit landed 7e1173acd ("feat(capture): show agent marks on task picker and similar-task rows"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-1ax.1.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
@@ -28,13 +30,7 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-cli | [`7e1173a`](https://github.com/bobs-org/bob-cli/commit/7e1173acd9e669513fc2a556c70e0c42e8b247cb) | feat(capture): show agent marks on task picker and similar-task rows | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 2026-12-30 12:20:39 EST |
+| [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,7 +39,9 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1aq.1.1][1] | Confirm it is still open before leaving the agent_ids contract | 3 |
+| read-by | [agent:bob-cli-1ax.1.3][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md
 
 <!-- sase:referenced-by:end -->
