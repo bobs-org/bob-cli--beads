@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-1ax.1](bob-cli-1ax.1.md) / bob-cli-1ax.1.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1ax--review](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.md) · **Assignee:** `bob-cli-1ax.1.8` · **Size:** medium
-**Created:** 2026-12-29 23:10:17 EST
+**Created:** 2026-12-29 23:10:17 EST · **Closed:** 2026-12-30 10:49:35 EST
 **Plan:** [202612/capture\_panel\_task\_marks.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_task_marks.md)
 
 ## Description
@@ -21,6 +21,8 @@ planning_marks: compute both marks from the walks snapshot and verify them again
 
 [2026-12-30T15:47:51Z · bob-cli-1ax.1.8] VERIFIED: bob walks -f json sends optional link_marks (🔓 unblocked, 🔑 frees) for plain Task Links in today's ledger; walks is unchanged. sase tool run check exit 0 (run d1722406ac49, on 3e40f4ec4), incl. 32 shared walks_cases and a test that ledger_line/path/block_id equal the agenda rows. bob-plugins parity 8/8: the plugin's own 🔓 and 🔑 models give the same links, texts and tooltips. docs-check passes. On the real vault today no link qualifies, so link_marks is absent and the rest of the report equals the installed bob. Timing in docs/develop/capture-performance.md: p95 +5% with 30 marked links on a copy of the real vault, inside the 20% gate; Mac and Athena not measured. ⏭ stays deferred; its measured cost is in note 1.
 
+[2026-12-30T15:49:35Z · bob-cli-1ax.1.8] Closed by explicit `sase stitch create -B close` after create_commit landed da0cc5ce4 ("feat(walks): send unblocked and frees marks for today's Task Links"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-1ax.1.8` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) ✓ · ⧖ 2026-12-29
@@ -30,10 +32,11 @@ planning_marks: compute both marks from the walks snapshot and verify them again
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`da0cc5c`](https://github.com/bobs-org/bob-cli/commit/da0cc5ce4761e120dc237a6f1caaaed215437857) | feat(walks): send unblocked and frees marks for today's Task Links | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2026-12-30 10:48:55 EST |
+| bob-plugins | [`bob-plugins@4386d10`](https://github.com/bobs-org/bob-plugins/commit/4386d105fefe6efd1d12b4c2ccc8d4108af66ca5) | test(ledger-tools): hold unblocked and frees marks to bob's walks vectors | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2026-12-30 10:49:51 EST |

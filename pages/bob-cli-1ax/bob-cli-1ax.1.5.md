@@ -20,7 +20,7 @@ parity: run bob's vectors through the Obsidian plugin, fail its tests when a new
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

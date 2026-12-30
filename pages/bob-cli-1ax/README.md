@@ -77,7 +77,7 @@ flowchart TD
     n6["bob-cli-1ax.1.5: Keep Obsidian, bob, and the app in step [closed]"]
     n7["bob-cli-1ax.1.6: Marks in the app's previews [in_progress]"]
     n8["bob-cli-1ax.1.7: Marks in the app's pickers [in_progress]"]
-    n9["bob-cli-1ax.1.8: Unblocked and frees marks in bob walks [in_progress]"]
+    n9["bob-cli-1ax.1.8: Unblocked and frees marks in bob walks [closed]"]
     n10["bob-cli-1ax.1.9: Planning marks on the agenda [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -114,7 +114,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1ax.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1ax.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.9/README.md) | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | [bob-cli-1ax.1](bob-cli-1ax.1.md) | 0 |
 
@@ -126,3 +126,4 @@ flowchart TD
 | bob-cli | [`f815557`](https://github.com/bobs-org/bob-cli/commit/f8155577232794dbfe501858e13bc3e1f981e738) | docs(memory): record that capture panel leans toward Obsidian's task marks | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:54:47 EST |
 | bob-plugins | [`bob-plugins@61e1fd2`](https://github.com/bobs-org/bob-plugins/commit/61e1fd2aa8bb10c63e2579b7094e46a2ec086d5f) | test(ledger-tools): enforce task-link mark parity and widget catalog | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:55:32 EST |
 | bob-cli | [`da0cc5c`](https://github.com/bobs-org/bob-cli/commit/da0cc5ce4761e120dc237a6f1caaaed215437857) | feat(walks): send unblocked and frees marks for today's Task Links | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2026-12-30 10:48:55 EST |
+| bob-plugins | [`bob-plugins@4386d10`](https://github.com/bobs-org/bob-plugins/commit/4386d105fefe6efd1d12b4c2ccc8d4108af66ca5) | test(ledger-tools): hold unblocked and frees marks to bob's walks vectors | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2026-12-30 10:49:51 EST |
