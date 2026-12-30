@@ -11,6 +11,18 @@
 
 previews: add marks to ledger rows, task cards, task blocks, new tasks, and offers in the capture dry run, within the preview budget.
 
+## Notes
+
+[2026-12-30T13:38:42Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): ended at --mon-2 stopped (no --next) (agent bob-cli-1ax.1.2--mon-2)
+
+[2026-12-30T15:34:39Z · bryanbugyi34@gmail.com] Start from the attached diff (`previews-rescue.diff`). It contains all 48 changed files from the previous `bob-cli-1ax.1.2` run that was stopped during its last `just check`, so it is unverified. Its base commit is `c7e905110`. Apply it with `git apply --3way` (on `3e40f4ec4`, only `docs/develop/capture-performance.md` did not apply cleanly). Review the code against the phase scope, then run `just check`. One agent can finish what is left, so no child epic is needed.
+
+🔒 previews-rescue.diff
+
+## Attachments
+
+- 🔒 previews-rescue.diff · text/plain · 226.037 KiB (private attachment)
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
