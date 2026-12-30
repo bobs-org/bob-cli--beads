@@ -110,8 +110,8 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1ax.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2 |
+| [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 0 |
@@ -123,5 +123,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c7e9051`](https://github.com/bobs-org/bob-cli/commit/c7e905110f46af2058e2d5504382f0ed25ad60f6) | feat(capture): send Obsidian's task marks with the agenda | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 2026-12-30 01:23:18 EST |
-| bob-cli | [`f815557`](https://github.com/bobs-org/bob-cli/commit/f8155577232794dbfe501858e13bc3e1f981e738) | docs(memory): record that capture panel leans toward Obsidian's task marks | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:54:47 EST |
-| bob-plugins | [`bob-plugins@61e1fd2`](https://github.com/bobs-org/bob-plugins/commit/61e1fd2aa8bb10c63e2579b7094e46a2ec086d5f) | test(ledger-tools): enforce task-link mark parity and widget catalog | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:55:32 EST |
+| bob-mac-capture | [`bob-mac-capture@024170f`](https://github.com/bobs-org/bob-mac-capture/commit/024170fd4403ea4b22422dbf6bd50fc746ef4156) | feat(agenda): draw Obsidian task marks on agenda rows | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 2026-12-30 05:23:25 EST |

@@ -45,7 +45,9 @@ core: write the marks contract, catalog, and vectors, build the one module in bo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1ax.1.1][1] | Check notes before closing | 2 |
+| read-by | [agent:bob-cli-1ax.1.5--1][2] | Check how completed sibling phase bead recorded verification note and close | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md
 
 <!-- sase:referenced-by:end -->
