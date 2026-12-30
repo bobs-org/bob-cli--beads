@@ -53,10 +53,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1al](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1al.md) | [bob-cli-1al](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1al](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1al.md) | [bob-cli-1al](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`570151c`](https://github.com/bobs-org/bob-cli/commit/570151c02fa2c65426683dfaaaf4ed3a8c2c12cf) | feat(freshness): stop REVIEW tasks from decaying | [bob-cli-1al](README.md) | 2026-12-29 21:17:41 EST |
+| bob-plugins | [`bob-plugins@eebbd28`](https://github.com/bobs-org/bob-plugins/commit/eebbd28126a150071a1996af8ed2ffc62ee10057) | feat(freshness): only stamp keeps on REVIEW tasks | [bob-cli-1al](README.md) | 2026-12-29 21:18:23 EST |
