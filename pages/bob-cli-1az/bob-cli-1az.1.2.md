@@ -13,6 +13,12 @@ decline: add the no-record mark, bob questions decline, the relaxed close rule, 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.1](bob-cli-1az.1.1.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.1](bob-cli-1az.1.1.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.3](bob-cli-1az.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-1az.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md) | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 0 |
