@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / bob-cli-1b7
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1b7` · **Size:** large
 **Created:** 2026-12-30 19:51:19 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/picker_filter_keeps_typed_text.md][1] | approved plan for this task |
+| related | [bead:bob-cli-1b8][2] | bob-cli-1b8 — inspired by → bob-cli-1b7 · The idea came from the other task; neither one waits on the other. |
+| related | [bead:bob-cli-1b9][3] | bob-cli-1b9 — inspired by → bob-cli-1b7 · The idea came from the other task; neither one waits on the other. |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/picker_filter_keeps_typed_text.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1b8/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1b9/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +65,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1b7: Fix the `:` (and probably `^` too?) block ID prompt in the capture panel so the text that is pulled in is not highlighted (I wind up overwriting it often by mi… [open]"]
+    n0["bob-cli-1b7: Fix the `:` (and probably `^` too?) block ID prompt in the capture panel so the text that is pulled in is not highlighted (I wind up overwriting it often by mi… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1b7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1b7.md) | [bob-cli-1b7](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@d4ce0b8`](https://github.com/bobs-org/bob-mac-capture/commit/d4ce0b802303ea59e9a9c83544323c5eef11daeb) | fix(pickers): keep already typed text unselected when a capture picker opens | [bob-cli-1b7](README.md) | 2026-12-30 21:39:42 EST |
