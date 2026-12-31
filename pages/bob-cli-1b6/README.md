@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1b6
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 19:37:28 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1b6` · **Size:** medium
+**Created:** 2026-12-30 19:37:28 EST · **Closed:** 2026-12-30 19:50:41 EST
 
 ## Bob Task
 
@@ -42,9 +42,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-31T00:50:41Z · bob-cli-1b6] Research report written and registered as research:202612/mac_agent_build_load/mac_agent_build_load.md (file:explicit:4d86f20bebb8b297d8be31c8). Verified: December agent transcripts on two hosts, the Mac's own Swift build lock files, and 62 finished CI runs; both charts and the diagram were rendered and checked by eye. No test builds were run on the Mac because it was in use. No code or rules were changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1b6: Sase agents sometimes slow down my macbook by running swift builds there. Can you do some research with the goal of helping me think of the best way to fix thi… [open]"]
+    n0["bob-cli-1b6: Sase agents sometimes slow down my macbook by running swift builds there. Can you do some research with the goal of helping me think of the best way to fix thi… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1b6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1b6/README.md) | [bob-cli-1b6](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli--research | [`bob-cli--research@eb18577`](https://github.com/bobs-org/bob-cli--research/commit/eb185776c5501b7c8a0b3ca3aece3d6fceeca239) | docs(research): recommend limits on agent Swift builds on the MacBook | [bob-cli-1b6](README.md) | 2026-12-30 19:51:44 EST |
