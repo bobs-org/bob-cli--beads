@@ -22,7 +22,7 @@ one-item-submit: in bob-mac-capture, route Ctrl-G Return through bob capture-spl
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

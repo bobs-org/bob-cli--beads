@@ -56,8 +56,8 @@ flowchart TD
     n2["bob-cli-1ar.1.1: bob capture-split takes one item off a draft [closed]"]
     n3["bob-cli-1ar.1.2: Split client and lossless draft recovery [closed]"]
     n4["bob-cli-1ar.1.3: Ctrl-G Return submits one item and keeps the rest [closed]"]
-    n5["bob-cli-1ar.1.4: Spotlight, steady hand-off, and the waiting row [in_progress]"]
-    n6["bob-cli-1ar.1.5: Memory, guides, and an end-to-end check [in_progress]"]
+    n5["bob-cli-1ar.1.4: Spotlight, steady hand-off, and the waiting row [closed]"]
+    n6["bob-cli-1ar.1.5: Memory, guides, and an end-to-end check [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1ar.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 0 |
 
 ## Commits
@@ -90,3 +90,4 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@b4a19f1`](https://github.com/bobs-org/bob-mac-capture/commit/b4a19f1fbc6a6218a92c8e305cae8a24d8f98c6e) | feat(capture): split a draft and preserve both parts through recovery | [bob-cli-1ar.1.2](bob-cli-1ar.1.2.md) | 2026-12-30 13:19:54 EST |
 | bob-mac-capture | [`bob-mac-capture@0da1bdf`](https://github.com/bobs-org/bob-mac-capture/commit/0da1bdfd9542bd92aaa60972ece6c981ea8eb41e) | feat(capture): send one item with Control-G Return and keep the rest | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 2026-12-30 16:43:57 EST |
 | bob-mac-capture | [`bob-mac-capture@aff4a3d`](https://github.com/bobs-org/bob-mac-capture/commit/aff4a3d8d51b94e75df18944a879bee1a9e49a01) | feat(capture): light the item Control-G will send and hold the panel still | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 2026-12-31 05:19:21 EST |
+| bob-cli | [`10762f2`](https://github.com/bobs-org/bob-cli/commit/10762f23f178e3b6a1fd122ceb312261f51c44ea) | docs(capture): record one-item Ctrl-G Return split decision and guide | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 2026-12-31 06:28:41 EST |
