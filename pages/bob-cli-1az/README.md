@@ -63,8 +63,8 @@ flowchart TD
     n4["bob-cli-1az.1.3: Decline a record from a capture draft [closed]"]
     n5["bob-cli-1az.1.4: Answer Card that paints at once and can decline [closed]"]
     n6["bob-cli-1az.1.5: Obsidian writes the note, so the close stops waiting [closed]"]
-    n7["bob-cli-1az.1.6: Decline a record in Bob Mac Capture [in_progress]"]
-    n8["bob-cli-1az.1.7: Roll out, time it on the Mac, and record the rule [in_progress]"]
+    n7["bob-cli-1az.1.6: Decline a record in Bob Mac Capture [closed]"]
+    n8["bob-cli-1az.1.7: Roll out, time it on the Mac, and record the rule [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -90,10 +90,10 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-1az.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.1/README.md) | [bob-cli-1az.1.1](bob-cli-1az.1.1.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md) | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md) | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 1 |
-| [bbugyi200.athena.bob-cli-1az.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 0 |
-| [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 0 |
-| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 1 |
-| [bbugyi200.athena.bob-cli-1az.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md) | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 1 |
+| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md) | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | [bob-cli-1az.1](bob-cli-1az.1.md) | 0 |
 
 ## Commits
@@ -102,5 +102,7 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`ffaf070`](https://github.com/bobs-org/bob-cli/commit/ffaf0708af8e4ce73563395ff82976a5a0d66e6e) | perf(questions): reuse filing reads and skip unrelated queue searches | [bob-cli-1az.1.1](bob-cli-1az.1.1.md) | 2026-12-31 00:29:01 EST |
 | bob-cli | [`6af63c3`](https://github.com/bobs-org/bob-cli/commit/6af63c33e6f84e818ba48b8ace49ed7dca2afdd4) | feat(questions): let a question close without a record | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 2026-12-31 05:18:19 EST |
+| bob-plugins | [`bob-plugins@77d99f1`](https://github.com/bobs-org/bob-plugins/commit/77d99f1c6a6e50b60444100620c6b13c8f3e0366) | feat(ledger-tools): show the answer at once and close without a record | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 2026-12-31 05:52:55 EST |
 | bob-cli | [`896af0d`](https://github.com/bobs-org/bob-cli/commit/896af0d0df316963c4bc0fdda579bccc193ca758) | feat(capture)!: close a question without a record from a draft | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 2026-12-31 06:38:34 EST |
-| bob-mac-capture | [`bob-mac-capture@b45f6fd`](https://github.com/bobs-org/bob-mac-capture/commit/b45f6fd097b2abd399277026273f054481d4b340) | feat(capture): close a question without a record from the preview | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 2026-12-31 08:06:22 EST |
+| bob-plugins | [`bob-plugins@dca065f`](https://github.com/bobs-org/bob-plugins/commit/dca065f1547492fafa4c8ca2445a64a241f70cb5) | feat(questions): close a question from the open editor, with or without a record | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 2026-12-31 07:24:55 EST |
+| bob-cli | [`80c8376`](https://github.com/bobs-org/bob-cli/commit/80c8376888eba0912b1c3aa86e49973665b64921) | docs(questions): publish Mac rollout timings, update guide, and update memory | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 2026-12-31 08:39:43 EST |

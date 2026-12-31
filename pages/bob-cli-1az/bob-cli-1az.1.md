@@ -23,6 +23,10 @@
 
 One key on the Answer Card closes a question without a record. Closing with a record feels immediate, and capture offers the same choice.
 
+## Notes
+
+[2026-12-31T13:22:56Z · bob-cli-1ar.1.land--code] DISCOVERED ISSUE: `native::notebooks::snapshot::tests::filing_fills_a_cold_cache_and_reads_edits_without_rewriting_it` (src/native/notebooks/snapshot.rs:841, authored by bob-cli-1az.1.1 in ffaf0708af8e4ce73563395ff82976a5a0d66e6e) flakes under parallel `cargo test --lib`. In ToolRun f1d4a13a4f371f306a4e9daa0a052e5b (RUST_TEST_THREADS=16 on apollo), it failed with `assertion failed: fs::read(&file).unwrap().len() > 7`; it passed on unchanged snapshot.rs in ToolRun 0b84d8056decaefa8d3aaa1561f46584. Cause: `FilingInventory::load` persists through `vault_cache::load_namespace_with_policy` -> `ob::try_admit_cache_write()` (src/native/ob.rs:127), which uses process-global `CACHE_WRITE_STATE.try_lock()` and checks `!has_active_lock(&state)`. When another parallel lib test holds a maintenance lock or cache write during the rebuild after `fs::write(&file, "invalid")`, admission returns `None` and skips rewriting the 7-byte file.
+
 ## Agents
 
 | Agent | Bead | Commits |

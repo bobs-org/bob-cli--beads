@@ -33,13 +33,19 @@ Missed: Ctrl+D p95 150 ms and Enter = filing + 50 ms (Obsidian's part is about 2
 ## Dependencies
 
 - **Depends on:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [bob-cli-1az.1.7](bob-cli-1az.1.7.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1az.1.7](bob-cli-1az.1.7.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@dca065f`](https://github.com/bobs-org/bob-plugins/commit/dca065f1547492fafa4c8ca2445a64a241f70cb5) | feat(questions): close a question from the open editor, with or without a record | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 2026-12-31 07:24:55 EST |
 
 <!-- sase:referenced-by:start -->
 
