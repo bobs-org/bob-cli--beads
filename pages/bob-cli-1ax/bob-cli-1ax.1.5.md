@@ -26,13 +26,14 @@ parity: run bob's vectors through the Obsidian plugin, fail its tests when a new
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`f815557`](https://github.com/bobs-org/bob-cli/commit/f8155577232794dbfe501858e13bc3e1f981e738) | docs(memory): record that capture panel leans toward Obsidian's task marks | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:54:47 EST |
+| bob-plugins | [`bob-plugins@61e1fd2`](https://github.com/bobs-org/bob-plugins/commit/61e1fd2aa8bb10c63e2579b7094e46a2ec086d5f) | test(ledger-tools): enforce task-link mark parity and widget catalog | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 2026-12-30 04:55:32 EST |
 
 <!-- sase:referenced-by:start -->
 
