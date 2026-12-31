@@ -28,10 +28,16 @@ card: show the answer immediately, drop the second dry run, add the no-record ke
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 1 |
+| [bbugyi200.athena.bob-cli-1az.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| bob-plugins | [`bob-plugins@77d99f1`](https://github.com/bobs-org/bob-plugins/commit/77d99f1c6a6e50b60444100620c6b13c8f3e0366) | feat(ledger-tools): show the answer at once and close without a record | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 2026-12-31 05:52:55 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1az.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md
+
+<!-- sase:referenced-by:end -->

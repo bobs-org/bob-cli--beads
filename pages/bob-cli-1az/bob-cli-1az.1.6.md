@@ -13,7 +13,7 @@ mac: add the no-record button and key to the question previews by applying bob's
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.3](bob-cli-1az.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.3](bob-cli-1az.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.7](bob-cli-1az.1.7.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
