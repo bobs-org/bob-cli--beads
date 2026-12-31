@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1bp
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bp` · **Size:** large
 **Created:** 2026-12-31 10:41:04 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:bob-cli-1ar][1] | bob-cli-1bp — mentions → bob-cli-1ar |
+| implemented-by | [plan:202612/split_adds_to_today.md][1] | approved plan for this task |
+| related | [bead:bob-cli-1ar][2] | bob-cli-1bp — mentions → bob-cli-1ar |
 
-[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/README.md
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/split_adds_to_today.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/README.md
 
 <!-- sase:links:end -->
 
@@ -75,5 +77,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bp: Fix the `&lt;ctrl+g&gt;&lt;enter&gt;` keymap in the capture panel! [open]"]
+    n0["bob-cli-1bp: Fix the `&lt;ctrl+g&gt;&lt;enter&gt;` keymap in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bp](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bp.md) | [bob-cli-1bp](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`ed78195`](https://github.com/bobs-org/bob-cli/commit/ed781958d7c2aaacfeb868e51cbbb46d09affa17) | fix(capture-split): let captures that only add to today leave in any order | [bob-cli-1bp](README.md) | 2026-12-31 12:41:20 EST |
