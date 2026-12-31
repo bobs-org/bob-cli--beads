@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1br
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1br` · **Size:** large
 **Created:** 2026-12-31 12:19:47 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,12 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:dev-4w][1] | bob-cli-1br — mentions → dev-4w |
+| implemented-by | [plan:202612/capacity_gauge.md][1] | approved plan for this task |
+| related | [bead:dev-4w][2] | bob-cli-1br — mentions → dev-4w |
+| related | file:explicit:790473b022baeabd5454fe22 | attached via sase artifact create --bead |
 
-[1]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-4w/README.md
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capacity_gauge.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-4w/README.md
 
 <!-- sase:links:end -->
 
@@ -74,5 +77,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1br: Make the capacity indicator that we added to the capture panel look much nicer and stand out more! [open]"]
+    n0["bob-cli-1br: Make the capacity indicator that we added to the capture panel look much nicer and stand out more! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1br](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1br.md) | [bob-cli-1br](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@15ec191`](https://github.com/bobs-org/bob-mac-capture/commit/15ec1918795e8054cfda83b79dea040e385d21e5) | feat(capture): show the fleet's capacity as a colored gauge | [bob-cli-1br](README.md) | 2026-12-31 14:25:51 EST |
