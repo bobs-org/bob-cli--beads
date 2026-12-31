@@ -44,13 +44,14 @@ No child has a NO COMMIT note. epic-symbols lists none. bob-cli's red macOS unit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`c5d320e`](https://github.com/bobs-org/bob-cli/commit/c5d320e357c8a8695291f45123da7e30f49bdd8d) | fix(capture-split): refuse reordering #agent tasks across Pomodoro changes | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2026-12-31 09:54:43 EST |
+| bob-mac-capture | [`bob-mac-capture@37f23ce`](https://github.com/bobs-org/bob-mac-capture/commit/37f23cefbbf6fdd7569152d802084bebdec40127) | test(capture): cover restart during one-item write and saved template link | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2026-12-31 09:55:22 EST |
 
 <!-- sase:referenced-by:start -->
 

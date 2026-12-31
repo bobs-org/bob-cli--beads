@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1ar.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2 |
 
 ## Commits
 
@@ -94,6 +94,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@aff4a3d`](https://github.com/bobs-org/bob-mac-capture/commit/aff4a3d8d51b94e75df18944a879bee1a9e49a01) | feat(capture): light the item Control-G will send and hold the panel still | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 2026-12-31 05:19:21 EST |
 | bob-cli | [`10762f2`](https://github.com/bobs-org/bob-cli/commit/10762f23f178e3b6a1fd122ceb312261f51c44ea) | docs(capture): record one-item Ctrl-G Return split decision and guide | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 2026-12-31 06:28:41 EST |
 | bob-cli | [`c5d320e`](https://github.com/bobs-org/bob-cli/commit/c5d320e357c8a8695291f45123da7e30f49bdd8d) | fix(capture-split): refuse reordering #agent tasks across Pomodoro changes | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2026-12-31 09:54:43 EST |
+| bob-mac-capture | [`bob-mac-capture@37f23ce`](https://github.com/bobs-org/bob-mac-capture/commit/37f23cefbbf6fdd7569152d802084bebdec40127) | test(capture): cover restart during one-item write and saved template link | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2026-12-31 09:55:22 EST |
 
 <!-- sase:referenced-by:start -->
 
