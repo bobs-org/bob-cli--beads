@@ -19,7 +19,7 @@ bob: let capture-draft read a saved task by picker ref, place the copy in a draf
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1au.1.2](bob-cli-1au.1.2.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1au.1.2](bob-cli-1au.1.2.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

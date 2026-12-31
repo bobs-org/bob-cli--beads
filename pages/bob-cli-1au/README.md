@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1au
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1au` · **Size:** large
-**Created:** 2026-12-29 19:22:45 EST
+**Created:** 2026-12-29 19:22:45 EST · **Closed:** 2026-12-31 01:44:14 EST
 
 <!-- sase:links:start -->
 
@@ -66,10 +66,10 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1au: Implement the best version of the recommendation made by “I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel… [in_progress]"]
-    n1["bob-cli-1au.1: Duplicate a task into the capture draft [in_progress]"]
+    n0["bob-cli-1au: Implement the best version of the recommendation made by “I need a way to easily duplicate an Obsidian task by inserting it in-place from the the capture panel… [closed]"]
+    n1["bob-cli-1au.1: Duplicate a task into the capture draft [closed]"]
     n2["bob-cli-1au.1.1: Bob copies a saved task and places it in a draft [closed]"]
-    n3["bob-cli-1au.1.2: The Duplicate card in Mac Capture [in_progress]"]
+    n3["bob-cli-1au.1.2: The Duplicate card in Mac Capture [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1au](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.md) | [bob-cli-1au](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1au.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.land/README.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 1 |
 
 ## Commits
 
@@ -92,3 +92,4 @@ flowchart TD
 | bob-cli | [`13d76bf`](https://github.com/bobs-org/bob-cli/commit/13d76bf76085fec8cefc450ec59fac566774d66a) | feat(capture): copy a saved task into the draft being typed | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 2026-12-30 17:25:54 EST |
 | bob-cli | [`fbafb59`](https://github.com/bobs-org/bob-cli/commit/fbafb59a5e267d07d33c52a54fdd09c5a2fd8f05) | docs(capture): record how the Mac Duplicate card copies a task | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:36:43 EST |
 | bob-mac-capture | [`bob-mac-capture@2e50ad5`](https://github.com/bobs-org/bob-mac-capture/commit/2e50ad522ac20d176db8bc716770fcdfd1ee2695) | feat(capture): duplicate a saved task into the draft with Command-D | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:40:15 EST |
+| bob-mac-capture | [`bob-mac-capture@55aa0b5`](https://github.com/bobs-org/bob-mac-capture/commit/55aa0b5052e191011d8e0d84f1b8fd23867d7743) | fix(capture): keep a copied task out of Similar tasks after another item is sent | [bob-cli-1au.1](bob-cli-1au.1.md) | 2026-12-31 01:45:23 EST |
