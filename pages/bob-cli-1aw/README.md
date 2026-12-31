@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/zero_length_past_pomodoros.md][1] | approved plan for this task |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/zero_length_past_pomodoros.md
 
 <!-- sase:links:end -->
@@ -72,10 +74,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aw.md) | [bob-cli-1aw](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1aw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aw.md) | [bob-cli-1aw](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`e013df2`](https://github.com/bobs-org/bob-cli/commit/e013df267b0ff8bc5c2fdcd30b4cbed289a0af43) | feat(capture): record zero-length past Pomodoros with x=name0 | [bob-cli-1aw](README.md) | 2026-12-30 18:26:57 EST |
+| bob-mac-capture | [`bob-mac-capture@8c4a4e3`](https://github.com/bobs-org/bob-mac-capture/commit/8c4a4e3fa29c2c89b96aea5b903fbc34ffafd98c) | feat(capture): show past sessions that took no time without a repeated clock | [bob-cli-1aw](README.md) | 2026-12-30 19:22:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1aw--3][1] | Check landing state and notes before landing | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1aw.md
+
+<!-- sase:referenced-by:end -->
