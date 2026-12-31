@@ -14,7 +14,7 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 ## Dependencies
 
 - **Blocks:** [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 

@@ -13,7 +13,7 @@ plugin_projects: in bob-plugins, add the owner lookup twin and use it for projec
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

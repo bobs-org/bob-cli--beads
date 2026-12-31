@@ -90,7 +90,7 @@ flowchart TD
     n6["bob-cli-1bq.1.13: The idea note setting [in_progress]"]
     n7["bob-cli-1bq.1.14: End-to-end drills and the guide [in_progress]"]
     n8["bob-cli-1bq.1.15: Glossary strand [in_progress]"]
-    n9["bob-cli-1bq.1.2: The idea note type and its owner [in_progress]"]
+    n9["bob-cli-1bq.1.2: The idea note type and its owner [closed]"]
     n10["bob-cli-1bq.1.3: Project blocking reaches the idea note [in_progress]"]
     n11["bob-cli-1bq.1.4: Find a task in either note [in_progress]"]
     n12["bob-cli-1bq.1.5: One ID space, and the right gates [in_progress]"]
@@ -139,14 +139,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 0 |
@@ -160,7 +160,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| bob-plugins | [`bob-plugins@42f138c`](https://github.com/bobs-org/bob-plugins/commit/42f138cd97e8b3b73795d6163e17b55355f2c9f6) | perf(ledger-tools): halve the settle pass and profile big notes | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 2026-12-31 15:25:44 EST |
+| bob-cli | [`7211db5`](https://github.com/bobs-org/bob-cli/commit/7211db53129deec3ded64027c727d53f84406753) | feat(idea-notes): recognize idea notes and look up their owner | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 2026-12-31 17:57:21 EST |
 
 <!-- sase:referenced-by:start -->
 
