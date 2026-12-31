@@ -1,0 +1,17 @@
+# Bead: bob-cli-1bq.1.7 — Project cancel, reopen, and counts
+
+[Bead Pages](../README.md) / [bob-cli-1bq.1](bob-cli-1bq.1.md) / bob-cli-1bq.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1bq.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.plan.md) · **Assignee:** `bob-cli-1bq.1.7` · **Size:** medium
+**Created:** 2026-12-31 13:25:47 EST
+**Plan:** [202612/idea\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/idea_notes.md)
+
+## Description
+
+lifecycle: in bob-cli, include idea-note tasks when a project is canceled or reopened, in its open-task count, and when deciding that a project is empty.
+
+## Dependencies
+
+- **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ◐ · ⧖ 2026-12-31
