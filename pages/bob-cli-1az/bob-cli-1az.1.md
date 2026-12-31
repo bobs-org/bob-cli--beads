@@ -62,13 +62,14 @@ epic-symbols: none. This repo has no symvision recipe.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | [bob-cli-1az.1](bob-cli-1az.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-1az.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | [bob-cli-1az.1](bob-cli-1az.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5742713`](https://github.com/bobs-org/bob-cli/commit/57427139d254547711abe8ff2c7f0af5f5925c50) | fix(capture): split a bulk draft that closes a question without a record | [bob-cli-1az.1](bob-cli-1az.1.md) | 2026-12-31 10:37:17 EST |
+| bob-cli--plans | [`bob-cli--plans@4d556eb`](https://github.com/bobs-org/bob-cli--plans/commit/4d556ebd2a8a8a1c457a57c155f3685f0f645ae3) | docs(plans): mark fast\_question\_close done | [bob-cli-1az.1](bob-cli-1az.1.md) | 2026-12-31 10:38:02 EST |
 
 <!-- sase:referenced-by:start -->
 

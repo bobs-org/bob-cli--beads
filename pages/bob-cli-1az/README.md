@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md) | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 1 |
-| [bbugyi200.athena.bob-cli-1az.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | [bob-cli-1az.1](bob-cli-1az.1.md) | 1 |
+| [bbugyi200.athena.bob-cli-1az.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | [bob-cli-1az.1](bob-cli-1az.1.md) | 2 |
 
 ## Commits
 
@@ -110,6 +110,7 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@b45f6fd`](https://github.com/bobs-org/bob-mac-capture/commit/b45f6fd097b2abd399277026273f054481d4b340) | feat(capture): close a question without a record from the preview | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 2026-12-31 08:06:22 EST |
 | bob-cli | [`80c8376`](https://github.com/bobs-org/bob-cli/commit/80c8376888eba0912b1c3aa86e49973665b64921) | docs(questions): publish Mac rollout timings, update guide, and update memory | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 2026-12-31 08:39:43 EST |
 | bob-cli | [`5742713`](https://github.com/bobs-org/bob-cli/commit/57427139d254547711abe8ff2c7f0af5f5925c50) | fix(capture): split a bulk draft that closes a question without a record | [bob-cli-1az.1](bob-cli-1az.1.md) | 2026-12-31 10:37:17 EST |
+| bob-cli--plans | [`bob-cli--plans@4d556eb`](https://github.com/bobs-org/bob-cli--plans/commit/4d556ebd2a8a8a1c457a57c155f3685f0f645ae3) | docs(plans): mark fast\_question\_close done | [bob-cli-1az.1](bob-cli-1az.1.md) | 2026-12-31 10:38:02 EST |
 
 <!-- sase:referenced-by:start -->
 
