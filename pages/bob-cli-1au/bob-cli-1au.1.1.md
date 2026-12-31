@@ -32,3 +32,15 @@ bob: let capture-draft read a saved task by picker ref, place the copy in a draf
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`13d76bf`](https://github.com/bobs-org/bob-cli/commit/13d76bf76085fec8cefc450ec59fac566774d66a) | feat(capture): copy a saved task into the draft being typed | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 2026-12-30 17:25:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1au.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md
+
+<!-- sase:referenced-by:end -->
