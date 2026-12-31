@@ -23,7 +23,7 @@ decline: add the no-record mark, bob questions decline, the relaxed close rule, 
 
 - **Depends on:** [bob-cli-1az.1.1](bob-cli-1az.1.1.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.3](bob-cli-1az.1.3.md) ◐ · ⧖ 2026-12-30
-- **Blocks:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -36,3 +36,15 @@ decline: add the no-record mark, bob questions decline, the relaxed close rule, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`6af63c3`](https://github.com/bobs-org/bob-cli/commit/6af63c33e6f84e818ba48b8ace49ed7dca2afdd4) | feat(questions): let a question close without a record | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 2026-12-31 05:18:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1az.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md
+
+<!-- sase:referenced-by:end -->

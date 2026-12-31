@@ -13,7 +13,7 @@ close: apply bob's note edit in the editor, carry a declined record through ever
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.4](bob-cli-1az.1.4.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.7](bob-cli-1az.1.7.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
