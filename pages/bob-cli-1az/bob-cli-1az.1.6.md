@@ -11,6 +11,10 @@
 
 mac: add the no-record button and key to the question previews by applying bob's draft edit.
 
+## Notes
+
+[2026-12-31T13:05:44Z · bob-cli-1az.1.6--1] PROPOSED FOLLOW-UP: Style inline Markdown in the Mac question banners — CaptureQuestionCloseBanner and CaptureQuestionDeclinedBanner draw the answer with Text(verbatim:), so an answer such as Run `bob pair`. shows its backticks, while the filed record card styles the same answer as code. Cosmetic; seen in the CI render capture-no-record-question-declined-unread.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1az.1.3](bob-cli-1az.1.3.md) ✓ · ⧖ 2026-12-30
@@ -20,4 +24,10 @@ mac: add the no-record button and key to the question previews by applying bob's
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@b45f6fd`](https://github.com/bobs-org/bob-mac-capture/commit/b45f6fd097b2abd399277026273f054481d4b340) | feat(capture): close a question without a record from the preview | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 2026-12-31 08:06:22 EST |

@@ -28,7 +28,13 @@ draft: accept `- record:: no` under !note:id, offer it in completion, and return
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md) | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md) | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`896af0d`](https://github.com/bobs-org/bob-cli/commit/896af0d0df316963c4bc0fdda579bccc193ca758) | feat(capture)!: close a question without a record from a draft | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 2026-12-31 06:38:34 EST |
 
 <!-- sase:referenced-by:start -->
 
