@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1ba
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-30 20:15:06 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `ku` · **Size:** large
+**Created:** 2026-12-30 20:15:06 EST · **Closed:** 2026-12-30 21:09:26 EST
 
 <!-- sase:links:start -->
 
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-29c][1] | bob-cli-1ba — mentions → sase-29c |
+| implemented-by | [plan:202612/bob_build_memory.md][1] | approved plan for this task |
+| related | [bead:sase-29c][2] | bob-cli-1ba — mentions → sase-29c |
 
-[1]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-29c/README.md
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/bob_build_memory.md
+[2]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-29c/README.md
 
 <!-- sase:links:end -->
 
@@ -59,9 +61,28 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2026-12-31T02:05:12Z · ku] BEAD TAKEOVER: ku took this bead over from bob-cli-1ba (latest turn failed; nothing resumes it). No saved work of that agent was found.
+
+[2026-12-31T02:09:26Z · ku] Verified that project memory is current, AGENTS.md and CLAUDE.md each show the full build guidance once, and compiling_bob.md resolves the Mac CI install decision. Only the expected home memory refresh remains deferred.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ba: Add to Bob's memory that a machine requires at least 8 GB to build it. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2c94f5cfb.a2ea82ff2627cdc1&gt; [open]"]
+    n0["bob-cli-1ba: Add to Bob's memory that a machine requires at least 8 GB to build it. 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2c94f5cfb.a2ea82ff2627cdc1&gt; [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1ba](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ba.md) | [bob-cli-1ba](README.md) | 0 |
+| [bbugyi200.apollo.ku](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.ku/README.md) | [bob-cli-1ba](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`094292b`](https://github.com/bobs-org/bob-cli/commit/094292b5eb0808b98d64021f0c7594f768bbfb48) | docs(memory): steer Bob builds off the 8 GB MacBook | [bob-cli-1ba](README.md) | 2026-12-30 21:10:48 EST |
