@@ -14,3 +14,9 @@ memory: add the idea-note glossary strand and the related memory notes, each onl
 ## Dependencies
 
 - **Depends on:** [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |

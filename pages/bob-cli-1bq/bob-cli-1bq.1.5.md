@@ -15,3 +15,9 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 
 - **Blocks:** [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 0 |

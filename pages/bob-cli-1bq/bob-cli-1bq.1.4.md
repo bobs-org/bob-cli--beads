@@ -15,3 +15,9 @@ locate: in bob-cli, make @owner+id and owner:id find a task in either note on ev
 
 - **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 0 |

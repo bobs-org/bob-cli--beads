@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / bob-cli-1bq
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bq.plan` · **Size:** large
 **Created:** 2026-12-31 12:12:20 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/idea_notes.md][1] | approved plan for this task |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/idea_notes.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -21,7 +35,8 @@ Created: 2026-12-27
 
 ### Notes
 
-- 2026-12-31 12:09 — I was thinking that we should maybe require that this behavior be configured on the project file (e.g. in its frontmatter)?
+- 2026-12-31 12:09 — I was thinking that we should maybe require that this behavior be configured on the project file (e.g. in its frontmatter)?  
+- 2026-12-31 12:26 — We should make sure to show a link to this ideas note from the area/project card of the corresponding area/project note. This link should have counts next to it showing how many tasks exist in that file of each priority (P1-P4). Don't show counts for priority levels that are not present in that file.
 
 ### Goals
 
@@ -52,9 +67,121 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-31T17:29:35Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: We should make sure to show a link to this ideas note from the area/project card of the corresponding area/project note. This link should have counts next to it showing how many tasks exist in that file of each priority (P1-P4). Don't show counts for priority levels that are not present in that file.
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bq: Migrate prioritized tasks from area/project notes that have many of them (e.g. sase) to `[link withheld]` files (e.g. `[link withheld]`)! [open]"]
+    n0["bob-cli-1bq: Migrate prioritized tasks from area/project notes that have many of them (e.g. sase) to `[link withheld]` files (e.g. `[link withheld]`)! [in_progress]"]
+    n1["bob-cli-1bq.1: Idea notes for parked tasks [in_progress]"]
+    n2["bob-cli-1bq.1.1: Measure big notes in real Obsidian [closed]"]
+    n3["bob-cli-1bq.1.10: The mover and bob ideas sync, list, check [in_progress]"]
+    n4["bob-cli-1bq.1.11: Turning a pair on and off, and the tick step [in_progress]"]
+    n5["bob-cli-1bq.1.12: The card row and the idea note's own card [in_progress]"]
+    n6["bob-cli-1bq.1.13: The idea note setting [in_progress]"]
+    n7["bob-cli-1bq.1.14: End-to-end drills and the guide [in_progress]"]
+    n8["bob-cli-1bq.1.15: Glossary strand [in_progress]"]
+    n9["bob-cli-1bq.1.2: The idea note type and its owner [in_progress]"]
+    n10["bob-cli-1bq.1.3: Project blocking reaches the idea note [in_progress]"]
+    n11["bob-cli-1bq.1.4: Find a task in either note [in_progress]"]
+    n12["bob-cli-1bq.1.5: One ID space, and the right gates [in_progress]"]
+    n13["bob-cli-1bq.1.6: Project rules in the plugins [in_progress]"]
+    n14["bob-cli-1bq.1.7: Project cancel, reopen, and counts [in_progress]"]
+    n15["bob-cli-1bq.1.8: Capture pickers and completion [in_progress]"]
+    n16["bob-cli-1bq.1.9: Labels, pickers, and a tolerant settings reader [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n1 --> n14
+    n1 --> n15
+    n1 --> n16
+    n2 -.-> n9
+    n3 -.-> n4
+    n4 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n7
+    n7 -.-> n8
+    n9 -.-> n10
+    n9 -.-> n11
+    n9 -.-> n12
+    n9 -.-> n13
+    n10 -.-> n14
+    n11 -.-> n15
+    n12 -.-> n3
+    n13 -.-> n16
+    n14 -.-> n4
+    n15 -.-> n4
+    n16 -.-> n4
+    n16 -.-> n5
+    n16 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@42f138c`](https://github.com/bobs-org/bob-plugins/commit/42f138cd97e8b3b73795d6163e17b55355f2c9f6) | perf(ledger-tools): halve the settle pass and profile big notes | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 2026-12-31 15:25:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.cdx][1] | Read the 12:29 bob-dispatch user note as quoted data for any research change | 4 |
+| read-by | [agent:bob-cli-1bq.cld][2] | Review bead changes | 2 |
+| read-by | [agent:bob-cli-1bq.final][3] | Review bead changes and the task brief before leading the research | 1 |
+| read-by | [agent:bob-cli-1bq.gem][4] | Review new user note added to bob-cli-1bq during research | 2 |
+| read-by | [agent:bob-cli-1bq.grk][5] | Read the idea-note migration task and any feedback before researching | 1 |
+| read-by | [agent:bob-cli-1bq.image][6] | Review the flagged user note for any clarification of the idea notes visual | 1 |
+| read-by | [agent:bob-cli-1bq.linker][7] | Review bead changes | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.cdx/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.cld/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.final/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.gem/README.md
+[5]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.grk/README.md
+[6]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.image/README.md
+[7]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.linker/README.md
+
+<!-- sase:referenced-by:end -->

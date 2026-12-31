@@ -15,3 +15,9 @@ mover: in bob-cli, build the placement rule and the two-way mover with replay, q
 
 - **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |

@@ -15,3 +15,9 @@ card: in bob-plugins, add the Ideas row with P1 to P4 counts to Area and Project
 
 - **Blocks:** [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 0 |

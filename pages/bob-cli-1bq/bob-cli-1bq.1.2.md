@@ -13,8 +13,14 @@ pair: in bob-cli, recognise the idea_note type and key, add one shared owner loo
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 0 |
