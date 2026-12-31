@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1bc
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bc` · **Size:** large
 **Created:** 2026-12-30 20:37:46 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_headline_on_top.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/task_headline_on_top.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -40,5 +52,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bc: Make it so whenever we jump to a task in Obsidian, we scroll the screen so the task's headline is shown at the top of the screen (make sure it is not cut off)! [open]"]
+    n0["bob-cli-1bc: Make it so whenever we jump to a task in Obsidian, we scroll the screen so the task's headline is shown at the top of the screen (make sure it is not cut off)! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-1bc](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1bc.md) | [bob-cli-1bc](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@ed9e373`](https://github.com/bobs-org/bob-plugins/commit/ed9e373bcf7edf34ecd7b392b280b09a88329aff) | feat(navigation): put a task's headline at the top after every jump | [bob-cli-1bc](README.md) | 2026-12-30 23:07:24 EST |
