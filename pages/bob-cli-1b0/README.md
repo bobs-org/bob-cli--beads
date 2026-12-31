@@ -72,10 +72,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1b0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1b0.md) | [bob-cli-1b0](README.md) | 1 |
+| [bbugyi200.athena.bob-cli-1b0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1b0.md) | [bob-cli-1b0](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`b36131f`](https://github.com/bobs-org/bob-cli/commit/b36131f9d2cca28b0c5f2cf19ab0c6c2b3a18cce) | feat(plan): list today's PDFs in bob plan -f json | [bob-cli-1b0](README.md) | 2026-12-31 04:59:01 EST |
+| bob-mac-capture | [`bob-mac-capture@f0085fe`](https://github.com/bobs-org/bob-mac-capture/commit/f0085fe47c7dbc194f2f893660fdd08678ce66e0) | feat(refs): show today's PDFs with Command-D | [bob-cli-1b0](README.md) | 2026-12-31 04:59:23 EST |
