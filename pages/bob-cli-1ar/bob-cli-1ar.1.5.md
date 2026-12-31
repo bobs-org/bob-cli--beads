@@ -30,3 +30,15 @@ record-and-prove: apply the accepted memory changes, update the bob-cli guides, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`10762f2`](https://github.com/bobs-org/bob-cli/commit/10762f23f178e3b6a1fd122ceb312261f51c44ea) | docs(capture): record one-item Ctrl-G Return split decision and guide | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 2026-12-31 06:28:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ar.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md
+
+<!-- sase:referenced-by:end -->

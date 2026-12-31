@@ -43,7 +43,9 @@ spotlight: in bob-mac-capture, light the aimed item and dim the others, hold the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1ar.1.4--9][1] | Check for new instructions before landing the phase | 1 |
+| read-by | [agent:bob-cli-1ar.1.5][2] | Check completed sibling phase notes and commits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,7 +43,9 @@ one-item-submit: in bob-mac-capture, route Ctrl-G Return through bob capture-spl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1ar.1.3--1][1] | Check for changes and notes before landing the phase | 1 |
+| read-by | [agent:bob-cli-1ar.1.5][2] | Check completed sibling phase notes and commits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md
 
 <!-- sase:referenced-by:end -->

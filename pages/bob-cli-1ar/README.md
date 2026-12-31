@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / bob-cli-1ar
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1ar` · **Size:** large
-**Created:** 2026-12-29 18:04:50 EST
+**Created:** 2026-12-29 18:04:50 EST · **Closed:** 2026-12-31 09:52:46 EST
 
 <!-- sase:links:start -->
 
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_one_item.md][1] | approved plan for this task |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_one_item.md
 
@@ -51,8 +53,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1ar: Add support for the `&lt;ctrl-g&gt;&lt;enter&gt;` keymap in the capture panel that submits just the currently selected (by the cursor) capture inside of a bulk capture. [in_progress]"]
-    n1["bob-cli-1ar.1: Capture just the item at the caret with Ctrl-G Return [in_progress]"]
+    n0["bob-cli-1ar: Add support for the `&lt;ctrl-g&gt;&lt;enter&gt;` keymap in the capture panel that submits just the currently selected (by the cursor) capture inside of a bulk capture. [closed]"]
+    n1["bob-cli-1ar.1: Capture just the item at the caret with Ctrl-G Return [closed]"]
     n2["bob-cli-1ar.1.1: bob capture-split takes one item off a draft [closed]"]
     n3["bob-cli-1ar.1.2: Split client and lossless draft recovery [closed]"]
     n4["bob-cli-1ar.1.3: Ctrl-G Return submits one item and keeps the rest [closed]"]
@@ -80,7 +82,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1ar.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ar.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ar.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 1 |
 
 ## Commits
 
@@ -91,3 +93,16 @@ flowchart TD
 | bob-mac-capture | [`bob-mac-capture@0da1bdf`](https://github.com/bobs-org/bob-mac-capture/commit/0da1bdfd9542bd92aaa60972ece6c981ea8eb41e) | feat(capture): send one item with Control-G Return and keep the rest | [bob-cli-1ar.1.3](bob-cli-1ar.1.3.md) | 2026-12-30 16:43:57 EST |
 | bob-mac-capture | [`bob-mac-capture@aff4a3d`](https://github.com/bobs-org/bob-mac-capture/commit/aff4a3d8d51b94e75df18944a879bee1a9e49a01) | feat(capture): light the item Control-G will send and hold the panel still | [bob-cli-1ar.1.4](bob-cli-1ar.1.4.md) | 2026-12-31 05:19:21 EST |
 | bob-cli | [`10762f2`](https://github.com/bobs-org/bob-cli/commit/10762f23f178e3b6a1fd122ceb312261f51c44ea) | docs(capture): record one-item Ctrl-G Return split decision and guide | [bob-cli-1ar.1.5](bob-cli-1ar.1.5.md) | 2026-12-31 06:28:41 EST |
+| bob-cli | [`c5d320e`](https://github.com/bobs-org/bob-cli/commit/c5d320e357c8a8695291f45123da7e30f49bdd8d) | fix(capture-split): refuse reordering #agent tasks across Pomodoro changes | [bob-cli-1ar.1](bob-cli-1ar.1.md) | 2026-12-31 09:54:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1ar.1.5][1] | Check original task bead context, research refs, and acceptance details | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md
+
+<!-- sase:referenced-by:end -->

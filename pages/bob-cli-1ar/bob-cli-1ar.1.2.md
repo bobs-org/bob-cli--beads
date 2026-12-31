@@ -43,7 +43,9 @@ held-draft: in bob-mac-capture, add the split client and a testable held draft t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1ar.1.2--2][1] | Recheck assigned held-draft scope and prior evidence before staged landing | 1 |
+| read-by | [agent:bob-cli-1ar.1.5][2] | Check completed sibling phase notes and commits | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md
 
 <!-- sase:referenced-by:end -->
