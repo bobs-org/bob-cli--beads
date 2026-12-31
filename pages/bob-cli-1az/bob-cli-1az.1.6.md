@@ -20,4 +20,4 @@ mac: add the no-record button and key to the question previews by applying bob's
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.6/README.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 0 |

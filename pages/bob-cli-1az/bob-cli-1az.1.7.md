@@ -13,7 +13,7 @@ prove: check every host, sync the plugins, publish before and after timings, fin
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.5](bob-cli-1az.1.5.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.5](bob-cli-1az.1.5.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [bob-cli-1az.1.6](bob-cli-1az.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
