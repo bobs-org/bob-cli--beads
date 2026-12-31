@@ -15,4 +15,5 @@ flowchart TD
 
 ## Runs
 
-- [bob-cli-1bj](../bob-cli-1bj/README.md) ● running
+- [bob-cli-1bs](../bob-cli-1bs/README.md) ● running
+- [bob-cli-1bj](../bob-cli-1bj/README.md) ✓ done · 2026-12-31
