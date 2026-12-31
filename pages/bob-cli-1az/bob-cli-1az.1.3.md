@@ -13,7 +13,7 @@ draft: accept `- record:: no` under !note:id, offer it in completion, and return
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.6](bob-cli-1az.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

@@ -13,7 +13,7 @@ card: show the answer immediately, drop the second dry run, add the no-record ke
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [bob-cli-1az.1.5](bob-cli-1az.1.5.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

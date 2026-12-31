@@ -19,7 +19,7 @@ fast: make bob's question form, filing and !note:id preview several times faster
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [bob-cli-1az.1.2](bob-cli-1az.1.2.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -32,3 +32,15 @@ fast: make bob's question form, filing and !note:id preview several times faster
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ffaf070`](https://github.com/bobs-org/bob-cli/commit/ffaf0708af8e4ce73563395ff82976a5a0d66e6e) | perf(questions): reuse filing reads and skip unrelated queue searches | [bob-cli-1az.1.1](bob-cli-1az.1.1.md) | 2026-12-31 00:29:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1az.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.1/README.md
+
+<!-- sase:referenced-by:end -->

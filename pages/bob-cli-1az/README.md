@@ -59,7 +59,7 @@ flowchart TD
     n0["bob-cli-1az: Add a way for me to decline to save a question record when closing a question task and make closing question tasks (the full E2E experience) MUCH faster! [in_progress]"]
     n1["bob-cli-1az.1: Close questions fast, with or without a record [in_progress]"]
     n2["bob-cli-1az.1.1: Filing reads only what it needs [closed]"]
-    n3["bob-cli-1az.1.2: Decline a record in bob [in_progress]"]
+    n3["bob-cli-1az.1.2: Decline a record in bob [closed]"]
     n4["bob-cli-1az.1.3: Decline a record from a capture draft [in_progress]"]
     n5["bob-cli-1az.1.4: Answer Card that paints at once and can decline [in_progress]"]
     n6["bob-cli-1az.1.5: Obsidian writes the note, so the close stops waiting [in_progress]"]
@@ -88,7 +88,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.bob-cli-1az](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.md) | [bob-cli-1az](README.md) | 0 |
 | [bbugyi200.athena.bob-cli-1az.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.1/README.md) | [bob-cli-1az.1.1](bob-cli-1az.1.1.md) | 1 |
-| [bbugyi200.athena.bob-cli-1az.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md) | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md) | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 1 |
 | [bbugyi200.athena.bob-cli-1az.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md) | [bob-cli-1az.1.3](bob-cli-1az.1.3.md) | 0 |
 | [bbugyi200.athena.bob-cli-1az.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | [bob-cli-1az.1.4](bob-cli-1az.1.4.md) | 0 |
 | [bbugyi200.athena.bob-cli-1az.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.5/README.md) | [bob-cli-1az.1.5](bob-cli-1az.1.5.md) | 0 |
@@ -101,3 +101,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ffaf070`](https://github.com/bobs-org/bob-cli/commit/ffaf0708af8e4ce73563395ff82976a5a0d66e6e) | perf(questions): reuse filing reads and skip unrelated queue searches | [bob-cli-1az.1.1](bob-cli-1az.1.1.md) | 2026-12-31 00:29:01 EST |
+| bob-cli | [`6af63c3`](https://github.com/bobs-org/bob-cli/commit/6af63c33e6f84e818ba48b8ace49ed7dca2afdd4) | feat(questions): let a question close without a record | [bob-cli-1az.1.2](bob-cli-1az.1.2.md) | 2026-12-31 05:18:19 EST |
