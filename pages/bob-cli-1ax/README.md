@@ -76,7 +76,7 @@ flowchart TD
     n5["bob-cli-1ax.1.4: Robot, mark view, and agenda in the Mac app [closed]"]
     n6["bob-cli-1ax.1.5: Keep Obsidian, bob, and the app in step [closed]"]
     n7["bob-cli-1ax.1.6: Marks in the app's previews [in_progress]"]
-    n8["bob-cli-1ax.1.7: Marks in the app's pickers [in_progress]"]
+    n8["bob-cli-1ax.1.7: Marks in the app's pickers [closed]"]
     n9["bob-cli-1ax.1.8: Unblocked and frees marks in bob walks [closed]"]
     n10["bob-cli-1ax.1.9: Planning marks on the agenda [closed]"]
     n0 --> n1
@@ -108,11 +108,11 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1ax](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.md) | [bob-cli-1ax](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1ax.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) | [bob-cli-1ax.1.4](bob-cli-1ax.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) | [bob-cli-1ax.1.5](bob-cli-1ax.1.5.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1ax.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.6.md) | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1ax.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 1 |
@@ -128,4 +128,6 @@ flowchart TD
 | bob-cli | [`da0cc5c`](https://github.com/bobs-org/bob-cli/commit/da0cc5ce4761e120dc237a6f1caaaed215437857) | feat(walks): send unblocked and frees marks for today's Task Links | [bob-cli-1ax.1.8](bob-cli-1ax.1.8.md) | 2026-12-30 10:48:55 EST |
 | bob-cli | [`7e1173a`](https://github.com/bobs-org/bob-cli/commit/7e1173acd9e669513fc2a556c70e0c42e8b247cb) | feat(capture): show agent marks on task picker and similar-task rows | [bob-cli-1ax.1.3](bob-cli-1ax.1.3.md) | 2026-12-30 12:20:39 EST |
 | bob-mac-capture | [`bob-mac-capture@cc72d50`](https://github.com/bobs-org/bob-mac-capture/commit/cc72d506816954e7eac049bb5e5bbc0aabac4fd4) | feat(agenda): merge bob walks planning marks into agenda rows | [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) | 2026-12-30 13:18:32 EST |
+| bob-cli | [`525aa8a`](https://github.com/bobs-org/bob-cli/commit/525aa8ab516fdfa1c6131a202cd9ca0c19d78c8e) | feat(capture): add task marks to capture previews | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 2026-12-30 15:29:09 EST |
 | bob-mac-capture | [`bob-mac-capture@a219a1d`](https://github.com/bobs-org/bob-mac-capture/commit/a219a1d1cd613c97e0724709d66b4fe6a546e37f) | feat(pickers): draw Obsidian agent marks on picker and Similar Tasks rows | [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) | 2026-12-30 16:12:34 EST |
+| bob-mac-capture | [`bob-mac-capture@b4fd9de`](https://github.com/bobs-org/bob-mac-capture/commit/b4fd9de65df28b5dd664f43cf755613742f0066d) | feat(previews): draw Obsidian task marks on preview rows | [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) | 2026-12-30 20:15:18 EST |

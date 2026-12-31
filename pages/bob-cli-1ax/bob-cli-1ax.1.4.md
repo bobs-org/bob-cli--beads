@@ -21,7 +21,7 @@ mac_agenda: decode marks, draw the robot and the shared mark view, and show them
 
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.6](bob-cli-1ax.1.6.md) ◐ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [bob-cli-1ax.1.9](bob-cli-1ax.1.9.md) ✓ · ⧖ 2026-12-29
 
 ## Agents

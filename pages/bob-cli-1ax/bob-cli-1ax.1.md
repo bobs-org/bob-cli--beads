@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_panel_task_marks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/capture_panel_task_marks.md
 
@@ -38,7 +38,9 @@ Show the robot, state, machine and other fast Obsidian marks on capture panel ta
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1aq.1.1][1] | Sibling epic touches the same rows; need its landing state | 1 |
+| read-by | [agent:bob-cli-1aq.1.land][2] | Check the state of the marks epic that shares these rows | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md
 
 <!-- sase:referenced-by:end -->

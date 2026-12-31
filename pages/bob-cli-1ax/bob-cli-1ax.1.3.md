@@ -24,7 +24,7 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 ## Dependencies
 
 - **Depends on:** [bob-cli-1ax.1.1](bob-cli-1ax.1.1.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [bob-cli-1ax.1.7](bob-cli-1ax.1.7.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -45,9 +45,11 @@ pickers: add agent marks to capture-complete and capture-related task rows from 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1aq.1.1][1] | Confirm it is still open before leaving the agent_ids contract | 3 |
-| read-by | [agent:bob-cli-1ax.1.3][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-1aq.1.land][2] | Check marks phase integration with agent_ids | 1 |
+| read-by | [agent:bob-cli-1ax.1.3][3] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1aq.1.land/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md
 
 <!-- sase:referenced-by:end -->

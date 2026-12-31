@@ -34,7 +34,13 @@ previews: add marks to ledger rows, task cards, task blocks, new tasks, and offe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1ax.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`525aa8a`](https://github.com/bobs-org/bob-cli/commit/525aa8ab516fdfa1c6131a202cd9ca0c19d78c8e) | feat(capture): add task marks to capture previews | [bob-cli-1ax.1.2](bob-cli-1ax.1.2.md) | 2026-12-30 15:29:09 EST |
 
 <!-- sase:referenced-by:start -->
 
