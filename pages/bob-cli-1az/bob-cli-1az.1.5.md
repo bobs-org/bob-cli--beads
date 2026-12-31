@@ -54,7 +54,9 @@ Missed: Ctrl+D p95 150 ms and Enter = filing + 50 ms (Obsidian's part is about 2
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1az.1.5--1][1] | Resume the phase: check status and latest notes | 1 |
+| read-by | [agent:bob-cli-1az.1.7][2] | Check prior phase 5 notes and outputs | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.5.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->

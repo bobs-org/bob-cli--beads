@@ -42,9 +42,11 @@ fast: make bob's question form, filing and !note:id preview several times faster
 | read-by | [agent:bob-cli-1az.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:bob-cli-1az.1.2][2] | What the previous phase landed | 1 |
 | read-by | [agent:bob-cli-1az.1.4][3] | Prior phase notes for the card phase | 2 |
+| read-by | [agent:bob-cli-1az.1.7][4] | Check fast phase benchmarks | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->

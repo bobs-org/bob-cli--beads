@@ -44,8 +44,10 @@ draft: accept `- record:: no` under !note:id, offer it in completion, and return
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1az.1.3][1] | Check for changes before closing | 2 |
 | read-by | [agent:bob-cli-1az.1.4][2] | Prior phase notes for the card phase | 2 |
+| read-by | [agent:bob-cli-1az.1.7][3] | Check draft phase notes and benchmarks for prove phase comparison | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->

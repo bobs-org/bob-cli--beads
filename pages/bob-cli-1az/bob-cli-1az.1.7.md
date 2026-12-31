@@ -33,3 +33,15 @@ prove: check every host, sync the plugins, publish before and after timings, fin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`80c8376`](https://github.com/bobs-org/bob-cli/commit/80c8376888eba0912b1c3aa86e49973665b64921) | docs(questions): publish Mac rollout timings, update guide, and update memory | [bob-cli-1az.1.7](bob-cli-1az.1.7.md) | 2026-12-31 08:39:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1az.1.7][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
+
+<!-- sase:referenced-by:end -->

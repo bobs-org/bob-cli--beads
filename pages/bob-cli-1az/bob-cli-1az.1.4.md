@@ -43,7 +43,9 @@ card: show the answer immediately, drop the second dry run, add the no-record ke
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1az.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-1az.1.7][2] | Check card phase plugin marker | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -26,7 +26,13 @@ mac: add the no-record button and key to the question previews by applying bob's
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 0 |
+| [bbugyi200.athena.bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md) | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@b45f6fd`](https://github.com/bobs-org/bob-mac-capture/commit/b45f6fd097b2abd399277026273f054481d4b340) | feat(capture): close a question without a record from the preview | [bob-cli-1az.1.6](bob-cli-1az.1.6.md) | 2026-12-31 08:06:22 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -35,7 +41,9 @@ mac: add the no-record button and key to the question previews by applying bob's
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1az.1.6--1][1] | Need the phase scope before landing | 1 |
+| read-by | [agent:bob-cli-1az.1.7][2] | Check prior phase 6 notes and outputs | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1az.1.6.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->

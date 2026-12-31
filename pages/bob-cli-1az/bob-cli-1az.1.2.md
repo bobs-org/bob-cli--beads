@@ -46,9 +46,11 @@ decline: add the no-record mark, bob questions decline, the relaxed close rule, 
 | read-by | [agent:bob-cli-1az.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-1az.1.3][2] | Prior phase notes that feed this one | 1 |
 | read-by | [agent:bob-cli-1az.1.4][3] | Prior phase notes for the card phase | 2 |
+| read-by | [agent:bob-cli-1az.1.7][4] | Check decline phase benchmarks | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.4/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.athena.bob-cli-1az.1.7/README.md
 
 <!-- sase:referenced-by:end -->
