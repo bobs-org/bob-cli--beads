@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / bob-cli-1b0
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1b0` · **Size:** large
 **Created:** 2026-12-30 14:35:07 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:bob-cli-1au][1] | bob-cli-1b0 — mentions → bob-cli-1au |
+| implemented-by | [plan:202612/daily_refs_filter.md][1] | approved plan for this task |
+| related | [bead:bob-cli-1au][2] | bob-cli-1b0 — mentions → bob-cli-1au |
 
-[1]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1au/README.md
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/daily_refs_filter.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1au/README.md
 
 <!-- sase:links:end -->
 
@@ -63,5 +65,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1b0: Add a new the `&lt;cmd+d&gt;` keymap to the ref panel! [open]"]
+    n0["bob-cli-1b0: Add a new the `&lt;cmd+d&gt;` keymap to the ref panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-1b0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1b0.md) | [bob-cli-1b0](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`b36131f`](https://github.com/bobs-org/bob-cli/commit/b36131f9d2cca28b0c5f2cf19ab0c6c2b3a18cce) | feat(plan): list today's PDFs in bob plan -f json | [bob-cli-1b0](README.md) | 2026-12-31 04:59:01 EST |
