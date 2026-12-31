@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1au](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.md) | [bob-cli-1au](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1au.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 2 |
 
 ## Commits
 
@@ -93,3 +93,4 @@ flowchart TD
 | bob-cli | [`fbafb59`](https://github.com/bobs-org/bob-cli/commit/fbafb59a5e267d07d33c52a54fdd09c5a2fd8f05) | docs(capture): record how the Mac Duplicate card copies a task | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:36:43 EST |
 | bob-mac-capture | [`bob-mac-capture@2e50ad5`](https://github.com/bobs-org/bob-mac-capture/commit/2e50ad522ac20d176db8bc716770fcdfd1ee2695) | feat(capture): duplicate a saved task into the draft with Command-D | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:40:15 EST |
 | bob-mac-capture | [`bob-mac-capture@55aa0b5`](https://github.com/bobs-org/bob-mac-capture/commit/55aa0b5052e191011d8e0d84f1b8fd23867d7743) | fix(capture): keep a copied task out of Similar tasks after another item is sent | [bob-cli-1au.1](bob-cli-1au.1.md) | 2026-12-31 01:45:23 EST |
+| bob-cli--plans | [`bob-cli--plans@427cbfa`](https://github.com/bobs-org/bob-cli--plans/commit/427cbfa2e14a2471639dafc662cc16a3085b26c8) | docs(plans): mark the duplicate task plan done | [bob-cli-1au.1](bob-cli-1au.1.md) | 2026-12-31 01:45:53 EST |

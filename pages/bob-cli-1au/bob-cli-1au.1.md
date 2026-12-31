@@ -35,13 +35,14 @@ Command-D in the Mac capture panel copies a selected task's words, notes, drawer
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-mac-capture | [`bob-mac-capture@55aa0b5`](https://github.com/bobs-org/bob-mac-capture/commit/55aa0b5052e191011d8e0d84f1b8fd23867d7743) | fix(capture): keep a copied task out of Similar tasks after another item is sent | [bob-cli-1au.1](bob-cli-1au.1.md) | 2026-12-31 01:45:23 EST |
+| bob-cli--plans | [`bob-cli--plans@427cbfa`](https://github.com/bobs-org/bob-cli--plans/commit/427cbfa2e14a2471639dafc662cc16a3085b26c8) | docs(plans): mark the duplicate task plan done | [bob-cli-1au.1](bob-cli-1au.1.md) | 2026-12-31 01:45:53 EST |
 
 <!-- sase:referenced-by:start -->
 
