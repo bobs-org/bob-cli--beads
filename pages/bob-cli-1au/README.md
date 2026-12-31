@@ -82,7 +82,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1au](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.md) | [bob-cli-1au](README.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1au.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1au.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1au.1.land/README.md) | [bob-cli-1au.1](bob-cli-1au.1.md) | 0 |
 
 ## Commits
@@ -91,3 +91,4 @@ flowchart TD
 |---|---|---|---|---|
 | bob-cli | [`13d76bf`](https://github.com/bobs-org/bob-cli/commit/13d76bf76085fec8cefc450ec59fac566774d66a) | feat(capture): copy a saved task into the draft being typed | [bob-cli-1au.1.1](bob-cli-1au.1.1.md) | 2026-12-30 17:25:54 EST |
 | bob-cli | [`fbafb59`](https://github.com/bobs-org/bob-cli/commit/fbafb59a5e267d07d33c52a54fdd09c5a2fd8f05) | docs(capture): record how the Mac Duplicate card copies a task | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:36:43 EST |
+| bob-mac-capture | [`bob-mac-capture@2e50ad5`](https://github.com/bobs-org/bob-mac-capture/commit/2e50ad522ac20d176db8bc716770fcdfd1ee2695) | feat(capture): duplicate a saved task into the draft with Command-D | [bob-cli-1au.1.2](bob-cli-1au.1.2.md) | 2026-12-30 23:40:15 EST |
