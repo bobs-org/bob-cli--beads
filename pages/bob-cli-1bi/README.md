@@ -12,3 +12,7 @@
 flowchart TD
     n0["bob-cli-1bi: bob-cli's daily release keeps landing [open]"]
 ```
+
+## Runs
+
+- [bob-cli-1bj](../bob-cli-1bj/README.md) ● running
