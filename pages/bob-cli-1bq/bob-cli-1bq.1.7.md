@@ -14,7 +14,7 @@ lifecycle: in bob-cli, include idea-note tasks when a project is canceled or reo
 ## Dependencies
 
 - **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
