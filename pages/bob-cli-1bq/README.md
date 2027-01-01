@@ -152,7 +152,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 1 |
@@ -185,6 +185,7 @@ flowchart TD
 | bob-cli | [`5bdc7df`](https://github.com/bobs-org/bob-cli/commit/5bdc7df5e88ffd3d1598a3a0195562feddb88c28) | feat(idea-notes): move parked tasks with bob ideas sync, list, and check | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 2027-01-01 14:54:20 EST |
 | bob-cli | [`43b3eed`](https://github.com/bobs-org/bob-cli/commit/43b3eedd9280ae43977036084ee3d6a3499f6405) | feat(idea-notes): turn a pair on and off, and sync it from bob tick | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 2027-01-01 16:29:34 EST |
 | bob-cli | [`4ae435d`](https://github.com/bobs-org/bob-cli/commit/4ae435d3085f506a02ed91249aa19036af4d161f) | feat(idea-notes): report the idea note as a settings row | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:38:34 EST |
+| bob-plugins | [`bob-plugins@9e2d447`](https://github.com/bobs-org/bob-plugins/commit/9e2d44760678d853fde5a8d76e2e848a52f0bccf) | feat(ledger-tools): turn an idea note on or off from the settings editor | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:46:36 EST |
 
 <!-- sase:referenced-by:start -->
 
