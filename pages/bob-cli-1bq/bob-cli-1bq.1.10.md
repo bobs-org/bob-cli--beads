@@ -21,3 +21,15 @@ mover: in bob-cli, build the placement rule and the two-way mover with replay, q
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.12][1] | See whether the mover fixes group headings and due rule | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
+
+<!-- sase:referenced-by:end -->

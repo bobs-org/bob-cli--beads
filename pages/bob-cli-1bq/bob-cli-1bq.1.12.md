@@ -24,11 +24,22 @@ card: in bob-plugins, add the Ideas row with P1 to P4 counts to Area and Project
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2 |
+| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`5f7ead6`](https://github.com/bobs-org/bob-cli/commit/5f7ead6016669bc13f4e87eeef48f70b604a58c5) | docs(idea-notes): describe the Ideas row and the idea note's card | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:38:16 EST |
-| bob-plugins | [`bob-plugins@3ca3b66`](https://github.com/bobs-org/bob-plugins/commit/3ca3b662d0a0a68cb12b59e6abb7b81d5185b4b0) | feat(ledger-tools): show parked tasks on area, project, and idea note cards | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:40:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.12][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
+
+<!-- sase:referenced-by:end -->

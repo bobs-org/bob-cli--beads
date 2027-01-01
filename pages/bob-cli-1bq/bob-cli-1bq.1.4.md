@@ -43,7 +43,7 @@ Mac Capture: no change expected, because the JSON shape is unchanged and only th
 ## Dependencies
 
 - **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
