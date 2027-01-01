@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / bob-cli-1bu
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bu` · **Size:** large
 **Created:** 2027-01-01 14:58:42 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/remove_beads_closed_tally.md][1] | approved plan for this task |
+| related | [bead:dev-4y][2] | bob-cli-1bu — inspired by → dev-4y · The idea came from the other task; neither one waits on the other. |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/remove_beads_closed_tally.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-4y/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -50,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bu: Get rid of the \"beads closed\" tally, which doesn't add much value! [open]"]
+    n0["bob-cli-1bu: Get rid of the \"beads closed\" tally, which doesn't add much value! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bu.md) | [bob-cli-1bu](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@57792df`](https://github.com/bbugyi200/dotfiles/commit/57792dfaf46ea81653df0f3bfa725437b8c68ce9) | chore(bob): remove beads\_closed daily tally from Bob config | [bob-cli-1bu](README.md) | 2027-01-01 15:16:35 EST |
