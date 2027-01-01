@@ -56,3 +56,15 @@ Mac Capture: no change expected, because the JSON shape is unchanged and only th
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`bef91be`](https://github.com/bobs-org/bob-cli/commit/bef91be7ebcf27b38e21933547816ac48339473f) | feat(capture): find a task in either note of an idea note pair | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 2027-01-01 03:25:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.4--code][1] | Phase being implemented | 3 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md
+
+<!-- sase:referenced-by:end -->

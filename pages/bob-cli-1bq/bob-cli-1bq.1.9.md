@@ -16,7 +16,7 @@ plugin_labels: in bob-plugins, show owner › ideas in walk chips and pickers, r
 - **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
