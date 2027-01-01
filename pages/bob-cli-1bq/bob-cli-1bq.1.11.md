@@ -17,7 +17,7 @@ enable: in bob-cli, add bob ideas enable and disable with previews, and run the 
 - **Blocks:** [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 

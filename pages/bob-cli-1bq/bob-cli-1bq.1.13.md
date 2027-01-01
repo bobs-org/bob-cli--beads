@@ -15,7 +15,7 @@ settings: in both repos, add an Idea note row to the = settings editor that prev
 
 - **Depends on:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
