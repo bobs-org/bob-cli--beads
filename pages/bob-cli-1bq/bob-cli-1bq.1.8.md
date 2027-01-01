@@ -21,3 +21,15 @@ pickers: in bob-cli, list parked tasks under their owner in every capture picker
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1bq.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.9][1] | Match the sase › ideas label and ranking of the sibling pickers phase | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md
+
+<!-- sase:referenced-by:end -->

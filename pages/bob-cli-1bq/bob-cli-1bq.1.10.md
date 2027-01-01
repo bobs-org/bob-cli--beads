@@ -14,7 +14,7 @@ mover: in bob-cli, build the placement rule and the two-way mover with replay, q
 ## Dependencies
 
 - **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 

@@ -20,7 +20,7 @@ pair: in bob-cli, recognise the idea_note type and key, add one shared owner loo
 - **Depends on:** [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
