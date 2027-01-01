@@ -151,7 +151,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
@@ -180,6 +180,7 @@ flowchart TD
 | bob-cli | [`ac3f165`](https://github.com/bobs-org/bob-cli/commit/ac3f16561b5994e6c2c364d1cac5088bcea83377) | feat(idea-notes): share block IDs across a pair and refuse hand moves | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 2027-01-01 06:37:18 EST |
 | bob-cli | [`65532f7`](https://github.com/bobs-org/bob-cli/commit/65532f75fea41f4b9cd6b796983d7bc0dc0aa36f) | feat(projects): cancel, reopen, and count parked tasks with their project | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 2027-01-01 09:20:53 EST |
 | bob-cli | [`5f7ead6`](https://github.com/bobs-org/bob-cli/commit/5f7ead6016669bc13f4e87eeef48f70b604a58c5) | docs(idea-notes): describe the Ideas row and the idea note's card | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:38:16 EST |
+| bob-plugins | [`bob-plugins@3ca3b66`](https://github.com/bobs-org/bob-plugins/commit/3ca3b662d0a0a68cb12b59e6abb7b81d5185b4b0) | feat(ledger-tools): show parked tasks on area, project, and idea note cards | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:40:09 EST |
 
 <!-- sase:referenced-by:start -->
 
