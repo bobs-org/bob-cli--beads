@@ -19,7 +19,7 @@ pair: in bob-cli, recognise the idea_note type and key, add one shared owner loo
 
 - **Depends on:** [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) ◐ · ⧖ 2026-12-31
-- **Blocks:** [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) ◐ · ⧖ 2026-12-31
 
@@ -34,3 +34,15 @@ pair: in bob-cli, recognise the idea_note type and key, add one shared owner loo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7211db5`](https://github.com/bobs-org/bob-cli/commit/7211db53129deec3ded64027c727d53f84406753) | feat(idea-notes): recognize idea notes and look up their owner | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 2026-12-31 17:57:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.2][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md
+
+<!-- sase:referenced-by:end -->

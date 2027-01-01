@@ -36,7 +36,8 @@ Created: 2026-12-27
 ### Notes
 
 - 2026-12-31 12:09 — I was thinking that we should maybe require that this behavior be configured on the project file (e.g. in its frontmatter)?  
-- 2026-12-31 12:26 — We should make sure to show a link to this ideas note from the area/project card of the corresponding area/project note. This link should have counts next to it showing how many tasks exist in that file of each priority (P1-P4). Don't show counts for priority levels that are not present in that file.
+- 2026-12-31 12:26 — We should make sure to show a link to this ideas note from the area/project card of the corresponding area/project note. This link should have counts next to it showing how many tasks exist in that file of each priority (P1-P4). Don't show counts for priority levels that are not present in that file.  
+- 2026-12-31 18:04 — Make sure you actually perform this migration for me (e.g. move the sase_idea file somewhere appropriate yourself--a gate is fine, but I shouldn't need to edit files or run commands myself).
 
 ### Goals
 
@@ -77,6 +78,14 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 The Bob Task section is the current version.
 
+[2026-12-31T23:08:15Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Make sure you actually perform this migration for me (e.g. move the sase_idea file somewhere appropriate yourself--a gate is fine, but I shouldn't need to edit files or run commands myself).
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
@@ -92,7 +101,7 @@ flowchart TD
     n8["bob-cli-1bq.1.15: Glossary strand [in_progress]"]
     n9["bob-cli-1bq.1.2: The idea note type and its owner [closed]"]
     n10["bob-cli-1bq.1.3: Project blocking reaches the idea note [in_progress]"]
-    n11["bob-cli-1bq.1.4: Find a task in either note [in_progress]"]
+    n11["bob-cli-1bq.1.4: Find a task in either note [closed]"]
     n12["bob-cli-1bq.1.5: One ID space, and the right gates [in_progress]"]
     n13["bob-cli-1bq.1.6: Project rules in the plugins [in_progress]"]
     n14["bob-cli-1bq.1.7: Project cancel, reopen, and counts [in_progress]"]
@@ -148,7 +157,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 0 |
@@ -161,6 +170,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`7211db5`](https://github.com/bobs-org/bob-cli/commit/7211db53129deec3ded64027c727d53f84406753) | feat(idea-notes): recognize idea notes and look up their owner | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 2026-12-31 17:57:21 EST |
+| bob-cli | [`bef91be`](https://github.com/bobs-org/bob-cli/commit/bef91be7ebcf27b38e21933547816ac48339473f) | feat(capture): find a task in either note of an idea note pair | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 2027-01-01 03:25:51 EST |
 
 <!-- sase:referenced-by:start -->
 

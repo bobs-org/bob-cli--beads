@@ -23,6 +23,16 @@
 
 A large area or project note can name an idea note that holds its parked tasks. A background pass moves tasks in and out by what they are now, every Bob tool still treats them as the owner's tasks, and the owner's card links to the note with a count for each priority.
 
+## Notes
+
+[2026-12-31T23:08:36Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Make sure you actually perform this migration for me (e.g. move the sase_idea file somewhere appropriate yourself--a gate is fine, but I shouldn't need to edit files or run commands myself).
+\```
+
+The Bob Task section of bob-cli-1bq is the current version.
+
 ## Agents
 
 | Agent | Bead | Commits |
