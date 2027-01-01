@@ -1,0 +1,18 @@
+# Bead: bob-cli-1by.1.7 — Update the machines and turn it on
+
+[Bead Pages](../README.md) / [bob-cli-1by.1](bob-cli-1by.1.md) / bob-cli-1by.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1by.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.plan.md) · **Assignee:** `bob-cli-1by.1.7` · **Size:** medium
+**Created:** 2027-01-01 18:56:57 EST
+**Plan:** [202701/waiting\_agents\_pick\_late.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202701/waiting_agents_pick_late.md)
+
+## Description
+
+turn-on: update bob, sase-bob and the plugins on every machine, confirm the Mac can make `place_task`, turn the switch on in chezmoi, and check the chain.
+
+## Dependencies
+
+- **Depends on:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ◐ · ⧖ 2027-01-01
