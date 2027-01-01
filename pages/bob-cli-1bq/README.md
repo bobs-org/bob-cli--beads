@@ -150,7 +150,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
@@ -179,6 +179,7 @@ flowchart TD
 | bob-cli | [`5f7ead6`](https://github.com/bobs-org/bob-cli/commit/5f7ead6016669bc13f4e87eeef48f70b604a58c5) | docs(idea-notes): describe the Ideas row and the idea note's card | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:38:16 EST |
 | bob-cli | [`3d9c40b`](https://github.com/bobs-org/bob-cli/commit/3d9c40b610c87f572ba3a6997dd4c1180ccecf0a) | feat(capture): list parked tasks under their owner in every picker | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 2027-01-01 11:54:48 EST |
 | bob-cli | [`5bdc7df`](https://github.com/bobs-org/bob-cli/commit/5bdc7df5e88ffd3d1598a3a0195562feddb88c28) | feat(idea-notes): move parked tasks with bob ideas sync, list, and check | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 2027-01-01 14:54:20 EST |
+| bob-cli | [`43b3eed`](https://github.com/bobs-org/bob-cli/commit/43b3eedd9280ae43977036084ee3d6a3499f6405) | feat(idea-notes): turn a pair on and off, and sync it from bob tick | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 2027-01-01 16:29:34 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -11,6 +11,12 @@
 
 enable: in bob-cli, add bob ideas enable and disable with previews, and run the sync as a bob tick step between tasks and tidy.
 
+## Notes
+
+[2027-01-01T21:27:51Z · bob-cli-1bq.1.11] For the settings phase: `bob ideas enable|disable NOTE -n -f json` gives counts.moves, counts.files, switch{owner,idea_note,on,key,note}, and cannot_apply{code,message,hint} on a machine that may not move tasks. Refusals (name_taken, project_closed, tasks_left, ...) exit 1 with error. A disabled idea note that has other text is kept with its type, so check reports one_way until it is deleted or enable adopts it.
+
+[2027-01-01T21:28:34Z · bob-cli-1bq.1.11] Verified: sase tool run check green on the final tree (run 018356c8ca361243878b108c6ef8423d); just docs-check green; no epic symbols. CLI tests cover preview, enable, rerun, unfinished start, kill after each write, refusals, disable, kept note, and machine guard; tick tests cover order, both skips, and the brake. Read-only preview on the real vault (apollo): bob would move 73 tasks; sase is refused because sase_ideas.md is a notebook. No vault note was changed.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) ✓ · ⧖ 2026-12-31
@@ -23,7 +29,13 @@ enable: in bob-cli, add bob ideas enable and disable with previews, and run the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`43b3eed`](https://github.com/bobs-org/bob-cli/commit/43b3eedd9280ae43977036084ee3d6a3499f6405) | feat(idea-notes): turn a pair on and off, and sync it from bob tick | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 2027-01-01 16:29:34 EST |
 
 <!-- sase:referenced-by:start -->
 
