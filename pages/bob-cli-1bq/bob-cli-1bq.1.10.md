@@ -34,7 +34,7 @@ PROPOSED FOLLOW-UP: wall-clock tests fail on a busy host: `september_shaped_vaul
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents

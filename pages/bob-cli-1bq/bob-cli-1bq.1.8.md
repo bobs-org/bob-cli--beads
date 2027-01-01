@@ -21,7 +21,7 @@ pickers: in bob-cli, list parked tasks under their owner in every capture picker
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) ✓ · ⧖ 2026-12-31
 
 ## Agents

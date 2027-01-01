@@ -14,7 +14,7 @@ drill: test interrupted, repeated and two-machine runs, rehearse sase and bob on
 ## Dependencies
 
 - **Depends on:** [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) ✓ · ⧖ 2026-12-31
-- **Depends on:** [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) ◐ · ⧖ 2026-12-31
 
 ## Agents
