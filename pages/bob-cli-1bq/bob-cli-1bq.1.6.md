@@ -43,9 +43,11 @@ plugin_projects: in bob-plugins, add the owner lookup twin and use it for projec
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.6][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:bob-cli-1bq.1.9][2] | Prior plugin phase notes and API for owner settings | 1 |
+| read-by | [agent:bob-cli-1bq.1.8][2] | label and lookup conventions in plugins | 1 |
+| read-by | [agent:bob-cli-1bq.1.9][3] | Prior plugin phase notes and API for owner settings | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md
 
 <!-- sase:referenced-by:end -->

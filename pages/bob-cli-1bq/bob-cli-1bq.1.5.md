@@ -23,7 +23,7 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
@@ -45,7 +45,9 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.5][1] | Confirm it closed | 2 |
+| read-by | [agent:bob-cli-1bq.1.8][2] | Does the gates phase own ID suggestions and capture-task-id? | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md
 
 <!-- sase:referenced-by:end -->

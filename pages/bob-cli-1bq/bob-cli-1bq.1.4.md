@@ -64,7 +64,9 @@ Mac Capture: no change expected, because the JSON shape is unchanged and only th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.4--code][1] | Phase being implemented | 3 |
+| read-by | [agent:bob-cli-1bq.1.8][2] | See what the lookup phase landed and its notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md
 
 <!-- sase:referenced-by:end -->

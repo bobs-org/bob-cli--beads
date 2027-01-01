@@ -93,7 +93,7 @@ flowchart TD
     n0["bob-cli-1bq: Migrate prioritized tasks from area/project notes that have many of them (e.g. sase) to `[link withheld]` files (e.g. `[link withheld]`)! [in_progress]"]
     n1["bob-cli-1bq.1: Idea notes for parked tasks [in_progress]"]
     n2["bob-cli-1bq.1.1: Measure big notes in real Obsidian [closed]"]
-    n3["bob-cli-1bq.1.10: The mover and bob ideas sync, list, check [in_progress]"]
+    n3["bob-cli-1bq.1.10: The mover and bob ideas sync, list, check [closed]"]
     n4["bob-cli-1bq.1.11: Turning a pair on and off, and the tick step [in_progress]"]
     n5["bob-cli-1bq.1.12: The card row and the idea note's own card [closed]"]
     n6["bob-cli-1bq.1.13: The idea note setting [in_progress]"]
@@ -149,7 +149,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
@@ -178,6 +178,7 @@ flowchart TD
 | bob-cli | [`65532f7`](https://github.com/bobs-org/bob-cli/commit/65532f75fea41f4b9cd6b796983d7bc0dc0aa36f) | feat(projects): cancel, reopen, and count parked tasks with their project | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 2027-01-01 09:20:53 EST |
 | bob-cli | [`5f7ead6`](https://github.com/bobs-org/bob-cli/commit/5f7ead6016669bc13f4e87eeef48f70b604a58c5) | docs(idea-notes): describe the Ideas row and the idea note's card | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2027-01-01 10:38:16 EST |
 | bob-cli | [`3d9c40b`](https://github.com/bobs-org/bob-cli/commit/3d9c40b610c87f572ba3a6997dd4c1180ccecf0a) | feat(capture): list parked tasks under their owner in every picker | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 2027-01-01 11:54:48 EST |
+| bob-cli | [`5bdc7df`](https://github.com/bobs-org/bob-cli/commit/5bdc7df5e88ffd3d1598a3a0195562feddb88c28) | feat(idea-notes): move parked tasks with bob ideas sync, list, and check | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 2027-01-01 14:54:20 EST |
 
 <!-- sase:referenced-by:start -->
 
