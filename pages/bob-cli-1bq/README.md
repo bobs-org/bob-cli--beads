@@ -159,7 +159,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 0 |
@@ -173,6 +173,7 @@ flowchart TD
 | bob-cli | [`7211db5`](https://github.com/bobs-org/bob-cli/commit/7211db53129deec3ded64027c727d53f84406753) | feat(idea-notes): recognize idea notes and look up their owner | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 2026-12-31 17:57:21 EST |
 | bob-cli | [`bef91be`](https://github.com/bobs-org/bob-cli/commit/bef91be7ebcf27b38e21933547816ac48339473f) | feat(capture): find a task in either note of an idea note pair | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 2027-01-01 03:25:51 EST |
 | bob-cli | [`d94f274`](https://github.com/bobs-org/bob-cli/commit/d94f274551a8cd8ed83b0d90bb3d2b87d6092174) | docs(idea-notes): say how the plugins treat an idea note | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 2027-01-01 04:34:06 EST |
+| bob-plugins | [`bob-plugins@ad97b49`](https://github.com/bobs-org/bob-plugins/commit/ad97b49280c67a615d55648ca092210615f86c9d) | feat(idea-notes): treat a project and its idea note as one project | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 2027-01-01 04:34:55 EST |
 
 <!-- sase:referenced-by:start -->
 
