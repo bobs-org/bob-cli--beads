@@ -162,7 +162,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 0 |
 
 ## Commits
@@ -176,6 +176,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@ad97b49`](https://github.com/bobs-org/bob-plugins/commit/ad97b49280c67a615d55648ca092210615f86c9d) | feat(idea-notes): treat a project and its idea note as one project | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 2027-01-01 04:34:55 EST |
 | bob-cli | [`a657844`](https://github.com/bobs-org/bob-cli/commit/a65784419ccada072e4f8722dda375606a57d90e) | feat(tasks): block and recover parked tasks with their project | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 2027-01-01 05:09:32 EST |
 | bob-cli | [`9ad2b73`](https://github.com/bobs-org/bob-cli/commit/9ad2b73933a6dbcca4b9f1d5264586913c9ef406) | docs(idea-notes): say how the plugins label parked tasks | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2027-01-01 06:13:49 EST |
+| bob-plugins | [`bob-plugins@d5729b6`](https://github.com/bobs-org/bob-plugins/commit/d5729b692bf0f35b327c2a544aa8a6db156d935c) | feat(idea-notes): label parked tasks as their owner's ideas | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2027-01-01 06:14:39 EST |
 
 <!-- sase:referenced-by:start -->
 
