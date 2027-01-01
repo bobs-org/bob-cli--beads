@@ -104,7 +104,7 @@ flowchart TD
     n11["bob-cli-1bq.1.4: Find a task in either note [closed]"]
     n12["bob-cli-1bq.1.5: One ID space, and the right gates [closed]"]
     n13["bob-cli-1bq.1.6: Project rules in the plugins [closed]"]
-    n14["bob-cli-1bq.1.7: Project cancel, reopen, and counts [in_progress]"]
+    n14["bob-cli-1bq.1.7: Project cancel, reopen, and counts [closed]"]
     n15["bob-cli-1bq.1.8: Capture pickers and completion [in_progress]"]
     n16["bob-cli-1bq.1.9: Labels, pickers, and a tolerant settings reader [closed]"]
     n0 --> n1
@@ -149,7 +149,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.10](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | [bob-cli-1bq.1.10](bob-cli-1bq.1.10.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 0 |
@@ -160,7 +160,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | [bob-cli-1bq.1.6](bob-cli-1bq.1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.8](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | [bob-cli-1bq.1.8](bob-cli-1bq.1.8.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 0 |
@@ -175,6 +175,7 @@ flowchart TD
 | bob-cli | [`a657844`](https://github.com/bobs-org/bob-cli/commit/a65784419ccada072e4f8722dda375606a57d90e) | feat(tasks): block and recover parked tasks with their project | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 2027-01-01 05:09:32 EST |
 | bob-cli | [`9ad2b73`](https://github.com/bobs-org/bob-cli/commit/9ad2b73933a6dbcca4b9f1d5264586913c9ef406) | docs(idea-notes): say how the plugins label parked tasks | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2027-01-01 06:13:49 EST |
 | bob-cli | [`ac3f165`](https://github.com/bobs-org/bob-cli/commit/ac3f16561b5994e6c2c364d1cac5088bcea83377) | feat(idea-notes): share block IDs across a pair and refuse hand moves | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 2027-01-01 06:37:18 EST |
+| bob-cli | [`65532f7`](https://github.com/bobs-org/bob-cli/commit/65532f75fea41f4b9cd6b796983d7bc0dc0aa36f) | feat(projects): cancel, reopen, and count parked tasks with their project | [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) | 2027-01-01 09:20:53 EST |
 
 <!-- sase:referenced-by:start -->
 

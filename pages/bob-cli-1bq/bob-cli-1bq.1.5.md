@@ -37,3 +37,15 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`ac3f165`](https://github.com/bobs-org/bob-cli/commit/ac3f16561b5994e6c2c364d1cac5088bcea83377) | feat(idea-notes): share block IDs across a pair and refuse hand moves | [bob-cli-1bq.1.5](bob-cli-1bq.1.5.md) | 2027-01-01 06:37:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.5][1] | Confirm it closed | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
+
+<!-- sase:referenced-by:end -->

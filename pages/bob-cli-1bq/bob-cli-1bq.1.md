@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/idea_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/idea_notes.md
 
@@ -47,8 +47,10 @@ The Bob Task section of bob-cli-1bq is the current version.
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-1bq.1.6][1] | See sibling phase state | 1 |
+| read-by | [agent:bob-cli-1bq.1.5][1] | See sibling phase status | 1 |
+| read-by | [agent:bob-cli-1bq.1.6][2] | See sibling phase state | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
 
 <!-- sase:referenced-by:end -->

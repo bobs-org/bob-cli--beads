@@ -24,7 +24,7 @@ blocking: in bob-cli, treat tasks in a project's idea note as residents for bloc
 ## Dependencies
 
 - **Depends on:** [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.7](bob-cli-1bq.1.7.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
