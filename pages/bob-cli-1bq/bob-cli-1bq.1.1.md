@@ -46,9 +46,11 @@ profile: in bob-plugins, add a big-note mode to the Obsidian profiler, record ty
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.1][1] | check for changes before closing | 3 |
-| read-by | [agent:bob-cli-1bq.1.2][2] | Check what the prior phase landed and noted | 1 |
+| read-by | [agent:bob-cli-1bq.1.14][2] | See sibling phase notes before drilling | 1 |
+| read-by | [agent:bob-cli-1bq.1.2][3] | Check what the prior phase landed and noted | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -98,7 +98,7 @@ flowchart TD
     n5["bob-cli-1bq.1.12: The card row and the idea note's own card [closed]"]
     n6["bob-cli-1bq.1.13: The idea note setting [closed]"]
     n7["bob-cli-1bq.1.14: End-to-end drills and the guide [closed]"]
-    n8["bob-cli-1bq.1.15: Glossary strand [in_progress]"]
+    n8["bob-cli-1bq.1.15: Glossary strand [closed]"]
     n9["bob-cli-1bq.1.2: The idea note type and its owner [closed]"]
     n10["bob-cli-1bq.1.3: Project blocking reaches the idea note [closed]"]
     n11["bob-cli-1bq.1.4: Find a task in either note [closed]"]
@@ -154,7 +154,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.15.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.4.md) | [bob-cli-1bq.1.4](bob-cli-1bq.1.4.md) | 1 |
@@ -188,6 +188,7 @@ flowchart TD
 | bob-plugins | [`bob-plugins@9e2d447`](https://github.com/bobs-org/bob-plugins/commit/9e2d44760678d853fde5a8d76e2e848a52f0bccf) | feat(ledger-tools): turn an idea note on or off from the settings editor | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:46:36 EST |
 | bob-cli | [`35b77ac`](https://github.com/bobs-org/bob-cli/commit/35b77aca5eebb1d68caeaaa77f0b988089ce2ae6) | test(idea-notes): drill idea notes end to end and add the guide | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2027-01-01 22:24:58 EST |
 | bob-plugins | [`bob-plugins@2bf1317`](https://github.com/bobs-org/bob-plugins/commit/2bf13175bd1976045ab0c22060b87d50e72c623b) | docs(performance): record big-note times after idea notes landed | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2027-01-01 22:25:47 EST |
+| bob-cli | [`2233beb`](https://github.com/bobs-org/bob-cli/commit/2233beb8a353df2fa3fadd6033a10afb4b5afddc) | docs(memory): add idea-note glossary strand and one-home decision record | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 2027-01-02 00:40:33 EST |
 
 <!-- sase:referenced-by:start -->
 

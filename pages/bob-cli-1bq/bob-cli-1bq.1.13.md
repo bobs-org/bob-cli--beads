@@ -50,8 +50,10 @@ settings: in both repos, add an Idea note row to the = settings editor that prev
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.12][1] | See whether the mover fixes group headings and due rule | 1 |
 | read-by | [agent:bob-cli-1bq.1.13][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-1bq.1.14][3] | See sibling phase notes before drilling | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 
 <!-- sase:referenced-by:end -->

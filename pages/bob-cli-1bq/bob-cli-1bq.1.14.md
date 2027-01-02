@@ -28,7 +28,7 @@ Cards in real Obsidian 1.16.2 on the enabled copies, two tasks per note made due
 
 - **Depends on:** [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
@@ -42,3 +42,15 @@ Cards in real Obsidian 1.16.2 on the enabled copies, two tasks per note made due
 |---|---|---|---|---|
 | bob-cli | [`35b77ac`](https://github.com/bobs-org/bob-cli/commit/35b77aca5eebb1d68caeaaa77f0b988089ce2ae6) | test(idea-notes): drill idea notes end to end and add the guide | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2027-01-01 22:24:58 EST |
 | bob-plugins | [`bob-plugins@2bf1317`](https://github.com/bobs-org/bob-plugins/commit/2bf13175bd1976045ab0c22060b87d50e72c623b) | docs(performance): record big-note times after idea notes landed | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2027-01-01 22:25:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.14][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
+
+<!-- sase:referenced-by:end -->

@@ -44,10 +44,12 @@ gates: in bob-cli, keep block IDs unique across the pair, teach merge, split, sy
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:bob-cli-1bq.1.5][1] | Confirm it closed | 2 |
-| read-by | [agent:bob-cli-1bq.1.8][2] | Does the gates phase own ID suggestions and capture-task-id? | 1 |
+| read-by | [agent:bob-cli-1bq.1.14][1] | See sibling phase notes before drilling | 2 |
+| read-by | [agent:bob-cli-1bq.1.5][2] | Confirm it closed | 2 |
+| read-by | [agent:bob-cli-1bq.1.8][3] | Does the gates phase own ID suggestions and capture-task-id? | 1 |
 
-[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md
 
 <!-- sase:referenced-by:end -->

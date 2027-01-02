@@ -57,8 +57,10 @@ PROPOSED FOLLOW-UP: wall-clock tests fail on a busy host: `september_shaped_vaul
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.10--code][1] | Check the bead before recording results | 2 |
 | read-by | [agent:bob-cli-1bq.1.12][2] | See whether the mover fixes group headings and due rule | 1 |
+| read-by | [agent:bob-cli-1bq.1.14][3] | See sibling phase notes before drilling | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 
 <!-- sase:referenced-by:end -->

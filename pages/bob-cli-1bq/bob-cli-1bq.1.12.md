@@ -40,7 +40,9 @@ card: in bob-plugins, add the Ideas row with P1 to P4 counts to Area and Project
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.12][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-1bq.1.14][2] | See sibling phase notes before drilling | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 
 <!-- sase:referenced-by:end -->
