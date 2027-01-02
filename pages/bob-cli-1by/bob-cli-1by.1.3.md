@@ -13,7 +13,7 @@ place: add the command that picks a machine for a released `@auto` task and the 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ◐ · ⧖ 2027-01-01
 

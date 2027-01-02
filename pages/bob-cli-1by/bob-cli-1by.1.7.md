@@ -14,7 +14,7 @@ turn-on: update bob, sase-bob and the plugins on every machine, confirm the Mac 
 ## Dependencies
 
 - **Depends on:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ◐ · ⧖ 2027-01-01
-- **Depends on:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ◐ · ⧖ 2027-01-01
 
 ## Agents
