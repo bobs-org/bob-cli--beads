@@ -21,4 +21,10 @@ turn-on: update bob, sase-bob and the plugins on every machine, confirm the Mac 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@351faf3`](https://github.com/bobs-org/bob-mac-capture/commit/351faf3014b4eff27c79c1175dda23dc40ebdf61) | docs(recipes): say when a saved task keeps \`auto\` | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:23:15 EST |

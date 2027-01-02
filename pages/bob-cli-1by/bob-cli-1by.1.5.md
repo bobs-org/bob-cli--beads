@@ -30,7 +30,13 @@ pill: draw `@auto` as a muted dashed pill everywhere the plugins show a task's m
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@41aa2a8`](https://github.com/bobs-org/bob-plugins/commit/41aa2a8c6ceee79d0521ee3909ea5de366ec2a8a) | feat(agents): show \`@auto\` as a calm pill until Bob picks a machine | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 2027-01-02 01:26:11 EST |
 
 <!-- sase:referenced-by:start -->
 
