@@ -13,7 +13,7 @@ write: make `bob capture` save `sase @auto` for tasks that cannot start yet, beh
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.7](bob-cli-1by.1.7.md) ◐ · ⧖ 2027-01-01
 
 ## Agents

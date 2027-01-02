@@ -22,7 +22,7 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 ## Dependencies
 
 - **Depends on:** [bob-cli-1by.1.1](bob-cli-1by.1.1.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
@@ -44,7 +44,9 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:bob-cli-1by.1.5][2] | What bob sends for @auto, which the plugins must draw | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md
 
 <!-- sase:referenced-by:end -->

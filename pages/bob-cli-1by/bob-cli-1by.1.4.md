@@ -13,7 +13,7 @@ dispatch: accept `@auto` in sase-bob and call `bob agents place` once a settled 
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.7](bob-cli-1by.1.7.md) ◐ · ⧖ 2027-01-01
 
 ## Agents

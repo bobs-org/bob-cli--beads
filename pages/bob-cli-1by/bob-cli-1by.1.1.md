@@ -27,14 +27,13 @@ words: add one line to the waiting chip's tooltip and to `bob agents requests` t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2 |
+| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e14cd9`](https://github.com/bobs-org/bob-cli/commit/2e14cd99f2e6ef2b749c222925bab27bb7620ef9) | feat(agents): show what starts a waiting agent in wait words and requests CLI | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:58:57 EST |
-| bob-plugins | [`bob-plugins@98f5f9b`](https://github.com/bobs-org/bob-plugins/commit/98f5f9b7009e205ad54e572616db23230721bb5a) | feat(ledger-tools): show what starts a waiting agent in wait chip tooltips | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:59:57 EST |
 
 <!-- sase:referenced-by:start -->
 
