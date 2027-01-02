@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1bv
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bv` · **Size:** large
 **Created:** 2027-01-01 16:01:31 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/capture_deeper_note_bullets.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/capture_deeper_note_bullets.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -41,6 +53,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/c9/c9139727b8da2310e98acd3e5c156a8c9f5c80c6038724b32336fb095af1e7c1.png)
 
+[2027-01-02T00:32:09Z · bob-cli-1bv--code] Verified: sase tool run check (7ca49687454beee1539676d8c02808c9) and just docs-check pass. A dry run of a draft shaped like the screenshot nests the third-level bullet under its note in a scratch vault; the installed bob refuses it. Benchmarks on apollo: parse, complete, rewrite and dry-run stay within 20% of the old binary once the run order is swapped or interleaved (rewrite and dry-run about 3% slower). Not measured on the Mac, and not tried in the panel itself.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/c9/c9139727b8da2310e98acd3e5c156a8c9f5c80c6038724b32336fb095af1e7c1.png) · image/png · 2880×1740 · 852.865 KiB
@@ -50,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bv: Fix this so I can capture a sub-sub-bullet in the capture panel! [open]"]
+    n0["bob-cli-1bv: Fix this so I can capture a sub-sub-bullet in the capture panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bv.md) | [bob-cli-1bv](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`d46e723`](https://github.com/bobs-org/bob-cli/commit/d46e723f5d02c55edc5c99a0c7bf797fca794e79) | feat(capture): let note bullets nest as deep as they are indented | [bob-cli-1bv](README.md) | 2027-01-01 19:38:33 EST |
