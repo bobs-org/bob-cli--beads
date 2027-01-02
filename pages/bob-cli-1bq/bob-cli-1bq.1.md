@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-1bq](README.md) / bob-cli-1bq.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1bq.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.plan.md) · **Assignee:** `bob-cli-1bq.1.land`
-**Created:** 2026-12-31 13:25:44 EST
+**Created:** 2026-12-31 13:25:44 EST · **Closed:** 2027-01-02 09:34:19 EST
 **Plan:** [202612/idea\_notes.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/idea_notes.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/idea_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202612/idea_notes.md
 
@@ -73,17 +73,35 @@ Epic note #1 (perform the migration): no phase did it. A gate turn now asks Brya
 
 [2027-01-02T07:25:20Z · bob-cli-1bq.1.land] Triage, added: bob-cli-1ca (found while landing) tracks apollo's compile queue starting bob_cli builds with too little memory. It killed two landing checks; neither reached the tests, and neither had a compiler error.
 
+[2027-01-02T14:34:19Z · bob-cli-1bq.1.land] Landed. This adds to the landing triage in notes #2 and #3, which hold the outcome of every PROPOSED FOLLOW-UP and every declined one.
+
+VERIFIED
+- Read all 15 phase beads and their notes again. No NO COMMIT notes. Every follow-up has an outcome, and the eight tasks filed for them (bob-cli-1c3 to bob-cli-1ca) exist and are ready.
+- DECISIONS: due_tasks = wait (place.rs DueToday, and live `Due today` groups), no_gain = carry_on, old_notebook = rename (now sase_zorg_ideas), and both memory switches. The epic edited only the five authorized memory notes.
+- Epic note #1 (perform the migration): Bryan answered the gate with both options. Checked in vault history: sase 127 tasks before and after, 74 of them now in sase_ideas; bob 100 before and after, 73 in bob_ideas. Same tasks and block IDs, no duplicate ID. sase.md went from 1,070 to 481 lines, bob.md from 911 to 302.
+- Live on hypnos: `bob ideas check` has 0 errors and 0 warnings, and the tick step works by itself (commit 9116413e68 at 08:50 grouped the tasks due today). All 15 plugin bundles there equal bob-plugins master. No open vault conflicts.
+- CI and macOS are green on dc4b9bd38. This turn changed no code, so no local check was run.
+
+INTEGRATED
+- New since the triage: a616bfe0b, 4522f1d88 and dc4b9bd38 here, 98f5f9b7 and 41aa2a8c in bob-plugins (waiting agents and `sase @auto`). No change was needed. Tried with the built bob on a scratch vault with a pair: editing a parked task as @owner+id with %sase:auto, a new agent that waits for or depends on a parked task, and `bob agents place -t owner:id` all find the task in the idea note and give the right result.
+
+FOLLOW-UP
+- +1 on bob-cli-1aj: one held queue change is still answered and reopened about every minute. It began on 2026-12-28, before this epic, and has nothing to do with idea notes.
+
+No epic symbols. This repository has no symvision recipe.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`60ed9c1`](https://github.com/bobs-org/bob-cli/commit/60ed9c120516fd5ffe02bf12d5ba7992ad4600b9) | fix(package): keep large test modules out of the published crate | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 2027-01-02 03:02:05 EST |
+| bob-cli--plans | [`bob-cli--plans@74471c4`](https://github.com/bobs-org/bob-cli--plans/commit/74471c481c6200fec67e10a7624191fe66a4b617) | chore(plans): mark the idea notes epic plan done | [bob-cli-1bq.1](bob-cli-1bq.1.md) | 2027-01-02 09:35:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -94,9 +112,11 @@ Epic note #1 (perform the migration): no phase did it. A gate turn now asks Brya
 | read-by | [agent:bob-cli-1bq.1.5][1] | See sibling phase status | 1 |
 | read-by | [agent:bob-cli-1bq.1.6][2] | See sibling phase state | 1 |
 | read-by | [agent:bob-cli-1bq.1.7][3] | See sibling phase notes for idea note helpers | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the epic's own notes again to answer each one in the triage note | 5 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

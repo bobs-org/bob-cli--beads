@@ -33,13 +33,14 @@ settings: in both repos, add an Idea note row to the = settings editor that prev
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`4ae435d`](https://github.com/bobs-org/bob-cli/commit/4ae435d3085f506a02ed91249aa19036af4d161f) | feat(idea-notes): report the idea note as a settings row | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:38:34 EST |
+| bob-plugins | [`bob-plugins@9e2d447`](https://github.com/bobs-org/bob-plugins/commit/9e2d44760678d853fde5a8d76e2e848a52f0bccf) | feat(ledger-tools): turn an idea note on or off from the settings editor | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:46:36 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -50,9 +51,11 @@ settings: in both repos, add an Idea note row to the = settings editor that prev
 | read-by | [agent:bob-cli-1bq.1.12][1] | See whether the mover fixes group headings and due rule | 1 |
 | read-by | [agent:bob-cli-1bq.1.13][2] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-1bq.1.14][3] | See sibling phase notes before drilling | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -44,9 +44,11 @@ pair: in bob-cli, recognise the idea_note type and key, add one shared owner loo
 | read-by | [agent:bob-cli-1bq.1.14][1] | See sibling phase notes before drilling | 1 |
 | read-by | [agent:bob-cli-1bq.1.2][2] | Check for changes before closing | 2 |
 | read-by | [agent:bob-cli-1bq.1.6][3] | See what the owner-lookup phase landed for the plugin twin | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

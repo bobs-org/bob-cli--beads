@@ -40,8 +40,10 @@ lifecycle: in bob-cli, include idea-note tasks when a project is canceled or reo
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1bq.1.14][1] | See sibling phase notes before drilling | 2 |
 | read-by | [agent:bob-cli-1bq.1.7][2] | Check for changes before closing | 2 |
+| read-by | [agent:bob-cli-1bq.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

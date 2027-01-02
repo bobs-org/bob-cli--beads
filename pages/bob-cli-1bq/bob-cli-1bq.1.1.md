@@ -31,7 +31,13 @@ profile: in bob-plugins, add a big-note mode to the Obsidian profiler, record ty
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-plugins | [`bob-plugins@42f138c`](https://github.com/bobs-org/bob-plugins/commit/42f138cd97e8b3b73795d6163e17b55355f2c9f6) | perf(ledger-tools): halve the settle pass and profile big notes | [bob-cli-1bq.1.1](bob-cli-1bq.1.1.md) | 2026-12-31 15:25:44 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,9 +48,11 @@ profile: in bob-plugins, add a big-note mode to the Obsidian profiler, record ty
 | read-by | [agent:bob-cli-1bq.1.1][1] | check for changes before closing | 3 |
 | read-by | [agent:bob-cli-1bq.1.14][2] | See sibling phase notes before drilling | 1 |
 | read-by | [agent:bob-cli-1bq.1.2][3] | Check what the prior phase landed and noted | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

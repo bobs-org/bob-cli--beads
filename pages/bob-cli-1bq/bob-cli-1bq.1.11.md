@@ -48,9 +48,11 @@ enable: in bob-cli, add bob ideas enable and disable with previews, and run the 
 | read-by | [agent:bob-cli-1bq.1.11][1] | check for changes before closing | 2 |
 | read-by | [agent:bob-cli-1bq.1.12][2] | See whether the mover fixes group headings and due rule | 1 |
 | read-by | [agent:bob-cli-1bq.1.14][3] | See sibling phase notes before drilling | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->

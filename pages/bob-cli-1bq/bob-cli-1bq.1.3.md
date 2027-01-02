@@ -47,9 +47,11 @@ blocking: in bob-cli, treat tasks in a project's idea note as residents for bloc
 | read-by | [agent:bob-cli-1bq.1.14][1] | See sibling phase notes before drilling | 1 |
 | read-by | [agent:bob-cli-1bq.1.3][2] | Need the phase scope and design file | 3 |
 | read-by | [agent:bob-cli-1bq.1.6][3] | Check blocking phase notes; plugin result must match it | 1 |
+| read-by | [agent:bob-cli-1bq.1.land][4] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md
 [3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md
+[4]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md
 
 <!-- sase:referenced-by:end -->
