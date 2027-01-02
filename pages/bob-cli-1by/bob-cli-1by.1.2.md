@@ -11,6 +11,12 @@
 
 contract: report `auto: true` for a stored `sase @auto`, give it its own sentences and mark, and stop the start preview from skipping tasks with an open TODO.
 
+## Notes
+
+[2027-01-02T05:30:16Z · bob-cli-1by.1.2] For phase pill (bob-cli-1by.1.5): besides AW32 in tests/fixtures/agent_waits/vectors.json, tests/fixtures/task_link_marks/vectors.json gained TM16-TM18 (the neutral @auto mark). Copy both files to bob-plugins.
+
+[2027-01-02T05:34:20Z · bob-cli-1by.1.2] Verified: sase tool run check passed (run ca72d4612a10529a5c6725d74abf3a66: fmt, clippy, all tests); just docs-check passed. AW32 covers @auto waiting, blocked, both and free; earlier vectors are unchanged, and records without @auto omit the auto key.
+
 ## Dependencies
 
 - **Depends on:** [bob-cli-1by.1.1](bob-cli-1by.1.1.md) ✓ · ⧖ 2027-01-01
@@ -21,4 +27,10 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md) | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1by.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md) | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`f55191d`](https://github.com/bobs-org/bob-cli/commit/f55191d264bf390bc7e917dea9a3806943f50e8c) | feat(agents): read \`sase @auto\` as a machine that is not picked yet | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 2027-01-02 00:35:34 EST |

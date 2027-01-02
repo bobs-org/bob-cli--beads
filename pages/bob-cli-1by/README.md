@@ -122,8 +122,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1by.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md) | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1by.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md) | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1by.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md) | [bob-cli-1by.1.3](bob-cli-1by.1.3.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md) | [bob-cli-1by.1.4](bob-cli-1by.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 0 |
@@ -136,7 +136,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e14cd9`](https://github.com/bobs-org/bob-cli/commit/2e14cd99f2e6ef2b749c222925bab27bb7620ef9) | feat(agents): show what starts a waiting agent in wait words and requests CLI | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:58:57 EST |
-| bob-plugins | [`bob-plugins@98f5f9b`](https://github.com/bobs-org/bob-plugins/commit/98f5f9b7009e205ad54e572616db23230721bb5a) | feat(ledger-tools): show what starts a waiting agent in wait chip tooltips | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:59:57 EST |
+| bob-cli | [`f55191d`](https://github.com/bobs-org/bob-cli/commit/f55191d264bf390bc7e917dea9a3806943f50e8c) | feat(agents): read \`sase @auto\` as a machine that is not picked yet | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 2027-01-02 00:35:34 EST |
 
 <!-- sase:referenced-by:start -->
 
