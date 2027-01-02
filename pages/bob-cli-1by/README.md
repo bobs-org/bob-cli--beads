@@ -98,7 +98,7 @@ flowchart TD
     n4["bob-cli-1by.1.3: bob agents place and its queue change [closed]"]
     n5["bob-cli-1by.1.4: sase-bob asks for the pick [closed]"]
     n6["bob-cli-1by.1.5: A calm @auto pill in Obsidian [closed]"]
-    n7["bob-cli-1by.1.6: Capture keeps @auto for waiting tasks [in_progress]"]
+    n7["bob-cli-1by.1.6: Capture keeps @auto for waiting tasks [closed]"]
     n8["bob-cli-1by.1.7: Update the machines and turn it on [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -127,7 +127,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1by.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md) | [bob-cli-1by.1.3](bob-cli-1by.1.3.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1by.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md) | [bob-cli-1by.1.4](bob-cli-1by.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 0 |
-| [bbugyi200.apollo.bob-cli-1by.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1by.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.land/README.md) | [bob-cli-1by.1](bob-cli-1by.1.md) | 0 |
 
@@ -138,6 +138,7 @@ flowchart TD
 | bob-cli | [`2e14cd9`](https://github.com/bobs-org/bob-cli/commit/2e14cd99f2e6ef2b749c222925bab27bb7620ef9) | feat(agents): show what starts a waiting agent in wait words and requests CLI | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:58:57 EST |
 | bob-cli | [`f55191d`](https://github.com/bobs-org/bob-cli/commit/f55191d264bf390bc7e917dea9a3806943f50e8c) | feat(agents): read \`sase @auto\` as a machine that is not picked yet | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 2027-01-02 00:35:34 EST |
 | bob-cli | [`a616bfe`](https://github.com/bobs-org/bob-cli/commit/a616bfe0b04165deff18c6b2ca8d8fbb4b904920) | feat(agents): pick the machine of a waiting task with bob agents place | [bob-cli-1by.1.3](bob-cli-1by.1.3.md) | 2027-01-02 03:13:41 EST |
+| bob-cli | [`4522f1d`](https://github.com/bobs-org/bob-cli/commit/4522f1d889ca92fc1227432d3f7c087f6cccca00) | feat(capture): keep \`sase @auto\` for agents that cannot start yet | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 2027-01-02 05:54:40 EST |
 
 <!-- sase:referenced-by:start -->
 

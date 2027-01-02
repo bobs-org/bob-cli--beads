@@ -21,7 +21,7 @@ place: add the command that picks a machine for a released `@auto` task and the 
 
 - **Depends on:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
@@ -42,7 +42,9 @@ place: add the command that picks a machine for a released `@auto` task and the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.3][1] | Checking for changes before closing | 2 |
+| read-by | [agent:bob-cli-1by.1.4][2] | what place shipped | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md
 
 <!-- sase:referenced-by:end -->
