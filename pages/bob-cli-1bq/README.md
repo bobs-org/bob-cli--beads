@@ -97,7 +97,7 @@ flowchart TD
     n4["bob-cli-1bq.1.11: Turning a pair on and off, and the tick step [closed]"]
     n5["bob-cli-1bq.1.12: The card row and the idea note's own card [closed]"]
     n6["bob-cli-1bq.1.13: The idea note setting [closed]"]
-    n7["bob-cli-1bq.1.14: End-to-end drills and the guide [in_progress]"]
+    n7["bob-cli-1bq.1.14: End-to-end drills and the guide [closed]"]
     n8["bob-cli-1bq.1.15: Glossary strand [in_progress]"]
     n9["bob-cli-1bq.1.2: The idea note type and its owner [closed]"]
     n10["bob-cli-1bq.1.3: Project blocking reaches the idea note [closed]"]
@@ -153,7 +153,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1bq.1.11](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.12](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | [bob-cli-1bq.1.12](bob-cli-1bq.1.12.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1bq.1.13](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2 |
-| [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 0 |
+| [bbugyi200.apollo.bob-cli-1bq.1.14](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1bq.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | [bob-cli-1bq.1.2](bob-cli-1bq.1.2.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1bq.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | [bob-cli-1bq.1.3](bob-cli-1bq.1.3.md) | 1 |
@@ -186,6 +186,7 @@ flowchart TD
 | bob-cli | [`43b3eed`](https://github.com/bobs-org/bob-cli/commit/43b3eedd9280ae43977036084ee3d6a3499f6405) | feat(idea-notes): turn a pair on and off, and sync it from bob tick | [bob-cli-1bq.1.11](bob-cli-1bq.1.11.md) | 2027-01-01 16:29:34 EST |
 | bob-cli | [`4ae435d`](https://github.com/bobs-org/bob-cli/commit/4ae435d3085f506a02ed91249aa19036af4d161f) | feat(idea-notes): report the idea note as a settings row | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:38:34 EST |
 | bob-plugins | [`bob-plugins@9e2d447`](https://github.com/bobs-org/bob-plugins/commit/9e2d44760678d853fde5a8d76e2e848a52f0bccf) | feat(ledger-tools): turn an idea note on or off from the settings editor | [bob-cli-1bq.1.13](bob-cli-1bq.1.13.md) | 2027-01-01 18:46:36 EST |
+| bob-cli | [`35b77ac`](https://github.com/bobs-org/bob-cli/commit/35b77aca5eebb1d68caeaaa77f0b988089ce2ae6) | test(idea-notes): drill idea notes end to end and add the guide | [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) | 2027-01-01 22:24:58 EST |
 
 <!-- sase:referenced-by:start -->
 

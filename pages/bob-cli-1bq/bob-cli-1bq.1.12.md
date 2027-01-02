@@ -17,7 +17,7 @@ card: in bob-plugins, add the Ideas row with P1 to P4 counts to Area and Project
 
 ## Dependencies
 
-- **Blocks:** [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [bob-cli-1bq.1.14](bob-cli-1bq.1.14.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
