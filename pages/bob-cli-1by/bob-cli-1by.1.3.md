@@ -20,7 +20,7 @@ place: add the command that picks a machine for a released `@auto` task and the 
 ## Dependencies
 
 - **Depends on:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [bob-cli-1by.1.4](bob-cli-1by.1.4.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.6](bob-cli-1by.1.6.md) ◐ · ⧖ 2027-01-01
 
 ## Agents
@@ -34,3 +34,15 @@ place: add the command that picks a machine for a released `@auto` task and the 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`a616bfe`](https://github.com/bobs-org/bob-cli/commit/a616bfe0b04165deff18c6b2ca8d8fbb4b904920) | feat(agents): pick the machine of a waiting task with bob agents place | [bob-cli-1by.1.3](bob-cli-1by.1.3.md) | 2027-01-02 03:13:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1by.1.3][1] | Checking for changes before closing | 2 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md
+
+<!-- sase:referenced-by:end -->

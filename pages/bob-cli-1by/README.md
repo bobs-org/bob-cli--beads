@@ -96,7 +96,7 @@ flowchart TD
     n2["bob-cli-1by.1.1: Say what starts a waiting agent [closed]"]
     n3["bob-cli-1by.1.2: Teach bob to read @auto [closed]"]
     n4["bob-cli-1by.1.3: bob agents place and its queue change [closed]"]
-    n5["bob-cli-1by.1.4: sase-bob asks for the pick [in_progress]"]
+    n5["bob-cli-1by.1.4: sase-bob asks for the pick [closed]"]
     n6["bob-cli-1by.1.5: A calm @auto pill in Obsidian [closed]"]
     n7["bob-cli-1by.1.6: Capture keeps @auto for waiting tasks [in_progress]"]
     n8["bob-cli-1by.1.7: Update the machines and turn it on [in_progress]"]
