@@ -45,8 +45,10 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:bob-cli-1by.1.5][2] | What bob sends for @auto, which the plugins must draw | 1 |
+| read-by | [agent:bob-cli-1by.1.7][3] | Notes of earlier phases for turn-on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
 
 <!-- sase:referenced-by:end -->

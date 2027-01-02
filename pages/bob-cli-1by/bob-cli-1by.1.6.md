@@ -45,7 +45,9 @@ write: make `bob capture` save `sase @auto` for tasks that cannot start yet, beh
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.6][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-1by.1.7][2] | Notes of earlier phases for turn-on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
 
 <!-- sase:referenced-by:end -->

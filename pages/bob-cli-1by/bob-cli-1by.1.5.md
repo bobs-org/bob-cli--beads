@@ -45,7 +45,9 @@ pill: draw `@auto` as a muted dashed pill everywhere the plugins show a task's m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:bob-cli-1by.1.7][2] | Notes of earlier phases for turn-on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
 
 <!-- sase:referenced-by:end -->

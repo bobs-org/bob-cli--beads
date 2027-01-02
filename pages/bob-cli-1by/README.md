@@ -128,7 +128,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1by.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md) | [bob-cli-1by.1.4](bob-cli-1by.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1by.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2 |
 | [bbugyi200.apollo.bob-cli-1by.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.land/README.md) | [bob-cli-1by.1](bob-cli-1by.1.md) | 0 |
 
 ## Commits
@@ -142,6 +142,7 @@ flowchart TD
 | bob-cli | [`a616bfe`](https://github.com/bobs-org/bob-cli/commit/a616bfe0b04165deff18c6b2ca8d8fbb4b904920) | feat(agents): pick the machine of a waiting task with bob agents place | [bob-cli-1by.1.3](bob-cli-1by.1.3.md) | 2027-01-02 03:13:41 EST |
 | bob-cli | [`4522f1d`](https://github.com/bobs-org/bob-cli/commit/4522f1d889ca92fc1227432d3f7c087f6cccca00) | feat(capture): keep \`sase @auto\` for agents that cannot start yet | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 2027-01-02 05:54:40 EST |
 | bob-mac-capture | [`bob-mac-capture@351faf3`](https://github.com/bobs-org/bob-mac-capture/commit/351faf3014b4eff27c79c1175dda23dc40ebdf61) | docs(recipes): say when a saved task keeps \`auto\` | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:23:15 EST |
+| chezmoi | [`chezmoi@a9bf131`](https://github.com/bbugyi200/dotfiles/commit/a9bf131232ff38f62ff62af3597e41793788568b) | feat(bob): keep \`sase @auto\` for agents that cannot start yet | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:28:07 EST |
 
 <!-- sase:referenced-by:start -->
 

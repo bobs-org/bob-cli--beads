@@ -43,8 +43,10 @@ place: add the command that picks a machine for a released `@auto` task and the 
 | --- | --- | --- | ---: |
 | read-by | [agent:bob-cli-1by.1.3][1] | Checking for changes before closing | 2 |
 | read-by | [agent:bob-cli-1by.1.4][2] | what place shipped | 1 |
+| read-by | [agent:bob-cli-1by.1.7][3] | Notes of earlier phases for turn-on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md
 [2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md
+[3]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
 
 <!-- sase:referenced-by:end -->
