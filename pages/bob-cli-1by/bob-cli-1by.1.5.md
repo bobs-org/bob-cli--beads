@@ -15,3 +15,9 @@ pill: draw `@auto` as a muted dashed pill everywhere the plugins show a task's m
 
 - **Depends on:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.7](bob-cli-1by.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 0 |

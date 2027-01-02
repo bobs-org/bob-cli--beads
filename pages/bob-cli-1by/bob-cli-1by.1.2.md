@@ -16,3 +16,9 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 - **Depends on:** [bob-cli-1by.1.1](bob-cli-1by.1.1.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1by.1.2](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md) | [bob-cli-1by.1.2](bob-cli-1by.1.2.md) | 0 |
