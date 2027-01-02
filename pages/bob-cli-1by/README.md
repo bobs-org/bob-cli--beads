@@ -128,7 +128,7 @@ flowchart TD
 | [bbugyi200.apollo.bob-cli-1by.1.4](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md) | [bob-cli-1by.1.4](bob-cli-1by.1.4.md) | 0 |
 | [bbugyi200.apollo.bob-cli-1by.1.5](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | [bob-cli-1by.1.5](bob-cli-1by.1.5.md) | 1 |
 | [bbugyi200.apollo.bob-cli-1by.1.6](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 1 |
-| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2 |
+| [bbugyi200.apollo.bob-cli-1by.1.7](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.7.md) | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 3 |
 | [bbugyi200.apollo.bob-cli-1by.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.land/README.md) | [bob-cli-1by.1](bob-cli-1by.1.md) | 0 |
 
 ## Commits
@@ -143,6 +143,7 @@ flowchart TD
 | bob-cli | [`4522f1d`](https://github.com/bobs-org/bob-cli/commit/4522f1d889ca92fc1227432d3f7c087f6cccca00) | feat(capture): keep \`sase @auto\` for agents that cannot start yet | [bob-cli-1by.1.6](bob-cli-1by.1.6.md) | 2027-01-02 05:54:40 EST |
 | bob-mac-capture | [`bob-mac-capture@351faf3`](https://github.com/bobs-org/bob-mac-capture/commit/351faf3014b4eff27c79c1175dda23dc40ebdf61) | docs(recipes): say when a saved task keeps \`auto\` | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:23:15 EST |
 | chezmoi | [`chezmoi@a9bf131`](https://github.com/bbugyi200/dotfiles/commit/a9bf131232ff38f62ff62af3597e41793788568b) | feat(bob): keep \`sase @auto\` for agents that cannot start yet | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:28:07 EST |
+| bob-cli | [`dc4b9bd`](https://github.com/bobs-org/bob-cli/commit/dc4b9bd387fb9874122fd4c88dea806ab27aef5f) | docs(memory): record that waiting agents pick their machine late | [bob-cli-1by.1.7](bob-cli-1by.1.7.md) | 2027-01-02 06:36:19 EST |
 
 <!-- sase:referenced-by:start -->
 

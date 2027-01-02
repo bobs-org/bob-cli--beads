@@ -46,6 +46,6 @@ words: add one line to the waiting chip's tooltip and to `bob agents requests` t
 | read-by | [agent:bob-cli-1by.1.7][2] | Notes of earlier phases for turn-on | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.2/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.7.md
 
 <!-- sase:referenced-by:end -->

@@ -41,6 +41,6 @@ A task that has to wait keeps `sase @auto` in its block. Once nothing holds it, 
 | read-by | [agent:bob-cli-1by.1.7][2] | epic notes | 1 |
 
 [1]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md
-[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md
+[2]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.7.md
 
 <!-- sase:referenced-by:end -->
