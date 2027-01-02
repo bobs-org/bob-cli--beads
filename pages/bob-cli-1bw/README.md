@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1bw
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bw` · **Size:** large
 **Created:** 2027-01-01 17:13:19 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/capture_snippet_tab_keys.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/capture_snippet_tab_keys.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -39,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bw: The `&lt;tab&gt;` and `&lt;shift+tab&gt;` keymaps for snipstop snippets in the capture panel do not seem to work consistently / as well as I remember them working in sase'… [open]"]
+    n0["bob-cli-1bw: The `&lt;tab&gt;` and `&lt;shift+tab&gt;` keymaps for snipstop snippets in the capture panel do not seem to work consistently / as well as I remember them working in sase'… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-1bw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1bw.md) | [bob-cli-1bw](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@53f4fab`](https://github.com/bobs-org/bob-mac-capture/commit/53f4fabf0c392698fc2ed6c5539e1bdcc8516df7) | fix(capture): let Tab and Shift-Tab indent again after a snippet | [bob-cli-1bw](README.md) | 2027-01-01 20:16:11 EST |
