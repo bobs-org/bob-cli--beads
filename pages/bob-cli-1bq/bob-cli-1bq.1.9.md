@@ -32,14 +32,13 @@ plugin_labels: in bob-plugins, show owner › ideas in walk chips and pickers, r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2 |
+| [bbugyi200.apollo.bob-cli-1bq.1.9](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`9ad2b73`](https://github.com/bobs-org/bob-cli/commit/9ad2b73933a6dbcca4b9f1d5264586913c9ef406) | docs(idea-notes): say how the plugins label parked tasks | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2027-01-01 06:13:49 EST |
-| bob-plugins | [`bob-plugins@d5729b6`](https://github.com/bobs-org/bob-plugins/commit/d5729b692bf0f35b327c2a544aa8a6db156d935c) | feat(idea-notes): label parked tasks as their owner's ideas | [bob-cli-1bq.1.9](bob-cli-1bq.1.9.md) | 2027-01-01 06:14:39 EST |
 
 <!-- sase:referenced-by:start -->
 

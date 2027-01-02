@@ -34,3 +34,15 @@ memory: add the idea-note glossary strand and the related memory notes, each onl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2233beb`](https://github.com/bobs-org/bob-cli/commit/2233beb8a353df2fa3fadd6033a10afb4b5afddc) | docs(memory): add idea-note glossary strand and one-home decision record | [bob-cli-1bq.1.15](bob-cli-1bq.1.15.md) | 2027-01-02 00:40:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:bob-cli-1bq.1.15--1][1] | Check bead state and notes after monitor completed | 1 |
+
+[1]: https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.15.md
+
+<!-- sase:referenced-by:end -->
