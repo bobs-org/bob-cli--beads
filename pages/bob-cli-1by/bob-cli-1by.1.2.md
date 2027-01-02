@@ -13,7 +13,7 @@ contract: report `auto: true` for a stored `sase @auto`, give it its own sentenc
 
 ## Dependencies
 
-- **Depends on:** [bob-cli-1by.1.1](bob-cli-1by.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [bob-cli-1by.1.1](bob-cli-1by.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.3](bob-cli-1by.1.3.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [bob-cli-1by.1.5](bob-cli-1by.1.5.md) ◐ · ⧖ 2027-01-01
 

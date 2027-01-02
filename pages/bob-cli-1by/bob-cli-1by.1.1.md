@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [bob-cli-1by.1](bob-cli-1by.1.md) / bob-cli-1by.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.bob-cli-1by.plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.plan.md) · **Assignee:** `bob-cli-1by.1.1` · **Size:** small
-**Created:** 2027-01-01 18:56:55 EST
+**Created:** 2027-01-01 18:56:55 EST · **Closed:** 2027-01-01 22:59:39 EST
 **Plan:** [202701/waiting\_agents\_pick\_late.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202701/waiting_agents_pick_late.md)
 
 ## Description
@@ -17,6 +17,8 @@ words: add one line to the waiting chip's tooltip and to `bob agents requests` t
 
 [2027-01-02T00:56:21Z · bob-cli-1by.1.1] PROPOSED FOLLOW-UP: Year-rollover failure in bob-plugins test-navigation-prose-task-band.cjs — lines 733 and 819 expect "Done Dec 14" (same year) but receive "Done Dec 14, 2026" in 2027 (also noted on bob-cli-1bq.1.13).
 
+[2027-01-02T03:59:39Z · bob-cli-1by.1.1--2] Closed by explicit `sase stitch create -B close` after create_commit landed 2e14cd99f ("feat(agents): show what starts a waiting agent in wait words and requests CLI"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open bob-cli-1by.1.1` if more work remains.
+
 ## Dependencies
 
 - **Blocks:** [bob-cli-1by.1.2](bob-cli-1by.1.2.md) ◐ · ⧖ 2027-01-01
@@ -25,10 +27,11 @@ words: add one line to the waiting chip's tooltip and to `bob agents requests` t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1by.1.1](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1by.1.1.md) | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2e14cd9`](https://github.com/bobs-org/bob-cli/commit/2e14cd99f2e6ef2b749c222925bab27bb7620ef9) | feat(agents): show what starts a waiting agent in wait words and requests CLI | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:58:57 EST |
+| bob-plugins | [`bob-plugins@98f5f9b`](https://github.com/bobs-org/bob-plugins/commit/98f5f9b7009e205ad54e572616db23230721bb5a) | feat(ledger-tools): show what starts a waiting agent in wait chip tooltips | [bob-cli-1by.1.1](bob-cli-1by.1.1.md) | 2027-01-01 22:59:57 EST |
