@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1c0
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1c0` · **Size:** large
 **Created:** 2027-01-01 19:35:16 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/shelf_delete_ctrl_d.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/shelf_delete_ctrl_d.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -50,5 +62,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1c0: Migrate the `@` keymap used to delete old templates from the capture panel to the `&lt;ctrl+d&gt;` keymap! [open]"]
+    n0["bob-cli-1c0: Migrate the `@` keymap used to delete old templates from the capture panel to the `&lt;ctrl+d&gt;` keymap! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.bob-cli-1c0](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1c0.md) | [bob-cli-1c0](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@c177ff4`](https://github.com/bobs-org/bob-mac-capture/commit/c177ff4eb6110f107b2c6396530464de81284759) | fix(capture): delete recent templates with Control-D | [bob-cli-1c0](README.md) | 2027-01-01 21:12:31 EST |
