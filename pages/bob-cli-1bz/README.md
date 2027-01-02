@@ -74,10 +74,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.bob-cli-1bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bz.md) | [bob-cli-1bz](README.md) | 1 |
+| [bbugyi200.apollo.bob-cli-1bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bz.md) | [bob-cli-1bz](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | bob-cli | [`2848d9f`](https://github.com/bobs-org/bob-cli/commit/2848d9f113887be4661a00cd19a9b12af5e72547) | feat(capacity): send the free percentage and the auto pick's note and deadline | [bob-cli-1bz](README.md) | 2027-01-01 22:32:17 EST |
+| bob-mac-capture | [`bob-mac-capture@89b7597`](https://github.com/bobs-org/bob-mac-capture/commit/89b7597c89d157b00a99c1848a5f40eea3fe8ba4) | feat(menu): show each machine's free percentage and mark the auto pick | [bob-cli-1bz](README.md) | 2027-01-01 22:32:49 EST |
