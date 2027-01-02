@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1bz
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bz` · **Size:** large
 **Created:** 2027-01-01 17:41:48 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/menu_auto_pick.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/menu_auto_pick.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -41,14 +53,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/8e/8e129f9e4064571aa5f7ab87f86c896e4f346ccba4c8f516e13bc7c8c1fb7fe5.png)
 
+[2027-01-01T22:56:23Z · bob-cli-1bz] Mockup for the plan: free percentages and the auto pick in the Mac menu (light, dark, and the less common cases).
+
+🔒 menu-auto-pick-mockup.png
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/8e/8e129f9e4064571aa5f7ab87f86c896e4f346ccba4c8f516e13bc7c8c1fb7fe5.png) · image/png · 2880×1740 · 844.444 KiB
 ![image-1.png](https://raw.githubusercontent.com/bobs-org/bob-cli--attachments/main/files/objects/sha256/8e/8e129f9e4064571aa5f7ab87f86c896e4f346ccba4c8f516e13bc7c8c1fb7fe5.png)
+- 🔒 menu-auto-pick-mockup.png · image/png · 2364×1830 · 483.14 KiB (private attachment)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bz: Start showing machine capacity percentages as well as which machine would be selected by `%sase:auto` at that moment in the bob-mac-capture menu bar options li… [open]"]
+    n0["bob-cli-1bz: Start showing machine capacity percentages as well as which machine would be selected by `%sase:auto` at that moment in the bob-mac-capture menu bar options li… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bz](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bz.md) | [bob-cli-1bz](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-cli | [`2848d9f`](https://github.com/bobs-org/bob-cli/commit/2848d9f113887be4661a00cd19a9b12af5e72547) | feat(capacity): send the free percentage and the auto pick's note and deadline | [bob-cli-1bz](README.md) | 2027-01-01 22:32:17 EST |
