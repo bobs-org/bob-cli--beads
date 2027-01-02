@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / bob-cli-1bx
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bob-cli-1bx` · **Size:** large
 **Created:** 2027-01-01 17:22:58 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/mac_cancel_reason_keeps_focus.md][1] | approved plan for this task |
+
+[1]: https://github.com/bobs-org/bob-cli--plans/blob/main/202701/mac_cancel_reason_keeps_focus.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +61,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["bob-cli-1bx: Fix bug with cancellation prompt in Obsidian successor panel! [open]"]
+    n0["bob-cli-1bx: Fix bug with cancellation prompt in Obsidian successor panel! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.bob-cli-1bx](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bx.md) | [bob-cli-1bx](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| bob-mac-capture | [`bob-mac-capture@51ba8d4`](https://github.com/bobs-org/bob-mac-capture/commit/51ba8d410c99a191c849b30ad8523bdc49ccef7a) | fix(capture): keep focus in pull-in reason field while typing | [bob-cli-1bx](README.md) | 2027-01-02 02:59:03 EST |
